@@ -130,7 +130,6 @@ export interface HeroSection {
   referral_banner: string;
   share_label: string;
   challenge_label: string;
-  challenge_prize: string;
   watch_demo: string;
   scan_label: string;
   scan_on_phone: string;
