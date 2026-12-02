@@ -37,8 +37,8 @@
         "label": "siempre activo"
       },
       {
-        "value": "Sin app",
-        "label": "ni registro"
+        "value": "WhatsApp y app",
+        "label": "a tu elección"
       }
     ],
     "live_activity": [],
@@ -62,7 +62,7 @@
       ],
       "rows": [
         {
-          "feature": "Sin app · solo WhatsApp",
+          "feature": "Funciona directo en WhatsApp",
           "values": [
             true,
             false,
@@ -314,7 +314,8 @@
     "tagline_warm": "Zymplo persigue el pago. Vos recuperás tu tiempo.",
     "trust_strip_label": "13 PAÍSES · 1 MISMO BOT",
     "cta_micro_main": "Gratis para siempre",
-    "cta_micro_sub": "Arranca con tu primer 'hola'"
+    "cta_micro_sub": "Arranca con tu primer 'hola'",
+    "cta_app": "Descarga la app"
   },
   "chat": {
     "title": "Mira cómo funciona",
@@ -370,7 +371,7 @@
   "tools": {
     "eyebrow": "100+ herramientas",
     "title": "Todo dentro de WhatsApp",
-    "subtitle": "Sin app · sin registro · sin login · solo conversación.",
+    "subtitle": "Sin registro · sin login · solo conversación.",
     "labels": [
       "Agenda",
       "Recordatorios",
@@ -428,12 +429,7 @@
       "Recordatorios IA"
     ],
     "features_gold": [
-      "3500 mensajes/mes",
-      "Multi-equipo (5 puestos)",
-      "Acceso API",
-      "Cola prioritaria",
-      "Analytics",
-      "White-label"
+      "3500 mensajes/mes"
     ],
     "headline_feature": "Planes que crecen contigo.",
     "headline_caption": "De gratis para siempre a equipo completo. Pagas solo lo que necesitas.",
@@ -445,7 +441,7 @@
     "items": [
       {
         "q": "¿Necesito instalar alguna app?",
-        "a": "No. Zymplo funciona dentro del WhatsApp que ya usás. Sin descarga, sin registro complicado."
+        "a": "No hace falta: Zymplo funciona dentro del WhatsApp que ya usás. Pero también tenés la app, en Google Play y en App Store."
       },
       {
         "q": "¿Cómo conecto a mis clientes?",
@@ -453,7 +449,7 @@
       },
       {
         "q": "¿Es seguro? ¿Mis datos están protegidos?",
-        "a": "Sí. Cumple con LGPD/RGPD, encriptación punta a punta. Ningún cliente ve los datos de otro."
+        "a": "Sí. Cifrado en tránsito y aislamiento entre cuentas: ningún cliente ve los datos de otro. Podés pedir que borremos tu cuenta cuando quieras."
       },
       {
         "q": "¿Y si no me gusta?",
@@ -493,7 +489,7 @@
   "my_account": {
     "label": "Mi cuenta",
     "title": "Abre Zymplo en tu WhatsApp",
-    "subtitle": "Tu cuenta vive dentro de WhatsApp · sin app · sin login.",
+    "subtitle": "Tu cuenta vive dentro de WhatsApp · y también en la app.",
     "scan_label": "Escanea con tu celular",
     "or_label": "o",
     "open_cta": "Abrir WhatsApp",
@@ -502,18 +498,16 @@
   "qr_connect": {
     "eyebrow": "Empieza en 30 segundos",
     "title": "Escanea · abre WhatsApp · listo",
-    "subtitle": "Sin app · sin registro · sin tarjeta. Solo conversa.",
+    "subtitle": "Sin registro · sin tarjeta. Solo conversa.",
     "wa_label": "WhatsApp",
     "wa_sub": "Escanea para empezar a chatear con tu secretaria IA",
     "app_label": "App móvil",
-    "app_sub": "Próximamente",
-    "app_eyebrow": "Próximamente",
+    "app_sub": "Ya disponible",
+    "app_eyebrow": "Ya disponible",
     "app_title": "Apps nativas · iOS · Android",
-    "app_intro": "Por ahora tu cuenta vive en WhatsApp. Las apps suman avisos y modo offline.",
+    "app_intro": "Zymplo funciona en WhatsApp y también en la app, para iPhone y Android.",
     "open_cta": "Abrir WhatsApp ahora",
-    "soon_label": "Próximamente",
-    "notify_label": "Avísame cuando lance",
-    "notify_help": "Te enviamos un único mensaje en WhatsApp cuando iOS / Android estén disponibles."
+    "soon_label": "Ya disponible"
   },
   "trust_bar": {
     "items": [
@@ -563,7 +557,7 @@
     "cta": "Sí · 2 minutos",
     "dismiss": "Ahora no",
     "perks": [
-      "Sin tarjeta · sin instalar · sin presión",
+      "Sin tarjeta · sin presión",
       "Persona real · responde en WhatsApp",
       "100% gratis · hoy"
     ]
@@ -594,15 +588,15 @@
     "unsupported": "Voz no soportada en este navegador"
   },
   "footer": {
-    "tagline": "Tu secretaria IA en WhatsApp · sin app · sin registro · solo conversa.",
+    "tagline": "Tu secretaria IA en WhatsApp y en la app · sin registro · solo conversa.",
     "rights": "Todos los derechos reservados.",
     "made_in": "Hecho con ❤ para gente como vos · Argentina",
     "brand_legal": "Zymplo es una marca registrada de Zymplo Inc. en Estados Unidos y otros países.",
     "use_terms": "El uso de este sitio está sujeto a los términos expresos.",
     "universal_terms": "Términos universales del servicio",
     "payments_supported": "Medios de pago soportados",
-    "soon_label": "Próximamente",
-    "apps_subtitle": "Las apps móviles están en camino. Por ahora, solo abre WhatsApp.",
+    "soon_label": "Ya disponible",
+    "apps_subtitle": "Zymplo funciona en WhatsApp y también en la app, para iPhone y Android.",
     "section_product": "Producto",
     "section_company": "Empresa",
     "section_support": "Soporte",
@@ -671,7 +665,7 @@
     ],
     "tagline_v2_line1": "Tu vida, más simple.",
     "tagline_v2_line2": "Solo conversando.",
-    "subline_v2": "Sin app · sin registro · todo desde WhatsApp.",
+    "subline_v2": "En WhatsApp y en la app · sin registro.",
     "link_news": "Novedades",
     "warm_made": "hecho con calidez en LATAM",
     "section_resources": "Recursos",
@@ -700,11 +694,11 @@
       {
         "n": "✓",
         "title": "Todo queda resuelto",
-        "desc": "En segundos. Sin apps. Sin aprender nada.",
+        "desc": "En segundos. Sin aprender nada.",
         "highlight": true
       }
     ],
-    "footnote": "Sin apps nuevas · sin complicaciones · sin vueltas."
+    "footnote": "Sin complicaciones · sin vueltas."
   },
   "sin_con": {
     "title": "Dejar de perder guita",

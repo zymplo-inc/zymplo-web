@@ -122,8 +122,10 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Carmen', role: 'peluquera' },
       { name: 'Luis', role: 'plomero' },
     ],
-    compliance: ['DGT', 'IRACIS', 'IVA', 'Ley 6534/20'],
-    payments: ['Tigo Money', 'Personal Pay'],
+    compliance: ['RIRE', 'IVA', 'Ley 6534/20'],
+    // VENTA-5 (G295 · 2-dic): los dos medios de pago que se anunciaban «integrados» no tienen integración
+    // en el código. Lista vacía = la franja de medios de pago no se dibuja (c.payments.length > 0).
+    payments: [],
     slang: ['metele', 'dale que', 'estamos arreglando', 'pio'],
     cta: { primary: 'Metele 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Gratis', starter: '₲ 29.000', pro: '₲ 43.500', gold: '₲ 102.000' },
@@ -320,6 +322,18 @@ export const BRAND = {
   apple: '/brand/apple-touch-icon.png',
   manifest: '/manifest.webmanifest',
 } as const;
+
+// Apps en las tiendas (VENTA-12 · D-C1181 · línea comercial «WhatsApp y app»).
+// App Store: medido 2026-12-02 19:43 -03 con GET https://itunes.apple.com/lookup?bundleId=com.zymplo.app&country=<cc>
+// → resultCount 1 en los 14 países; trackViewUrl = https://apps.apple.com/<cc>/app/zymplo/id6777133106?uo=4
+// (el <cc> coincide con el slug en los 14). Google Play: paquete com.zymplo.mobile (ficha 200; un paquete
+// inexistente da 404).
+export const APP_STORES = {
+  googlePlay: 'https://play.google.com/store/apps/details?id=com.zymplo.mobile',
+  appStoreId: '6777133106',
+} as const;
+export const appStoreUrl = (slug: CountrySlug): string =>
+  `https://apps.apple.com/${slug}/app/zymplo/id${APP_STORES.appStoreId}?uo=4`;
 
 // Contactos legales (mailto · no dependen de país, van sin prefijo siempre).
 export const LEGAL = {
