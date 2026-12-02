@@ -17,7 +17,7 @@ export default function MyAccount({ slug, dict }: Props) {
   const a = (dict.my_account ?? {}) as any;
   const label = a.label ?? 'My account';
   const title = a.title ?? 'Open Zymplo on your WhatsApp';
-  const subtitle = a.subtitle ?? 'Your account lives inside WhatsApp · no app · no login.';
+  const subtitle = a.subtitle ?? 'Your account lives inside WhatsApp · and in the app too.';
   const scanLabel = a.scan_label ?? 'Scan with your phone';
   const orLabel = a.or_label ?? 'or';
   const openCta = a.open_cta ?? 'Open WhatsApp';

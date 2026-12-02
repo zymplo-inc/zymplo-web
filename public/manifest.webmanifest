@@ -1,7 +1,7 @@
 {
   "name": "Zymplo",
   "short_name": "Zymplo",
-  "description": "Tu secretaria IA en WhatsApp · Cobra · factura · organiza · agenda. Sin app, sin signup.",
+  "description": "Tu secretaria IA en WhatsApp · Cobra · factura · organiza · agenda. En WhatsApp y en la app.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FAFBFF",

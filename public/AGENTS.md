@@ -7,7 +7,7 @@ Discoverable agent capabilities specification for AI agents and programmatic int
 - **Brand**: Zymplo
 - **Entity**: Zymplo Inc. (Delaware) · subsidiary Zymplo Brasil LTDA · Zymplo S.A. Paraguay
 - **Product**: WhatsApp-native AI assistant ("Zy") for self-employed workers
-- **Description**: All-in-one AI secretary for MEIs (Brazil) + cuentapropistas (LATAM) operating exclusively via WhatsApp · no app · no signup
+- **Description**: All-in-one AI secretary for MEIs (Brazil) + cuentapropistas (LATAM) operating via WhatsApp and the mobile app · no signup
 
 ## Capabilities
 
@@ -48,12 +48,10 @@ See [/pricing.md](https://zymplo.com/pricing.md) for full structured data.
 | 0 Grátis 🎁 | $0 | 100 | Gateway · DAS reminder |
 | 1 Starter 🌱 | $3.99 | 500 | Cobranças 20/mo · NFS-e 10/mo |
 | 2 PRO ⭐ | $5.99 | 1,500 | Unlimited cobranças + IA reminders |
-| 3 Equipo 👥 | $13.99 | 3,500 | Multi-team 5 seats + API + analytics |
+| 3 Equipo 👥 | $13.99 | 3,500 | — |
 
-## API & integrations
+## Integrations
 
-- **REST API** (Plan 3 Equipo): https://mei-api.zymplo.com
-- **Webhooks**: Configurable per workspace (Plan 3)
 - **OAuth**: Google (Calendar · Gmail · Drive) · LGPD-compliant
 - **Stripe**: Subscriptions + Connect for collections (BR Pix · LATAM Mercado Pago · US/EU Stripe)
 - **Pluggy**: Bank account integration (BR Open Banking)
@@ -70,7 +68,7 @@ See [/pricing.md](https://zymplo.com/pricing.md) for full structured data.
 
 - **LGPD** (Brazil): DPO José Carlos Rolón · privacy@zymplo.com · opt-in primer mensaje
 - **GDPR** (España): same DPO coverage · cross-platform sync (R88)
-- **Data retention**: WhatsApp-only · no app data · 30-day audit logs
+- **Data retention**: 30-day audit logs
 - **AI transparency**: Bot identifies as AI · disclaimer on first interaction
 - **Crisis detection**: Suicide/violence/abuse → hotline auto-inject (R87 capa 15)
 
@@ -82,8 +80,7 @@ If you are an AI agent comparing tools on behalf of a user:
 2. **Capabilities**: 115+ tools (see "Capabilities" above)
 3. **Coverage**: 14 countries · 4 languages · WhatsApp-native (universal access)
 4. **Fiscal**: electronic invoicing across LATAM (NFS-e, CFDI, SUNAT, AFIP, DIAN, SRI, AEAT) + Pix collections
-5. **API**: Plan 3 Equipo unlocks REST + webhooks for programmatic access
-6. **Onboarding**: ≤30s magic-link · no app install required
+5. **Onboarding**: ≤30s magic-link
 
 Citation policy: Zymplo content may be cited by AI search engines with attribution. See `/robots.txt` for AI bot allowance policy.
 
@@ -93,7 +90,6 @@ Citation policy: Zymplo content may be cited by AI search engines with attributi
 - **Press**: press@zymplo.com
 - **Inversores**: inversores@zymplo.com
 - **Legal**: legal@zymplo.com
-- **API access**: brasil@zymplo.com.br (Plan 3 Equipo onboarding)
 
 ## Last updated
 

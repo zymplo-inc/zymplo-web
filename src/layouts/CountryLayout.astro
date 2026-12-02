@@ -169,7 +169,7 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
         {
           "@type": "Question",
           name: country.locale.startsWith("pt") ? "O que é Zymplo?" : (country.locale.startsWith("en") ? "What is Zymplo?" : "¿Qué es Zymplo?"),
-          acceptedAnswer: { "@type": "Answer", text: country.locale.startsWith("pt") ? "Zymplo é um assistente IA operacional nativo do WhatsApp para gente como você · sem app · sem cadastro · você só conversa pelo WhatsApp." : (country.locale.startsWith("en") ? "Zymplo is a WhatsApp-native AI operational assistant for self-employed workers · no app · no signup · you just chat on WhatsApp." : "Zymplo es un asistente IA operacional nativo de WhatsApp para gente como vos o tú · sin app · sin registro · vos solo conversás por WhatsApp.") }
+          acceptedAnswer: { "@type": "Answer", text: country.locale.startsWith("pt") ? "Zymplo é um assistente IA operacional nativo do WhatsApp para gente como você · no WhatsApp e no app · sem cadastro · você só conversa." : (country.locale.startsWith("en") ? "Zymplo is a WhatsApp-native AI operational assistant for self-employed workers · on WhatsApp and in the app · no signup · you just chat." : "Zymplo es un asistente IA operacional nativo de WhatsApp para gente como vos o tú · en WhatsApp y en la app · sin registro · vos solo conversás.") }
         },
         {
           "@type": "Question",
@@ -179,12 +179,12 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
         {
           "@type": "Question",
           name: country.locale.startsWith("pt") ? "Preciso instalar um app?" : (country.locale.startsWith("en") ? "Do I need to install an app?" : "¿Necesito instalar una app?"),
-          acceptedAnswer: { "@type": "Answer", text: country.locale.startsWith("pt") ? "Não. Zymplo funciona exclusivamente pelo WhatsApp. Sem download · sem cadastro." : (country.locale.startsWith("en") ? "No. Zymplo works exclusively via WhatsApp. No download · no signup." : "No. Zymplo funciona exclusivamente por WhatsApp. Sin descarga · sin registro.") }
+          acceptedAnswer: { "@type": "Answer", text: country.locale.startsWith("pt") ? "Não precisa. O Zymplo funciona dentro do WhatsApp, e você também pode usar o app no Google Play e na App Store." : (country.locale.startsWith("en") ? "You don't have to. Zymplo works inside WhatsApp, and you can also use the app on Google Play and the App Store." : "No hace falta. Zymplo funciona dentro de WhatsApp, y también podés usar la app en Google Play y en App Store.") }
         },
         {
           "@type": "Question",
           name: country.locale.startsWith("pt") ? "Como começar?" : (country.locale.startsWith("en") ? "How do I get started?" : "¿Cómo empiezo?"),
-          acceptedAnswer: { "@type": "Answer", text: country.locale.startsWith("pt") ? "Envie 'oi' para o número Zymplo no WhatsApp. Pronto em 30 segundos · sem app · sem login." : (country.locale.startsWith("en") ? "Send 'hi' to the Zymplo number on WhatsApp. Ready in 30 seconds · no app · no login." : "Mandá 'hola' al número Zymplo en WhatsApp. Listo en 30 segundos · sin app · sin login.") }
+          acceptedAnswer: { "@type": "Answer", text: country.locale.startsWith("pt") ? "Envie 'oi' para o número Zymplo no WhatsApp. Pronto em 30 segundos · sem login." : (country.locale.startsWith("en") ? "Send 'hi' to the Zymplo number on WhatsApp. Ready in 30 seconds · no login." : "Mandá 'hola' al número Zymplo en WhatsApp. Listo en 30 segundos · sin login.") }
         },
         {
           "@type": "Question",
@@ -204,7 +204,7 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
       "@context": "https://schema.org",
       "@type": "HowTo",
       name: country.locale.startsWith("pt") ? "Como começar com Zymplo em 30 segundos" : (country.locale.startsWith("en") ? "How to start with Zymplo in 30 seconds" : "Cómo empezar con Zymplo en 30 segundos"),
-      description: country.locale.startsWith("pt") ? "Sem app · sem cadastro · só WhatsApp" : (country.locale.startsWith("en") ? "No app · no signup · just WhatsApp" : "Sin app · sin registro · solo WhatsApp"),
+      description: country.locale.startsWith("pt") ? "Sem cadastro · pelo WhatsApp" : (country.locale.startsWith("en") ? "No signup · via WhatsApp" : "Sin registro · por WhatsApp"),
       totalTime: "PT30S",
       step: [
         { "@type": "HowToStep", position: 1, name: country.locale.startsWith("pt") ? "Abra WhatsApp" : (country.locale.startsWith("en") ? "Open WhatsApp" : "Abrí WhatsApp"), text: country.locale.startsWith("pt") ? "Abra o aplicativo WhatsApp que você já usa." : (country.locale.startsWith("en") ? "Open the WhatsApp app you already use." : "Abrí el WhatsApp que ya usás.") },

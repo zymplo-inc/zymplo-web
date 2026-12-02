@@ -19,7 +19,8 @@ const faq = (dict as any).faq;
 <CountryLayout slug={slug}>
   <HeroA client:load slug={slug} country={c} dict={dict} />
 
-  <!-- Payments band · trust signal · Stripe-style -->
+  <!-- Payments band · trust signal · Stripe-style · sólo si el país tiene medios de pago reales (VENTA-5: Paraguay va vacío) -->
+  {c.payments.length > 0 && (
   <section class="bg-paper border-y border-ink/5 py-6">
     <div class="max-w-7xl mx-auto px-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-mute text-xs uppercase tracking-widest">
       <span class="font-semibold">{(dict as any).payments_label ?? 'Accepts all payment methods'}</span>
@@ -30,6 +31,7 @@ const faq = (dict as any).faq;
       </div>
     </div>
   </section>
+  )}
 
   <section id="features" class="bg-paper py-20 md:py-28 border-b border-ink/5">
     <div class="max-w-7xl mx-auto px-6">

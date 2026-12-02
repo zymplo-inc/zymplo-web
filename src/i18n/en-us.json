@@ -37,8 +37,8 @@
         "label": "always on"
       },
       {
-        "value": "No app",
-        "label": "no signup"
+        "value": "WhatsApp + app",
+        "label": "your choice"
       }
     ],
     "live_activity": [],
@@ -62,7 +62,7 @@
       ],
       "rows": [
         {
-          "feature": "No app · WhatsApp only",
+          "feature": "Works right inside WhatsApp",
           "values": [
             true,
             false,
@@ -151,7 +151,7 @@
       {
         "icon": "📄",
         "title": "Sends the invoice",
-        "desc": "Ready in chat · no paperwork"
+        "desc": "Ready in chat"
       },
       {
         "icon": "📊",
@@ -314,7 +314,8 @@
     "tagline_warm": "Zymplo chases the payment. You get your time back.",
     "trust_strip_label": "13 COUNTRIES · 1 SAME BOT",
     "cta_micro_main": "Free forever",
-    "cta_micro_sub": "Starts with your first 'hi'"
+    "cta_micro_sub": "Starts with your first 'hi'",
+    "cta_app": "Get the app"
   },
   "chat": {
     "title": "See how it works",
@@ -352,7 +353,7 @@
       {
         "icon": "🧾",
         "title": "Sends the invoice",
-        "desc": "Ready in chat in seconds. No paperwork."
+        "desc": "Ready in chat in seconds."
       },
       {
         "icon": "📊",
@@ -370,7 +371,7 @@
   "tools": {
     "eyebrow": "100+ tools",
     "title": "Everything inside WhatsApp",
-    "subtitle": "No app · no signup · no login · just conversation.",
+    "subtitle": "No signup · no login · just conversation.",
     "labels": [
       "Schedule",
       "Reminders",
@@ -429,12 +430,7 @@
       "AI reminders"
     ],
     "features_gold": [
-      "3500 messages/month",
-      "Multi-team (5 seats)",
-      "API access",
-      "Priority queue",
-      "Analytics",
-      "White-label"
+      "3500 messages/month"
     ],
     "headline_feature": "Plans that scale with you.",
     "headline_caption": "From free forever to full team. Pay only for what you need.",
@@ -446,7 +442,7 @@
     "items": [
       {
         "q": "Do I need to install an app?",
-        "a": "No. Zymplo runs inside the WhatsApp you already use. No download, no annoying signup."
+        "a": "You don't have to: Zymplo works inside the WhatsApp you already use. But there is also an app, on Google Play and the App Store."
       },
       {
         "q": "How do I connect my clients?",
@@ -494,7 +490,7 @@
   "my_account": {
     "label": "My account",
     "title": "Open Zymplo on your WhatsApp",
-    "subtitle": "Your account lives inside WhatsApp · no app · no login.",
+    "subtitle": "Your account lives inside WhatsApp · and in the app too.",
     "scan_label": "Scan with your phone",
     "or_label": "or",
     "open_cta": "Open WhatsApp",
@@ -503,18 +499,16 @@
   "qr_connect": {
     "eyebrow": "Get started in 30 seconds",
     "title": "Scan · open WhatsApp · go",
-    "subtitle": "No app · no signup · no card. Just chat.",
+    "subtitle": "No signup · no card. Just chat.",
     "wa_label": "WhatsApp",
     "wa_sub": "Scan to start chatting with your AI secretary",
     "app_label": "Mobile app",
-    "app_sub": "Coming soon",
-    "app_eyebrow": "Coming soon",
+    "app_sub": "Available now",
+    "app_eyebrow": "Available now",
     "app_title": "Native apps · iOS · Android",
-    "app_intro": "For now your account lives inside WhatsApp. The apps add alerts and offline mode.",
+    "app_intro": "Zymplo works on WhatsApp and in the app, for iPhone and Android.",
     "open_cta": "Open WhatsApp now",
-    "soon_label": "Coming soon",
-    "notify_label": "Notify me when launched",
-    "notify_help": "We'll send a one-time WhatsApp message when iOS / Android launch."
+    "soon_label": "Available now"
   },
   "trust_bar": {
     "items": [
@@ -564,7 +558,7 @@
     "cta": "Yes · 2 minutes",
     "dismiss": "No thanks",
     "perks": [
-      "No card · no install · no pressure",
+      "No card · no pressure",
       "Real human · responds on WhatsApp",
       "100% free · today"
     ]
@@ -595,15 +589,15 @@
     "unsupported": "Voice not supported in this browser"
   },
   "footer": {
-    "tagline": "Your AI secretary on WhatsApp · no app · no signup · just chat.",
+    "tagline": "Your AI secretary on WhatsApp and in the app · no signup · just chat.",
     "rights": "All rights reserved.",
     "made_in": "Made with ❤ for people like you · USA",
     "brand_legal": "Zymplo is a registered trademark of Zymplo Inc. in the United States and other countries.",
     "use_terms": "Use of this site is subject to the express terms.",
     "universal_terms": "Universal terms of service",
     "payments_supported": "Supported payments",
-    "soon_label": "Soon",
-    "apps_subtitle": "Mobile apps coming soon. For now, just open WhatsApp.",
+    "soon_label": "Available now",
+    "apps_subtitle": "Zymplo works on WhatsApp and in the app, for iPhone and Android.",
     "section_product": "Product",
     "section_company": "Company",
     "section_support": "Support",
@@ -672,7 +666,7 @@
     ],
     "tagline_v2_line1": "Your life, simpler.",
     "tagline_v2_line2": "Just chatting.",
-    "subline_v2": "No app · no signup · all from WhatsApp.",
+    "subline_v2": "On WhatsApp and in the app · no signup.",
     "link_news": "What's new",
     "warm_made": "made with care in Latin America",
     "section_resources": "Resources",
@@ -701,11 +695,11 @@
       {
         "n": "✓",
         "title": "All done",
-        "desc": "In seconds. No apps. Nothing new to learn.",
+        "desc": "In seconds. Nothing new to learn.",
         "highlight": true
       }
     ],
-    "footnote": "No new apps · no complications · no detours."
+    "footnote": "No complications · no detours."
   },
   "sin_con": {
     "title": "Stop leaving money on the table.",

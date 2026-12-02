@@ -22,7 +22,7 @@ export default function ExitIntent({ slug, dict }: Props) {
   const cta = ei.cta ?? 'Yes · talk for 2 min';
   const dismiss = ei.dismiss ?? 'No thanks';
   const perks: string[] = ei.perks ?? [
-    'No card · no install · no pressure',
+    'No card · no pressure',
     'Real human · responds in WhatsApp',
     '100% free · today',
   ];

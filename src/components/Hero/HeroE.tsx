@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { Country, CountrySlug } from '@data/countries';
-import { waLink, BRAND } from '@data/countries';
+import { waLink, BRAND, APP_STORES, appStoreUrl } from '@data/countries';
 import type { Dict } from '@i18n/index';
 
 interface Props { slug: string; country: Country; dict: Dict }
@@ -15,8 +15,9 @@ export default function HeroE({ slug, country, dict }: Props) {
   const subline = h.subline_d ?? h.subheadline_ai ?? h.subline;
   const ctaPrimary = h.cta_primary_v2 ?? country.cta.primary;
   const ctaDemo = h.cta_demo_v2 ?? 'Demo · 47s';
+  const ctaApp = h.cta_app ?? 'Get the app';
   const fomoBar = h.fomo_bar ?? 'Early access · be one of the first businesses on Zymplo';
-  const ctaMicro = h.cta_microcopy ?? 'No app · no signup · free forever';
+  const ctaMicro = h.cta_microcopy ?? 'On WhatsApp and in the app · no signup · free forever';
   // R93z · 2 líneas con jerarquía visual · main 18-20px font-semibold · sub 14-15px font-medium
   const ctaMicroMain = h.cta_micro_main ?? 'Free forever';
   const ctaMicroSub = h.cta_micro_sub ?? 'Start in under 10 seconds';
@@ -167,6 +168,13 @@ export default function HeroE({ slug, country, dict }: Props) {
                 <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
                 {ctaDemo}
               </a>
+            </div>
+
+            {/* Apps · VENTA-12 (D-C1181) · «WhatsApp y app» · enlaces reales a Google Play y App Store */}
+            <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 justify-center lg:justify-start text-sm text-white/80" data-zymplo-app-links>
+              <span className="font-semibold text-white/90">{ctaApp}</span>
+              <a href={APP_STORES.googlePlay} target="_blank" rel="noopener" className="px-3.5 py-1.5 rounded-full border border-white/30 hover:border-white/70 hover:bg-white/10 transition font-semibold">Google Play</a>
+              <a href={appStoreUrl(slug as CountrySlug)} target="_blank" rel="noopener" className="px-3.5 py-1.5 rounded-full border border-white/30 hover:border-white/70 hover:bg-white/10 transition font-semibold">App Store</a>
             </div>
 
           </div>

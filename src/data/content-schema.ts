@@ -130,6 +130,7 @@ export interface HeroSection {
   referral_banner: string;
   share_label: string;
   challenge_label: string;
+  cta_app: string; // texto del acceso a las tiendas de apps (VENTA-12)
   watch_demo: string;
   scan_label: string;
   scan_on_phone: string;
@@ -222,8 +223,6 @@ export interface QrConnectSection {
   app_intro: string;
   open_cta: string;
   soon_label: string;
-  notify_label: string;
-  notify_help: string;
 }
 
 export interface TrustBarSection {

@@ -42,7 +42,7 @@ const COPY: Record<string, Record<string, string>> = {
   br: {
     step: 'Passo', of: 'de', back: 'Voltar', next: 'Próximo', skip: 'Pular',
     welcome_title: 'Tua secretária IA tá pronta',
-    welcome_sub: 'Sem cadastro chato. Sem app. Só WhatsApp.',
+    welcome_sub: 'Sem cadastro chato. Você começa pelo WhatsApp.',
     welcome_detecting: 'Detectando seu perfil...',
     welcome_ready: 'Tudo pronto pra começar',
     oficio_title: 'Qual teu trampo?',
@@ -70,7 +70,7 @@ const COPY: Record<string, Record<string, string>> = {
   es: {
     step: 'Paso', of: 'de', back: 'Atrás', next: 'Siguiente', skip: 'Saltar',
     welcome_title: 'Tu secretaria IA está lista',
-    welcome_sub: 'Sin registro pesado. Sin app. Solo WhatsApp.',
+    welcome_sub: 'Sin registro pesado. Empezás por WhatsApp.',
     welcome_detecting: 'Detectando tu perfil...',
     welcome_ready: 'Todo listo para empezar',
     oficio_title: '¿A qué te dedicás?',
@@ -98,7 +98,7 @@ const COPY: Record<string, Record<string, string>> = {
   en: {
     step: 'Step', of: 'of', back: 'Back', next: 'Next', skip: 'Skip',
     welcome_title: 'Your AI secretary is ready',
-    welcome_sub: 'No tedious signup. No app. Just WhatsApp.',
+    welcome_sub: 'No tedious signup. Start on WhatsApp.',
     welcome_detecting: 'Detecting your profile...',
     welcome_ready: 'All set to start',
     oficio_title: 'What do you do?',
@@ -493,7 +493,7 @@ export default function Onboarding5Steps({ country, whatsappNumber = '5511999999
               </div>
               <div class="relative aspect-square max-w-xs mx-auto rounded-3xl bg-gradient-to-br from-ink to-slate p-6 flex flex-col items-center justify-center text-paper">
                 <div class="text-xs uppercase tracking-widest font-bold text-turquesa-light">
-                  {country.payments[0]}
+                  {country.payments[0] ?? ''}
                 </div>
                 <div class="mt-2 font-display text-4xl font-bold">
                   {country.currency.format(amount || 0)}
