@@ -3,7 +3,7 @@
 export const meta = {
   title: 'Regulatory Compliance · Zymplo',
   description: 'Zymplo regulatory compliance in each country of operation: LGPD · GDPR · CCPA · LFPDPPP · etc.',
-  lastUpdated: '2026-05-04',
+  lastUpdated: '2026-12-02',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -26,8 +26,8 @@ const { base } = Astro.props;
 
 <h2>1. Corporate structure</h2>
 <ul>
-  <li><strong>Zymplo Inc.</strong> · Delaware USA · EIN 30-1486305 · DUNS 145007664</li><li><strong>Zymplo Brasil LTDA</strong> · CNPJ 66.667.634/0001-00 · Fortaleza CE · Brazil operating subsidiary</li><li>Primary banking: Mercury Bank (USA)</li>
-  <li>Payment processing: Stripe Atlas (USA) · Stripe Brasil (BR) · Mercado Pago (LATAM)</li>
+  <li><strong>Zymplo Inc.</strong> · Delaware USA · EIN 30-1486305 · DUNS 145007664</li><li><strong>Zymplo Brasil LTDA</strong> · CNPJ 66.667.634/0001-00 · Fortaleza CE · Brazil operating subsidiary</li><li><strong>Zymplo S.A.</strong> · RUC 80170149-0 · San Lorenzo, Paraguay · responsible party for users in Paraguay · Zymplo Inc. is its holding company</li><li>Primary banking: Mercury Bank (USA)</li>
+  <li>Payment processing: Stripe Atlas (USA) · Stripe Brasil (BR) · Mercado Pago (depending on the country; not in Paraguay)</li><li>Paraguay: there is no automatic charging today · the plan is activated manually and paid in guaraníes (₲)</li>
 </ul>
 
 <h2>2. Compliance by country</h2>
@@ -40,7 +40,7 @@ const { base } = Astro.props;
     <tr><td>🇨🇴 Colombia</td><td>Law 1581 / 2012 · SIC</td><td>Régimen Simple (RST) · NIT/Cédula/RUT</td><td><span class="badge badge-ok">OK</span></td></tr>
     <tr><td>🇪🇸 Spain</td><td>GDPR (EU) · LOPDGDD · AEPD</td><td>Autónomos (RETA) · NIF/NIE/DNI</td><td><span class="badge badge-ok">OK</span></td></tr>
     <tr><td>🇦🇷 Argentina</td><td>Law 25.326 · AAIP</td><td>Monotributo (A-K) · DNI/CUIT</td><td><span class="badge badge-ok">OK</span></td></tr>
-    <tr><td>🇵🇾 Paraguay</td><td>Law 1682/01 · Law 6534/20 · MITIC</td><td>RIRE · RUC/Cédula · SET</td><td><span class="badge badge-ok">OK</span></td></tr>
+    <tr><td>🇵🇾 Paraguay</td><td>Law 1682/01 · Law 6534/20 · MITIC</td><td>RIRE · RUC/Cédula · SET</td><td><span class="badge badge-prep">In preparation</span></td></tr>
     <tr><td>🇵🇪 Peru</td><td>Law 29733 · ANPD-Peru</td><td>RUS / Nuevo RUS / MYPE · RUC/DNI · SUNAT</td><td><span class="badge badge-ok">OK</span></td></tr>
     <tr><td>🇪🇨 Ecuador</td><td>Organic Law on Data Protection · SPDP</td><td>RIMPE Emprendedor · RUC/Cédula · SRI</td><td><span class="badge badge-ok">OK</span></td></tr>
     <tr><td>🇨🇱 Chile</td><td>Law 19.628 · CPLT</td><td>Pro PyME / 14 ter · Chilean RUT · SII</td><td><span class="badge badge-ok">OK</span></td></tr>
@@ -55,7 +55,7 @@ const { base } = Astro.props;
 <ul>
   <li><strong>Meta (WhatsApp Business API):</strong> messaging infrastructure · signed DPA.</li>
   <li><strong>Anthropic / OpenAI / xAI:</strong> AI processing · signed DPAs · NO training on user data.</li>
-  <li><strong>Stripe / Mercado Pago:</strong> payment processors · PCI-DSS Level 1 compliant.</li>
+  <li><strong>Stripe / Mercado Pago:</strong> payment processors (Mercado Pago, depending on the country; not in Paraguay) · PCI-DSS Level 1 compliant.</li>
   <li><strong>Cloudflare · Oracle Cloud Infrastructure:</strong> hosting and CDN · ISO 27001 · SOC 2 Type II.</li>
   <li><strong>Resend:</strong> transactional emails · GDPR-compliant.</li>
 </ul>
@@ -119,6 +119,6 @@ const { base } = Astro.props;
 </ul>
 
 <footer>
-  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
+  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Zymplo S.A. · RUC 80170149-0 · San Lorenzo PY</p>
   <p><a href="/">Back to zymplo.com</a> · <a href={`${base}/legal/privacy/`}>Privacy</a> · <a href={`${base}/legal/terms/`}>Terms</a> · <a href={`${base}/legal/cookies/`}>Cookies</a> · <a href={`${base}/legal/delete-account/`}>Delete account</a></p>
 </footer>

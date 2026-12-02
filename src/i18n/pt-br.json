@@ -151,7 +151,7 @@
       {
         "icon": "📄",
         "title": "Emite a nota",
-        "desc": "NFS-e pronta no chat · sem certificado"
+        "desc": "NFS-e pronta no chat · com o seu certificado digital"
       },
       {
         "icon": "🤝",
@@ -353,7 +353,7 @@
       {
         "icon": "🧾",
         "title": "Emite a NFS-e",
-        "desc": "Nota pronta no chat em segundos. Sem certificado."
+        "desc": "Nota pronta no chat em segundos, com o seu certificado digital."
       },
       {
         "icon": "📊",

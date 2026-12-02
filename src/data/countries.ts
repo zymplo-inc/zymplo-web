@@ -200,7 +200,9 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Roberto', role: 'plomero' },
     ],
     compliance: ['SIN', 'NIT', 'IVA', 'Ley 164'],
-    payments: ['Tigo Money', 'Soli', 'Transferencia'],
+    // VENTA-5 (COR295 · 2-dic): los medios anunciados no tienen integración comprobada en el código (igual que en py).
+    // Lista vacía = la franja de medios de pago no se dibuja (c.payments.length > 0).
+    payments: [],
     slang: ['pues', 'jaila', 'choco', 'qué pasó'],
     cta: { primary: 'Vamos pues 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Gratis', starter: 'Bs 27,90', pro: 'Bs 41,90', gold: 'Bs 97,90' },

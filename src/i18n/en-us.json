@@ -151,7 +151,7 @@
       {
         "icon": "📄",
         "title": "Sends the invoice",
-        "desc": "Ready in chat · no paperwork"
+        "desc": "Ready in chat"
       },
       {
         "icon": "📊",
@@ -353,7 +353,7 @@
       {
         "icon": "🧾",
         "title": "Sends the invoice",
-        "desc": "Ready in chat in seconds. No paperwork."
+        "desc": "Ready in chat in seconds."
       },
       {
         "icon": "📊",

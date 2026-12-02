@@ -123,15 +123,6 @@
             true,
             true
           ]
-        },
-        {
-          "feature": "Tigo Money · Soli integrados",
-          "values": [
-            true,
-            true,
-            false,
-            false
-          ]
         }
       ],
       "disclaimer": "Las marcas mencionadas son propiedad de sus respectivos titulares. Comparación basada en información pública disponible. Fines informativos · sin denigración ni asociación comercial implícita.",
@@ -151,7 +142,7 @@
       {
         "icon": "📄",
         "title": "Emite la factura",
-        "desc": "Lista en el chat · sin certificado"
+        "desc": "Lista en el chat"
       },
       {
         "icon": "📊",
@@ -187,7 +178,7 @@
       },
       {
         "from": "bot",
-        "text": "💳 Tigo Money detectado · Pedro pagó Bs 750 · factura #0234 emitida automatic",
+        "text": "💳 Pedro pagó Bs 750 · factura #0234 emitida automatic",
         "time": "07:32"
       },
       {
@@ -353,7 +344,7 @@
       {
         "icon": "🧾",
         "title": "Emite la factura",
-        "desc": "Lista en el chat en segundos. Sin certificado."
+        "desc": "Lista en el chat en segundos."
       },
       {
         "icon": "📊",

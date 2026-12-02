@@ -21,7 +21,7 @@
       "Zymplo te dice cuánto entró"
     ],
     "subline": "Cobrado, confirmado y facturado. Vos solo conversás.",
-    "subline_premium": "Cobros, factura, agenda e impuestos: Zymplo lo hace y te avisa por WhatsApp.",
+    "subline_premium": "Cobros, factura y agenda: Zymplo lo hace y te avisa por WhatsApp.",
     "subline_bold": "Zymplo persigue el pago. Vos recuperás tu tiempo.",
     "trust": "Hecho para electricistas, plomeros y peluqueras",
     "persona_badge": "ejemplo",
@@ -365,7 +365,6 @@
       "Facturas",
       "Pagos",
       "Cobros",
-      "Impuestos",
       "Moneda",
       "Cripto",
       "Audio",

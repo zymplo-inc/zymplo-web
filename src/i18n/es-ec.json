@@ -151,7 +151,7 @@
       {
         "icon": "📄",
         "title": "Emite la factura",
-        "desc": "Lista en el chat · sin certificado"
+        "desc": "Lista en el chat"
       },
       {
         "icon": "📊",
@@ -353,7 +353,7 @@
       {
         "icon": "🧾",
         "title": "Emite la factura",
-        "desc": "Lista en el chat en segundos. Sin certificado."
+        "desc": "Lista en el chat en segundos."
       },
       {
         "icon": "📊",
