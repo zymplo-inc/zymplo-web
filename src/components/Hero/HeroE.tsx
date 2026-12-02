@@ -29,7 +29,7 @@ export default function HeroE({ slug, country, dict }: Props) {
     { icon: '💰', title: 'Auto-collections', desc: 'Reminders without typing a word' },
     { icon: '📄', title: 'Invoices in 3 seconds', desc: 'Right from chat · no login' },
     { icon: '📊', title: 'Your business answers', desc: 'Ask anything · instant reply' },
-    { icon: '📅', title: 'Smart scheduling', desc: 'Clients and reminders on autopilot' },
+    { icon: '🎙️', title: 'Understands voice notes', desc: 'Just talk · in your language' },
   ];
 
   const demoLines: DemoLine[] = h.demo_lines ?? [
