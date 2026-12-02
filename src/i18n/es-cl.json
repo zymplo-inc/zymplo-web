@@ -159,9 +159,9 @@
         "desc": "Y quién falta pagar · pregúntale cuando quieras"
       },
       {
-        "icon": "📅",
-        "title": "Confirma la agenda",
-        "desc": "Cliente avisado antes de cada hora"
+        "icon": "🎙️",
+        "title": "Entiende tus audios",
+        "desc": "Notas de voz en tu idioma"
       }
     ],
     "demo_lines": [
