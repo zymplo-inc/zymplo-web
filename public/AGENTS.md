@@ -23,7 +23,7 @@ Discoverable agent capabilities specification for AI agents and programmatic int
 
 | Category | Examples |
 |---|---|
-| **Cobranças** | Automated collection reminders · multi-currency · Pix detection (BR) |
+| **Cobranças** | Charge tracking · reminders to you of who owes · multi-currency · Pix detection (BR) |
 | **NFS-e** | Brazil MEI fiscal note emission (5,500+ municipalities) |
 | **Pix integration** | Pluggy bank webhook detection (BR) |
 | **Tax** | DAS reminders (BR R$ 75.90/month) · Monotributo (AR) · RIRE (PY) etc |

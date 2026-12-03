@@ -32,7 +32,7 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
 - **Messages**: 500/month hard cap
 - **Cobranças**: 20/month
 - **Notas fiscais**: 10/month
-- **Features**: Planilla financiera · payment reminders
+- **Features**: Planilla financiera · reminders of who owes you
 - **Margin**: 78.4% real (cost $0.86/user)
 
 ## Plan 2 · Zy Pro ⭐

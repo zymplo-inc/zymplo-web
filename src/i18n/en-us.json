@@ -11,7 +11,7 @@
   },
   "hero": {
     "eyebrow": "Leave it to Zymplo",
-    "headline_a": "Zymplo invoices, reminds and follows up.",
+    "headline_a": "Zymplo collects, reminds and invoices.",
     "headline_b": "Your WhatsApp now closes the job.",
     "headline_c": "You do the work. Zymplo collects.",
     "rotate": [
@@ -177,17 +177,17 @@
       },
       {
         "from": "user",
-        "text": "Send links to anyone who owes",
+        "text": "Set up links for anyone who owes",
         "time": "6:43 AM"
       },
       {
         "from": "bot",
-        "text": "✅ 8 links sent",
+        "text": "✅ 8 links ready · just forward them",
         "time": "6:43 AM"
       },
       {
         "from": "bot",
-        "text": "💳 Zelle detected · Pedro paid $250 · invoice #0234 sent automatic",
+        "text": "💳 Pedro hasn't paid yet · $250 · want me to set up the link for you to send?",
         "time": "7:32 AM"
       },
       {
@@ -202,17 +202,17 @@
       },
       {
         "from": "bot",
-        "text": "📩 New Instagram lead · Carla asked via DM · I replied · booked Mon 3pm ⭐",
+        "text": "📩 New Instagram lead · Carla asked via DM · want me to draft the reply for you to send?",
         "time": "9:48 AM"
       },
       {
         "from": "bot",
-        "text": "🎵 TikTok lead · Robert saw your reel · I sent your payment link",
+        "text": "🎵 TikTok lead · Robert saw your reel · want me to set up your payment link for you to send?",
         "time": "11:22 AM"
       },
       {
         "from": "bot",
-        "text": "📩 Facebook lead · Ana Lopez requested a quote · I told her you'd call today",
+        "text": "📩 Facebook lead · Ana Lopez requested a quote · want me to draft the quote for you to send?",
         "time": "12:20 PM"
       },
       {
@@ -222,12 +222,12 @@
       },
       {
         "from": "bot",
-        "text": "✅ Link sent to Roberto · $380",
+        "text": "✅ Roberto's link is ready · $380 · just forward it",
         "time": "1:45 PM"
       },
       {
         "from": "bot",
-        "text": "💸 Roberto paid · invoice #0235 🎉",
+        "text": "🧾 When Roberto pays, tell me and I'll set up the invoice",
         "time": "2:32 PM"
       },
       {
@@ -237,12 +237,12 @@
       },
       {
         "from": "bot",
-        "text": "✅ Pedro Sosa · Friday 9:00 AM · I'll remind you Thursday 6pm",
+        "text": "✅ Pedro Sosa · Friday 9:00 AM · I'll remind you beforehand",
         "time": "3:08 PM"
       },
       {
         "from": "bot",
-        "text": "🤝 New referral · Maria referred Diego · I replied on his IG",
+        "text": "🤝 New referral · Maria referred Diego · want me to add him to your clients?",
         "time": "4:14 PM"
       },
       {
@@ -272,7 +272,7 @@
       },
       {
         "from": "bot",
-        "text": "🎂 Laura's birthday today · send greeting?",
+        "text": "🎂 Laura's birthday today · want me to draft a greeting for you to send?",
         "time": "8:15 PM"
       },
       {
@@ -282,7 +282,7 @@
       },
       {
         "from": "bot",
-        "text": "✅ Sent · Laura replied \"thank you!\" 💚",
+        "text": "✅ Greeting ready for Laura · just send it 💚",
         "time": "8:16 PM"
       },
       {
@@ -337,7 +337,7 @@
       },
       {
         "from": "bot",
-        "text": "Done, invoice #00231 sent 🧾"
+        "text": "Done, invoice #00231 set up for Maria 🧾"
       }
     ]
   },
@@ -450,7 +450,7 @@
       },
       {
         "q": "How do I connect my clients?",
-        "a": "You don't. They text you like always, and the AI handles the rest."
+        "a": "You don't have to. Your clients keep texting you like always. You message Zymplo and it sets up the charge, the link or the invoice; you send it to your client."
       },
       {
         "q": "Is it secure? Is my data protected?",
@@ -641,7 +641,7 @@
         "initials": "MS",
         "name_short": "Maria S.",
         "role": "Hairstylist · Austin",
-        "quote": "Clients pay without me asking.",
+        "quote": "Zymplo tells me who owes me · nobody slips through.",
         "metric": "+$2,100/mo",
         "color": "#623AE6"
       },
@@ -734,7 +734,7 @@
     "label_price": "How much per service?",
     "label_hours": "How many hours chasing payments weekly?",
     "saved_eyebrow": "Your estimated monthly savings",
-    "saved_detail": "recovered payments + time saved",
+    "saved_detail": "time saved per month",
     "row_time": "Time recovered",
     "row_recovered": "Payments recovered",
     "row_cost": "Zymplo Pro cost",

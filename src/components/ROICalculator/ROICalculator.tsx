@@ -19,7 +19,7 @@ interface DictROI {
   saved_eyebrow?: string;
   saved_detail?: string;
   row_time?: string;
-  row_recovered?: string;
+  row_recovered?: string; // sin uso desde G339-C (la fila se sacó); la clave sigue en los 14 JSON
   row_cost?: string;
   row_roi?: string;
   cta?: string;
@@ -72,11 +72,11 @@ export default function ROICalculator({ country, dict }: Props) {
 
   const fmt = (n: number) => country.currency.format(Math.round(n));
 
-  // Recovered cobros: 18% retention boost from auto-cobranza
-  const recovered = Math.round(clients * price * 0.18);
+  // G339-C: ya no se suma un «cobros recuperados» (18 % de auto-cobranza). Esa cobranza al cliente
+  // final viene apagada (cobranca_auto_enabled=False) y el porcentaje nunca se midió.
   // Time-recovered value: hours/wk × 4 wks × hourly_value (price/clients * 0.6 conservative)
   const timeValue = Math.round((hours * 4 * price) / Math.max(clients, 1) * 0.6);
-  const totalSaved = recovered + timeValue;
+  const totalSaved = timeValue;
   const roi = Math.round(totalSaved / Math.max(planCost, 1));
 
   const eyebrow = dict.eyebrow ?? 'Calculá lo que ahorrás';
@@ -87,9 +87,8 @@ export default function ROICalculator({ country, dict }: Props) {
   const labelPrice = dict.label_price ?? '¿Cuánto cobrás por servicio?';
   const labelHours = dict.label_hours ?? '¿Cuántas horas perseguís cobros por semana?';
   const savedEyebrow = dict.saved_eyebrow ?? 'Tu ahorro estimado mensual';
-  const savedDetail = dict.saved_detail ?? 'cobros recuperados + ahorro tiempo';
+  const savedDetail = dict.saved_detail ?? 'tiempo ahorrado por mes';
   const rowTime = dict.row_time ?? 'Tiempo recuperado';
-  const rowRecovered = dict.row_recovered ?? 'Cobros recuperados';
   const rowCost = dict.row_cost ?? 'Costo Zymplo Pro';
   const rowROI = dict.row_roi ?? 'ROI';
   const cta = dict.cta ?? 'Empezar a ahorrar gratis';
@@ -158,7 +157,6 @@ export default function ROICalculator({ country, dict }: Props) {
             </div>
             <div className="space-y-3 mt-6 pt-6 border-t border-white/10">
               <div className="flex items-center justify-between gap-2 text-sm"><span className="text-paper/70">{rowTime}</span><span className="font-bold text-turquesa-light">{Math.round(hours * 4)}{hoursSuffix}/mes</span></div>
-              <div className="flex items-center justify-between gap-2 text-sm"><span className="text-paper/70">{rowRecovered}</span><span className="font-bold text-turquesa-light">+{fmt(recovered)}</span></div>
               <div className="flex items-center justify-between gap-2 text-sm"><span className="text-paper/70">{rowCost}</span><span className="font-bold text-paper">{country.pricing.pro}</span></div>
               <div className="flex items-center justify-between gap-2 pt-3 border-t border-white/10"><span className="text-paper/70 text-sm">{rowROI}</span><span className="font-display font-extrabold text-2xl text-turquesa-light tracking-tighter">×{roi.toLocaleString(country.locale)}</span></div>
             </div>

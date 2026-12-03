@@ -177,17 +177,17 @@
       },
       {
         "from": "user",
-        "text": "Manda link pros que devem",
+        "text": "Monta os links pros que devem",
         "time": "06:43"
       },
       {
         "from": "bot",
-        "text": "✅ 8 links enviados",
+        "text": "✅ 8 links prontos · é só reenviar",
         "time": "06:43"
       },
       {
         "from": "bot",
-        "text": "💳 Pix detectado · Pedro pagou R$ 250 · NFS-e #0234 emitida automatic",
+        "text": "💳 O Pedro ainda não pagou · R$ 250 · quer que eu monte o link pra você mandar?",
         "time": "07:32"
       },
       {
@@ -202,17 +202,17 @@
       },
       {
         "from": "bot",
-        "text": "📩 Lead novo Instagram · Carla pediu info no DM · agendada segunda 15h ⭐",
+        "text": "📩 Lead novo Instagram · Carla pediu info no DM · quer que eu monte a resposta pra você mandar?",
         "time": "09:48"
       },
       {
         "from": "bot",
-        "text": "🎵 Lead TikTok · Roberto viu seu reel · enviei seu link",
+        "text": "🎵 Lead TikTok · Roberto viu seu reel · quer que eu monte seu link de cobrança pra você mandar?",
         "time": "11:22"
       },
       {
         "from": "bot",
-        "text": "📩 Lead Facebook · Ana Rodrigues pediu orçamento · respondi que você contata hoje",
+        "text": "📩 Lead Facebook · Ana Rodrigues pediu orçamento · quer que eu monte o orçamento pra você mandar?",
         "time": "12:20"
       },
       {
@@ -222,12 +222,12 @@
       },
       {
         "from": "bot",
-        "text": "✅ Link pro Roberto · R$ 380",
+        "text": "✅ Link do Roberto pronto · R$ 380 · é só reenviar",
         "time": "13:45"
       },
       {
         "from": "bot",
-        "text": "💸 Roberto pagou · NFS-e #0235 🎉",
+        "text": "🧾 Quando o Roberto pagar, me avisa e eu monto a NFS-e",
         "time": "14:32"
       },
       {
@@ -237,12 +237,12 @@
       },
       {
         "from": "bot",
-        "text": "✅ Pedro · sexta 09:00 · te aviso quinta 18h",
+        "text": "✅ Pedro · sexta 09:00 · te aviso antes",
         "time": "15:08"
       },
       {
         "from": "bot",
-        "text": "🤝 Indicação · Maria indicou Diego · respondi no Insta dele",
+        "text": "🤝 Indicação · Maria indicou Diego · quer que eu anote o Diego nos seus clientes?",
         "time": "16:14"
       },
       {
@@ -272,17 +272,17 @@
       },
       {
         "from": "bot",
-        "text": "🎂 Aniversário da Laura hoje · mandar parabéns?",
+        "text": "🎂 Aniversário da Laura hoje · quer que eu monte os parabéns pra você mandar?",
         "time": "20:15"
       },
       {
         "from": "user",
-        "text": "Manda",
+        "text": "Monta",
         "time": "20:16"
       },
       {
         "from": "bot",
-        "text": "✅ Enviado · Laura respondeu \"obrigada!\" 💚",
+        "text": "✅ Parabéns pra Laura prontos · é só mandar 💚",
         "time": "20:16"
       },
       {
@@ -337,7 +337,7 @@
       },
       {
         "from": "bot",
-        "text": "Pronto, NFS-e #00231 emitida e enviada para Maria 🧾"
+        "text": "Pronto, NFS-e #00231 montada pra Maria 🧾"
       }
     ]
   },
@@ -449,7 +449,7 @@
       },
       {
         "q": "Como conecto meus clientes?",
-        "a": "Você não precisa fazer nada. Eles te mandam mensagem como sempre, e a IA cuida do resto."
+        "a": "Você não precisa conectar ninguém. Seus clientes continuam te chamando como sempre. Você fala com o Zymplo e ele monta a cobrança, o link ou a nota; quem manda pro cliente é você."
       },
       {
         "q": "É seguro? Meus dados ficam protegidos?",
@@ -513,7 +513,7 @@
         "initials": "LO",
         "name_short": "Luana O.",
         "role": "Cabeleireira · BH",
-        "quote": "Cliente paga sozinho · não preciso pedir.",
+        "quote": "O Zymplo me diz quem cobrar · não esqueço ninguém.",
         "metric": "+R$ 2.100/mo",
         "color": "#623AE6"
       },
@@ -735,7 +735,7 @@
     "label_price": "Quanto você cobra por serviço?",
     "label_hours": "Quantas horas persegue cobranças por semana?",
     "saved_eyebrow": "Sua economia mensal estimada",
-    "saved_detail": "cobranças recuperadas + tempo economizado",
+    "saved_detail": "tempo economizado por mês",
     "row_time": "Tempo recuperado",
     "row_recovered": "Cobranças recuperadas",
     "row_cost": "Custo Zymplo Pro",

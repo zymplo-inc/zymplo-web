@@ -177,17 +177,17 @@
       },
       {
         "from": "user",
-        "text": "Mandá link a los que deben",
+        "text": "Armá los links para los que deben",
         "time": "06:43"
       },
       {
         "from": "bot",
-        "text": "✅ 8 links enviados",
+        "text": "✅ 8 links listos · mandáselos",
         "time": "06:43"
       },
       {
         "from": "bot",
-        "text": "💳 Mercado Pago detectado · Pedro pagó $U 4.300 · factura #0234 emitida automatic",
+        "text": "💳 Pedro todavía no te pagó · $U 4.300 · ¿te armo el link para mandárselo?",
         "time": "07:32"
       },
       {
@@ -202,17 +202,17 @@
       },
       {
         "from": "bot",
-        "text": "📩 Lead nuevo Instagram · Carla pidió info por DM · le mandé tu mensaje · agendada lunes 15hs ⭐",
+        "text": "📩 Lead nuevo Instagram · Carla pidió info por DM · ¿te armo la respuesta para mandársela?",
         "time": "09:48"
       },
       {
         "from": "bot",
-        "text": "🎵 Lead TikTok · Roberto vio tu reel · le mandé tu link de cobro",
+        "text": "🎵 Lead TikTok · Roberto vio tu reel · ¿te armo el link de cobro para mandárselo?",
         "time": "11:22"
       },
       {
         "from": "bot",
-        "text": "📩 Lead Facebook · Ana López pidió presupuesto · le respondí que la contactás hoy",
+        "text": "📩 Lead Facebook · Ana López pidió presupuesto · ¿te armo el presupuesto para mandárselo?",
         "time": "12:20"
       },
       {
@@ -222,12 +222,12 @@
       },
       {
         "from": "bot",
-        "text": "✅ Link enviado a Roberto · $U 6.100",
+        "text": "✅ Link de Roberto listo · $U 6.100 · mandáselo",
         "time": "13:45"
       },
       {
         "from": "bot",
-        "text": "💸 Roberto pagó · factura #0235 emitida 🎉",
+        "text": "🧾 Cuando Roberto te pague, avisame y te armo la factura",
         "time": "14:32"
       },
       {
@@ -237,12 +237,12 @@
       },
       {
         "from": "bot",
-        "text": "✅ Pedro Sosa · viernes 09:00 · te aviso el jueves 18hs",
+        "text": "✅ Pedro Sosa · viernes 09:00 · te aviso antes",
         "time": "15:08"
       },
       {
         "from": "bot",
-        "text": "🤝 Referido nuevo · María recomendó a Diego · le respondí en su Insta",
+        "text": "🤝 Referido nuevo · María recomendó a Diego · ¿lo anoto en tus clientes?",
         "time": "16:14"
       },
       {
@@ -272,7 +272,7 @@
       },
       {
         "from": "bot",
-        "text": "🎂 Hoy cumple Laura (cliente desde 2024) · ¿le mando saludo?",
+        "text": "🎂 Hoy cumple Laura (cliente desde 2024) · ¿te armo un saludo para mandárselo?",
         "time": "20:15"
       },
       {
@@ -282,7 +282,7 @@
       },
       {
         "from": "bot",
-        "text": "✅ Saludo enviado · Laura respondió \"gracias!\" 💚",
+        "text": "✅ Saludo listo para Laura · mandáselo 💚",
         "time": "20:16"
       },
       {
@@ -337,7 +337,7 @@
       },
       {
         "from": "bot",
-        "text": "Listo, factura #00231 emitida y enviada 🧾"
+        "text": "Listo, factura #00231 armada para María 🧾"
       }
     ]
   },
@@ -449,7 +449,7 @@
       },
       {
         "q": "¿Cómo conecto a mis clientes?",
-        "a": "Vos no hacés nada. Ellos te escriben como siempre, y la IA se encarga del resto."
+        "a": "No tenés que conectarlos. Tus clientes te siguen escribiendo a vos, como siempre. Vos le escribís a Zymplo y te arma el cobro, el link o la factura; se lo mandás vos."
       },
       {
         "q": "¿Es seguro? ¿Mis datos están protegidos?",
@@ -640,7 +640,7 @@
         "initials": "CO",
         "name_short": "Carmen O.",
         "role": "Peluquera · CDE",
-        "quote": "El cliente paga solo · no pido nada.",
+        "quote": "Zymplo me dice a quién cobrar · no se me pasa nadie.",
         "metric": "+₲ 4M/mes",
         "color": "#623AE6"
       },
@@ -733,7 +733,7 @@
     "label_price": "¿Cuánto cobrás por servicio?",
     "label_hours": "¿Cuántas horas perseguís cobros por semana?",
     "saved_eyebrow": "Tu ahorro estimado mensual",
-    "saved_detail": "cobros recuperados + ahorro tiempo",
+    "saved_detail": "tiempo ahorrado por mes",
     "row_time": "Tiempo recuperado",
     "row_recovered": "Cobros recuperados",
     "row_cost": "Costo Zymplo Pro",
