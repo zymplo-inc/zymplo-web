@@ -11,18 +11,18 @@
   },
   "hero": {
     "eyebrow": "Leave it to Zymplo",
-    "headline_a": "Zymplo invoices, reminds and follows up.",
+    "headline_a": "Zymplo collects, reminds and invoices.",
     "headline_b": "Your WhatsApp now closes the job.",
     "headline_c": "You do the work. Zymplo collects.",
     "rotate": [
       "Zymplo collects for you",
       "Zymplo sends the invoice in chat",
-      "Zymplo confirms the schedule",
+      "Zymplo books the appointment",
       "Zymplo tells you what came in"
     ],
-    "subline": "Collected, confirmed, invoiced. You just chat.",
+    "subline": "Collected, booked, invoiced. You just chat.",
     "subline_premium": "Payments, invoices and scheduling: Zymplo does it and pings you on WhatsApp.",
-    "subline_bold": "Zymplo chases the payment. You get your time back.",
+    "subline_bold": "Zymplo keeps track of your payments. You get your time back.",
     "trust": "Built for electricians, plumbers, hair stylists",
     "persona_badge": "example",
     "subheadline_ai": "You text · Zymplo does it · pings you when it's done",
@@ -71,7 +71,7 @@
           ]
         },
         {
-          "feature": "AI auto-collects from clients",
+          "feature": "AI builds the charge and the link",
           "values": [
             true,
             false,
@@ -138,7 +138,7 @@
       "eyebrow": "vs · all current competition"
     },
     "headline_d": "You do the job. Zymplo closes it.",
-    "subline_d": "You fix the wiring, cut the hair, stop the leak. Chasing the payment is Zymplo's job.",
+    "subline_d": "You fix the wiring, cut the hair, stop the leak. Keeping track of who owes you is Zymplo's job.",
     "cta_primary_v2": "Message Zymplo on WhatsApp",
     "cta_demo_v2": "Watch demo · 47s",
     "fomo_bar": "Early access · be one of the first businesses on Zymplo",
@@ -146,7 +146,7 @@
       {
         "icon": "💰",
         "title": "Collects for you",
-        "desc": "Reminds the client, tells you when they pay"
+        "desc": "Logs every charge, tells you who owes you"
       },
       {
         "icon": "📄",
@@ -159,9 +159,9 @@
         "desc": "And who still owes you · just ask"
       },
       {
-        "icon": "📅",
-        "title": "Confirms your schedule",
-        "desc": "Clients reminded before every slot"
+        "icon": "🎙️",
+        "title": "Understands voice notes",
+        "desc": "Just talk · in your language"
       }
     ],
     "demo_lines": [
@@ -177,17 +177,17 @@
       },
       {
         "from": "user",
-        "text": "Send links to anyone who owes",
+        "text": "Set up links for anyone who owes",
         "time": "6:43 AM"
       },
       {
         "from": "bot",
-        "text": "✅ 8 links sent · I'll ping you when they pay",
+        "text": "✅ 8 links ready · just forward them",
         "time": "6:43 AM"
       },
       {
         "from": "bot",
-        "text": "💳 Zelle detected · Pedro paid $250 · invoice #0234 sent automatic",
+        "text": "💳 Pedro hasn't paid yet · $250 · want me to set up the link for you to send?",
         "time": "7:32 AM"
       },
       {
@@ -197,22 +197,22 @@
       },
       {
         "from": "bot",
-        "text": "🚗 ETA 8:35 · next client Ana confirmed 11:00",
+        "text": "🚗 ETA 8:35 · next client Ana 11:00",
         "time": "8:15 AM"
       },
       {
         "from": "bot",
-        "text": "📩 New Instagram lead · Carla asked via DM · I replied · booked Mon 3pm ⭐",
+        "text": "📩 New Instagram lead · Carla asked via DM · want me to draft the reply for you to send?",
         "time": "9:48 AM"
       },
       {
         "from": "bot",
-        "text": "🎵 TikTok lead · Robert saw your reel · I sent your payment link",
+        "text": "🎵 TikTok lead · Robert saw your reel · want me to set up your payment link for you to send?",
         "time": "11:22 AM"
       },
       {
         "from": "bot",
-        "text": "📩 Facebook lead · Ana Lopez requested a quote · I told her you'd call today",
+        "text": "📩 Facebook lead · Ana Lopez requested a quote · want me to draft the quote for you to send?",
         "time": "12:20 PM"
       },
       {
@@ -222,12 +222,12 @@
       },
       {
         "from": "bot",
-        "text": "✅ Link sent to Roberto · $380",
+        "text": "✅ Roberto's link is ready · $380 · just forward it",
         "time": "1:45 PM"
       },
       {
         "from": "bot",
-        "text": "💸 Roberto paid · invoice #0235 🎉",
+        "text": "🧾 When Roberto pays, tell me and I'll set up the invoice",
         "time": "2:32 PM"
       },
       {
@@ -237,12 +237,12 @@
       },
       {
         "from": "bot",
-        "text": "✅ Pedro Sosa · Friday 9:00 AM · I'll remind him Thursday 6pm",
+        "text": "✅ Pedro Sosa · Friday 9:00 AM · I'll remind you beforehand",
         "time": "3:08 PM"
       },
       {
         "from": "bot",
-        "text": "🤝 New referral · Maria referred Diego · I replied on his IG",
+        "text": "🤝 New referral · Maria referred Diego · want me to add him to your clients?",
         "time": "4:14 PM"
       },
       {
@@ -272,7 +272,7 @@
       },
       {
         "from": "bot",
-        "text": "🎂 Laura's birthday today · send greeting?",
+        "text": "🎂 Laura's birthday today · you asked me to remind you · want me to draft a greeting for you to send?",
         "time": "8:15 PM"
       },
       {
@@ -282,7 +282,7 @@
       },
       {
         "from": "bot",
-        "text": "✅ Sent · Laura replied \"thank you!\" 💚",
+        "text": "✅ Greeting ready for Laura · just send it 💚",
         "time": "8:16 PM"
       },
       {
@@ -311,7 +311,7 @@
         "time": "11:14 PM"
       }
     ],
-    "tagline_warm": "Zymplo chases the payment. You get your time back.",
+    "tagline_warm": "Zymplo keeps track of your payments. You get your time back.",
     "trust_strip_label": "13 COUNTRIES · 1 SAME BOT",
     "cta_micro_main": "Free forever",
     "cta_micro_sub": "Starts with your first 'hi'"
@@ -337,7 +337,7 @@
       },
       {
         "from": "bot",
-        "text": "Done, invoice #00231 sent 🧾"
+        "text": "Done, invoice #00231 set up for Maria 🧾"
       }
     ]
   },
@@ -347,7 +347,7 @@
       {
         "icon": "💰",
         "title": "Collects for you",
-        "desc": "Sends payment reminders and tells you when money lands."
+        "desc": "Logs every charge and tells you who owes you."
       },
       {
         "icon": "🧾",
@@ -361,8 +361,8 @@
       },
       {
         "icon": "📅",
-        "title": "Confirms your schedule",
-        "desc": "Reminds clients of their slot. Fewer no-shows."
+        "title": "Organizes your schedule",
+        "desc": "Reminds you before every appointment."
       }
     ],
     "eyebrow": "Work, done"
@@ -450,7 +450,7 @@
       },
       {
         "q": "How do I connect my clients?",
-        "a": "You don't. They text you like always, and the AI handles the rest."
+        "a": "You don't have to. Your clients keep texting you like always. You message Zymplo and it sets up the charge, the link or the invoice; you send it to your client."
       },
       {
         "q": "Is it secure? Is my data protected?",
@@ -584,7 +584,7 @@
     "recap": "Estimated monthly saving",
     "fit_low": "Just starting · Zymplo grows with you.",
     "fit_mid": "Strong fit · you'll save real time from day 1.",
-    "fit_high": "Perfect match · Zymplo pays itself back in week 1.",
+    "fit_high": "Perfect match · Zymplo keeps your charges in order.",
     "cta": "Let's go"
   },
   "voice_lang": {
@@ -641,7 +641,7 @@
         "initials": "MS",
         "name_short": "Maria S.",
         "role": "Hairstylist · Austin",
-        "quote": "Clients pay without me asking.",
+        "quote": "Zymplo tells me who owes me · nobody slips through.",
         "metric": "+$2,100/mo",
         "color": "#623AE6"
       },
@@ -696,7 +696,7 @@
       {
         "n": "2",
         "title": "Zymplo does it",
-        "desc": "Invoices, books or reminds. Pings you when it's done."
+        "desc": "Collects, books or invoices. Pings you when it's done."
       },
       {
         "n": "✓",
@@ -720,8 +720,8 @@
     ],
     "con_items": [
       "Zymplo collects",
-      "Zymplo confirms the schedule",
-      "Zymplo reminds clients",
+      "Zymplo books the appointment",
+      "Zymplo reminds you of each appointment",
       "All in WhatsApp"
     ]
   },
@@ -734,7 +734,7 @@
     "label_price": "How much per service?",
     "label_hours": "How many hours chasing payments weekly?",
     "saved_eyebrow": "Your estimated monthly savings",
-    "saved_detail": "recovered payments + time saved",
+    "saved_detail": "time saved per month",
     "row_time": "Time recovered",
     "row_recovered": "Payments recovered",
     "row_cost": "Zymplo Pro cost",

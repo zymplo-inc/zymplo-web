@@ -26,17 +26,17 @@ export default function HeroE({ slug, country, dict }: Props) {
   const COUNTRY_FLAGS = ['🇧🇷','🇲🇽','🇺🇸','🇨🇴','🇪🇸','🇦🇷','🇵🇾','🇵🇪','🇨🇱','🇺🇾','🇧🇴','🇪🇨','🇨🇷'];
 
   const superpowers: Superpower[] = h.superpowers ?? [
-    { icon: '💰', title: 'Auto-collections', desc: 'Reminders without typing a word' },
+    { icon: '💰', title: 'Collects for you', desc: 'Logs every charge, tells you who owes you' },
     { icon: '📄', title: 'Invoices in 3 seconds', desc: 'Right from chat · no login' },
     { icon: '📊', title: 'Your business answers', desc: 'Ask anything · instant reply' },
-    { icon: '📅', title: 'Smart scheduling', desc: 'Clients and reminders on autopilot' },
+    { icon: '🎙️', title: 'Understands voice notes', desc: 'Just talk · in your language' },
   ];
 
   const demoLines: DemoLine[] = h.demo_lines ?? [
     { from: 'user', text: 'How much did I sell today?', time: '2:32 PM' },
-    { from: 'bot', text: 'You collected $2,341 today · 12 invoices pending · Send them payment links?', time: '2:32 PM' },
+    { from: 'bot', text: 'You collected $2,341 today · 12 invoices pending · Want me to set up their payment links?', time: '2:32 PM' },
     { from: 'user', text: 'Yes', time: '2:33 PM' },
-    { from: 'bot', text: '✅ 12 links sent · 8 paid in 6 min · $1,560 collected 🎉', time: '2:39 PM' },
+    { from: 'bot', text: '✅ 12 links ready · just forward them', time: '2:39 PM' },
   ];
 
   // Demo conversation animation · sequential reveal · loop

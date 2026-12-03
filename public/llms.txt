@@ -2,7 +2,7 @@
 
 > WhatsApp-native operational agent for microentrepreneurs (MEIs) in Brazil and Latin America. No app · no signup · just chat with Zy on WhatsApp to track expenses, manage cobranças (collections), emit NFS-e, and stay organized 24/7. Built with AI that operates and learns continuously.
 
-Zymplo is a WhatsApp-first AI assistant ("Zy") for self-employed workers, freelancers, and small business owners across 14 countries (Brazil · Mexico · Argentina · Colombia · Chile · Peru · Uruguay · Paraguay · Bolivia · Costa Rica · Ecuador · Spain · United States · Portugal). Users register no account, install no app — they message Zy on WhatsApp and get automated cobranças, NFS-e emission (Brazil MEI), DAS reminders, financial tracking, and an AI secretary that handles agendamentos, reminders, and notes.
+Zymplo is a WhatsApp-first AI assistant ("Zy") for self-employed workers, freelancers, and small business owners across 14 countries (Brazil · Mexico · Argentina · Colombia · Chile · Peru · Uruguay · Paraguay · Bolivia · Costa Rica · Ecuador · Spain · United States · Portugal). Users register no account, install no app — they message Zy on WhatsApp and get cobranças organized (charge tracking, reminders to you), NFS-e emission (Brazil MEI), DAS reminders, financial tracking, and an AI secretary that handles agendamentos, reminders, and notes.
 
 ## Key facts
 
@@ -32,9 +32,8 @@ Country-specific pricing (BRL/MXN/ARS/COP/CLP/PEN/UYU/PYG/BOB/CRC/EUR/USD) auto-
 
 ## Key features (R47 SECRETARIA-ASISTENTE-INTEGRAL)
 
-- Cobranças automáticas (collections via WhatsApp)
+- Cobranças via WhatsApp (charge tracking · reminders to you of who owes)
 - NFS-e emission (Brazil MEI · 5,500+ municipalities)
-- Pix detection (Pluggy bank integration · BR)
 - DAS reminders (MEI tax · BRL 75.90/month)
 - Agendamentos + reminders (calendar via WhatsApp)
 - Multi-modal: text · audio (transcribed) · images (OCR receipts) · documents
