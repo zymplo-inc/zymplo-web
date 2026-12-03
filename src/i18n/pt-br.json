@@ -71,7 +71,7 @@
           ]
         },
         {
-          "feature": "IA cobra seus clientes",
+          "feature": "IA monta a cobrança e o link",
           "values": [
             true,
             false,
@@ -674,7 +674,7 @@
     "recap": "Economia mensal estimada",
     "fit_low": "Tá começando · Zymplo cresce com você.",
     "fit_mid": "Match forte · vai economizar tempo desde o dia 1.",
-    "fit_high": "Match perfeito · Zymplo se paga na 1ª semana.",
+    "fit_high": "Match perfeito · Zymplo organiza suas cobranças.",
     "cta": "Bora começar"
   },
   "voice_lang": {

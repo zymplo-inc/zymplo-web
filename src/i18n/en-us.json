@@ -71,7 +71,7 @@
           ]
         },
         {
-          "feature": "AI collects from your clients",
+          "feature": "AI builds the charge and the link",
           "values": [
             true,
             false,
@@ -584,7 +584,7 @@
     "recap": "Estimated monthly saving",
     "fit_low": "Just starting · Zymplo grows with you.",
     "fit_mid": "Strong fit · you'll save real time from day 1.",
-    "fit_high": "Perfect match · Zymplo pays itself back in week 1.",
+    "fit_high": "Perfect match · Zymplo keeps your charges in order.",
     "cta": "Let's go"
   },
   "voice_lang": {
