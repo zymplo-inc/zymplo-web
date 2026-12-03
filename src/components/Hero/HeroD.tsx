@@ -255,19 +255,19 @@ function WhatsAppMockup({ country, slug }: { country: Country; slug: string }) {
   const lines: Array<{ from: 'bot' | 'user'; text: string; time: string }> = isPT
     ? [
         { from: 'user', text: `Cliente Diego não pagou ainda. Posso cobrar?`, time: '14:32' },
-        { from: 'bot', text: `Pode deixar comigo · vou mandar pra ele agora um link de pagamento de ${currency} ${amount}.`, time: '14:32' },
-        { from: 'bot', text: `✅ Cobrado · Diego pagou agora ${currency} ${amount} · NFS-e emitida automatic 🎉`, time: '14:35' },
+        { from: 'bot', text: `Pode deixar · monto agora um link de pagamento de ${currency} ${amount} pra você mandar pra ele.`, time: '14:32' },
+        { from: 'bot', text: `✅ Link do Diego pronto · ${currency} ${amount} · é só mandar 🎉`, time: '14:35' },
       ]
     : isEN
     ? [
         { from: 'user', text: `Hey · client ${personaName} hasn't paid yet. Can you handle it?`, time: '2:32 PM' },
-        { from: 'bot', text: `On it · sending them a payment link for $${amount} now.`, time: '2:32 PM' },
-        { from: 'bot', text: `✅ Done · ${personaName} just paid $${amount} · invoice sent automatically 🎉`, time: '2:35 PM' },
+        { from: 'bot', text: `On it · I'll set up a $${amount} payment link for you to send them.`, time: '2:32 PM' },
+        { from: 'bot', text: `✅ Ready · ${personaName}'s $${amount} payment link is set · just send it 🎉`, time: '2:35 PM' },
       ]
     : [
         { from: 'user', text: `${personaName} todavía no me pagó · ¿podés cobrarle?`, time: '14:32' },
-        { from: 'bot', text: `Dale · le mando ahora un link de cobro por ${currency} ${amount}.`, time: '14:32' },
-        { from: 'bot', text: `✅ Cobrado · ${personaName} pagó ${currency} ${amount} · factura emitida automatic 🎉`, time: '14:35' },
+        { from: 'bot', text: `Dale · te armo ahora un link de cobro por ${currency} ${amount} para que se lo mandes.`, time: '14:32' },
+        { from: 'bot', text: `✅ Link de ${personaName} listo · ${currency} ${amount} · mandáselo 🎉`, time: '14:35' },
       ];
 
   return (

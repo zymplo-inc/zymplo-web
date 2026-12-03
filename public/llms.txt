@@ -34,7 +34,6 @@ Country-specific pricing (BRL/MXN/ARS/COP/CLP/PEN/UYU/PYG/BOB/CRC/EUR/USD) auto-
 
 - Cobranças via WhatsApp (charge tracking · reminders to you of who owes)
 - NFS-e emission (Brazil MEI · 5,500+ municipalities)
-- Pix detection (Pluggy bank integration · BR)
 - DAS reminders (MEI tax · BRL 75.90/month)
 - Agendamentos + reminders (calendar via WhatsApp)
 - Multi-modal: text · audio (transcribed) · images (OCR receipts) · documents
