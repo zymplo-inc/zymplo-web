@@ -117,7 +117,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'cabeleireira', es: 'peluquera', en: 'hairstylist' },
     plural: { pt: 'cabeleireiras', es: 'peluqueras', en: 'hairstylists' },
     pains: { pt: ['Cliente cancela sem avisar', 'Faltas custam caro', 'Agenda WhatsApp manual', 'Lucro real desconhecido'], es: ['Cliente cancela sin avisar', 'Faltas cuestan caro', 'Agenda WhatsApp manual', 'Margen real desconocido'], en: ['Client no-shows', 'Cancellations hurt', 'Manual WhatsApp scheduling', "Unknown real margin"] },
-    uses: { pt: ['Confirmação 24h antes', 'Sinal pequeno anti-falta', 'Comissão produto automatic', 'Lucro mensal real'], es: ['Confirmación 24h antes', 'Seña anti-falta', 'Comisión producto auto', 'Margen mensual real'], en: ['24h confirmation', 'Anti-no-show deposit', 'Auto product commission', 'Real monthly margin'] },
+    uses: { pt: ['Te lembra antes de cada horário', 'Sinal pequeno anti-falta', 'Comissão produto automatic', 'Lucro mensal real'], es: ['Te avisa antes de cada cita', 'Seña anti-falta', 'Comisión producto auto', 'Margen mensual real'], en: ['Reminds you before each appointment', 'Anti-no-show deposit', 'Auto product commission', 'Real monthly margin'] },
     avgTicketUsd: { min: 15, max: 150 },
   },
   'manicure': {
@@ -125,7 +125,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'manicure', es: 'manicurista', en: 'manicurist' },
     plural: { pt: 'manicures', es: 'manicuristas', en: 'manicurists' },
     pains: { pt: ['Agenda cheia · cliente falta', 'Cobrar 1h antes do agendamento'], es: ['Agenda llena · cliente falta', 'Cobrar 1h antes de la cita'], en: ['Full schedule · no-shows', 'Pre-pay 1h before appointment'] },
-    uses: { pt: ['Sinal 30% via Pix', 'Lembrete 24h + 2h auto'], es: ['Seña 30% por Pix', 'Recordatorio 24h + 2h auto'], en: ['30% deposit', '24h + 2h reminders'] },
+    uses: { pt: ['Sinal 30% via Pix', 'Te lembra antes de cada horário'], es: ['Seña 30% por Pix', 'Te avisa antes de cada cita'], en: ['30% deposit', 'Reminds you before each appointment'] },
     avgTicketUsd: { min: 10, max: 60 },
   },
   'depiladora': {
@@ -149,7 +149,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'barbeiro', es: 'barbero', en: 'barber' },
     plural: { pt: 'barbeiros', es: 'barberos', en: 'barbers' },
     pains: { pt: ['Cliente vem sem horário', 'Cortar sem agenda quebra organização'], es: ['Cliente viene sin cita', 'Cortar sin agenda rompe organización'], en: ['Walk-ins disrupt scheduling', 'Unscheduled cuts break flow'] },
-    uses: { pt: ['Reserva fácil WhatsApp', 'Confirmação automática'], es: ['Reserva fácil WhatsApp', 'Confirmación automática'], en: ['Easy WhatsApp booking', 'Auto-confirmation'] },
+    uses: { pt: ['Reserva fácil WhatsApp', 'Te lembra antes de cada horário'], es: ['Reserva fácil WhatsApp', 'Te avisa antes de cada cita'], en: ['Easy WhatsApp booking', 'Reminds you before each appointment'] },
     avgTicketUsd: { min: 10, max: 50 },
   },
   'massagista': {
@@ -209,7 +209,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'lavador de carros', es: 'lavador de autos', en: 'car-detailer' },
     plural: { pt: 'lavadores de carros', es: 'lavadores de autos', en: 'car-detailers' },
     pains: { pt: ['Cliente recorrente sem cadastro', 'Pacote 4 lavagens controlo papel'], es: ['Cliente recurrente sin registro', 'Paquete 4 lavadas controlo papel'], en: ['Recurring clients unregistered', 'Wash package tracked on paper'] },
-    uses: { pt: ['Pacote 4 lavagens automatic', 'Lembrete mensal por placa'], es: ['Paquete 4 lavadas automatic', 'Recordatorio mensual por matrícula'], en: ['Auto 4-wash package', 'Monthly reminders by plate'] },
+    uses: { pt: ['Pacote 4 lavagens automatic', 'Te lembra todo mês do que você pedir'], es: ['Paquete 4 lavadas automatic', 'Te recuerda cada mes lo que pidas'], en: ['Auto 4-wash package', 'Monthly reminders you ask for'] },
     avgTicketUsd: { min: 5, max: 40 },
   },
   'borracheiro': {
@@ -235,7 +235,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'técnico de celular', es: 'técnico de celular', en: 'phone-repair-tech' },
     plural: { pt: 'técnicos de celular', es: 'técnicos de celular', en: 'phone-repair-techs' },
     pains: { pt: ['Peça importada · entrega 7d · cliente impaciente', 'Garantia 30d esquecida'], es: ['Repuesto importado · entrega 7d · cliente impaciente', 'Garantía 30d olvidada'], en: ['Imported parts · 7d delivery · impatient clients', 'Forgotten 30d warranties'] },
-    uses: { pt: ['Status entrega WA automatic', 'Lembrete fim garantia 30d'], es: ['Status entrega WA auto', 'Recordatorio fin garantía 30d'], en: ['Auto delivery status WA', '30d warranty expiry reminder'] },
+    uses: { pt: ['Te lembra a data de entrega', 'Lembrete fim garantia 30d'], es: ['Te recuerda la fecha de entrega', 'Recordatorio fin garantía 30d'], en: ['Reminds you of each delivery date', '30d warranty expiry reminder'] },
     avgTicketUsd: { min: 20, max: 200 },
   },
   'tecnico-ar-condicionado': {
@@ -243,7 +243,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'técnico de ar-condicionado', es: 'técnico de aire acondicionado', en: 'ac-technician' },
     plural: { pt: 'técnicos de ar-condicionado', es: 'técnicos de aire', en: 'ac-technicians' },
     pains: { pt: ['Verão lotado · agenda perdida', 'Limpeza anual cliente esquece'], es: ['Verano completo · agenda perdida', 'Limpieza anual cliente olvida'], en: ['Summer fully booked · scheduling lost', 'Annual cleaning clients forget'] },
-    uses: { pt: ['Lembrete limpeza anual', 'Cobrar visita técnica + manutenção'], es: ['Recordatorio limpieza anual', 'Cobrar visita técnica + mantenimiento'], en: ['Annual cleaning reminder', 'Bill visit + maintenance'] },
+    uses: { pt: ['Te lembra de cada limpeza', 'Cobrar visita técnica + manutenção'], es: ['Te recuerda cada limpieza', 'Cobrar visita técnica + mantenimiento'], en: ['Reminds you of each cleaning', 'Bill visit + maintenance'] },
     avgTicketUsd: { min: 30, max: 400 },
   },
 
@@ -253,7 +253,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'diarista', es: 'empleada doméstica', en: 'house-cleaner' },
     plural: { pt: 'diaristas', es: 'empleadas domésticas', en: 'house-cleaners' },
     pains: { pt: ['Diária ou mensalista · controle separado', 'Pagamento atrasa em metade dos clientes'], es: ['Diaria o mensual · control separado', 'Pago atrasa en mitad de clientes'], en: ['Daily or monthly · separate tracking', 'Half of clients pay late'] },
-    uses: { pt: ['Cobrar mensal automatic dia X', 'Lembrete diária 2x semana'], es: ['Cobrar mensual auto día X', 'Recordatorio limpieza 2x semana'], en: ['Auto monthly billing day X', 'Twice-weekly cleaning reminder'] },
+    uses: { pt: ['Cobrar mensal automatic dia X', 'Te lembra de cada faxina'], es: ['Cobrar mensual auto día X', 'Te recuerda cada limpieza'], en: ['Auto monthly billing day X', 'Reminds you of each cleaning'] },
     avgTicketUsd: { min: 15, max: 80 },
   },
   'cuidador': {

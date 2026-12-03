@@ -17,12 +17,12 @@
     "rotate": [
       "Zymplo cobra por ti",
       "Zymplo emite la factura en el chat",
-      "Zymplo confirma la cita",
+      "Zymplo anota la cita",
       "Zymplo te dice cuánto entró"
     ],
-    "subline": "Cobrado, confirmado y facturado. Tú solo conversas.",
+    "subline": "Cobrado, agendado y facturado. Tú solo conversas.",
     "subline_premium": "Cobros, factura, agenda e impuestos: Zymplo lo hace y te avisa por WhatsApp.",
-    "subline_bold": "Zymplo persigue el pago. Tú recuperas tu tiempo.",
+    "subline_bold": "Zymplo lleva tus cobros. Tú recuperas tu tiempo.",
     "trust": "Hecho para electricistas, gasfiteros y peluqueras",
     "persona_badge": "ejemplo",
     "subheadline_ai": "Tú mandas · Zymplo hace · te avisa cuando está listo",
@@ -71,7 +71,7 @@
           ]
         },
         {
-          "feature": "La IA cobra clientes sola",
+          "feature": "La IA cobra a tus clientes",
           "values": [
             true,
             false,
@@ -138,7 +138,7 @@
       "eyebrow": "vs · toda la competencia actual"
     },
     "headline_d": "Tú haces el trabajo. Zymplo lo cierra.",
-    "subline_d": "Tú arreglas la instalación, cortas el pelo, destapas la tubería. De perseguir el pago se encarga Zymplo.",
+    "subline_d": "Tú arreglas la instalación, cortas el pelo, destapas la tubería. De llevar los cobros se encarga Zymplo.",
     "cta_primary_v2": "Escríbele a Zymplo en WhatsApp",
     "cta_demo_v2": "Ver demo · 47s",
     "fomo_bar": "Acceso anticipado · sé de los primeros negocios en Zymplo",
@@ -146,7 +146,7 @@
       {
         "icon": "💰",
         "title": "Cobra por ti",
-        "desc": "Le recuerda al cliente y te avisa cuando paga"
+        "desc": "Anota cada cobro y te dice quién te debe"
       },
       {
         "icon": "📄",
@@ -182,7 +182,7 @@
       },
       {
         "from": "bot",
-        "text": "✅ 8 links enviados · te aviso apenas paguen",
+        "text": "✅ 8 links enviados",
         "time": "06:43"
       },
       {
@@ -197,7 +197,7 @@
       },
       {
         "from": "bot",
-        "text": "🚗 Llegada estimada 08:35 · siguiente cliente Ana confirmada 11:00",
+        "text": "🚗 Llegada estimada 08:35 · siguiente cliente Ana 11:00",
         "time": "08:15"
       },
       {
@@ -237,7 +237,7 @@
       },
       {
         "from": "bot",
-        "text": "✅ Pedro Sosa · viernes 09:00 · le aviso el jueves 18hs",
+        "text": "✅ Pedro Sosa · viernes 09:00 · te aviso el jueves 18hs",
         "time": "15:08"
       },
       {
@@ -311,7 +311,7 @@
         "time": "23:14"
       }
     ],
-    "tagline_warm": "Zymplo persigue el pago. Tú recuperas tu tiempo.",
+    "tagline_warm": "Zymplo lleva tus cobros. Tú recuperas tu tiempo.",
     "trust_strip_label": "13 PAÍSES · 1 MISMO BOT",
     "cta_micro_main": "Gratis para siempre",
     "cta_micro_sub": "Empieza con tu primer 'hola'"
@@ -347,7 +347,7 @@
       {
         "icon": "💰",
         "title": "Cobra por ti",
-        "desc": "Manda el recordatorio de pago y te avisa cuando entra la plata."
+        "desc": "Anota cada cobro y te dice quién te debe plata."
       },
       {
         "icon": "🧾",
@@ -361,8 +361,8 @@
       },
       {
         "icon": "📅",
-        "title": "Confirma tu agenda",
-        "desc": "Le recuerda la cita al cliente antes de la hora."
+        "title": "Ordena tu agenda",
+        "desc": "Te avisa antes de cada cita."
       }
     ],
     "eyebrow": "Trabajo hecho"
@@ -719,8 +719,8 @@
     ],
     "con_items": [
       "Zymplo cobra",
-      "Zymplo confirma la agenda",
-      "Zymplo recuerda al cliente",
+      "Zymplo anota la cita",
+      "Zymplo te recuerda la cita",
       "Todo en WhatsApp"
     ]
   },

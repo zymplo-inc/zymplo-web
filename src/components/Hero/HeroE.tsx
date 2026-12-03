@@ -26,7 +26,7 @@ export default function HeroE({ slug, country, dict }: Props) {
   const COUNTRY_FLAGS = ['🇧🇷','🇲🇽','🇺🇸','🇨🇴','🇪🇸','🇦🇷','🇵🇾','🇵🇪','🇨🇱','🇺🇾','🇧🇴','🇪🇨','🇨🇷'];
 
   const superpowers: Superpower[] = h.superpowers ?? [
-    { icon: '💰', title: 'Auto-collections', desc: 'Reminders without typing a word' },
+    { icon: '💰', title: 'Collects for you', desc: 'Logs every charge, tells you who owes you' },
     { icon: '📄', title: 'Invoices in 3 seconds', desc: 'Right from chat · no login' },
     { icon: '📊', title: 'Your business answers', desc: 'Ask anything · instant reply' },
     { icon: '🎙️', title: 'Understands voice notes', desc: 'Just talk · in your language' },
