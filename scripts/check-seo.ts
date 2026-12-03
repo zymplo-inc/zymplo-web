@@ -47,6 +47,10 @@ const ALIASES: Record<string, string> = {
   'terms/': 'https://zymplo.com/legal/terms/',
   'privacy/delete/': 'https://zymplo.com/legal/delete-account/',
   'legal/delete-request/': 'https://zymplo.com/legal/delete-account/',
+  // zymplo.com/support es la URL de soporte de las fichas de tienda (G336, astro.config.mjs).
+  'support/': 'https://zymplo.com/legal/support/',
+  'soporte/': 'https://zymplo.com/legal/support/',
+  'suporte/': 'https://zymplo.com/pt/legal/support/',
 };
 
 // /en/legal/ y /pt/legal/ son secciones del APEX (idioma, no país): el prefijo
