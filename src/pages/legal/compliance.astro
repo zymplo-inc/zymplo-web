@@ -1,7 +1,7 @@
 ---
 const title = 'Cumplimiento normativo · Zymplo';
 const description = 'Cumplimiento regulatorio de Zymplo en cada país de operación: LGPD · GDPR · CCPA · LFPDPPP · etc.';
-const lastUpdated = '2026-11-02';
+const lastUpdated = '2026-12-02';
 ---
 
 <!doctype html>
@@ -33,6 +33,7 @@ const lastUpdated = '2026-11-02';
       th { background: #ECFEFE; }
       .badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 12px; font-weight: 600; }
       .badge-ok { background: #DCFCE7; color: #15803D; }
+      .badge-prep { background: #FEF3C7; color: #92400E; }
       footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid #e5e7eb; color: #64748b; font-size: 14px; }
     </style>
   </head>
@@ -48,8 +49,8 @@ const lastUpdated = '2026-11-02';
 
     <h2>1. Estructura corporativa</h2>
     <ul>
-      <li><strong>Zymplo Inc.</strong> · Delaware USA · EIN 30-1486305 · DUNS 145007664</li><li><strong>Zymplo Brasil LTDA</strong> · CNPJ 66.667.634/0001-00 · Fortaleza CE · subsidiaria operativa Brasil</li><li><strong>Zymplo S.A.</strong> · RUC 80170149-0 · San Lorenzo · empresa operativa Paraguay</li><li>Banking principal: Mercury Bank (USA)</li>
-      <li>Procesamiento pagos: Stripe Atlas (USA) · Stripe Brasil (BR) · Mercado Pago (LATAM)</li>
+      <li><strong>Zymplo Inc.</strong> · Delaware USA · EIN 30-1486305 · DUNS 145007664</li><li><strong>Zymplo Brasil LTDA</strong> · CNPJ 66.667.634/0001-00 · Fortaleza CE · subsidiaria operativa Brasil</li><li><strong>Zymplo S.A.</strong> · RUC 80170149-0 · San Lorenzo, Paraguay · responsable para usuarios de Paraguay · Zymplo Inc. es su sociedad holding</li><li>Banking principal: Mercury Bank (USA)</li>
+      <li>Procesamiento pagos: Stripe Atlas (USA) · Stripe Brasil (BR) · Mercado Pago (según el país; no en Paraguay)</li><li>Paraguay: hoy no hay cobro automático · el plan se activa a mano y se paga en guaraníes (₲)</li>
     </ul>
 
     <h2>2. Leyes de referencia por país</h2>
@@ -78,7 +79,7 @@ const lastUpdated = '2026-11-02';
       <li><strong>Meta (WhatsApp Business API):</strong> infraestructura de mensajería.</li>
       <li><strong>Anthropic, Groq, Deepgram y OpenAI:</strong> IA y voz · procesan el contenido de tus mensajes en tiempo real. No usamos tus datos para entrenar modelos.</li>
       <li><strong>Pluggy:</strong> Open Finance en Brasil · solo si conectás tu banco.</li>
-      <li><strong>Stripe / Mercado Pago:</strong> pagos · solo si activás funciones de pago.</li>
+      <li><strong>Stripe / Mercado Pago:</strong> pagos · solo si activás funciones de pago (Mercado Pago, según el país; no en Paraguay).</li>
       <li><strong>Cloudflare · Oracle Cloud Infrastructure:</strong> hosting y CDN.</li>
       <li><strong>Resend:</strong> emails transaccionales.</li>
       <li><strong>Sentry:</strong> reportes de errores técnicos.</li>
@@ -125,7 +126,7 @@ const lastUpdated = '2026-11-02';
     </ul>
 
     <footer>
-      <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
+      <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Zymplo S.A. · RUC 80170149-0 · San Lorenzo PY</p>
       <p><a href="/">Volver a zymplo.com</a> · <a href="/legal/privacy/">Privacidad</a> · <a href="/legal/terms/">Términos</a> · <a href="/legal/cookies/">Cookies</a> · <a href="/legal/delete-account/">Eliminar cuenta</a></p>
     </footer>
   </body>

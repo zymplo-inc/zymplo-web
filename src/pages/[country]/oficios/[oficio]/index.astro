@@ -37,8 +37,8 @@ const headers = {
     ctaPrimary: `Começar agora · ${plural}`,
     ctaSecondary: 'Ver como funciona ▶',
     faqTitle: 'Perguntas comuns',
-    canonicalNote: 'Sem app · sem cadastro · só WhatsApp.',
-    statsLine: `Feito para ${plural} · sem app · sem cadastro · só WhatsApp.`,
+    canonicalNote: 'Sem cadastro · no WhatsApp e no app.',
+    statsLine: `Feito para ${plural} · sem cadastro · no WhatsApp e no app.`,
   },
   es: {
     h1Prefix: 'Zymplo para',
@@ -49,8 +49,8 @@ const headers = {
     ctaPrimary: `Empezar ahora · ${plural}`,
     ctaSecondary: 'Ver cómo funciona ▶',
     faqTitle: 'Preguntas comunes',
-    canonicalNote: 'Sin app · sin registro · solo WhatsApp.',
-    statsLine: `Hecho para ${plural} · sin app · sin registro · solo WhatsApp.`,
+    canonicalNote: 'Sin registro · en WhatsApp y en la app.',
+    statsLine: `Hecho para ${plural} · sin registro · en WhatsApp y en la app.`,
   },
   en: {
     h1Prefix: 'Zymplo for',
@@ -61,8 +61,8 @@ const headers = {
     ctaPrimary: `Start now · ${plural}`,
     ctaSecondary: 'See how it works ▶',
     faqTitle: 'Common questions',
-    canonicalNote: 'No app · no signup · just WhatsApp.',
-    statsLine: `Built for ${plural} · no app · no signup · just WhatsApp.`,
+    canonicalNote: 'No signup · on WhatsApp and in the app.',
+    statsLine: `Built for ${plural} · no signup · on WhatsApp and in the app.`,
   },
 };
 const h = headers[lang];
@@ -158,7 +158,7 @@ const waMsg = encodeURIComponent(lang === 'pt' ? `Oi · sou ${name} em ${c.name}
           <div class="text-2xl mb-2">👥</div>
           <div class="font-bold text-lg mb-1">Equipo</div>
           <div class="text-2xl font-extrabold mb-2">{c.pricing.gold}<span class="text-sm font-normal">/mes</span></div>
-          <div class="text-sm opacity-70">3.500 msg/mes + API</div>
+          <div class="text-sm opacity-70">3.500 msg/mes</div>
         </div>
       </div>
       <p class="mt-8 text-sm opacity-70">{h.canonicalNote}</p>

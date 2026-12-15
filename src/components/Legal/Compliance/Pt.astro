@@ -3,7 +3,7 @@
 export const meta = {
   title: 'Conformidade regulatória · Zymplo',
   description: 'Conformidade regulatória do Zymplo em cada país de operação: LGPD · GDPR · CCPA · LFPDPPP · etc.',
-  lastUpdated: '2026-11-02',
+  lastUpdated: '2026-12-02',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -26,8 +26,8 @@ const { base } = Astro.props;
 
 <h2>1. Estrutura corporativa</h2>
 <ul>
-  <li><strong>Zymplo Inc.</strong> · Delaware USA · EIN 30-1486305 · DUNS 145007664</li><li><strong>Zymplo Brasil LTDA</strong> · CNPJ 66.667.634/0001-00 · Fortaleza CE · subsidiária operacional Brasil</li><li><strong>Zymplo S.A.</strong> · RUC 80170149-0 · San Lorenzo · empresa operacional Paraguai</li><li>Banking principal: Mercury Bank (USA)</li>
-  <li>Processamento de pagamentos: Stripe Atlas (USA) · Stripe Brasil (BR) · Mercado Pago (LATAM)</li>
+  <li><strong>Zymplo Inc.</strong> · Delaware USA · EIN 30-1486305 · DUNS 145007664</li><li><strong>Zymplo Brasil LTDA</strong> · CNPJ 66.667.634/0001-00 · Fortaleza CE · subsidiária operacional Brasil</li><li><strong>Zymplo S.A.</strong> · RUC 80170149-0 · San Lorenzo, Paraguai · responsável para usuários no Paraguai · a Zymplo Inc. é a sua holding</li><li>Banking principal: Mercury Bank (USA)</li>
+  <li>Processamento de pagamentos: Stripe Atlas (USA) · Stripe Brasil (BR) · Mercado Pago (conforme o país; não no Paraguai)</li><li>Paraguai: hoje não há cobrança automática · o plano é ativado manualmente e pago em guaranis (₲)</li>
 </ul>
 
 <h2>2. Leis de referência por país</h2>
@@ -56,7 +56,7 @@ const { base } = Astro.props;
   <li><strong>Meta (WhatsApp Business API):</strong> infraestrutura de mensageria.</li>
   <li><strong>Anthropic, Groq, Deepgram e OpenAI:</strong> IA e voz · processam o conteúdo das suas mensagens em tempo real. Não usamos seus dados para treinar modelos.</li>
   <li><strong>Pluggy:</strong> Open Finance no Brasil · somente se você conectar seu banco.</li>
-  <li><strong>Stripe / Mercado Pago:</strong> pagamentos · somente se você ativar funções de pagamento.</li>
+  <li><strong>Stripe / Mercado Pago:</strong> pagamentos · somente se você ativar funções de pagamento (Mercado Pago, conforme o país; não no Paraguai).</li>
   <li><strong>Cloudflare · Oracle Cloud Infrastructure:</strong> hosting e CDN.</li>
   <li><strong>Resend:</strong> emails transacionais.</li>
   <li><strong>Sentry:</strong> relatórios de erros técnicos.</li>
@@ -103,6 +103,6 @@ const { base } = Astro.props;
 </ul>
 
 <footer>
-  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
+  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Zymplo S.A. · RUC 80170149-0 · San Lorenzo PY</p>
   <p><a href="/">Voltar para zymplo.com</a> · <a href={`${base}/legal/privacy/`}>Privacidade</a> · <a href={`${base}/legal/terms/`}>Termos</a> · <a href={`${base}/legal/cookies/`}>Cookies</a> · <a href={`${base}/legal/delete-account/`}>Excluir conta</a></p>
 </footer>
