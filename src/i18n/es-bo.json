@@ -507,10 +507,6 @@
         "text": "Funciona desde el primer 'hola'"
       },
       {
-        "icon": "🛡️",
-        "text": "100% DGT compliant"
-      },
-      {
         "icon": "💚",
         "text": "Gratis para siempre"
       },
@@ -636,14 +632,6 @@
         "quote": "Factura en 3 segundos · no lo podía creer.",
         "metric": "+₲ 5.5M/mes",
         "color": "#1E4AD4"
-      },
-      {
-        "initials": "RA",
-        "name_short": "Rosa A.",
-        "role": "Repostera · San Lorenzo",
-        "quote": "Olvidé pagar IRACIS una vez. Nunca más.",
-        "metric": "+₲ 3.5M/mes",
-        "color": "#5EEAD4"
       },
       {
         "initials": "MM",

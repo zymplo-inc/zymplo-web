@@ -33,7 +33,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Raimundo', role: 'pedreiro' },
     ],
     compliance: ['NFS-e MEI', 'DAS', 'LGPD'],
-    payments: ['Pix', 'Boleto', 'Cartão'],
+    payments: ['Pix', 'Cartão'],
     slang: ['véi', 'oxe', 'uai', 'tchê'],
     cta: { primary: 'Bora começar 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Grátis', starter: 'R$ 19,90', pro: 'R$ 29,90', gold: 'R$ 69,90' },

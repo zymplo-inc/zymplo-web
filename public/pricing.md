@@ -85,7 +85,7 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
 
 ## Payment methods
 
-- **Brasil**: Pix · Boleto · Credit card via Stripe Connect (0.99% Pix · 3.99% credit)
+- **Brasil**: Pix to the MEI's own key · optional Mercado Pago payment link
 - **México**: OXXO · SPEI · Credit card via Stripe Connect
 - **Argentina**: Mercado Pago · Credit card
 - **Paraguay/Uruguay/Chile/Peru**: Mercado Pago primary

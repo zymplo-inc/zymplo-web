@@ -160,7 +160,7 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
       ]
     })} />
 
-    {/* FAQPage · 6 questions universal (override per-page slot if specific) */}
+    {/* FAQPage · 5 questions universal (override per-page slot if specific) · sin la de «emite facturas»: hoy no se puede afirmar (g603) */}
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -185,11 +185,6 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
           "@type": "Question",
           name: country.locale.startsWith("pt") ? "Como começar?" : (country.locale.startsWith("en") ? "How do I get started?" : "¿Cómo empiezo?"),
           acceptedAnswer: { "@type": "Answer", text: country.locale.startsWith("pt") ? "Envie 'oi' para o número Zymplo no WhatsApp. Pronto em 30 segundos · sem login." : (country.locale.startsWith("en") ? "Send 'hi' to the Zymplo number on WhatsApp. Ready in 30 seconds · no login." : "Mandá 'hola' al número Zymplo en WhatsApp. Listo en 30 segundos · sin login.") }
-        },
-        {
-          "@type": "Question",
-          name: country.locale.startsWith("pt") ? "Zymplo emite NFS-e?" : (country.locale.startsWith("en") ? "Does Zymplo issue invoices?" : "¿Zymplo emite facturas?"),
-          acceptedAnswer: { "@type": "Answer", text: country.locale.startsWith("pt") ? "Sim · NFS-e MEI · 5.500+ municípios brasileiros suportados. Plano Starter incluso." : (country.locale.startsWith("en") ? "Yes · automated invoice issuance via local fiscal authorities. Starter plan included." : "Sí · emisión automática de comprobantes según régimen fiscal local. Plan Starter incluido.") }
         },
         {
           "@type": "Question",
