@@ -71,7 +71,7 @@
           ]
         },
         {
-          "feature": "IA te arma el cobro y, si conectas tu Mercado Pago, el link",
+          "feature": "IA te arma el cobro y el recordatorio",
           "values": [
             true,
             false,
@@ -436,7 +436,7 @@
       },
       {
         "q": "¿Cómo conecto a mis clientes?",
-        "a": "No tienes que conectarlos. Tus clientes te siguen escribiendo a ti, como siempre. Tú le escribes a Zymplo y te arma el cobro, el link (si conectas tu Mercado Pago) o la factura; se lo mandas tú."
+        "a": "No tienes que conectarlos. Tus clientes te siguen escribiendo a ti, como siempre. Tú le escribes a Zymplo y te arma el cobro o la factura; se lo mandas tú."
       },
       {
         "q": "¿Es seguro? ¿Mis datos están protegidos?",
