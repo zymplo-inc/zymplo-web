@@ -40,9 +40,9 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
       en: ['Clients forget to pay', "Don't issue invoices", 'Lose jobs via phone', "Don't know monthly income"],
     },
     uses: {
-      pt: ['Link de cobrança da instalação', 'Emitir NFS-e em 30s', 'Lembrar visita técnica', 'Resumo financeiro fim de mês'],
-      es: ['Link de cobro de la instalación', 'Emitir comprobante en 30s', 'Recordar visita técnica', 'Resumen mensual financiero'],
-      en: ['Payment link for installations', 'Issue invoice in 30s', 'Schedule service visits', 'Monthly income summary'],
+      pt: ['Cobrança da instalação', 'Emitir NFS-e em 30s', 'Lembrar visita técnica', 'Resumo financeiro fim de mês'],
+      es: ['Cobro de la instalación', 'Emitir comprobante en 30s', 'Recordar visita técnica', 'Resumen mensual financiero'],
+      en: ['Payments logged per installation', 'Issue invoice in 30s', 'Schedule service visits', 'Monthly income summary'],
     },
     avgTicketUsd: { min: 30, max: 300 },
   },
@@ -56,9 +56,9 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
       en: ['Clients pay late', 'Forget given quotes', 'Miss after-hours emergencies', 'No invoice clients complain'],
     },
     uses: {
-      pt: ['Orçamento por WhatsApp', 'Link de cobrança da urgência', 'Comprovante MEI imediato', 'Agenda visitas técnicas'],
-      es: ['Presupuesto por WhatsApp', 'Link de cobro de la urgencia', 'Comprobante inmediato', 'Agenda visitas técnicas'],
-      en: ['Quote via WhatsApp', 'Payment link for emergencies', 'Instant invoice', 'Schedule visits'],
+      pt: ['Orçamento por WhatsApp', 'Cobrança da urgência', 'Comprovante MEI imediato', 'Agenda visitas técnicas'],
+      es: ['Presupuesto por WhatsApp', 'Cobro de la urgencia', 'Comprobante inmediato', 'Agenda visitas técnicas'],
+      en: ['Quote via WhatsApp', 'Payments logged per emergency', 'Instant invoice', 'Schedule visits'],
     },
     avgTicketUsd: { min: 25, max: 250 },
   },
@@ -191,7 +191,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'açaiteira', es: 'heladero', en: 'acai-shop-owner' },
     plural: { pt: 'açaiterias', es: 'heladerías', en: 'acai-shops' },
     pains: { pt: ['Delivery em alta · pedidos perdidos no caos', 'Cobrar entrega Pix manual'], es: ['Delivery alto · pedidos perdidos', 'Cobrar delivery manual'], en: ['Delivery high volume · orders lost', 'Manual delivery billing'] },
-    uses: { pt: ['Pedidos por WA · catálogo', 'Link de Pix do delivery'], es: ['Pedidos por WA · catálogo', 'Link de pago del delivery'], en: ['WA orders + catalog', 'Delivery payment link'] },
+    uses: { pt: ['Pedidos por WA · catálogo', 'Cobrança do delivery'], es: ['Pedidos por WA · catálogo', 'Cobro del delivery'], en: ['WA orders + catalog', 'Delivery payments logged'] },
     avgTicketUsd: { min: 5, max: 50 },
   },
 
@@ -225,7 +225,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'mototaxi', es: 'motociclista', en: 'motorcycle-courier' },
     plural: { pt: 'mototaxis', es: 'motociclistas', en: 'motorcycle-couriers' },
     pains: { pt: ['Corridas cobradas Pix · controle perdido', 'Combustível gasto sem registro'], es: ['Viajes cobrados Pix · control perdido', 'Combustible sin registro'], en: ['Trip payments untracked', 'Fuel expenses lost'] },
-    uses: { pt: ['Link de cobrança da corrida', 'Gasto combustível diário'], es: ['Link de cobro del viaje', 'Gasto combustible diario'], en: ['Payment link per trip', 'Daily fuel tracking'] },
+    uses: { pt: ['Cobrança da corrida', 'Gasto combustível diário'], es: ['Cobro del viaje', 'Gasto combustible diario'], en: ['Payments logged per trip', 'Daily fuel tracking'] },
     avgTicketUsd: { min: 3, max: 30 },
   },
 

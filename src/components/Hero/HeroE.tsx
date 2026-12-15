@@ -35,9 +35,9 @@ export default function HeroE({ slug, country, dict }: Props) {
 
   const demoLines: DemoLine[] = h.demo_lines ?? [
     { from: 'user', text: 'How much did I sell today?', time: '2:32 PM' },
-    { from: 'bot', text: 'You collected $2,341 today · 12 invoices pending · Want me to set up their payment links?', time: '2:32 PM' },
+    { from: 'bot', text: 'You collected $2,341 today · 12 invoices pending · Want me to set up reminders for them?', time: '2:32 PM' },
     { from: 'user', text: 'Yes', time: '2:33 PM' },
-    { from: 'bot', text: '✅ 12 links ready · just forward them', time: '2:39 PM' },
+    { from: 'bot', text: '✅ 12 reminders ready · just forward them', time: '2:39 PM' },
   ];
 
   // Demo conversation animation · sequential reveal · loop

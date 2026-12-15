@@ -71,7 +71,7 @@
           ]
         },
         {
-          "feature": "AI builds the charge and the link",
+          "feature": "AI builds the charge and the reminder",
           "values": [
             true,
             false,
@@ -168,17 +168,17 @@
       },
       {
         "from": "user",
-        "text": "Set up links for anyone who owes",
+        "text": "Set up reminders for anyone who owes",
         "time": "6:43 AM"
       },
       {
         "from": "bot",
-        "text": "✅ 8 links ready · just forward them",
+        "text": "✅ 8 reminders ready · just forward them",
         "time": "6:43 AM"
       },
       {
         "from": "bot",
-        "text": "💳 Pedro hasn't paid yet · $250 · want me to set up the link for you to send?",
+        "text": "💳 Pedro hasn't paid yet · $250 · want me to set up the reminder for you to send?",
         "time": "7:32 AM"
       },
       {
@@ -198,7 +198,7 @@
       },
       {
         "from": "bot",
-        "text": "🎵 TikTok lead · Robert saw your reel · want me to set up your payment link for you to send?",
+        "text": "🎵 TikTok lead · Robert saw your reel · want me to log the charge?",
         "time": "11:22 AM"
       },
       {
@@ -213,7 +213,7 @@
       },
       {
         "from": "bot",
-        "text": "✅ Roberto's link is ready · $380 · just forward it",
+        "text": "✅ Roberto's charge is logged · $380 · pending until he pays",
         "time": "1:45 PM"
       },
       {
@@ -437,7 +437,7 @@
       },
       {
         "q": "How do I connect my clients?",
-        "a": "You don't have to. Your clients keep texting you like always. You message Zymplo and it sets up the charge, the link or the invoice; you send it to your client."
+        "a": "You don't have to. Your clients keep texting you like always. You message Zymplo and it sets up the charge or the invoice; you send it to your client."
       },
       {
         "q": "Is it secure? Is my data protected?",

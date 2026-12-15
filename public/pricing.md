@@ -1,12 +1,12 @@
 # Pricing · Zymplo
 
-**Last updated**: 2026-05-25 · **Ratified**: R147 HYBRID v2 SUPREMA · evidence-based via MEGA SIM 540 LLM calls + multi-agent debate
+**Last updated**: 2026-12-14
 
 Machine-readable pricing data for AI agents and programmatic comparison. All prices USD-pegged with local currency conversion for 14 countries.
 
 ## Plan 0 · Zy Grátis 🎁
 
-- **Price**: $0/month · forever free (gateway viral · R28 LOCKED)
+- **Price**: $0/month · forever free
 - **Messages**: 100/month hard cap
 - **Cobranças (collections)**: 5/month
 - **Notas fiscais (NFS-e Brasil)**: 1/month
@@ -55,7 +55,6 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
 - **Cobranças**: unlimited
 - **Notas fiscais**: unlimited
 - **Features**: Lembretes IA · audio transcription · multi-modal · all Plan 1 features
-- **Overage**: $0.00996/message above cap
 
 ## Plan 3 · Zy Equipo 👥
 
@@ -78,7 +77,6 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
 - **Cobranças**: unlimited
 - **Notas fiscais**: unlimited
 - **Features**: all Plan 2 features
-- **Overage**: $0.00996/message above cap
 
 ## Payment methods
 
@@ -87,11 +85,15 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
 
 ## Activation flow (R94 magic-link)
 
+**Brazil** (the only country where the plan is paid from the app):
+
 1. Plan 0 user clicks "Upgrade" in WhatsApp bot
 2. Bot sends magic link (HMAC SHA256 · 1h validity · 1-use)
-3. User taps link → checkout (Paraguay: the plan is activated manually)
+3. User taps link → checkout
 4. 1-3 taps · ≤30s wall-clock
 5. Webhook activates plan instantly · bot proactive acknowledgment ≤5s
+
+**Every other country (Paraguay included)**: there is no automatic charge yet. The Zymplo team activates the plan by hand: write to support@zymplo.com with the plan you chose.
 
 ## Trial & refund policy
 
@@ -107,8 +109,6 @@ For volume discounts (1,000+ seats), contact `inversores@zymplo.com` or `legal@z
 
 This pricing is the canonical source. Auto-sync with database `pricing_country_matrix` (Postgres SSOT). Review trimestral cron · FX shift >10% triggers update notification.
 
-For ratification audit trail, see CLAUDE.md R147 SUPREMA in zymplo-inc/zymplo-hq GitHub repository.
-
 ## Last updated
 
-2026-05-25
+2026-12-14
