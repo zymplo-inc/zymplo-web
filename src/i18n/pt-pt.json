@@ -11,17 +11,16 @@
   },
   "hero": {
     "eyebrow": "Deixa com o Zymplo",
-    "headline_a": "O Zymplo cobra, lembra e emite a fatura.",
+    "headline_a": "O Zymplo cobra, lembra e organiza.",
     "headline_b": "O teu WhatsApp agora fecha o serviço.",
     "headline_c": "Tu trabalhas. O Zymplo cobra.",
     "rotate": [
       "O Zymplo cobra por ti",
-      "O Zymplo emite a fatura no chat",
       "O Zymplo anota o horário",
       "O Zymplo diz-te quanto entrou"
     ],
-    "subline": "Cobrado, agendado e com fatura. Tu só conversas.",
-    "subline_premium": "Cobrança, fatura e agenda: o Zymplo trata e avisa-te no WhatsApp.",
+    "subline": "Cobrado e agendado. Tu só conversas.",
+    "subline_premium": "Cobrança e agenda: o Zymplo trata e avisa-te no WhatsApp.",
     "subline_bold": "O Zymplo trata das tuas cobranças. Tu recuperas o teu tempo.",
     "trust": "Feito para eletricistas, canalizadores, cabeleireiras",
     "persona_badge": "exemplo",
@@ -29,8 +28,8 @@
     "cta_microcopy": "Grátis para sempre · começa no primeiro 'olá'",
     "stats": [
       {
-        "value": "14",
-        "label": "países"
+        "value": "13",
+        "label": "países · Portugal, em breve"
       },
       {
         "value": "24/7",
@@ -80,24 +79,6 @@
           ]
         },
         {
-          "feature": "fatura em 3 segundos",
-          "values": [
-            true,
-            true,
-            false,
-            false
-          ]
-        },
-        {
-          "feature": "Feito pra tu · Receita · IRS",
-          "values": [
-            true,
-            true,
-            false,
-            false
-          ]
-        },
-        {
           "feature": "Agenda + lembretes inteligentes",
           "values": [
             true,
@@ -138,11 +119,6 @@
         "icon": "💰",
         "title": "Cobra por ti",
         "desc": "Regista cada cobrança e diz-te quem te deve"
-      },
-      {
-        "icon": "📄",
-        "title": "Emite a fatura",
-        "desc": "Pronta no chat em segundos"
       },
       {
         "icon": "📊",
@@ -217,11 +193,6 @@
         "time": "13:45"
       },
       {
-        "from": "bot",
-        "text": "🧾 Quando o Roberto pagar, avisa-me e monto a fatura",
-        "time": "14:32"
-      },
-      {
         "from": "user",
         "text": "Marca Pedro · sexta 9h",
         "time": "15:08"
@@ -248,7 +219,7 @@
       },
       {
         "from": "bot",
-        "text": "Hoje: € 1.250 · 6 fatura · 3 leads · +18% vs ontem 📈",
+        "text": "Hoje: € 1.250 · 6 cobranças · 3 leads · +18% vs ontem 📈",
         "time": "18:42"
       },
       {
@@ -303,7 +274,7 @@
       }
     ],
     "tagline_warm": "O Zymplo trata das tuas cobranças. Tu recuperas o teu tempo.",
-    "trust_strip_label": "14 PAÍSES · 1 MESMO BOT",
+    "trust_strip_label": "13 PAÍSES · PORTUGAL, EM BREVE · 1 MESMO BOT",
     "cta_micro_main": "Grátis para sempre",
     "cta_micro_sub": "Começa no primeiro 'olá'",
     "cta_app": "Baixe o app"
@@ -321,15 +292,7 @@
       },
       {
         "from": "bot",
-        "text": "Anotei! ✅ €480 de Maria — venda registrada. Quer emitir fatura?"
-      },
-      {
-        "from": "user",
-        "text": "Pode emitir sim"
-      },
-      {
-        "from": "bot",
-        "text": "Pronto, fatura #00231 montada para a Maria 🧾"
+        "text": "Anotei! ✅ €480 de Maria — venda registrada."
       }
     ]
   },
@@ -340,11 +303,6 @@
         "icon": "💰",
         "title": "Cobra por ti",
         "desc": "Regista cada cobrança e diz-te quem te deve."
-      },
-      {
-        "icon": "🧾",
-        "title": "Emite a fatura",
-        "desc": "Pronta no chat em segundos."
       },
       {
         "icon": "📊",
@@ -372,10 +330,8 @@
       "Gastos",
       "Receitas",
       "Resumos",
-      "fatura",
       "Pagamentos",
       "Cobranças",
-      "IRS",
       "Moeda",
       "Cripto",
       "Áudio",
@@ -405,18 +361,15 @@
     "cta_secondary": "",
     "features_free": [
       "100 mensagens/mês",
-      "5 cobranças",
-      "1 nota"
+      "5 cobranças"
     ],
     "features_starter": [
       "500 mensagens/mês",
-      "20 cobranças",
-      "10 notas"
+      "20 cobranças"
     ],
     "features_pro": [
       "1500 mensagens/mês",
       "Cobranças ilimitadas",
-      "Notas ilimitadas",
       "Lembretes IA"
     ],
     "features_gold": [
@@ -436,7 +389,7 @@
       },
       {
         "q": "Como conecto meus clientes?",
-        "a": "Não precisas de ligar ninguém. Os teus clientes continuam a escrever-te como sempre. Falas com o Zymplo e ele monta a cobrança ou a fatura; quem envia ao cliente és tu."
+        "a": "Não precisas de ligar ninguém. Os teus clientes continuam a escrever-te como sempre. Falas com o Zymplo e ele monta a cobrança; quem envia ao cliente és tu."
       },
       {
         "q": "É seguro? Meus dados ficam protegidos?",
@@ -505,14 +458,6 @@
         "color": "#623AE6"
       },
       {
-        "initials": "RC",
-        "name_short": "Raimundo C.",
-        "role": "Encanador · Recife",
-        "quote": "fatura em 3 segundos. Não acreditei até ver.",
-        "metric": "+€ 3.500/mo",
-        "color": "#1E4AD4"
-      },
-      {
         "initials": "AM",
         "name_short": "Ana M.",
         "role": "Confeiteira · Curitiba",
@@ -547,7 +492,7 @@
   "chat_widget": {
     "title": "Falar com a Zymplo",
     "persona": "Zé · sua secretária IA",
-    "greeting": "Oi! Sou o Zé, sua secretária IA. Posso te ajudar com cobranças, fatura, agenda e mais. O que tu precisa?",
+    "greeting": "Oi! Sou o Zé, sua secretária IA. Posso te ajudar com cobranças, agenda e mais. O que tu precisa?",
     "tagline": "Resposta no seu WhatsApp · 100% grátis",
     "ask_placeholder": "Pergunte qualquer coisa…",
     "quick": [
@@ -611,15 +556,11 @@
       },
       {
         "icon": "🇧🇷",
-        "text": "Feito no Portugal"
+        "text": "Feito para Portugal · em breve"
       },
       {
         "icon": "🌎",
-        "text": "14 países · 3 idiomas"
-      },
-      {
-        "icon": "🧾",
-        "text": "Recibo na hora"
+        "text": "13 países · Portugal, em breve · 3 idiomas"
       }
     ]
   },
@@ -686,7 +627,7 @@
       {
         "n": "2",
         "title": "O Zymplo faz",
-        "desc": "Cobra, agenda ou emite a fatura. E avisa-te quando está feito."
+        "desc": "Cobra e agenda. E avisa-te quando está feito."
       },
       {
         "n": "✓",

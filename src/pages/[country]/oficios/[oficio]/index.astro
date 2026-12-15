@@ -6,7 +6,8 @@
  */
 import CountryLayout from '@layouts/CountryLayout.astro';
 import { COUNTRIES, COUNTRY_SLUGS, waNumberFor, type CountrySlug } from '@data/countries';
-import { OFICIOS, OFICIO_SLUGS, getLang, type OficioSlug } from '@data/oficios';
+import { OFICIOS, OFICIO_SLUGS, getLang, quitarPromesasDeNota, type OficioSlug } from '@data/oficios';
+import { planAMano } from '@data/alcanceHoy';
 
 export function getStaticPaths() {
   const paths: { params: { country: CountrySlug; oficio: OficioSlug } }[] = [];
@@ -24,8 +25,11 @@ const o = OFICIOS[oficioSlug];
 const lang = getLang(slug);
 const name = o.name[lang];
 const plural = o.plural[lang];
-const pains = o.pains[lang];
-const uses = o.uses[lang];
+// D-C1751 (decisión 4): AR, US y PT no tienen ruta de emisión; ahí no se escribe la promesa de emitir ni de la factura.
+const pains = quitarPromesasDeNota(o.pains[lang], slug);
+const uses = quitarPromesasDeNota(o.uses[lang], slug);
+// D-C1751 (decisión 8): fuera de Brasil el plan lo activa el equipo a mano.
+const aMano = planAMano(slug);
 
 const headers = {
   pt: {
@@ -161,6 +165,7 @@ const waMsg = encodeURIComponent(lang === 'pt' ? `Oi · sou ${name} em ${c.name}
           <div class="text-sm opacity-70">3.500 msg/mes</div>
         </div>
       </div>
+      {aMano && <p class="mt-6 text-sm opacity-80" data-plan-a-mano>{aMano}</p>}
       <p class="mt-8 text-sm opacity-70">{h.canonicalNote}</p>
     </div>
   </section>

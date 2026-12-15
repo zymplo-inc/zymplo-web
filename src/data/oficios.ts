@@ -40,9 +40,9 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
       en: ['Clients forget to pay', "Don't issue invoices", 'Lose jobs via phone', "Don't know monthly income"],
     },
     uses: {
-      pt: ['Cobrança da instalação', 'Emitir NFS-e em 30s', 'Lembrar visita técnica', 'Resumo financeiro fim de mês'],
-      es: ['Cobro de la instalación', 'Emitir comprobante en 30s', 'Recordar visita técnica', 'Resumen mensual financiero'],
-      en: ['Payments logged per installation', 'Issue invoice in 30s', 'Schedule service visits', 'Monthly income summary'],
+      pt: ['Cobrança da instalação', 'Preparar a NFS-e da instalação', 'Lembrar visita técnica', 'Resumo financeiro fim de mês'],
+      es: ['Cobro de la instalación', 'Preparar el comprobante de la instalación', 'Recordar visita técnica', 'Resumen mensual financiero'],
+      en: ['Payments logged per installation', 'Prepare the installation invoice', 'Schedule service visits', 'Monthly income summary'],
     },
     avgTicketUsd: { min: 30, max: 300 },
   },
@@ -56,9 +56,9 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
       en: ['Clients pay late', 'Forget given quotes', 'Miss after-hours emergencies', 'No invoice clients complain'],
     },
     uses: {
-      pt: ['Orçamento por WhatsApp', 'Cobrança da urgência', 'Comprovante MEI imediato', 'Agenda visitas técnicas'],
-      es: ['Presupuesto por WhatsApp', 'Cobro de la urgencia', 'Comprobante inmediato', 'Agenda visitas técnicas'],
-      en: ['Quote via WhatsApp', 'Payments logged per emergency', 'Instant invoice', 'Schedule visits'],
+      pt: ['Orçamento por WhatsApp', 'Cobrança da urgência', 'Preparar o comprovante MEI', 'Agenda visitas técnicas'],
+      es: ['Presupuesto por WhatsApp', 'Cobro de la urgencia', 'Preparar el comprobante', 'Agenda visitas técnicas'],
+      en: ['Quote via WhatsApp', 'Payments logged per emergency', 'Prepare the invoice', 'Schedule visits'],
     },
     avgTicketUsd: { min: 25, max: 250 },
   },
@@ -72,9 +72,9 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
       en: ['Long jobs · partial billing', 'Clients want invoice you skip', 'Missing materials', 'No expense tracking'],
     },
     uses: {
-      pt: ['Cobrar parcelas por etapa', 'Emitir NFS-e da obra', 'Registrar gasto material', 'Resumo mensal entrada/saída'],
-      es: ['Cobrar parcial por etapa', 'Emitir comprobante de obra', 'Registrar gasto material', 'Resumen mensual'],
-      en: ['Bill in stages', 'Issue job invoices', 'Track materials', 'Monthly summary'],
+      pt: ['Cobrar parcelas por etapa', 'Preparar a NFS-e da obra', 'Registrar gasto material', 'Resumo mensal entrada/saída'],
+      es: ['Cobrar parcial por etapa', 'Preparar el comprobante de obra', 'Registrar gasto material', 'Resumen mensual'],
+      en: ['Bill in stages', 'Prepare job invoices', 'Track materials', 'Monthly summary'],
     },
     avgTicketUsd: { min: 100, max: 5000 },
   },
@@ -83,7 +83,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'pintor', es: 'pintor', en: 'painter' },
     plural: { pt: 'pintores', es: 'pintores', en: 'painters' },
     pains: { pt: ['Tinta paga adiantado · cliente atrasa', 'Sem nota perdo cliente PJ', 'Não sei lucro real'], es: ['Pintura paga adelantado · cliente atrasa', 'Sin comprobante pierdo cliente B2B', 'No sé ganancia real'], en: ['Paint paid upfront · client delays', 'No invoice lose corporate clients', 'No real profit visibility'] },
-    uses: { pt: ['Cobrar 50% antes · 50% após', 'NFS-e instantânea', 'Lucro pintura por m²'], es: ['Cobrar 50% antes · 50% después', 'Comprobante instantáneo', 'Margen por m²'], en: ['50% upfront · 50% on completion', 'Instant invoice', 'Margin per sqm'] },
+    uses: { pt: ['Cobrar 50% antes · 50% após', 'Preparar a NFS-e', 'Lucro pintura por m²'], es: ['Cobrar 50% antes · 50% después', 'Preparar el comprobante', 'Margen por m²'], en: ['50% upfront · 50% on completion', 'Prepare the invoice', 'Margin per sqm'] },
     avgTicketUsd: { min: 50, max: 500 },
   },
   'marceneiro': {
@@ -91,7 +91,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'marceneiro', es: 'carpintero', en: 'carpenter' },
     plural: { pt: 'marceneiros', es: 'carpinteros', en: 'carpenters' },
     pains: { pt: ['Móveis sob medida · cliente desiste', 'Sinal pequeno · risco', 'Nota difícil para PF'], es: ['Muebles a medida · cliente abandona', 'Seña pequeña · riesgo', 'Comprobante difícil para PF'], en: ['Custom furniture · clients ghost', 'Small deposits · risky', 'Hard to invoice individuals'] },
-    uses: { pt: ['Sinal 30% via Pix', 'Orçamento + 3D por WA', 'NFS-e MEI direto'], es: ['Seña 30% anotada en el chat', 'Presupuesto + render 3D por WA', 'Comprobante directo'], en: ['30% deposit tracked in the chat', '3D render quote via WA', 'Direct invoice'] },
+    uses: { pt: ['Sinal 30% via Pix', 'Orçamento + 3D por WA', 'Preparar a NFS-e MEI'], es: ['Seña 30% anotada en el chat', 'Presupuesto + render 3D por WA', 'Preparar el comprobante'], en: ['30% deposit tracked in the chat', '3D render quote via WA', 'Prepare the invoice'] },
     avgTicketUsd: { min: 100, max: 2000 },
   },
   'gesseiro': {
@@ -99,7 +99,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'gesseiro', es: 'enlucidor', en: 'plasterer' },
     plural: { pt: 'gesseiros', es: 'enlucidores', en: 'plasterers' },
     pains: { pt: ['Cliente PJ pede nota', 'Forro paga em 30 dias · esqueço'], es: ['Cliente empresa pide comprobante', 'Cliente paga en 30 días · olvido'], en: ['Corporate clients need invoices', 'Net-30 payments forgotten'] },
-    uses: { pt: ['Emitir NFS-e MEI', 'Lembrete cobrança 30d'], es: ['Emitir comprobante', 'Recordatorio cobro a 30d'], en: ['Issue invoice', '30-day payment reminders'] },
+    uses: { pt: ['Preparar a NFS-e MEI', 'Lembrete cobrança 30d'], es: ['Preparar el comprobante', 'Recordatorio cobro a 30d'], en: ['Prepare the invoice', '30-day payment reminders'] },
     avgTicketUsd: { min: 40, max: 400 },
   },
   'serralheiro': {
@@ -224,7 +224,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     slug: 'mototaxi', emoji: '🛵', category: 'auto',
     name: { pt: 'mototaxi', es: 'motociclista', en: 'motorcycle-courier' },
     plural: { pt: 'mototaxis', es: 'motociclistas', en: 'motorcycle-couriers' },
-    pains: { pt: ['Corridas cobradas Pix · controle perdido', 'Combustível gasto sem registro'], es: ['Viajes cobrados Pix · control perdido', 'Combustible sin registro'], en: ['Trip payments untracked', 'Fuel expenses lost'] },
+    pains: { pt: ['Corridas cobradas Pix · controle perdido', 'Combustível gasto sem registro'], es: ['Viajes cobrados en efectivo o transferencia · control perdido', 'Combustible sin registro'], en: ['Trip payments untracked', 'Fuel expenses lost'] },
     uses: { pt: ['Cobrança da corrida', 'Gasto combustível diário'], es: ['Cobro del viaje', 'Gasto combustible diario'], en: ['Payments logged per trip', 'Daily fuel tracking'] },
     avgTicketUsd: { min: 3, max: 30 },
   },
@@ -287,7 +287,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'fotógrafo', es: 'fotógrafo', en: 'photographer' },
     plural: { pt: 'fotógrafos', es: 'fotógrafos', en: 'photographers' },
     pains: { pt: ['Casamentos · pacote alto · cliente cancela', 'Edição entrega 30d · paga só após'], es: ['Bodas · paquete alto · cliente cancela', 'Edición entrega 30d · paga solo después'], en: ['Weddings · high package · cancellations', 'Editing 30d · paid only after delivery'] },
-    uses: { pt: ['Sinal 30% casamento', 'Cobrar 50% antes edição', 'Emitir NFS-e MEI'], es: ['Seña 30% bodas', 'Cobrar 50% antes edición', 'Emitir comprobante'], en: ['30% wedding deposit', '50% before editing', 'Issue invoice'] },
+    uses: { pt: ['Sinal 30% casamento', 'Cobrar 50% antes edição', 'Preparar a NFS-e MEI'], es: ['Seña 30% bodas', 'Cobrar 50% antes edición', 'Preparar el comprobante'], en: ['30% wedding deposit', '50% before editing', 'Prepare the invoice'] },
     avgTicketUsd: { min: 50, max: 3000 },
   },
 };
@@ -303,4 +303,31 @@ export function getLang(countrySlug: string): 'pt' | 'es' | 'en' {
   if (countrySlug === 'br') return 'pt';
   if (countrySlug === 'us') return 'en';
   return 'es';
+}
+
+// G612 · D-C1751 (decisión 4): Argentina, Estados Unidos y Portugal no tienen ruta de emisión de notas o facturas en la app.
+// Estas frases (dolores y usos) hablan de emitir o de la factura: en esos tres países no se escriben.
+const PROMESAS_DE_NOTA = new Set<string>([
+  'No emito factura',
+  "Don't issue invoices",
+  'Preparar el comprobante de la instalación',
+  'Prepare the installation invoice',
+  'Sin comprobante cliente reclama',
+  'No invoice clients complain',
+  'Preparar el comprobante',
+  'Prepare the invoice',
+  'Cliente quiere comprobante no doy',
+  'Clients want invoice you skip',
+  'Preparar el comprobante de obra',
+  'Prepare job invoices',
+  'Sin comprobante pierdo cliente B2B',
+  'No invoice lose corporate clients',
+  'Comprobante difícil para PF',
+  'Hard to invoice individuals',
+  'Cliente empresa pide comprobante',
+  'Corporate clients need invoices',
+  'Repuestos sin comprobante · gasto invisible',
+]);
+export function quitarPromesasDeNota(lista: string[], countrySlug: string): string[] {
+  return ['ar', 'us', 'pt'].includes(countrySlug) ? lista.filter((s) => !PROMESAS_DE_NOTA.has(s)) : lista;
 }

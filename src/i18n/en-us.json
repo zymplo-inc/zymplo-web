@@ -11,17 +11,16 @@
   },
   "hero": {
     "eyebrow": "Leave it to Zymplo",
-    "headline_a": "Zymplo collects, reminds and invoices.",
+    "headline_a": "Zymplo collects, reminds and organizes.",
     "headline_b": "Your WhatsApp now closes the job.",
     "headline_c": "You do the work. Zymplo collects.",
     "rotate": [
       "Zymplo collects for you",
-      "Zymplo sends the invoice in chat",
       "Zymplo books the appointment",
       "Zymplo tells you what came in"
     ],
-    "subline": "Collected, booked, invoiced. You just chat.",
-    "subline_premium": "Payments, invoices and scheduling: Zymplo does it and pings you on WhatsApp.",
+    "subline": "Collected and booked. You just chat.",
+    "subline_premium": "Payments and scheduling: Zymplo does it and pings you on WhatsApp.",
     "subline_bold": "Zymplo keeps track of your payments. You get your time back.",
     "trust": "Built for electricians, plumbers, hair stylists",
     "persona_badge": "example",
@@ -29,8 +28,8 @@
     "cta_microcopy": "Free forever · starts with your first 'hi'",
     "stats": [
       {
-        "value": "14",
-        "label": "countries"
+        "value": "13",
+        "label": "countries · Portugal coming soon"
       },
       {
         "value": "24/7",
@@ -80,24 +79,6 @@
           ]
         },
         {
-          "feature": "Invoice in 3 seconds",
-          "values": [
-            true,
-            true,
-            false,
-            false
-          ]
-        },
-        {
-          "feature": "Built for small biz · IRS · 50-state tax",
-          "values": [
-            true,
-            true,
-            false,
-            false
-          ]
-        },
-        {
           "feature": "AI schedule + reminders",
           "values": [
             true,
@@ -140,11 +121,6 @@
         "desc": "Logs every charge, tells you who owes you"
       },
       {
-        "icon": "📄",
-        "title": "Sends the invoice",
-        "desc": "Ready in chat"
-      },
-      {
         "icon": "📊",
         "title": "Tells you what came in",
         "desc": "And who still owes you · just ask"
@@ -163,7 +139,7 @@
       },
       {
         "from": "bot",
-        "text": "Morning! 4 appts + 8 pending invoices · taxes due tomorrow 🔔",
+        "text": "Morning! 4 appts + 8 pending payments · taxes due tomorrow 🔔",
         "time": "6:42 AM"
       },
       {
@@ -217,11 +193,6 @@
         "time": "1:45 PM"
       },
       {
-        "from": "bot",
-        "text": "🧾 When Roberto pays, tell me and I'll set up the invoice",
-        "time": "2:32 PM"
-      },
-      {
         "from": "user",
         "text": "Add Pedro Sosa · Friday 9am",
         "time": "3:08 PM"
@@ -248,7 +219,7 @@
       },
       {
         "from": "bot",
-        "text": "Today: $1,250 · 6 invoices · 3 new leads · +18% vs yesterday 📈",
+        "text": "Today: $1,250 · 6 payments · 3 new leads · +18% vs yesterday 📈",
         "time": "6:42 PM"
       },
       {
@@ -298,12 +269,12 @@
       },
       {
         "from": "bot",
-        "text": "Sleep well! 4 appts + 5 invoices tomorrow 😴",
+        "text": "Sleep well! 4 appts + 5 payments tomorrow 😴",
         "time": "11:14 PM"
       }
     ],
     "tagline_warm": "Zymplo keeps track of your payments. You get your time back.",
-    "trust_strip_label": "14 COUNTRIES · 1 SAME BOT",
+    "trust_strip_label": "13 COUNTRIES · PORTUGAL COMING SOON · 1 SAME BOT",
     "cta_micro_main": "Free forever",
     "cta_micro_sub": "Starts with your first 'hi'",
     "cta_app": "Get the app"
@@ -321,15 +292,7 @@
       },
       {
         "from": "bot",
-        "text": "Logged! ✅ $480 from Maria. Want me to send an invoice?"
-      },
-      {
-        "from": "user",
-        "text": "Yes please"
-      },
-      {
-        "from": "bot",
-        "text": "Done, invoice #00231 set up for Maria 🧾"
+        "text": "Logged! ✅ $480 from Maria."
       }
     ]
   },
@@ -340,11 +303,6 @@
         "icon": "💰",
         "title": "Collects for you",
         "desc": "Logs every charge and tells you who owes you."
-      },
-      {
-        "icon": "🧾",
-        "title": "Sends the invoice",
-        "desc": "Ready in chat in seconds."
       },
       {
         "icon": "📊",
@@ -372,7 +330,6 @@
       "Expenses",
       "Income",
       "Summaries",
-      "Invoices",
       "Payments",
       "Collections",
       "Taxes",
@@ -406,18 +363,15 @@
     "cta_secondary": "Learn more",
     "features_free": [
       "100 messages/month",
-      "5 payments",
-      "1 note"
+      "5 payments"
     ],
     "features_starter": [
       "500 messages/month",
-      "20 payments",
-      "10 notes"
+      "20 payments"
     ],
     "features_pro": [
       "1500 messages/month",
       "Unlimited payments",
-      "Unlimited notes",
       "AI reminders"
     ],
     "features_gold": [
@@ -437,7 +391,7 @@
       },
       {
         "q": "How do I connect my clients?",
-        "a": "You don't have to. Your clients keep texting you like always. You message Zymplo and it sets up the charge or the invoice; you send it to your client."
+        "a": "You don't have to. Your clients keep texting you like always. You message Zymplo and it sets up the charge; you send it to your client."
       },
       {
         "q": "Is it secure? Is my data protected?",
@@ -457,7 +411,7 @@
   "chat_widget": {
     "title": "Chat with Zymplo",
     "persona": "Zé · your AI secretary",
-    "greeting": "Hi! I'm Zé, your AI secretary. I can help with invoicing, payments, scheduling and more. What do you need?",
+    "greeting": "Hi! I'm Zé, your AI secretary. I can help with payments, scheduling and more. What do you need?",
     "tagline": "Reply on your WhatsApp · 100% free",
     "ask_placeholder": "Ask anything…",
     "quick": [
@@ -521,11 +475,7 @@
       },
       {
         "icon": "🌎",
-        "text": "14 countries · 3 languages"
-      },
-      {
-        "icon": "🧾",
-        "text": "Receipts in seconds"
+        "text": "13 countries · Portugal coming soon · 3 languages"
       }
     ]
   },
@@ -631,14 +581,6 @@
         "color": "#623AE6"
       },
       {
-        "initials": "JR",
-        "name_short": "Jose R.",
-        "role": "Plumber · LA",
-        "quote": "Invoice in 3 seconds. Believed it when I saw it.",
-        "metric": "+$3,500/mo",
-        "color": "#1E4AD4"
-      },
-      {
         "initials": "AB",
         "name_short": "Anna B.",
         "role": "Baker · Chicago",
@@ -681,7 +623,7 @@
       {
         "n": "2",
         "title": "Zymplo does it",
-        "desc": "Collects, books or invoices. Pings you when it's done."
+        "desc": "Collects and books. Pings you when it's done."
       },
       {
         "n": "✓",

@@ -1,6 +1,7 @@
 ---
 import '../styles/tokens.css';
 import { getCountry, type CountrySlug, COUNTRY_SLUGS, EU_SLUGS, waLink } from '@data/countries';
+import { planAMano } from '@data/alcanceHoy';
 import { getDict } from '@i18n/index';
 import LangSwitcher from '@components/LangSwitcher/LangSwitcher.tsx';
 import CookieBanner from '@components/CookieBanner/CookieBanner.tsx';
@@ -16,6 +17,8 @@ const { slug, title, description, ogImage, canonical: canonicalProp } = Astro.pr
 const country = getCountry(slug)!;
 const dict = getDict(slug);
 const isEU = EU_SLUGS.includes(slug);
+// D-C1751 (decisión 8): el aviso del plan a mano también va en la respuesta de precios que leen los buscadores.
+const aMano = planAMano(slug);
 
 const headlineC = (dict.hero as any).headline_c ?? dict.hero.eyebrow;
 const subAI = (dict.hero as any).subheadline_ai ?? dict.hero.subline;
@@ -110,7 +113,8 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
         { "@type": "PropertyValue", propertyID: "DUNS", value: "145007664" },
         { "@type": "PropertyValue", propertyID: "EIN", value: "30-1486305" }
       ],
-      areaServed: COUNTRY_SLUGS.map((s) => ({ "@type": "Country", name: getCountry(s)!.name })),
+      // D-C1751 (decisión 5): Portugal todavía no está lanzado, no se declara como zona servida.
+      areaServed: COUNTRY_SLUGS.filter((s) => s !== 'pt').map((s) => ({ "@type": "Country", name: getCountry(s)!.name })),
       knowsLanguage: ["es", "pt-BR", "en"],
       sameAs: [
         "https://linkedin.com/company/zymplo",
@@ -174,7 +178,7 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
         {
           "@type": "Question",
           name: country.locale.startsWith("pt") ? "Quanto custa Zymplo?" : (country.locale.startsWith("en") ? "How much does Zymplo cost?" : "¿Cuánto cuesta Zymplo?"),
-          acceptedAnswer: { "@type": "Answer", text: country.locale.startsWith("pt") ? `Plano Grátis · ${country.pricing.free}. Starter ${country.pricing.starter}/mes · Pro ${country.pricing.pro}/mes · Equipo ${country.pricing.gold}/mes.` : (country.locale.startsWith("en") ? `Free plan · ${country.pricing.free}. Starter ${country.pricing.starter}/mo · Pro ${country.pricing.pro}/mo · Team ${country.pricing.gold}/mo.` : `Plan Grátis · ${country.pricing.free}. Starter ${country.pricing.starter}/mes · Pro ${country.pricing.pro}/mes · Equipo ${country.pricing.gold}/mes.`) }
+          acceptedAnswer: { "@type": "Answer", text: country.locale.startsWith("pt") ? `Plano Grátis · ${country.pricing.free}. Starter ${country.pricing.starter}/mes · Pro ${country.pricing.pro}/mes · Equipo ${country.pricing.gold}/mes.${aMano ? ' ' + aMano : ''}` : (country.locale.startsWith("en") ? `Free plan · ${country.pricing.free}. Starter ${country.pricing.starter}/mo · Pro ${country.pricing.pro}/mo · Team ${country.pricing.gold}/mo.${aMano ? ' ' + aMano : ''}` : `Plan Grátis · ${country.pricing.free}. Starter ${country.pricing.starter}/mes · Pro ${country.pricing.pro}/mes · Equipo ${country.pricing.gold}/mes.${aMano ? ' ' + aMano : ''}`) }
         },
         {
           "@type": "Question",
@@ -205,7 +209,7 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
         { "@type": "HowToStep", position: 1, name: country.locale.startsWith("pt") ? "Abra WhatsApp" : (country.locale.startsWith("en") ? "Open WhatsApp" : "Abrí WhatsApp"), text: country.locale.startsWith("pt") ? "Abra o aplicativo WhatsApp que você já usa." : (country.locale.startsWith("en") ? "Open the WhatsApp app you already use." : "Abrí el WhatsApp que ya usás.") },
         { "@type": "HowToStep", position: 2, name: country.locale.startsWith("pt") ? "Envie mensagem" : (country.locale.startsWith("en") ? "Send message" : "Mandá mensaje"), text: country.locale.startsWith("pt") ? "Envie 'oi' para o número Zymplo." : (country.locale.startsWith("en") ? "Send 'hi' to the Zymplo number." : "Mandá 'hola' al número de Zymplo.") },
         { "@type": "HowToStep", position: 3, name: country.locale.startsWith("pt") ? "Receba boas-vindas" : (country.locale.startsWith("en") ? "Get welcome" : "Recibí bienvenida"), text: country.locale.startsWith("pt") ? "Zy te apresenta as ferramentas em 15 segundos." : (country.locale.startsWith("en") ? "Zy introduces the tools in 15 seconds." : "Zy te presenta las herramientas en 15 segundos.") },
-        { "@type": "HowToStep", position: 4, name: country.locale.startsWith("pt") ? "Comece a usar" : (country.locale.startsWith("en") ? "Start using" : "Empezá a usar"), text: country.locale.startsWith("pt") ? "Registre cobranças · gastos · NFS-e por WhatsApp." : (country.locale.startsWith("en") ? "Track collections · expenses · invoices via WhatsApp." : "Registrá cobranzas · gastos · comprobantes por WhatsApp.") }
+        { "@type": "HowToStep", position: 4, name: country.locale.startsWith("pt") ? "Comece a usar" : (country.locale.startsWith("en") ? "Start using" : "Empezá a usar"), text: country.locale.startsWith("pt") ? "Registre cobranças e gastos por WhatsApp." : (country.locale.startsWith("en") ? "Track collections and expenses via WhatsApp." : "Registrá cobranzas y gastos por WhatsApp.") }
       ]
     })} />
 

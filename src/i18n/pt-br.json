@@ -11,17 +11,17 @@
   },
   "hero": {
     "eyebrow": "Deixa com o Zymplo",
-    "headline_a": "O Zymplo cobra, lembra e emite a nota.",
+    "headline_a": "O Zymplo cobra, lembra e organiza.",
     "headline_b": "Seu WhatsApp agora fecha o serviço.",
     "headline_c": "Você trabalha. O Zymplo cobra.",
     "rotate": [
       "O Zymplo cobra por você",
-      "O Zymplo emite a nota no chat",
+      "O Zymplo prepara a nota no chat",
       "O Zymplo anota o horário",
       "O Zymplo te diz quanto entrou"
     ],
-    "subline": "Cobrado, agendado e com nota. Você só conversa.",
-    "subline_premium": "Cobrança, nota, agenda e DAS: o Zymplo faz e te avisa no WhatsApp.",
+    "subline": "Cobrado, agendado e com a nota preparada. Você só conversa.",
+    "subline_premium": "Cobrança, nota preparada, agenda e DAS: o Zymplo faz e te avisa no WhatsApp.",
     "subline_bold": "O Zymplo cuida das suas cobranças. Você recupera seu tempo.",
     "trust": "Feito pra eletricista, encanador, cabeleireira",
     "persona_badge": "exemplo",
@@ -29,8 +29,8 @@
     "cta_microcopy": "Grátis para sempre · começa no primeiro 'oi'",
     "stats": [
       {
-        "value": "14",
-        "label": "países"
+        "value": "13",
+        "label": "países · Portugal em breve"
       },
       {
         "value": "24/7",
@@ -80,7 +80,7 @@
           ]
         },
         {
-          "feature": "NFS-e em 3 segundos",
+          "feature": "A IA prepara a NFS-e",
           "values": [
             true,
             true,
@@ -89,7 +89,7 @@
           ]
         },
         {
-          "feature": "Feito pra você · Receita · DAS",
+          "feature": "Prepara a nota e lembra o DAS",
           "values": [
             true,
             true,
@@ -150,8 +150,8 @@
       },
       {
         "icon": "📄",
-        "title": "Emite a nota",
-        "desc": "NFS-e pronta no chat · com o seu certificado digital"
+        "title": "Prepara a nota",
+        "desc": "Deixa a nota pronta no chat, pra você mandar"
       },
       {
         "icon": "🤝",
@@ -227,7 +227,7 @@
       },
       {
         "from": "bot",
-        "text": "🧾 Quando o Roberto pagar, me avisa e eu monto a NFS-e",
+        "text": "🧾 Quando o Roberto pagar, me avisa e eu preparo a NFS-e",
         "time": "14:32"
       },
       {
@@ -257,7 +257,7 @@
       },
       {
         "from": "bot",
-        "text": "Hoje: R$ 1.250 · 6 NFS-e · 3 leads · +18% vs ontem 📈",
+        "text": "Hoje: R$ 1.250 · 6 cobranças · 3 leads · +18% vs ontem 📈",
         "time": "18:42"
       },
       {
@@ -312,7 +312,7 @@
       }
     ],
     "tagline_warm": "O Zymplo cuida das suas cobranças. Você recupera seu tempo.",
-    "trust_strip_label": "14 PAÍSES · 1 MESMO BOT",
+    "trust_strip_label": "13 PAÍSES · PORTUGAL EM BREVE · 1 MESMO BOT",
     "cta_micro_main": "Grátis para sempre",
     "cta_micro_sub": "Começa no primeiro 'oi'",
     "cta_app": "Baixe o app"
@@ -330,15 +330,15 @@
       },
       {
         "from": "bot",
-        "text": "Anotei! ✅ R$480 de Maria — venda registrada. Quer emitir NFS-e?"
+        "text": "Anotei! ✅ R$480 de Maria — venda registrada. Quer que eu prepare a NFS-e?"
       },
       {
         "from": "user",
-        "text": "Pode emitir sim"
+        "text": "Pode preparar sim"
       },
       {
         "from": "bot",
-        "text": "Pronto, NFS-e #00231 montada pra Maria 🧾"
+        "text": "Pronto, a NFS-e da Maria está preparada 🧾"
       }
     ]
   },
@@ -352,8 +352,8 @@
       },
       {
         "icon": "🧾",
-        "title": "Emite a NFS-e",
-        "desc": "Nota pronta no chat em segundos, com o seu certificado digital."
+        "title": "Prepara a NFS-e",
+        "desc": "Deixa a nota pronta no chat, pra você mandar."
       },
       {
         "icon": "📊",
@@ -381,10 +381,10 @@
       "Gastos",
       "Receitas",
       "Resumos",
-      "NFS-e",
+      "Preparar NFS-e",
       "Pix",
       "Cobranças",
-      "DAS",
+      "Lembrete do DAS",
       "Moeda",
       "Cripto",
       "Áudio",
@@ -415,17 +415,17 @@
     "features_free": [
       "100 mensagens/mês",
       "5 cobranças",
-      "1 nota"
+      "1 factura preparada"
     ],
     "features_starter": [
       "500 mensagens/mês",
       "20 cobranças",
-      "10 notas"
+      "10 facturas preparadas"
     ],
     "features_pro": [
       "1500 mensagens/mês",
       "Cobranças ilimitadas",
-      "Notas ilimitadas",
+      "Facturas preparadas sin límite",
       "Lembretes IA"
     ],
     "features_gold": [
@@ -445,7 +445,7 @@
       },
       {
         "q": "Como conecto meus clientes?",
-        "a": "Você não precisa conectar ninguém. Seus clientes continuam te chamando como sempre. Você fala com o Zymplo e ele monta a cobrança, o Pix ou a nota; quem manda pro cliente é você."
+        "a": "Você não precisa conectar ninguém. Seus clientes continuam te chamando como sempre. Você fala com o Zymplo e ele monta a cobrança e o Pix, e prepara a nota; quem manda pro cliente é você."
       },
       {
         "q": "É seguro? Meus dados ficam protegidos?",
@@ -517,7 +517,7 @@
         "initials": "RC",
         "name_short": "Raimundo C.",
         "role": "Encanador · Recife",
-        "quote": "NFS-e em 3 segundos. Não acreditei até ver.",
+        "quote": "Ele prepara a NFS-e no chat. Não acreditei até ver.",
         "metric": "+R$ 3.500/mo",
         "color": "#1E4AD4"
       },
@@ -556,7 +556,7 @@
   "chat_widget": {
     "title": "Falar com a Zymplo",
     "persona": "Zé · sua secretária IA",
-    "greeting": "Oi! Sou o Zé, sua secretária IA. Posso te ajudar com cobranças, NFS-e, agenda e mais. O que você precisa?",
+    "greeting": "Oi! Sou o Zé, sua secretária IA. Posso te ajudar com cobranças, preparar a NFS-e, agenda e mais. O que você precisa?",
     "tagline": "Resposta no seu WhatsApp · 100% grátis",
     "ask_placeholder": "Pergunte qualquer coisa…",
     "quick": [
@@ -624,11 +624,11 @@
       },
       {
         "icon": "🌎",
-        "text": "14 países · 3 idiomas"
+        "text": "13 países · Portugal em breve · 3 idiomas"
       },
       {
         "icon": "🧾",
-        "text": "Recibo na hora"
+        "text": "Prepara a nota"
       }
     ]
   },
@@ -695,7 +695,7 @@
       {
         "n": "2",
         "title": "O Zymplo faz",
-        "desc": "Cobra, agenda ou emite a nota. E te avisa quando está feito."
+        "desc": "Cobra, agenda ou prepara a nota. E te avisa quando está feito."
       },
       {
         "n": "✓",
