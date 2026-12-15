@@ -32,7 +32,7 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
 - **Messages**: 500/month hard cap
 - **Cobranças**: 20/month
 - **Notas fiscais**: 10/month
-- **Features**: Planilla financiera · payment reminders
+- **Features**: Planilla financiera · reminders of who owes you
 - **Margin**: 78.4% real (cost $0.86/user)
 
 ## Plan 2 · Zy Pro ⭐
@@ -79,13 +79,13 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
 - **Messages**: 3,500/month hard cap · soft warning at 3,150 (90%)
 - **Cobranças**: unlimited
 - **Notas fiscais**: unlimited
-- **Features**: Multi-team (5 seats) · API access · Priority queue · Analytics dashboard · White-label option · Webhooks · all Plan 2 features
+- **Features**: all Plan 2 features
 - **Overage**: $0.00996/message above cap
 - **Margin**: 70.8% real (cost $4.08/user)
 
 ## Payment methods
 
-- **Brasil**: Pix · Boleto · Credit card via Stripe Connect (0.99% Pix · 3.99% credit)
+- **Brasil**: Pix to the MEI's own key
 - **México**: OXXO · SPEI · Credit card via Stripe Connect
 - **Argentina**: Mercado Pago · Credit card
 - **Paraguay/Uruguay/Chile/Peru**: Mercado Pago primary
@@ -107,9 +107,9 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
 - **Refund**: 30 days money-back if not satisfied (R94 + R28 conjugada)
 - **Cancellation**: Anytime via WhatsApp message "cancelar" · no penalty
 
-## API & enterprise
+## Enterprise
 
-For volume discounts (1,000+ seats) or white-label deployment, contact `inversores@zymplo.com` or `legal@zymplo.com`.
+For volume discounts (1,000+ seats), contact `inversores@zymplo.com` or `legal@zymplo.com`.
 
 ## Verification
 
