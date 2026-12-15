@@ -1,5 +1,5 @@
 /**
- * Zymplo · Single Source of Truth — 14 países (Tier 1 + Tier 2 + Portugal)
+ * Zymplo · Single Source of Truth — 14 países en el código: 13 lanzados + Portugal (pronto, `status: 'tbd'`; D-C1751)
  * Edit ONLY here. UI consumes via `getCountry(slug)`.
  */
 export type CountrySlug = 'br' | 'mx' | 'us' | 'co' | 'es' | 'ar' | 'py' | 'pe' | 'ec' | 'cl' | 'uy' | 'bo' | 'cr' | 'pt';
@@ -64,7 +64,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Maria', role: 'hairstylist' },
       { name: 'Jose', role: 'plumber' },
     ],
-    compliance: ['IRS 1099', '50-state tax', 'CCPA'],
+    compliance: ['CCPA'],
     payments: [],
     slang: ["y'all", 'gonna', 'totally'],
     cta: { primary: "Let's go 💪", secondary: 'Watch demo 90s ▶' },
@@ -109,7 +109,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Lucía', role: 'peluquera' },
       { name: 'Diego', role: 'plomero' },
     ],
-    compliance: ['AFIP', 'CAE', 'Monotributo', 'Ley 25.326'],
+    compliance: ['Ley 25.326'],
     payments: [],
     slang: ['che', 'boludo', 'viste', 're'],
     cta: { primary: 'Dale que 💪', secondary: 'Ver demo 90s ▶' },
@@ -233,7 +233,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Inês', role: 'cabeleireira' },
       { name: 'Miguel', role: 'canalizador' },
     ],
-    compliance: ['NIF', 'IRS', 'IVA', 'RGPD'],
+    compliance: ['RGPD'],
     payments: [],
     slang: ['fixe', 'porreiro', 'altamente', 'bué da fixe'],
     cta: { primary: 'Bora começar 💪', secondary: 'Ver demo 90s ▶' },

@@ -23,19 +23,18 @@ export default function HeroE({ slug, country, dict }: Props) {
   const ctaMicroSub = h.cta_micro_sub ?? 'Start in under 10 seconds';
   const stats: Array<{ value: string; label: string }> = h.stats ?? [];
   const taglineWarm = h.tagline_warm ?? '';
-  const trustStripLabel = h.trust_strip_label ?? '14 COUNTRIES · 1 SAME BOT';
-  const COUNTRY_FLAGS = ['🇧🇷','🇲🇽','🇺🇸','🇨🇴','🇪🇸','🇦🇷','🇵🇾','🇵🇪','🇨🇱','🇺🇾','🇧🇴','🇪🇨','🇨🇷','🇵🇹'];
+  const trustStripLabel = h.trust_strip_label ?? '13 COUNTRIES · PORTUGAL COMING SOON · 1 SAME BOT';
+  const COUNTRY_FLAGS = ['🇧🇷','🇲🇽','🇺🇸','🇨🇴','🇪🇸','🇦🇷','🇵🇾','🇵🇪','🇨🇱','🇺🇾','🇧🇴','🇪🇨','🇨🇷'];
 
   const superpowers: Superpower[] = h.superpowers ?? [
     { icon: '💰', title: 'Collects for you', desc: 'Logs every charge, tells you who owes you' },
-    { icon: '📄', title: 'Invoices in 3 seconds', desc: 'Right from chat · no login' },
     { icon: '📊', title: 'Your business answers', desc: 'Ask anything · instant reply' },
     { icon: '🎙️', title: 'Understands voice notes', desc: 'Just talk · in your language' },
   ];
 
   const demoLines: DemoLine[] = h.demo_lines ?? [
     { from: 'user', text: 'How much did I sell today?', time: '2:32 PM' },
-    { from: 'bot', text: 'You collected $2,341 today · 12 invoices pending · Want me to set up reminders for them?', time: '2:32 PM' },
+    { from: 'bot', text: 'You collected $2,341 today · 12 payments pending · Want me to set up reminders for them?', time: '2:32 PM' },
     { from: 'user', text: 'Yes', time: '2:33 PM' },
     { from: 'bot', text: '✅ 12 reminders ready · just forward them', time: '2:39 PM' },
   ];
@@ -202,7 +201,7 @@ export default function HeroE({ slug, country, dict }: Props) {
             ))}
           </div>
 
-          {/* Trust strip · 14 países · banderitas */}
+          {/* Trust strip · 13 países · banderitas (Portugal, pronto: va en el texto, sin bandera) */}
           <div className="mt-7 flex flex-wrap gap-2 items-center justify-center">
             <span className="text-[11px] uppercase tracking-widest text-white/65 font-bold mr-2">
               {trustStripLabel}

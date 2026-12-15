@@ -35,7 +35,7 @@ export default function HeroD({ slug, country, dict }: Props) {
   const watchDemo = (dict.hero as any).watch_demo ?? country.cta.secondary;
   const scanLabel = (dict.hero as any).scan_label ?? 'Scan';
   const scanOnPhone = (dict.hero as any).scan_on_phone ?? 'on your phone';
-  const trustStripLabel = (dict.hero as any).trust_strip_label ?? '14 países · 1 mismo bot';
+  const trustStripLabel = (dict.hero as any).trust_strip_label ?? '13 países · Portugal, pronto · 1 mismo bot';
 
   const USERS_24H_BASE: Record<string, number> = {
     BRL: 3247, MXN: 2184, USD: 1523, COP: 1847, EUR: 956,

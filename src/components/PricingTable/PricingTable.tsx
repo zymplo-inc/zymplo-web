@@ -1,5 +1,6 @@
 import type { Country } from '@data/countries';
 import { waLink } from '@data/countries';
+import { planAMano } from '@data/alcanceHoy';
 import type { ContentSchema } from '@data/content-schema';
 
 interface Props { slug: string; country: Country; dict: ContentSchema }
@@ -23,6 +24,8 @@ export default function PricingTable({ country, dict }: Props) {
   const headlineFeature = p.headline_feature;
   const headlineCaption = p.headline_caption ?? p.subtitle;
   const fromLabel = p.from_label;
+  // D-C1751 (decisión 8): fuera de Brasil el plan lo activa el equipo a mano; el aviso va junto al precio.
+  const aMano = planAMano(country.slug);
 
   const plans = [
     { key: 'free',    label: dict.pricing.free_label,    price: country.pricing.free,    highlight: false, features: fFree    },
@@ -135,6 +138,15 @@ export default function PricingTable({ country, dict }: Props) {
                       </span>
                     )}
                   </div>
+                  {aMano && pl.key !== 'free' && (
+                    <p
+                      className="mt-2 text-xs leading-snug"
+                      data-plan-a-mano
+                      style={{ color: isHi ? 'rgba(250,251,255,0.7)' : 'var(--fg-mute)' }}
+                    >
+                      {aMano}
+                    </p>
+                  )}
                   <a
                     href={waLink(country.slug, pl.label)}
                     target="_blank"

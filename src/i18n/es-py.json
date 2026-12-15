@@ -11,17 +11,17 @@
   },
   "hero": {
     "eyebrow": "Dejáselo a Zymplo",
-    "headline_a": "Zymplo cobra, recuerda y factura.",
+    "headline_a": "Zymplo cobra, recuerda y organiza.",
     "headline_b": "Tu WhatsApp ahora cierra el trabajo.",
     "headline_c": "Vos trabajás. Zymplo cobra.",
     "rotate": [
       "Zymplo cobra por vos",
-      "Zymplo emite la factura en el chat",
+      "Zymplo prepara la factura en el chat",
       "Zymplo anota el turno",
       "Zymplo te dice cuánto entró"
     ],
-    "subline": "Cobrado, agendado y facturado. Vos solo conversás.",
-    "subline_premium": "Cobros, factura y agenda: Zymplo lo hace y te avisa por WhatsApp.",
+    "subline": "Cobrado, agendado y con la factura preparada. Vos solo conversás.",
+    "subline_premium": "Cobros, factura preparada y agenda: Zymplo lo hace y te avisa por WhatsApp.",
     "subline_bold": "Zymplo lleva tus cobros. Vos recuperás tu tiempo.",
     "trust": "Hecho para electricistas, plomeros y peluqueras",
     "persona_badge": "ejemplo",
@@ -29,8 +29,8 @@
     "cta_microcopy": "Gratis para siempre · arranca con tu primer 'hola'",
     "stats": [
       {
-        "value": "14",
-        "label": "países"
+        "value": "13",
+        "label": "países · Portugal, pronto"
       },
       {
         "value": "24/7",
@@ -80,7 +80,7 @@
           ]
         },
         {
-          "feature": "Factura en 3 segundos",
+          "feature": "La IA te prepara la factura",
           "values": [
             true,
             true,
@@ -89,7 +89,7 @@
           ]
         },
         {
-          "feature": "Hecho para vos · RIRE · IVA",
+          "feature": "Prepara la factura para el RIRE · IVA",
           "values": [
             true,
             true,
@@ -213,7 +213,7 @@
       },
       {
         "from": "bot",
-        "text": "🧾 Cuando Roberto te pague, avisame y te armo la factura",
+        "text": "🧾 Cuando Roberto te pague, avisame y te preparo la factura",
         "time": "14:32"
       },
       {
@@ -243,7 +243,7 @@
       },
       {
         "from": "bot",
-        "text": "Hoy: ₲ 4.250.000 · 6 factura · 3 leads nuevos · +18% vs ayer 📈",
+        "text": "Hoy: ₲ 4.250.000 · 6 cobros · 3 leads nuevos · +18% vs ayer 📈",
         "time": "18:42"
       },
       {
@@ -298,7 +298,7 @@
       }
     ],
     "tagline_warm": "Zymplo lleva tus cobros. Vos recuperás tu tiempo.",
-    "trust_strip_label": "14 PAÍSES · 1 MISMO BOT",
+    "trust_strip_label": "13 PAÍSES · PORTUGAL, PRONTO · 1 MISMO BOT",
     "cta_micro_main": "Gratis para siempre",
     "cta_micro_sub": "Arranca con tu primer 'hola'",
     "cta_app": "Descarga la app"
@@ -316,7 +316,7 @@
       },
       {
         "from": "bot",
-        "text": "¡Anotado! ✅ $480 de María. ¿Quieres emitir factura?"
+        "text": "¡Anotado! ✅ $480 de María. ¿Quieres que te prepare la factura?"
       },
       {
         "from": "user",
@@ -324,7 +324,7 @@
       },
       {
         "from": "bot",
-        "text": "Listo, factura #00231 armada para María 🧾"
+        "text": "Listo, la factura de María está preparada 🧾"
       }
     ]
   },
@@ -362,7 +362,7 @@
       "Gastos",
       "Ingresos",
       "Resúmenes",
-      "Facturas",
+      "Preparar facturas",
       "Pagos",
       "Cobros",
       "Moneda",
@@ -395,17 +395,17 @@
     "features_free": [
       "100 mensajes/mes",
       "5 cobros",
-      "1 nota"
+      "1 factura preparada"
     ],
     "features_starter": [
       "500 mensajes/mes",
       "20 cobros",
-      "10 notas"
+      "10 facturas preparadas"
     ],
     "features_pro": [
       "1500 mensajes/mes",
       "Cobros ilimitados",
-      "Notas ilimitadas",
+      "Facturas preparadas sin límite",
       "Recordatorios IA"
     ],
     "features_gold": [
@@ -425,7 +425,7 @@
       },
       {
         "q": "¿Cómo conecto a mis clientes?",
-        "a": "No tenés que conectarlos. Tus clientes te siguen escribiendo a vos, como siempre. Vos le escribís a Zymplo y te arma el cobro o la factura; se lo mandás vos."
+        "a": "No tenés que conectarlos. Tus clientes te siguen escribiendo a vos, como siempre. Vos le escribís a Zymplo y te arma el cobro y te prepara la factura; se lo mandás vos."
       },
       {
         "q": "¿Es seguro? ¿Mis datos están protegidos?",
@@ -445,7 +445,7 @@
   "chat_widget": {
     "title": "Habla con Zymplo",
     "persona": "Zé · tu secretaria IA",
-    "greeting": "¡Hola! Soy Zé, tu secretaria IA. Puedo ayudarte con cobros, facturas, agenda y más. ¿Qué necesitas?",
+    "greeting": "¡Hola! Soy Zé, tu secretaria IA. Puedo ayudarte con cobros, preparar facturas, agenda y más. ¿Qué necesitas?",
     "tagline": "Respondemos en tu WhatsApp · 100% gratis",
     "ask_placeholder": "Pregunta lo que sea…",
     "quick": [
@@ -509,11 +509,11 @@
       },
       {
         "icon": "🌎",
-        "text": "14 países · 3 idiomas"
+        "text": "13 países · Portugal, pronto · 3 idiomas"
       },
       {
         "icon": "🧾",
-        "text": "Recibo en segundos"
+        "text": "Prepara la factura"
       }
     ]
   },
@@ -622,7 +622,7 @@
         "initials": "LR",
         "name_short": "Luis R.",
         "role": "Plomero · Encarnación",
-        "quote": "Factura en 3 segundos · no lo podía creer.",
+        "quote": "Me prepara la factura en el chat · no lo podía creer.",
         "metric": "+₲ 5.5M/mes",
         "color": "#1E4AD4"
       },
@@ -661,7 +661,7 @@
       {
         "n": "2",
         "title": "Zymplo lo hace",
-        "desc": "Cobra, agenda o factura. Y te avisa cuando está listo."
+        "desc": "Cobra, agenda o prepara la factura. Y te avisa cuando está listo."
       },
       {
         "n": "✓",

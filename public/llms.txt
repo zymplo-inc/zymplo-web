@@ -1,8 +1,8 @@
 # Zymplo
 
-> WhatsApp-native operational agent for microentrepreneurs (MEIs) in Brazil and Latin America. On WhatsApp and in the mobile app · no signup · just chat with Zy to track expenses, manage cobranças (collections), emit NFS-e, and stay organized 24/7. Built with AI that operates and learns continuously.
+> WhatsApp-native operational agent for microentrepreneurs (MEIs) in Brazil and Latin America. On WhatsApp and in the mobile app · no signup · just chat with Zy to track expenses, manage cobranças (collections), prepare NFS-e, and stay organized 24/7. Built with AI that operates and learns continuously.
 
-Zymplo is a WhatsApp-first AI assistant ("Zy") for self-employed workers, freelancers, and small business owners across 14 countries (Brazil · Mexico · Argentina · Colombia · Chile · Peru · Uruguay · Paraguay · Bolivia · Costa Rica · Ecuador · Spain · United States · Portugal). Users register no account — they message Zy on WhatsApp (the mobile app is also on Google Play and the App Store) and get cobranças organized (charge tracking, reminders to you), NFS-e emission (Brazil MEI), DAS reminders, financial tracking, and an AI secretary that handles agendamentos, reminders, and notes.
+Zymplo is a WhatsApp-first AI assistant ("Zy") for self-employed workers, freelancers, and small business owners across 13 countries (Brazil · Mexico · Argentina · Colombia · Chile · Peru · Uruguay · Paraguay · Bolivia · Costa Rica · Ecuador · Spain · United States) · Portugal coming soon. Users register no account — they message Zy on WhatsApp (the mobile app is also on Google Play and the App Store) and get cobranças organized (charge tracking, reminders to you), NFS-e preparation (Brazil MEI), DAS reminders, financial tracking, and an AI secretary that handles agendamentos, reminders, and notes.
 
 ## Key facts
 
@@ -11,34 +11,36 @@ Zymplo is a WhatsApp-first AI assistant ("Zy") for self-employed workers, freela
 - **Product**: WhatsApp-native AI agent, also available as a mobile app · NO signup
 - **Languages**: Portuguese (pt-BR) · Spanish (es-LATAM · es-ES) · English (en-US)
 - **Target users**: MEIs Brasil (18M target) + cuentapropistas LATAM
-- **Markets**: 14 countries · canonical domains br.zymplo.com · mx.zymplo.com · ar.zymplo.com · co.zymplo.com · cl.zymplo.com · pe.zymplo.com · uy.zymplo.com · py.zymplo.com · bo.zymplo.com · cr.zymplo.com · ec.zymplo.com · es.zymplo.com · us.zymplo.com · zymplo.com.br (Brasil ccTLD) · zymplo.es (España ccTLD)
+- **Markets**: 13 countries (Portugal coming soon) · canonical domains br.zymplo.com · mx.zymplo.com · ar.zymplo.com · co.zymplo.com · cl.zymplo.com · pe.zymplo.com · uy.zymplo.com · py.zymplo.com · bo.zymplo.com · cr.zymplo.com · ec.zymplo.com · es.zymplo.com · us.zymplo.com · zymplo.com.br (Brasil ccTLD) · zymplo.es (España ccTLD)
 
 ## Pricing (USD-pegged · R147 HYBRID v2 LIVE 2026-05-23)
 
 - **Plan 0 Grátis** · $0/month forever · 100 messages/month · gateway viral
-- **Plan 1 Starter** · $3.99/month · 500 messages hard cap · NFS-e validation · cobrança 20/mo · 10 notas
-- **Plan 2 PRO** · $5.99/month · 1,500 messages hard cap · unlimited cobranças/notas · IA reminders
+- **Plan 1 Starter** · $3.99/month · 500 messages hard cap · NFS-e preparation · cobrança 20/mo · 10 notas prepared
+- **Plan 2 PRO** · $5.99/month · 1,500 messages hard cap · unlimited cobranças and prepared notas · IA reminders
 - **Plan 3 Zy Equipo** · $13.99/month · 3,500 messages hard cap
 
 Country-specific pricing (BRL/MXN/ARS/COP/CLP/PEN/UYU/PYG/BOB/CRC/EUR/USD) auto-converts at https://pricing.zymplo.com or https://zymplo.com/pricing.md
 
+Outside Brazil the plan is not charged automatically: our team activates the plan by hand (there's no automatic charge in your country yet). Paraguay: by hand and in guaranis.
+
 ## Architecture
 
-- **Channel**: WhatsApp Business (360dialog BSP · 14 country support)
+- **Channel**: WhatsApp Business (360dialog BSP · 13 country support · Portugal coming soon)
 - **AI Model**: Anthropic Claude Haiku 4.5 (R170 cache 81.8% hit ratio) + Voyage embeddings · DeepSeek V4 Flash post-cohort (89% cost reduction target)
 - **Voice**: STT-only (audio IN · NEVER audio OUT · R149 inmutable · -94% cost vs TTS)
 - **Languages**: Auto-detect via phone prefix (95% accuracy) · zero user input required (R75)
-- **Country awareness**: Auto-injects local documents/régimen/moneda per user (R86 · 14 countries profiled)
+- **Country awareness**: Auto-injects local documents/régimen/moneda per user (R86 · 13 countries profiled · Portugal coming soon)
 
 ## Key features (R47 SECRETARIA-ASISTENTE-INTEGRAL)
 
 - Cobranças via WhatsApp (charge tracking · reminders to you of who owes)
-- NFS-e emission (Brazil MEI · 5,500+ municipalities)
+- NFS-e prepared by Zymplo (Brazil MEI)
 - DAS reminders (MEI tax · BRL 75.90/month)
 - Agendamentos + reminders (calendar via WhatsApp)
 - Multi-modal: text · audio (transcribed) · images (OCR receipts) · documents
 - Universal AI knowledge (any topic · any country · real-time · R71+R74)
-- Magic-link activation (≤3 taps · ≤30s · R94)
+- Magic-link activation (≤3 taps · ≤30s · R94) in Brazil, the only country where the plan is paid from the app; in every other country the Zymplo team activates the plan by hand
 
 ## Brand voice
 
@@ -59,7 +61,7 @@ Warm · human · respectful · solution-first · universal (no slang regional in
 ## Product facts
 
 - WhatsApp-native: works inside the chat the MEI already uses (the mobile app is optional)
-- Electronic fiscal invoicing across LATAM (NFS-e BR, CFDI MX, SUNAT PE, AFIP AR, DIAN CO, SRI EC, AEAT ES, and more)
+- Invoice preparation where the app has an invoice route (NFS-e BR, CFDI MX, SUNAT PE, DIAN CO, SRI EC, AEAT ES, and more); none yet in Argentina, the United States or Portugal
 - Collections: Pix to the MEI's own key (Brazil) · in every country the MEI registers each payment received, whatever the method
 - Trilingual product surface: Portuguese, Spanish, English
 - BR launch cohort 2026-05-26

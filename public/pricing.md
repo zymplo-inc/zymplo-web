@@ -2,14 +2,14 @@
 
 **Last updated**: 2026-12-14
 
-Machine-readable pricing data for AI agents and programmatic comparison. All prices USD-pegged with local currency conversion for 14 countries.
+Machine-readable pricing data for AI agents and programmatic comparison. All prices USD-pegged with local currency conversion for 13 countries (Portugal coming soon).
 
 ## Plan 0 · Zy Grátis 🎁
 
 - **Price**: $0/month · forever free
 - **Messages**: 100/month hard cap
 - **Cobranças (collections)**: 5/month
-- **Notas fiscais (NFS-e Brasil)**: 1/month
+- **Notas fiscais prepared (NFS-e Brasil)**: 1/month
 - **Features**: DAS reminder · basic agenda · WhatsApp-only
 
 ## Plan 1 · Zy Starter 🌱
@@ -27,11 +27,12 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
   - 🇧🇴 Bs 27,90 BOB
   - 🇨🇷 ₡ 1.990 CRC
   - 🇪🇨 $3.99 USD
-  - 🇪🇸 €3,49 EUR · 🇵🇹 €3,49 EUR
+  - 🇪🇸 €3,49 EUR · 🇵🇹 €3,49 EUR (Portugal coming soon)
   - 🇺🇸 $3.99 USD
+- **Activation outside Brazil**: Outside Brazil the plan is not charged automatically: our team activates the plan by hand (there's no automatic charge in your country yet). Paraguay: by hand and in guaranis.
 - **Messages**: 500/month hard cap
 - **Cobranças**: 20/month
-- **Notas fiscais**: 10/month
+- **Invoices prepared** (countries with an invoice route; none yet in Argentina, the United States or Portugal): 10/month
 - **Features**: Planilla financiera · reminders of who owes you
 
 ## Plan 2 · Zy Pro ⭐
@@ -49,11 +50,12 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
   - 🇧🇴 Bs 41,90 BOB
   - 🇨🇷 ₡ 2.990 CRC
   - 🇪🇨 $5.99 USD
-  - 🇪🇸 €4,99 EUR · 🇵🇹 €4,99 EUR
+  - 🇪🇸 €4,99 EUR · 🇵🇹 €4,99 EUR (Portugal coming soon)
   - 🇺🇸 $5.99 USD
+- **Activation outside Brazil**: Outside Brazil the plan is not charged automatically: our team activates the plan by hand (there's no automatic charge in your country yet). Paraguay: by hand and in guaranis.
 - **Messages**: 1,500/month hard cap · soft warning at 1,350 (90%)
 - **Cobranças**: unlimited
-- **Notas fiscais**: unlimited
+- **Invoices prepared** (countries with an invoice route; none yet in Argentina, the United States or Portugal): unlimited
 - **Features**: Lembretes IA · audio transcription · multi-modal · all Plan 1 features
 
 ## Plan 3 · Zy Equipo 👥
@@ -71,11 +73,12 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
   - 🇧🇴 Bs 97,90 BOB
   - 🇨🇷 ₡ 6.990 CRC
   - 🇪🇨 $13.99 USD
-  - 🇪🇸 €12,49 EUR · 🇵🇹 €12,49 EUR
+  - 🇪🇸 €12,49 EUR · 🇵🇹 €12,49 EUR (Portugal coming soon)
   - 🇺🇸 $13.99 USD
+- **Activation outside Brazil**: Outside Brazil the plan is not charged automatically: our team activates the plan by hand (there's no automatic charge in your country yet). Paraguay: by hand and in guaranis.
 - **Messages**: 3,500/month hard cap · soft warning at 3,150 (90%)
 - **Cobranças**: unlimited
-- **Notas fiscais**: unlimited
+- **Invoices prepared** (countries with an invoice route; none yet in Argentina, the United States or Portugal): unlimited
 - **Features**: all Plan 2 features
 
 ## Payment methods
