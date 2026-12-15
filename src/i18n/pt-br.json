@@ -415,17 +415,17 @@
     "features_free": [
       "100 mensagens/mês",
       "5 cobranças",
-      "1 factura preparada"
+      "1 nota preparada"
     ],
     "features_starter": [
       "500 mensagens/mês",
       "20 cobranças",
-      "10 facturas preparadas"
+      "10 notas preparadas"
     ],
     "features_pro": [
       "1500 mensagens/mês",
       "Cobranças ilimitadas",
-      "Facturas preparadas sin límite",
+      "Notas preparadas sem limite",
       "Lembretes IA"
     ],
     "features_gold": [

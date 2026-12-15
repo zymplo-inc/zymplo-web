@@ -82,7 +82,9 @@ const waMsg = encodeURIComponent(lang === 'pt' ? `Oi · sou ${name} em ${c.name}
     <div class="max-w-4xl mx-auto">
       <div class="text-6xl md:text-7xl mb-6">{o.emoji}</div>
       <p class="uppercase tracking-widest text-turquesa text-xs md:text-sm font-bold mb-4">
-        {c.flag} {c.name} · {lang === 'pt' ? 'AO VIVO' : (lang === 'en' ? 'LIVE' : 'EN VIVO')}
+        {c.flag} {c.name} · {slug === 'pt'
+          ? (lang === 'pt' ? 'EM BREVE' : (lang === 'en' ? 'COMING SOON' : 'PRONTO'))
+          : (lang === 'pt' ? 'AO VIVO' : (lang === 'en' ? 'LIVE' : 'EN VIVO'))}
       </p>
       <h1 class="font-display font-extrabold text-4xl md:text-6xl tracking-tight leading-tight mb-6">
         {h.h1Prefix} {plural} {o.emoji}
