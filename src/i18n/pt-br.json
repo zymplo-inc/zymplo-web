@@ -71,7 +71,7 @@
           ]
         },
         {
-          "feature": "IA monta a cobrança e o link",
+          "feature": "IA monta a cobrança e o Pix",
           "values": [
             true,
             false,
@@ -177,17 +177,17 @@
       },
       {
         "from": "user",
-        "text": "Monta os links pros que devem",
+        "text": "Monta os Pix pros que devem",
         "time": "06:43"
       },
       {
         "from": "bot",
-        "text": "✅ 8 links prontos · é só reenviar",
+        "text": "✅ 8 Pix prontos · é só reenviar",
         "time": "06:43"
       },
       {
         "from": "bot",
-        "text": "💳 O Pedro ainda não pagou · R$ 250 · quer que eu monte o link pra você mandar?",
+        "text": "💳 O Pedro ainda não pagou · R$ 250 · quer que eu monte o Pix pra você mandar?",
         "time": "07:32"
       },
       {
@@ -207,7 +207,7 @@
       },
       {
         "from": "bot",
-        "text": "🎵 Lead TikTok · Roberto viu seu reel · quer que eu monte seu link de cobrança pra você mandar?",
+        "text": "🎵 Lead TikTok · Roberto viu seu reel · quer que eu monte a cobrança por Pix pra você mandar?",
         "time": "11:22"
       },
       {
@@ -222,7 +222,7 @@
       },
       {
         "from": "bot",
-        "text": "✅ Link do Roberto pronto · R$ 380 · é só reenviar",
+        "text": "✅ Pix do Roberto pronto · R$ 380 · é só reenviar",
         "time": "13:45"
       },
       {
@@ -445,7 +445,7 @@
       },
       {
         "q": "Como conecto meus clientes?",
-        "a": "Você não precisa conectar ninguém. Seus clientes continuam te chamando como sempre. Você fala com o Zymplo e ele monta a cobrança, o link ou a nota; quem manda pro cliente é você."
+        "a": "Você não precisa conectar ninguém. Seus clientes continuam te chamando como sempre. Você fala com o Zymplo e ele monta a cobrança, o Pix ou a nota; quem manda pro cliente é você."
       },
       {
         "q": "É seguro? Meus dados ficam protegidos?",
@@ -609,6 +609,10 @@
       {
         "icon": "🛡️",
         "text": "Construído para a LGPD"
+      },
+      {
+        "icon": "🔒",
+        "text": "Criptografia em trânsito"
       },
       {
         "icon": "💚",

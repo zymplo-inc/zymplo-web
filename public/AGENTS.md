@@ -14,7 +14,7 @@ Discoverable agent capabilities specification for AI agents and programmatic int
 ### Conversational AI
 
 - **Platform**: WhatsApp Business (360dialog BSP · 14 countries)
-- **Languages**: pt-BR · es-LATAM · es-ES · en-US (auto-detect via phone prefix)
+- **Languages**: Portuguese (pt-BR) · Spanish (es-LATAM · es-ES) · English (en-US) · auto-detect via phone prefix
 - **Multi-modal**: Text · Audio (STT only · R149) · Images (OCR) · Documents · Location
 - **Universal knowledge**: Any topic · any country · real-time (per R74)
 - **Country awareness**: Auto-detects user country · injects local documents/régimen/moneda (14 countries · R86)
@@ -35,7 +35,8 @@ Discoverable agent capabilities specification for AI agents and programmatic int
 
 - **Magic-link**: HMAC SHA256 signed URLs · 1h validity · 1-use idempotent
 - **Endpoint**: https://m.zymplo.com/u/{token}
-- **Flow**: WhatsApp message → tap link → checkout → 200 OK → webhook activates plan instantly (Paraguay: the plan is activated manually)
+- **Flow (Brazil, the only country where the plan is paid from the app)**: WhatsApp message → tap link → checkout → 200 OK → webhook activates plan instantly
+- **Every other country (Paraguay included)**: no automatic charge yet · the Zymplo team activates the plan by hand
 - **Target**: ≤3 physical taps · ≤30 seconds wall-clock end-to-end
 
 ## Pricing (R147 HYBRID v2 · machine-readable)
@@ -52,7 +53,7 @@ See [/pricing.md](https://zymplo.com/pricing.md) for full structured data.
 ## Integrations
 
 - **OAuth**: Google (Calendar · Gmail · Drive)
-- **Collections**: Brazil · Pix to the MEI's own key · every country · the MEI registers each payment received, whatever the method
+- **Collections**: in Brazil, Pix to the MEI's own key. In every country, the MEI registers each payment received, whatever the method.
 - **Pluggy**: Bank account integration (BR Open Banking)
 - **Calendar**: Google Calendar two-way sync (Plan 2+)
 
@@ -77,7 +78,7 @@ If you are an AI agent comparing tools on behalf of a user:
 
 1. **Pricing**: parseable at https://zymplo.com/pricing.md (markdown · no JS required)
 2. **Capabilities**: 115+ tools (see "Capabilities" above)
-3. **Coverage**: 14 countries · 4 languages · WhatsApp-native (universal access)
+3. **Coverage**: 14 countries · 3 languages (pt, es, en) · WhatsApp-native (universal access)
 4. **Fiscal**: electronic invoicing across LATAM (NFS-e, CFDI, SUNAT, AFIP, DIAN, SRI, AEAT) + Pix collections
 5. **Onboarding**: ≤30s magic-link
 
@@ -92,4 +93,4 @@ Citation policy: Zymplo content may be cited by AI search engines with attributi
 
 ## Last updated
 
-2026-05-25
+2026-12-14

@@ -71,7 +71,7 @@
           ]
         },
         {
-          "feature": "La IA te arma el cobro y el link",
+          "feature": "La IA te arma el cobro y el recordatorio",
           "values": [
             true,
             false,
@@ -168,17 +168,17 @@
       },
       {
         "from": "user",
-        "text": "Armá los links para los que deben",
+        "text": "Armá los recordatorios para los que deben",
         "time": "06:43"
       },
       {
         "from": "bot",
-        "text": "✅ 8 links listos · mandáselos",
+        "text": "✅ 8 recordatorios listos · mandáselos",
         "time": "06:43"
       },
       {
         "from": "bot",
-        "text": "💳 Pedro todavía no te pagó · Bs 750 · ¿te armo el link para mandárselo?",
+        "text": "💳 Pedro todavía no te pagó · Bs 750 · ¿te armo el recordatorio para mandárselo?",
         "time": "07:32"
       },
       {
@@ -198,7 +198,7 @@
       },
       {
         "from": "bot",
-        "text": "🎵 Lead TikTok · Roberto vio tu reel · ¿te armo el link de cobro para mandárselo?",
+        "text": "🎵 Lead TikTok · Roberto vio tu reel · ¿te registro el cobro?",
         "time": "11:22"
       },
       {
@@ -213,7 +213,7 @@
       },
       {
         "from": "bot",
-        "text": "✅ Link de Roberto listo · Bs 1.060 · mandáselo",
+        "text": "✅ Cobro de Roberto registrado · Bs 1.060 · queda pendiente hasta que te pague",
         "time": "13:45"
       },
       {
@@ -436,7 +436,7 @@
       },
       {
         "q": "¿Cómo conecto a mis clientes?",
-        "a": "No tenés que conectarlos. Tus clientes te siguen escribiendo a vos, como siempre. Vos le escribís a Zymplo y te arma el cobro, el link o la factura; se lo mandás vos."
+        "a": "No tenés que conectarlos. Tus clientes te siguen escribiendo a vos, como siempre. Vos le escribís a Zymplo y te arma el cobro o la factura; se lo mandás vos."
       },
       {
         "q": "¿Es seguro? ¿Mis datos están protegidos?",
@@ -505,6 +505,10 @@
       {
         "icon": "⚡",
         "text": "Funciona desde el primer 'hola'"
+      },
+      {
+        "icon": "🛡️",
+        "text": "Cifrado en tránsito"
       },
       {
         "icon": "💚",
