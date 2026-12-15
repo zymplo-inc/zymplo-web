@@ -123,15 +123,6 @@
             true,
             true
           ]
-        },
-        {
-          "feature": "ACH · Zelle · Stripe integrated",
-          "values": [
-            true,
-            true,
-            false,
-            false
-          ]
         }
       ],
       "disclaimer": "Trademarks mentioned are property of their respective owners. Comparison based on publicly available information. For informational purposes only · no denigration or commercial association implied.",
@@ -312,7 +303,7 @@
       }
     ],
     "tagline_warm": "Zymplo keeps track of your payments. You get your time back.",
-    "trust_strip_label": "13 COUNTRIES · 1 SAME BOT",
+    "trust_strip_label": "14 COUNTRIES · 1 SAME BOT",
     "cta_micro_main": "Free forever",
     "cta_micro_sub": "Starts with your first 'hi'",
     "cta_app": "Get the app"
@@ -450,7 +441,7 @@
       },
       {
         "q": "Is it secure? Is my data protected?",
-        "a": "Yes. We follow CCPA/GDPR, with encryption in transit and isolation between clients. No client sees another client's data."
+        "a": "Yes. Encryption in transit and isolation between accounts: no client sees another client's data. You can ask us to delete your account whenever you want."
       },
       {
         "q": "What if I don't like it?",
@@ -462,7 +453,7 @@
       }
     ]
   },
-  "payments_label": "All payment methods supported",
+  "payments_label": "Every payment you receive, logged",
   "chat_widget": {
     "title": "Chat with Zymplo",
     "persona": "Zé · your AI secretary",
@@ -518,7 +509,7 @@
       },
       {
         "icon": "🛡️",
-        "text": "100% safe · CCPA compliant"
+        "text": "Encrypted in transit"
       },
       {
         "icon": "💚",

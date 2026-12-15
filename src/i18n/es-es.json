@@ -123,15 +123,6 @@
             true,
             true
           ]
-        },
-        {
-          "feature": "SEPA · Bizum integrados",
-          "values": [
-            true,
-            true,
-            false,
-            false
-          ]
         }
       ],
       "disclaimer": "Las marcas mencionadas son propiedad de sus respectivos titulares. Comparación basada en información pública disponible. Fines informativos · sin denigración ni asociación comercial implícita.",
@@ -312,7 +303,7 @@
       }
     ],
     "tagline_warm": "Zymplo lleva tus cobros. Tú recuperas tu tiempo.",
-    "trust_strip_label": "13 PAÍSES · 1 MISMO BOT",
+    "trust_strip_label": "14 PAÍSES · 1 MISMO BOT",
     "cta_micro_main": "Gratis para siempre",
     "cta_micro_sub": "Empieza con tu primer 'hola'",
     "cta_app": "Descarga la app"
@@ -461,7 +452,7 @@
       }
     ]
   },
-  "payments_label": "Acepta todos los medios de pago",
+  "payments_label": "Cada cobro que te entra, registrado",
   "chat_widget": {
     "title": "Habla con Zymplo",
     "persona": "Zé · tu secretaria IA",

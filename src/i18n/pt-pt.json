@@ -123,15 +123,6 @@
             true,
             true
           ]
-        },
-        {
-          "feature": "MB Way · Cartão integrados",
-          "values": [
-            true,
-            true,
-            false,
-            false
-          ]
         }
       ],
       "disclaimer": "As marcas mencionadas são propriedade dos respectivos titulares. Comparação baseada em informação pública disponível. Tem fins informativos · sem denigração nem associação comercial implícita.",
@@ -312,7 +303,7 @@
       }
     ],
     "tagline_warm": "O Zymplo trata das tuas cobranças. Tu recuperas o teu tempo.",
-    "trust_strip_label": "13 PAÍSES · 1 MESMO BOT",
+    "trust_strip_label": "14 PAÍSES · 1 MESMO BOT",
     "cta_micro_main": "Grátis para sempre",
     "cta_micro_sub": "Começa no primeiro 'olá'",
     "cta_app": "Baixe o app"
@@ -382,7 +373,7 @@
       "Receitas",
       "Resumos",
       "fatura",
-      "MB Way",
+      "Pagamentos",
       "Cobranças",
       "IRS",
       "Moeda",
@@ -449,7 +440,7 @@
       },
       {
         "q": "É seguro? Meus dados ficam protegidos?",
-        "a": "Sim. Seguimos o RGPD, com criptografia em trânsito e isolamento entre clientes. Nenhum cliente vê dados de outro."
+        "a": "Sim. Criptografia em trânsito e isolamento entre contas: nenhum cliente vê os dados de outro. Podes pedir para eliminarmos a tua conta quando quiseres."
       },
       {
         "q": "E se eu não gostar?",
@@ -461,7 +452,7 @@
       }
     ]
   },
-  "payments_label": "Aceita todos os meios de pagamento do Portugal",
+  "payments_label": "Cada cobrança que recebes, registada",
   "footer": {
     "tagline": "Sua secretária IA no WhatsApp e no app · sem cadastro · só conversa.",
     "rights": "Todos os direitos reservados.",

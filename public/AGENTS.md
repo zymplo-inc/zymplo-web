@@ -35,7 +35,7 @@ Discoverable agent capabilities specification for AI agents and programmatic int
 
 - **Magic-link**: HMAC SHA256 signed URLs · 1h validity · 1-use idempotent
 - **Endpoint**: https://m.zymplo.com/u/{token}
-- **Flow**: WhatsApp message → tap link → Stripe Checkout / Mercado Pago → 200 OK → webhook activates plan instantly
+- **Flow**: WhatsApp message → tap link → checkout → 200 OK → webhook activates plan instantly (Paraguay: the plan is activated manually)
 - **Target**: ≤3 physical taps · ≤30 seconds wall-clock end-to-end
 
 ## Pricing (R147 HYBRID v2 · machine-readable)
@@ -51,8 +51,8 @@ See [/pricing.md](https://zymplo.com/pricing.md) for full structured data.
 
 ## Integrations
 
-- **OAuth**: Google (Calendar · Gmail · Drive) · LGPD-compliant
-- **Stripe**: Subscriptions + Connect for collections (BR Pix · LATAM Mercado Pago · US/EU Stripe)
+- **OAuth**: Google (Calendar · Gmail · Drive)
+- **Collections**: Brazil · Pix to the MEI's own key · every country · the MEI registers each payment received, whatever the method
 - **Pluggy**: Bank account integration (BR Open Banking)
 - **Calendar**: Google Calendar two-way sync (Plan 2+)
 

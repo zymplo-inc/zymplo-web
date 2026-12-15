@@ -91,7 +91,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'marceneiro', es: 'carpintero', en: 'carpenter' },
     plural: { pt: 'marceneiros', es: 'carpinteros', en: 'carpenters' },
     pains: { pt: ['Móveis sob medida · cliente desiste', 'Sinal pequeno · risco', 'Nota difícil para PF'], es: ['Muebles a medida · cliente abandona', 'Seña pequeña · riesgo', 'Comprobante difícil para PF'], en: ['Custom furniture · clients ghost', 'Small deposits · risky', 'Hard to invoice individuals'] },
-    uses: { pt: ['Sinal 30% via Pix', 'Orçamento + 3D por WA', 'NFS-e MEI direto'], es: ['Seña 30% por Pix/transferencia', 'Presupuesto + render 3D por WA', 'Comprobante directo'], en: ['30% deposit via Zelle/Wise', '3D render quote via WA', 'Direct invoice'] },
+    uses: { pt: ['Sinal 30% via Pix', 'Orçamento + 3D por WA', 'NFS-e MEI direto'], es: ['Seña 30% anotada en el chat', 'Presupuesto + render 3D por WA', 'Comprobante directo'], en: ['30% deposit tracked in the chat', '3D render quote via WA', 'Direct invoice'] },
     avgTicketUsd: { min: 100, max: 2000 },
   },
   'gesseiro': {
@@ -125,7 +125,7 @@ export const OFICIOS: Record<OficioSlug, Oficio> = {
     name: { pt: 'manicure', es: 'manicurista', en: 'manicurist' },
     plural: { pt: 'manicures', es: 'manicuristas', en: 'manicurists' },
     pains: { pt: ['Agenda cheia · cliente falta', 'Cobrar 1h antes do agendamento'], es: ['Agenda llena · cliente falta', 'Cobrar 1h antes de la cita'], en: ['Full schedule · no-shows', 'Pre-pay 1h before appointment'] },
-    uses: { pt: ['Sinal 30% via Pix', 'Te lembra antes de cada horário'], es: ['Seña 30% por Pix', 'Te avisa antes de cada cita'], en: ['30% deposit', 'Reminds you before each appointment'] },
+    uses: { pt: ['Sinal 30% via Pix', 'Te lembra antes de cada horário'], es: ['Seña 30% anotada en el chat', 'Te avisa antes de cada cita'], en: ['30% deposit', 'Reminds you before each appointment'] },
     avgTicketUsd: { min: 10, max: 60 },
   },
   'depiladora': {

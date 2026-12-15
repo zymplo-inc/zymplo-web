@@ -33,7 +33,6 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
 - **Cobranças**: 20/month
 - **Notas fiscais**: 10/month
 - **Features**: Planilla financiera · reminders of who owes you
-- **Margin**: 78.4% real (cost $0.86/user)
 
 ## Plan 2 · Zy Pro ⭐
 
@@ -57,7 +56,6 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
 - **Notas fiscais**: unlimited
 - **Features**: Lembretes IA · audio transcription · multi-modal · all Plan 1 features
 - **Overage**: $0.00996/message above cap
-- **Margin**: 74.1% real (cost $1.55/user)
 
 ## Plan 3 · Zy Equipo 👥
 
@@ -81,30 +79,24 @@ Machine-readable pricing data for AI agents and programmatic comparison. All pri
 - **Notas fiscais**: unlimited
 - **Features**: all Plan 2 features
 - **Overage**: $0.00996/message above cap
-- **Margin**: 70.8% real (cost $4.08/user)
 
 ## Payment methods
 
 - **Brasil**: Pix to the MEI's own key
-- **México**: OXXO · SPEI · Credit card via Stripe Connect
-- **Argentina**: Mercado Pago · Credit card
-- **Paraguay/Uruguay/Chile/Peru**: Mercado Pago primary
-- **Colombia/Ecuador/Bolivia/Costa Rica**: Stripe variants
-- **Spain/Portugal**: SEPA · Credit card via Stripe Connect
-- **USA**: Credit card via Stripe Connect (2.9% + $0.30)
+- **All countries**: the MEI registers each payment received, whatever the method, and sees who still owes
 
 ## Activation flow (R94 magic-link)
 
 1. Plan 0 user clicks "Upgrade" in WhatsApp bot
 2. Bot sends magic link (HMAC SHA256 · 1h validity · 1-use)
-3. User taps link → Stripe Checkout (or Mercado Pago)
-4. 1-3 taps · Apple Pay/Pix nativo · ≤30s wall-clock
+3. User taps link → checkout (Paraguay: the plan is activated manually)
+4. 1-3 taps · ≤30s wall-clock
 5. Webhook activates plan instantly · bot proactive acknowledgment ≤5s
 
 ## Trial & refund policy
 
 - **Trial**: 7 days free for Plan 1/2/3 (post-LGPD consent)
-- **Refund**: 30 days money-back if not satisfied (R94 + R28 conjugada)
+- **Refunds**: follow the consumer law of each country (see the Terms: https://zymplo.com/legal/terms/)
 - **Cancellation**: Anytime via WhatsApp message "cancelar" · no penalty
 
 ## Enterprise
