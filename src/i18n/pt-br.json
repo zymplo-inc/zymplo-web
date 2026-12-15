@@ -125,7 +125,7 @@
           ]
         },
         {
-          "feature": "Pix · Cartão integrados",
+          "feature": "Pix direto na sua chave",
           "values": [
             true,
             true,
@@ -312,7 +312,7 @@
       }
     ],
     "tagline_warm": "O Zymplo cuida das suas cobranças. Você recupera seu tempo.",
-    "trust_strip_label": "13 PAÍSES · 1 MESMO BOT",
+    "trust_strip_label": "14 PAÍSES · 1 MESMO BOT",
     "cta_micro_main": "Grátis para sempre",
     "cta_micro_sub": "Começa no primeiro 'oi'",
     "cta_app": "Baixe o app"
@@ -449,7 +449,7 @@
       },
       {
         "q": "É seguro? Meus dados ficam protegidos?",
-        "a": "Sim. Seguimos a LGPD, com criptografia em trânsito e isolamento entre clientes. Nenhum cliente vê dados de outro."
+        "a": "Sim. Criptografia em trânsito e isolamento entre contas: nenhum cliente vê os dados de outro. Você pode pedir para excluirmos a sua conta quando quiser."
       },
       {
         "q": "E se eu não gostar?",
@@ -461,7 +461,7 @@
       }
     ]
   },
-  "payments_label": "Aceita todos os meios de pagamento do Brasil",
+  "payments_label": "Receba direto na sua chave",
   "footer": {
     "tagline": "Sua secretária IA no WhatsApp e no app · sem cadastro · só conversa.",
     "rights": "Todos os direitos reservados.",

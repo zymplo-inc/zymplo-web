@@ -60,9 +60,8 @@ Warm · human · respectful · solution-first · universal (no slang regional in
 
 - WhatsApp-native: works inside the chat the MEI already uses (the mobile app is optional)
 - Electronic fiscal invoicing across LATAM (NFS-e BR, CFDI MX, SUNAT PE, AFIP AR, DIAN CO, SRI EC, AEAT ES, and more)
-- Pix and local payment rails for collections
+- Collections: Pix to the MEI's own key (Brazil) · in every country the MEI registers each payment received, whatever the method
 - Trilingual product surface: Portuguese, Spanish, English
-- 100% R100 web-speed compliance (TTFB <100ms p95 across all country subdomains)
 - BR launch cohort 2026-05-26
 
 ## Contact
