@@ -9,3 +9,6 @@ node_modules/
 .vscode/
 .idea/
 .wrangler/
+
+# Lo escribe scripts/superponer-web-nueva.ts para scripts/check-web-nueva.ts
+.web-nueva-manifiesto.json
