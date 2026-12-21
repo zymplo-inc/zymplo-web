@@ -78,3 +78,12 @@
 /.well-known/apple-app-site-association
   Content-Type: application/json
   Cache-Control: public, max-age=3600
+
+# Canario de publicación (21-dic-2026) · fuera de los buscadores. Se quita con el cambio que publique la web nueva.
+/zy-canario-2112/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
+
+/py/zy-canario-2112/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store
