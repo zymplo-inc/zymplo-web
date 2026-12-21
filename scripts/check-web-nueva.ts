@@ -9,11 +9,14 @@
  *      dominio principal, o el propio país; Portugal comparte archivo con la raíz y conserva los de la raíz), aparecen una
  *      sola vez y no nombran ningún dominio de prueba. Cada página trae el grupo completo de `alternate hreflang`
  *      (es, pt, en del principal; es-CC, pt-CC, en-CC de cada país menos Portugal; el locale de Portugal hacia el portugués del
- *      principal; x-default), con los 14 locales de countries.ts + x-default sin faltar ninguno (lo que `check-seo.ts` exige en las
+ *      principal; x-default: 44, también `es-BR` y `es-US`), con los 14 locales de countries.ts + x-default sin faltar ninguno (lo que `check-seo.ts` exige en las
  *      portadas de Astro y no ve acá), sin códigos repetidos y con cada dirección apuntando a un archivo que existe en `dist/`. Y lo que dice la carga de React (dentro del HTML y en
  *      los `.txt` de la página) coincide con las etiquetas: si no, al hidratar React repone el valor viejo o lo duplica.
  *      Y cada página sale en SU idioma sin ejecutar JavaScript: `<html lang>`, `og:locale`, título, `og:image` y descripción son
  *      los del export en el idioma de su país (Brasil y Portugal en portugués, Estados Unidos en inglés, los demás en español).
+ *      Brasil y Estados Unidos tienen además su español bajo `es/` (`br.zymplo.com/es/zymplo/`): las 6 páginas con sus `.txt`, en español
+ *      (`<html lang>`, título, `og:locale` del export en español), y cada una declara SU propia dirección (`https://br.zymplo.com/es/zymplo/`)
+ *      como canónica y `og:url`, en las tres formas (etiqueta, carga de React dentro del HTML y `.txt`).
  *      La portada de cada país (menos Portugal, que no tiene portada propia) conserva el `lang` regional, el título, la descripción
  *      y el `og:locale` que Astro tenía (el manifiesto los trae), en las etiquetas, en la carga de React del HTML y en los `.txt`;
  *      `lang` y `og:locale` son los de countries.ts, el título empieza con la marca y el nombre del país (sin bandera), y los 13 títulos y las 13 descripciones
@@ -23,13 +26,18 @@
  *      mismas reglas del proxy de los subdominios; todo archivo que la página pide (`/_next/`, `/media/`…) existe.
  *   5. La copia de cada país es igual a la de la raíz: lo que no es página, byte a byte (mismo inodo o mismo sha256); las
  *      páginas (HTML y `.txt` de React), iguales salvo la canónica, el `og:url` y los alternates, que se comparan tras
- *      normalizarlos (en Portugal, byte a byte). En Brasil y Estados Unidos lo SIN prefijo se compara con la copia de su idioma.
+ *      normalizarlos (en Portugal, byte a byte). En Brasil y Estados Unidos lo SIN prefijo se compara con la copia de su idioma, y
+ *      su español bajo `es/` con el de la raíz.
  *   6. El mapa del sitio tiene las páginas nuevas y las portadas de los 13 países con dirección propia, no tiene la de Portugal
  *      (declara `https://zymplo.com/pt/`, ya listada) y no repite ninguna dirección.
  *   7. Lo de Astro quedó byte a byte igual, salvo las portadas que se reemplazan a propósito y el mapa.
  *   8. El archivo de prueba del 21-dic ya no está.
  *   9. La carga de React de cada página reescrita conserva su forma: las mismas filas y, byte a byte, las filas de texto con
  *      largo declarado (`T<hex>,`) del export.
+ *  10. El guion del anfitrión de cada página es el vigente, no navega por su cuenta (ni `location.replace`/`assign`, ni `reload`, ni
+ *      `history`) y se EJECUTA contra un documento de mentira: en `br.`, `us.` y `zymplo.com.br`, «Español» (y todo enlace de una
+ *      página `/es/…`) queda en `/es/<página>/`, «Português»/«English» vuelven a su dirección, y en el dominio principal y los demás
+ *      países (Portugal incluido) no cambia nada.
  *
  * Sale con 1 al primer grupo que falle, diciendo cuál y con hasta 12 ejemplos.
  */
@@ -38,7 +46,8 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { COUNTRY_SLUGS, getCountry } from '../src/data/countries';
 import { NUMEROS_PROHIBIDOS } from '../src/data/numerosProhibidos';
-import { MARCA_DEL_GUION } from './web-nueva-anfitrion';
+import { runInNewContext } from 'node:vm';
+import { DOMINIOS_DE_PAIS, GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
 
 const RAIZ = process.cwd();
 const ORIGEN = join(RAIZ, 'web-nueva');
@@ -69,16 +78,19 @@ for (const s of COUNTRY_SLUGS) {
   const idioma = getCountry(s)!.locale.slice(0, 2);
   if (idioma === 'pt' || idioma === 'en') IDIOMA_PROPIO[s] = idioma;
 }
-/** Los idiomas con página en el anfitrión de un país: en uno con idioma propio no hay español (su raíz es la de su idioma). */
-const idiomasDe = (pais: string): Idioma[] => IDIOMAS.filter((i) => !(i === 'es' && IDIOMA_PROPIO[pais]));
 /** Los 14 locales de countries.ts (los mismos que exige `check-seo.ts` en las portadas de Astro): todos tienen que estar en el grupo, más `x-default`. */
 const LOCALES = COUNTRY_SLUGS.map((s) => getCountry(s)!.locale);
-const ALTERNATES_ESPERADOS = 3 + PAISES_DEL_GRUPO.reduce((n, cc) => n + idiomasDe(cc).length, 0) + 1 + 1;
+/** Los tres idiomas en cada país del grupo (desde el 21-dic también br y us: su español está bajo `es/`): 3 + 13×3 + 1 + 1 = 44. */
+const ALTERNATES_ESPERADOS = 3 + PAISES_DEL_GRUPO.length * IDIOMAS.length + 1 + 1;
 /** En qué idioma sale una página del export en la carpeta `pais` ('' = raíz): las SIN prefijo (es) salen en el idioma propio del país. Portugal: la raíz (ya es pt). */
 const idiomaDeLaCopia = (pais: string, idioma: Idioma): Idioma => (idioma === 'es' && pais ? (IDIOMA_PROPIO[pais] ?? 'es') : idioma);
 const anfitrion = (pais: string) => (pais ? `https://${pais}.zymplo.com` : SITIO);
-/** En el anfitrión de un país con idioma propio (br: pt, us: en) ese idioma va SIN prefijo: `br.zymplo.com/` es su portada y su dirección. */
-const prefijoDe = (pais: string, idioma: Idioma) => (pais && pais !== 'pt' && IDIOMA_PROPIO[pais] === idioma ? '' : PREFIJO[idioma]);
+/** En el anfitrión de un país con idioma propio (br: pt, us: en) ese idioma va SIN prefijo (`br.zymplo.com/` es su portada y su dirección) y el español va en `es/`. */
+const prefijoDe = (pais: string, idioma: Idioma) => {
+  const propio = pais && pais !== 'pt' ? IDIOMA_PROPIO[pais] : undefined;
+  if (!propio) return PREFIJO[idioma];
+  return idioma === propio ? '' : idioma === 'es' ? 'es/' : PREFIJO[idioma];
+};
 const urlDe = (pais: string, idioma: Idioma, x: string) => `${anfitrion(pais)}/${prefijoDe(pais, idioma)}${x}`;
 /** El anfitrión cuya dirección declara la carpeta `pais` ('' = raíz): Portugal declara la del dominio principal. */
 const quienDeclara = (pais: string) => (pais === 'pt' ? '' : pais);
@@ -87,7 +99,7 @@ type Alternate = { codigo: string; href: string };
 function grupoEsperado(x: string): Alternate[] {
   return [
     ...IDIOMAS.map((i) => ({ codigo: i, href: urlDe('', i, x) })),
-    ...PAISES_DEL_GRUPO.flatMap((cc) => idiomasDe(cc).map((i) => ({ codigo: `${i}-${cc.toUpperCase()}`, href: urlDe(cc, i, x) }))),
+    ...PAISES_DEL_GRUPO.flatMap((cc) => IDIOMAS.map((i) => ({ codigo: `${i}-${cc.toUpperCase()}`, href: urlDe(cc, i, x) }))),
     // Portugal no tiene archivos propios (su carpeta es el portugués del principal): su locale apunta a esa página.
     { codigo: getCountry('pt')!.locale, href: urlDe('', 'pt', x) },
     { codigo: 'x-default', href: urlDe('', 'es', x) },
@@ -96,7 +108,7 @@ function grupoEsperado(x: string): Alternate[] {
 /** Los códigos de los cuatro alternates que React conoce de las páginas de la carpeta `pais`. */
 function codigosDeReact(pais: string): string[] {
   const dueno = quienDeclara(pais);
-  return dueno ? [...idiomasDe(dueno).map((i) => `${i}-${dueno.toUpperCase()}`), 'x-default'] : ['es', 'pt', 'en', 'x-default'];
+  return dueno ? [...IDIOMAS.map((i) => `${i}-${dueno.toUpperCase()}`), 'x-default'] : ['es', 'pt', 'en', 'x-default'];
 }
 
 /** Qué archivo de `dist/` sirve una dirección del grupo (null si no es de un dominio de Zymplo). */
@@ -346,142 +358,159 @@ const idiomaDelExport = new Map<string, ReturnType<typeof etiquetasDelHtml>['idi
 let idiomasMirados = 0;
 const portadasMedidas = new Map<string, { titulo: string; descripcion: string }>();
 
+// Las copias que debe haber de cada página en cada sitio: la de siempre y, en br y us, el español bajo `es/` (desde el 21-dic: ahí lo SIN prefijo
+// es el idioma del país, así que el español vive en `/es/…` del mismo anfitrión, con su propia canónica).
+const copias: { pais: string; pagina: Pagina; rel: string; bajoEs: boolean }[] = [];
 for (const pais of sitios) {
   for (const pagina of paginas) {
     // Portugal comparte carpeta con el portugués de la raíz: ahí no hay páginas en español.
     if (pais === 'pt' && pagina.idioma === 'es') continue;
-    const rel = pais ? `${pais}/${pagina.ruta}` : pagina.ruta;
-    const archivo = join(DIST, rel);
-    if (!esArchivo(archivo)) {
-      anotar('1 · páginas en su lugar', `falta ${rel}`);
+    copias.push({ pais, pagina, rel: pais ? `${pais}/${pagina.ruta}` : pagina.ruta, bajoEs: false });
+    if (pais && pais !== 'pt' && IDIOMA_PROPIO[pais] && pagina.idioma === 'es') copias.push({ pais, pagina, rel: `${pais}/es/${pagina.ruta}`, bajoEs: true });
+  }
+}
+const espanolBajoEsMirado = new Set<string>();
+/** Cada texto distinto del guion del anfitrión que traen las páginas, con la primera página donde apareció. */
+const guionesVistos = new Map<string, string>();
+
+for (const { pais, pagina, rel, bajoEs } of copias) {
+  const archivo = join(DIST, rel);
+  if (!esArchivo(archivo)) {
+    anotar('1 · páginas en su lugar', `falta ${rel}`);
+    continue;
+  }
+  paginasMiradas++;
+  if (bajoEs) espanolBajoEsMirado.add(rel);
+  const html = readFileSync(archivo, 'utf8');
+
+  const veces = html.split(`/*${MARCA_DEL_GUION}*/`).length - 1;
+  if (veces !== 1) anotar('1 · guion del anfitrión', `${rel}: aparece ${veces} veces (se espera 1)`);
+  else if (!html.includes(`<head><script>/*${MARCA_DEL_GUION}*/`)) anotar('1 · guion del anfitrión', `${rel}: no está al principio del <head>`);
+  else {
+    // El guion de la página es EXACTAMENTE el vigente (el que corrige «Español» en br y us), y los distintos que haya se prueban en el grupo 10.
+    const cuerpo = /<head><script>(\/\*zy-anfitrion-[^<]*?)<\/script>/.exec(html)?.[1] ?? '';
+    if (cuerpo !== GUION_DEL_ANFITRION) anotar('1 · guion del anfitrión', `${rel}: el guion de la página no es el vigente de web-nueva-anfitrion.ts`);
+    guionesVistos.set(cuerpo, guionesVistos.get(cuerpo) ?? rel);
+  }
+
+  // La página del export que es la fuente de esta copia (en br y us, lo SIN prefijo sale del idioma del país) y la dirección que declara:
+  // la de su anfitrión (Portugal: la del dominio principal).
+  const idiomaFuente = bajoEs ? 'es' : idiomaDeLaCopia(pais, pagina.idioma);
+  const canonica = urlDe(quienDeclara(pais), idiomaFuente, pagina.x);
+  const grupo = grupoEsperado(pagina.x);
+  const sinGuiones = html.replace(/<script\b[\s\S]*?<\/script>/g, '');
+  const etiquetas = etiquetasDelHtml(sinGuiones);
+
+  if (etiquetas.canonicas.length !== 1) anotar('2 · canónica', `${rel}: trae ${etiquetas.canonicas.length} canónicas (se espera 1)`);
+  else if (etiquetas.canonicas[0] !== canonica) anotar('2 · canónica', `${rel}: «${etiquetas.canonicas[0]}» y se espera «${canonica}»`);
+  if (etiquetas.og.length !== 1) anotar('2 · og:url', `${rel}: trae ${etiquetas.og.length} og:url (se espera 1)`);
+  else if (etiquetas.og[0] !== canonica) anotar('2 · og:url', `${rel}: «${etiquetas.og[0]}» y se espera «${canonica}»`);
+  for (const d of DOMINIOS_DE_PRUEBA) if (html.includes(d)) anotar('2 · dominios de prueba', `${rel}: nombra «${d}»`);
+
+  // El idioma de la página: el de su país y, ademas, el mismo que el de la página del export de la que sale (lang, título, og:locale, og:image y description).
+  const exportFuente = join(ORIGEN, idiomaFuente, pagina.x, 'index.html');
+  if (!idiomaDelExport.has(exportFuente)) idiomaDelExport.set(exportFuente, etiquetasDelHtml(readFileSync(exportFuente, 'utf8').replace(/<script\b[\s\S]*?<\/script>/g, '')).idioma);
+  let idiomaEsperado = idiomaDelExport.get(exportFuente) as Esperada;
+  const dicho = etiquetas.idioma;
+  // La portada de un país (`py.zymplo.com/`) conserva lo que Astro tiene: idioma regional, título, descripción y og:locale (Portugal no tiene portada propia).
+  const esPortada = pais !== '' && pais !== 'pt' && pagina.idioma === 'es' && pagina.x === '' && !bajoEs;
+  if (esPortada) {
+    const de = manifiesto.portadas?.[pais];
+    const pais_ = getCountry(pais)!;
+    if (!de) anotar('2 · portada de país', `${rel}: el manifiesto no trae la portada de Astro de ${pais}`);
+    else if (!de.omitida) {
+      idiomaEsperado = { ...idiomaEsperado, lang: de.lang, titulo: de.titulo, descripcion: de.descripcion, locale: de.locale, ogTitulo: de.titulo, ogDescripcion: de.descripcion, twTitulo: de.titulo, twDescripcion: de.descripcion };
+      // Aparte de lo que dice el manifiesto: el idioma regional es el de countries.ts y el título empieza con la marca y el nombre del país, sin bandera
+      // y sin las frases que la casa no puede prometer («…cobra», «…te avisa cuando…»).
+      if (dicho.lang !== pais_.locale) anotar('2 · portada de país', `${rel}: <html lang="${dicho.lang}"> y el país es «${pais_.locale}»`);
+      if (dicho.locale !== pais_.locale.replace('-', '_')) anotar('2 · portada de país', `${rel}: og:locale «${dicho.locale}» y el país es «${pais_.locale.replace('-', '_')}»`);
+      if (!dicho.titulo.startsWith(`Zymplo ${pais_.name} · `) || dicho.titulo.includes(pais_.flag)) anotar('2 · portada de país', `${rel}: el título «${dicho.titulo.slice(0, 60)}» no es el del país (debe empezar con «Zymplo ${pais_.name} · » y no llevar bandera)`);
+      for (const [donde, texto] of [['título', dicho.titulo], ['descripción', dicho.descripcion]] as const) {
+        if (/\bcobra\b|\bcollects\b|te avisa (cuando|quando)|pings you when/i.test(texto)) anotar('2 · portada de país', `${rel}: ${donde} con una frase que no se puede prometer: «${texto.slice(0, 80)}»`);
+      }
+    }
+    portadasMedidas.set(pais, { titulo: dicho.titulo, descripcion: dicho.descripcion });
+  }
+  if (!dicho.lang.toLowerCase().startsWith(idiomaFuente)) anotar('2 · idioma de la página', `${rel}: <html lang="${dicho.lang}"> y la página debe salir en «${idiomaFuente}»`);
+  if (!dicho.locale.toLowerCase().startsWith(`${idiomaFuente}_`)) anotar('2 · idioma de la página', `${rel}: og:locale «${dicho.locale}» y la página debe salir en «${idiomaFuente}»`);
+  for (const campo of ['lang', 'titulo', 'locale', 'imagen', 'descripcion', 'ogTitulo', 'ogDescripcion', 'twTitulo', 'twDescripcion'] as const) {
+    if (dicho[campo] !== idiomaEsperado[campo]) anotar('2 · idioma de la página', `${rel}: ${campo} «${dicho[campo].slice(0, 50)}» y ${esPortada ? 'la portada de Astro' : `el export en ${idiomaFuente}`} dice «${idiomaEsperado[campo].slice(0, 50)}»`);
+  }
+  idiomasMirados++;
+
+  // El grupo de alternates: completo, sin códigos repetidos, cada uno a su dirección y a un archivo que existe.
+  const codigos = etiquetas.alternates.map((a) => a.codigo);
+  // Y los 14 locales de countries.ts + x-default, sin faltar ninguno (lo que `check-seo.ts` exige en las portadas de Astro y no puede ver acá).
+  for (const l of [...LOCALES, 'x-default']) if (!codigos.includes(l)) anotar('2 · los 14 locales', `${rel}: falta el locale «${l}»`);
+  if (codigos.length !== ALTERNATES_ESPERADOS) anotar('2 · grupo de alternates', `${rel}: trae ${codigos.length} alternates y se esperan ${ALTERNATES_ESPERADOS}`);
+  for (const c of new Set(codigos.filter((c, i) => codigos.indexOf(c) !== i))) anotar('2 · grupo de alternates', `${rel}: el código «${c}» está repetido`);
+  for (const e of grupo) {
+    const hay = etiquetas.alternates.filter((a) => a.codigo === e.codigo);
+    if (hay.length === 0) anotar('2 · grupo de alternates', `${rel}: falta «${e.codigo}»`);
+    else if (hay.every((a) => a.href !== e.href)) anotar('2 · grupo de alternates', `${rel}: «${e.codigo}» apunta a «${hay[0].href}» y se espera «${e.href}»`);
+  }
+  for (const a of etiquetas.alternates) {
+    if (!grupo.some((e) => e.codigo === a.codigo)) anotar('2 · grupo de alternates', `${rel}: sobra el código «${a.codigo}»`);
+    alternatesMirados++;
+    const destino = archivoDeUrl(a.href);
+    if (!destino || !esArchivo(destino)) anotar('2 · alternates sin archivo', `${rel}: «${a.codigo}» → «${a.href}» no es un archivo de dist/`);
+  }
+
+  // La carga de React dentro del HTML: lo mismo que las etiquetas, una sola vez, y nada viejo en una copia de país.
+  const flujo = flujoDelHtml(html);
+  compararCarga(rel, metadatosDeLaCarga(flujo.toString('utf8')), pais, canonica, grupo, idiomaEsperado);
+  cargasMiradas++;
+  if ((html.match(/rel\\?":\\?"canonical/g) ?? []).length !== 1) anotar('2 · carga de React', `${rel}: la carga trae la canónica ${(html.match(/rel\\?":\\?"canonical/g) ?? []).length} veces (se espera 1)`);
+  if (pais && pais !== 'pt' && VIEJA_DEL_PRINCIPAL.test(html)) anotar('2 · carga de React', `${rel}: queda una canónica u og:url de https://zymplo.com/ dentro de una copia de país`);
+
+  // Lo mismo en cada `.txt` de la página, y la forma de la carga (sus filas y sus textos de largo declarado) igual a la del export.
+  const idiomaDe = idiomaFuente;
+  const exportHtml = join(ORIGEN, idiomaDe, pagina.x, 'index.html');
+  if (!formaDelExport.has(exportHtml)) formaDelExport.set(exportHtml, formaDe(flujoDelHtml(readFileSync(exportHtml, 'utf8'))));
+  const formaHtml = formaDe(flujo);
+  if (formaHtml === null || formaHtml !== formaDelExport.get(exportHtml)) anotar('9 · forma de la carga de React', `${rel}: la carga de React ya no tiene la forma del export (filas o textos de largo declarado)`);
+  else formasIguales++;
+  for (const nombre of pagina.txt) {
+    const relTxt = `${rel.replace(/index\.html$/, '')}${nombre}`;
+    const archivoTxt = join(DIST, relTxt);
+    if (!esArchivo(archivoTxt)) {
+      anotar('1 · páginas en su lugar', `falta ${relTxt}`);
       continue;
     }
-    paginasMiradas++;
-    const html = readFileSync(archivo, 'utf8');
-
-    const veces = html.split(`/*${MARCA_DEL_GUION}*/`).length - 1;
-    if (veces !== 1) anotar('1 · guion del anfitrión', `${rel}: aparece ${veces} veces (se espera 1)`);
-    else if (!html.includes(`<head><script>/*${MARCA_DEL_GUION}*/`)) anotar('1 · guion del anfitrión', `${rel}: no está al principio del <head>`);
-
-    // La página del export que es la fuente de esta copia (en br y us, lo SIN prefijo sale del idioma del país) y la dirección que declara:
-    // la de su anfitrión (Portugal: la del dominio principal).
-    const idiomaFuente = idiomaDeLaCopia(pais, pagina.idioma);
-    const canonica = urlDe(quienDeclara(pais), idiomaFuente, pagina.x);
-    const grupo = grupoEsperado(pagina.x);
-    const sinGuiones = html.replace(/<script\b[\s\S]*?<\/script>/g, '');
-    const etiquetas = etiquetasDelHtml(sinGuiones);
-
-    if (etiquetas.canonicas.length !== 1) anotar('2 · canónica', `${rel}: trae ${etiquetas.canonicas.length} canónicas (se espera 1)`);
-    else if (etiquetas.canonicas[0] !== canonica) anotar('2 · canónica', `${rel}: «${etiquetas.canonicas[0]}» y se espera «${canonica}»`);
-    if (etiquetas.og.length !== 1) anotar('2 · og:url', `${rel}: trae ${etiquetas.og.length} og:url (se espera 1)`);
-    else if (etiquetas.og[0] !== canonica) anotar('2 · og:url', `${rel}: «${etiquetas.og[0]}» y se espera «${canonica}»`);
-    for (const d of DOMINIOS_DE_PRUEBA) if (html.includes(d)) anotar('2 · dominios de prueba', `${rel}: nombra «${d}»`);
-
-    // El idioma de la página: el de su país y, ademas, el mismo que el de la página del export de la que sale (lang, título, og:locale, og:image y description).
-    const exportFuente = join(ORIGEN, idiomaFuente, pagina.x, 'index.html');
-    if (!idiomaDelExport.has(exportFuente)) idiomaDelExport.set(exportFuente, etiquetasDelHtml(readFileSync(exportFuente, 'utf8').replace(/<script\b[\s\S]*?<\/script>/g, '')).idioma);
-    let idiomaEsperado = idiomaDelExport.get(exportFuente) as Esperada;
-    const dicho = etiquetas.idioma;
-    // La portada de un país (`py.zymplo.com/`) conserva lo que Astro tiene: idioma regional, título, descripción y og:locale (Portugal no tiene portada propia).
-    const esPortada = pais !== '' && pais !== 'pt' && pagina.idioma === 'es' && pagina.x === '';
-    if (esPortada) {
-      const de = manifiesto.portadas?.[pais];
-      const pais_ = getCountry(pais)!;
-      if (!de) anotar('2 · portada de país', `${rel}: el manifiesto no trae la portada de Astro de ${pais}`);
-      else if (!de.omitida) {
-        idiomaEsperado = { ...idiomaEsperado, lang: de.lang, titulo: de.titulo, descripcion: de.descripcion, locale: de.locale, ogTitulo: de.titulo, ogDescripcion: de.descripcion, twTitulo: de.titulo, twDescripcion: de.descripcion };
-        // Aparte de lo que dice el manifiesto: el idioma regional es el de countries.ts y el título empieza con la marca y el nombre del país, sin bandera
-        // y sin las frases que la casa no puede prometer («…cobra», «…te avisa cuando…»).
-        if (dicho.lang !== pais_.locale) anotar('2 · portada de país', `${rel}: <html lang="${dicho.lang}"> y el país es «${pais_.locale}»`);
-        if (dicho.locale !== pais_.locale.replace('-', '_')) anotar('2 · portada de país', `${rel}: og:locale «${dicho.locale}» y el país es «${pais_.locale.replace('-', '_')}»`);
-        if (!dicho.titulo.startsWith(`Zymplo ${pais_.name} · `) || dicho.titulo.includes(pais_.flag)) anotar('2 · portada de país', `${rel}: el título «${dicho.titulo.slice(0, 60)}» no es el del país (debe empezar con «Zymplo ${pais_.name} · » y no llevar bandera)`);
-        for (const [donde, texto] of [['título', dicho.titulo], ['descripción', dicho.descripcion]] as const) {
-          if (/\bcobra\b|\bcollects\b|te avisa (cuando|quando)|pings you when/i.test(texto)) anotar('2 · portada de país', `${rel}: ${donde} con una frase que no se puede prometer: «${texto.slice(0, 80)}»`);
-        }
-      }
-      portadasMedidas.set(pais, { titulo: dicho.titulo, descripcion: dicho.descripcion });
-    }
-    if (!dicho.lang.toLowerCase().startsWith(idiomaFuente)) anotar('2 · idioma de la página', `${rel}: <html lang="${dicho.lang}"> y la página debe salir en «${idiomaFuente}»`);
-    if (!dicho.locale.toLowerCase().startsWith(`${idiomaFuente}_`)) anotar('2 · idioma de la página', `${rel}: og:locale «${dicho.locale}» y la página debe salir en «${idiomaFuente}»`);
-    for (const campo of ['lang', 'titulo', 'locale', 'imagen', 'descripcion', 'ogTitulo', 'ogDescripcion', 'twTitulo', 'twDescripcion'] as const) {
-      if (dicho[campo] !== idiomaEsperado[campo]) anotar('2 · idioma de la página', `${rel}: ${campo} «${dicho[campo].slice(0, 50)}» y ${esPortada ? 'la portada de Astro' : `el export en ${idiomaFuente}`} dice «${idiomaEsperado[campo].slice(0, 50)}»`);
-    }
-    idiomasMirados++;
-
-    // El grupo de alternates: completo, sin códigos repetidos, cada uno a su dirección y a un archivo que existe.
-    const codigos = etiquetas.alternates.map((a) => a.codigo);
-    // Y los 14 locales de countries.ts + x-default, sin faltar ninguno (lo que `check-seo.ts` exige en las portadas de Astro y no puede ver acá).
-    for (const l of [...LOCALES, 'x-default']) if (!codigos.includes(l)) anotar('2 · los 14 locales', `${rel}: falta el locale «${l}»`);
-    if (codigos.length !== ALTERNATES_ESPERADOS) anotar('2 · grupo de alternates', `${rel}: trae ${codigos.length} alternates y se esperan ${ALTERNATES_ESPERADOS}`);
-    for (const c of new Set(codigos.filter((c, i) => codigos.indexOf(c) !== i))) anotar('2 · grupo de alternates', `${rel}: el código «${c}» está repetido`);
-    for (const e of grupo) {
-      const hay = etiquetas.alternates.filter((a) => a.codigo === e.codigo);
-      if (hay.length === 0) anotar('2 · grupo de alternates', `${rel}: falta «${e.codigo}»`);
-      else if (hay.every((a) => a.href !== e.href)) anotar('2 · grupo de alternates', `${rel}: «${e.codigo}» apunta a «${hay[0].href}» y se espera «${e.href}»`);
-    }
-    for (const a of etiquetas.alternates) {
-      if (!grupo.some((e) => e.codigo === a.codigo)) anotar('2 · grupo de alternates', `${rel}: sobra el código «${a.codigo}»`);
-      alternatesMirados++;
-      const destino = archivoDeUrl(a.href);
-      if (!destino || !esArchivo(destino)) anotar('2 · alternates sin archivo', `${rel}: «${a.codigo}» → «${a.href}» no es un archivo de dist/`);
-    }
-
-    // La carga de React dentro del HTML: lo mismo que las etiquetas, una sola vez, y nada viejo en una copia de país.
-    const flujo = flujoDelHtml(html);
-    compararCarga(rel, metadatosDeLaCarga(flujo.toString('utf8')), pais, canonica, grupo, idiomaEsperado);
+    const bytes = readFileSync(archivoTxt);
+    const texto = bytes.toString('utf8');
+    compararCarga(relTxt, metadatosDeLaCarga(texto), pais, canonica, grupo, idiomaEsperado);
     cargasMiradas++;
-    if ((html.match(/rel\\?":\\?"canonical/g) ?? []).length !== 1) anotar('2 · carga de React', `${rel}: la carga trae la canónica ${(html.match(/rel\\?":\\?"canonical/g) ?? []).length} veces (se espera 1)`);
-    if (pais && pais !== 'pt' && VIEJA_DEL_PRINCIPAL.test(html)) anotar('2 · carga de React', `${rel}: queda una canónica u og:url de https://zymplo.com/ dentro de una copia de país`);
-
-    // Lo mismo en cada `.txt` de la página, y la forma de la carga (sus filas y sus textos de largo declarado) igual a la del export.
-    const idiomaDe = idiomaFuente;
-    const exportHtml = join(ORIGEN, idiomaDe, pagina.x, 'index.html');
-    if (!formaDelExport.has(exportHtml)) formaDelExport.set(exportHtml, formaDe(flujoDelHtml(readFileSync(exportHtml, 'utf8'))));
-    const formaHtml = formaDe(flujo);
-    if (formaHtml === null || formaHtml !== formaDelExport.get(exportHtml)) anotar('9 · forma de la carga de React', `${rel}: la carga de React ya no tiene la forma del export (filas o textos de largo declarado)`);
+    if ((texto.match(/"rel":"canonical"/g) ?? []).length !== 1) anotar('2 · carga de React', `${relTxt}: trae la canónica ${(texto.match(/"rel":"canonical"/g) ?? []).length} veces (se espera 1)`);
+    if (pais && pais !== 'pt' && VIEJA_DEL_PRINCIPAL.test(texto)) anotar('2 · carga de React', `${relTxt}: queda una canónica u og:url de https://zymplo.com/ dentro de una copia de país`);
+    const origenTxt = join(ORIGEN, idiomaDe, pagina.x, nombre);
+    if (!formaDelExport.has(origenTxt)) formaDelExport.set(origenTxt, formaDe(readFileSync(origenTxt)));
+    const forma = formaDe(bytes);
+    if (forma === null || forma !== formaDelExport.get(origenTxt)) anotar('9 · forma de la carga de React', `${relTxt}: la carga de React ya no tiene la forma del export (filas o textos de largo declarado)`);
     else formasIguales++;
-    for (const nombre of pagina.txt) {
-      const relTxt = `${rel.replace(/index\.html$/, '')}${nombre}`;
-      const archivoTxt = join(DIST, relTxt);
-      if (!esArchivo(archivoTxt)) {
-        anotar('1 · páginas en su lugar', `falta ${relTxt}`);
-        continue;
-      }
-      const bytes = readFileSync(archivoTxt);
-      const texto = bytes.toString('utf8');
-      compararCarga(relTxt, metadatosDeLaCarga(texto), pais, canonica, grupo, idiomaEsperado);
-      cargasMiradas++;
-      if ((texto.match(/"rel":"canonical"/g) ?? []).length !== 1) anotar('2 · carga de React', `${relTxt}: trae la canónica ${(texto.match(/"rel":"canonical"/g) ?? []).length} veces (se espera 1)`);
-      if (pais && pais !== 'pt' && VIEJA_DEL_PRINCIPAL.test(texto)) anotar('2 · carga de React', `${relTxt}: queda una canónica u og:url de https://zymplo.com/ dentro de una copia de país`);
-      const origenTxt = join(ORIGEN, idiomaDe, pagina.x, nombre);
-      if (!formaDelExport.has(origenTxt)) formaDelExport.set(origenTxt, formaDe(readFileSync(origenTxt)));
-      const forma = formaDe(bytes);
-      if (forma === null || forma !== formaDelExport.get(origenTxt)) anotar('9 · forma de la carga de React', `${relTxt}: la carga de React ya no tiene la forma del export (filas o textos de largo declarado)`);
-      else formasIguales++;
-    }
+  }
 
-    for (const cifra of CIFRAS_PROHIBIDAS) if (html.includes(cifra)) anotar('3 · cifras prohibidas', `${rel}: trae una cifra de la lista`);
-    for (const numero of NUMEROS_PROHIBIDOS) if (html.includes(numero)) anotar('3 · números prohibidos', `${rel}: trae un número de la lista (no se imprime)`);
+  for (const cifra of CIFRAS_PROHIBIDAS) if (html.includes(cifra)) anotar('3 · cifras prohibidas', `${rel}: trae una cifra de la lista`);
+  for (const numero of NUMEROS_PROHIBIDOS) if (html.includes(numero)) anotar('3 · números prohibidos', `${rel}: trae un número de la lista (no se imprime)`);
 
-    // Sólo se miran los atributos de etiquetas; el texto de los guiones incrustados no cuenta.
-    for (const m of sinGuiones.matchAll(/\s(href|src|poster)="(\/[^"]*)"/g)) {
-      const destino = m[2].replace(/&amp;/g, '&');
-      if (destino.startsWith('//')) continue;
-      const limpia = destino.split('#')[0].split('?')[0];
-      const esPagina = m[1] === 'href' && !/\.[a-z0-9]+$/i.test(limpia) && !limpia.startsWith('/_next/');
-      if (esPagina) {
-        enlacesMirados++;
-        if (!limpia.endsWith('/')) anotar('4 · enlaces sin barra final', `${rel}: «${limpia}» (en un subdominio de país termina en una página que no existe)`);
-      } else archivosPedidos++;
-      if (!existeParaElNavegador(pais, destino)) anotar('4 · enlaces y archivos que no existen', `${rel}: «${limpia}» no existe en ${pais || 'la raíz'}`);
-    }
-    for (const m of sinGuiones.matchAll(/\ssrc[sS]et="([^"]*)"/g)) {
-      for (const parte of m[1].split(',')) {
-        const destino = parte.trim().split(/\s+/)[0];
-        if (!destino.startsWith('/')) continue;
-        archivosPedidos++;
-        if (!existeParaElNavegador(pais, destino)) anotar('4 · enlaces y archivos que no existen', `${rel}: «${destino}» (srcset) no existe en ${pais || 'la raíz'}`);
-      }
+  // Sólo se miran los atributos de etiquetas; el texto de los guiones incrustados no cuenta.
+  for (const m of sinGuiones.matchAll(/\s(href|src|poster)="(\/[^"]*)"/g)) {
+    const destino = m[2].replace(/&amp;/g, '&');
+    if (destino.startsWith('//')) continue;
+    const limpia = destino.split('#')[0].split('?')[0];
+    const esPagina = m[1] === 'href' && !/\.[a-z0-9]+$/i.test(limpia) && !limpia.startsWith('/_next/');
+    if (esPagina) {
+      enlacesMirados++;
+      if (!limpia.endsWith('/')) anotar('4 · enlaces sin barra final', `${rel}: «${limpia}» (en un subdominio de país termina en una página que no existe)`);
+    } else archivosPedidos++;
+    if (!existeParaElNavegador(pais, destino)) anotar('4 · enlaces y archivos que no existen', `${rel}: «${limpia}» no existe en ${pais || 'la raíz'}`);
+  }
+  for (const m of sinGuiones.matchAll(/\ssrc[sS]et="([^"]*)"/g)) {
+    for (const parte of m[1].split(',')) {
+      const destino = parte.trim().split(/\s+/)[0];
+      if (!destino.startsWith('/')) continue;
+      archivosPedidos++;
+      if (!existeParaElNavegador(pais, destino)) anotar('4 · enlaces y archivos que no existen', `${rel}: «${destino}» (srcset) no existe en ${pais || 'la raíz'}`);
     }
   }
 }
@@ -544,6 +573,136 @@ for (const pais of COUNTRY_SLUGS) {
   }
 }
 
+// 5 · (br y us) El español bajo `es/` es el de la raíz: lo que no es página, el mismo archivo; las páginas, iguales salvo canónica, og:url y alternates.
+//     Es lo único que las separa del español de la raíz: su dirección (`br.zymplo.com/es/zymplo/`), y no la de otro idioma.
+let espanolComparado = 0;
+for (const pais of COUNTRY_SLUGS) {
+  if (pais === 'pt' || !IDIOMA_PROPIO[pais]) continue;
+  for (const p of piezas) {
+    if (!p.deEspanol) continue;
+    const enRaiz = join(DIST, p.destino);
+    const enPais = join(DIST, pais, 'es', p.destino);
+    if (!esArchivo(enRaiz)) continue; // ya anotado arriba
+    if (!esArchivo(enPais)) {
+      anotar('5 · español de br y us', `falta ${pais}/es/${p.destino}`);
+      continue;
+    }
+    espanolComparado++;
+    const a = statSync(enRaiz);
+    const b = statSync(enPais);
+    const mismoArchivo = a.ino === b.ino && a.dev === b.dev;
+    if (archivosDePagina.has(p.destino)) {
+      if (mismoArchivo) {
+        anotar('5 · español de br y us', `${pais}/es/${p.destino} es el mismo archivo que el de la raíz: su canónica no puede ser la del dominio principal`);
+        continue;
+      }
+      if (!normalizadoDeLaRaiz.has(p.destino)) normalizadoDeLaRaiz.set(p.destino, normalizar(readFileSync(enRaiz, 'utf8')));
+      if (normalizar(readFileSync(enPais, 'utf8')) !== normalizadoDeLaRaiz.get(p.destino)) anotar('5 · español de br y us', `${pais}/es/${p.destino} no es igual al español de la raíz, ni siquiera normalizando canónica, og:url y alternates`);
+    } else if (!mismoArchivo && (a.size !== b.size || huella(enRaiz) !== huella(enPais))) anotar('5 · español de br y us', `${pais}/es/${p.destino} no es igual al de la raíz`);
+  }
+}
+
+// 10 · El guion del anfitrión hace lo que dice, probado de verdad: se EJECUTA (cada texto distinto que traen las páginas) contra un documento de mentira
+//      que guarda los oyentes y unos enlaces con su `href`, y se mira qué `href` queda al tocar. Sin esto el guion sería un texto que nadie corrió.
+type Ancla = { attrs: Record<string, string>; getAttribute: (n: string) => string | null; hasAttribute: (n: string) => boolean; setAttribute: (n: string, v: string) => void; closest: (s: string) => Ancla | null };
+const nuevaAncla = (href: string, hreflang?: string): Ancla => {
+  const a: Ancla = {
+    attrs: { href, ...(hreflang ? { hreflang } : {}) },
+    getAttribute: (n) => a.attrs[n] ?? null,
+    hasAttribute: (n) => n in a.attrs,
+    setAttribute: (n, v) => void (a.attrs[n] = v),
+    closest: (s) => (s === 'a[href]' ? a : null),
+  };
+  return a;
+};
+/** Ejecuta `guion` en `host` estando en `camino`; devuelve lo que guardó, cuántos oyentes instaló y el `href` en que queda cada enlace al tocarlo. */
+function correrGuion(guion: string, host: string, camino: string, enlaces: [string, string?][]) {
+  const oyentes: Record<string, ((v: unknown) => void)[]> = {};
+  const guardado = new Map<string, string>();
+  const contexto = {
+    location: { hostname: host, pathname: camino },
+    window: { localStorage: { getItem: (k: string) => guardado.get(k) ?? null, setItem: (k: string, v: string) => void guardado.set(k, v) } },
+    document: { addEventListener: (t: string, f: (v: unknown) => void, captura: unknown) => void (captura === true ? (oyentes[t] ??= []).push(f) : undefined) },
+  };
+  runInNewContext(guion, contexto, { timeout: 2000 });
+  const tipos = Object.keys(oyentes);
+  // Un gesto real dispara varios eventos SEGUIDOS sobre el MISMO enlace (pointerdown y después click; en el teléfono, touchstart antes): la
+  // corrección ya hecha por uno no puede cambiar lo que hace el siguiente. Se prueba cada evento solo, cada gesto y todo dos veces seguido;
+  // los resultados tienen que ser todos el mismo `href`.
+  const gestos: string[][] = [...tipos.map((t) => [t]), ['pointerdown', 'click'], ['touchstart', 'pointerdown', 'click'], ['pointerdown', 'auxclick'], ['contextmenu', 'click'], ['click', 'click'], [...tipos, ...tipos]];
+  const queda = enlaces.map(([href, hl]) => {
+    const resultados = new Set<string>();
+    for (const gesto of gestos) {
+      const a = nuevaAncla(href, hl);
+      for (const tipo of gesto) for (const f of oyentes[tipo] ?? []) f({ target: a });
+      resultados.add(a.attrs.href);
+    }
+    return tipos.length ? [...resultados].join(' | ') : href;
+  });
+  return { pais: guardado.get('zymplo-pais') ?? null, tipos, queda };
+}
+const SEIS = ['', 'zymplo/', 'zybiz/', 'zychat/', 'zycall/', 'zymap/'];
+/** [host, página en la que se está, enlace (href, hreflang), href que debe quedar]. `=` = no cambia. */
+type Caso = [string, string, [string, string?], string];
+const casosDelGuion: Caso[] = [];
+for (const [host, propio, otro] of [['br.zymplo.com', 'pt', 'en'], ['zymplo.com.br', 'pt', 'en'], ['www.zymplo.com.br', 'pt', 'en'], ['us.zymplo.com', 'en', 'pt']] as const) {
+  const lang = (i: string) => (i === 'pt' ? 'pt-BR' : i);
+  for (const x of SEIS) {
+    // Desde la página del idioma del país (sin prefijo y con prefijo): «Español» lleva a /es/ de la misma página; lo demás no cambia.
+    for (const camino of [`/${x}`, `/${propio}/${x}`, `/${otro}/${x}`]) {
+      casosDelGuion.push([host, camino, [`/${x}`, 'es'], `/es/${x}`]);
+      casosDelGuion.push([host, camino, [`/${propio}/${x}`, lang(propio)], '=']);
+      casosDelGuion.push([host, camino, [`/${otro}/${x}`, lang(otro)], '=']);
+      casosDelGuion.push([host, camino, [`/${propio}/${x}`], '=']); // un enlace de navegación del idioma propio, sin hreflang
+    }
+    // Un enlace sin hreflang a la ruta sin prefijo, estando fuera de /es/, no se toca (no es el control de idioma).
+    casosDelGuion.push([host, `/${propio}/${x}`, [`/${x}`], '=']);
+    // Desde /es/…: todo enlace a las 6 rutas se queda en español; el control vuelve a su idioma sin prefijo y al otro con prefijo.
+    casosDelGuion.push([host, `/es/${x}`, [`/${x}`], `/es/${x}`]);
+    casosDelGuion.push([host, `/es/${x}`, [`/${x}`, 'es'], `/es/${x}`]);
+    casosDelGuion.push([host, `/es/${x}`, [`/${propio}/${x}`, lang(propio)], `/${x}`]);
+    casosDelGuion.push([host, `/es/${x}`, [`/${otro}/${x}`, lang(otro)], '=']);
+    casosDelGuion.push([host, `/es/${x}`, [`/${x}#precios`], `/es/${x}#precios`]);
+    casosDelGuion.push([host, `/es/${x}`, [`/${x}?necesidad=a&actividad=b#c`], `/es/${x}?necesidad=a&actividad=b#c`]);
+  }
+  // Lo que nunca se toca, ni dentro de /es/.
+  for (const href of ['#precios', 'https://zymplo.com/legal/privacy/', 'https://zymplo.com/zybiz/', '/oficios/', '/legal/privacy/', '/zybiz', '/_next/static/x.js', '/es/zybiz/', 'mailto:x@zymplo.com', '/zybiz/otra/'])
+    casosDelGuion.push([host, '/es/zybiz/', [href], '=']);
+}
+// Los demás dominios (el principal, Paraguay, México… y Portugal, que queda afuera) no cambian nada: ni oyentes ni enlaces.
+const casosSinCambio: [string, string][] = [['zymplo.com', '/zybiz/'], ['zymplo.com', '/es/zybiz/'], ['py.zymplo.com', '/zybiz/'], ['mx.zymplo.com', '/zybiz/'], ['zymplo.com.py', '/zybiz/'], ['pt.zymplo.com', '/zybiz/'], ['pt.zymplo.com', '/es/zybiz/'], ['otro-dominio.com', '/zybiz/']];
+let casosDelGuionMirados = 0;
+if (guionesVistos.size === 0) anotar('10 · guion del anfitrión', 'ninguna página trae el guion del anfitrión');
+for (const [guion, deQuePagina] of guionesVistos) {
+  const g = '10 · guion del anfitrión';
+  if (/location\s*\.\s*(replace|assign|href\s*=)|window\.location\s*=|\.reload\s*\(|history\.(push|replace)State/.test(guion)) anotar(g, `${deQuePagina}: el guion navega por su cuenta (location.replace/assign/href, reload o history): un dominio de país nunca redirige`);
+  try {
+    // País guardado: sólo en los dominios de país, y sólo si no había uno.
+    for (const [host, pais] of [['br.zymplo.com', 'br'], ['us.zymplo.com', 'us'], ['py.zymplo.com', 'py'], ['pt.zymplo.com', 'pt'], ...Object.entries(DOMINIOS_DE_PAIS).map(([d, c]) => [d, c])] as [string, string][]) {
+      const r = correrGuion(guion, host, '/', []);
+      if (r.pais !== pais) anotar(g, `${deQuePagina}: en ${host} guarda el país «${r.pais}» y se espera «${pais}»`);
+    }
+    for (const [host, camino] of casosSinCambio) {
+      const r = correrGuion(guion, host, camino, [['/zybiz/', 'es'], ['/pt/zybiz/', 'pt-BR'], ['/zybiz/']]);
+      casosDelGuionMirados++;
+      if (r.tipos.length > 0 || r.queda.join(',') !== '/zybiz/,/pt/zybiz/,/zybiz/') anotar(g, `${deQuePagina}: en ${host}${camino} el guion no debería tocar nada y instaló ${r.tipos.length} oyentes / dejó «${r.queda.join(',')}»`);
+    }
+    const sinPais = correrGuion(guion, 'zymplo.com', '/', []);
+    if (sinPais.pais !== null) anotar(g, `${deQuePagina}: en zymplo.com guarda un país («${sinPais.pais}»): ahí no debe guardar nada`);
+    for (const [host, camino, [href, hl], esperado] of casosDelGuion) {
+      const r = correrGuion(guion, host, camino, [[href, hl]]);
+      casosDelGuionMirados++;
+      const debe = esperado === '=' ? href : esperado;
+      if (r.queda[0] !== debe) anotar(g, `${deQuePagina}: en ${host}${camino} el enlace «${href}»${hl ? ` (hreflang ${hl})` : ''} queda en «${r.queda[0]}» y se espera «${debe}»`);
+    }
+    // El control a mano, con los tres gestos: en br, desde /zybiz/, «Español» (clic, clic del medio y menú contextual) → /es/zybiz/.
+    const r = correrGuion(guion, 'br.zymplo.com', '/zybiz/', [['/zybiz/', 'es']]);
+    for (const tipo of ['click', 'auxclick', 'contextmenu', 'pointerdown', 'touchstart']) if (!r.tipos.includes(tipo)) anotar(g, `${deQuePagina}: no escucha «${tipo}» (el enlace tiene que corregirse antes de cualquier forma de abrirlo)`);
+  } catch (e) {
+    anotar(g, `${deQuePagina}: el guion no corre: ${String(e).slice(0, 120)}`);
+  }
+}
+
 // 6 · El mapa del sitio.
 const mapa = readFileSync(join(DIST, 'sitemap.xml'), 'utf8');
 const lugares = [...mapa.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
@@ -584,9 +743,10 @@ if (grupos.length > 0) {
   process.exit(1);
 }
 console.log(
-  `✅ check-web-nueva: ${paginasMiradas} páginas (${paginas.length} × ${sitios.length} sitios, sin el español de Portugal) · ` +
+  `✅ check-web-nueva: ${paginasMiradas} páginas (${paginas.length} × ${sitios.length} sitios, sin el español de Portugal, más ${espanolBajoEsMirado.size} de español bajo es/ en ${[...new Set([...espanolBajoEsMirado].map((r) => r.split('/')[0]))].join(' y ')}) · ` +
     `cada una con su canónica y su og:url (una sola vez) y su grupo de ${ALTERNATES_ESPERADOS} alternates (${alternatesMirados} direcciones, todas a un archivo de dist/) · ` +
     `${idiomasMirados} páginas en su idioma (lang, título, og:locale, og:image y description del export; las ${portadasMedidas.size} portadas de país con el idioma y el título de Astro, todos distintos), ${cargasMiradas} cargas de React (HTML y .txt) coinciden con las etiquetas, ${formasIguales} con la forma del export · ` +
     `${enlacesMirados} enlaces a página y ${archivosPedidos} archivos pedidos, todos existen · ${comparados} copias de país iguales a la raíz (${comparadosNormalizados} páginas normalizadas) · ` +
+    `${espanolComparado} archivos del español bajo es/ iguales a los de la raíz · guion del anfitrión: ${guionesVistos.size} texto(s) distinto(s), ${casosDelGuionMirados} casos ejecutados · ` +
     `mapa: ${lugares.length} direcciones · ${iguales} archivos de Astro sin cambios · ${reemplazados.size} portadas reemplazadas`,
 );
