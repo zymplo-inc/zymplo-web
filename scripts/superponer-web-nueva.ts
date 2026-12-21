@@ -15,11 +15,16 @@
  *   - Brasil y Estados Unidos hablan otro idioma (`locale` de countries.ts: pt-BR, en-US). Su portada y sus páginas SIN prefijo
  *     (`br.zymplo.com/`, `/zymplo/`, `/zybiz/`…) salen del árbol de SU idioma del export (`pt/…`, `en/…`) y no del español: quien
  *     no ejecuta JavaScript (vista previa de WhatsApp, Facebook o X, buscadores sin render) tiene que ver portugués en `br.` e
- *     inglés en `us.`, con su `lang`, título, descripción, `og:locale` y `og:image`. El guion del anfitrión queda sólo como
- *     respaldo del selector de idioma. En esos dos países no hay página en español, así que no entran `es-BR` ni `es-US` al grupo
- *     de alternates: un alternate no puede apuntar a una dirección cuya página está en otro idioma. Su idioma va SIN prefijo:
+ *     inglés en `us.`, con su `lang`, título, descripción, `og:locale` y `og:image`. Su idioma va SIN prefijo:
  *     `br.zymplo.com/` y `br.zymplo.com/zycall/` son la dirección propia (como hoy en Astro); `br.zymplo.com/pt/…` es otra puerta
  *     a lo mismo y declara la sin prefijo como canónica.
+ *     El español de esos dos países vive en `/es/…` del MISMO anfitrión (`br.zymplo.com/es/zymplo/`, `us.zymplo.com/es/`): se copia
+ *     el árbol `es/` del export a `{br,us}/es/…` (las 6 páginas con sus `.txt`; el resto, enlaces duros a la raíz) y cada página
+ *     declara su propia dirección como canónica y `og:url`. Por eso `es-BR` y `es-US` entran al grupo de alternates (44 con los 14
+ *     países). Sus enlaces internos siguen siendo los del export (sin prefijo, que en `br.`/`us.` es otro idioma): quien los lleva a
+ *     `/es/…` es el guion del anfitrión (`web-nueva-anfitrion.ts`) al tocar, sin redirigir nunca. Límite: un buscador sin render
+ *     ve en esas páginas los `href` del export. Ni la portada ni las páginas en español de `br.`/`us.` conservan la identidad de
+ *     Astro (esa es de la portada del país, en su idioma): llevan la identidad del español del export, como las de la raíz.
  *   - La portada de cada país conserva lo que Astro tiene HOY en `dist/{cc}/index.html`: `<html lang>` regional (es-MX, pt-BR…),
  *     título, descripción, `og:title`, `og:description`, `og:locale` y los `twitter:` que repiten el título y la descripción. Se
  *     leen antes de reemplazar la portada y se escriben en los mismos tres lugares que la canónica (etiqueta del HTML, carga de
@@ -36,11 +41,12 @@
  *     - El grupo `<link rel="alternate" hreflang>` es el MISMO en todas las variantes de X: `es`, `pt`, `en` del dominio
  *       principal (el export traía `pt-BR`: se pasa a `pt`), por cada país cc ≠ pt `es-CC`, `pt-CC`, `en-CC` hacia
  *       URL(cc, L, X), el locale de Portugal (`pt-PT`) hacia el portugués del dominio principal, y `x-default` hacia
- *       URL(principal, es, X). Con los 14 países de `countries.ts` serían 3 + 13×3 + 1 + 1 = 44; sin `es-BR` ni `es-US` (ver
- *       Brasil y Estados Unidos arriba) son 3 + 11×3 + 2×2 + 1 + 1 = 42. Incluye los 14 locales de `countries.ts` + `x-default`,
- *       que es lo que `check-seo.ts` exige a las portadas de Astro (ese candado corre ANTES y no ve las páginas nuevas).
+ *       URL(principal, es, X). Con los 14 países de `countries.ts`: 3 + 13×3 + 1 + 1 = 44 (hasta el 21-dic `es-BR` y `es-US`
+ *       quedaban afuera porque no había página en español en esos países: eran 42). Incluye los 14 locales de `countries.ts` +
+ *       `x-default`, que es lo que `check-seo.ts` exige a las portadas de Astro (ese candado corre ANTES y no ve las páginas nuevas).
  *     - En Brasil y Estados Unidos la página SIN prefijo es la del idioma del país y declara la dirección de ese idioma sin prefijo
- *       (`br.zymplo.com/zycall/` → canónica `https://br.zymplo.com/zycall/`; `br.zymplo.com/pt/zycall/` también declara esa).
+ *       (`br.zymplo.com/zycall/` → canónica `https://br.zymplo.com/zycall/`; `br.zymplo.com/pt/zycall/` también declara esa) y su
+ *       español está bajo `es/` (`br.zymplo.com/es/zycall/` → canónica `https://br.zymplo.com/es/zycall/`).
  *   Portugal NO entra al grupo y sus archivos NO se reescriben: `dist/pt/` ya es el portugués del dominio principal (los
  *   mismos archivos, enlazados), así que ahí manda la raíz y la canónica sigue siendo `https://zymplo.com/pt/…` (y
  *   `https://zymplo.com/en/…` para `dist/pt/en/`). Reescribirlos con la dirección de `pt.zymplo.com` cambiaría también el
@@ -135,16 +141,22 @@ for (const s of COUNTRY_SLUGS) {
   const idioma = getCountry(s)!.locale.slice(0, 2);
   if (idioma === 'pt' || idioma === 'en') IDIOMA_PROPIO[s] = idioma;
 }
-/** Los idiomas que tienen página en el anfitrión de un país. En un país con idioma propio no hay español: su raíz es la de su idioma. */
-const idiomasDe = (pais: string): Idioma[] => IDIOMAS.filter((i) => !(i === 'es' && IDIOMA_PROPIO[pais]));
 /** Portugal (`locale` de countries.ts: pt-PT) no tiene archivos propios, pero su código sí se declara: apunta al portugués del dominio principal. */
 const LOCALE_DE_PORTUGAL = getCountry('pt')!.locale;
-const ALTERNATES_ESPERADOS = 3 + PAISES_DEL_GRUPO.reduce((n, cc) => n + idiomasDe(cc).length, 0) + 1 + 1;
+/** Cada país del grupo tiene los tres idiomas (desde el 21-dic también br y us: su español está bajo `es/`). */
+const ALTERNATES_ESPERADOS = 3 + PAISES_DEL_GRUPO.length * IDIOMAS.length + 1 + 1;
 
 /** `pais` = '' es el dominio principal. `x` = '' (la portada) o 'zycall/'. */
 const anfitrion = (pais: string) => (pais ? `https://${pais}.zymplo.com` : SITIO);
-/** En el anfitrión de un país con idioma propio (br: pt, us: en) ese idioma va SIN prefijo: `br.zymplo.com/` y `br.zymplo.com/zycall/` son la dirección propia; `/pt/…` es otra puerta a lo mismo. */
-const prefijoDe = (pais: string, idioma: Idioma) => (pais && pais !== 'pt' && IDIOMA_PROPIO[pais] === idioma ? '' : PREFIJO[idioma]);
+/**
+ * En el anfitrión de un país con idioma propio (br: pt, us: en) ese idioma va SIN prefijo: `br.zymplo.com/` y `br.zymplo.com/zycall/` son la
+ * dirección propia; `/pt/…` es otra puerta a lo mismo. Ahí el español NO puede ir sin prefijo (es otro idioma): va en `es/`.
+ */
+const prefijoDe = (pais: string, idioma: Idioma) => {
+  const propio = pais && pais !== 'pt' ? IDIOMA_PROPIO[pais] : undefined;
+  if (!propio) return PREFIJO[idioma];
+  return idioma === propio ? '' : idioma === 'es' ? 'es/' : PREFIJO[idioma];
+};
 const urlDe = (pais: string, idioma: Idioma, x: string) => `${anfitrion(pais)}/${prefijoDe(pais, idioma)}${x}`;
 
 type Alternate = { codigo: string; href: string };
@@ -153,7 +165,7 @@ type Alternate = { codigo: string; href: string };
 function grupoDe(x: string): Alternate[] {
   const grupo: Alternate[] = [
     ...IDIOMAS.map((i) => ({ codigo: i, href: urlDe('', i, x) })),
-    ...PAISES_DEL_GRUPO.flatMap((cc) => idiomasDe(cc).map((i) => ({ codigo: `${i}-${cc.toUpperCase()}`, href: urlDe(cc, i, x) }))),
+    ...PAISES_DEL_GRUPO.flatMap((cc) => IDIOMAS.map((i) => ({ codigo: `${i}-${cc.toUpperCase()}`, href: urlDe(cc, i, x) }))),
     { codigo: LOCALE_DE_PORTUGAL, href: urlDe('', 'pt', x) },
     { codigo: 'x-default', href: urlDe('', 'es', x) },
   ];
@@ -161,10 +173,10 @@ function grupoDe(x: string): Alternate[] {
   return grupo;
 }
 
-/** Los alternates que React conoce de la página de un anfitrión (cuatro; tres en un país sin español), en el orden de su carga. */
+/** Los cuatro alternates que React conoce de la página de un anfitrión, en el orden de su carga. */
 function deReact(grupo: Alternate[], pais: string): Alternate[] {
   const cc = pais.toUpperCase();
-  const codigos = pais ? [...idiomasDe(pais).map((i) => `${i}-${cc}`), 'x-default'] : ['es', 'pt', 'en', 'x-default'];
+  const codigos = pais ? [...IDIOMAS.map((i) => `${i}-${cc}`), 'x-default'] : ['es', 'pt', 'en', 'x-default'];
   return codigos.map((c) => grupo.find((a) => a.codigo === c) ?? fallar(`el grupo no trae «${c}»`));
 }
 
@@ -501,13 +513,44 @@ let enlazados = 0;
 let propios = 0;
 let conIdiomaPropio = 0;
 let conIdentidadDeAstro = 0;
+let espanolEnPaisDeOtroIdioma = 0;
 let duros = true;
 const piezaDe = new Map(piezas.map((p) => [p.destino, p]));
+/** Enlace duro de `fuente` en `destino` (o copia, si el disco no los admite). */
+function enlazarOCopiar(fuente: string, destino: string): void {
+  if (existsSync(destino)) rmSync(destino);
+  if (duros) {
+    try {
+      linkSync(fuente, destino);
+    } catch {
+      duros = false;
+    }
+  }
+  if (!duros) copyFileSync(fuente, destino);
+}
 for (const pais of COUNTRY_SLUGS) {
   const propio = pais !== 'pt' ? IDIOMA_PROPIO[pais] : undefined;
   for (const p0 of piezas) {
     // Portugal comparte carpeta con el portugués de la raíz: ahí no entra el español sin prefijo.
     if (pais === 'pt' && p0.deEspanol) continue;
+    // Brasil y Estados Unidos: su español no va sin prefijo (esa es la página de su idioma) sino en `es/…` de su propio anfitrión,
+    // con su propia canónica; la identidad es la del español del export (la de Astro es de la portada del país, en su idioma).
+    if (propio && p0.deEspanol) {
+      const relEs = `${pais}/es/${p0.destino}`;
+      if (escritos.has(relEs) || relEs in antes) fallar(`«${relEs}» ya existe y el español de ${pais} lo pisaría`);
+      const destinoEs = join(DIST, relEs);
+      mkdirSync(dirname(destinoEs), { recursive: true });
+      if (p0.pagina) {
+        if (existsSync(destinoEs)) rmSync(destinoEs);
+        writeFileSync(destinoEs, paginaPara(p0, pais, relEs));
+        propios++;
+      } else {
+        enlazarOCopiar(join(DIST, p0.destino), destinoEs);
+        enlazados++;
+      }
+      escritos.add(relEs);
+      espanolEnPaisDeOtroIdioma++;
+    }
     // En un país con idioma propio (br, us) lo que va SIN prefijo sale del árbol de su idioma (`pt/…`, `en/…`) y no del español.
     const p = propio && p0.deEspanol ? (piezaDe.get(`${propio}/${p0.destino}`) ?? fallar(`el export no trae ${propio}/${p0.destino}, que es la copia de «${p0.destino}» en ${pais}`)) : p0;
     if (p !== p0) conIdiomaPropio++;
@@ -529,14 +572,7 @@ for (const pais of COUNTRY_SLUGS) {
       propios++;
       continue;
     }
-    if (duros) {
-      try {
-        linkSync(fuente, destino);
-      } catch {
-        duros = false;
-      }
-    }
-    if (!duros) copyFileSync(fuente, destino);
+    enlazarOCopiar(fuente, destino);
     enlazados++;
   }
 }
@@ -565,6 +601,6 @@ writeFileSync(
 
 console.log(
   `superponer-web-nueva: ${copiados} archivos en la raíz (${reescritosEnRaiz} de página con su grupo de ${ALTERNATES_ESPERADOS} alternates) · ` +
-    `${enlazados} enlazados y ${propios} propios (páginas con su canónica) en ${COUNTRY_SLUGS.length} países (${duros ? 'enlaces duros' : 'copias'}; ${conIdiomaPropio} sin prefijo salen del idioma propio del país) · ` +
+    `${enlazados} enlazados y ${propios} propios (páginas con su canónica) en ${COUNTRY_SLUGS.length} países (${duros ? 'enlaces duros' : 'copias'}; ${conIdiomaPropio} sin prefijo salen del idioma propio del país; ${espanolEnPaisDeOtroIdioma} archivos del español bajo es/ en ${Object.keys(IDIOMA_PROPIO).filter((s) => s !== 'pt').join(' y ')}) · ` +
     `${new Set(reemplazados).size} portadas de Astro reemplazadas (${conIdentidadDeAstro / 4} con el idioma, título y descripción que ya tenían${portadasOmitidas.length ? `; SIN copiar por promesa vedada: ${portadasOmitidas.join(', ')}` : ''}) · mapa: ${nuevos.length} páginas nuevas, ${quedan.length} de Astro`,
 );
