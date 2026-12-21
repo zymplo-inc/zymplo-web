@@ -21,7 +21,8 @@
  *      y el `og:locale` que Astro tenía (el manifiesto los trae), en las etiquetas, en la carga de React del HTML y en los `.txt`;
  *      `lang` y `og:locale` son los de countries.ts, el título empieza con la marca y el nombre del país (sin bandera), y los 13 títulos y las 13 descripciones
  *      son distintos entre sí y distintos de los de la raíz (que las 14 portadas no colapsen a las de una sola página).
- *   3. No trae cifras ni números prohibidos (las mismas listas de `check-seo.ts`).
+ *   3. No trae cifras ni números prohibidos (las mismas listas de `check-seo.ts`) ni la firma de antes («Tu mundo. Más simple.» y sus
+ *      versiones en portugués e inglés), ni en el HTML ni en la carga de React de sus `.txt`.
  *   4. Todo enlace interno termina en barra (o es un archivo) y existe, en la raíz y visto desde cada país con las
  *      mismas reglas del proxy de los subdominios; todo archivo que la página pide (`/_next/`, `/media/`…) existe.
  *   5. La copia de cada país es igual a la de la raíz: lo que no es página, byte a byte (mismo inodo o mismo sha256); las
@@ -57,6 +58,8 @@ const SITIO = 'https://zymplo.com';
 
 /** Lo mismo que rechaza `check-seo.ts`. */
 const CIFRAS_PROHIBIDAS = ['12.847', '12,847'];
+/** La firma de antes de la web nueva. Desde el 21-dic-2026 es «Tu negocio, por WhatsApp.» (pt «Seu negócio, pelo WhatsApp.», en «Your business, on WhatsApp.»): no puede volver a ninguna página ni a su carga de React. */
+const FIRMAS_VIEJAS = ['Tu mundo. Más simple.', 'Seu mundo. Mais simples.', 'Your world. Simpler.'];
 const DOMINIOS_DE_PRUEBA = ['rediseno.zymplo.com', 'localhost', '127.0.0.1', '.pages.dev', '.vercel.app'];
 
 /**
@@ -483,6 +486,7 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
     cargasMiradas++;
     if ((texto.match(/"rel":"canonical"/g) ?? []).length !== 1) anotar('2 · carga de React', `${relTxt}: trae la canónica ${(texto.match(/"rel":"canonical"/g) ?? []).length} veces (se espera 1)`);
     if (pais && pais !== 'pt' && VIEJA_DEL_PRINCIPAL.test(texto)) anotar('2 · carga de React', `${relTxt}: queda una canónica u og:url de https://zymplo.com/ dentro de una copia de país`);
+    for (const firma of FIRMAS_VIEJAS) if (texto.includes(firma)) anotar('3 · firma vieja', `${relTxt}: trae la firma de antes «${firma}»`);
     const origenTxt = join(ORIGEN, idiomaDe, pagina.x, nombre);
     if (!formaDelExport.has(origenTxt)) formaDelExport.set(origenTxt, formaDe(readFileSync(origenTxt)));
     const forma = formaDe(bytes);
@@ -491,6 +495,7 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
   }
 
   for (const cifra of CIFRAS_PROHIBIDAS) if (html.includes(cifra)) anotar('3 · cifras prohibidas', `${rel}: trae una cifra de la lista`);
+  for (const firma of FIRMAS_VIEJAS) if (html.includes(firma)) anotar('3 · firma vieja', `${rel}: trae la firma de antes «${firma}»`);
   for (const numero of NUMEROS_PROHIBIDOS) if (html.includes(numero)) anotar('3 · números prohibidos', `${rel}: trae un número de la lista (no se imprime)`);
 
   // Sólo se miran los atributos de etiquetas; el texto de los guiones incrustados no cuenta.
