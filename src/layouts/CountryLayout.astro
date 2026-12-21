@@ -24,8 +24,20 @@ const headlineC = (dict.hero as any).headline_c ?? dict.hero.eyebrow;
 const subAI = (dict.hero as any).subheadline_ai ?? dict.hero.subline;
 const trust = dict.hero.trust;
 
-const pageTitle = title ?? `Zymplo · ${headlineC} ${country.flag}`;
-const pageDesc = description ?? `${subAI} · ${trust} · ${country.name}.`;
+// El título y la descripción por defecto son los de la web nueva, con el nombre del país. Antes salían de
+// `headline_c` y `subheadline_ai` del diccionario («…Zymplo cobra.» y «…te avisa cuando está listo»): Zymplo
+// anota un cobro, no mueve la plata, y no promete avisos; esas dos frases no pueden ser lo primero que lee un
+// buscador. Sin bandera: un título se lee igual en todos los equipos. `headlineC`, `subAI` y `trust` siguen
+// arriba porque el resto de la plantilla los usa.
+const idiomaDelPais = country.locale.toLowerCase().startsWith('pt') ? 'pt' : country.locale.toLowerCase().startsWith('en') ? 'en' : 'es';
+const LEMA_DE_LA_WEB = { es: 'Tu mundo. Más simple.', pt: 'Seu mundo. Mais simples.', en: 'Your world. Simpler.' }[idiomaDelPais];
+const DESCRIPCION_DE_LA_WEB = {
+  es: 'Agenda, ventas, mensajes, llamadas y vehículos. Encuentra la herramienta que necesitas',
+  pt: 'Agenda, vendas, mensagens, chamadas e veículos. Encontre a ferramenta de que você precisa',
+  en: 'Scheduling, sales, messages, calls, and vehicles. Find the tool you need',
+}[idiomaDelPais];
+const pageTitle = title ?? `Zymplo ${country.name} · ${LEMA_DE_LA_WEB}`;
+const pageDesc = description ?? `${DESCRIPCION_DE_LA_WEB} · ${country.name}.`;
 // El default es la URL pública PROPIA de la página, no el home: Astro renderiza
 // en `/{slug}/ruta/` y el country-proxy la sirve como `{slug}.zymplo.com/ruta/`.
 // Con el default anterior (`https://${slug}.zymplo.com/`), toda página que no

@@ -79,11 +79,16 @@
   Content-Type: application/json
   Cache-Control: public, max-age=3600
 
-# Canario de publicación (21-dic-2026) · fuera de los buscadores. Se quita con el cambio que publique la web nueva.
-/zy-canario-2112/*
-  X-Robots-Tag: noindex, nofollow, noarchive
-  Cache-Control: no-store
+# Web nueva (export estático de Next) · sus archivos llevan la huella en el nombre: caché de un año.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
 
-/py/zy-canario-2112/*
-  X-Robots-Tag: noindex, nofollow, noarchive
-  Cache-Control: no-store
+/:pais/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Imágenes para redes de la web nueva: no tienen extensión y hay que decir qué son.
+/*opengraph-image
+  Content-Type: image/png
+
+/*twitter-image
+  Content-Type: image/png
