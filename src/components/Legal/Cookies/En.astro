@@ -3,7 +3,7 @@
 export const meta = {
   title: 'Cookie Policy · Zymplo',
   description: 'How Zymplo uses cookies and similar technologies on its website.',
-  lastUpdated: '2026-05-04',
+  lastUpdated: '2026-12-22',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -23,48 +23,41 @@ const { base } = Astro.props;
 </header>
 
 <h2>1. What cookies are</h2>
-<p>Cookies are small files that the website stores in your browser to remember preferences · measure usage · improve your experience. This policy applies to <strong>zymplo.com</strong> and its subdomains. The <strong>main Zymplo platform (WhatsApp bot)</strong> does NOT use cookies — only the website.</p>
+<p>Cookies are small files that a website stores in your browser. There are other ways to keep data in a browser (<strong>localStorage</strong> and <strong>sessionStorage</strong>) that work in a similar way, so we explain them here too. This policy covers the <strong>zymplo.com</strong> website and its country pages (for example <strong>py.zymplo.com</strong>, <strong>br.zymplo.com</strong>). It does not cover the WhatsApp assistant or each person's account: those follow the <a href={`${base}/legal/privacy/`}>Privacy Policy</a>, which also describes what we do with your personal data.</p>
 
-<h2>2. What cookies we use</h2>
+<h2>2. Which cookies the website uses today</h2>
 
-<h3>Strictly necessary (cannot be rejected)</h3>
+<h3>Measurement and advertising: none</h3>
+<p>Today the website does not use measurement or advertising cookies, and it does not load third-party tools to measure you or show you ads. Opening the website does not store any cookie of our own. That is also why it does not show a cookie notice.</p>
+
+<h3>Cloudflare, which protects and delivers the website</h3>
+<p>Cloudflare may set technical security cookies when it detects unusual traffic, such as traffic that looks automated. According to its documentation there are several; for example, <strong>__cf_bm</strong> (bot protection; expires after 30 minutes of inactivity) and <strong>cf_clearance</strong> (stores the result of a security check or detection). We do not use them to measure you or for advertising, and none appeared in the normal visits we tested. More detail in <a href="https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/" rel="noopener">Cloudflare's documentation</a>.</p>
+
+<h2>3. What the website stores in your browser</h2>
+<p>To remember what you chose, the website stores a few pieces of data in your browser. They are not cookies. They are kept only there, we do not use them to measure you or for advertising, and you can delete them whenever you want.</p>
 <table>
-  <thead><tr><th>Name</th><th>Purpose</th><th>Duration</th></tr></thead>
+  <thead><tr><th>Name</th><th>Where</th><th>What for</th><th>How long</th></tr></thead>
   <tbody>
-    <tr><td>zymplo-theme</td><td>Remember dark/light mode</td><td>1 year</td></tr>
-    <tr><td>cf_clearance</td><td>Cloudflare anti-bot verification</td><td>30 days</td></tr>
-    <tr><td>__cf_bm</td><td>Cloudflare anti-bot</td><td>30 min</td></tr>
+    <tr><td>zymplo-theme</td><td>localStorage</td><td>Remember whether you chose the light or the dark theme</td><td>Until you delete it</td></tr>
+    <tr><td>zymplo-pais</td><td>localStorage</td><td>Remember your country: the one in the address you opened or the one you chose</td><td>Until you delete it</td></tr>
+    <tr><td>zymplo-pais-sugerencia</td><td>localStorage</td><td>Remember the country we suggested and you chose not to switch to, so we do not suggest it again</td><td>Until you delete it</td></tr>
+    <tr><td>zymplo-lang</td><td>localStorage</td><td>Remember the language you chose</td><td>Until you delete it</td></tr>
+    <tr><td>zymplo-web</td><td>localStorage</td><td>Remember what you last typed or chose on the home page and the way to sign in that you ticked (Google, email or WhatsApp)</td><td>30 days</td></tr>
+    <tr><td>zymplo-intro · zymplo-aviso-idioma</td><td>sessionStorage</td><td>Show the entrance animation and the “Language updated” message only once</td><td>Until you close the tab</td></tr>
+    <tr><td>zymplo:rubro · zymplo:soluciones</td><td>sessionStorage</td><td>Remember what you chose in the home page selector while you browse</td><td>Until you close the tab</td></tr>
+    <tr><td>zymplo-testers-br · zymplo-testers-es</td><td>localStorage</td><td>Only on the private test sheet for the Brazil app (the website does not link to it): remember which boxes you ticked</td><td>Until you delete it</td></tr>
   </tbody>
 </table>
 
-<h3>Analytics (rejectable)</h3>
-<table>
-  <thead><tr><th>Name</th><th>Purpose</th><th>Duration</th></tr></thead>
-  <tbody>
-    <tr><td>_ga · _gid</td><td>Google Analytics 4 · anonymized traffic measurement</td><td>2 years · 24h</td></tr>
-    <tr><td>_fbp</td><td>Meta Pixel · measure campaign effectiveness (only if you arrived via an ad)</td><td>90 days</td></tr>
-  </tbody>
-</table>
-
-<h3>Marketing (rejectable · NOT enabled by default)</h3>
-<p>We do not use third-party advertising cookies. If we ever enable remarketing · we will ask for your explicit opt-in.</p>
-
-<h2>3. How you control cookies</h2>
+<h2>4. How to delete or control it</h2>
 <ul>
-  <li><strong>Cookie banner:</strong> on your first visit you can reject all except the necessary ones.</li>
-  <li><strong>Browser settings:</strong> Chrome / Firefox / Safari let you block third-party cookies from their settings.</li>
-  <li><strong>Reset preferences:</strong> email us at <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> and we will clear whatever we have.</li>
-</ul>
-
-<h2>4. Other technologies</h2>
-<ul>
-  <li><strong>localStorage:</strong> we use it to store your theme preference (dark/light) · it stays in your browser only · never reaches the server.</li>
-  <li><strong>Pixel tags:</strong> Meta Pixel when you arrived via an ad (rejectable along with _fbp).</li>
-  <li><strong>Web beacons:</strong> we do NOT use them.</li>
+  <li><strong>From your browser:</strong> in the privacy settings of Chrome, Firefox, Safari or Edge, look for “cookies and site data” and delete what belongs to zymplo.com. Once deleted, the website goes back to its starting values (theme, country and language).</li>
+  <li><strong>Private window:</strong> when you close it, the browser discards what was stored.</li>
+  <li><strong>Blocking cookies:</strong> those same settings let you block third-party cookies or the cookies of all sites.</li>
 </ul>
 
 <h2>5. Changes</h2>
-<p>If we update this policy · we will publish the new date above and · if the changes are substantial · we will notify you in the site banner.</p>
+<p>If we ever add a measurement or advertising tool, we will update this page <strong>before</strong> turning it on and ask for your permission where the law requires it. Whenever this policy changes, we publish the new date above.</p>
 
 <h2>6. Contact</h2>
 <p>Cookies / privacy: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a></p>
