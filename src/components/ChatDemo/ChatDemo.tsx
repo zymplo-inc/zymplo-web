@@ -67,7 +67,7 @@ export default function ChatDemo({ country, dict }: Props) {
               </div>
               {/* Input */}
               <div className="bg-[#202c33] px-3 py-2 flex items-center gap-2">
-                <div className="flex-1 bg-[#2a3942] rounded-full px-4 py-2 text-[#8696a0] text-sm">{(dict.chat as any).placeholder ?? 'Message'}</div>
+                <div className="flex-1 bg-[#2a3942] rounded-full px-4 py-2 text-[#a7b6bd] text-sm">{(dict.chat as any).placeholder ?? 'Message'}</div>
                 <div className="w-9 h-9 rounded-full bg-turquesa flex items-center justify-center text-white">▶</div>
               </div>
             </div>

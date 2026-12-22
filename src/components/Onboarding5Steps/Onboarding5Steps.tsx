@@ -42,7 +42,7 @@ const COPY: Record<string, Record<string, string>> = {
   br: {
     step: 'Passo', of: 'de', back: 'Voltar', next: 'Próximo', skip: 'Pular',
     welcome_title: 'Tua secretária IA tá pronta',
-    welcome_sub: 'Sem cadastro chato. Sem app. Só WhatsApp.',
+    welcome_sub: 'Sem cadastro chato. Você começa pelo WhatsApp.',
     welcome_detecting: 'Detectando seu perfil...',
     welcome_ready: 'Tudo pronto pra começar',
     oficio_title: 'Qual teu trampo?',
@@ -62,7 +62,7 @@ const COPY: Record<string, Record<string, string>> = {
     demo_to: 'De',
     demo_to_ph: 'Maria Silva',
     demo_send: 'Enviar cobrança 💸',
-    demo_sent: 'Mandado! O cliente recebeu o link Pix',
+    demo_sent: 'Pronto! Cobrança criada · é só avisar o cliente',
     done_title: 'Pronto · agora é só usar',
     done_sub: 'Salvei tudo. Abre o WhatsApp e me chama "oi Zymplo"',
     done_cta: 'Abrir WhatsApp 💬',
@@ -70,7 +70,7 @@ const COPY: Record<string, Record<string, string>> = {
   es: {
     step: 'Paso', of: 'de', back: 'Atrás', next: 'Siguiente', skip: 'Saltar',
     welcome_title: 'Tu secretaria IA está lista',
-    welcome_sub: 'Sin registro pesado. Sin app. Solo WhatsApp.',
+    welcome_sub: 'Sin registro pesado. Empezás por WhatsApp.',
     welcome_detecting: 'Detectando tu perfil...',
     welcome_ready: 'Todo listo para empezar',
     oficio_title: '¿A qué te dedicás?',
@@ -90,7 +90,7 @@ const COPY: Record<string, Record<string, string>> = {
     demo_to: 'A',
     demo_to_ph: 'María Pérez',
     demo_send: 'Enviar cobro 💸',
-    demo_sent: 'Listo! El cliente recibió el link de pago',
+    demo_sent: 'Listo! Cobro registrado · solo falta avisarle al cliente',
     done_title: 'Listo · ahora a usarlo',
     done_sub: 'Guardé todo. Abrí WhatsApp y decime "hola Zymplo"',
     done_cta: 'Abrir WhatsApp 💬',
@@ -98,7 +98,7 @@ const COPY: Record<string, Record<string, string>> = {
   en: {
     step: 'Step', of: 'of', back: 'Back', next: 'Next', skip: 'Skip',
     welcome_title: 'Your AI secretary is ready',
-    welcome_sub: 'No tedious signup. No app. Just WhatsApp.',
+    welcome_sub: 'No tedious signup. Start on WhatsApp.',
     welcome_detecting: 'Detecting your profile...',
     welcome_ready: 'All set to start',
     oficio_title: 'What do you do?',
@@ -112,13 +112,13 @@ const COPY: Record<string, Record<string, string>> = {
     data_name_ph: 'Mike',
     data_phone: 'WhatsApp',
     data_phone_help: "We'll send a hi to confirm",
-    demo_title: 'Your first invoice · demo',
+    demo_title: 'Your first charge · demo',
     demo_sub: "See what it'd look like for a real client",
     demo_amount: 'Charge',
     demo_to: 'To',
     demo_to_ph: 'Maria Smith',
-    demo_send: 'Send invoice 💸',
-    demo_sent: 'Sent! Client got the payment link',
+    demo_send: 'Log the charge 💸',
+    demo_sent: 'Done! Charge logged · just let your client know',
     done_title: "All set · let's roll",
     done_sub: 'Saved everything. Open WhatsApp and say "hi Zymplo"',
     done_cta: 'Open WhatsApp 💬',
@@ -493,7 +493,7 @@ export default function Onboarding5Steps({ country, whatsappNumber = '5511999999
               </div>
               <div className="relative aspect-square max-w-xs mx-auto rounded-3xl bg-gradient-to-br from-ink to-slate p-6 flex flex-col items-center justify-center text-paper">
                 <div className="text-xs uppercase tracking-widest font-bold text-turquesa-light">
-                  {country.payments[0]}
+                  {country.payments[0] ?? ''}
                 </div>
                 <div className="mt-2 font-display text-4xl font-bold">
                   {country.currency.format(amount || 0)}

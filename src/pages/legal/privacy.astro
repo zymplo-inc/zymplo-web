@@ -1,8 +1,10 @@
 ---
+import TemaLegalHead from '@components/ThemeToggle/TemaLegalHead.astro';
+import TemaLegal from '@components/ThemeToggle/TemaLegal.astro';
 // 2026-11-02 · texto corregido para que diga lo que el código hace (responsable por país, proveedores de IA y voz, retención, base de transferencia). El mismo texto vive en src/pages/legal/privacy.astro: se editan juntos.
 const title = 'Política de privacidad · Zymplo';
 const description = 'Cómo Zymplo recolecta, usa y protege tus datos personales, y cómo pedir que los borremos.';
-const lastUpdated = '2026-11-02';
+const lastUpdated = '2026-12-17';
 ---
 
 <!doctype html>
@@ -10,7 +12,8 @@ const lastUpdated = '2026-11-02';
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#14B8A6" />
+    <meta name="theme-color" content="#0F766E" />
+    <TemaLegalHead />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href="https://zymplo.com/legal/privacy/" />
@@ -36,6 +39,7 @@ const lastUpdated = '2026-11-02';
     </style>
   </head>
   <body>
+    <TemaLegal lang="es" />
     <header>
       <a href="https://zymplo.com/"><img src="/brand/isotipo.svg" alt="Zymplo" /></a>
       <h1>Política de privacidad</h1>
@@ -51,7 +55,7 @@ const lastUpdated = '2026-11-02';
     <p>La empresa responsable del tratamiento de tus datos personales (en la LGPD, el "controlador") depende del país:</p>
     <ul>
       <li><strong>Brasil:</strong> <strong>Zymplo Brasil LTDA</strong> · CNPJ 66.667.634/0001-00 · Fortaleza, CE.</li>
-      <li><strong>Paraguay:</strong> <strong>Zymplo S.A.</strong> · RUC 80170149-0 · San Lorenzo.</li>
+      <li><strong>Paraguay:</strong> <strong>Zymplo S.A.</strong> · RUC 80170149-0 · Sociedad Anónima · domicilio legal en la Ciudad de San Lorenzo, Departamento Central, Paraguay (Lomas Valentinas 1073 entre Madres Paraguayas y Carlos Giménez · CP 2160), y ese tratamiento se rige por la ley de la República del Paraguay. Zymplo Inc. (Delaware, EE. UU.) es la sociedad holding de Zymplo S.A.</li>
       <li><strong>Demás países:</strong> <strong>Zymplo Inc.</strong> · Delaware (USA) · EIN 30-1486305 · DUNS 145007664 · Newark, DE 19713, USA.</li>
     </ul>
     <p><strong>Encargado de protección de datos (DPO):</strong> José Carlos Rolón. Contacto sobre privacidad: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
@@ -78,7 +82,7 @@ const lastUpdated = '2026-11-02';
       <li>Procesar tus mensajes con modelos de IA y transcribir tus audios (proveedores en la sección 5).</li>
       <li>Ejecutar las acciones que pediste (crear cobranza · enviar lembrete · emitir NFS-e · etc).</li>
       <li>Mejorar la calidad del servicio (analytics agregado y anonimizado).</li>
-      <li>Cumplir con obligaciones legales locales (LGPD Brasil · Lei 1682/01 Paraguay · etc).</li>
+      <li>Cumplir con obligaciones legales locales (LGPD Brasil · Paraguay: Ley N° 7593/2025 de Protección de Datos Personales, a la que Zymplo ya se adecua, y Ley N° 6534/2020 · etc).</li>
     </ul>
 
     <h2>4. Bases legales</h2>
@@ -95,10 +99,10 @@ const lastUpdated = '2026-11-02';
       <li><strong>Proveedores de IA y de voz</strong> (procesan el contenido de tus mensajes en tiempo real; todos con sede en EE.UU., salvo DeepSeek):
         <ul>
           <li><strong>Texto e imágenes:</strong> Anthropic (Claude).</li>
-          <li><strong>Transcripción de audios:</strong> Groq (principal), Deepgram y OpenAI (respaldo). A Deepgram le pedimos, en cada envío, que tu audio quede fuera de su programa de mejora de modelos.</li>
+          <li><strong>Transcripción de audios:</strong> Groq (principal), Deepgram y OpenAI (respaldo).</li>
           <li><strong>Entender tu nombre:</strong> OpenAI.</li>
           <li><strong>Solo si se activan en el servicio:</strong> xAI, Cerebras, Together AI y DeepSeek (China).</li>
-          <li><strong>Registro de calidad de las conversaciones:</strong> LangSmith (LangChain). Está apagado. Si algún día se enciende, el contenido de tus mensajes se oculta.</li>
+          <li><strong>Registro de calidad de las conversaciones:</strong> LangSmith (LangChain, Estados Unidos). Cuando está activo, puede recibir el contenido de las conversaciones para revisar su calidad.</li>
         </ul>
       </li>
       <li><strong>Pluggy:</strong> Open Finance en Brasil, solo si conectás tu banco.</li>
@@ -163,7 +167,7 @@ const lastUpdated = '2026-11-02';
     <p>Podés reclamar a la autoridad local: ANPD (Brasil) · MITIC (Paraguay) · INAI (México) · AEPD (España) · SIC (Colombia) · etc.</p>
 
     <footer>
-      <p>Brasil: Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Paraguay: Zymplo S.A. · RUC 80170149-0 · San Lorenzo · Demás países: Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664</p>
+      <p>Brasil: Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Paraguay: Zymplo S.A. · RUC 80170149-0 · San Lorenzo, Central, Paraguay · Demás países: Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664</p>
       <p><a href="/">Volver a zymplo.com</a> · <a href="/legal/terms/">Términos de servicio</a> · <a href="/legal/delete-account/">Eliminar cuenta</a></p>
     </footer>
   </body>

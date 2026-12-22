@@ -66,7 +66,7 @@ export default function MicrobizScore({ slug, country, dict }: Props) {
 
   const fitLow = m.fit_low ?? 'Just starting · Zymplo grows with you.';
   const fitMid = m.fit_mid ?? 'Strong fit · you’ll save real time from day 1.';
-  const fitHigh = m.fit_high ?? 'Perfect match · Zymplo pays itself back in week 1.';
+  const fitHigh = m.fit_high ?? 'Perfect match · Zymplo keeps your charges in order.';
 
   const [billing, setBilling] = useState('');
   const [clients, setClients] = useState('');

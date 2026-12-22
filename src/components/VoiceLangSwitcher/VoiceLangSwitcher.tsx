@@ -1,4 +1,4 @@
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { COUNTRY_SLUGS, getCountry, type CountrySlug } from '@data/countries';
 
 interface Props {
@@ -24,10 +24,15 @@ export default function VoiceLangSwitcher({ currentSlug, dict }: Props) {
   const [message, setMessage] = useState('');
   const recRef = useRef<any>(null);
 
-  const SR: any =
-    typeof window !== 'undefined'
-      ? (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition
-      : null;
+  // El servidor no sabe si el navegador entiende voz: el primer pintado es siempre «nada» y el botón aparece cuando la página
+  // ya está viva. Antes se decidía al pintar: el HTML del servidor (sin botón) no coincidía con el de un navegador que sí
+  // entiende voz (con botón).
+  const [SR, setSR] = useState<any>(null);
+  useEffect(() => {
+    // el constructor es una función: se guarda dentro de otra función, o React la tomaría por «el estado siguiente» y la llamaría sin `new`
+    const ctor = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition || null;
+    setSR(() => ctor);
+  }, []);
 
   if (!SR) {
     // Render hidden if unsupported (e.g. Safari mobile pre-iOS 16 strict)

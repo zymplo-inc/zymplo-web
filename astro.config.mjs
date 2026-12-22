@@ -42,6 +42,11 @@ export default defineConfig({
   redirects: {
     '/legal/delete-request/': '/legal/delete-account/',
     '/privacy/delete/': '/legal/delete-account/',
+    // zymplo.com/support es la URL de soporte que piden las tiendas y daba 404 (G336, 3-dic).
+    // Cada una figura también en ALIASES de scripts/check-seo.ts (su canónica es el destino).
+    '/support/': '/legal/support/',
+    '/soporte/': '/legal/support/',
+    '/suporte/': '/pt/legal/support/',
   },
   vite: {
     ssr: { noExternal: ['framer-motion'] },

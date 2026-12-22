@@ -11,7 +11,7 @@
 export const meta = {
   title: 'Privacy Policy · Zymplo',
   description: 'How Zymplo collects, uses and protects your personal data, and how to ask us to delete it.',
-  lastUpdated: '2026-11-02',
+  lastUpdated: '2026-12-17',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -38,7 +38,7 @@ const { base } = Astro.props;
 <p>The company responsible for processing your personal data (the "controller" under Brazil's LGPD) depends on the country:</p>
 <ul>
   <li><strong>Brazil:</strong> <strong>Zymplo Brasil LTDA</strong> · CNPJ 66.667.634/0001-00 · Fortaleza, CE.</li>
-  <li><strong>Paraguay:</strong> <strong>Zymplo S.A.</strong> · RUC 80170149-0 · San Lorenzo.</li>
+  <li><strong>Paraguay:</strong> <strong>Zymplo S.A.</strong> · RUC 80170149-0 · Sociedad Anónima (stock corporation) · legal address in the City of San Lorenzo, Central Department, Paraguay (Lomas Valentinas 1073, between Madres Paraguayas and Carlos Giménez · postal code 2160), and that processing is governed by the law of the Republic of Paraguay. Zymplo Inc. (Delaware, USA) is the holding company of Zymplo S.A.</li>
   <li><strong>All other countries:</strong> <strong>Zymplo Inc.</strong> · Delaware (USA) · EIN 30-1486305 · DUNS 145007664 · Newark, DE 19713, USA.</li>
 </ul>
 <p><strong>Data protection officer (DPO):</strong> José Carlos Rolón. Privacy contact: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
@@ -65,7 +65,7 @@ const { base } = Astro.props;
   <li>Process your messages with AI models and transcribe your voice messages (providers in section 5).</li>
   <li>Execute the actions you requested (create a payment collection · send a reminder · issue an NFS-e · etc).</li>
   <li>Improve service quality (aggregated and anonymized analytics).</li>
-  <li>Comply with local legal obligations (LGPD Brazil · Law 1682/01 Paraguay · etc).</li>
+  <li>Comply with local legal obligations (LGPD Brazil · Paraguay: Law No. 7593/2025 on Personal Data Protection, to which Zymplo is already adapting, and Law No. 6534/2020 · etc).</li>
 </ul>
 
 <h2>4. Legal bases</h2>
@@ -82,10 +82,10 @@ const { base } = Astro.props;
   <li><strong>AI and voice providers</strong> (they process the content of your messages in real time; all are headquartered in the US, except DeepSeek):
     <ul>
       <li><strong>Text and images:</strong> Anthropic (Claude).</li>
-      <li><strong>Voice-message transcription:</strong> Groq (primary), Deepgram and OpenAI (backup). With every request to Deepgram we ask that your audio stay out of its model-improvement program.</li>
+      <li><strong>Voice-message transcription:</strong> Groq (primary), Deepgram and OpenAI (backup).</li>
       <li><strong>Understanding your name:</strong> OpenAI.</li>
       <li><strong>Only if enabled in the service:</strong> xAI, Cerebras, Together AI and DeepSeek (China).</li>
-      <li><strong>Conversation quality log:</strong> LangSmith (LangChain). It is switched off. If it is ever switched on, the content of your messages is hidden.</li>
+      <li><strong>Conversation quality log:</strong> LangSmith (LangChain, United States). When it is active, it may receive the content of conversations to review their quality.</li>
     </ul>
   </li>
   <li><strong>Pluggy:</strong> Open Finance in Brazil, only if you connect your bank.</li>
@@ -150,6 +150,6 @@ const { base } = Astro.props;
 <p>You can file a complaint with your local authority: ANPD (Brazil) · MITIC (Paraguay) · INAI (Mexico) · AEPD (Spain) · SIC (Colombia) · etc.</p>
 
 <footer>
-  <p>Brazil: Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Paraguay: Zymplo S.A. · RUC 80170149-0 · San Lorenzo · All other countries: Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664</p>
+  <p>Brazil: Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Paraguay: Zymplo S.A. · RUC 80170149-0 · San Lorenzo, Central, Paraguay · All other countries: Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664</p>
   <p><a href="/">Back to zymplo.com</a> · <a href={`${base}/legal/terms/`}>Terms of Service</a> · <a href={`${base}/legal/delete-account/`}>Delete account</a></p>
 </footer>

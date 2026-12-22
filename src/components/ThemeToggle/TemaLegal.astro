@@ -1,0 +1,8 @@
+---
+// La barra con «Sistema · Claro · Oscuro» arriba de cada página legal (a la derecha, encima del encabezado de la página).
+import ThemeToggle from './ThemeToggle.tsx';
+import type { IdiomaDelTema } from './tema';
+interface Props { lang: IdiomaDelTema }
+const { lang } = Astro.props;
+---
+<div class="zt-barra"><ThemeToggle client:idle lang={lang} variant="fila" /></div>

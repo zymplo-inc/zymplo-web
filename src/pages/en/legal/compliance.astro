@@ -1,7 +1,9 @@
 ---
+import TemaLegalHead from '@components/ThemeToggle/TemaLegalHead.astro';
+import TemaLegal from '@components/ThemeToggle/TemaLegal.astro';
 const title = 'Regulatory Compliance · Zymplo';
-const description = 'Zymplo regulatory compliance in each country of operation: LGPD · GDPR · CCPA · LFPDPPP · etc.';
-const lastUpdated = '2026-11-02';
+const description = 'The data protection and invoicing laws Zymplo uses as reference in each country where it operates.';
+const lastUpdated = '2026-12-17';
 ---
 
 <!doctype html>
@@ -9,7 +11,8 @@ const lastUpdated = '2026-11-02';
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#14B8A6" />
+    <meta name="theme-color" content="#0F766E" />
+    <TemaLegalHead />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href="https://zymplo.com/en/legal/compliance/" />
@@ -37,6 +40,7 @@ const lastUpdated = '2026-11-02';
     </style>
   </head>
   <body>
+    <TemaLegal lang="en" />
     <header>
       <a href="https://zymplo.com/"><img src="/brand/isotipo.svg" alt="Zymplo" /></a>
       <h1>Regulatory Compliance</h1>
@@ -44,12 +48,12 @@ const lastUpdated = '2026-11-02';
       <p class="meta"><a href="/legal/compliance/">Español</a> · <a href="/pt/legal/compliance/">Português</a> · English</p>
     </header>
 
-    <p>Zymplo operates in 13 countries. Here are the data protection and invoicing laws we use as reference in each one.</p>
+    <p>Zymplo operates in 13 countries (Portugal coming soon). Here are the data protection and invoicing laws we use as reference in each one.</p>
 
     <h2>1. Corporate structure</h2>
     <ul>
-      <li><strong>Zymplo Inc.</strong> · Delaware USA · EIN 30-1486305 · DUNS 145007664</li><li><strong>Zymplo Brasil LTDA</strong> · CNPJ 66.667.634/0001-00 · Fortaleza CE · Brazil operating subsidiary</li><li><strong>Zymplo S.A.</strong> · RUC 80170149-0 · San Lorenzo · Paraguay operating company</li><li>Primary banking: Mercury Bank (USA)</li>
-      <li>Payment processing: Stripe Atlas (USA) · Stripe Brasil (BR) · Mercado Pago (LATAM)</li>
+      <li><strong>Zymplo Inc.</strong> · Delaware USA · EIN 30-1486305 · DUNS 145007664</li><li><strong>Zymplo Brasil LTDA</strong> · CNPJ 66.667.634/0001-00 · Fortaleza CE · Brazil operating subsidiary</li><li><strong>Zymplo S.A.</strong> · RUC 80170149-0 · San Lorenzo, Paraguay · responsible party for users in Paraguay · Zymplo Inc. is its holding company</li><li>Primary banking: Mercury Bank (USA)</li>
+      <li>Payment processing: Stripe Atlas (USA) · Stripe Brasil (BR) · Mercado Pago (depending on the country; not in Paraguay)</li><li>Paraguay: there is no automatic charging today · the plan is activated manually and paid in guaraníes (₲)</li>
     </ul>
 
     <h2>2. Reference laws by country</h2>
@@ -62,7 +66,7 @@ const lastUpdated = '2026-11-02';
         <tr><td>🇨🇴 Colombia</td><td>Law 1581 / 2012 · SIC</td><td>Régimen Simple (RST) · NIT/Cédula/RUT</td></tr>
         <tr><td>🇪🇸 Spain</td><td>GDPR (EU) · LOPDGDD · AEPD</td><td>Autónomos (RETA) · NIF/NIE/DNI</td></tr>
         <tr><td>🇦🇷 Argentina</td><td>Law 25.326 · AAIP</td><td>Monotributo (A-K) · DNI/CUIT</td></tr>
-        <tr><td>🇵🇾 Paraguay</td><td>Law 1682/01 · Law 6534/20 · MITIC</td><td>RIRE · RUC/Cédula · SET</td></tr>
+        <tr><td>🇵🇾 Paraguay</td><td>Law No. 7593/2025 on Personal Data Protection (Zymplo is already adapting to it) · Law No. 6534/2020 · MITIC</td><td>RIRE · RUC/Cédula · SET</td></tr>
         <tr><td>🇵🇪 Peru</td><td>Law 29733 · ANPD-Peru</td><td>RUS / Nuevo RUS / MYPE · RUC/DNI · SUNAT</td></tr>
         <tr><td>🇪🇨 Ecuador</td><td>Organic Law on Data Protection · SPDP</td><td>RIMPE Emprendedor · RUC/Cédula · SRI</td></tr>
         <tr><td>🇨🇱 Chile</td><td>Law 19.628 · CPLT</td><td>Pro PyME / 14 ter · Chilean RUT · SII</td></tr>
@@ -78,7 +82,7 @@ const lastUpdated = '2026-11-02';
       <li><strong>Meta (WhatsApp Business API):</strong> messaging infrastructure.</li>
       <li><strong>Anthropic, Groq, Deepgram and OpenAI:</strong> AI and voice · they process the content of your messages in real time. We do not use your data to train models.</li>
       <li><strong>Pluggy:</strong> Open Finance in Brazil · only if you connect your bank.</li>
-      <li><strong>Stripe / Mercado Pago:</strong> payments · only if you activate payment features.</li>
+      <li><strong>Stripe / Mercado Pago:</strong> payments · only if you activate payment features (Mercado Pago, depending on the country; not in Paraguay).</li>
       <li><strong>Cloudflare · Oracle Cloud Infrastructure:</strong> hosting and CDN.</li>
       <li><strong>Resend:</strong> transactional emails.</li>
       <li><strong>Sentry:</strong> technical error reports.</li>
@@ -125,7 +129,7 @@ const lastUpdated = '2026-11-02';
     </ul>
 
     <footer>
-      <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
+      <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Zymplo S.A. · RUC 80170149-0 · San Lorenzo PY</p>
       <p><a href="/">Back to zymplo.com</a> · <a href="/en/legal/privacy/">Privacy</a> · <a href="/en/legal/terms/">Terms</a> · <a href="/en/legal/cookies/">Cookies</a> · <a href="/en/legal/delete-account/">Delete account</a></p>
     </footer>
   </body>
