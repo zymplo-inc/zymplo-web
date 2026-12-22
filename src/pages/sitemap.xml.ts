@@ -1,5 +1,4 @@
 import { COUNTRY_SLUGS, getCountry } from '@data/countries';
-import { OFICIO_SLUGS } from '@data/oficios';
 import type { APIRoute } from 'astro';
 
 // Sólo URLs de la propiedad `sc-domain:zymplo.com` (apex + subdominios). Los
@@ -27,21 +26,7 @@ export const GET: APIRoute = () => {
     urls.push(
       `<url><loc>${base}/</loc><lastmod>${today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority>${cluster('/', true)}</url>`
     );
-    // Sin x-default en rutas profundas: el apex no tiene /precios/ ni /oficios/
-    // — apuntar x-default a una URL inexistente invalida el cluster.
-    urls.push(
-      `<url><loc>${base}/precios/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>${cluster('/precios/')}</url>`
-    );
-    urls.push(
-      `<url><loc>${base}/onboarding/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.7</priority>${cluster('/onboarding/')}</url>`
-    );
-
-    // R-AISEO 2026-05-25 · Programmatic SEO · 28 ofícios per country
-    for (const oficio of OFICIO_SLUGS) {
-      urls.push(
-        `<url><loc>${base}/oficios/${oficio}/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>${cluster(`/oficios/${oficio}/`)}</url>`
-      );
-    }
+    // /precios/, /onboarding/ y /oficios/ salieron del mapa: redirigen a la portada del país (src/data/paginas-viejas.ts).
   }
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

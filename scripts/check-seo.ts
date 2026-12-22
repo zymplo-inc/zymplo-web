@@ -39,6 +39,7 @@ import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { COUNTRY_SLUGS, LEGAL_COUNTRY_SLUGS, getCountry } from '../src/data/countries';
 import { NUMEROS_PROHIBIDOS } from '../src/data/numerosProhibidos';
+import { PAGINAS_VIEJAS } from '../src/data/paginas-viejas';
 
 const DIST = join(process.cwd(), 'dist');
 const LOCALES = new Set(COUNTRY_SLUGS.map((s) => getCountry(s)!.locale));
@@ -71,6 +72,8 @@ const ALIASES: Record<string, string> = {
   'soporte/': 'https://zymplo.com/legal/support/',
   'suporte/': 'https://zymplo.com/pt/legal/support/',
 };
+// Las páginas viejas que redirigen a la portada de su país (src/data/paginas-viejas.ts): su canónica es el destino.
+for (const [origen, destino] of Object.entries(PAGINAS_VIEJAS)) ALIASES[origen.slice(1)] = destino;
 
 // /en/legal/ y /pt/legal/ son secciones del APEX (idioma, no país): el prefijo
 // pt/ colisiona con el slug de Portugal pero estas páginas viven en zymplo.com.
