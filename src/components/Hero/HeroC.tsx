@@ -86,7 +86,7 @@ export default function HeroC({ slug, country, dict }: Props) {
     }
   };
 
-  const shareUrl = `https://${slug}.zymplo.com/v3/`;
+  const shareUrl = `https://${slug}.zymplo.com/`;
   const shareText = encodeURIComponent(`${headline} → Zymplo`);
 
   return (
