@@ -54,49 +54,74 @@
   --gradient-cta: linear-gradient(120deg, var(--turquesa), var(--turquesa-dark));
 }
 
-/* ── Dark theme · activated via [data-theme="dark"] on <html> ── */
+/* ── Dark theme · activated via [data-theme="dark"] on <html> ──
+ * Paleta oscura de la app por rol (zymplo-mobile/constants/colors.ts · theme.ts): fondo #0F0F0F, tarjeta #1A1A1A, alzado #242424,
+ * hundido #0A0A0A, línea #2A2A2A, texto #E8E8E8, secundario #A1A1AA, apagado #8A8A94, turquesa #14B8A6, seleccionado #102D2A.
+ * Lo pone `GUION_TEMA` (src/components/ThemeToggle/tema.ts) en el <head>, antes del primer pintado, según la elección guardada
+ * (`zymplo-theme`: sistema · claro · oscuro) o, sin elección, según prefers-color-scheme. */
 [data-theme="dark"] {
-  --bg-base: #07070D;
-  --bg-raised: #0F1018;
-  --bg-sunken: #050609;
+  --bg-base: #0F0F0F;
+  --bg-raised: #1A1A1A;
+  --bg-sunken: #0A0A0A;
   --bg-overlay: rgba(255,255,255,0.06);
-  --fg-primary: #F2F4F8;
-  --fg-secondary: #C5CAD2;
-  --fg-mute: #8C92A0;
-  --border-subtle: rgba(255,255,255,0.08);
-  --border-strong: rgba(255,255,255,0.16);
+  --fg-primary: #E8E8E8;
+  --fg-secondary: #A1A1AA;
+  --fg-mute: #8A8A94;
+  --border-subtle: #2A2A2A;
+  --border-strong: #3A3A3A;
   --shadow-card: 0 8px 30px -12px rgba(0,0,0,0.6);
-  --shadow-pop: 0 30px 60px -10px rgba(20,184,166,0.55);
-  --turquesa-light: #6FF1DD;
-  --paler: rgba(20,184,166,0.18);
+  --shadow-pop: 0 30px 60px -10px rgba(20,184,166,0.35);
+  --turquesa-light: #5EEAD4;
+  --paler: #102D2A;
+  /* el turquesa de TEXTO sobre fondo claro es el hondo; sobre el oscuro vuelve al de marca (el «PRECIOS» de la tabla lo pinta con esta variable) */
+  --turquesa-deeper: #14B8A6;
   color-scheme: dark;
 }
 
-/* ── Theme transition (smooth) ── */
-html { transition: background-color 0.25s var(--ease-out-expo), color 0.25s var(--ease-out-expo); }
+/* ── Theme transition (smooth) · sólo si la persona no pidió menos movimiento ── */
+@media (prefers-reduced-motion: no-preference) {
+  html { transition: background-color 0.25s var(--ease-out-expo), color 0.25s var(--ease-out-expo); }
+}
 
 /* ── Dark-mode overrides selector-based (NO via Tailwind bridge · evita text-paper invisible bug) ── */
 /* Backgrounds: paper/white → dark surfaces · maintain contrast */
-[data-theme="dark"] .bg-paper { background-color: #07070D; }
-[data-theme="dark"] .bg-white { background-color: #0F1018; }
-[data-theme="dark"] .bg-ink { background-color: #1A1B26; }
+[data-theme="dark"] .bg-paper { background-color: #0F0F0F; }
+[data-theme="dark"] .bg-white { background-color: #1A1A1A; }
+[data-theme="dark"] .bg-ink { background-color: #1A1A1A; }
+/* insignias de vidrio claro (blanco/80) pasan a vidrio oscuro: su texto turquesa (#14B8A6 en oscuro) sobre blanco daba 1,59 */
+[data-theme="dark"] .bg-white\/80,
+[data-theme="dark"] .bg-white\/95 { background-color: rgba(26,26,26,0.88); }
+/* botones de vidrio claro de la cabecera (Entrar, voz): blanco/60 sobre oscuro dejaba su texto gris #A1A1AA sobre gris claro, ilegible */
+[data-theme="dark"] button.bg-white\/60 { background-color: rgba(255,255,255,0.06); }
 /* Text on dark bg: ink/slate/mute → light variants */
-[data-theme="dark"] .text-ink { color: #F2F4F8; }
-[data-theme="dark"] .text-slate { color: #C5CAD2; }
-[data-theme="dark"] .text-mute { color: #8C92A0; }
+[data-theme="dark"] .text-ink { color: #E8E8E8; }
+[data-theme="dark"] .text-slate { color: #A1A1AA; }
+[data-theme="dark"] .text-mute { color: #8A8A94; }
 /* Borders: ink/black → lighter for visibility */
 [data-theme="dark"] .border-ink { border-color: rgba(255,255,255,0.16); }
 [data-theme="dark"] .border-ink\/5,
+[data-theme="dark"] .border-ink\/8,
 [data-theme="dark"] .border-ink\/10,
-[data-theme="dark"] .border-ink\/20 { border-color: rgba(255,255,255,0.10); }
+[data-theme="dark"] .border-ink\/20 { border-color: #2A2A2A; }
 /* Cards bg-paper/85 (sticky headers) → dark equivalent */
 [data-theme="dark"] .bg-paper\/85,
 [data-theme="dark"] .bg-paper\/90,
-[data-theme="dark"] .bg-paper\/95 { background-color: rgba(15,16,24,0.85); }
+[data-theme="dark"] .bg-paper\/95 { background-color: rgba(15,15,15,0.88); }
 /* Subtle backgrounds (5/5%) keep but dark-tone */
 [data-theme="dark"] .bg-ink\/5 { background-color: rgba(255,255,255,0.05); }
 [data-theme="dark"] .bg-ink\/10 { background-color: rgba(255,255,255,0.08); }
 [data-theme="dark"] .bg-ink\/20 { background-color: rgba(255,255,255,0.12); }
+/* El turquesa oscuro como TEXTO sobre fondo claro (turquesa-deeper #0B6B62) no se lee sobre fondo oscuro: pasa al turquesa de la marca (7,70 sobre #0F0F0F). */
+[data-theme="dark"] .text-turquesa-deeper,
+[data-theme="dark"] .hover\:text-turquesa-deeper:hover { color: #14B8A6; }
+[data-theme="dark"] .bg-turquesa-paler { background-color: #102D2A; }
+
+/* ── Botón macizo con letra blanca (decisión del coordinador, 2026-11-01): tema claro #0F766E con blanco (5,47);
+ * tema oscuro #14B8A6 con #0F0F0F (7,70). Antes: blanco sobre #14B8A6 daba 2,49. ── */
+.bg-turquesa.text-white { background-color: #0F766E; }
+.bg-turquesa.text-white.hover\:bg-turquesa-dark:hover { background-color: #115E59; }
+[data-theme="dark"] .bg-turquesa.text-white { background-color: #14B8A6; color: #0F0F0F; }
+[data-theme="dark"] .bg-turquesa.text-white.hover\:bg-turquesa-dark:hover { background-color: #5EEAD4; color: #0F0F0F; }
 
 /* ── Base ── */
 *, *::before, *::after { box-sizing: border-box; }
@@ -109,6 +134,8 @@ html, body {
   text-rendering: optimizeLegibility;
 }
 body { line-height: 1.5; font-weight: 500; }
+/* los brillos de fondo (.organic-bg) se salen 160 px por la derecha de su sección: sin esto la página de precios se desplazaba a los costados (80 a 160 px, medido a 1024-1440) */
+body { overflow-x: hidden; overflow-x: clip; }
 img, svg, video { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 

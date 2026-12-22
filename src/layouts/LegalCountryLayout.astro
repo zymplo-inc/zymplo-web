@@ -14,6 +14,9 @@
 // El union de estilos cubre las clases usadas por cualquiera de los 5 documentos
 // (box, step, box-warning, table, badge) — un documento que no usa una clase dada
 // simplemente no la renderiza, cero impacto visual cruzado.
+import TemaLegalHead from '@components/ThemeToggle/TemaLegalHead.astro';
+import TemaLegal from '@components/ThemeToggle/TemaLegal.astro';
+
 export interface LegalHreflang {
   hreflang: string;
   href: string;
@@ -29,13 +32,15 @@ interface Props {
 }
 
 const { lang, title, description, canonical, hreflangs, maxWidth = '760px' } = Astro.props;
+const idiomaDelTema = lang.toLowerCase().startsWith('pt') ? 'pt' : lang.toLowerCase().startsWith('en') ? 'en' : 'es';
 ---
 <!doctype html>
 <html lang={lang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#14B8A6" />
+    <meta name="theme-color" content="#0F766E" />
+    <TemaLegalHead />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -67,6 +72,7 @@ const { lang, title, description, canonical, hreflangs, maxWidth = '760px' } = A
     </style>
   </head>
   <body>
+    <TemaLegal lang={idiomaDelTema} />
     <slot />
   </body>
 </html>

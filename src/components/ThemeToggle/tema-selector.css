@@ -1,0 +1,53 @@
+/* El selector «Sistema · Claro · Oscuro». Sus colores salen de la paleta oscura de la app (por rol) y del turquesa macizo de la web. */
+.zt-grupo {
+  --zt-texto: #3f3f46;
+  --zt-texto-fuerte: #0a0b14;
+  --zt-fondo: #ffffff;
+  --zt-borde: rgba(10, 11, 20, 0.16);
+  --zt-activo-fondo: #0f766e;
+  --zt-activo-texto: #ffffff;
+  --zt-hover: rgba(10, 11, 20, 0.06);
+}
+html[data-theme='dark'] .zt-grupo,
+.zt-grupo.zt-sobre-oscuro {
+  --zt-texto: #a1a1aa;
+  --zt-texto-fuerte: #e8e8e8;
+  --zt-fondo: #1a1a1a;
+  --zt-borde: #2a2a2a;
+  --zt-activo-fondo: #14b8a6;
+  --zt-activo-texto: #0f0f0f;
+  --zt-hover: rgba(255, 255, 255, 0.08);
+}
+.zt-menu { position: relative; display: inline-flex; }
+.zt-disparador {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: 9999px; cursor: pointer;
+  color: var(--fg-primary, #0a0b14);
+  background: var(--bg-overlay, rgba(10, 11, 20, 0.04));
+  border: 1px solid var(--border-subtle, rgba(10, 11, 20, 0.08));
+  transition: background-color 0.2s, transform 0.2s;
+}
+.zt-disparador:hover { background: var(--bg-sunken, #f4f6fb); }
+.zt-disparador:active { transform: scale(0.95); }
+.zt-disparador:focus-visible, .zt-opcion:focus-visible { outline: 2px solid #14b8a6; outline-offset: 2px; }
+.zt-grupo { border: 1px solid var(--zt-borde); background: var(--zt-fondo); border-radius: 16px; padding: 4px; }
+.zt-panel {
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 60; min-width: 176px;
+  display: flex; flex-direction: column; gap: 2px;
+  box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.45);
+}
+.zt-fila { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px; border-radius: 9999px; padding: 2px; width: fit-content; }
+.zt-opcion {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px;
+  border: 0; border-radius: 9999px; cursor: pointer; background: transparent;
+  font: 600 14px/1 'Manrope', system-ui, sans-serif; color: var(--zt-texto);
+  transition: background-color 0.2s, color 0.2s;
+}
+.zt-panel .zt-opcion { border-radius: 12px; justify-content: flex-start; }
+.zt-opcion:hover { background: var(--zt-hover); color: var(--zt-texto-fuerte); }
+.zt-opcion[aria-pressed='true'] { background: var(--zt-activo-fondo); color: var(--zt-activo-texto); }
+@media (max-width: 340px) { .zt-fila .zt-opcion { padding: 0 9px; } }
+@media (prefers-reduced-motion: reduce) {
+  .zt-disparador, .zt-opcion { transition: none; }
+  .zt-disparador:active { transform: none; }
+}

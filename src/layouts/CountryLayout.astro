@@ -11,6 +11,7 @@ import ChatWidget from '@components/ChatWidget/ChatWidget.tsx';
 import ExitIntent from '@components/ExitIntent/ExitIntent.tsx';
 import VoiceLangSwitcher from '@components/VoiceLangSwitcher/VoiceLangSwitcher.tsx';
 import ThemeToggle from '@components/ThemeToggle/ThemeToggle.tsx';
+import { GUION_TEMA, BARRA_CLARA } from '@components/ThemeToggle/tema';
 
 interface Props { slug: CountrySlug; title?: string; description?: string; ogImage?: string; canonical?: string }
 const { slug, title, description, ogImage, canonical: canonicalProp } = Astro.props;
@@ -65,7 +66,8 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#14B8A6" />
+    <meta name="theme-color" content={BARRA_CLARA} />
+    <meta name="color-scheme" content="light dark" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Zymplo" />
@@ -283,17 +285,7 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
     <noscript>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" />
     </noscript>
-    <script is:inline>
-      // FOUC-free dark mode: applies before first paint.
-      (function () {
-        try {
-          var saved = localStorage.getItem('zymplo-theme');
-          var prefers = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-          var theme = (saved === 'light' || saved === 'dark') ? saved : prefers;
-          if (theme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
-        } catch (e) {}
-      })();
-    </script>
+    <script is:inline set:html={GUION_TEMA}></script>
   </head>
   <body class="font-body" style="background:var(--bg-base);color:var(--fg-primary)">
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:bg-ink focus:text-paper focus:px-3 focus:py-2 focus:rounded">Skip to content</a>
@@ -302,7 +294,7 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
       <div class="max-w-7xl mx-auto px-6 h-[72px] flex items-center justify-between">
         <a href="/" class="flex items-center gap-2.5 group">
           <img src="/brand/isotipo.svg" alt="Zymplo" class="h-9 w-9 group-hover:scale-110 transition" />
-          <span class="font-display font-bold text-2xl tracking-tighter text-turquesa">zymplo</span>
+          <span class="font-display font-bold text-2xl tracking-tighter text-turquesa-deeper">zymplo</span>
         </a>
         <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate">
           <a href="#features" class="hover:text-turquesa-deeper transition">{dict.nav.product}</a>
@@ -311,7 +303,7 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
           <a href="#faq" class="hover:text-turquesa-deeper transition">{dict.nav.resources}</a>
         </nav>
         <div class="flex items-center gap-1.5 md:gap-2.5">
-          <ThemeToggle client:idle ariaLabel={(dict.nav as any).theme_toggle ?? 'Toggle theme'} />
+          <ThemeToggle client:idle lang={idiomaDelPais} />
           <VoiceLangSwitcher client:idle currentSlug={slug} dict={dict} />
           <LangSwitcher client:load currentSlug={slug} />
           <MyAccount client:idle slug={slug} dict={dict} />

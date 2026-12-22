@@ -127,7 +127,7 @@ const waMsg = encodeURIComponent(lang === 'pt' ? `Oi · sou ${name} em ${c.name}
       <h2 class="font-display font-bold text-3xl md:text-4xl tracking-tight mb-10">{h.usesTitle}</h2>
       <div class="grid md:grid-cols-2 gap-6">
         {uses.map((use, i) => (
-          <div class="p-6 rounded-2xl bg-white/10 border-2 border-white/20">
+          <div class="p-6 rounded-2xl bg-white/5 border-2 border-white/20">
             <div class="text-2xl mb-3">✅</div>
             <p class="font-semibold text-lg">{use}</p>
           </div>
@@ -144,7 +144,7 @@ const waMsg = encodeURIComponent(lang === 'pt' ? `Oi · sou ${name} em ${c.name}
         <div class="p-6 rounded-2xl border-2" style="border-color:var(--border-subtle)">
           <div class="text-2xl mb-2">🎁</div>
           <div class="font-bold text-lg mb-1">Grátis</div>
-          <div class="text-2xl font-extrabold text-turquesa mb-2">{c.pricing.free}</div>
+          <div class="text-2xl font-extrabold text-turquesa-deeper mb-2">{c.pricing.free}</div>
           <div class="text-sm opacity-70">100 msg/mes</div>
         </div>
         <div class="p-6 rounded-2xl border-2" style="border-color:var(--border-subtle)">
@@ -157,7 +157,7 @@ const waMsg = encodeURIComponent(lang === 'pt' ? `Oi · sou ${name} em ${c.name}
           <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-turquesa text-white text-xs font-bold px-3 py-1 rounded-full">⭐ MÁS POPULAR</div>
           <div class="text-2xl mb-2 mt-2">⭐</div>
           <div class="font-bold text-lg mb-1">Pro</div>
-          <div class="text-2xl font-extrabold text-turquesa mb-2">{c.pricing.pro}<span class="text-sm font-normal">/mes</span></div>
+          <div class="text-2xl font-extrabold text-turquesa-deeper mb-2">{c.pricing.pro}<span class="text-sm font-normal">/mes</span></div>
           <div class="text-sm opacity-70">1.500 msg/mes</div>
         </div>
         <div class="p-6 rounded-2xl border-2" style="border-color:var(--border-subtle)">

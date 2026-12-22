@@ -343,7 +343,7 @@ function AnimatedDemo({ lines, visibleLines, typing, country }: { lines: DemoLin
         </div>
       </div>
 
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @keyframes wamsg-pop {
           from { opacity: 0; transform: translateY(10px) scale(0.95); }
           to { opacity: 1; transform: translateY(0) scale(1); }
@@ -420,7 +420,7 @@ function AnimatedDemo({ lines, visibleLines, typing, country }: { lines: DemoLin
         @media (prefers-reduced-motion: reduce) {
           .zymplo-wa-shimmer { animation: none !important; }
         }
-      `}</style>
+      ` }} />
     </div>
   );
 }

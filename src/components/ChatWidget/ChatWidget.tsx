@@ -175,7 +175,9 @@ export default function ChatWidget({ slug, dict }: Props) {
         </div>
       )}
 
-      <style>{`
+      {/* El CSS va como HTML crudo: dentro de `<style>{`…`}` React escapa las comillas (&quot;), el HTML del servidor no coincidía con el del navegador
+          (errores 423 y 425 en la consola de cada página) y la regla de «menos movimiento» quedaba con un selector roto. */}
+      <style dangerouslySetInnerHTML={{ __html: `
         @keyframes cw-bounce {
           0%,100% { transform: translateY(0); }
           50% { transform: translateY(-4px); }
@@ -187,7 +189,7 @@ export default function ChatWidget({ slug, dict }: Props) {
         @media (prefers-reduced-motion: reduce) {
           [aria-live="polite"] button[type="button"] { animation: none !important; }
         }
-      `}</style>
+      ` }} />
     </div>
   );
 }

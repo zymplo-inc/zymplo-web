@@ -105,10 +105,10 @@ export default function HeroC({ slug, country, dict }: Props) {
               <span className="absolute inline-flex h-full w-full rounded-full bg-success opacity-75 animate-ping" />
               <span className="relative inline-flex rounded-full h-2 w-2 bg-success" />
             </span>
-            <span className="text-white"><span className="font-bold">{joined.toLocaleString()}</span> {joinedTodayLabel}</span>
+            <span className="text-white"><span className="font-bold">{formatUsers(joined)}</span> {joinedTodayLabel}</span>
           </span>
           <span className="text-white/60">•</span>
-          <span className="text-white">🔥 <span className="font-bold text-warning">{foundingLeft.toLocaleString()}</span> {foundingLabel} · <span className="font-semibold">{foundingPerk}</span></span>
+          <span className="text-white">🔥 <span className="font-bold text-warning">{formatUsers(foundingLeft)}</span> {foundingLabel} · <span className="font-semibold">{foundingPerk}</span></span>
         </div>
       </div>
 
