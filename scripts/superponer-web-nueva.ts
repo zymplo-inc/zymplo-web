@@ -95,7 +95,7 @@ const PRIMER_NIVEL: Record<string, 'sin-prefijo' | 'igual' | 'no-va'> = {
   productos: 'igual',
   'icon.svg': 'igual',
   'apple-touch-icon.png': 'igual',
-  // El 404, el mapa y robots.txt son los de Astro: el mapa se completa más abajo.
+  // El mapa y robots.txt son los de Astro: el mapa se completa más abajo. El 404 del export (carpeta `404/` y `_not-found/`) no va; su `404.html` entra aparte (paso 3b).
   '404': 'no-va',
   '404.html': 'no-va',
   '_not-found': 'no-va',
@@ -105,6 +105,7 @@ const PRIMER_NIVEL: Record<string, 'sin-prefijo' | 'igual' | 'no-va'> = {
 
 /** Archivos de Astro que la web nueva reemplaza a propósito (rutas dentro de `dist/`). */
 const REEMPLAZA = new Set<string>(['index.html', ...COUNTRY_SLUGS.map((s) => `${s}/index.html`)]);
+// (`404.html` también se reemplaza, pero aparte: paso 3b, porque no es una página con dirección que reescribir.)
 /** Archivos que ya están en `dist/` y se dejan como están (el de Astro es el mismo ícono). */
 const SE_DEJA = new Set<string>(['apple-touch-icon.png']);
 
@@ -506,6 +507,14 @@ for (const p of piezas) {
   escritos.add(p.destino);
   copiados++;
 }
+
+// 3b · La página de «no encontrada»: la del export (`app/global-not-found.tsx`, en los tres idiomas y con el tema claro/oscuro) reemplaza a la
+//      de Astro, que sólo está en portugués y manda a «Zymplo Brasil». Va sólo en la raíz: es el `404.html` que sirve Cloudflare Pages.
+const NO_ENCONTRADA = join(ORIGEN, '404.html');
+if (!existsSync(NO_ENCONTRADA)) fallar('el export no trae 404.html (la página de «no encontrada» en los tres idiomas)');
+if (!('404.html' in antes)) fallar('dist/ no trae el 404.html de Astro que la web nueva reemplaza');
+copyFileSync(NO_ENCONTRADA, join(DIST, '404.html'));
+reemplazados.push('404.html');
 
 // 4 · La carpeta de cada país: enlaces duros a la copia de la raíz (o copia, si el disco no los admite) para todo lo que no
 //     cambia; las páginas (HTML y `.txt` de React) son archivos propios, con la dirección del país. Portugal: todo enlazado a la raíz.

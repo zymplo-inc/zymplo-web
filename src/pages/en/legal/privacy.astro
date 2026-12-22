@@ -1,4 +1,6 @@
 ---
+import TemaLegalHead from '@components/ThemeToggle/TemaLegalHead.astro';
+import TemaLegal from '@components/ThemeToggle/TemaLegal.astro';
 // 2026-11-02 · text corrected so it says what the code does (controller by country, AI and voice providers, retention, transfer basis). The same text lives in src/pages/en/legal/privacy.astro: edit them together.
 const title = 'Privacy Policy · Zymplo';
 const description = 'How Zymplo collects, uses and protects your personal data, and how to ask us to delete it.';
@@ -10,7 +12,8 @@ const lastUpdated = '2026-12-17';
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#14B8A6" />
+    <meta name="theme-color" content="#0F766E" />
+    <TemaLegalHead />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href="https://zymplo.com/en/legal/privacy/" />
@@ -36,6 +39,7 @@ const lastUpdated = '2026-12-17';
     </style>
   </head>
   <body>
+    <TemaLegal lang="en" />
     <header>
       <a href="https://zymplo.com/"><img src="/brand/isotipo.svg" alt="Zymplo" /></a>
       <h1>Privacy Policy</h1>

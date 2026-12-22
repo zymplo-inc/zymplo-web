@@ -725,8 +725,8 @@ for (const s of COUNTRY_SLUGS) {
 
 // 7 · Lo de Astro, igual que antes.
 const reemplazados = new Set(manifiesto.reemplazados);
-const permitidos = new Set(['index.html', ...COUNTRY_SLUGS.map((s) => `${s}/index.html`)]);
-for (const r of reemplazados) if (!permitidos.has(r)) anotar('7 · lo de Astro', `se reemplazó «${r}», que no es una portada`);
+const permitidos = new Set(['index.html', '404.html', ...COUNTRY_SLUGS.map((s) => `${s}/index.html`)]);
+for (const r of reemplazados) if (!permitidos.has(r)) anotar('7 · lo de Astro', `se reemplazó «${r}», que no es una portada ni la página de «no encontrada»`);
 let iguales = 0;
 for (const [rel, antes] of Object.entries(manifiesto.antes)) {
   if (reemplazados.has(rel) || rel === 'sitemap.xml') continue;
@@ -734,6 +734,22 @@ for (const [rel, antes] of Object.entries(manifiesto.antes)) {
   if (!esArchivo(archivo)) anotar('7 · lo de Astro', `desapareció ${rel}`);
   else if (huella(archivo) !== antes) anotar('7 · lo de Astro', `cambió ${rel}`);
   else iguales++;
+}
+
+// 7b · La página de «no encontrada» es la del export: igual byte a byte, en los tres idiomas y con el guion del tema dentro del <head>.
+{
+  const publicada = join(DIST, '404.html');
+  const delExport = join(ORIGEN, '404.html');
+  if (!esArchivo(publicada) || !esArchivo(delExport)) anotar('7b · página de «no encontrada»', 'falta dist/404.html o el 404.html del export');
+  else {
+    const html = readFileSync(publicada, 'utf8');
+    if (huella(publicada) !== huella(delExport)) anotar('7b · página de «no encontrada»', 'dist/404.html no es el 404.html del export');
+    for (const l of ['es', 'pt-BR', 'en']) if (!new RegExp(`<li[^>]*lang="${l}"`).test(html)) anotar('7b · página de «no encontrada»', `no trae su línea en ${l}`);
+    if (/Zymplo Brasil|Portugal em breve/.test(html)) anotar('7b · página de «no encontrada»', 'sigue diciendo «Zymplo Brasil» o «Portugal em breve» (es la de Astro)');
+    // El guion va DENTRO del <head>: el navegador lo corre antes de empezar el <body>, así que el primer cuadro ya sale en el tema elegido.
+    const cabeza = html.slice(html.indexOf('<head>'), html.indexOf('</head>'));
+    if (!cabeza.includes('zymplo-theme')) anotar('7b · página de «no encontrada»', 'el <head> no trae el guion del tema (zymplo-theme)');
+  }
 }
 
 // 8 · El archivo de prueba del 21-dic.

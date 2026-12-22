@@ -38,7 +38,7 @@ export default function PricingTable({ country, dict }: Props) {
     <section
       id="pricing"
       className="organic-bg relative py-14 md:py-20"
-      style={{ background: 'var(--bg-base)', color: 'var(--fg-primary)' }}
+      style={{ color: 'var(--fg-primary)' }}
     >
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         {/* HEADER · features-first (the VALUE before the PRICE) */}
@@ -169,14 +169,14 @@ export default function PricingTable({ country, dict }: Props) {
         {/* R102 NO-CONTIQ-FOREVER · BR B2B strip removed (Path C migration 2026-05-07) */}
       </div>
 
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .pricing-card:hover { transform: translateY(-8px); }
         .pricing-card[data-highlight="true"]:hover { transform: translateY(-12px) scale(1.01); }
         @media (prefers-reduced-motion: reduce) {
           .pricing-card { transition: none !important; }
           .pricing-card:hover { transform: none !important; }
         }
-      `}</style>
+      ` }} />
     </section>
   );
 }
