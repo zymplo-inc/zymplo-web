@@ -75,9 +75,9 @@
  * `EXPORTAR=1 NEXT_PUBLIC_BASE= NEXT_PUBLIC_SITIO=https://zymplo.com`.
  */
 import { createHash } from 'node:crypto';
-import { copyFileSync, existsSync, linkSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, linkSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';
-import { COUNTRY_SLUGS, getCountry } from '../src/data/countries';
+import { COUNTRY_SLUGS, WA_NUMBER, WA_NUMBER_BR, getCountry } from '../src/data/countries';
 import { GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
 
 const RAIZ = process.cwd();
@@ -608,6 +608,24 @@ const cierre = mapaDeAstro.lastIndexOf('</urlset>');
 const apertura = mapaDeAstro.indexOf('<url>');
 if (cierre < 0 || apertura < 0) fallar('dist/sitemap.xml no tiene la forma esperada');
 writeFileSync(join(DIST, 'sitemap.xml'), `${mapaDeAstro.slice(0, apertura)}${[...nuevos, ...quedan].join('\n')}\n</urlset>\n`);
+
+// 5b · El canal propio de Brasil, ya en el HTML. El export trae el número general (`wa.me/<general>`) en todos los enlaces de chat y la
+//      web lo cambia al cargar; quien no corre JavaScript (buscadores, vistas previas de WhatsApp, Facebook o X) veía el general.
+//      Sólo se toca el atributo `href` de las etiquetas del HTML de `br/` (no la carga de React ni los `.txt`: no cambian de largo ni de
+//      forma). Se borra el archivo antes de escribirlo: si fuera un enlace duro, escribir encima cambiaría también la copia de la raíz.
+let canalesDeBrasil = 0;
+{
+  const general = `href="https://wa.me/${WA_NUMBER}?`;
+  const propio = `href="https://wa.me/${WA_NUMBER_BR}?`;
+  for (const archivo of recorrer(join(DIST, 'br')).filter((a) => a.endsWith('.html'))) {
+    const html = readFileSync(archivo, 'utf8');
+    if (!html.includes(general)) continue;
+    unlinkSync(archivo);
+    writeFileSync(archivo, html.split(general).join(propio));
+    canalesDeBrasil++;
+  }
+  if (canalesDeBrasil === 0) fallar('ninguna página de br/ trae el canal general de WhatsApp: el export cambió de forma y el canal propio de Brasil no se pudo poner');
+}
 
 // 6 · El manifiesto para el candado.
 writeFileSync(
