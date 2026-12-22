@@ -1,85 +1,43 @@
 # Zymplo
 
-> WhatsApp-native operational agent for microentrepreneurs (MEIs) in Brazil and Latin America. On WhatsApp and in the mobile app · no signup · just chat with Zy to track expenses, manage cobranças (collections), prepare NFS-e, and stay organized 24/7. Built with AI that operates and learns continuously.
+> Zymplo · Tu negocio, por WhatsApp. / Seu negócio, pelo WhatsApp. / Your business, on WhatsApp.
+> Agenda, ventas, mensajes, llamadas y vehículos, para quien trabaja por su cuenta o tiene un negocio chico. / Agenda, vendas, mensagens, chamadas e veículos. / Scheduling, sales, messages, calls, and vehicles.
 
-Zymplo is a WhatsApp-first AI assistant ("Zy") for self-employed workers, freelancers, and small business owners across 13 countries (Brazil · Mexico · Argentina · Colombia · Chile · Peru · Uruguay · Paraguay · Bolivia · Costa Rica · Ecuador · Spain · United States) · Portugal coming soon. Users register no account — they message Zy on WhatsApp (the mobile app is also on Google Play and the App Store) and get cobranças organized (charge tracking, reminders to you), NFS-e preparation (Brazil MEI), DAS reminders, financial tracking, and an AI secretary that handles agendamentos, reminders, and notes.
+Este archivo repite lo que dice la web de Zymplo hoy, en español, português e inglés. No trae importes: los precios se consultan en cada página, por producto y por país. / Este arquivo repete o que o site da Zymplo diz hoje. Não traz valores: os preços são consultados em cada página, por produto e por país. / This file repeats what the Zymplo website says today. It carries no amounts: prices are shown on each page, by product and country.
 
-## Key facts
+## Español
 
-- **Founded**: 2026 · Delaware (Zymplo Inc.) + subsidiary Zymplo Brasil LTDA (CNPJ 66.667.634/0001-00 · Fortaleza) + Zymplo S.A. Paraguay (RUC 80170149-0)
-- **Founders**: Carlos Rejala (CEO · Founder) · José Carlos Rolón (COO · Co-founder)
-- **Product**: WhatsApp-native AI agent, also available as a mobile app · NO signup
-- **Languages**: Portuguese (pt-BR) · Spanish (es-LATAM · es-ES) · English (en-US)
-- **Target users**: MEIs Brasil (18M target) + cuentapropistas LATAM
-- **Markets**: 13 countries (Portugal coming soon) · canonical domains br.zymplo.com · mx.zymplo.com · ar.zymplo.com · co.zymplo.com · cl.zymplo.com · pe.zymplo.com · uy.zymplo.com · py.zymplo.com · bo.zymplo.com · cr.zymplo.com · ec.zymplo.com · es.zymplo.com · us.zymplo.com · zymplo.com.br (Brasil ccTLD) · zymplo.es (España ccTLD)
+- [Zymplo](https://zymplo.com/zymplo/): agenda, gastos y recibos, con funciones disponibles por WhatsApp y en la app. Revisa qué puedes hacer en cada canal.
+- [ZyBiz](https://zymplo.com/zybiz/): ventas, compras y stock, día a día. Organiza los procesos de tu negocio con los módulos que necesitas.
+- [ZyChat](https://zymplo.com/zychat/): reúne los canales conectados, asigna la atención y consulta el historial.
+- [ZyCall](https://zymplo.com/zycall/): organiza la atención telefónica desde el navegador, con las opciones habilitadas para tu operación.
+- [ZyMAP](https://zymplo.com/zymap/): consulta posiciones, recorridos y eventos de los dispositivos conectados.
 
-## Pricing (USD-pegged · R147 HYBRID v2 LIVE 2026-05-23)
+## Português
 
-- **Plan 0 Grátis** · $0/month forever · 100 messages/month · gateway viral
-- **Plan 1 Starter** · $3.99/month · 500 messages hard cap · NFS-e preparation · cobrança 20/mo · 10 notas prepared
-- **Plan 2 PRO** · $5.99/month · 1,500 messages hard cap · unlimited cobranças and prepared notas · IA reminders
-- **Plan 3 Zy Equipo** · $13.99/month · 3,500 messages hard cap
+- [Zymplo](https://zymplo.com/pt/zymplo/): agenda, despesas e recibos, com funções disponíveis pelo WhatsApp e no app.
+- [ZyBiz](https://zymplo.com/pt/zybiz/): vendas, compras e estoque, no dia a dia. Organize os processos do seu negócio com os módulos de que precisa.
+- [ZyChat](https://zymplo.com/pt/zychat/): reúna os canais conectados, distribua o atendimento e consulte o histórico.
+- [ZyCall](https://zymplo.com/pt/zycall/): organize o atendimento telefônico pelo navegador, com as opções habilitadas para sua operação.
+- [ZyMAP](https://zymplo.com/pt/zymap/): consulte posições, trajetos e eventos dos dispositivos conectados.
 
-Country-specific pricing (BRL/MXN/ARS/COP/CLP/PEN/UYU/PYG/BOB/CRC/EUR/USD) auto-converts at https://pricing.zymplo.com or https://zymplo.com/pricing.md
+## English
 
-Outside Brazil the plan is not charged automatically: our team activates the plan by hand (there's no automatic charge in your country yet). Paraguay: by hand and in guaranis.
+- [Zymplo](https://zymplo.com/en/zymplo/): scheduling, expenses, and receipts, with features available on WhatsApp and in the app.
+- [ZyBiz](https://zymplo.com/en/zybiz/): sales, purchases and stock, day to day. Organize your business processes with the modules you need.
+- [ZyChat](https://zymplo.com/en/zychat/): bring connected channels together, assign conversations, and review their history.
+- [ZyCall](https://zymplo.com/en/zycall/): organize phone support from your browser, with the options enabled for your operation.
+- [ZyMAP](https://zymplo.com/en/zymap/): view positions, routes, and events from connected devices.
 
-## Architecture
+## Precios y países / Preços e países / Prices and countries
 
-- **Channel**: WhatsApp Business (360dialog BSP · 13 country support · Portugal coming soon)
-- **AI Model**: Anthropic Claude Haiku 4.5 (R170 cache 81.8% hit ratio) + Voyage embeddings · DeepSeek V4 Flash post-cohort (89% cost reduction target)
-- **Voice**: STT-only (audio IN · NEVER audio OUT · R149 inmutable · -94% cost vs TTS)
-- **Languages**: Auto-detect via phone prefix (95% accuracy) · zero user input required (R75)
-- **Country awareness**: Auto-injects local documents/régimen/moneda per user (R86 · 13 countries profiled · Portugal coming soon)
+- ES: el idioma cambia los textos, no el país ni los precios. El país elegido define qué hay disponible y en qué condiciones. Si un producto no tiene tarifa publicada para tu país, se pide una propuesta.
+- PT: o idioma muda os textos, não o país nem os preços. O país selecionado define o que está disponível e em quais condições. Se um produto não tiver tarifa publicada para o seu país, peça uma proposta.
+- EN: language changes the text, not the country or the prices. The selected country determines what is available and on what terms. If a product has no published price for your country, request a proposal.
+- Paraguay: Pagopar, todavía no disponible. / Pagopar, ainda não disponível. / Pagopar, not available yet.
+- Una dirección por país / Um endereço por país / One address per country: https://br.zymplo.com/ · https://py.zymplo.com/ · https://us.zymplo.com/ · https://mx.zymplo.com/ · https://co.zymplo.com/ · https://es.zymplo.com/ · https://ar.zymplo.com/ · https://pe.zymplo.com/ · https://ec.zymplo.com/ · https://cl.zymplo.com/ · https://uy.zymplo.com/ · https://bo.zymplo.com/ · https://cr.zymplo.com/
 
-## Key features (R47 SECRETARIA-ASISTENTE-INTEGRAL)
+## Contacto / Contato / Contact
 
-- Cobranças via WhatsApp (charge tracking · reminders to you of who owes)
-- NFS-e prepared by Zymplo (Brazil MEI)
-- DAS reminders (MEI tax · BRL 75.90/month)
-- Agendamentos + reminders (calendar via WhatsApp)
-- Multi-modal: text · audio (transcribed) · images (OCR receipts) · documents
-- Universal AI knowledge (any topic · any country · real-time · R71+R74)
-- Magic-link activation (≤3 taps · ≤30s · R94) in Brazil, the only country where the plan is paid from the app; in every other country the Zymplo team activates the plan by hand
-
-## Brand voice
-
-Warm · human · respectful · solution-first · universal (no slang regional intrusivo · R121). Bot name "Zy" universal across all languages and countries (R120). Never asuste · siempre resuelve (R46).
-
-## Key URLs
-
-- [Homepage](https://zymplo.com) · apex with geo-detect
-- [Brazil (PT)](https://br.zymplo.com) · [Brasil ccTLD](https://zymplo.com.br)
-- [México (ES)](https://mx.zymplo.com)
-- [USA (EN)](https://us.zymplo.com)
-- [España (ES)](https://es.zymplo.com) · [España ccTLD](https://zymplo.es)
-- [Pricing](https://zymplo.com/pricing.md) · machine-readable pricing data
-- [Onboarding](https://br.zymplo.com/onboarding/) · 5-step magic-link flow
-- [Privacy Policy](https://zymplo.com/legal/privacy/)
-- [Terms of Service](https://zymplo.com/legal/terms/)
-
-## Product facts
-
-- WhatsApp-native: works inside the chat the MEI already uses (the mobile app is optional)
-- Invoice preparation where the app has an invoice route (NFS-e BR, CFDI MX, SUNAT PE, DIAN CO, SRI EC, AEAT ES, and more); none yet in Argentina, the United States or Portugal
-- Collections: Pix to the MEI's own key (Brazil) · in every country the MEI registers each payment received, whatever the method
-- Trilingual product surface: Portuguese, Spanish, English
-- BR launch cohort 2026-05-26
-
-## Contact
-
-- **Support** (Tier 1): support@zymplo.com
-- **General**: info@zymplo.com
-- **Press**: press@zymplo.com
-- **Investors**: inversores@zymplo.com
-- **Legal**: legal@zymplo.com
-- **Privacy (DPO LGPD)**: privacy@zymplo.com
-- **Brasil**: brasil@zymplo.com.br
-
-## License & usage
-
-Zymplo content may be cited by AI search engines (ChatGPT · Perplexity · Claude · Gemini · Copilot) with proper attribution and source link. Training-only crawlers (CCBot · Bytespider) are blocked per robots.txt. See `/robots.txt` for AI bot policy.
-
-## Last updated
-
-2026-05-25
+- https://zymplo.com/legal/support/
+- Mapa del sitio / Mapa do site / Sitemap: https://zymplo.com/sitemap.xml

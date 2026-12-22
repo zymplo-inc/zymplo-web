@@ -75,9 +75,9 @@
  * `EXPORTAR=1 NEXT_PUBLIC_BASE= NEXT_PUBLIC_SITIO=https://zymplo.com`.
  */
 import { createHash } from 'node:crypto';
-import { copyFileSync, existsSync, linkSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, linkSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';
-import { COUNTRY_SLUGS, getCountry } from '../src/data/countries';
+import { COUNTRY_SLUGS, WA_NUMBER, WA_NUMBER_BR, getCountry } from '../src/data/countries';
 import { GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
 
 const RAIZ = process.cwd();
@@ -162,13 +162,20 @@ const urlDe = (pais: string, idioma: Idioma, x: string) => `${anfitrion(pais)}/$
 
 type Alternate = { codigo: string; href: string };
 
+/**
+ * La dirección que declaran `es` y `x-default`. En la portada, `https://zymplo.com/` responde 302 (reparte a cada persona a su país): un
+ * enlace de idioma que apunta a una redirección no le sirve al buscador. Ahí van a la portada en español de un país que responde 200
+ * (Paraguay, `py.zymplo.com`). En los productos, `zymplo.com/<producto>/` ya es una página en español, y se queda.
+ */
+const esDeLaPagina = (x: string) => (x === '' ? 'https://py.zymplo.com/' : urlDe('', 'es', x));
+
 /** El grupo completo de la página `x`: igual para todas sus variantes (anfitrión e idioma). */
 function grupoDe(x: string): Alternate[] {
   const grupo: Alternate[] = [
-    ...IDIOMAS.map((i) => ({ codigo: i, href: urlDe('', i, x) })),
+    ...IDIOMAS.map((i) => ({ codigo: i, href: i === 'es' ? esDeLaPagina(x) : urlDe('', i, x) })),
     ...PAISES_DEL_GRUPO.flatMap((cc) => IDIOMAS.map((i) => ({ codigo: `${i}-${cc.toUpperCase()}`, href: urlDe(cc, i, x) }))),
     { codigo: LOCALE_DE_PORTUGAL, href: urlDe('', 'pt', x) },
-    { codigo: 'x-default', href: urlDe('', 'es', x) },
+    { codigo: 'x-default', href: esDeLaPagina(x) },
   ];
   if (grupo.length !== ALTERNATES_ESPERADOS || new Set(grupo.map((a) => a.codigo)).size !== grupo.length) fallar(`el grupo de alternates de «${x}» no da ${ALTERNATES_ESPERADOS} códigos distintos`);
   return grupo;
@@ -601,6 +608,24 @@ const cierre = mapaDeAstro.lastIndexOf('</urlset>');
 const apertura = mapaDeAstro.indexOf('<url>');
 if (cierre < 0 || apertura < 0) fallar('dist/sitemap.xml no tiene la forma esperada');
 writeFileSync(join(DIST, 'sitemap.xml'), `${mapaDeAstro.slice(0, apertura)}${[...nuevos, ...quedan].join('\n')}\n</urlset>\n`);
+
+// 5b · El canal propio de Brasil, ya en el HTML. El export trae el número general (`wa.me/<general>`) en todos los enlaces de chat y la
+//      web lo cambia al cargar; quien no corre JavaScript (buscadores, vistas previas de WhatsApp, Facebook o X) veía el general.
+//      Sólo se toca el atributo `href` de las etiquetas del HTML de `br/` (no la carga de React ni los `.txt`: no cambian de largo ni de
+//      forma). Se borra el archivo antes de escribirlo: si fuera un enlace duro, escribir encima cambiaría también la copia de la raíz.
+let canalesDeBrasil = 0;
+{
+  const general = `href="https://wa.me/${WA_NUMBER}?`;
+  const propio = `href="https://wa.me/${WA_NUMBER_BR}?`;
+  for (const archivo of recorrer(join(DIST, 'br')).filter((a) => a.endsWith('.html'))) {
+    const html = readFileSync(archivo, 'utf8');
+    if (!html.includes(general)) continue;
+    unlinkSync(archivo);
+    writeFileSync(archivo, html.split(general).join(propio));
+    canalesDeBrasil++;
+  }
+  if (canalesDeBrasil === 0) fallar('ninguna página de br/ trae el canal general de WhatsApp: el export cambió de forma y el canal propio de Brasil no se pudo poner');
+}
 
 // 6 · El manifiesto para el candado.
 writeFileSync(

@@ -45,7 +45,7 @@
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
-import { COUNTRY_SLUGS, getCountry } from '../src/data/countries';
+import { COUNTRY_SLUGS, WA_NUMBER, WA_NUMBER_BR, getCountry } from '../src/data/countries';
 import { NUMEROS_PROHIBIDOS } from '../src/data/numerosProhibidos';
 import { runInNewContext } from 'node:vm';
 import { DOMINIOS_DE_PAIS, GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
@@ -99,13 +99,19 @@ const urlDe = (pais: string, idioma: Idioma, x: string) => `${anfitrion(pais)}/$
 const quienDeclara = (pais: string) => (pais === 'pt' ? '' : pais);
 
 type Alternate = { codigo: string; href: string };
+/**
+ * La dirección que declaran `es` y `x-default`. En la portada, `https://zymplo.com/` responde 302 (reparte a cada persona a su país): un
+ * enlace de idioma que apunta a una redirección no le sirve al buscador. Ahí van a la portada en español de un país que responde 200
+ * (Paraguay, `py.zymplo.com`). En los productos, `zymplo.com/<producto>/` ya es una página en español, y se queda.
+ */
+const esDeLaPagina = (x: string) => (x === '' ? 'https://py.zymplo.com/' : urlDe('', 'es', x));
 function grupoEsperado(x: string): Alternate[] {
   return [
-    ...IDIOMAS.map((i) => ({ codigo: i, href: urlDe('', i, x) })),
+    ...IDIOMAS.map((i) => ({ codigo: i, href: i === 'es' ? esDeLaPagina(x) : urlDe('', i, x) })),
     ...PAISES_DEL_GRUPO.flatMap((cc) => IDIOMAS.map((i) => ({ codigo: `${i}-${cc.toUpperCase()}`, href: urlDe(cc, i, x) }))),
     // Portugal no tiene archivos propios (su carpeta es el portugués del principal): su locale apunta a esa página.
     { codigo: getCountry('pt')!.locale, href: urlDe('', 'pt', x) },
-    { codigo: 'x-default', href: urlDe('', 'es', x) },
+    { codigo: 'x-default', href: esDeLaPagina(x) },
   ];
 }
 /** Los códigos de los cuatro alternates que React conoce de las páginas de la carpeta `pais`. */
@@ -242,6 +248,17 @@ const UNIDAD_ALTERNATE_DE_REACT = String.raw`\[\\?"\$\\?",\\?"link\\?",\\?"\d+\\
 const UNIDAD_ALTERNATE_DE_REACT_SEGUIDAS = new RegExp(`${UNIDAD_ALTERNATE_DE_REACT}(?:,${UNIDAD_ALTERNATE_DE_REACT})*`, 'g');
 
 /** Quita lo único que puede cambiar entre la raíz y un país: canónica, og:url y alternates (en las etiquetas y en la carga). */
+/**
+ * Brasil lleva su canal propio ya en el HTML (paso 5b de `superponer-web-nueva.ts`): para compararlo con el de la raíz se le devuelve el general.
+ * Y se exige lo que el paso promete: ninguna página de `br/` conserva un enlace de chat con el número general ni queda sin el de Brasil.
+ */
+const ENLACE_GENERAL = `href="https://wa.me/${WA_NUMBER}?`;
+const ENLACE_DE_BRASIL = `href="https://wa.me/${WA_NUMBER_BR}?`;
+const sinCanalPropio = (html: string, pais: string) => {
+  if (pais !== 'br') return html;
+  if (html.includes(ENLACE_GENERAL)) anotar('5b · canal de Brasil', 'una página de br/ conserva un enlace de chat con el número general');
+  return html.split(ENLACE_DE_BRASIL).join(ENLACE_GENERAL);
+};
 const normalizar = (t: string) =>
   t
     .replace(/<link rel="canonical" href="[^"]*"\/>/g, '<link rel="canonical" href="@"/>')
@@ -570,7 +587,7 @@ for (const pais of COUNTRY_SLUGS) {
       }
       if (!normalizadoDeLaRaiz.has(origenEnRaiz)) normalizadoDeLaRaiz.set(origenEnRaiz, normalizar(readFileSync(enRaiz, 'utf8')));
       comparadosNormalizados++;
-      if (normalizar(readFileSync(enPais, 'utf8')) !== normalizadoDeLaRaiz.get(origenEnRaiz)) anotar('5 · copia por país', `${pais}/${p.destino} no es igual al de la raíz, ni siquiera normalizando canónica, og:url y alternates`);
+      if (normalizar(sinCanalPropio(readFileSync(enPais, 'utf8'), pais)) !== normalizadoDeLaRaiz.get(origenEnRaiz)) anotar('5 · copia por país', `${pais}/${p.destino} no es igual al de la raíz, ni siquiera normalizando canónica, og:url y alternates`);
       continue;
     }
     if (mismoArchivo) continue; // enlace duro: es el mismo archivo
@@ -602,7 +619,7 @@ for (const pais of COUNTRY_SLUGS) {
         continue;
       }
       if (!normalizadoDeLaRaiz.has(p.destino)) normalizadoDeLaRaiz.set(p.destino, normalizar(readFileSync(enRaiz, 'utf8')));
-      if (normalizar(readFileSync(enPais, 'utf8')) !== normalizadoDeLaRaiz.get(p.destino)) anotar('5 · español de br y us', `${pais}/es/${p.destino} no es igual al español de la raíz, ni siquiera normalizando canónica, og:url y alternates`);
+      if (normalizar(sinCanalPropio(readFileSync(enPais, 'utf8'), pais)) !== normalizadoDeLaRaiz.get(p.destino)) anotar('5 · español de br y us', `${pais}/es/${p.destino} no es igual al español de la raíz, ni siquiera normalizando canónica, og:url y alternates`);
     } else if (!mismoArchivo && (a.size !== b.size || huella(enRaiz) !== huella(enPais))) anotar('5 · español de br y us', `${pais}/es/${p.destino} no es igual al de la raíz`);
   }
 }
