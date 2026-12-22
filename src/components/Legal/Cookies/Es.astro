@@ -3,7 +3,7 @@
 export const meta = {
   title: 'Política de cookies · Zymplo',
   description: 'Cómo Zymplo usa cookies y tecnologías similares en su web.',
-  lastUpdated: '2026-05-04',
+  lastUpdated: '2026-12-22',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -23,48 +23,39 @@ const { base } = Astro.props;
 </header>
 
 <h2>1. Qué son las cookies</h2>
-<p>Las cookies son pequeños archivos que el sitio web guarda en tu navegador para recordar preferencias · medir uso · mejorar tu experiencia. Esta política aplica a <strong>zymplo.com</strong> y sus subdominios. La <strong>plataforma principal Zymplo (bot WhatsApp)</strong> NO usa cookies — solo el sitio web.</p>
+<p>Las cookies son pequeños archivos que un sitio web guarda en tu navegador. Hay otras formas de guardar datos en el navegador (<strong>localStorage</strong> y <strong>sessionStorage</strong>) que funcionan parecido, y por eso también las explicamos acá. Esta política se refiere al sitio web <strong>zymplo.com</strong> y sus subdominios. Lo que hacemos con tus datos personales está en la <a href={`${base}/legal/privacy/`}>Política de privacidad</a>.</p>
 
-<h2>2. Qué cookies usamos</h2>
+<h2>2. Qué cookies usa la web hoy</h2>
 
-<h3>Estrictamente necesarias (no se pueden rechazar)</h3>
+<h3>De medición y de publicidad: ninguna</h3>
+<p>Hoy la web no usa cookies de medición ni de publicidad, y no carga herramientas de terceros para medirte o mostrarte anuncios. Al abrirla no se guarda ninguna cookie. Por eso tampoco muestra un aviso de cookies.</p>
+
+<h3>Cloudflare, que protege y entrega la web</h3>
+<p>Cloudflare puede poner una cookie técnica de seguridad cuando detecta tráfico inusual, por ejemplo uno que parece automatizado. Según su documentación, son <strong>__cf_bm</strong> (protección contra bots; caduca tras 30 minutos de inactividad) y <strong>cf_clearance</strong> (guarda que pasaste una verificación de seguridad). No las usamos para medirte ni para publicidad, y en las visitas normales que probamos no apareció ninguna. Más detalle en la <a href="https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/" rel="noopener">documentación de Cloudflare</a>.</p>
+
+<h2>3. Lo que la web guarda en tu navegador</h2>
+<p>Para acordarse de lo que elegiste, la web guarda unos pocos datos en tu navegador. No son cookies. Se guardan sólo ahí, no los usamos para medirte ni para publicidad y los podés borrar cuando quieras.</p>
 <table>
-  <thead><tr><th>Nombre</th><th>Propósito</th><th>Duración</th></tr></thead>
+  <thead><tr><th>Nombre</th><th>Dónde</th><th>Para qué</th><th>Cuánto dura</th></tr></thead>
   <tbody>
-    <tr><td>zymplo-theme</td><td>Recordar dark/light mode</td><td>1 año</td></tr>
-    <tr><td>cf_clearance</td><td>Verificación Cloudflare anti-bot</td><td>30 días</td></tr>
-    <tr><td>__cf_bm</td><td>Anti-bot Cloudflare</td><td>30 min</td></tr>
+    <tr><td>zymplo-theme</td><td>localStorage</td><td>Recordar si elegiste el tema claro o el oscuro</td><td>Hasta que lo borres</td></tr>
+    <tr><td>zymplo-pais · zymplo-pais-sugerencia</td><td>localStorage</td><td>Recordar tu país: el de la dirección que abriste o el que elegiste</td><td>Hasta que lo borres</td></tr>
+    <tr><td>zymplo-lang</td><td>localStorage</td><td>Recordar el idioma que elegiste</td><td>Hasta que lo borres</td></tr>
+    <tr><td>zymplo-web</td><td>localStorage</td><td>Recordar lo último que escribiste o elegiste en la portada y la forma de entrar que marcaste (Google, correo o WhatsApp)</td><td>30 días</td></tr>
+    <tr><td>zymplo-intro · zymplo-aviso-idioma</td><td>sessionStorage</td><td>Mostrar una sola vez la animación de entrada y el mensaje «Idioma actualizado»</td><td>Hasta que cierres la pestaña</td></tr>
+    <tr><td>zymplo:rubro · zymplo:soluciones</td><td>sessionStorage</td><td>Recordar lo que elegiste en el selector de la portada mientras navegás</td><td>Hasta que cierres la pestaña</td></tr>
   </tbody>
 </table>
 
-<h3>Analytics (rechazables)</h3>
-<table>
-  <thead><tr><th>Nombre</th><th>Propósito</th><th>Duración</th></tr></thead>
-  <tbody>
-    <tr><td>_ga · _gid</td><td>Google Analytics 4 · medir tráfico anonimizado</td><td>2 años · 24h</td></tr>
-    <tr><td>_fbp</td><td>Meta Pixel · medir efectividad campañas (solo si llegaste por ad)</td><td>90 días</td></tr>
-  </tbody>
-</table>
-
-<h3>Marketing (rechazables · NO activadas por defecto)</h3>
-<p>No usamos cookies de publicidad de terceros. Si alguna vez activamos remarketing · te pediremos opt-in explícito.</p>
-
-<h2>3. Cómo controlás las cookies</h2>
+<h2>4. Cómo borrarlo o controlarlo</h2>
 <ul>
-  <li><strong>Banner de cookies:</strong> al primer ingreso podés rechazar todas excepto las necesarias.</li>
-  <li><strong>Configuración del navegador:</strong> Chrome / Firefox / Safari permiten bloquear cookies de terceros desde sus ajustes.</li>
-  <li><strong>Reset preferencias:</strong> envianos email a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> y limpiamos lo que tengamos.</li>
-</ul>
-
-<h2>4. Otras tecnologías</h2>
-<ul>
-  <li><strong>localStorage:</strong> usamos para guardar tu preferencia de tema (dark/light) · queda solo en tu navegador · no llega al servidor.</li>
-  <li><strong>Pixel tags:</strong> Meta Pixel cuando llegaste por anuncio (rechazable junto con _fbp).</li>
-  <li><strong>Web beacons:</strong> NO usamos.</li>
+  <li><strong>Desde tu navegador:</strong> en los ajustes de privacidad de Chrome, Firefox, Safari o Edge buscá «cookies y datos de sitios» y borrá lo de zymplo.com. Al borrarlo, la web vuelve a sus valores de inicio (tema, país e idioma).</li>
+  <li><strong>Ventana privada:</strong> al cerrarla, el navegador descarta lo que se guardó.</li>
+  <li><strong>Bloquear cookies:</strong> esos mismos ajustes te permiten bloquear las cookies de terceros o las de todos los sitios.</li>
 </ul>
 
 <h2>5. Cambios</h2>
-<p>Si actualizamos esta política · publicaremos la nueva fecha arriba y · si los cambios son sustanciales · te avisamos en el banner del sitio.</p>
+<p>Si algún día sumamos una herramienta de medición o de publicidad, vamos a actualizar esta página <strong>antes</strong> de activarla y te vamos a pedir permiso donde la ley lo exige. Cada vez que cambie esta política, publicamos arriba la nueva fecha.</p>
 
 <h2>6. Contacto</h2>
 <p>Cookies / privacidad: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a></p>
