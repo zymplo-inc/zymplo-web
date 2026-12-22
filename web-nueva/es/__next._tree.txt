@@ -1,4 +1,4 @@
 :HL["/_next/static/media/abc90e3a599e849c-s.p.2y2uoi4t910qy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"es","s":[]},"h":65584,"c":"$Q2"}]]
-0:{"b":"vizKEYL_CUkiy4lZe4xL5","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"kyq83zAwvICaCU989W8l6","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
