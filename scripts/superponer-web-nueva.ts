@@ -162,13 +162,20 @@ const urlDe = (pais: string, idioma: Idioma, x: string) => `${anfitrion(pais)}/$
 
 type Alternate = { codigo: string; href: string };
 
+/**
+ * La dirección que declaran `es` y `x-default`. En la portada, `https://zymplo.com/` responde 302 (reparte a cada persona a su país): un
+ * enlace de idioma que apunta a una redirección no le sirve al buscador. Ahí van a la portada en español de un país que responde 200
+ * (Paraguay, `py.zymplo.com`). En los productos, `zymplo.com/<producto>/` ya es una página en español, y se queda.
+ */
+const esDeLaPagina = (x: string) => (x === '' ? 'https://py.zymplo.com/' : urlDe('', 'es', x));
+
 /** El grupo completo de la página `x`: igual para todas sus variantes (anfitrión e idioma). */
 function grupoDe(x: string): Alternate[] {
   const grupo: Alternate[] = [
-    ...IDIOMAS.map((i) => ({ codigo: i, href: urlDe('', i, x) })),
+    ...IDIOMAS.map((i) => ({ codigo: i, href: i === 'es' ? esDeLaPagina(x) : urlDe('', i, x) })),
     ...PAISES_DEL_GRUPO.flatMap((cc) => IDIOMAS.map((i) => ({ codigo: `${i}-${cc.toUpperCase()}`, href: urlDe(cc, i, x) }))),
     { codigo: LOCALE_DE_PORTUGAL, href: urlDe('', 'pt', x) },
-    { codigo: 'x-default', href: urlDe('', 'es', x) },
+    { codigo: 'x-default', href: esDeLaPagina(x) },
   ];
   if (grupo.length !== ALTERNATES_ESPERADOS || new Set(grupo.map((a) => a.codigo)).size !== grupo.length) fallar(`el grupo de alternates de «${x}» no da ${ALTERNATES_ESPERADOS} códigos distintos`);
   return grupo;

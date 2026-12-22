@@ -99,13 +99,19 @@ const urlDe = (pais: string, idioma: Idioma, x: string) => `${anfitrion(pais)}/$
 const quienDeclara = (pais: string) => (pais === 'pt' ? '' : pais);
 
 type Alternate = { codigo: string; href: string };
+/**
+ * La dirección que declaran `es` y `x-default`. En la portada, `https://zymplo.com/` responde 302 (reparte a cada persona a su país): un
+ * enlace de idioma que apunta a una redirección no le sirve al buscador. Ahí van a la portada en español de un país que responde 200
+ * (Paraguay, `py.zymplo.com`). En los productos, `zymplo.com/<producto>/` ya es una página en español, y se queda.
+ */
+const esDeLaPagina = (x: string) => (x === '' ? 'https://py.zymplo.com/' : urlDe('', 'es', x));
 function grupoEsperado(x: string): Alternate[] {
   return [
-    ...IDIOMAS.map((i) => ({ codigo: i, href: urlDe('', i, x) })),
+    ...IDIOMAS.map((i) => ({ codigo: i, href: i === 'es' ? esDeLaPagina(x) : urlDe('', i, x) })),
     ...PAISES_DEL_GRUPO.flatMap((cc) => IDIOMAS.map((i) => ({ codigo: `${i}-${cc.toUpperCase()}`, href: urlDe(cc, i, x) }))),
     // Portugal no tiene archivos propios (su carpeta es el portugués del principal): su locale apunta a esa página.
     { codigo: getCountry('pt')!.locale, href: urlDe('', 'pt', x) },
-    { codigo: 'x-default', href: urlDe('', 'es', x) },
+    { codigo: 'x-default', href: esDeLaPagina(x) },
   ];
 }
 /** Los códigos de los cuatro alternates que React conoce de las páginas de la carpeta `pais`. */
