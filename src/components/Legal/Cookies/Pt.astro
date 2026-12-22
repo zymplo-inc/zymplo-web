@@ -23,15 +23,15 @@ const { base } = Astro.props;
 </header>
 
 <h2>1. O que são cookies</h2>
-<p>Cookies são pequenos arquivos que um site guarda no seu navegador. Existem outras formas de guardar dados no navegador (<strong>localStorage</strong> e <strong>sessionStorage</strong>) que funcionam de jeito parecido, e por isso também as explicamos aqui. Esta política se refere ao site <strong>zymplo.com</strong> e seus subdomínios. O que fazemos com seus dados pessoais está na <a href={`${base}/legal/privacy/`}>Política de privacidade</a>.</p>
+<p>Cookies são pequenos arquivos que um site guarda no seu navegador. Existem outras formas de guardar dados no navegador (<strong>localStorage</strong> e <strong>sessionStorage</strong>) que funcionam de jeito parecido, e por isso também as explicamos aqui. Esta política se refere ao site <strong>zymplo.com</strong> e às suas páginas por país (por exemplo <strong>py.zymplo.com</strong>, <strong>br.zymplo.com</strong>). Ela não cobre o assistente do WhatsApp nem a conta de cada pessoa: esses seguem a <a href={`${base}/legal/privacy/`}>Política de privacidade</a>, onde também está o que fazemos com seus dados pessoais.</p>
 
 <h2>2. Quais cookies o site usa hoje</h2>
 
 <h3>De medição e de publicidade: nenhum</h3>
-<p>Hoje o site não usa cookies de medição nem de publicidade, e não carrega ferramentas de terceiros para medir você ou mostrar anúncios. Ao abrir o site, nenhum cookie é guardado. Por isso ele também não mostra um aviso de cookies.</p>
+<p>Hoje o site não usa cookies de medição nem de publicidade, e não carrega ferramentas de terceiros para medir você ou mostrar anúncios. Ao abrir o site, nenhum cookie próprio é guardado. Por isso ele também não mostra um aviso de cookies.</p>
 
 <h3>Cloudflare, que protege e entrega o site</h3>
-<p>A Cloudflare pode colocar um cookie técnico de segurança quando detecta tráfego incomum, por exemplo um que parece automatizado. Segundo a documentação dela, são o <strong>__cf_bm</strong> (proteção contra bots; expira após 30 minutos de inatividade) e o <strong>cf_clearance</strong> (guarda que você passou por uma verificação de segurança). Não os usamos para medir você nem para publicidade, e nas visitas normais que testamos nenhum apareceu. Mais detalhes na <a href="https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/" rel="noopener">documentação da Cloudflare</a>.</p>
+<p>A Cloudflare pode colocar cookies técnicos de segurança quando detecta tráfego incomum, como o que parece automatizado. Segundo a documentação dela, são vários; por exemplo, o <strong>__cf_bm</strong> (proteção contra bots; expira após 30 minutos de inatividade) e o <strong>cf_clearance</strong> (guarda o resultado de uma verificação ou detecção de segurança). Não os usamos para medir você nem para publicidade, e nas visitas normais que testamos nenhum apareceu. Mais detalhes na <a href="https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/" rel="noopener">documentação da Cloudflare</a>.</p>
 
 <h2>3. O que o site guarda no seu navegador</h2>
 <p>Para lembrar o que você escolheu, o site guarda alguns poucos dados no seu navegador. Não são cookies. Ficam guardados só ali, não os usamos para medir você nem para publicidade e você pode apagá-los quando quiser.</p>
@@ -39,11 +39,13 @@ const { base } = Astro.props;
   <thead><tr><th>Nome</th><th>Onde</th><th>Para quê</th><th>Quanto dura</th></tr></thead>
   <tbody>
     <tr><td>zymplo-theme</td><td>localStorage</td><td>Lembrar se você escolheu o tema claro ou o escuro</td><td>Até você apagar</td></tr>
-    <tr><td>zymplo-pais · zymplo-pais-sugerencia</td><td>localStorage</td><td>Lembrar seu país: o do endereço que você abriu ou o que você escolheu</td><td>Até você apagar</td></tr>
+    <tr><td>zymplo-pais</td><td>localStorage</td><td>Lembrar seu país: o do endereço que você abriu ou o que você escolheu</td><td>Até você apagar</td></tr>
+    <tr><td>zymplo-pais-sugerencia</td><td>localStorage</td><td>Lembrar o país que sugerimos e você preferiu não adotar, para não voltar a sugeri-lo</td><td>Até você apagar</td></tr>
     <tr><td>zymplo-lang</td><td>localStorage</td><td>Lembrar o idioma que você escolheu</td><td>Até você apagar</td></tr>
-    <tr><td>zymplo-web</td><td>localStorage</td><td>Lembrar o último que você escreveu ou escolheu na página inicial e a forma de entrar que você marcou (Google, e-mail ou WhatsApp)</td><td>30 dias</td></tr>
+    <tr><td>zymplo-web</td><td>localStorage</td><td>Lembrar o que você escreveu ou escolheu por último na página inicial e a forma de entrar que você marcou (Google, e-mail ou WhatsApp)</td><td>30 dias</td></tr>
     <tr><td>zymplo-intro · zymplo-aviso-idioma</td><td>sessionStorage</td><td>Mostrar uma única vez a animação de entrada e a mensagem «Idioma atualizado»</td><td>Até você fechar a aba</td></tr>
     <tr><td>zymplo:rubro · zymplo:soluciones</td><td>sessionStorage</td><td>Lembrar o que você escolheu no seletor da página inicial enquanto navega</td><td>Até você fechar a aba</td></tr>
+    <tr><td>zymplo-testers-br · zymplo-testers-es</td><td>localStorage</td><td>Só na folha privada de testes do app no Brasil (o site não tem link para ela): lembrar quais caixas você marcou</td><td>Até você apagar</td></tr>
   </tbody>
 </table>
 
