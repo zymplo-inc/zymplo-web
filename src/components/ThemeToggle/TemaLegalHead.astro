@@ -1,0 +1,31 @@
+---
+// Lo que una página legal pone en el <head> para tener tema oscuro: el aviso de que acepta los dos temas, el guion que elige el
+// tema ANTES del primer pintado (sin destello) y los colores oscuros de sus clases (cuerpo, h2, enlaces, cajas, pasos, tablas).
+// Las páginas legales no cargan tokens.css: tienen sus colores escritos adentro, por eso el bloque oscuro vive acá y es de las 22.
+import { GUION_TEMA } from './tema';
+---
+<meta name="color-scheme" content="light dark" />
+<script is:inline set:html={GUION_TEMA}></script>
+<style is:global>
+  /* Tema claro: el turquesa de la marca (#14B8A6) sobre el fondo claro da 2,3 y no sirve para texto; el enlace y el número del paso pasan al turquesa macizo #0F766E (5,5). */
+  html:not([data-theme='dark']) a { color: #0f766e; }
+  html:not([data-theme='dark']) .step-num { background: #0f766e; color: #fff; }
+  html[data-theme='dark'] { color-scheme: dark; }
+  html[data-theme='dark'] body { background: #0f0f0f; color: #e8e8e8; }
+  html[data-theme='dark'] header,
+  html[data-theme='dark'] footer { border-color: #2a2a2a; }
+  html[data-theme='dark'] h2 { color: #14b8a6; }
+  html[data-theme='dark'] a { color: #14b8a6; }
+  html[data-theme='dark'] .meta,
+  html[data-theme='dark'] footer { color: #a1a1aa; }
+  html[data-theme='dark'] .box { background: #102d2a; border-left-color: #14b8a6; }
+  html[data-theme='dark'] .box-warning { background: #2a2110; border-left-color: #ca8a04; }
+  html[data-theme='dark'] .step { background: #1a1a1a; border-color: #2a2a2a; }
+  html[data-theme='dark'] .step-num { background: #14b8a6; color: #0f0f0f; }
+  html[data-theme='dark'] th,
+  html[data-theme='dark'] td { border-color: #2a2a2a; }
+  html[data-theme='dark'] th { background: #102d2a; }
+  html[data-theme='dark'] .badge-ok { background: #0f2e1a; color: #4ade80; }
+  html[data-theme='dark'] code { background: #242424; color: #e8e8e8; }
+  .zt-barra { display: flex; justify-content: flex-end; margin: 0 0 8px; }
+</style>

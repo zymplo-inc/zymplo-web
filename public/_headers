@@ -78,3 +78,17 @@
 /.well-known/apple-app-site-association
   Content-Type: application/json
   Cache-Control: public, max-age=3600
+
+# Web nueva (export estático de Next) · sus archivos llevan la huella en el nombre: caché de un año.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/:pais/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Imágenes para redes de la web nueva: no tienen extensión y hay que decir qué son.
+/*opengraph-image
+  Content-Type: image/png
+
+/*twitter-image
+  Content-Type: image/png

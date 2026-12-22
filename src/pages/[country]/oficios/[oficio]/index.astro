@@ -6,7 +6,8 @@
  */
 import CountryLayout from '@layouts/CountryLayout.astro';
 import { COUNTRIES, COUNTRY_SLUGS, waNumberFor, type CountrySlug } from '@data/countries';
-import { OFICIOS, OFICIO_SLUGS, getLang, type OficioSlug } from '@data/oficios';
+import { OFICIOS, OFICIO_SLUGS, getLang, quitarPromesasDeNota, type OficioSlug } from '@data/oficios';
+import { planAMano } from '@data/alcanceHoy';
 
 export function getStaticPaths() {
   const paths: { params: { country: CountrySlug; oficio: OficioSlug } }[] = [];
@@ -24,8 +25,11 @@ const o = OFICIOS[oficioSlug];
 const lang = getLang(slug);
 const name = o.name[lang];
 const plural = o.plural[lang];
-const pains = o.pains[lang];
-const uses = o.uses[lang];
+// D-C1751 (decisión 4): AR, US y PT no tienen ruta de emisión; ahí no se escribe la promesa de emitir ni de la factura.
+const pains = quitarPromesasDeNota(o.pains[lang], slug);
+const uses = quitarPromesasDeNota(o.uses[lang], slug);
+// D-C1751 (decisión 8): fuera de Brasil el plan lo activa el equipo a mano.
+const aMano = planAMano(slug);
 
 const headers = {
   pt: {
@@ -37,8 +41,8 @@ const headers = {
     ctaPrimary: `Começar agora · ${plural}`,
     ctaSecondary: 'Ver como funciona ▶',
     faqTitle: 'Perguntas comuns',
-    canonicalNote: 'Sem app · sem cadastro · só WhatsApp.',
-    statsLine: `Feito para ${plural} · sem app · sem cadastro · só WhatsApp.`,
+    canonicalNote: 'Sem cadastro · no WhatsApp e no app.',
+    statsLine: `Feito para ${plural} · sem cadastro · no WhatsApp e no app.`,
   },
   es: {
     h1Prefix: 'Zymplo para',
@@ -49,8 +53,8 @@ const headers = {
     ctaPrimary: `Empezar ahora · ${plural}`,
     ctaSecondary: 'Ver cómo funciona ▶',
     faqTitle: 'Preguntas comunes',
-    canonicalNote: 'Sin app · sin registro · solo WhatsApp.',
-    statsLine: `Hecho para ${plural} · sin app · sin registro · solo WhatsApp.`,
+    canonicalNote: 'Sin registro · en WhatsApp y en la app.',
+    statsLine: `Hecho para ${plural} · sin registro · en WhatsApp y en la app.`,
   },
   en: {
     h1Prefix: 'Zymplo for',
@@ -61,8 +65,8 @@ const headers = {
     ctaPrimary: `Start now · ${plural}`,
     ctaSecondary: 'See how it works ▶',
     faqTitle: 'Common questions',
-    canonicalNote: 'No app · no signup · just WhatsApp.',
-    statsLine: `Built for ${plural} · no app · no signup · just WhatsApp.`,
+    canonicalNote: 'No signup · on WhatsApp and in the app.',
+    statsLine: `Built for ${plural} · no signup · on WhatsApp and in the app.`,
   },
 };
 const h = headers[lang];
@@ -78,7 +82,9 @@ const waMsg = encodeURIComponent(lang === 'pt' ? `Oi · sou ${name} em ${c.name}
     <div class="max-w-4xl mx-auto">
       <div class="text-6xl md:text-7xl mb-6">{o.emoji}</div>
       <p class="uppercase tracking-widest text-turquesa text-xs md:text-sm font-bold mb-4">
-        {c.flag} {c.name} · {lang === 'pt' ? 'AO VIVO' : (lang === 'en' ? 'LIVE' : 'EN VIVO')}
+        {c.flag} {c.name} · {slug === 'pt'
+          ? (lang === 'pt' ? 'EM BREVE' : (lang === 'en' ? 'COMING SOON' : 'PRONTO'))
+          : (lang === 'pt' ? 'AO VIVO' : (lang === 'en' ? 'LIVE' : 'EN VIVO'))}
       </p>
       <h1 class="font-display font-extrabold text-4xl md:text-6xl tracking-tight leading-tight mb-6">
         {h.h1Prefix} {plural} {o.emoji}
@@ -121,7 +127,7 @@ const waMsg = encodeURIComponent(lang === 'pt' ? `Oi · sou ${name} em ${c.name}
       <h2 class="font-display font-bold text-3xl md:text-4xl tracking-tight mb-10">{h.usesTitle}</h2>
       <div class="grid md:grid-cols-2 gap-6">
         {uses.map((use, i) => (
-          <div class="p-6 rounded-2xl bg-white/10 border-2 border-white/20">
+          <div class="p-6 rounded-2xl bg-white/5 border-2 border-white/20">
             <div class="text-2xl mb-3">✅</div>
             <p class="font-semibold text-lg">{use}</p>
           </div>
@@ -138,7 +144,7 @@ const waMsg = encodeURIComponent(lang === 'pt' ? `Oi · sou ${name} em ${c.name}
         <div class="p-6 rounded-2xl border-2" style="border-color:var(--border-subtle)">
           <div class="text-2xl mb-2">🎁</div>
           <div class="font-bold text-lg mb-1">Grátis</div>
-          <div class="text-2xl font-extrabold text-turquesa mb-2">{c.pricing.free}</div>
+          <div class="text-2xl font-extrabold text-turquesa-deeper mb-2">{c.pricing.free}</div>
           <div class="text-sm opacity-70">100 msg/mes</div>
         </div>
         <div class="p-6 rounded-2xl border-2" style="border-color:var(--border-subtle)">
@@ -151,16 +157,17 @@ const waMsg = encodeURIComponent(lang === 'pt' ? `Oi · sou ${name} em ${c.name}
           <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-turquesa text-white text-xs font-bold px-3 py-1 rounded-full">⭐ MÁS POPULAR</div>
           <div class="text-2xl mb-2 mt-2">⭐</div>
           <div class="font-bold text-lg mb-1">Pro</div>
-          <div class="text-2xl font-extrabold text-turquesa mb-2">{c.pricing.pro}<span class="text-sm font-normal">/mes</span></div>
+          <div class="text-2xl font-extrabold text-turquesa-deeper mb-2">{c.pricing.pro}<span class="text-sm font-normal">/mes</span></div>
           <div class="text-sm opacity-70">1.500 msg/mes</div>
         </div>
         <div class="p-6 rounded-2xl border-2" style="border-color:var(--border-subtle)">
           <div class="text-2xl mb-2">👥</div>
           <div class="font-bold text-lg mb-1">Equipo</div>
           <div class="text-2xl font-extrabold mb-2">{c.pricing.gold}<span class="text-sm font-normal">/mes</span></div>
-          <div class="text-sm opacity-70">3.500 msg/mes + API</div>
+          <div class="text-sm opacity-70">3.500 msg/mes</div>
         </div>
       </div>
+      {aMano && <p class="mt-6 text-sm opacity-80" data-plan-a-mano>{aMano}</p>}
       <p class="mt-8 text-sm opacity-70">{h.canonicalNote}</p>
     </div>
   </section>

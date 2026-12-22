@@ -1,12 +1,14 @@
 ---
-import { COUNTRIES, COUNTRY_SLUGS, SOCIAL, LEGAL, legalLinks, BRAND, type CountrySlug } from '@data/countries';
+import { COUNTRIES, COUNTRY_SLUGS, SOCIAL, LEGAL, legalLinks, BRAND, APP_STORES, appStoreUrl, type CountrySlug } from '@data/countries';
 import { getContent } from '@data/content';
+import ThemeToggle from '@components/ThemeToggle/ThemeToggle.tsx';
 interface Props { slug: CountrySlug }
 const { slug } = Astro.props;
 const c = COUNTRIES[slug];
 const dict = getContent(slug); // typed ContentSchema · Path C migration
 const f = dict.footer;
 const year = new Date().getFullYear();
+const idiomaDelTema = c.locale.toLowerCase().startsWith('pt') ? 'pt' : c.locale.toLowerCase().startsWith('en') ? 'en' : 'es';
 // FUEGO 5 (2026-08-18): los 5 links legales van con prefijo de país — ver el
 // porqué medido en el comentario de `legalLinks` en @data/countries.
 const legal = legalLinks(slug);
@@ -34,8 +36,16 @@ const socials: Array<{ name: string; href: string; svg: string }> = [
         <span class="block">{f.tagline_v2_line1 ?? 'Tu vida, más simple.'}</span>
         <span class="block">{f.tagline_v2_line2 ?? 'Solo conversando.'}</span>
       </p>
-      <p class="mt-3 text-sm text-paper/60 leading-relaxed max-w-xs">{f.subline_v2 ?? 'Sin app · sin registro · todo desde WhatsApp.'}</p>
-      <p class="mt-4 text-xs text-paper/40">💛 {f.warm_made ?? 'hecho con calidez en LATAM'}</p>
+      <p class="mt-3 text-sm text-paper/60 leading-relaxed max-w-xs">{f.subline_v2 ?? 'En WhatsApp y en la app · sin registro.'}</p>
+      <!-- Apps · VENTA-12 (D-C1181) · «WhatsApp y app» · enlaces reales a las dos tiendas -->
+      <div class="mt-5" data-zymplo-app-links>
+        <div class="text-[11px] font-bold uppercase tracking-widest text-paper/90 mb-3">{f.section_apps ?? 'Descarga la app'}</div>
+        <ul class="flex flex-wrap gap-2 text-xs">
+          <li><a href={APP_STORES.googlePlay} target="_blank" rel="noopener" class="inline-flex items-center text-paper/80 hover:text-paper transition rounded-full bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-white/20 px-3 py-1.5 font-semibold">Google Play</a></li>
+          <li><a href={appStoreUrl(slug)} target="_blank" rel="noopener" class="inline-flex items-center text-paper/80 hover:text-paper transition rounded-full bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-white/20 px-3 py-1.5 font-semibold">App Store</a></li>
+        </ul>
+      </div>
+      <p class="mt-4 text-xs text-paper/60">💛 {f.warm_made ?? 'hecho con calidez en LATAM'}</p>
     </div>
 
     <!-- Link wrapper · 9 cols con 4-col equal grid interno (responsive: 2/3/4).
@@ -91,7 +101,7 @@ const socials: Array<{ name: string; href: string; svg: string }> = [
     <div class="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-xs">
       <!-- Left: copyright + tiny socials (movidos aquí · escape widget bottom-right) -->
       <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5">
-        <span class="text-paper/45">© {year} Zymplo Inc.{slug === 'br' ? ' · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00' : ''} {f.rights ?? 'Todos los derechos reservados.'}</span>
+        <span class="text-paper/60">© {year} Zymplo Inc.{slug === 'br' ? ' · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00' : ''} {f.rights ?? 'Todos los derechos reservados.'}</span>
         <ul class="flex items-center gap-3.5">
           {socials.map((s) => (
             <li>
@@ -100,7 +110,7 @@ const socials: Array<{ name: string; href: string; svg: string }> = [
                 target="_blank"
                 rel="noopener"
                 aria-label={s.name}
-                class="text-paper/45 hover:text-turquesa-light transition inline-block"
+                class="text-paper/60 hover:text-turquesa-light transition inline-block"
               >
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" set:html={s.svg} />
               </a>
@@ -109,7 +119,9 @@ const socials: Array<{ name: string; href: string; svg: string }> = [
         </ul>
       </div>
 
-      <!-- Right: region selector pill (zona widget · widget shrink IO mantiene tappable) -->
+      <!-- Right: tema (Sistema · Claro · Oscuro) + region selector pill (zona widget · widget shrink IO mantiene tappable) -->
+      <div class="flex flex-wrap items-center gap-3">
+      <ThemeToggle client:idle lang={idiomaDelTema} variant="fila" sobreOscuro />
       <button
         type="button"
         class="inline-flex items-center gap-1.5 text-paper/60 hover:text-paper transition rounded-full bg-white/[0.04] hover:bg-white/[0.08] border border-white/8 hover:border-white/15 px-3 py-1.5 text-[11px] font-semibold self-start sm:self-auto"
@@ -122,8 +134,9 @@ const socials: Array<{ name: string; href: string; svg: string }> = [
         <span>{c.locale}</span>
         <span class="text-paper/35">·</span>
         <span>{c.currency.symbol} {c.currency.code}</span>
-        <svg class="w-3 h-3 text-paper/45 ml-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        <svg class="w-3 h-3 text-paper/60 ml-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
       </button>
+      </div>
     </div>
   </div>
 </footer>

@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { Country, CountrySlug } from '@data/countries';
-import { waLink, BRAND } from '@data/countries';
+import { waLink, BRAND, APP_STORES, appStoreUrl } from '@data/countries';
 import type { Dict } from '@i18n/index';
 
 interface Props { slug: string; country: Country; dict: Dict }
@@ -15,28 +15,28 @@ export default function HeroE({ slug, country, dict }: Props) {
   const subline = h.subline_d ?? h.subheadline_ai ?? h.subline;
   const ctaPrimary = h.cta_primary_v2 ?? country.cta.primary;
   const ctaDemo = h.cta_demo_v2 ?? 'Demo · 47s';
+  const ctaApp = h.cta_app ?? 'Get the app';
   const fomoBar = h.fomo_bar ?? 'Early access · be one of the first businesses on Zymplo';
-  const ctaMicro = h.cta_microcopy ?? 'No app · no signup · free forever';
+  const ctaMicro = h.cta_microcopy ?? 'On WhatsApp and in the app · no signup · free forever';
   // R93z · 2 líneas con jerarquía visual · main 18-20px font-semibold · sub 14-15px font-medium
   const ctaMicroMain = h.cta_micro_main ?? 'Free forever';
   const ctaMicroSub = h.cta_micro_sub ?? 'Start in under 10 seconds';
   const stats: Array<{ value: string; label: string }> = h.stats ?? [];
   const taglineWarm = h.tagline_warm ?? '';
-  const trustStripLabel = h.trust_strip_label ?? '13 COUNTRIES · 1 SAME BOT';
+  const trustStripLabel = h.trust_strip_label ?? '13 COUNTRIES · PORTUGAL COMING SOON · 1 SAME BOT';
   const COUNTRY_FLAGS = ['🇧🇷','🇲🇽','🇺🇸','🇨🇴','🇪🇸','🇦🇷','🇵🇾','🇵🇪','🇨🇱','🇺🇾','🇧🇴','🇪🇨','🇨🇷'];
 
   const superpowers: Superpower[] = h.superpowers ?? [
-    { icon: '💰', title: 'Auto-collections', desc: 'Reminders without typing a word' },
-    { icon: '📄', title: 'Invoices in 3 seconds', desc: 'Right from chat · no login' },
+    { icon: '💰', title: 'Collects for you', desc: 'Logs every charge, tells you who owes you' },
     { icon: '📊', title: 'Your business answers', desc: 'Ask anything · instant reply' },
     { icon: '🎙️', title: 'Understands voice notes', desc: 'Just talk · in your language' },
   ];
 
   const demoLines: DemoLine[] = h.demo_lines ?? [
     { from: 'user', text: 'How much did I sell today?', time: '2:32 PM' },
-    { from: 'bot', text: 'You collected $2,341 today · 12 invoices pending · Send them payment links?', time: '2:32 PM' },
+    { from: 'bot', text: 'You collected $2,341 today · 12 payments pending · Want me to set up reminders for them?', time: '2:32 PM' },
     { from: 'user', text: 'Yes', time: '2:33 PM' },
-    { from: 'bot', text: '✅ 12 links sent · 8 paid in 6 min · $1,560 collected 🎉', time: '2:39 PM' },
+    { from: 'bot', text: '✅ 12 reminders ready · just forward them', time: '2:39 PM' },
   ];
 
   // Demo conversation animation · sequential reveal · loop
@@ -169,6 +169,13 @@ export default function HeroE({ slug, country, dict }: Props) {
               </a>
             </div>
 
+            {/* Apps · VENTA-12 (D-C1181) · «WhatsApp y app» · enlaces reales a Google Play y App Store */}
+            <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 justify-center lg:justify-start text-sm text-white/80" data-zymplo-app-links>
+              <span className="font-semibold text-white/90">{ctaApp}</span>
+              <a href={APP_STORES.googlePlay} target="_blank" rel="noopener" className="px-3.5 py-1.5 rounded-full border border-white/30 hover:border-white/70 hover:bg-white/10 transition font-semibold">Google Play</a>
+              <a href={appStoreUrl(slug as CountrySlug)} target="_blank" rel="noopener" className="px-3.5 py-1.5 rounded-full border border-white/30 hover:border-white/70 hover:bg-white/10 transition font-semibold">App Store</a>
+            </div>
+
           </div>
 
           {/* RIGHT · animated WhatsApp mockup demo · MOBILE: aparece después de CTAs · ANTES de superpoderes (R93m fix) */}
@@ -194,7 +201,7 @@ export default function HeroE({ slug, country, dict }: Props) {
             ))}
           </div>
 
-          {/* Trust strip · 13 países · banderitas */}
+          {/* Trust strip · 13 países · banderitas (Portugal, pronto: va en el texto, sin bandera) */}
           <div className="mt-7 flex flex-wrap gap-2 items-center justify-center">
             <span className="text-[11px] uppercase tracking-widest text-white/65 font-bold mr-2">
               {trustStripLabel}
@@ -228,8 +235,8 @@ export default function HeroE({ slug, country, dict }: Props) {
 }
 
 function AnimatedDemo({ lines, visibleLines, typing, country }: { lines: DemoLine[]; visibleLines: number; typing: boolean; country: Country }) {
-  const isPT = country.lang === 'pt-BR';
-  const isEN = country.lang === 'en-US';
+  const isPT = country.locale === 'pt-BR';
+  const isEN = country.locale === 'en-US';
   const onlineLabel = isPT ? 'online · digitando…' : isEN ? 'online · typing…' : 'en línea · escribiendo…';
   const inputPlaceholder = isPT ? 'Mensagem' : isEN ? 'Message' : 'Mensaje';
 
@@ -336,7 +343,7 @@ function AnimatedDemo({ lines, visibleLines, typing, country }: { lines: DemoLin
         </div>
       </div>
 
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @keyframes wamsg-pop {
           from { opacity: 0; transform: translateY(10px) scale(0.95); }
           to { opacity: 1; transform: translateY(0) scale(1); }
@@ -413,7 +420,7 @@ function AnimatedDemo({ lines, visibleLines, typing, country }: { lines: DemoLin
         @media (prefers-reduced-motion: reduce) {
           .zymplo-wa-shimmer { animation: none !important; }
         }
-      `}</style>
+      ` }} />
     </div>
   );
 }

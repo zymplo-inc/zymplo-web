@@ -1,8 +1,9 @@
 ---
 import { COUNTRY_SLUGS, getCountry } from '@data/countries';
+import { planAMano } from '@data/alcanceHoy';
 
-const title = 'Zymplo · Tu secretaria IA en WhatsApp · 14 países · 3 idiomas';
-const description = 'Cobra · factura · organiza · agenda · todo dentro de WhatsApp. Sin app, sin signup. Disponible en 14 países y 3 idiomas: BR · MX · US · CO · ES · AR · PY y más.';
+const title = 'Zymplo · Tu secretaria IA en WhatsApp · 13 países · Portugal, pronto · 3 idiomas';
+const description = 'Cobra · recuerda · organiza · agenda · todo en WhatsApp y también en la app. Sin signup. Disponible en 13 países (Portugal, pronto) y 3 idiomas: BR · MX · US · CO · ES · AR · PY y más.';
 // Autohospedada · ver la nota larga en `CountryLayout.astro`.
 //
 // ⚠️ Deuda declarada aparte: el apex `zymplo.com` NO se sirve del mismo origen
@@ -111,7 +112,7 @@ const ogImage = 'https://zymplo.com/brand/og/zymplo.png';
       name: "Zymplo",
       applicationCategory: "BusinessApplication",
       operatingSystem: "Any (WhatsApp-native)",
-      offers: { "@type": "Offer", price: "0", priceCurrency: "BRL", name: "Plan 0 · Forever Free", description: "100 mensagens/mês · 5 PIX · 1 NFS-e · DAS reminder" },
+      offers: { "@type": "Offer", price: "0", priceCurrency: "BRL", name: "Plan 0 · Forever Free", description: "100 mensagens/mês · 5 PIX · 1 nota preparada · DAS reminder" },
       publisher: { "@id": "https://zymplo.com/#organization" }
     })} />
 
@@ -185,6 +186,7 @@ const ogImage = 'https://zymplo.com/brand/og/zymplo.png';
       .country-card .arrow { font-size: 24px; opacity: 0.4; }
       .country-card .name { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 22px; margin-top: 18px; letter-spacing: -0.02em; }
       .country-card .meta { color: rgba(255,255,255,0.55); font-size: 12px; margin-top: 6px; line-height: 1.4; }
+      .country-card .a-mano { margin-top: 10px; color: rgba(255,255,255,0.6); font-size: 11px; line-height: 1.4; }
       .country-card .pricing { margin-top: 18px; display: inline-flex; padding: 4px 10px; background: rgba(20,184,166,0.15); border: 1px solid rgba(20,184,166,0.3); border-radius: 999px; font-size: 11px; color: var(--turquesa-light); font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
 
       footer.zf { position: relative; z-index: 2; background: var(--ink); color: rgba(255,255,255,0.5); padding: 32px 24px 64px; text-align: center; font-size: 13px; }
@@ -221,18 +223,18 @@ const ogImage = 'https://zymplo.com/brand/og/zymplo.png';
     <main class="hero">
       <div class="live-counter">
         <span class="label"><span class="pulse-warn"></span> acceso anticipado · abierto</span>
-        <span class="num">14 países · 3 idiomas</span>
+        <span class="num">13 países · Portugal, pronto · 3 idiomas</span>
       </div>
 
-      <div class="pill">⚡ 14 países · 3 idiomas · sin app · solo WhatsApp</div>
+      <div class="pill">⚡ 13 países · Portugal, pronto · 3 idiomas · WhatsApp y app</div>
 
       <h1>
-        Cobra. Sin perseguir.<br/>
-        <span style="background: linear-gradient(120deg, white, var(--turquesa-paler)); -webkit-background-clip: text; background-clip: text; color: transparent;">La IA hace todo.</span>
+        Cobra. Sin vueltas.<br/>
+        <span style="background: linear-gradient(120deg, white, var(--turquesa-paler)); -webkit-background-clip: text; background-clip: text; color: transparent;">Zymplo te arma el cobro.</span>
       </h1>
 
-      <p class="sub-ai">Tu secretaria IA dentro de WhatsApp. Cobra · factura · agenda · organiza. Sin app, sin signup, sin fricción.</p>
-      <p class="sub-line">Detectando tu país y idioma automáticamente · 14 países · 3 idiomas perfectos.</p>
+      <p class="sub-ai">Tu secretaria IA dentro de WhatsApp. Cobra · recuerda · agenda · organiza. En WhatsApp y en la app, sin signup, sin fricción.</p>
+      <p class="sub-line">Detectando tu país y idioma automáticamente · 13 países (Portugal, pronto) · 3 idiomas.</p>
 
       <div class="ctas">
         <div>
@@ -247,7 +249,7 @@ const ogImage = 'https://zymplo.com/brand/og/zymplo.png';
       </div>
 
       <div class="stats-row">
-        <div class="stat"><div class="v">14</div><div class="l">países</div></div>
+        <div class="stat"><div class="v">13</div><div class="l">países · Portugal, pronto</div></div>
         <div class="stat"><div class="v">3</div><div class="l">idiomas</div></div>
         <div class="stat"><div class="v">3 min</div><div class="l">setup completo</div></div>
         <div class="stat"><div class="v">24/7</div><div class="l">siempre activo</div></div>
@@ -257,50 +259,56 @@ const ogImage = 'https://zymplo.com/brand/og/zymplo.png';
     <section class="country-section">
       <div class="inner">
         <h2>Tu país. Tu idioma.<br/>Tu Zymplo.</h2>
-        <p class="h2-sub">Detección automática inteligente. Si querés ir directo, elegí tu país. 100% adaptado: idioma · moneda · payments · personajes locales.</p>
+        <p class="h2-sub">Detección automática inteligente. Si querés ir directo, elegí tu país. Adaptado a tu país: idioma · moneda · personajes locales.</p>
 
         <div class="country-grid">
           <a class="country-card" href="https://br.zymplo.com/">
             <div class="top"><span class="flag">🇧🇷</span><span class="arrow">→</span></div>
             <div class="name">Brasil</div>
             <div class="meta">PT-BR · MEI · NFS-e · Pix · DAS</div>
-            <div class="pricing">desde R$ 19/mês</div>
+            <div class="pricing">desde R$ 19,90/mês</div>
           </a>
           <a class="country-card" href="https://mx.zymplo.com/">
             <div class="top"><span class="flag">🇲🇽</span><span class="arrow">→</span></div>
             <div class="name">México</div>
-            <div class="meta">ES-MX · CFDI 4.0 · SAT · SPEI · OXXO</div>
-            <div class="pricing">desde $99 MXN</div>
+            <div class="meta">ES-MX · CFDI 4.0 · SAT</div>
+            <div class="pricing">desde $69 MXN</div>
+            <div class="a-mano">{planAMano('mx')}</div>
           </a>
           <a class="country-card" href="https://us.zymplo.com/">
             <div class="top"><span class="flag">🇺🇸</span><span class="arrow">→</span></div>
             <div class="name">United States</div>
-            <div class="meta">EN-US · IRS 1099 · ACH · Zelle · Stripe</div>
-            <div class="pricing">from $5 USD</div>
+            <div class="meta">EN-US</div>
+            <div class="pricing">from $3.99 USD</div>
+            <div class="a-mano">{planAMano('us')}</div>
           </a>
           <a class="country-card" href="https://co.zymplo.com/">
             <div class="top"><span class="flag">🇨🇴</span><span class="arrow">→</span></div>
             <div class="name">Colombia</div>
-            <div class="meta">ES-CO · DIAN · PSE · Wompi · Nequi</div>
-            <div class="pricing">desde $19.000 COP</div>
+            <div class="meta">ES-CO · DIAN</div>
+            <div class="pricing">desde $14.900 COP</div>
+            <div class="a-mano">{planAMano('co')}</div>
           </a>
           <a class="country-card" href="https://es.zymplo.com/">
             <div class="top"><span class="flag">🇪🇸</span><span class="arrow">→</span></div>
             <div class="name">España</div>
-            <div class="meta">ES-ES · AEAT · SII · SEPA · Bizum</div>
-            <div class="pricing">desde €4</div>
+            <div class="meta">ES-ES · AEAT · SII</div>
+            <div class="pricing">desde €3,49</div>
+            <div class="a-mano">{planAMano('es')}</div>
           </a>
           <a class="country-card" href="https://ar.zymplo.com/">
             <div class="top"><span class="flag">🇦🇷</span><span class="arrow">→</span></div>
             <div class="name">Argentina</div>
-            <div class="meta">ES-AR · AFIP · CAE · MercadoPago</div>
-            <div class="pricing">desde $4.000 ARS</div>
+            <div class="meta">ES-AR</div>
+            <div class="pricing">desde $4.490 ARS</div>
+            <div class="a-mano">{planAMano('ar')}</div>
           </a>
           <a class="country-card" href="https://py.zymplo.com/">
             <div class="top"><span class="flag">🇵🇾</span><span class="arrow">→</span></div>
             <div class="name">Paraguay</div>
-            <div class="meta">ES-PY · DGT · IRACIS · Tigo Money</div>
-            <div class="pricing">desde ₲ 35.000</div>
+            <div class="meta">ES-PY · RIRE · IVA</div>
+            <div class="pricing">desde ₲ 29.000</div>
+            <div class="a-mano">{planAMano('py')}</div>
           </a>
         </div>
       </div>

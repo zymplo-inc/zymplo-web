@@ -35,7 +35,7 @@ export default function HeroD({ slug, country, dict }: Props) {
   const watchDemo = (dict.hero as any).watch_demo ?? country.cta.secondary;
   const scanLabel = (dict.hero as any).scan_label ?? 'Scan';
   const scanOnPhone = (dict.hero as any).scan_on_phone ?? 'on your phone';
-  const trustStripLabel = (dict.hero as any).trust_strip_label ?? '13 países · 1 mismo bot';
+  const trustStripLabel = (dict.hero as any).trust_strip_label ?? '13 países · Portugal, pronto · 1 mismo bot';
 
   const USERS_24H_BASE: Record<string, number> = {
     BRL: 3247, MXN: 2184, USD: 1523, COP: 1847, EUR: 956,
@@ -246,8 +246,8 @@ export default function HeroD({ slug, country, dict }: Props) {
 }
 
 function WhatsAppMockup({ country, slug }: { country: Country; slug: string }) {
-  const isPT = country.lang === 'pt-BR' || slug === 'br';
-  const isEN = country.lang === 'en-US' || slug === 'us';
+  const isPT = country.locale === 'pt-BR' || slug === 'br';
+  const isEN = country.locale === 'en-US' || slug === 'us';
   const personaName = country.personas?.[0]?.name ?? 'Diego';
   const currency = country.currency.symbol ?? 'R$';
   const amount = isEN ? '450' : '450';
@@ -255,19 +255,19 @@ function WhatsAppMockup({ country, slug }: { country: Country; slug: string }) {
   const lines: Array<{ from: 'bot' | 'user'; text: string; time: string }> = isPT
     ? [
         { from: 'user', text: `Cliente Diego não pagou ainda. Posso cobrar?`, time: '14:32' },
-        { from: 'bot', text: `Pode deixar comigo · vou mandar pra ele agora um link de pagamento de ${currency} ${amount}.`, time: '14:32' },
-        { from: 'bot', text: `✅ Cobrado · Diego pagou agora ${currency} ${amount} · NFS-e emitida automatic 🎉`, time: '14:35' },
+        { from: 'bot', text: `Pode deixar · monto agora o Pix de ${currency} ${amount} pra você mandar pra ele.`, time: '14:32' },
+        { from: 'bot', text: `✅ Pix do Diego pronto · ${currency} ${amount} · é só mandar 🎉`, time: '14:35' },
       ]
     : isEN
     ? [
         { from: 'user', text: `Hey · client ${personaName} hasn't paid yet. Can you handle it?`, time: '2:32 PM' },
-        { from: 'bot', text: `On it · sending them a payment link for $${amount} now.`, time: '2:32 PM' },
-        { from: 'bot', text: `✅ Done · ${personaName} just paid $${amount} · invoice sent automatically 🎉`, time: '2:35 PM' },
+        { from: 'bot', text: `On it · I'll log the $${amount} charge and set up a reminder for you to send them.`, time: '2:32 PM' },
+        { from: 'bot', text: `✅ Ready · ${personaName}'s $${amount} charge is logged · reminder set to send 🎉`, time: '2:35 PM' },
       ]
     : [
         { from: 'user', text: `${personaName} todavía no me pagó · ¿podés cobrarle?`, time: '14:32' },
-        { from: 'bot', text: `Dale · le mando ahora un link de cobro por ${currency} ${amount}.`, time: '14:32' },
-        { from: 'bot', text: `✅ Cobrado · ${personaName} pagó ${currency} ${amount} · factura emitida automatic 🎉`, time: '14:35' },
+        { from: 'bot', text: `Dale · te registro ahora el cobro por ${currency} ${amount} y te armo el recordatorio para que se lo mandes.`, time: '14:32' },
+        { from: 'bot', text: `✅ Cobro de ${personaName} registrado · ${currency} ${amount} · recordatorio listo para mandar 🎉`, time: '14:35' },
       ];
 
   return (

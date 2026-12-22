@@ -1,5 +1,5 @@
 /**
- * Zymplo · Single Source of Truth — 14 países (Tier 1 + Tier 2 + Portugal)
+ * Zymplo · Single Source of Truth — 14 países en el código: 13 lanzados + Portugal (pronto, `status: 'tbd'`; D-C1751)
  * Edit ONLY here. UI consumes via `getCountry(slug)`.
  */
 export type CountrySlug = 'br' | 'mx' | 'us' | 'co' | 'es' | 'ar' | 'py' | 'pe' | 'ec' | 'cl' | 'uy' | 'bo' | 'cr' | 'pt';
@@ -13,6 +13,8 @@ export interface Country {
   influencer: { name: string; tagline: string; status?: 'tbd' };
   personas: { name: string; role: string }[];
   compliance: string[];
+  // G609 · sólo los medios que la app tiene de verdad: Brasil = Pix a la chave del MEI. El resto va vacío
+  // (la banda no se dibuja); registrar un cobro recibido por cualquier medio es igual en todos los países.
   payments: string[];
   slang: string[];
   cta: { primary: string; secondary: string };
@@ -33,7 +35,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Raimundo', role: 'pedreiro' },
     ],
     compliance: ['NFS-e MEI', 'DAS', 'LGPD'],
-    payments: ['Pix', 'Boleto', 'Cartão'],
+    payments: ['Pix'],
     slang: ['véi', 'oxe', 'uai', 'tchê'],
     cta: { primary: 'Bora começar 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Grátis', starter: 'R$ 19,90', pro: 'R$ 29,90', gold: 'R$ 69,90' },
@@ -48,7 +50,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Pedro', role: 'plomero' },
     ],
     compliance: ['CFDI 4.0', 'SAT', 'RESICO', 'LFPDPPP'],
-    payments: ['SPEI', 'CoDi', 'OXXO'],
+    payments: [],
     slang: ['chido', 'güey', 'órale', 'neta'],
     cta: { primary: 'Vamos a empezar 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Gratis', starter: '$69 MXN', pro: '$99 MXN', gold: '$239 MXN' },
@@ -62,8 +64,8 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Maria', role: 'hairstylist' },
       { name: 'Jose', role: 'plumber' },
     ],
-    compliance: ['IRS 1099', '50-state tax', 'CCPA'],
-    payments: ['ACH', 'Zelle', 'Stripe'],
+    compliance: ['CCPA'],
+    payments: [],
     slang: ["y'all", 'gonna', 'totally'],
     cta: { primary: "Let's go 💪", secondary: 'Watch demo 90s ▶' },
     pricing: { free: 'Free', starter: '$3.99', pro: '$5.99', gold: '$13.99' },
@@ -78,7 +80,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Ricardo', role: 'plomero' },
     ],
     compliance: ['DIAN', 'RUT', 'Habeas Data'],
-    payments: ['PSE', 'Wompi', 'Nequi'],
+    payments: [],
     slang: ['bacano', 'parce', 'rumba'],
     cta: { primary: 'Dale parce 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Gratis', starter: '$14.900 COP', pro: '$22.900 COP', gold: '$54.900 COP' },
@@ -93,7 +95,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Pablo', role: 'fontanero' },
     ],
     compliance: ['AEAT', 'SII', 'RETA', 'GDPR'],
-    payments: ['SEPA', 'Bizum'],
+    payments: [],
     slang: ['tío', 'vale', 'majo', 'guay'],
     cta: { primary: 'A por ello 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Gratis', starter: '€3,49', pro: '€4,99', gold: '€12,49' },
@@ -107,8 +109,8 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Lucía', role: 'peluquera' },
       { name: 'Diego', role: 'plomero' },
     ],
-    compliance: ['AFIP', 'CAE', 'Monotributo', 'Ley 25.326'],
-    payments: ['MercadoPago', 'Transferencia'],
+    compliance: ['Ley 25.326'],
+    payments: [],
     slang: ['che', 'boludo', 'viste', 're'],
     cta: { primary: 'Dale que 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Gratis', starter: '$4.490 ARS', pro: '$6.890 ARS', gold: '$17.490 ARS' },
@@ -122,8 +124,10 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Carmen', role: 'peluquera' },
       { name: 'Luis', role: 'plomero' },
     ],
-    compliance: ['DGT', 'IRACIS', 'IVA', 'Ley 6534/20'],
-    payments: ['Tigo Money', 'Personal Pay'],
+    compliance: ['RIRE', 'IVA', 'Ley 6534/20'],
+    // VENTA-5 (G295 · 2-dic): los dos medios de pago que se anunciaban «integrados» no tienen integración
+    // en el código. Lista vacía = la franja de medios de pago no se dibuja (c.payments.length > 0).
+    payments: [],
     slang: ['metele', 'dale que', 'estamos arreglando', 'pio'],
     cta: { primary: 'Metele 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Gratis', starter: '₲ 29.000', pro: '₲ 43.500', gold: '₲ 102.000' },
@@ -138,7 +142,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Carlos', role: 'gasfitero' },
     ],
     compliance: ['SUNAT', 'RUC', 'IGV', 'Ley 29733'],
-    payments: ['Yape', 'Plin', 'BIM'],
+    payments: [],
     slang: ['causa', 'pata', 'chévere', 'jato'],
     cta: { primary: 'Vamos causa 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Gratis', starter: 'S/ 12,90', pro: 'S/ 19,90', gold: 'S/ 49,90' },
@@ -153,7 +157,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Carlos', role: 'plomero' },
     ],
     compliance: ['SRI', 'RUC', 'IVA', 'RIMPE Emprendedor', 'LOPDP'],
-    payments: ['DeUna!', 'Pichincha', 'BIM'],
+    payments: [],
     slang: ['chévere', 'bacán', 'pana', 'simón'],
     cta: { primary: 'Dale pana 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Gratis', starter: '$3.99', pro: '$5.99', gold: '$13.99' },
@@ -168,7 +172,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Felipe', role: 'gasfíter' },
     ],
     compliance: ['SII', 'RUT', 'IVA', 'Ley 19.628'],
-    payments: ['Webpay', 'Mercado Pago', 'Transferencia'],
+    payments: [],
     slang: ['po', 'cachai', 'bacán', 'fome'],
     cta: { primary: 'Dale po 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Gratis', starter: '$3.490 CLP', pro: '$5.490 CLP', gold: '$12.990 CLP' },
@@ -183,7 +187,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Mauricio', role: 'plomero' },
     ],
     compliance: ['DGI', 'RUT', 'IVA', 'Ley 18.331'],
-    payments: ['Mercado Pago', 'Redpagos', 'Transferencia'],
+    payments: [],
     slang: ['bo', 'ta', 'de pinga', 'masa'],
     cta: { primary: 'Dale bo 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Gratis', starter: '$U 159', pro: '$U 239', gold: '$U 559' },
@@ -198,7 +202,9 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Roberto', role: 'plomero' },
     ],
     compliance: ['SIN', 'NIT', 'IVA', 'Ley 164'],
-    payments: ['Tigo Money', 'Soli', 'Transferencia'],
+    // VENTA-5 (COR295 · 2-dic): los medios anunciados no tienen integración comprobada en el código (igual que en py).
+    // Lista vacía = la franja de medios de pago no se dibuja (c.payments.length > 0).
+    payments: [],
     slang: ['pues', 'jaila', 'choco', 'qué pasó'],
     cta: { primary: 'Vamos pues 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Gratis', starter: 'Bs 27,90', pro: 'Bs 41,90', gold: 'Bs 97,90' },
@@ -213,7 +219,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Mario', role: 'fontanero' },
     ],
     compliance: ['Hacienda', 'Cédula Jurídica', 'IVA', 'Ley 8968'],
-    payments: ['SINPE Móvil', 'Transferencia'],
+    payments: [],
     slang: ['pura vida', 'mae', 'tuanis', 'vacilón'],
     cta: { primary: 'Pura vida 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Pura vida', starter: '₡ 1.990', pro: '₡ 2.990', gold: '₡ 6.990' },
@@ -227,8 +233,8 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Inês', role: 'cabeleireira' },
       { name: 'Miguel', role: 'canalizador' },
     ],
-    compliance: ['NIF', 'IRS', 'IVA', 'RGPD'],
-    payments: ['MB Way', 'Transferência'],
+    compliance: ['RGPD'],
+    payments: [],
     slang: ['fixe', 'porreiro', 'altamente', 'bué da fixe'],
     cta: { primary: 'Bora começar 💪', secondary: 'Ver demo 90s ▶' },
     pricing: { free: 'Grátis', starter: '€3,49', pro: '€4,99', gold: '€12,49' },
@@ -295,6 +301,10 @@ const WA_TEXT: Record<CountrySlug, string> = {
   uy: '¡Hola bo! Quiero empezar con Zymplo gratis.',
   bo: '¡Hola pues! Quiero empezar con Zymplo gratis.',
   cr: '¡Pura vida! Quiero empezar con Zymplo gratis.',
+  // Portugal no tenía texto propio y `waLink` caía en el de Brasil con el `?? WA_TEXT.br`.
+  // Se escribe el mismo texto a propósito: nadie ve nada distinto. Si Portugal pide la
+  // forma de allá («com o Zymplo»), es una decisión de texto, no de tipos.
+  pt: 'Olá! Quero começar com Zymplo grátis.',
 };
 export const waLink = (slug: CountrySlug, planLabel?: string): string => {
   const baseText = WA_TEXT[slug] ?? WA_TEXT.br;
@@ -320,6 +330,18 @@ export const BRAND = {
   apple: '/brand/apple-touch-icon.png',
   manifest: '/manifest.webmanifest',
 } as const;
+
+// Apps en las tiendas (VENTA-12 · D-C1181 · línea comercial «WhatsApp y app»).
+// App Store: medido 2026-12-02 19:43 -03 con GET https://itunes.apple.com/lookup?bundleId=com.zymplo.app&country=<cc>
+// → resultCount 1 en los 14 países; trackViewUrl = https://apps.apple.com/<cc>/app/zymplo/id6777133106?uo=4
+// (el <cc> coincide con el slug en los 14). Google Play: paquete com.zymplo.mobile (ficha 200; un paquete
+// inexistente da 404).
+export const APP_STORES = {
+  googlePlay: 'https://play.google.com/store/apps/details?id=com.zymplo.mobile',
+  appStoreId: '6777133106',
+} as const;
+export const appStoreUrl = (slug: CountrySlug): string =>
+  `https://apps.apple.com/${slug}/app/zymplo/id${APP_STORES.appStoreId}?uo=4`;
 
 // Contactos legales (mailto · no dependen de país, van sin prefijo siempre).
 export const LEGAL = {

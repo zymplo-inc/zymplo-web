@@ -84,12 +84,12 @@ function ChatMockup({ country, dict }: { country: Country; dict: Dict }) {
           <div className="text-sm font-semibold">Zymplo</div>
           <div className="text-[10px] opacity-80">{(dict.chat as any).online ?? 'online'} · AI</div>
         </div>
-        <span className="opacity-60 text-xs">📞 📹 ⋮</span>
+        <span className="opacity-80 text-xs">📞 📹 ⋮</span>
       </div>
       <div className="bg-[#E5DDD5] px-4 py-5 space-y-2 min-h-[260px]" style={{ backgroundImage: 'radial-gradient(circle at 1px 1px, rgba(0,0,0,0.03) 1px, transparent 0)', backgroundSize: '20px 20px' }}>
         {dict.chat.messages.map((m, i) => (
           <div key={i} className={`flex ${m.from === 'user' ? 'justify-end' : 'justify-start'}`}>
-            <div className={`max-w-[80%] px-3 py-2 text-sm rounded-2xl ${m.from === 'user' ? 'bg-[#DCF8C6] text-ink' : 'bg-white text-ink'}`} style={{ boxShadow: '0 1px 1px rgba(0,0,0,0.08)' }}>
+            <div className={`max-w-[80%] px-3 py-2 text-sm rounded-2xl ${m.from === 'user' ? 'bg-[#DCF8C6] text-[#0A0B14]' : 'bg-white text-ink'}`} style={{ boxShadow: '0 1px 1px rgba(0,0,0,0.08)' }}>
               {m.text}
             </div>
           </div>

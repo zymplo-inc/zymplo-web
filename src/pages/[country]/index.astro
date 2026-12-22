@@ -35,7 +35,8 @@ const challengeLabel = dict.hero.challenge_label;
   <!-- Trust bar · Stripe-style ticker (Sonnet + Haiku consensus) -->
   <TrustBar slug={slug} dict={dict} />
 
-  <!-- Payments band · dark mode -->
+  <!-- Payments band · dark mode · sólo si el país tiene medios de pago reales (VENTA-5: Paraguay va vacío) -->
+  {c.payments.length > 0 && (
   <section class="bg-ink border-b border-white/10 py-6">
     <div class="max-w-7xl mx-auto px-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-paper/60 text-xs uppercase tracking-widest">
       <span class="font-semibold">{(dict as any).payments_label ?? 'Accepts all payment methods'}</span>
@@ -46,6 +47,7 @@ const challengeLabel = dict.hero.challenge_label;
       </div>
     </div>
   </section>
+  )}
 
   <section id="features" class="organic-bg bg-ink text-paper py-24 md:py-32 overflow-hidden">
     <div class="max-w-7xl mx-auto px-6">
@@ -172,7 +174,7 @@ const challengeLabel = dict.hero.challenge_label;
     <PricingTable client:visible slug={slug} country={c} dict={dict} />
   </div>
 
-  <!-- Pre-footer · Apps band (mobile apps coming soon teaser) -->
+  <!-- Pre-footer · Apps band (botones a Google Play y App Store · VENTA-12) -->
   <QRConnect slug={slug} dict={dict} />
 
   {faq && (

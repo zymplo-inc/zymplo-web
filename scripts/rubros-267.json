@@ -1,0 +1,1075 @@
+{
+ "fuente": "lote-267.csv del paquete al 100 (columnas id y caso)",
+ "sha256_del_csv": "a883071ecacbe0721ca866792eb4de29ae6f85b1c3d3ebd4ca0329eea29ca439",
+ "filas": 267,
+ "rubros": [
+  {
+   "id": "albanileria",
+   "caso": "oficio"
+  },
+  {
+   "id": "construccion",
+   "caso": "oficio"
+  },
+  {
+   "id": "reformas",
+   "caso": "oficio"
+  },
+  {
+   "id": "plomeria",
+   "caso": "oficio"
+  },
+  {
+   "id": "electricista",
+   "caso": "oficio"
+  },
+  {
+   "id": "gasista",
+   "caso": "oficio"
+  },
+  {
+   "id": "pintura",
+   "caso": "oficio"
+  },
+  {
+   "id": "carpinteria",
+   "caso": "oficio"
+  },
+  {
+   "id": "muebles-a-medida",
+   "caso": "oficio"
+  },
+  {
+   "id": "herreria",
+   "caso": "oficio"
+  },
+  {
+   "id": "techos",
+   "caso": "oficio"
+  },
+  {
+   "id": "yeseria",
+   "caso": "oficio"
+  },
+  {
+   "id": "pisos-y-ceramicos",
+   "caso": "oficio"
+  },
+  {
+   "id": "vidrieria",
+   "caso": "oficio"
+  },
+  {
+   "id": "aberturas",
+   "caso": "oficio"
+  },
+  {
+   "id": "cerrajeria",
+   "caso": "oficio"
+  },
+  {
+   "id": "aire-acondicionado",
+   "caso": "oficio"
+  },
+  {
+   "id": "alarmas-y-camaras",
+   "caso": "oficio"
+  },
+  {
+   "id": "piscinas",
+   "caso": "oficio"
+  },
+  {
+   "id": "desagotes",
+   "caso": "oficio"
+  },
+  {
+   "id": "ferreteria",
+   "caso": "comercio"
+  },
+  {
+   "id": "materiales-de-construccion",
+   "caso": "comercio"
+  },
+  {
+   "id": "pintureria",
+   "caso": "comercio"
+  },
+  {
+   "id": "peluqueria",
+   "caso": "oficio"
+  },
+  {
+   "id": "barberia",
+   "caso": "oficio"
+  },
+  {
+   "id": "salon-de-belleza",
+   "caso": "oficio"
+  },
+  {
+   "id": "unas",
+   "caso": "oficio"
+  },
+  {
+   "id": "maquillaje",
+   "caso": "oficio"
+  },
+  {
+   "id": "depilacion",
+   "caso": "oficio"
+  },
+  {
+   "id": "estetica",
+   "caso": "oficio"
+  },
+  {
+   "id": "masajes",
+   "caso": "oficio"
+  },
+  {
+   "id": "spa",
+   "caso": "oficio"
+  },
+  {
+   "id": "cejas-y-pestanas",
+   "caso": "oficio"
+  },
+  {
+   "id": "tatuajes",
+   "caso": "oficio"
+  },
+  {
+   "id": "trenzas",
+   "caso": "oficio"
+  },
+  {
+   "id": "cosmeticos",
+   "caso": "comercio"
+  },
+  {
+   "id": "arreglos-del-hogar",
+   "caso": "oficio"
+  },
+  {
+   "id": "limpieza",
+   "caso": "oficio"
+  },
+  {
+   "id": "lavanderia",
+   "caso": "oficio"
+  },
+  {
+   "id": "fumigacion",
+   "caso": "oficio"
+  },
+  {
+   "id": "jardineria",
+   "caso": "oficio"
+  },
+  {
+   "id": "electrodomesticos",
+   "caso": "oficio"
+  },
+  {
+   "id": "celulares",
+   "caso": "oficio"
+  },
+  {
+   "id": "computadoras",
+   "caso": "oficio"
+  },
+  {
+   "id": "electronica-y-tv",
+   "caso": "oficio"
+  },
+  {
+   "id": "tapiceria",
+   "caso": "oficio"
+  },
+  {
+   "id": "restauracion-de-muebles",
+   "caso": "oficio"
+  },
+  {
+   "id": "costura",
+   "caso": "oficio"
+  },
+  {
+   "id": "calzado",
+   "caso": "oficio"
+  },
+  {
+   "id": "relojeria",
+   "caso": "oficio"
+  },
+  {
+   "id": "cortinas",
+   "caso": "oficio"
+  },
+  {
+   "id": "clases-particulares",
+   "caso": "oficio"
+  },
+  {
+   "id": "idiomas",
+   "caso": "oficio"
+  },
+  {
+   "id": "musica",
+   "caso": "oficio"
+  },
+  {
+   "id": "escuela-de-manejo",
+   "caso": "oficio"
+  },
+  {
+   "id": "entrenamiento-personal",
+   "caso": "oficio"
+  },
+  {
+   "id": "gimnasio",
+   "caso": "oficio"
+  },
+  {
+   "id": "yoga-y-pilates",
+   "caso": "oficio"
+  },
+  {
+   "id": "baile",
+   "caso": "oficio"
+  },
+  {
+   "id": "artes-marciales",
+   "caso": "oficio"
+  },
+  {
+   "id": "natacion-y-deportes",
+   "caso": "oficio"
+  },
+  {
+   "id": "cuidado-de-ninos",
+   "caso": "oficio"
+  },
+  {
+   "id": "guarderia",
+   "caso": "oficio"
+  },
+  {
+   "id": "adultos-mayores",
+   "caso": "oficio"
+  },
+  {
+   "id": "cursos",
+   "caso": "oficio"
+  },
+  {
+   "id": "fotografia",
+   "caso": "oficio"
+  },
+  {
+   "id": "filmacion",
+   "caso": "oficio"
+  },
+  {
+   "id": "dj-y-sonido",
+   "caso": "oficio"
+  },
+  {
+   "id": "musicos",
+   "caso": "oficio"
+  },
+  {
+   "id": "animacion",
+   "caso": "oficio"
+  },
+  {
+   "id": "decoracion-de-eventos",
+   "caso": "oficio"
+  },
+  {
+   "id": "organizacion-de-eventos",
+   "caso": "oficio"
+  },
+  {
+   "id": "salon-de-fiestas",
+   "caso": "oficio"
+  },
+  {
+   "id": "alquiler-para-fiestas",
+   "caso": "oficio"
+  },
+  {
+   "id": "catering",
+   "caso": "oficio"
+  },
+  {
+   "id": "barra-de-tragos",
+   "caso": "oficio"
+  },
+  {
+   "id": "artesanias",
+   "caso": "oficio"
+  },
+  {
+   "id": "artes-plasticas",
+   "caso": "oficio"
+  },
+  {
+   "id": "cotillon",
+   "caso": "comercio"
+  },
+  {
+   "id": "agricultura",
+   "caso": "oficio"
+  },
+  {
+   "id": "ganaderia",
+   "caso": "oficio"
+  },
+  {
+   "id": "granja",
+   "caso": "oficio"
+  },
+  {
+   "id": "apicultura",
+   "caso": "oficio"
+  },
+  {
+   "id": "vivero",
+   "caso": "comercio"
+  },
+  {
+   "id": "floristeria",
+   "caso": "comercio"
+  },
+  {
+   "id": "veterinaria",
+   "caso": "oficio"
+  },
+  {
+   "id": "tienda-de-mascotas",
+   "caso": "comercio"
+  },
+  {
+   "id": "peluqueria-canina",
+   "caso": "oficio"
+  },
+  {
+   "id": "cuidado-de-mascotas",
+   "caso": "oficio"
+  },
+  {
+   "id": "agropecuaria",
+   "caso": "comercio"
+  },
+  {
+   "id": "servicios-agricolas",
+   "caso": "oficio"
+  },
+  {
+   "id": "pesca",
+   "caso": "oficio"
+  },
+  {
+   "id": "maderera",
+   "caso": "comercio"
+  },
+  {
+   "id": "mecanica",
+   "caso": "oficio"
+  },
+  {
+   "id": "electricidad-automotor",
+   "caso": "oficio"
+  },
+  {
+   "id": "chapa-y-pintura",
+   "caso": "oficio"
+  },
+  {
+   "id": "gomeria",
+   "caso": "oficio"
+  },
+  {
+   "id": "lavadero-de-autos",
+   "caso": "oficio"
+  },
+  {
+   "id": "frenos-y-suspension",
+   "caso": "oficio"
+  },
+  {
+   "id": "lubricentro",
+   "caso": "oficio"
+  },
+  {
+   "id": "polarizado",
+   "caso": "oficio"
+  },
+  {
+   "id": "mecanica-de-motos",
+   "caso": "oficio"
+  },
+  {
+   "id": "bicicleteria",
+   "caso": "comercio"
+  },
+  {
+   "id": "reparacion-de-bicicletas",
+   "caso": "oficio"
+  },
+  {
+   "id": "repuestos",
+   "caso": "comercio"
+  },
+  {
+   "id": "venta-de-autos",
+   "caso": "comercio"
+  },
+  {
+   "id": "venta-de-motos",
+   "caso": "comercio"
+  },
+  {
+   "id": "auxilio-mecanico",
+   "caso": "oficio"
+  },
+  {
+   "id": "estacionamiento",
+   "caso": "oficio"
+  },
+  {
+   "id": "consultorio-medico",
+   "caso": "oficio"
+  },
+  {
+   "id": "dentista",
+   "caso": "oficio"
+  },
+  {
+   "id": "psicologia",
+   "caso": "oficio"
+  },
+  {
+   "id": "nutricion",
+   "caso": "oficio"
+  },
+  {
+   "id": "kinesiologia",
+   "caso": "oficio"
+  },
+  {
+   "id": "enfermeria",
+   "caso": "oficio"
+  },
+  {
+   "id": "podologia",
+   "caso": "oficio"
+  },
+  {
+   "id": "fonoaudiologia",
+   "caso": "oficio"
+  },
+  {
+   "id": "terapias-alternativas",
+   "caso": "oficio"
+  },
+  {
+   "id": "laboratorio",
+   "caso": "oficio"
+  },
+  {
+   "id": "farmacia",
+   "caso": "comercio"
+  },
+  {
+   "id": "optica",
+   "caso": "comercio"
+  },
+  {
+   "id": "ortopedia",
+   "caso": "comercio"
+  },
+  {
+   "id": "dietetica",
+   "caso": "comercio"
+  },
+  {
+   "id": "restaurante",
+   "caso": "comercio"
+  },
+  {
+   "id": "bar",
+   "caso": "comercio"
+  },
+  {
+   "id": "cafeteria",
+   "caso": "comercio"
+  },
+  {
+   "id": "panaderia",
+   "caso": "comercio"
+  },
+  {
+   "id": "pasteleria",
+   "caso": "comercio"
+  },
+  {
+   "id": "reposteria",
+   "caso": "oficio"
+  },
+  {
+   "id": "comida-casera",
+   "caso": "oficio"
+  },
+  {
+   "id": "pizzeria",
+   "caso": "comercio"
+  },
+  {
+   "id": "hamburgueseria",
+   "caso": "comercio"
+  },
+  {
+   "id": "lomiteria",
+   "caso": "comercio"
+  },
+  {
+   "id": "parrilla",
+   "caso": "comercio"
+  },
+  {
+   "id": "heladeria",
+   "caso": "comercio"
+  },
+  {
+   "id": "jugos",
+   "caso": "comercio"
+  },
+  {
+   "id": "rotiseria",
+   "caso": "comercio"
+  },
+  {
+   "id": "sushi",
+   "caso": "comercio"
+  },
+  {
+   "id": "comida-al-paso",
+   "caso": "oficio"
+  },
+  {
+   "id": "reparto-a-domicilio",
+   "caso": "reparto"
+  },
+  {
+   "id": "cadeteria",
+   "caso": "reparto"
+  },
+  {
+   "id": "fletes-y-mudanzas",
+   "caso": "reparto"
+  },
+  {
+   "id": "transporte-de-carga",
+   "caso": "reparto"
+  },
+  {
+   "id": "logistica",
+   "caso": "reparto"
+  },
+  {
+   "id": "reparto-de-agua-y-gas",
+   "caso": "reparto"
+  },
+  {
+   "id": "taxi",
+   "caso": "oficio"
+  },
+  {
+   "id": "remis",
+   "caso": "oficio"
+  },
+  {
+   "id": "transporte-escolar",
+   "caso": "oficio"
+  },
+  {
+   "id": "mototaxi",
+   "caso": "oficio"
+  },
+  {
+   "id": "conductor-de-aplicacion",
+   "caso": "oficio"
+  },
+  {
+   "id": "rastreo-satelital",
+   "caso": "reparto"
+  },
+  {
+   "id": "despensa",
+   "caso": "comercio"
+  },
+  {
+   "id": "kiosco",
+   "caso": "comercio"
+  },
+  {
+   "id": "supermercado",
+   "caso": "comercio"
+  },
+  {
+   "id": "carniceria",
+   "caso": "comercio"
+  },
+  {
+   "id": "verduleria",
+   "caso": "comercio"
+  },
+  {
+   "id": "pescaderia",
+   "caso": "comercio"
+  },
+  {
+   "id": "fiambreria",
+   "caso": "comercio"
+  },
+  {
+   "id": "vinoteca",
+   "caso": "comercio"
+  },
+  {
+   "id": "bazar",
+   "caso": "comercio"
+  },
+  {
+   "id": "libreria",
+   "caso": "comercio"
+  },
+  {
+   "id": "papeleria",
+   "caso": "comercio"
+  },
+  {
+   "id": "merceria",
+   "caso": "comercio"
+  },
+  {
+   "id": "articulos-de-limpieza",
+   "caso": "comercio"
+  },
+  {
+   "id": "mayorista",
+   "caso": "comercio"
+  },
+  {
+   "id": "puesto-de-feria",
+   "caso": "oficio"
+  },
+  {
+   "id": "tienda-de-ropa",
+   "caso": "comercio"
+  },
+  {
+   "id": "zapateria",
+   "caso": "comercio"
+  },
+  {
+   "id": "ropa-infantil",
+   "caso": "comercio"
+  },
+  {
+   "id": "joyeria",
+   "caso": "comercio"
+  },
+  {
+   "id": "muebleria",
+   "caso": "comercio"
+  },
+  {
+   "id": "tienda-de-electrodomesticos",
+   "caso": "comercio"
+  },
+  {
+   "id": "tienda-de-celulares",
+   "caso": "comercio"
+  },
+  {
+   "id": "tienda-de-tecnologia",
+   "caso": "comercio"
+  },
+  {
+   "id": "regalos",
+   "caso": "comercio"
+  },
+  {
+   "id": "deportes",
+   "caso": "comercio"
+  },
+  {
+   "id": "ropa-usada",
+   "caso": "comercio"
+  },
+  {
+   "id": "venta-por-catalogo",
+   "caso": "oficio"
+  },
+  {
+   "id": "jugueteria",
+   "caso": "comercio"
+  },
+  {
+   "id": "instrumentos-musicales",
+   "caso": "comercio"
+  },
+  {
+   "id": "contabilidad",
+   "caso": "oficio"
+  },
+  {
+   "id": "estudio-juridico",
+   "caso": "oficio"
+  },
+  {
+   "id": "escribania",
+   "caso": "oficio"
+  },
+  {
+   "id": "gestoria",
+   "caso": "oficio"
+  },
+  {
+   "id": "arquitectura",
+   "caso": "oficio"
+  },
+  {
+   "id": "ingenieria",
+   "caso": "oficio"
+  },
+  {
+   "id": "diseno-de-interiores",
+   "caso": "oficio"
+  },
+  {
+   "id": "diseno-grafico",
+   "caso": "oficio"
+  },
+  {
+   "id": "programacion",
+   "caso": "oficio"
+  },
+  {
+   "id": "redes-sociales",
+   "caso": "oficio"
+  },
+  {
+   "id": "traducciones",
+   "caso": "oficio"
+  },
+  {
+   "id": "inmobiliaria",
+   "caso": "oficio"
+  },
+  {
+   "id": "seguros",
+   "caso": "oficio"
+  },
+  {
+   "id": "imprenta",
+   "caso": "oficio"
+  },
+  {
+   "id": "seguridad",
+   "caso": "oficio"
+  },
+  {
+   "id": "agencia-de-viajes",
+   "caso": "oficio"
+  },
+  {
+   "id": "guia-de-turismo",
+   "caso": "oficio"
+  },
+  {
+   "id": "hospedaje",
+   "caso": "oficio"
+  },
+  {
+   "id": "consultoria",
+   "caso": "oficio"
+  },
+  {
+   "id": "asistente-virtual",
+   "caso": "oficio"
+  },
+  {
+   "id": "reciclaje",
+   "caso": "oficio"
+  },
+  {
+   "id": "cibercafe",
+   "caso": "oficio"
+  },
+  {
+   "id": "atencion-al-cliente",
+   "caso": "equipo"
+  },
+  {
+   "id": "equipo-de-ventas",
+   "caso": "equipo"
+  },
+  {
+   "id": "equipo-de-atencion",
+   "caso": "equipo"
+  },
+  {
+   "id": "whatsapp-entre-varios",
+   "caso": "equipo"
+  },
+  {
+   "id": "call-center",
+   "caso": "llamadas"
+  },
+  {
+   "id": "central-telefonica",
+   "caso": "llamadas"
+  },
+  {
+   "id": "atencion-telefonica",
+   "caso": "llamadas"
+  },
+  {
+   "id": "reparacion-de-maquinaria-industrial",
+   "caso": "oficio"
+  },
+  {
+   "id": "elaboracion-de-alimentos-envasados",
+   "caso": "comercio"
+  },
+  {
+   "id": "taller-de-confeccion",
+   "caso": "oficio"
+  },
+  {
+   "id": "afilado-y-reparaciones-varias",
+   "caso": "oficio"
+  },
+  {
+   "id": "marroquineria-y-articulos-de-cuero",
+   "caso": "comercio"
+  },
+  {
+   "id": "taller-metalmecanico",
+   "caso": "oficio"
+  },
+  {
+   "id": "editorial-y-publicaciones",
+   "caso": "comercio"
+  },
+  {
+   "id": "embalajes-y-descartables",
+   "caso": "comercio"
+  },
+  {
+   "id": "transporte-fluvial-y-maritimo",
+   "caso": "reparto"
+  },
+  {
+   "id": "alquiler-de-maquinaria-y-andamios",
+   "caso": "oficio"
+  },
+  {
+   "id": "molino-y-harinas",
+   "caso": "comercio"
+  },
+  {
+   "id": "servicios-nauticos",
+   "caso": "oficio"
+  },
+  {
+   "id": "elaboracion-de-bebidas-y-hielo",
+   "caso": "comercio"
+  },
+  {
+   "id": "letreros-y-carteleria",
+   "caso": "oficio"
+  },
+  {
+   "id": "publicidad-y-promocion",
+   "caso": "oficio"
+  },
+  {
+   "id": "fabricacion-de-calzado",
+   "caso": "comercio"
+  },
+  {
+   "id": "tejeduria-e-hilados",
+   "caso": "comercio"
+  },
+  {
+   "id": "alquiler-de-equipos-medicos-y-deportivos",
+   "caso": "oficio"
+  },
+  {
+   "id": "criadero-de-animales",
+   "caso": "oficio"
+  },
+  {
+   "id": "estampado-y-serigrafia",
+   "caso": "oficio"
+  },
+  {
+   "id": "alquiler-de-vehiculos",
+   "caso": "oficio"
+  },
+  {
+   "id": "proteccion-contra-incendios",
+   "caso": "oficio"
+  },
+  {
+   "id": "chacinados-y-embutidos",
+   "caso": "comercio"
+  },
+  {
+   "id": "queseria-y-lacteos",
+   "caso": "comercio"
+  },
+  {
+   "id": "locucion-y-doblaje",
+   "caso": "oficio"
+  },
+  {
+   "id": "salon-de-juegos-y-parque-de-diversiones",
+   "caso": "oficio"
+  },
+  {
+   "id": "funeraria",
+   "caso": "oficio"
+  },
+  {
+   "id": "discos-y-peliculas",
+   "caso": "comercio"
+  },
+  {
+   "id": "iluminacion-y-lamparas",
+   "caso": "comercio"
+  },
+  {
+   "id": "transporte-de-pasajeros-por-contrato",
+   "caso": "oficio"
+  },
+  {
+   "id": "cantera-y-arenera",
+   "caso": "oficio"
+  },
+  {
+   "id": "excavaciones-pozos-y-demoliciones",
+   "caso": "oficio"
+  },
+  {
+   "id": "fabrica-de-pastas",
+   "caso": "comercio"
+  },
+  {
+   "id": "marqueteria-y-cuadros",
+   "caso": "oficio"
+  },
+  {
+   "id": "agencia-matrimonial",
+   "caso": "oficio"
+  },
+  {
+   "id": "cobranzas",
+   "caso": "oficio"
+  },
+  {
+   "id": "anticuario",
+   "caso": "comercio"
+  },
+  {
+   "id": "articulos-religiosos",
+   "caso": "comercio"
+  },
+  {
+   "id": "lena-y-carbon",
+   "caso": "comercio"
+  },
+  {
+   "id": "agencia-de-correo-y-encomiendas",
+   "caso": "oficio"
+  },
+  {
+   "id": "guardamuebles-y-depositos",
+   "caso": "oficio"
+  },
+  {
+   "id": "estacion-de-servicio",
+   "caso": "comercio"
+  },
+  {
+   "id": "elaboracion-de-jabones-cosmeticos-y-limpieza",
+   "caso": "comercio"
+  },
+  {
+   "id": "forestal",
+   "caso": "oficio"
+  },
+  {
+   "id": "fabrica-de-ladrillos-y-premoldeados",
+   "caso": "comercio"
+  },
+  {
+   "id": "marmoleria-y-granito",
+   "caso": "oficio"
+  },
+  {
+   "id": "colegio-y-escuela-privada",
+   "caso": "oficio"
+  },
+  {
+   "id": "residencia-geriatrica",
+   "caso": "oficio"
+  },
+  {
+   "id": "teatro-cine-y-espectaculos",
+   "caso": "oficio"
+  },
+  {
+   "id": "proveedor-de-internet",
+   "caso": "oficio"
+  },
+  {
+   "id": "administracion-de-consorcios-y-edificios",
+   "caso": "oficio"
+  },
+  {
+   "id": "agencia-de-empleo",
+   "caso": "oficio"
+  },
+  {
+   "id": "casa-de-remates-y-subastas",
+   "caso": "oficio"
+  },
+  {
+   "id": "clinica-y-sanatorio",
+   "caso": "oficio"
+  },
+  {
+   "id": "laboratorio-de-protesis-dental",
+   "caso": "oficio"
+  },
+  {
+   "id": "maquinas-expendedoras",
+   "caso": "comercio"
+  },
+  {
+   "id": "despachante-de-aduanas",
+   "caso": "oficio"
+  },
+  {
+   "id": "investigacion-privada",
+   "caso": "oficio"
+  }
+ ]
+}

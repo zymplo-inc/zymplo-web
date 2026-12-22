@@ -11,34 +11,33 @@
   },
   "hero": {
     "eyebrow": "Leave it to Zymplo",
-    "headline_a": "Zymplo invoices, reminds and follows up.",
+    "headline_a": "Zymplo collects, reminds and organizes.",
     "headline_b": "Your WhatsApp now closes the job.",
     "headline_c": "You do the work. Zymplo collects.",
     "rotate": [
       "Zymplo collects for you",
-      "Zymplo sends the invoice in chat",
-      "Zymplo confirms the schedule",
+      "Zymplo books the appointment",
       "Zymplo tells you what came in"
     ],
-    "subline": "Collected, confirmed, invoiced. You just chat.",
-    "subline_premium": "Payments, invoices and scheduling: Zymplo does it and pings you on WhatsApp.",
-    "subline_bold": "Zymplo chases the payment. You get your time back.",
+    "subline": "Collected and booked. You just chat.",
+    "subline_premium": "Payments and scheduling: Zymplo does it and pings you on WhatsApp.",
+    "subline_bold": "Zymplo keeps track of your payments. You get your time back.",
     "trust": "Built for electricians, plumbers, hair stylists",
     "persona_badge": "example",
     "subheadline_ai": "You text · Zymplo does it · pings you when it's done",
     "cta_microcopy": "Free forever · starts with your first 'hi'",
     "stats": [
       {
-        "value": "14",
-        "label": "countries"
+        "value": "13",
+        "label": "countries · Portugal coming soon"
       },
       {
         "value": "24/7",
         "label": "always on"
       },
       {
-        "value": "No app",
-        "label": "no signup"
+        "value": "WhatsApp + app",
+        "label": "your choice"
       }
     ],
     "live_activity": [],
@@ -62,7 +61,7 @@
       ],
       "rows": [
         {
-          "feature": "No app · WhatsApp only",
+          "feature": "Works right inside WhatsApp",
           "values": [
             true,
             false,
@@ -71,28 +70,10 @@
           ]
         },
         {
-          "feature": "AI auto-collects from clients",
+          "feature": "AI builds the charge and the reminder",
           "values": [
             true,
             false,
-            false,
-            false
-          ]
-        },
-        {
-          "feature": "Invoice in 3 seconds",
-          "values": [
-            true,
-            true,
-            false,
-            false
-          ]
-        },
-        {
-          "feature": "Built for small biz · IRS · 50-state tax",
-          "values": [
-            true,
-            true,
             false,
             false
           ]
@@ -123,22 +104,13 @@
             true,
             true
           ]
-        },
-        {
-          "feature": "ACH · Zelle · Stripe integrated",
-          "values": [
-            true,
-            true,
-            false,
-            false
-          ]
         }
       ],
       "disclaimer": "Trademarks mentioned are property of their respective owners. Comparison based on publicly available information. For informational purposes only · no denigration or commercial association implied.",
       "eyebrow": "vs · all current competition"
     },
     "headline_d": "You do the job. Zymplo closes it.",
-    "subline_d": "You fix the wiring, cut the hair, stop the leak. Chasing the payment is Zymplo's job.",
+    "subline_d": "You fix the wiring, cut the hair, stop the leak. Keeping track of who owes you is Zymplo's job.",
     "cta_primary_v2": "Message Zymplo on WhatsApp",
     "cta_demo_v2": "Watch demo · 47s",
     "fomo_bar": "Early access · be one of the first businesses on Zymplo",
@@ -146,12 +118,7 @@
       {
         "icon": "💰",
         "title": "Collects for you",
-        "desc": "Reminds the client, tells you when they pay"
-      },
-      {
-        "icon": "📄",
-        "title": "Sends the invoice",
-        "desc": "Ready in chat · no paperwork"
+        "desc": "Logs every charge, tells you who owes you"
       },
       {
         "icon": "📊",
@@ -172,22 +139,22 @@
       },
       {
         "from": "bot",
-        "text": "Morning! 4 appts + 8 pending invoices · taxes due tomorrow 🔔",
+        "text": "Morning! 4 appts + 8 pending payments · taxes due tomorrow 🔔",
         "time": "6:42 AM"
       },
       {
         "from": "user",
-        "text": "Send links to anyone who owes",
+        "text": "Set up reminders for anyone who owes",
         "time": "6:43 AM"
       },
       {
         "from": "bot",
-        "text": "✅ 8 links sent · I'll ping you when they pay",
+        "text": "✅ 8 reminders ready · just forward them",
         "time": "6:43 AM"
       },
       {
         "from": "bot",
-        "text": "💳 Zelle detected · Pedro paid $250 · invoice #0234 sent automatic",
+        "text": "💳 Pedro hasn't paid yet · $250 · want me to set up the reminder for you to send?",
         "time": "7:32 AM"
       },
       {
@@ -197,22 +164,22 @@
       },
       {
         "from": "bot",
-        "text": "🚗 ETA 8:35 · next client Ana confirmed 11:00",
+        "text": "🚗 ETA 8:35 · next client Ana 11:00",
         "time": "8:15 AM"
       },
       {
         "from": "bot",
-        "text": "📩 New Instagram lead · Carla asked via DM · I replied · booked Mon 3pm ⭐",
+        "text": "📩 New Instagram lead · Carla asked via DM · want me to draft the reply for you to send?",
         "time": "9:48 AM"
       },
       {
         "from": "bot",
-        "text": "🎵 TikTok lead · Robert saw your reel · I sent your payment link",
+        "text": "🎵 TikTok lead · Robert saw your reel · want me to log the charge?",
         "time": "11:22 AM"
       },
       {
         "from": "bot",
-        "text": "📩 Facebook lead · Ana Lopez requested a quote · I told her you'd call today",
+        "text": "📩 Facebook lead · Ana Lopez requested a quote · want me to draft the quote for you to send?",
         "time": "12:20 PM"
       },
       {
@@ -222,13 +189,8 @@
       },
       {
         "from": "bot",
-        "text": "✅ Link sent to Roberto · $380",
+        "text": "✅ Roberto's charge is logged · $380 · pending until he pays",
         "time": "1:45 PM"
-      },
-      {
-        "from": "bot",
-        "text": "💸 Roberto paid · invoice #0235 🎉",
-        "time": "2:32 PM"
       },
       {
         "from": "user",
@@ -237,12 +199,12 @@
       },
       {
         "from": "bot",
-        "text": "✅ Pedro Sosa · Friday 9:00 AM · I'll remind him Thursday 6pm",
+        "text": "✅ Pedro Sosa · Friday 9:00 AM · I'll remind you beforehand",
         "time": "3:08 PM"
       },
       {
         "from": "bot",
-        "text": "🤝 New referral · Maria referred Diego · I replied on his IG",
+        "text": "🤝 New referral · Maria referred Diego · want me to add him to your clients?",
         "time": "4:14 PM"
       },
       {
@@ -257,7 +219,7 @@
       },
       {
         "from": "bot",
-        "text": "Today: $1,250 · 6 invoices · 3 new leads · +18% vs yesterday 📈",
+        "text": "Today: $1,250 · 6 payments · 3 new leads · +18% vs yesterday 📈",
         "time": "6:42 PM"
       },
       {
@@ -272,7 +234,7 @@
       },
       {
         "from": "bot",
-        "text": "🎂 Laura's birthday today · send greeting?",
+        "text": "🎂 Laura's birthday today · you asked me to remind you · want me to draft a greeting for you to send?",
         "time": "8:15 PM"
       },
       {
@@ -282,7 +244,7 @@
       },
       {
         "from": "bot",
-        "text": "✅ Sent · Laura replied \"thank you!\" 💚",
+        "text": "✅ Greeting ready for Laura · just send it 💚",
         "time": "8:16 PM"
       },
       {
@@ -307,14 +269,15 @@
       },
       {
         "from": "bot",
-        "text": "Sleep well! 4 appts + 5 invoices tomorrow 😴",
+        "text": "Sleep well! 4 appts + 5 payments tomorrow 😴",
         "time": "11:14 PM"
       }
     ],
-    "tagline_warm": "Zymplo chases the payment. You get your time back.",
-    "trust_strip_label": "13 COUNTRIES · 1 SAME BOT",
+    "tagline_warm": "Zymplo keeps track of your payments. You get your time back.",
+    "trust_strip_label": "13 COUNTRIES · PORTUGAL COMING SOON · 1 SAME BOT",
     "cta_micro_main": "Free forever",
-    "cta_micro_sub": "Starts with your first 'hi'"
+    "cta_micro_sub": "Starts with your first 'hi'",
+    "cta_app": "Get the app"
   },
   "chat": {
     "title": "See how it works",
@@ -329,15 +292,7 @@
       },
       {
         "from": "bot",
-        "text": "Logged! ✅ $480 from Maria. Want me to send an invoice?"
-      },
-      {
-        "from": "user",
-        "text": "Yes please"
-      },
-      {
-        "from": "bot",
-        "text": "Done, invoice #00231 sent 🧾"
+        "text": "Logged! ✅ $480 from Maria."
       }
     ]
   },
@@ -347,12 +302,7 @@
       {
         "icon": "💰",
         "title": "Collects for you",
-        "desc": "Sends payment reminders and tells you when money lands."
-      },
-      {
-        "icon": "🧾",
-        "title": "Sends the invoice",
-        "desc": "Ready in chat in seconds. No paperwork."
+        "desc": "Logs every charge and tells you who owes you."
       },
       {
         "icon": "📊",
@@ -361,8 +311,8 @@
       },
       {
         "icon": "📅",
-        "title": "Confirms your schedule",
-        "desc": "Reminds clients of their slot. Fewer no-shows."
+        "title": "Organizes your schedule",
+        "desc": "Reminds you before every appointment."
       }
     ],
     "eyebrow": "Work, done"
@@ -370,7 +320,7 @@
   "tools": {
     "eyebrow": "100+ tools",
     "title": "Everything inside WhatsApp",
-    "subtitle": "No app · no signup · no login · just conversation.",
+    "subtitle": "No signup · no login · just conversation.",
     "labels": [
       "Schedule",
       "Reminders",
@@ -380,7 +330,6 @@
       "Expenses",
       "Income",
       "Summaries",
-      "Invoices",
       "Payments",
       "Collections",
       "Taxes",
@@ -414,27 +363,19 @@
     "cta_secondary": "Learn more",
     "features_free": [
       "100 messages/month",
-      "5 payments",
-      "1 note"
+      "5 payments"
     ],
     "features_starter": [
       "500 messages/month",
-      "20 payments",
-      "10 notes"
+      "20 payments"
     ],
     "features_pro": [
       "1500 messages/month",
       "Unlimited payments",
-      "Unlimited notes",
       "AI reminders"
     ],
     "features_gold": [
-      "3500 messages/month",
-      "Multi-team (5 seats)",
-      "API access",
-      "Priority queue",
-      "Analytics",
-      "White-label"
+      "3500 messages/month"
     ],
     "headline_feature": "Plans that scale with you.",
     "headline_caption": "From free forever to full team. Pay only for what you need.",
@@ -446,15 +387,15 @@
     "items": [
       {
         "q": "Do I need to install an app?",
-        "a": "No. Zymplo runs inside the WhatsApp you already use. No download, no annoying signup."
+        "a": "You don't have to: Zymplo works inside the WhatsApp you already use. But there is also an app, on Google Play and the App Store."
       },
       {
         "q": "How do I connect my clients?",
-        "a": "You don't. They text you like always, and the AI handles the rest."
+        "a": "You don't have to. Your clients keep texting you like always. You message Zymplo and it sets up the charge; you send it to your client."
       },
       {
         "q": "Is it secure? Is my data protected?",
-        "a": "Yes. We follow CCPA/GDPR, with encryption in transit and isolation between clients. No client sees another client's data."
+        "a": "Yes. Encryption in transit and isolation between accounts: no client sees another client's data. You can ask us to delete your account whenever you want."
       },
       {
         "q": "What if I don't like it?",
@@ -466,11 +407,11 @@
       }
     ]
   },
-  "payments_label": "All payment methods supported",
+  "payments_label": "Every payment you receive, logged",
   "chat_widget": {
     "title": "Chat with Zymplo",
     "persona": "Zé · your AI secretary",
-    "greeting": "Hi! I'm Zé, your AI secretary. I can help with invoicing, payments, scheduling and more. What do you need?",
+    "greeting": "Hi! I'm Zé, your AI secretary. I can help with payments, scheduling and more. What do you need?",
     "tagline": "Reply on your WhatsApp · 100% free",
     "ask_placeholder": "Ask anything…",
     "quick": [
@@ -494,7 +435,7 @@
   "my_account": {
     "label": "My account",
     "title": "Open Zymplo on your WhatsApp",
-    "subtitle": "Your account lives inside WhatsApp · no app · no login.",
+    "subtitle": "Your account lives inside WhatsApp · and in the app too.",
     "scan_label": "Scan with your phone",
     "or_label": "or",
     "open_cta": "Open WhatsApp",
@@ -503,18 +444,16 @@
   "qr_connect": {
     "eyebrow": "Get started in 30 seconds",
     "title": "Scan · open WhatsApp · go",
-    "subtitle": "No app · no signup · no card. Just chat.",
+    "subtitle": "No signup · no card. Just chat.",
     "wa_label": "WhatsApp",
     "wa_sub": "Scan to start chatting with your AI secretary",
     "app_label": "Mobile app",
-    "app_sub": "Coming soon",
-    "app_eyebrow": "Coming soon",
+    "app_sub": "Available now",
+    "app_eyebrow": "Available now",
     "app_title": "Native apps · iOS · Android",
-    "app_intro": "For now your account lives inside WhatsApp. The apps add alerts and offline mode.",
+    "app_intro": "Zymplo works on WhatsApp and in the app, for iPhone and Android.",
     "open_cta": "Open WhatsApp now",
-    "soon_label": "Coming soon",
-    "notify_label": "Notify me when launched",
-    "notify_help": "We'll send a one-time WhatsApp message when iOS / Android launch."
+    "soon_label": "Available now"
   },
   "trust_bar": {
     "items": [
@@ -524,7 +463,7 @@
       },
       {
         "icon": "🛡️",
-        "text": "100% safe · CCPA compliant"
+        "text": "Encrypted in transit"
       },
       {
         "icon": "💚",
@@ -536,11 +475,7 @@
       },
       {
         "icon": "🌎",
-        "text": "14 countries · 3 languages"
-      },
-      {
-        "icon": "🧾",
-        "text": "Receipts in seconds"
+        "text": "13 countries · Portugal coming soon · 3 languages"
       }
     ]
   },
@@ -564,7 +499,7 @@
     "cta": "Yes · 2 minutes",
     "dismiss": "No thanks",
     "perks": [
-      "No card · no install · no pressure",
+      "No card · no pressure",
       "Real human · responds on WhatsApp",
       "100% free · today"
     ]
@@ -584,7 +519,7 @@
     "recap": "Estimated monthly saving",
     "fit_low": "Just starting · Zymplo grows with you.",
     "fit_mid": "Strong fit · you'll save real time from day 1.",
-    "fit_high": "Perfect match · Zymplo pays itself back in week 1.",
+    "fit_high": "Perfect match · Zymplo keeps your charges in order.",
     "cta": "Let's go"
   },
   "voice_lang": {
@@ -595,15 +530,15 @@
     "unsupported": "Voice not supported in this browser"
   },
   "footer": {
-    "tagline": "Your AI secretary on WhatsApp · no app · no signup · just chat.",
+    "tagline": "Your AI secretary on WhatsApp and in the app · no signup · just chat.",
     "rights": "All rights reserved.",
     "made_in": "Made with ❤ for people like you · USA",
     "brand_legal": "Zymplo is a registered trademark of Zymplo Inc. in the United States and other countries.",
     "use_terms": "Use of this site is subject to the express terms.",
     "universal_terms": "Universal terms of service",
     "payments_supported": "Supported payments",
-    "soon_label": "Soon",
-    "apps_subtitle": "Mobile apps coming soon. For now, just open WhatsApp.",
+    "soon_label": "Available now",
+    "apps_subtitle": "Zymplo works on WhatsApp and in the app, for iPhone and Android.",
     "section_product": "Product",
     "section_company": "Company",
     "section_support": "Support",
@@ -641,17 +576,9 @@
         "initials": "MS",
         "name_short": "Maria S.",
         "role": "Hairstylist · Austin",
-        "quote": "Clients pay without me asking.",
+        "quote": "Zymplo tells me who owes me · nobody slips through.",
         "metric": "+$2,100/mo",
         "color": "#623AE6"
-      },
-      {
-        "initials": "JR",
-        "name_short": "Jose R.",
-        "role": "Plumber · LA",
-        "quote": "Invoice in 3 seconds. Believed it when I saw it.",
-        "metric": "+$3,500/mo",
-        "color": "#1E4AD4"
       },
       {
         "initials": "AB",
@@ -672,7 +599,7 @@
     ],
     "tagline_v2_line1": "Your life, simpler.",
     "tagline_v2_line2": "Just chatting.",
-    "subline_v2": "No app · no signup · all from WhatsApp.",
+    "subline_v2": "On WhatsApp and in the app · no signup.",
     "link_news": "What's new",
     "warm_made": "made with care in Latin America",
     "section_resources": "Resources",
@@ -696,16 +623,16 @@
       {
         "n": "2",
         "title": "Zymplo does it",
-        "desc": "Invoices, books or reminds. Pings you when it's done."
+        "desc": "Collects and books. Pings you when it's done."
       },
       {
         "n": "✓",
         "title": "All done",
-        "desc": "In seconds. No apps. Nothing new to learn.",
+        "desc": "In seconds. Nothing new to learn.",
         "highlight": true
       }
     ],
-    "footnote": "No new apps · no complications · no detours."
+    "footnote": "No complications · no detours."
   },
   "sin_con": {
     "title": "Stop leaving money on the table.",
@@ -720,8 +647,8 @@
     ],
     "con_items": [
       "Zymplo collects",
-      "Zymplo confirms the schedule",
-      "Zymplo reminds clients",
+      "Zymplo books the appointment",
+      "Zymplo reminds you of each appointment",
       "All in WhatsApp"
     ]
   },
@@ -734,7 +661,7 @@
     "label_price": "How much per service?",
     "label_hours": "How many hours chasing payments weekly?",
     "saved_eyebrow": "Your estimated monthly savings",
-    "saved_detail": "recovered payments + time saved",
+    "saved_detail": "time saved per month",
     "row_time": "Time recovered",
     "row_recovered": "Payments recovered",
     "row_cost": "Zymplo Pro cost",
