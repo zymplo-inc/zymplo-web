@@ -13,15 +13,32 @@
  *     es para los servicios públicos domiciliarios. Por eso la página NO promete un plazo.
  *   - Si la persona no queda conforme: Defensoría del Pueblo, ley art. 81 (conoce los reclamos y quejas de los consumidores).
  *   - Datos personales: Ley Orgánica de Protección de Datos Personales (Registro Oficial Suplemento 459 del 26-may-2021),
- *     art. 7 num. 2 (tratamiento por obligación legal), art. 10 letra e (pertinencia y minimización), art. 12 (derecho a la información).
+ *     art. 7 num. 2 (tratamiento por obligación legal), art. 10 letra e (pertinencia y minimización) y letra i (plazo de
+ *     conservación y borrado), art. 12 (derecho a la información: n.º 4 plazo de conservación, n.º 8 quién es el responsable y cómo
+ *     contactarlo, n.º 10 transferencias, n.º 11 qué pasa si no se dan los datos, n.º 14 y 16 derechos y reclamo ante la autoridad).
  *
  * El texto legal de esta página lo revisa Carlos antes de publicarse (D-EC12-1).
+ * El plazo de conservación (24 meses desde que se presenta el reclamo) es la decisión D-EC12-2: si legal fija otro, se cambia
+ * `PLAZO_DE_CONSERVACION_EN_MESES` y los tres textos y las pruebas lo siguen.
  */
 
 export type Idioma = 'es' | 'pt' | 'en';
 export const IDIOMAS: readonly Idioma[] = ['es', 'pt', 'en'];
 
 export const CORREO_DE_SOPORTE = 'support@zymplo.com';
+
+/** D-EC12-2: cuánto se guardan el reclamo y sus correos, contado desde que se presenta. Después se borran. */
+export const PLAZO_DE_CONSERVACION_EN_MESES = 24;
+
+/**
+ * Quién responde por los datos (LOPDP art. 12 n.º 8). El domicilio es el que ya publica la política de privacidad
+ * (`src/components/Legal/Privacy/Es.astro`, sección 1) para los países sin entidad propia.
+ */
+export const RESPONSABLE = {
+  nombre: 'Zymplo Inc.',
+  domicilio: 'Newark, DE 19713, Estados Unidos',
+  correo: 'privacy@zymplo.com',
+} as const;
 
 /** Dónde vive cada versión de la página (dentro de la carpeta `ec/` del build: el proxy de países la resuelve desde `ec.zymplo.com`). */
 export const RUTA_DE_LA_PAGINA: Record<Idioma, string> = {
@@ -53,7 +70,11 @@ export const LIMITES = {
   cuerpoEnBytes: 20_000,
   /** Reclamos que se aceptan por dirección en cada ventana. */
   topePorDireccion: 5,
+  /** Copias que se mandan al mismo correo de destino en cada ventana, vengan de la dirección que vengan. */
+  topePorCorreo: 3,
   ventanaEnSegundos: 3600,
+  /** Largo máximo del enlace `mailto:` de respaldo (los navegadores y programas de correo cortan los muy largos). */
+  mailtoMaxCaracteres: 1800,
   /** El reclamo no puede ser de antes de esto (descarta fechas sin sentido). */
   fechaMinima: '2000-01-01',
 } as const;
@@ -92,7 +113,10 @@ export interface TextosDelCliente {
   exitoCodigo: string;
   /** «Te enviamos una copia a {correo}.» */
   exitoCopia: string;
+  /** «No pudimos enviarte la copia por correo.» (dejó correo y la copia no salió) */
   exitoSinCopia: string;
+  /** «No dejaste correo, así que no hay copia por correo.» */
+  exitoSinCorreo: string;
   exitoGuarda: string;
   noRecibido: string;
   noRecibidoOtroMedio: string;
@@ -146,17 +170,17 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
   es: {
     lang: 'es-EC',
     titulo: 'Libro de reclamos · Zymplo Ecuador',
-    descripcion: 'Presenta un reclamo sobre Zymplo en Ecuador. Recibes un código de seguimiento y una copia en tu correo.',
+    descripcion: 'Presenta un reclamo sobre Zymplo en Ecuador. Recibes un código de seguimiento y, si dejas tu correo, una copia.',
     h1: 'Libro de reclamos',
     intro:
-      'Si algo de Zymplo no salió como esperabas, déjalo anotado aquí. Tu reclamo llega al buzón de nuestro equipo de soporte y tú recibes una copia en tu correo, con un código de seguimiento.',
+      'Si algo de Zymplo no salió como esperabas, déjalo anotado aquí. Tu reclamo llega al buzón de nuestro equipo de soporte y tú recibes un código de seguimiento; si nos dejas tu correo, también una copia.',
     idiomas: { es: 'Español', pt: 'Português', en: 'English' },
     comoFunciona: {
       titulo: 'Cómo funciona',
       pasos: [
         'Llenas el formulario con los datos que pide la ley y nada más.',
-        'Al enviarlo, ves tu código de seguimiento y te llega una copia a tu correo. Esa copia es tu constancia.',
-        'El equipo de soporte recibe el mismo reclamo y te escribe al correo que dejaste. Cuando nos escribas, cita tu código.',
+        'Al enviarlo, ves tu código de seguimiento. Si dejaste tu correo, te llega también una copia. El código es tu constancia.',
+        'El equipo de soporte recibe el mismo reclamo y te responde por el medio de contacto que dejaste. Cuando nos escribas, cita tu código.',
       ],
     },
     plazo: {
@@ -171,7 +195,7 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
     },
     formulario: {
       titulo: 'Tu reclamo',
-      obligatorio: 'Todos los datos son obligatorios.',
+      obligatorio: 'Todos los datos son obligatorios, menos el correo.',
       nombre: 'Nombres completos',
       empresa: 'Reclamo en nombre de una empresa',
       ruc: 'RUC de la empresa',
@@ -182,8 +206,8 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
       documento: 'Número de documento',
       contacto: 'Teléfono o dirección',
       contactoAyuda: 'Uno de los dos, el que prefieras.',
-      correo: 'Correo electrónico',
-      correoAyuda: 'Aquí te enviamos la copia con tu código de seguimiento.',
+      correo: 'Correo electrónico (opcional)',
+      correoAyuda: 'Si lo escribes, te enviamos una copia con tu código de seguimiento. Si no, guarda el código que verás en pantalla.',
       fecha: 'Fecha del inconveniente',
       motivo: 'Motivo del reclamo',
       pedido: 'Qué pides',
@@ -193,8 +217,12 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
     datos: {
       titulo: 'Tus datos',
       texto: [
-        'Los datos de este formulario son los que pide el Reglamento de la Ley Orgánica de Defensa del Consumidor para el libro de reclamos. Los usamos sólo para atender tu reclamo y enviarte la copia.',
-        'Los tratamos porque la ley obliga a llevar el libro de reclamos (Ley Orgánica de Protección de Datos Personales, art. 7 num. 2). Los conservamos mientras hagan falta para atender tu reclamo y para cumplir lo que la ley exija. El responsable es Zymplo Inc.',
+        'Los datos de este formulario son los que pide el Reglamento de la Ley Orgánica de Defensa del Consumidor para el libro de reclamos. Los usamos sólo para atender tu reclamo y, si nos dejas tu correo, enviarte la copia.',
+        `Los tratamos porque la ley obliga a llevar el libro de reclamos (Ley Orgánica de Protección de Datos Personales, art. 7 num. 2). El responsable es ${RESPONSABLE.nombre}, con domicilio en ${RESPONSABLE.domicilio}. Para temas de tus datos, escribe a ${RESPONSABLE.correo}.`,
+        `Conservamos tu reclamo y los correos que lo acompañan ${PLAZO_DE_CONSERVACION_EN_MESES} meses desde que lo presentas y después los borramos (Ley Orgánica de Protección de Datos Personales, art. 10 letra i y art. 12 n.º 4).`,
+        'Tus datos salen de Ecuador: Cloudflare recibe el formulario y Resend envía los correos. Son empresas con servidores fuera de Ecuador, principalmente en Estados Unidos.',
+        'Si no nos das los datos que pide la ley para el libro de reclamos, no podemos registrar tu reclamo por esta página. El correo es opcional: sin él no recibes la copia, pero ves tu código en pantalla.',
+        `Tienes derecho a pedir acceso, rectificación, eliminación u oposición sobre tus datos, entre otros derechos: escribe a ${RESPONSABLE.correo}. Si no te respondemos o no quedas conforme, puedes reclamar ante la Superintendencia de Protección de Datos Personales, la autoridad de protección de datos de Ecuador.`,
       ],
       politica: 'Política de privacidad',
     },
@@ -215,9 +243,10 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
       porCorregir: 'Hay datos por corregir.',
       exitoTitulo: 'Recibimos tu reclamo',
       exitoCodigo: 'Tu código de seguimiento',
-      exitoCopia: 'Te enviamos una copia a {correo}. Esa copia es tu constancia.',
-      exitoSinCopia: 'No pudimos enviarte la copia por correo. Guarda este código: es tu constancia.',
-      exitoGuarda: 'Cita este código cuando nos escribas.',
+      exitoCopia: 'Te enviamos una copia a {correo}.',
+      exitoSinCopia: 'No pudimos enviarte la copia por correo.',
+      exitoSinCorreo: 'No dejaste correo, así que no hay copia por correo.',
+      exitoGuarda: 'Guarda este código: es tu constancia. Cítalo cuando nos escribas.',
       noRecibido: 'No pudimos recibir tu reclamo en este momento.',
       noRecibidoOtroMedio: 'Puedes enviarlo por correo a {correo} con los mismos datos.',
       abrirCorreo: 'Abrir un correo con mis datos',
@@ -229,17 +258,17 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
   pt: {
     lang: 'pt-BR',
     titulo: 'Livro de reclamações · Zymplo Equador',
-    descripcion: 'Registre uma reclamação sobre a Zymplo no Equador. Você recebe um código de acompanhamento e uma cópia no seu e-mail.',
+    descripcion: 'Registre uma reclamação sobre a Zymplo no Equador. Você recebe um código de acompanhamento e, se deixar o seu e-mail, uma cópia.',
     h1: 'Livro de reclamações',
     intro:
-      'Se algo na Zymplo não saiu como você esperava, deixe registrado aqui. Sua reclamação chega à caixa de entrada da nossa equipe de suporte e você recebe uma cópia no seu e-mail, com um código de acompanhamento.',
+      'Se algo na Zymplo não saiu como você esperava, deixe registrado aqui. Sua reclamação chega à caixa de entrada da nossa equipe de suporte e você recebe um código de acompanhamento; se deixar o seu e-mail, também uma cópia.',
     idiomas: { es: 'Español', pt: 'Português', en: 'English' },
     comoFunciona: {
       titulo: 'Como funciona',
       pasos: [
         'Você preenche o formulário com os dados que a lei pede e nada mais.',
-        'Ao enviar, você vê seu código de acompanhamento e recebe uma cópia no seu e-mail. Essa cópia é o seu comprovante.',
-        'A equipe de suporte recebe a mesma reclamação e escreve para o e-mail que você deixou. Quando nos escrever, cite o seu código.',
+        'Ao enviar, você vê seu código de acompanhamento. Se deixou o seu e-mail, também recebe uma cópia. O código é o seu comprovante.',
+        'A equipe de suporte recebe a mesma reclamação e responde pelo meio de contato que você deixou. Quando nos escrever, cite o seu código.',
       ],
     },
     plazo: {
@@ -254,7 +283,7 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
     },
     formulario: {
       titulo: 'Sua reclamação',
-      obligatorio: 'Todos os dados são obrigatórios.',
+      obligatorio: 'Todos os dados são obrigatórios, menos o e-mail.',
       nombre: 'Nome completo',
       empresa: 'Reclamação em nome de uma empresa',
       ruc: 'RUC da empresa',
@@ -265,8 +294,8 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
       documento: 'Número do documento',
       contacto: 'Telefone ou endereço',
       contactoAyuda: 'Um dos dois, o que preferir.',
-      correo: 'E-mail',
-      correoAyuda: 'Aqui enviamos a cópia com o seu código de acompanhamento.',
+      correo: 'E-mail (opcional)',
+      correoAyuda: 'Se você preencher, enviamos uma cópia com o seu código de acompanhamento. Se não, guarde o código que aparecerá na tela.',
       fecha: 'Data do problema',
       motivo: 'Motivo da reclamação',
       pedido: 'O que você pede',
@@ -276,8 +305,12 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
     datos: {
       titulo: 'Seus dados',
       texto: [
-        'Os dados deste formulário são os que o Regulamento da lei de defesa do consumidor do Equador pede para o livro de reclamações. Usamos só para atender a sua reclamação e enviar a cópia.',
-        'Tratamos esses dados porque a lei obriga a manter o livro de reclamações (lei de proteção de dados pessoais do Equador, art. 7 nº 2). Guardamos enquanto forem necessários para atender a sua reclamação e cumprir o que a lei exigir. O responsável é a Zymplo Inc.',
+        'Os dados deste formulário são os que o Regulamento da lei de defesa do consumidor do Equador pede para o livro de reclamações. Usamos só para atender a sua reclamação e, se você deixar o seu e-mail, enviar a cópia.',
+        `Tratamos esses dados porque a lei obriga a manter o livro de reclamações (lei de proteção de dados pessoais do Equador, art. 7 nº 2). O responsável é a ${RESPONSABLE.nombre}, com sede em ${RESPONSABLE.domicilio}. Para assuntos dos seus dados, escreva para ${RESPONSABLE.correo}.`,
+        `Guardamos a sua reclamação e os e-mails que a acompanham por ${PLAZO_DE_CONSERVACION_EN_MESES} meses a partir do registro e depois os apagamos (Lei Orgânica de Proteção de Dados Pessoais do Equador, art. 10, letra i, e art. 12, nº 4).`,
+        'Seus dados saem do Equador: a Cloudflare recebe o formulário e a Resend envia os e-mails. São empresas com servidores fora do Equador, principalmente nos Estados Unidos.',
+        'Se você não nos der os dados que a lei pede para o livro de reclamações, não podemos registrar a sua reclamação por esta página. O e-mail é opcional: sem ele você não recebe a cópia, mas vê o seu código na tela.',
+        `Você tem direito de pedir acesso, retificação, eliminação ou oposição sobre os seus dados, entre outros direitos: escreva para ${RESPONSABLE.correo}. Se não respondermos ou você não ficar satisfeito, pode reclamar à Superintendencia de Protección de Datos Personales, a autoridade de proteção de dados do Equador.`,
       ],
       politica: 'Política de privacidade',
     },
@@ -298,9 +331,10 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
       porCorregir: 'Há dados para corrigir.',
       exitoTitulo: 'Recebemos a sua reclamação',
       exitoCodigo: 'Seu código de acompanhamento',
-      exitoCopia: 'Enviamos uma cópia para {correo}. Essa cópia é o seu comprovante.',
-      exitoSinCopia: 'Não conseguimos enviar a cópia por e-mail. Guarde este código: ele é o seu comprovante.',
-      exitoGuarda: 'Cite este código quando nos escrever.',
+      exitoCopia: 'Enviamos uma cópia para {correo}.',
+      exitoSinCopia: 'Não conseguimos enviar a cópia por e-mail.',
+      exitoSinCorreo: 'Você não deixou e-mail, então não há cópia por e-mail.',
+      exitoGuarda: 'Guarde este código: ele é o seu comprovante. Cite-o quando nos escrever.',
       noRecibido: 'Não conseguimos receber a sua reclamação agora.',
       noRecibidoOtroMedio: 'Você pode enviá-la por e-mail para {correo} com os mesmos dados.',
       abrirCorreo: 'Abrir um e-mail com os meus dados',
@@ -312,17 +346,17 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
   en: {
     lang: 'en',
     titulo: 'Complaints book · Zymplo Ecuador',
-    descripcion: 'File a complaint about Zymplo in Ecuador. You get a tracking code and a copy in your email.',
+    descripcion: 'File a complaint about Zymplo in Ecuador. You get a tracking code and, if you leave your email, a copy.',
     h1: 'Complaints book',
     intro:
-      'If something about Zymplo did not go the way you expected, write it down here. Your complaint goes to our support team inbox and you get a copy in your email, with a tracking code.',
+      'If something about Zymplo did not go the way you expected, write it down here. Your complaint goes to our support team inbox and you get a tracking code; if you leave your email, you also get a copy.',
     idiomas: { es: 'Español', pt: 'Português', en: 'English' },
     comoFunciona: {
       titulo: 'How it works',
       pasos: [
         'You fill in the form with the details the law asks for, and nothing more.',
-        'When you send it, you see your tracking code and a copy arrives in your email. That copy is your proof of filing.',
-        'The support team gets the same complaint and writes back to the email you left. When you write to us, quote your code.',
+        'When you send it, you see your tracking code. If you left your email, a copy arrives there too. The code is your proof of filing.',
+        'The support team gets the same complaint and answers through the contact you left. When you write to us, quote your code.',
       ],
     },
     plazo: {
@@ -337,7 +371,7 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
     },
     formulario: {
       titulo: 'Your complaint',
-      obligatorio: 'All details are required.',
+      obligatorio: 'All details are required except the email.',
       nombre: 'Full name',
       empresa: 'Complaint on behalf of a company',
       ruc: 'Company RUC',
@@ -348,8 +382,8 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
       documento: 'ID number',
       contacto: 'Phone or address',
       contactoAyuda: 'One of the two, whichever you prefer.',
-      correo: 'Email',
-      correoAyuda: 'We send the copy with your tracking code here.',
+      correo: 'Email (optional)',
+      correoAyuda: 'If you add it, we send you a copy with your tracking code. If not, keep the code you will see on screen.',
       fecha: 'Date of the problem',
       motivo: 'What happened',
       pedido: 'What you are asking for',
@@ -359,8 +393,12 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
     datos: {
       titulo: 'Your data',
       texto: [
-        'The details in this form are the ones the Regulation to the consumer protection law asks for in the complaints book. We use them only to handle your complaint and send you the copy.',
-        'We process them because the law requires a complaints book (Ecuador’s personal data protection law, art. 7 no. 2). We keep them as long as needed to handle your complaint and to meet what the law requires. The controller is Zymplo Inc.',
+        'The details in this form are the ones the Regulation to the consumer protection law asks for in the complaints book. We use them only to handle your complaint and, if you leave your email, send you the copy.',
+        `We process them because the law requires a complaints book (Ecuador’s personal data protection law, art. 7 no. 2). The controller is ${RESPONSABLE.nombre}, based in Newark, DE 19713, United States. For anything about your data, write to ${RESPONSABLE.correo}.`,
+        `We keep your complaint and its emails for ${PLAZO_DE_CONSERVACION_EN_MESES} months from filing, then delete them (Ecuador's Personal Data Protection Law, art. 10 letter i and art. 12 no. 4).`,
+        'Your data leaves Ecuador: Cloudflare receives the form and Resend sends the emails. They are companies with servers outside Ecuador, mainly in the United States.',
+        'If you do not give us the details the law asks for in the complaints book, we cannot register your complaint through this page. The email is optional: without it you get no copy, but you see your code on screen.',
+        `You have the right to ask for access, correction, deletion or objection regarding your data, among other rights: write to ${RESPONSABLE.correo}. If we do not answer or you are not satisfied, you can complain to the Superintendencia de Protección de Datos Personales, Ecuador’s data protection authority.`,
       ],
       politica: 'Privacy policy',
     },
@@ -381,9 +419,10 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
       porCorregir: 'Some details need fixing.',
       exitoTitulo: 'We got your complaint',
       exitoCodigo: 'Your tracking code',
-      exitoCopia: 'We sent a copy to {correo}. That copy is your proof of filing.',
-      exitoSinCopia: 'We could not email you the copy. Keep this code: it is your proof of filing.',
-      exitoGuarda: 'Quote this code when you write to us.',
+      exitoCopia: 'We sent a copy to {correo}.',
+      exitoSinCopia: 'We could not email you the copy.',
+      exitoSinCorreo: 'You did not leave an email, so there is no copy by email.',
+      exitoGuarda: 'Keep this code: it is your proof of filing. Quote it when you write to us.',
       noRecibido: 'We could not receive your complaint right now.',
       noRecibidoOtroMedio: 'You can send it by email to {correo} with the same details.',
       abrirCorreo: 'Open an email with my details',
@@ -394,62 +433,55 @@ export const TEXTOS: Record<Idioma, TextosDePagina> = {
   },
 };
 
-/** El correo que recibe quien reclama (la copia con su código) y el que recibe el equipo, por idioma. */
+/**
+ * La copia que sale al correo que dejó la persona: TODO el texto es fijo. No lleva nada de lo que escribió quien llenó el
+ * formulario (ni nombre, ni fecha, ni motivo, ni pedido), porque ese correo puede ser el de un tercero (D-EC12-2): lo único que
+ * cambia de una copia a otra es el código de seguimiento, que genera el servidor.
+ */
 export interface TextosDelCorreo {
   asuntoCopia: string;
   saludo: string;
   constancia: string;
   codigo: string;
-  resumen: string;
-  fecha: string;
-  motivo: string;
-  pedido: string;
   siguiente: string;
   defensoria: string;
+  /** Para quien recibe la copia sin haber presentado nada. */
+  noFuiste: string;
   firma: string;
 }
 
 export const CORREO_DE_LA_COPIA: Record<Idioma, TextosDelCorreo> = {
   es: {
-    asuntoCopia: 'Recibimos tu reclamo · código {codigo}',
-    saludo: 'Hola, {nombre}:',
+    asuntoCopia: 'Recibimos un reclamo con este correo · código {codigo}',
+    saludo: 'Hola:',
     constancia:
-      'Esta es la constancia de que presentaste un reclamo en el libro de reclamos de Zymplo en Ecuador (Reglamento General a la Ley Orgánica de Defensa del Consumidor, art. 5).',
-    codigo: 'Tu código de seguimiento',
-    resumen: 'Lo que nos dejaste:',
-    fecha: 'Fecha del inconveniente',
-    motivo: 'Motivo',
-    pedido: 'Tu pedido',
-    siguiente: 'Nuestro equipo de soporte recibió el mismo reclamo y te escribirá a este correo. Si quieres añadir algo, responde a este mensaje y cita tu código.',
+      'Se presentó un reclamo en el libro de reclamos de Zymplo en Ecuador dejando este correo como contacto (Reglamento General a la Ley Orgánica de Defensa del Consumidor, art. 5). Este mensaje es la constancia.',
+    codigo: 'Código de seguimiento',
+    siguiente: 'Nuestro equipo de soporte recibió el mismo reclamo y se comunicará con quien lo presentó. Si quieres añadir algo, responde a este mensaje y cita el código.',
     defensoria: 'Si no quedas conforme, puedes acudir a la Defensoría del Pueblo (Ley Orgánica de Defensa del Consumidor, art. 81).',
+    noFuiste: 'Si no fuiste tú quien presentó el reclamo, ignora este mensaje: no tienes que hacer nada.',
     firma: 'Zymplo',
   },
   pt: {
-    asuntoCopia: 'Recebemos a sua reclamação · código {codigo}',
-    saludo: 'Olá, {nombre}:',
+    asuntoCopia: 'Recebemos uma reclamação com este e-mail · código {codigo}',
+    saludo: 'Olá:',
     constancia:
-      'Este é o comprovante de que você registrou uma reclamação no livro de reclamações da Zymplo no Equador (Regulamento Geral da Lei Orgânica de Defesa do Consumidor, art. 5).',
-    codigo: 'Seu código de acompanhamento',
-    resumen: 'O que você nos deixou:',
-    fecha: 'Data do problema',
-    motivo: 'Motivo',
-    pedido: 'O que você pede',
-    siguiente: 'Nossa equipe de suporte recebeu a mesma reclamação e vai escrever para este e-mail. Se quiser acrescentar algo, responda a esta mensagem e cite o seu código.',
+      'Foi registrada uma reclamação no livro de reclamações da Zymplo no Equador deixando este e-mail como contato (Regulamento Geral da Lei Orgânica de Defesa do Consumidor, art. 5). Esta mensagem é o comprovante.',
+    codigo: 'Código de acompanhamento',
+    siguiente: 'Nossa equipe de suporte recebeu a mesma reclamação e vai entrar em contato com quem a registrou. Se quiser acrescentar algo, responda a esta mensagem e cite o código.',
     defensoria: 'Se não ficar satisfeito, você pode recorrer à Defensoría del Pueblo, a Defensoria do Povo do Equador (Ley Orgánica de Defensa del Consumidor, art. 81).',
+    noFuiste: 'Se não foi você quem registrou a reclamação, ignore esta mensagem: não precisa fazer nada.',
     firma: 'Zymplo',
   },
   en: {
-    asuntoCopia: 'We got your complaint · code {codigo}',
-    saludo: 'Hello, {nombre}:',
+    asuntoCopia: 'We received a complaint with this email · code {codigo}',
+    saludo: 'Hello,',
     constancia:
-      'This is your proof that you filed a complaint in the Zymplo complaints book in Ecuador (General Regulation to the Ley Orgánica de Defensa del Consumidor, art. 5).',
-    codigo: 'Your tracking code',
-    resumen: 'What you left us:',
-    fecha: 'Date of the problem',
-    motivo: 'What happened',
-    pedido: 'What you are asking for',
-    siguiente: 'Our support team received the same complaint and will write to this email. If you want to add something, reply to this message and quote your code.',
+      'A complaint was filed in the Zymplo complaints book in Ecuador leaving this email as the contact (General Regulation to the Ley Orgánica de Defensa del Consumidor, art. 5). This message is the proof of filing.',
+    codigo: 'Tracking code',
+    siguiente: 'Our support team received the same complaint and will get in touch with whoever filed it. If you want to add something, reply to this message and quote the code.',
     defensoria: 'If you are not satisfied, you can go to the Defensoría del Pueblo, Ecuador’s Ombudsman (Ley Orgánica de Defensa del Consumidor, art. 81).',
+    noFuiste: 'If you are not the one who filed the complaint, ignore this message: you do not need to do anything.',
     firma: 'Zymplo',
   },
 };

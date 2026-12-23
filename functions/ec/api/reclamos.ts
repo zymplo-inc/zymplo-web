@@ -25,11 +25,18 @@ interface Contexto {
   env: Entorno;
 }
 
-/** Sin una memoria de Cloudflare (desarrollo local) el tope se lleva en este proceso. */
+/**
+ * Sin una memoria de Cloudflare (desarrollo local) el tope se lleva en este proceso. Con ella, UN solo almacén por proceso (no uno por
+ * pedido): su cola de turnos es lo que hace que los pedidos que llegan juntos no se cuelen todos por el mismo contador.
+ */
 const enMemoria = almacenEnMemoria();
+let delCache: { cache: MemoriaDeCache; almacen: Almacen } | undefined;
 function elAlmacen(): Almacen {
   const global = globalThis as unknown as { caches?: { default?: MemoriaDeCache } };
-  return global.caches?.default ? almacenEnCache(global.caches.default) : enMemoria;
+  const cache = global.caches?.default;
+  if (!cache) return enMemoria;
+  if (delCache?.cache !== cache) delCache = { cache, almacen: almacenEnCache(cache) };
+  return delCache.almacen;
 }
 
 /** Lee el cuerpo sin pasar de `maximo` bytes; devuelve null si lo pasa. */

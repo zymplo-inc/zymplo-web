@@ -12,6 +12,8 @@ import { GUION_DE_RECLAMOS, MARCA_DEL_GUION_DE_RECLAMOS } from '../scripts/web-n
 import { CANONICA_DE_LA_PAGINA, CORREO_DE_SOPORTE, ENLACE_DEL_PIE, FUENTES_LEGALES, PUNTO_DEL_SERVIDOR, TEXTOS, type Idioma } from '../src/data/reclamos-ec';
 
 const DIST = join(process.cwd(), 'dist');
+/** El HTML trae `'` y `&` escritos como entidades: se leen como la persona los ve. */
+const sinEntidades = (html: string): string => html.replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const leer = (rel: string): string => {
   const ruta = join(DIST, rel);
   assert.ok(existsSync(ruta), `no existe dist/${rel}: el candado no midió`);
@@ -62,6 +64,25 @@ for (const idioma of ['es', 'pt', 'en'] as const) {
     assert.ok(html.includes('<noscript>'));
   });
 
+  test(`el aviso de datos en «${idioma}» va ANTES del formulario y de su botón, con el plazo de conservación, y el correo no es obligatorio`, () => {
+    const html = sinEntidades(leer(archivo));
+    const iForm = html.indexOf('<form');
+    const iBoton = html.indexOf('class="rc-boton"');
+    assert.ok(iForm > 0 && iBoton > iForm, 'no se encontró el formulario y su botón');
+    for (const parrafo of TEXTOS[idioma].datos.texto) {
+      const i = html.indexOf(parrafo);
+      assert.ok(i >= 0, `falta en la página el párrafo «${parrafo.slice(0, 60)}»`);
+      assert.ok(i < iForm, `el párrafo «${parrafo.slice(0, 60)}» está después del formulario`);
+    }
+    assert.ok(html.indexOf(`<h2>${TEXTOS[idioma].datos.titulo}</h2>`) < iForm, 'el título del aviso está después del formulario');
+    const formulario = html.match(/<form[\s\S]*?<\/form>/)?.[0] ?? '';
+    const correo = formulario.match(/<input\b[^>]*\sname="correo"[^>]*>/)?.[0] ?? '';
+    assert.ok(correo.length > 0 && !/\srequired\b/.test(correo), 'el correo quedó como obligatorio en la página');
+    const contacto = formulario.match(/<input\b[^>]*\sname="contacto"[^>]*>/)?.[0] ?? '';
+    assert.ok(/\sautocomplete="off"/.test(contacto), 'el campo de teléfono o dirección sugiere sólo teléfonos');
+    assert.ok(html.includes(TEXTOS[idioma].formulario.obligatorio));
+  });
+
   test(`la página en «${idioma}» no promete un plazo propio, trae las fuentes de la ley y la política de privacidad`, () => {
     const html = leer(archivo);
     const visible = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ');
@@ -102,7 +123,8 @@ test('el pie de la web de Ecuador: el guion del enlace está UNA vez en cada por
 
 test('el pie de Astro de Ecuador trae el enlace y los de otros países no', () => {
   const fuente = readFileSync(join(process.cwd(), 'src/components/Footer/Footer.astro'), 'utf8');
-  assert.ok(/slug === 'ec' && <li><a href="\/ec\/reclamos\/"/.test(fuente));
+  assert.ok(/slug === 'ec' && <li><a href=\{ENLACE_DEL_PIE\[idiomaDelTema\]\.href\}/.test(fuente));
+  assert.equal(ENLACE_DEL_PIE.es.href, '/ec/reclamos/', 'el enlace del pie de Astro en español apunta a la página');
 });
 
 test('el punto del servidor está donde Pages lo busca y las rutas de Pages lo alcanzan', () => {
@@ -110,7 +132,8 @@ test('el punto del servidor está donde Pages lo busca y las rutas de Pages lo a
   assert.match(funcion, /export async function onRequest\(/);
   assert.equal(PUNTO_DEL_SERVIDOR, '/ec/api/reclamos');
   const rutas = JSON.parse(leer('_routes.json')) as { include: string[]; exclude: string[] };
-  assert.ok(rutas.include.includes('/*'));
+  // Sólo el punto del servidor invoca la función: si entrara todo el sitio, cada página gastaría invocaciones del plan.
+  assert.deepEqual(rutas.include, ['/ec/api/*']);
   assert.ok(!rutas.exclude.some((e) => '/ec/api/reclamos'.startsWith(e.replace(/\*$/, ''))), 'las rutas de Pages dejan afuera al punto del servidor');
 });
 

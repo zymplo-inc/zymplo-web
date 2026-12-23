@@ -15,7 +15,6 @@ import {
   ALFABETO_DEL_CODIGO,
   FORMA_DEL_CODIGO,
   almacenEnCache,
-  almacenEnMemoria,
   aRespuesta,
   azarDelSistema,
   cedulaValida,
@@ -23,78 +22,8 @@ import {
   generarCodigo,
   hoyEnEcuador,
   procesarReclamo,
-  type Correo,
-  type Dependencias,
-  type Solicitud,
 } from '../src/lib/reclamos-ec';
-
-// ─── Ayudas ───────────────────────────────────────────────────────────────────────────────────────────────────────
-
-/** Dígito verificador de una cédula, calculado aparte de `cedulaValida` (las dos se comparan). */
-function cedulaDe(nueve: string): string {
-  const coef = [2, 1, 2, 1, 2, 1, 2, 1, 2];
-  let suma = 0;
-  nueve.split('').forEach((c, i) => {
-    const p = Number(c) * coef[i];
-    suma += p > 9 ? p - 9 : p;
-  });
-  const dv = suma % 10 === 0 ? 0 : 10 - (suma % 10);
-  return `${nueve}${dv}`;
-}
-const CEDULA_DE_PRUEBA = cedulaDe('171003406');
-
-const AHORA = new Date('2026-12-23T18:00:00Z'); // 13:00 en Ecuador
-
-const reclamoBueno = (extra: Record<string, unknown> = {}) => ({
-  nombre: 'Ana Prueba Ejemplo',
-  empresa: false,
-  ruc: '',
-  documentoTipo: 'cedula',
-  documento: CEDULA_DE_PRUEBA,
-  contacto: '0990000000',
-  correo: 'ana.prueba@example.com',
-  fecha: '2026-12-20',
-  motivo: 'El cobro del mes salió dos veces en mi tarjeta.',
-  pedido: 'Que me devuelvan el cobro repetido.',
-  idioma: 'es',
-  confirmacion_interna: '',
-  ...extra,
-});
-
-const solicitud = (cuerpo: unknown, extra: Partial<Solicitud> = {}): Solicitud => ({
-  metodo: 'POST',
-  tipoDeContenido: 'application/json',
-  cuerpo: typeof cuerpo === 'string' ? cuerpo : JSON.stringify(cuerpo),
-  largoDeclarado: null,
-  ...extra,
-});
-
-interface Armado {
-  dep: Dependencias;
-  enviados: Correo[];
-  almacen: ReturnType<typeof almacenEnMemoria>;
-}
-function armar(over: Partial<Dependencias> = {}, fallaAlEquipo = false, fallaALaPersona = false): Armado {
-  const enviados: Correo[] = [];
-  const almacen = almacenEnMemoria();
-  let n = 0;
-  const dep: Dependencias = {
-    entorno: { RESEND_API_KEY: 'clave-de-prueba' },
-    enviar: async (c) => {
-      enviados.push(c);
-      n += 1;
-      if (n === 1 && fallaAlEquipo) return false;
-      if (n === 2 && fallaALaPersona) return false;
-      return true;
-    },
-    almacen,
-    ahora: () => AHORA,
-    azar: azarDelSistema,
-    direccion: '203.0.113.7',
-    ...over,
-  };
-  return { dep, enviados, almacen };
-}
+import { AHORA, CEDULA_DE_PRUEBA, armar, reclamoBueno, solicitud } from './ayudas-reclamos-ec';
 
 // ─── Punto 1 · un reclamo bueno llega al buzón de soporte y la persona recibe su copia con el código ──────────────────
 
@@ -121,9 +50,10 @@ test('un reclamo válido da 201 con un código de seguimiento y manda dos correo
   assert.equal(laCopia.responderA, CORREO_DE_SOPORTE);
   assert.ok(laCopia.asunto.includes(r.codigo));
   assert.ok(laCopia.texto.includes(r.codigo));
-  // La copia no repite el documento ni el teléfono: no hacen falta para la constancia.
-  assert.ok(!laCopia.texto.includes(CEDULA_DE_PRUEBA));
-  assert.ok(!laCopia.texto.includes('0990000000'));
+  // La copia no repite NADA de lo que escribió la persona (D-EC12-2): ni nombre, ni documento, ni teléfono, ni fecha, ni motivo, ni pedido.
+  for (const dato of ['Ana Prueba Ejemplo', CEDULA_DE_PRUEBA, '0990000000', '2026-12-20', 'cobro del mes', 'devuelvan']) {
+    assert.ok(!laCopia.texto.includes(dato), `la copia trae «${dato}»`);
+  }
 });
 
 test('la copia sale en el idioma de la persona (es, pt, en) y el idioma desconocido cae en español', async () => {
@@ -188,7 +118,7 @@ test('la fecha del código es la de Ecuador (UTC-5): a las 02:00 UTC todavía es
 // ─── Punto 3 · validación: los campos que pide la ley, y nada más ────────────────────────────────────────────────────
 
 test('cada dato obligatorio que falta da 400 con el campo señalado y no se envía nada', async () => {
-  for (const campo of ['nombre', 'documento', 'contacto', 'correo', 'fecha', 'motivo', 'pedido']) {
+  for (const campo of ['nombre', 'documento', 'contacto', 'fecha', 'motivo', 'pedido']) {
     const { dep, enviados } = armar();
     const r = await procesarReclamo(solicitud(reclamoBueno({ [campo]: '' })), dep);
     assert.equal(r.ok, false, campo);
@@ -303,6 +233,7 @@ test('si el correo al equipo falla, el reclamo NO se recibió: 503 y sin código
   const r1 = await procesarReclamo(solicitud(reclamoBueno()), caeEquipo.dep);
   assert.deepEqual(r1, { ok: false, estado: 503, error: 'no-recibido' });
   assert.equal(caeEquipo.enviados.length, 1, 'si el equipo no lo recibió no se manda copia de algo que no existe');
+  assert.equal(caeEquipo.almacen.datos.size, 0, 'un reclamo que no llegó a enviarse no gasta ningún tope');
 
   const caeCopia = armar({}, false, true);
   const r2 = await procesarReclamo(solicitud(reclamoBueno()), caeCopia.dep);
@@ -331,12 +262,12 @@ test('el campo trampa lleno rechaza el reclamo sin enviar nada, ni gastar el top
 test('el tope por dirección: pasado el límite, 429 con Retry-After; otra dirección sigue; los datos mal escritos no cuentan', async () => {
   const { dep, enviados } = armar();
   for (let i = 0; i < LIMITES.topePorDireccion; i++) {
-    const r = await procesarReclamo(solicitud(reclamoBueno()), dep);
+    const r = await procesarReclamo(solicitud(reclamoBueno({ correo: `ana.${i}@example.com` })), dep);
     assert.equal(r.ok, true, `reclamo ${i + 1}`);
     // Un intento con datos mal escritos entre medio no gasta el tope.
     await procesarReclamo(solicitud(reclamoBueno({ correo: 'malo' })), dep);
   }
-  const pasado = await procesarReclamo(solicitud(reclamoBueno()), dep);
+  const pasado = await procesarReclamo(solicitud(reclamoBueno({ correo: 'ana.otra@example.com' })), dep);
   assert.equal(pasado.ok, false);
   if (pasado.ok || pasado.error !== 'limite') return assert.fail('esperaba 429');
   assert.equal(pasado.estado, 429);
@@ -346,20 +277,51 @@ test('el tope por dirección: pasado el límite, 429 con Retry-After; otra direc
   assert.equal(enviados.length, LIMITES.topePorDireccion * 2, 'el reclamo pasado del tope no mandó nada');
 
   const otra = { ...dep, direccion: '203.0.113.99' };
-  assert.equal((await procesarReclamo(solicitud(reclamoBueno()), otra)).ok, true);
+  assert.equal((await procesarReclamo(solicitud(reclamoBueno({ correo: 'ana.nueva@example.com' })), otra)).ok, true);
 });
 
-test('el tope no guarda la dirección en claro: la clave es un hash', async () => {
+test('el tope no guarda ni la dirección ni el correo en claro: las claves son un resumen con sal', async () => {
   const { dep, almacen } = armar();
   await procesarReclamo(solicitud(reclamoBueno()), dep);
   const claves = [...almacen.datos.keys()];
-  assert.equal(claves.length, 1);
-  assert.match(claves[0], /^[0-9a-f]{32}$/);
-  assert.ok(!claves[0].includes('203'));
+  assert.equal(claves.length, 2, 'una clave por la dirección y otra por el correo de destino');
+  for (const clave of claves) {
+    assert.match(clave, /^[0-9a-f]{32}$/);
+    assert.ok(!clave.includes('203') && !clave.includes('ana'));
+  }
 });
 
-test('el tope en la memoria de Cloudflare: guarda el conteo con su vencimiento y lo lee de vuelta', async () => {
+test('la clave del tope lleva sal: no es el hash pelado de la dirección y cambia si cambia la sal', async () => {
+  const sinSal = async (texto: string) => {
+    const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(texto));
+    return [...new Uint8Array(h)].slice(0, 16).map((b) => b.toString(16).padStart(2, '0')).join('');
+  };
+  const claveCon = async (entorno: { RESEND_API_KEY: string; RECLAMOS_SAL?: string }, direccion = '203.0.113.7') => {
+    const a = armar({ entorno, direccion });
+    await procesarReclamo(solicitud(reclamoBueno({ correo: '' })), a.dep);
+    return [...a.almacen.datos.keys()];
+  };
+  const [normal] = await claveCon({ RESEND_API_KEY: 'clave-de-prueba' });
+  // Lo que se guardaba antes (un hash sin sal) ya no aparece: quien lea el contador no puede probar las direcciones y compararlas.
+  for (const viejo of ['reclamos-ec|203.0.113.7', 'reclamos-ec|direccion|203.0.113.7', '203.0.113.7']) assert.notEqual(normal, await sinSal(viejo));
+  // La sal propia manda sobre la clave del correo; otra sal, otra clave; la misma sal, la misma clave.
+  const [conSal] = await claveCon({ RESEND_API_KEY: 'clave-de-prueba', RECLAMOS_SAL: 'sal-de-prueba-uno' });
+  const [conOtraSal] = await claveCon({ RESEND_API_KEY: 'clave-de-prueba', RECLAMOS_SAL: 'sal-de-prueba-dos' });
+  const [conSalOtraVez] = await claveCon({ RESEND_API_KEY: 'otra-clave', RECLAMOS_SAL: 'sal-de-prueba-uno' });
+  assert.notEqual(conSal, normal);
+  assert.notEqual(conSal, conOtraSal);
+  assert.equal(conSal, conSalOtraVez);
+  // Sin sal propia se usa la clave del servicio de correo: otra clave, otra clave del tope.
+  const [conOtraClave] = await claveCon({ RESEND_API_KEY: 'otra-clave' });
+  assert.notEqual(conOtraClave, normal);
+  // Y una dirección distinta da otra clave.
+  const [otraDireccion] = await claveCon({ RESEND_API_KEY: 'clave-de-prueba' }, '203.0.113.8');
+  assert.notEqual(otraDireccion, normal);
+});
+
+test('el tope en la memoria de Cloudflare: guarda el conteo con su vencimiento, lo lee de vuelta y la ventana no se estira', async () => {
   const guardado = new Map<string, { texto: string; cabecera: string | null }>();
+  let ms = AHORA.getTime();
   const cache = {
     async match(p: Request) {
       const g = guardado.get(p.url);
@@ -369,13 +331,25 @@ test('el tope en la memoria de Cloudflare: guarda el conteo con su vencimiento y
       guardado.set(p.url, { texto: await r.clone().text(), cabecera: r.headers.get('Cache-Control') });
     },
   };
-  const almacen = almacenEnCache(cache);
-  assert.equal(await almacen.leer('abc'), 0);
-  await almacen.escribir('abc', 3, 3600);
-  assert.equal(await almacen.leer('abc'), 3);
+  const almacen = almacenEnCache(cache, () => ms);
+  assert.equal(await almacen.reservar('abc', 3, 3600), true);
   const [g] = [...guardado.values()];
   assert.equal(g.cabecera, 'public, max-age=3600');
-  assert.equal(await almacen.leer('otra'), 0);
+  // Pasan 1000 segundos: el siguiente reclamo guarda lo que RESTA de la ventana, no una ventana nueva.
+  ms += 1000 * 1000;
+  assert.equal(await almacen.reservar('abc', 3, 3600), true);
+  assert.equal([...guardado.values()][0].cabecera, 'public, max-age=2600');
+  assert.equal(await almacen.reservar('abc', 3, 3600), true);
+  assert.equal(await almacen.reservar('abc', 3, 3600), false, 'el tercero llenó el tope');
+  assert.equal(await almacen.reservar('otra', 3, 3600), true, 'otra clave tiene su propio tope');
+  // Pasada la ventana, el tope se vacía solo.
+  ms += 2600 * 1000;
+  assert.equal(await almacen.reservar('abc', 3, 3600), true);
+  // Devolver un lugar lo libera; devolver de más no baja de cero.
+  await almacen.liberar('abc');
+  await almacen.liberar('abc');
+  assert.equal(await almacen.reservar('abc', 1, 3600), true);
+  assert.equal(await almacen.reservar('abc', 1, 3600), false);
 });
 
 // ─── Punto 7 · forma de la solicitud ─────────────────────────────────────────────────────────────────────────────────
@@ -499,7 +473,7 @@ test('el punto de Pages: el tope por dirección también corre por la memoria de
       const env = { RESEND_API_KEY: 'clave-de-prueba' };
       const estados: number[] = [];
       for (let i = 0; i < LIMITES.topePorDireccion + 1; i++) {
-        estados.push((await onRequest({ request: pedido(reclamoBueno(), { 'CF-Connecting-IP': '203.0.113.60' }), env })).status);
+        estados.push((await onRequest({ request: pedido(reclamoBueno({ correo: `ana.${i}@example.com` }), { 'CF-Connecting-IP': '203.0.113.60' }), env })).status);
       }
       assert.deepEqual(estados, [...Array(LIMITES.topePorDireccion).fill(201), 429]);
     },

@@ -16,7 +16,7 @@
     "check:numeros": "tsx scripts/check-numeros-wa.ts",
     "check:numeros:arnes": "bash scripts/mutar-check-numeros.sh",
     "test:leyes": "node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs",
-    "test:reclamos": "node --import tsx --test tests/reclamos-ec.test.ts tests/reclamos-ec-pie.test.ts",
+    "test:reclamos": "node --import tsx --test tests/reclamos-ec.test.ts tests/reclamos-ec-pie.test.ts tests/reclamos-ec-formulario.test.ts tests/reclamos-ec-abuso.test.ts",
     "check:reclamos-paginas": "node --import tsx --test tests/reclamos-ec-paginas.test.ts"
   },
   "dependencies": {
