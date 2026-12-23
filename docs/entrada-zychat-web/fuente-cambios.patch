@@ -1,0 +1,1816 @@
+--- a/lib/interruptores.ts
++++ b/lib/interruptores.ts
+@@ -27,3 +27,18 @@
+  * stays in the player behind this switch: it is the owner's call, and turning it on is this one line.
+  */
+ export const DEMO_ARRANCA_SOLA: boolean = false
++
++/**
++ * URL_DE_ENTRADA_ZYCHAT: where the service that gives the one-use code for ZyChat lives («Probar ZyChat» on the ZyChat page: the person
++ * writes the WhatsApp number, gets a 6-digit code on WhatsApp, writes it, and goes to ZyChat). The address is the base of the service and
++ * is given by Lucas' team: the web does not own it, does not guess it and does not hold any secret for it.
++ *
++ * Empty (the default): the button, the screen and every word of them do not exist on the web (not hidden: absent). With a value the
++ * service has two calls under it, `<base>/pedir-codigo` and `<base>/verificar-codigo` (the contract is in the description of the change
++ * that brought this switch). The base is either a path of this same domain (`/entrada-zychat`, the easy case: the web's policy only admits
++ * connections to itself) or an `https://` address; anything else is as if it were empty.
++ *
++ * The sample value used in the documentation, `https://entrada-zychat.invalid/entrada`, does not exist (`.invalid` is reserved and never
++ * resolves). It is the shape of the address, not an address: nothing is turned on with it.
++ */
++export const URL_DE_ENTRADA_ZYCHAT: string = process.env.NEXT_PUBLIC_URL_DE_ENTRADA_ZYCHAT || ''
+--- a/next.config.mjs
++++ b/next.config.mjs
+@@ -27,7 +27,9 @@
+ /** @type {import('next').NextConfig} */
+ const nextConfig = {
+   ...(EXPORTAR ? { output: 'export', trailingSlash: true, basePath: BASE, assetPrefix: BASE } : {}),
+-  env: { NEXT_PUBLIC_CON_BARRA: EXPORTAR ? '1' : '' },
++  // `NEXT_PUBLIC_URL_DE_ENTRADA_ZYCHAT` is always defined (empty when it was not given): only a defined value is written into the code at build time, and only
++  // then does the build see that «Probar ZyChat» is off and leave the whole piece out of the pages (lib/interruptores.ts, components/product-page/ficha.tsx).
++  env: { NEXT_PUBLIC_CON_BARRA: EXPORTAR ? '1' : '', NEXT_PUBLIC_URL_DE_ENTRADA_ZYCHAT: process.env.NEXT_PUBLIC_URL_DE_ENTRADA_ZYCHAT || '' },
+   poweredByHeader: false,
+   images: {
+     loader: 'custom',
+--- a/components/product-page/ficha.tsx
++++ b/components/product-page/ficha.tsx
+@@ -1,5 +1,6 @@
+ 'use client'
+ 
++import dynamic from 'next/dynamic'
+ import Image from 'next/image'
+ import { ArrowDown, ArrowLeft, ArrowRight, type LucideIcon } from 'lucide-react'
+ import { cambiaConElPais, marca } from '@/lib/b/por-pais'
+@@ -51,6 +52,15 @@
+ } as const
+ 
+ const producto = (id: ProductId) => PRODUCTS.find((p) => p.id === id)!
++
++/**
++ * «Probar ZyChat» (components/entrada-zychat): loaded only in a build that has the address of the service that gives the code (`URL_DE_ENTRADA_ZYCHAT`, lib/interruptores.ts).
++ * Without it the piece is not imported at all: the button, the screen and their words are not in the page (not hidden: absent). The switch is read here straight from the
++ * environment so that the build can see the branch is dead and leave the module out; read through the exported constant, the piece stayed in the bundle.
++ */
++const ProbarZychat = process.env.NEXT_PUBLIC_URL_DE_ENTRADA_ZYCHAT
++  ? dynamic(() => import('../entrada-zychat/probar-zychat').then((m) => m.ProbarZychat))
++  : null
+ 
+ /** The words of the real next step of a tool: «Empezar con Zymplo», «Consultar por ZyBiz». */
+ export function useAccion(productId: ProductId) {
+@@ -132,6 +142,8 @@
+           </p>
+           <div className="ficha-sube flex flex-wrap items-center gap-3 [--d:0.9s]">
+             <FichaAccion productId={productId} seccion={FICHA.valor} />
++            {/* «Probar ZyChat»: only on ZyChat's page, and only in a build that has the service's address (see `ProbarZychat` above). */}
++            {ProbarZychat && productId === 'zychat' ? <ProbarZychat /> : null}
+             <a
+               href={`#${FICHA.demo}`}
+               className="inline-flex min-h-14 items-center gap-2 rounded-full bg-card px-6 max-[19.99rem]:px-4 text-base font-semibold text-foreground shadow-soft transition-transform duration-300 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+--- a/lib/entrada-zychat/servicio.ts
++++ b/lib/entrada-zychat/servicio.ts
+@@ -0,0 +1,146 @@
++/*
++ * «Probar ZyChat» · the logic that has no screen: the number, the two calls to the service and what each answer means.
++ *
++ * Nothing here talks to the network and nothing here knows an address: the screen (components/entrada-zychat) makes the calls, the base
++ * comes from `URL_DE_ENTRADA_ZYCHAT` (lib/interruptores.ts), and this file only builds, validates and reads. It is what the check
++ * `herramientas/v2/verificacion/entrada_zychat_logica.mjs` runs, with no browser.
++ *
++ * The contract it speaks (the one the service of Lucas' team has to give; it is proposed, not found anywhere):
++ *
++ *   POST <base>/pedir-codigo      { wa_id, pais, idioma, origen: 'web', rubro? }
++ *     202 { pedido, vence_en_minutos, reenviar_en_segundos }   (the same answer for any valid number: it never says if the number has an account)
++ *     422 { error: 'numero_invalido' } · 429 { error: 'demasiados_pedidos' } · 502/503 { error: 'no_se_pudo_enviar' }
++ *   POST <base>/verificar-codigo  { pedido, codigo }
++ *     200 { url, vence_en_minutos }                            (a link of one use: https, a name and not an address, no user, no odd port)
++ *     400 { error: 'codigo_incorrecto', intentos_restantes } · 410 { error: 'codigo_vencido' }
++ *     423/429 { error: 'intentos_agotados' } · 409 { error: 'cupo_agotado' }   (the day's cap is answered here, once the code is proven, and not before)
++ */
++
++/** The public dial codes (ITU) of the countries the web lists. `otro` has none: whoever is there writes the number with its `+`. */
++export const PREFIJOS: Record<string, string> = {
++  py: '595',
++  br: '55',
++  mx: '52',
++  ar: '54',
++  co: '57',
++  es: '34',
++  us: '1',
++  cl: '56',
++  pe: '51',
++  ec: '593',
++  uy: '598',
++  bo: '591',
++  cr: '506',
++}
++
++/**
++ * The number as the service wants it: digits only, with the country code, 8 to 15 of them (the rule of the assistant's sender). Written with a `+` (or `00`) it
++ * is taken as it was written, whatever the selected country; otherwise the country's code goes in front and the leading zeros (the «0» that is
++ * dialled inside a country and is not part of the number) are dropped. It does not know each country's rules and does not pretend to: whether the
++ * number is a real one is the service's to say (the Brazilian ninth digit, for instance, is the service's too).
++ */
++export function numeroParaElServicio(prefijo: string | null, escrito: string): string | null {
++  const t = escrito.trim()
++  const internacional = t.startsWith('+') || t.startsWith('00')
++  let digitos = t.replace(/\D/g, '')
++  if (internacional) {
++    if (t.startsWith('00')) digitos = digitos.slice(2)
++  } else {
++    if (!prefijo) return null
++    digitos = prefijo + digitos.replace(/^0+/, '')
++  }
++  return /^[1-9]\d{7,14}$/.test(digitos) ? digitos : null
++}
++
++/** The six digits of the code, out of whatever was written or pasted (spaces, dashes). */
++export const soloCodigo = (escrito: string): string => escrito.replace(/\D/g, '').slice(0, 6)
++
++/**
++ * The address of one call. The base is a path of this same domain (`/entrada-zychat`) or an `https://` address; anything else (empty, `http://`, a
++ * scheme-less name, a double slash that would make it another host) gives `null` and the piece does not draw: it never calls a guessed address.
++ */
++export function direccionDelServicio(base: string, llamada: 'pedir-codigo' | 'verificar-codigo'): string | null {
++  const b = base.trim().replace(/\/+$/, '')
++  if (!b) return null
++  if (b.startsWith('/')) return b.startsWith('//') ? null : `${b}/${llamada}`
++  if (!/^https:\/\/[^\s/?#]+/.test(b)) return null
++  return `${b}/${llamada}`
++}
++
++/**
++ * The link the service gives for ZyChat, or `null`. The same rules the assistant's side applies to it (T01): `https`, a domain name (not an IP address, not
++ * `localhost`), no user or password in it, no port (or 443), only printable ASCII and at most 2048 characters. What does not pass is not followed.
++ */
++export function enlaceDeZychatSeguro(valor: unknown): string | null {
++  if (typeof valor !== 'string' || valor.length === 0 || valor.length > 2048 || !/^[\x21-\x7e]+$/.test(valor)) return null
++  let u: URL
++  try {
++    u = new URL(valor)
++  } catch {
++    return null
++  }
++  if (u.protocol !== 'https:' || u.username || u.password) return null
++  if (u.port && u.port !== '443') return null
++  const h = u.hostname.toLowerCase()
++  if (h === 'localhost' || h.endsWith('.localhost') || h.includes(':') || h.startsWith('[')) return null
++  // A name has dots and ends in letters (`xn--` for the international ones): `1.2.3.4` and `127.1` do not.
++  if (!/^[a-z0-9-]+(\.[a-z0-9-]+)*\.(?:[a-z]{2,}|xn--[a-z0-9-]+)$/.test(h)) return null
++  return u.href
++}
++
++export type Respuesta = { estado: number; cuerpo: Record<string, unknown> | null }
++
++export type ResultadoDelPedido =
++  | { tipo: 'pedido'; pedido: string; reenviarEn: number }
++  | { tipo: 'numero' }
++  | { tipo: 'tope' }
++  | { tipo: 'cupo' }
++  | { tipo: 'fallo' }
++
++export type ResultadoDeLaVerificacion =
++  | { tipo: 'enlace'; url: string }
++  | { tipo: 'incorrecto'; quedan: number | null }
++  | { tipo: 'vencido' }
++  | { tipo: 'agotado' }
++  | { tipo: 'cupo' }
++  | { tipo: 'fallo' }
++
++const texto = (v: unknown): string | null => (typeof v === 'string' && v.length > 0 && v.length <= 256 ? v : null)
++const entero = (v: unknown): number | null => (typeof v === 'number' && Number.isFinite(v) && v >= 0 ? Math.floor(v) : null)
++
++/** The answer to «send me the code». A wait the service names is kept between 5 s and 10 min; with none, it is a minute. */
++export function leerElPedido({ estado, cuerpo }: Respuesta): ResultadoDelPedido {
++  const error = texto(cuerpo?.error)
++  if (error === 'numero_invalido' || estado === 422) return { tipo: 'numero' }
++  if (error === 'demasiados_pedidos' || estado === 429) return { tipo: 'tope' }
++  if (error === 'cupo_agotado' || estado === 409) return { tipo: 'cupo' }
++  if (estado >= 200 && estado < 300 && !error) {
++    const pedido = texto(cuerpo?.pedido)
++    if (!pedido) return { tipo: 'fallo' }
++    const espera = entero(cuerpo?.reenviar_en_segundos)
++    return { tipo: 'pedido', pedido, reenviarEn: espera === null ? 60 : Math.min(600, Math.max(5, espera)) }
++  }
++  return { tipo: 'fallo' }
++}
++
++/** The answer to «here is the code». The word the service gives wins over the number of the status; with no word, the status says. */
++export function leerLaVerificacion({ estado, cuerpo }: Respuesta): ResultadoDeLaVerificacion {
++  const error = texto(cuerpo?.error)
++  if (error === 'cupo_agotado') return { tipo: 'cupo' }
++  if (error === 'codigo_vencido') return { tipo: 'vencido' }
++  if (error === 'intentos_agotados') return { tipo: 'agotado' }
++  if (error === 'codigo_incorrecto') {
++    const quedan = entero(cuerpo?.intentos_restantes)
++    return quedan === 0 ? { tipo: 'agotado' } : { tipo: 'incorrecto', quedan }
++  }
++  if (!error) {
++    if (estado >= 200 && estado < 300) {
++      const url = enlaceDeZychatSeguro(cuerpo?.url)
++      return url ? { tipo: 'enlace', url } : { tipo: 'fallo' }
++    }
++    if (estado === 409) return { tipo: 'cupo' }
++    if (estado === 410) return { tipo: 'vencido' }
++    if (estado === 423 || estado === 429) return { tipo: 'agotado' }
++  }
++  return { tipo: 'fallo' }
++}
+--- a/lib/entrada-zychat/textos.ts
++++ b/lib/entrada-zychat/textos.ts
+@@ -0,0 +1,168 @@
++import type { Locale } from '../i18n'
++
++/*
++ * «Probar ZyChat» · the words of the button and of the screen that asks for the number and the code.
++ *
++ * They are NOT in the dictionary: the screen exists only in a build with `URL_DE_ENTRADA_ZYCHAT` (lib/interruptores.ts), and a page built
++ * without it must not carry one of them. Show every phrase through `resolverTexto` (lib/pais), never raw: the Spanish ones are written
++ * for vos and carry `{{v:vos|tú}}` marks where the verb changes, and a few `{n}` / `{s}` that the screen fills in after that.
++ *
++ * Where the words come from. The ones marked PAQUETE are the ones the package of 21 December gives for the entry screens (annex «Las tres
++ * primeras pantallas», sections 1, 4 and 5: «son nuestros y van tal cual, en los tres idiomas»): they are copied as they are. The ones marked
++ * PROPIO are written here because the package does not have them (the page is the web's, not ZyChat's) and wait for the owner's reading.
++ * Portuguese is written for «você» and English plain, as in the package.
++ */
++export type TextosEntradaZychat = {
++  /** The button on the ZyChat page. PROPIO (the package says «Probar ZyChat» for the chat's button: the same name). */
++  boton: string
++  /** PAQUETE · the title and the line under it. */
++  titulo: string
++  bajada: string
++  /** PROPIO · the label of the country of the number, the empty choice (the country could not be known) and the line that says it is the code of that country that goes in front. */
++  campoPais: string
++  elegirPais: string
++  /** PAQUETE · the field of the number, the button and the line after sending. */
++  campoNumero: string
++  pedir: string
++  despues: string
++  /** PROPIO · the busy states, the label of the code, the button of the code and the way back to the number. */
++  enviando: string
++  campoCodigo: string
++  verificar: string
++  verificando: string
++  cambiarNumero: string
++  /** PAQUETE · «Mandarme otro» and the line that is always under the code. PROPIO · when «Mandarme otro» opens (`{s}` seconds). */
++  otro: string
++  otroEn: string
++  noLlego: string
++  escribirleAZymplo: string
++  /** PAQUETE (T02, «mensaje ya escrito de ese botón») · what the button writes in the chat for the person: the word the assistant answers to. */
++  mensajeEntrar: string
++  /** PAQUETE · what each error says. `{n}` is the number of tries left. PROPIO · the wrong code when the service gives no count, the number and the connection. */
++  vencido: string
++  incorrecto: string
++  incorrectoUno: string
++  incorrectoSinCuenta: string
++  agotado: string
++  tope: string
++  noSePudo: string
++  numeroInvalido: string
++  sinRed: string
++  /** PAQUETE · the day's cap. */
++  cupo: string
++  /** PROPIO · the link opening and the button if the browser did not go; the link the service gave that is not followed. */
++  abriendo: string
++  abrir: string
++  noAbre: string
++  /** PAQUETE · the new people. */
++  nuevaGente: string
++  empezarPorWhatsApp: string
++}
++
++export const ENTRADA_ZYCHAT: Record<Locale, TextosEntradaZychat> = {
++  es: {
++    boton: 'Probar ZyChat',
++    titulo: '{{v:Entrá|Entra}} a Zymplo',
++    bajada: 'Con tu número de WhatsApp.',
++    campoPais: 'País de tu número',
++    elegirPais: '{{v:Elegí|Elige}} tu país',
++    campoNumero: 'Tu número de WhatsApp',
++    pedir: '{{v:Mandame|Mándame}} el código',
++    despues: 'Si ese número ya usa Zymplo, te llegó un código de 6 números por WhatsApp. {{v:Escribilo|Escríbelo}} {{v:acá|aquí}}.',
++    enviando: 'Enviando…',
++    campoCodigo: 'Código de 6 números',
++    verificar: 'Entrar',
++    verificando: 'Comprobando…',
++    cambiarNumero: 'Cambiar el número',
++    otro: 'Mandarme otro',
++    otroEn: '{{v:Podés|Puedes}} pedir otro en {s} s',
++    noLlego: '¿No te llegó? {{v:Escribile|Escríbele}} «entrar» a Zymplo por WhatsApp y después {{v:tocá|toca}} «Mandarme otro».',
++    escribirleAZymplo: 'Escribirle a Zymplo',
++    mensajeEntrar: 'entrar',
++    vencido: 'Ese código ya venció. {{v:Pedí|Pide}} otro.',
++    incorrecto: 'Ese no es el código. Te quedan {n} intentos.',
++    incorrectoUno: 'Ese no es el código. Te queda 1 intento.',
++    incorrectoSinCuenta: 'Ese no es el código. {{v:Revisalo|Revísalo}} y {{v:probá|prueba}} de nuevo.',
++    agotado: 'Ese código ya no sirve. {{v:Pedí|Pide}} otro.',
++    tope: 'Ya pediste varios códigos. {{v:Probá|Prueba}} de nuevo en una hora, o {{v:escribile|escríbele}} a Zymplo por WhatsApp.',
++    noSePudo: 'No pudimos mandarte el código. {{v:Probá|Prueba}} de nuevo en un minuto.',
++    numeroInvalido: '{{v:Revisá|Revisa}} el número y {{v:probá|prueba}} de nuevo.',
++    sinRed: 'No pudimos conectar. {{v:Revisá|Revisa}} tu conexión y {{v:probá|prueba}} de nuevo.',
++    cupo: 'Hoy ya entró toda la gente que podemos atender bien. {{v:Probá|Prueba}} de nuevo mañana.',
++    abriendo: 'Abriendo ZyChat…',
++    abrir: 'Abrir ZyChat',
++    noAbre: 'No pudimos abrir ZyChat. {{v:Probá|Prueba}} de nuevo en un minuto.',
++    nuevaGente: '¿Todavía no {{v:usás|usas}} Zymplo?',
++    empezarPorWhatsApp: 'Empezar por WhatsApp',
++  },
++  pt: {
++    boton: 'Testar o ZyChat',
++    titulo: 'Entre no Zymplo',
++    bajada: 'Com seu número de WhatsApp.',
++    campoPais: 'País do seu número',
++    elegirPais: 'Escolha seu país',
++    campoNumero: 'Seu número de WhatsApp',
++    pedir: 'Me envie o código',
++    despues: 'Se esse número já usa o Zymplo, você recebeu um código de 6 números pelo WhatsApp. Digite aqui.',
++    enviando: 'Enviando…',
++    campoCodigo: 'Código de 6 números',
++    verificar: 'Entrar',
++    verificando: 'Verificando…',
++    cambiarNumero: 'Trocar o número',
++    otro: 'Enviar outro',
++    otroEn: 'Você pode pedir outro em {s} s',
++    noLlego: 'Não chegou? Escreva “entrar” para o Zymplo no WhatsApp e depois toque em “Enviar outro”.',
++    escribirleAZymplo: 'Escrever para o Zymplo',
++    mensajeEntrar: 'entrar',
++    vencido: 'Esse código já venceu. Peça outro.',
++    incorrecto: 'Esse não é o código. Você ainda tem {n} tentativas.',
++    incorrectoUno: 'Esse não é o código. Você ainda tem 1 tentativa.',
++    incorrectoSinCuenta: 'Esse não é o código. Confira e tente de novo.',
++    agotado: 'Esse código não vale mais. Peça outro.',
++    tope: 'Você já pediu vários códigos. Tente de novo em uma hora ou fale com o Zymplo pelo WhatsApp.',
++    noSePudo: 'Não conseguimos enviar o código. Tente de novo em um minuto.',
++    numeroInvalido: 'Confira o número e tente de novo.',
++    sinRed: 'Não conseguimos conectar. Confira sua conexão e tente de novo.',
++    cupo: 'Hoje já entrou todo mundo que conseguimos atender bem. Tente de novo amanhã.',
++    abriendo: 'Abrindo o ZyChat…',
++    abrir: 'Abrir o ZyChat',
++    noAbre: 'Não conseguimos abrir o ZyChat. Tente de novo em um minuto.',
++    nuevaGente: 'Ainda não usa o Zymplo?',
++    empezarPorWhatsApp: 'Começar pelo WhatsApp',
++  },
++  en: {
++    boton: 'Try ZyChat',
++    titulo: 'Sign in to Zymplo',
++    bajada: 'With your WhatsApp number.',
++    campoPais: 'Country of your number',
++    elegirPais: 'Choose your country',
++    campoNumero: 'Your WhatsApp number',
++    pedir: 'Send me the code',
++    despues: 'If that number already uses Zymplo, you got a 6-digit code on WhatsApp. Enter it here.',
++    enviando: 'Sending…',
++    campoCodigo: '6-digit code',
++    verificar: 'Sign in',
++    verificando: 'Checking…',
++    cambiarNumero: 'Change the number',
++    otro: 'Send another',
++    otroEn: 'You can ask for another in {s} s',
++    noLlego: 'Didn\'t get it? Send “sign in” to Zymplo on WhatsApp, then tap “Send another”.',
++    escribirleAZymplo: 'Message Zymplo',
++    mensajeEntrar: 'sign in',
++    vencido: 'That code has expired. Ask for a new one.',
++    incorrecto: 'That\'s not the code. You have {n} tries left.',
++    incorrectoUno: 'That\'s not the code. You have 1 try left.',
++    incorrectoSinCuenta: 'That\'s not the code. Check it and try again.',
++    agotado: 'That code no longer works. Ask for a new one.',
++    tope: 'You\'ve asked for several codes. Try again in an hour, or message Zymplo on WhatsApp.',
++    noSePudo: 'We couldn\'t send your code. Try again in a minute.',
++    numeroInvalido: 'Check the number and try again.',
++    sinRed: 'We couldn\'t connect. Check your connection and try again.',
++    cupo: 'Today we\'ve let in everyone we can look after well. Please try again tomorrow.',
++    abriendo: 'Opening ZyChat…',
++    abrir: 'Open ZyChat',
++    noAbre: 'We couldn\'t open ZyChat. Try again in a minute.',
++    nuevaGente: 'New to Zymplo?',
++    empezarPorWhatsApp: 'Start on WhatsApp',
++  },
++}
+--- a/components/entrada-zychat/probar-zychat.tsx
++++ b/components/entrada-zychat/probar-zychat.tsx
+@@ -0,0 +1,518 @@
++'use client'
++
++import { useEffect, useId, useRef, useState } from 'react'
++import { ArrowUpRight, ChevronDown, LoaderCircle, MessageCircle, X } from 'lucide-react'
++import {
++  direccionDelServicio,
++  leerElPedido,
++  leerLaVerificacion,
++  numeroParaElServicio,
++  PREFIJOS,
++  soloCodigo,
++  type Respuesta,
++} from '@/lib/entrada-zychat/servicio'
++import { ENTRADA_ZYCHAT, type TextosEntradaZychat } from '@/lib/entrada-zychat/textos'
++import { URL_DE_ENTRADA_ZYCHAT } from '@/lib/interruptores'
++import { PAIS_IDS, PAISES, resolverTexto } from '@/lib/pais'
++import { whatsappFor, whatsappWith } from '@/lib/products'
++import { actividadCreida } from '@/lib/soluciones/estado'
++import { cn } from '@/lib/utils'
++import { useSite } from '../site-provider'
++import s from './probar-zychat.module.css'
++
++/*
++ * «Probar ZyChat» · the button of the ZyChat page and the screen it opens: the WhatsApp number, the 6-digit code that arrives on WhatsApp, and
++ * the one-use link to ZyChat. It exists only in a build with `URL_DE_ENTRADA_ZYCHAT` (lib/interruptores.ts); without it nothing here is drawn
++ * and nothing of it is in the page. The service behind it is not the web's: this file only asks it two things (lib/entrada-zychat/servicio.ts
++ * has the contract) and shows what it answers.
++ *
++ * What it keeps: nothing. The number lives in this component's state while the screen is open and goes to the service and nowhere else: it is not
++ * written to the browser's storage, not to the address, not to the page's measurements. Closing the screen throws it away and cancels what was in flight.
++ *
++ * It is a real `<dialog>` that follows the sign (components/cartel.tsx): the title takes the focus when it opens, Tab does not leave it, Escape and the
++ * dark behind close it, and the focus goes back to the button. Every target is 48 px or taller; the fields are 16 px or larger (a phone does not zoom in on them).
++ * The states (sending, checking, wrong code, expired, too many codes, no connection, the day's cap) are told in text, not only in colour, and the errors are announced.
++ */
++
++const PRIMARIO =
++  'inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full bg-cta px-8 text-lg font-bold text-cta-foreground shadow-lift transition-transform duration-300 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ' + s.inactivo
++const SECUNDARIO =
++  'inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full border-2 border-foreground/35 px-5 py-2 text-center text-base font-bold text-foreground transition-colors duration-200 hover:bg-foreground/10 motion-reduce:transition-none ' + s.inactivo
++const CAMPO =
++  'flex items-center rounded-2xl border-2 border-foreground/35 bg-background ' + s.campo
++const ENLACE_CHICO = 'inline-flex min-h-12 items-center justify-center rounded-full px-3 text-center text-base leading-snug font-semibold underline underline-offset-4 hover:bg-foreground/10'
++const LEGAL = { es: 'https://zymplo.com/legal', pt: 'https://zymplo.com/pt/legal', en: 'https://zymplo.com/en/legal' } as const
++
++type Paso = 'numero' | 'codigo' | 'abriendo' | 'cupo'
++type Aviso = { clave: keyof TextosEntradaZychat; n?: number } | null
++
++/** The button, and the screen while it is open. Nothing at all without an address for the service. */
++export function ProbarZychat({ className }: { className?: string }) {
++  const { locale } = useSite()
++  const [abierto, setAbierto] = useState(false)
++  const boton = useRef<HTMLButtonElement>(null)
++  if (!direccionDelServicio(URL_DE_ENTRADA_ZYCHAT, 'pedir-codigo')) return null
++  return (
++    <>
++      <button
++        ref={boton}
++        type="button"
++        data-probar-zychat=""
++        aria-haspopup="dialog"
++        onClick={() => setAbierto(true)}
++        className={cn(
++          'inline-flex min-h-14 items-center gap-2 rounded-full bg-card px-6 text-base font-semibold text-foreground shadow-soft transition-transform duration-300 hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 max-[19.99rem]:px-4',
++          className,
++        )}
++      >
++        <MessageCircle className="size-5 text-primary" aria-hidden="true" />
++        {ENTRADA_ZYCHAT[locale].boton}
++      </button>
++      {abierto && (
++        <Pantalla
++          onCerrar={() => {
++            setAbierto(false)
++            boton.current?.focus({ preventScroll: true })
++          }}
++        />
++      )}
++    </>
++  )
++}
++
++function Pantalla({ onCerrar }: { onCerrar: () => void }) {
++  const { t, locale, pais } = useSite()
++  const x = ENTRADA_ZYCHAT[locale]
++  const r = (texto: string) => resolverTexto(texto, pais, locale)
++
++  const dialog = useRef<HTMLDialogElement>(null)
++  const titulo = useRef<HTMLHeadingElement>(null)
++  const campoPais = useRef<HTMLSelectElement>(null)
++  const campoNumero = useRef<HTMLInputElement>(null)
++  const campoCodigo = useRef<HTMLInputElement>(null)
++  const mensajeCupo = useRef<HTMLParagraphElement>(null)
++  const vivo = useRef(false)
++  const enCurso = useRef(false)
++  const corte = useRef<AbortController | null>(null)
++  const idTitulo = useId()
++  const idPais = useId()
++  const idNumero = useId()
++  const idCodigo = useId()
++  const idAviso = useId()
++  const idDespues = useId()
++  const idEspera = useId()
++
++  const [paso, setPaso] = useState<Paso>('numero')
++  // The country that is on screen when it opens, if the web knows its dial code; if not (`otro`), the person chooses (or writes the number with its «+»).
++  const [paisElegido, setPaisElegido] = useState(() => (PREFIJOS[pais] ? pais : ''))
++  const [numero, setNumero] = useState('')
++  const [codigo, setCodigo] = useState('')
++  const [pedido, setPedido] = useState('')
++  const [aviso, setAviso] = useState<Aviso>(null)
++  const [ocupado, setOcupado] = useState<'pidiendo' | 'verificando' | null>(null)
++  const [espera, setEspera] = useState(0)
++  const [enlace, setEnlace] = useState('')
++
++  const prefijo = paisElegido ? (PREFIJOS[paisElegido] ?? null) : null
++
++  useEffect(() => {
++    const dlg = dialog.current
++    if (!dlg) return
++    vivo.current = true
++    if (!dlg.open) dlg.showModal()
++    // The title takes the focus: a screen reader says the screen's name first, and Tab goes on from there.
++    titulo.current?.focus({ preventScroll: true })
++    return () => {
++      vivo.current = false
++      corte.current?.abort()
++      if (dlg.open) dlg.close()
++    }
++  }, [])
++
++  // «Mandarme otro» opens when the wait is over: one tick a second, nothing is announced on each one.
++  useEffect(() => {
++    if (espera <= 0) return
++    const id = window.setTimeout(() => setEspera((s) => s - 1), 1000)
++    return () => window.clearTimeout(id)
++  }, [espera])
++
++  // Each step puts the focus where the person goes on from.
++  useEffect(() => {
++    if (paso === 'codigo') campoCodigo.current?.focus({ preventScroll: true })
++    else if (paso === 'cupo') mensajeCupo.current?.focus({ preventScroll: true })
++  }, [paso])
++
++  const cerrar = () => dialog.current?.close()
++
++  /** Tab walks the screen and comes round to its start: it never leaves it. */
++  const trampa = (e: React.KeyboardEvent<HTMLDialogElement>) => {
++    if (e.key !== 'Tab') return
++    const dentro = [...e.currentTarget.querySelectorAll<HTMLElement>('a[href], button, select, input, [tabindex="0"]')].filter(
++      (el) => el.getClientRects().length > 0 && !(el as HTMLButtonElement).disabled,
++    )
++    if (!dentro.length) return
++    const primero = dentro[0]
++    const ultimo = dentro[dentro.length - 1]
++    const ahora = document.activeElement
++    if (e.shiftKey && (ahora === primero || ahora === titulo.current)) {
++      e.preventDefault()
++      ultimo.focus()
++    } else if (!e.shiftKey && ahora === ultimo) {
++      e.preventDefault()
++      primero.focus()
++    }
++  }
++
++  /** One call to the service: its status and its body, or `null` if it could not be reached in time (15 s) or was cancelled. */
++  const llamar = async (llamada: 'pedir-codigo' | 'verificar-codigo', cuerpo: Record<string, string>): Promise<Respuesta | null> => {
++    const direccion = direccionDelServicio(URL_DE_ENTRADA_ZYCHAT, llamada)
++    if (!direccion) return null
++    const control = new AbortController()
++    corte.current = control
++    const plazo = window.setTimeout(() => control.abort(), 15000)
++    try {
++      const res = await fetch(direccion, {
++        method: 'POST',
++        headers: { 'content-type': 'application/json', accept: 'application/json' },
++        body: JSON.stringify(cuerpo),
++        credentials: 'omit',
++        cache: 'no-store',
++        signal: control.signal,
++      })
++      let contenido: Record<string, unknown> | null = null
++      try {
++        const j: unknown = await res.json()
++        contenido = j && typeof j === 'object' && !Array.isArray(j) ? (j as Record<string, unknown>) : null
++      } catch {
++        contenido = null
++      }
++      return { estado: res.status, cuerpo: contenido }
++    } catch {
++      return null
++    } finally {
++      window.clearTimeout(plazo)
++    }
++  }
++
++  const pedirCodigo = async () => {
++    if (enCurso.current) return
++    const escribioInternacional = /^\s*(\+|00)/.test(numero)
++    if (!prefijo && !escribioInternacional) {
++      setAviso({ clave: 'elegirPais' })
++      campoPais.current?.focus()
++      return
++    }
++    const wa = numeroParaElServicio(prefijo, numero)
++    if (!wa) {
++      setAviso({ clave: 'numeroInvalido' })
++      campoNumero.current?.focus()
++      return
++    }
++    enCurso.current = true
++    setAviso(null)
++    setOcupado('pidiendo')
++    const rubro = actividadCreida()
++    const respuesta = await llamar('pedir-codigo', { wa_id: wa, idioma: locale, origen: 'web', ...(rubro ? { rubro } : {}) })
++    enCurso.current = false
++    if (!vivo.current) return
++    setOcupado(null)
++    if (!respuesta) return setAviso({ clave: 'sinRed' })
++    const res = leerElPedido(respuesta)
++    if (res.tipo === 'pedido') {
++      setPedido(res.pedido)
++      setCodigo('')
++      setEspera(res.reenviarEn)
++      setPaso('codigo')
++      // A second code asked for from the code step stays there: the focus goes back to the field.
++      if (paso === 'codigo') campoCodigo.current?.focus({ preventScroll: true })
++    } else if (res.tipo === 'cupo') setPaso('cupo')
++    else if (res.tipo === 'numero') {
++      setPaso('numero')
++      setAviso({ clave: 'numeroInvalido' })
++    } else setAviso({ clave: res.tipo === 'tope' ? 'tope' : 'noSePudo' })
++  }
++
++  const verificar = async (escrito: string) => {
++    if (enCurso.current || escrito.length !== 6) return
++    enCurso.current = true
++    setAviso(null)
++    setOcupado('verificando')
++    const respuesta = await llamar('verificar-codigo', { pedido, codigo: escrito })
++    enCurso.current = false
++    if (!vivo.current) return
++    setOcupado(null)
++    if (!respuesta) return setAviso({ clave: 'sinRed' })
++    const res = leerLaVerificacion(respuesta)
++    if (res.tipo === 'enlace') {
++      setEnlace(res.url)
++      setPaso('abriendo')
++      // The link is of one use and short: it is followed at once, in this tab. «Abrir ZyChat» stays on screen for a browser that did not go.
++      window.location.assign(res.url)
++      return
++    }
++    if (res.tipo === 'cupo') return setPaso('cupo')
++    setCodigo('')
++    if (res.tipo === 'incorrecto') setAviso({ clave: res.quedan === null ? 'incorrectoSinCuenta' : res.quedan === 1 ? 'incorrectoUno' : 'incorrecto', n: res.quedan ?? undefined })
++    else if (res.tipo === 'vencido' || res.tipo === 'agotado') {
++      setEspera(0)
++      setAviso({ clave: res.tipo === 'vencido' ? 'vencido' : 'agotado' })
++    } else setAviso({ clave: 'noAbre' })
++    campoCodigo.current?.focus({ preventScroll: true })
++  }
++
++  const textoDelAviso = aviso ? r(x[aviso.clave]).replace('{n}', String(aviso.n ?? '')) : ''
++  const hayAviso = !!aviso
++  const opciones = PAIS_IDS.filter((id) => PREFIJOS[id])
++  const estado = ocupado === 'pidiendo' ? x.enviando : ocupado === 'verificando' ? x.verificando : paso === 'abriendo' ? x.abriendo : ''
++
++  const avisoVisible = hayAviso && (
++    <p id={idAviso} role="alert" className="text-base leading-snug font-semibold text-pretty text-destructive">
++      {textoDelAviso}
++    </p>
++  )
++
++  return (
++    <dialog
++      ref={dialog}
++      // `data-cartel`: the links of this screen that go to the chat are its own, and the sign for computers (components/cartel.tsx) leaves them alone.
++      data-cartel=""
++      data-entrada-zychat=""
++      data-lenis-prevent=""
++      aria-labelledby={idTitulo}
++      onClose={onCerrar}
++      onKeyDown={trampa}
++      onClick={(e) => e.target === dialog.current && cerrar()}
++      className={cn('cartel theme-dark m-auto max-h-[calc(100dvh-1.5rem)] overflow-x-clip overflow-y-auto overscroll-contain rounded-[2rem] bg-background p-0 text-foreground ring-1 ring-foreground/20 backdrop:bg-black/65', s.pantalla)}
++    >
++      <div className="p-5 sm:p-8">
++        <div className="flex items-start justify-between gap-4">
++          <h2 id={idTitulo} ref={titulo} tabIndex={-1} className="font-display text-[clamp(1.75rem,3.4vw,2.375rem)] leading-[1.04] font-bold tracking-[-0.035em] text-balance outline-none">
++            {r(x.titulo)}
++          </h2>
++          <button type="button" onClick={cerrar} aria-label={t.cartel.close} className="flex size-12 shrink-0 items-center justify-center rounded-full bg-foreground/10 transition-colors hover:bg-foreground/20">
++            <X className="size-5" aria-hidden="true" />
++          </button>
++        </div>
++        {(paso === 'numero' || paso === 'codigo') && <p className="mt-2 text-base leading-snug text-pretty text-muted-foreground">{r(x.bajada)}</p>}
++
++        {/* What is happening, for whoever does not see it: said once when it starts, not on every tick. */}
++        <div role="status" aria-live="polite" className="sr-only">
++          {estado}
++        </div>
++
++        {paso === 'numero' && (
++          <form
++            noValidate
++            onSubmit={(e) => {
++              e.preventDefault()
++              void pedirCodigo()
++            }}
++            className="mt-5 flex flex-col gap-4"
++          >
++            <div className="flex flex-col gap-1.5">
++              <label htmlFor={idPais} className="text-base font-semibold">
++                {r(x.campoPais)}
++              </label>
++              {/* The arrow is drawn here and not by the browser: Safari ignores the height of a select that keeps its own look. */}
++              <div className="relative">
++                <select
++                  id={idPais}
++                  ref={campoPais}
++                  value={paisElegido}
++                  onChange={(e) => setPaisElegido(e.target.value)}
++                  className={cn('min-h-14 w-full rounded-2xl border-2 border-foreground/35 bg-background pr-12 pl-4 text-base text-foreground', s.selector)}
++                >
++                  {!paisElegido && <option value="">{r(x.elegirPais)}</option>}
++                  {opciones.map((id) => (
++                    <option key={id} value={id}>
++                      {PAISES[id].nombre[locale]} (+{PREFIJOS[id]})
++                    </option>
++                  ))}
++                </select>
++                <ChevronDown aria-hidden="true" className="pointer-events-none absolute top-1/2 right-4 size-5 -translate-y-1/2 text-muted-foreground" />
++              </div>
++            </div>
++            <div className="flex flex-col gap-1.5">
++              <label htmlFor={idNumero} className="text-base font-semibold">
++                {r(x.campoNumero)}
++              </label>
++              <div className={CAMPO}>
++                {prefijo && (
++                  <span aria-hidden="true" className="pl-4 text-lg font-semibold text-muted-foreground tabular-nums">
++                    +{prefijo}
++                  </span>
++                )}
++                <input
++                  id={idNumero}
++                  ref={campoNumero}
++                  type="tel"
++                  inputMode="tel"
++                  autoComplete="tel-national"
++                  value={numero}
++                  onChange={(e) => setNumero(e.target.value.slice(0, 24))}
++                  aria-invalid={hayAviso && (aviso?.clave === 'numeroInvalido' || undefined)}
++                  aria-describedby={hayAviso ? idAviso : undefined}
++                  className="min-h-14 w-full min-w-0 bg-transparent px-3 text-lg tabular-nums outline-none"
++                />
++              </div>
++            </div>
++            {avisoVisible}
++            <button type="submit" aria-disabled={ocupado === 'pidiendo'} aria-busy={ocupado === 'pidiendo'} className={PRIMARIO}>
++              {ocupado === 'pidiendo' ? (
++                <>
++                  <LoaderCircle className={cn('size-5', s.giro)} aria-hidden="true" />
++                  {x.enviando}
++                </>
++              ) : (
++                r(x.pedir)
++              )}
++            </button>
++            <p className="flex flex-wrap items-center justify-center gap-x-1 text-center text-base leading-snug text-muted-foreground">
++              {r(x.nuevaGente)}
++              <a href={whatsappFor('zymplo', locale, pais)} target="_blank" rel="noopener noreferrer" className={ENLACE_CHICO}>
++                {x.empezarPorWhatsApp}
++                <span className="sr-only"> {t.hero.newTab}</span>
++              </a>
++            </p>
++            <p className="flex flex-wrap items-center justify-center gap-x-1 text-center text-sm text-muted-foreground">
++              <a href={`${LEGAL[locale]}/privacy/`} target="_blank" rel="noopener noreferrer" className={cn(ENLACE_CHICO, 'text-sm')}>
++                {t.footer.legalItems.privacy}
++                <span className="sr-only"> {t.hero.newTab}</span>
++              </a>
++              <a href={`${LEGAL[locale]}/terms/`} target="_blank" rel="noopener noreferrer" className={cn(ENLACE_CHICO, 'text-sm')}>
++                {t.footer.legalItems.terms}
++                <span className="sr-only"> {t.hero.newTab}</span>
++              </a>
++            </p>
++          </form>
++        )}
++
++        {paso === 'codigo' && (
++          <form
++            noValidate
++            onSubmit={(e) => {
++              e.preventDefault()
++              void verificar(codigo)
++            }}
++            className="mt-5 flex flex-col gap-4"
++          >
++            <p id={idDespues} className="text-base leading-snug text-pretty">
++              {r(x.despues)}
++            </p>
++            <div className="flex flex-col gap-1.5">
++              <label htmlFor={idCodigo} className="text-base font-semibold">
++                {r(x.campoCodigo)}
++              </label>
++              <div className={CAMPO}>
++                <input
++                  id={idCodigo}
++                  ref={campoCodigo}
++                  type="text"
++                  inputMode="numeric"
++                  autoComplete="one-time-code"
++                  pattern="[0-9]*"
++                  value={codigo}
++                  onChange={(e) => {
++                    const c = soloCodigo(e.target.value)
++                    setCodigo(c)
++                    // The sixth digit sends it: nothing to press, and the button stays for whoever wants it.
++                    if (c.length === 6) void verificar(c)
++                  }}
++                  aria-invalid={hayAviso && (aviso?.clave === 'incorrecto' || aviso?.clave === 'incorrectoUno' || aviso?.clave === 'incorrectoSinCuenta' || undefined)}
++                  aria-describedby={[idDespues, hayAviso ? idAviso : ''].filter(Boolean).join(' ')}
++                  className={cn('min-h-16 w-full min-w-0 bg-transparent px-3 text-center font-bold tabular-nums outline-none', s.codigo)}
++                />
++              </div>
++            </div>
++            {avisoVisible}
++            <button type="submit" aria-disabled={ocupado === 'verificando' || codigo.length !== 6} aria-busy={ocupado === 'verificando'} className={PRIMARIO}>
++              {ocupado === 'verificando' ? (
++                <>
++                  <LoaderCircle className={cn('size-5', s.giro)} aria-hidden="true" />
++                  {x.verificando}
++                </>
++              ) : (
++                x.verificar
++              )}
++            </button>
++
++            <div className="flex flex-col gap-1">
++              <button
++                type="button"
++                aria-disabled={espera > 0 || ocupado !== null}
++                aria-describedby={espera > 0 ? idEspera : undefined}
++                onClick={() => {
++                  if (espera > 0 || ocupado) return
++                  void pedirCodigo()
++                }}
++                className={SECUNDARIO}
++              >
++                {ocupado === 'pidiendo' ? (
++                  <>
++                    <LoaderCircle className={cn('size-5', s.giro)} aria-hidden="true" />
++                    {x.enviando}
++                  </>
++                ) : (
++                  x.otro
++                )}
++              </button>
++              {espera > 0 && (
++                <p id={idEspera} className="text-center text-sm text-muted-foreground tabular-nums">
++                  {r(x.otroEn).replace('{s}', String(espera))}
++                </p>
++              )}
++            </div>
++
++            {/* Always here, under the code: the screen cannot know whether the code arrived. */}
++            <div className={cn('flex flex-col gap-2 rounded-2xl p-4', s.aviso)}>
++              <p className="text-base leading-snug text-pretty">{r(x.noLlego)}</p>
++              <a href={whatsappWith(x.mensajeEntrar, locale, pais)} target="_blank" rel="noopener noreferrer" className={SECUNDARIO}>
++                {x.escribirleAZymplo}
++                <span className="sr-only"> {t.hero.newTab}</span>
++                <ArrowUpRight className="size-5" aria-hidden="true" />
++              </a>
++            </div>
++
++            <button
++              type="button"
++              onClick={() => {
++                setPaso('numero')
++                setAviso(null)
++                setCodigo('')
++                setPedido('')
++                window.setTimeout(() => campoNumero.current?.focus({ preventScroll: true }), 0)
++              }}
++              className={cn(ENLACE_CHICO, 'self-center')}
++            >
++              {x.cambiarNumero}
++            </button>
++          </form>
++        )}
++
++        {paso === 'abriendo' && (
++          <div className="mt-5 flex flex-col gap-4">
++            <p className="flex items-center gap-2 text-lg font-semibold">
++              <LoaderCircle className={cn('size-5', s.giro)} aria-hidden="true" />
++              {x.abriendo}
++            </p>
++            <a href={enlace} className={PRIMARIO}>
++              {x.abrir}
++              <ArrowUpRight className="size-5" aria-hidden="true" />
++            </a>
++          </div>
++        )}
++
++        {paso === 'cupo' && (
++          <div className="mt-5 flex flex-col gap-4">
++            <p ref={mensajeCupo} tabIndex={-1} className="text-lg leading-snug font-semibold text-pretty outline-none">
++              {r(x.cupo)}
++            </p>
++            <button type="button" onClick={cerrar} className={SECUNDARIO}>
++              {t.cartel.close}
++            </button>
++          </div>
++        )}
++      </div>
++    </dialog>
++  )
++}
+--- a/components/entrada-zychat/probar-zychat.module.css
++++ b/components/entrada-zychat/probar-zychat.module.css
+@@ -0,0 +1,62 @@
++/*
++ * «Probar ZyChat» · the few rules this screen has of its own.
++ *
++ * They are here and not in utility classes on purpose: the page is built with the piece off by default, and a utility used only by a piece that is off would still be
++ * written into the stylesheet of every page (the stylesheet is made from every file of the project, whether the page carries it or not). A CSS module travels with the
++ * component: a page built without the component has none of these rules. The colours are the site's own (`--primary`, `--foreground`), so the dark sign and the theme
++ * of the visitor decide them, as in the rest of the web.
++ */
++
++/* The screen: a little narrower than the sign for the three ways in, since it only holds a number or a code. */
++.pantalla {
++  width: min(30rem, calc(100% - 1.5rem));
++}
++
++/* A field with the border and ring of focus around the whole box (the number is a prefix and an input in one box). */
++.campo:focus-within {
++  border-color: var(--primary);
++  box-shadow: 0 0 0 2px color-mix(in oklab, var(--primary) 40%, transparent);
++}
++
++/* The code: big, spaced, easy to check against the phone. */
++.codigo {
++  font-size: 1.875rem;
++  line-height: 2.25rem;
++  letter-spacing: 0.5em;
++}
++
++/* The line that says what to do if the code did not arrive. */
++.aviso {
++  background-color: color-mix(in oklab, var(--foreground) 5%, transparent);
++}
++
++/* A button that is not available now (the code is not complete, the wait is not over) or is working: it says so to the pointer; the words say it to everyone. */
++.inactivo[aria-disabled='true'] {
++  cursor: not-allowed;
++  opacity: 0.7;
++}
++.inactivo[aria-busy='true'] {
++  cursor: wait;
++  opacity: 1;
++}
++
++/* The turning mark of «sending» and «checking»: it does not turn for whoever asked for less motion. */
++.giro {
++  animation: giro 1s linear infinite;
++}
++@keyframes giro {
++  to {
++    transform: rotate(360deg);
++  }
++}
++@media (prefers-reduced-motion: reduce) {
++  .giro {
++    animation: none;
++  }
++}
++
++/* The country list: the browser's own arrow and its own height go; the web draws both (Safari keeps the control at its own height otherwise). */
++.selector {
++  appearance: none;
++  -webkit-appearance: none;
++}
+--- a/herramientas/v2/verificacion/entrada_zychat.mjs
++++ b/herramientas/v2/verificacion/entrada_zychat.mjs
+@@ -0,0 +1,595 @@
++// Prueba en un navegador de verdad de «Probar ZyChat» (la pantalla del número y del código de la página de ZyChat), contra el doble de prueba del servicio.
++// uso: [PLAYWRIGHT_INDEX=<ruta a playwright/index.mjs>] node entrada_zychat.mjs <base con la pieza encendida> <base con la pieza apagada> <carpeta para las capturas>
++//      (la encendida se arma con NEXT_PUBLIC_URL_DE_ENTRADA_ZYCHAT=/entrada-zychat-prueba y se sirve con servicio_de_prueba_zychat.mjs; la apagada, sin ella)
++//      MOTOR=webkit usa el motor de Safari.   TIEMPO=1 prueba también el corte a los 15 s (tarda 17 s más).
++// Mide: el botón y su tamaño; el recorrido número → código → enlace; cada estado (cargando, error de red, número malo, tope de pedidos, envío fallido, código incorrecto con su cuenta,
++// vencido, agotado, cupo del día, enlace malo); la voz de cada país (vos / tú / você / inglés); 390 y 320 px; objetivos de 44 px; teclado, foco y Escape; contraste; movimiento reducido;
++// que no guarda el número en ningún lado; que lo único que sale del navegador es hacia el servicio; que el cartel de las computadoras no se mete; y que apagado no hay nada.
++// Sale 0 si todo pasa y 1 si algo falla.
++// Playwright: el paquete `playwright` si está instalado donde se corre, o el archivo `index.mjs` de su instalación en la variable PLAYWRIGHT_INDEX.
++const { chromium, webkit } = await import(process.env.PLAYWRIGHT_INDEX ?? 'playwright')
++import fs from 'node:fs'
++import path from 'node:path'
++
++const [ON, OFF, CAPTURAS] = process.argv.slice(2)
++const MOTOR = process.env.MOTOR === 'webkit' ? webkit : chromium
++if (!ON || !OFF || !CAPTURAS) {
++  console.log('uso: node entrada_zychat.mjs <base encendida> <base apagada> <carpeta de capturas>')
++  process.exit(2)
++}
++fs.mkdirSync(CAPTURAS, { recursive: true })
++
++let casos = 0
++let fallos = 0
++const nombresFallidos = []
++const check = (nombre, ok, detalle = '') => {
++  casos++
++  if (!ok) {
++    fallos++
++    nombresFallidos.push(nombre)
++  }
++  console.log(`${ok ? 'OK    ' : 'FALLA '} ${nombre}${!ok && detalle ? `  ← ${String(detalle).slice(0, 300)}` : ''}`)
++}
++const igual = (nombre, real, esperado) => check(nombre, JSON.stringify(real) === JSON.stringify(esperado), `esperado ${JSON.stringify(esperado)} · real ${JSON.stringify(real)}`)
++
++const escapar = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
++const base = (b) => b.replace(/\/+$/, '')
++const NUMERO = '0981 000 000' // de mentira: lo que el servicio recibe es 595 y 12 cifras, y no se guarda
++const DIGITOS = '981000000'
++
++const PERFILES = {
++  py: { locale: 'es-PY', timezoneId: 'America/Asuncion', ruta: '/es/zychat/' },
++  ar: { locale: 'es-AR', timezoneId: 'America/Argentina/Buenos_Aires', ruta: '/es/zychat/' },
++  mx: { locale: 'es-MX', timezoneId: 'America/Mexico_City', ruta: '/es/zychat/' },
++  co: { locale: 'es-CO', timezoneId: 'America/Bogota', ruta: '/es/zychat/' },
++  br: { locale: 'pt-BR', timezoneId: 'America/Sao_Paulo', ruta: '/pt/zychat/' },
++  us: { locale: 'en-US', timezoneId: 'America/New_York', ruta: '/en/zychat/' },
++  otro: { locale: 'en-NZ', timezoneId: 'Pacific/Auckland', ruta: '/en/zychat/' },
++}
++
++const lanzado = await MOTOR.launch({ args: MOTOR === chromium ? ['--use-mock-keychain', '--password-store=basic'] : [] })
++
++/** Una página nueva, con su registro de errores y de lo que sale del navegador. */
++async function nueva(perfil, opciones = {}) {
++  const p = PERFILES[perfil]
++  const ctx = await lanzado.newContext({
++    locale: p.locale,
++    timezoneId: p.timezoneId,
++    viewport: opciones.viewport ?? { width: 390, height: 844 },
++    reducedMotion: opciones.reducedMotion ?? 'no-preference',
++    deviceScaleFactor: 2,
++  })
++  const page = await ctx.newPage()
++  const errores = []
++  const salidas = []
++  const dominio = new URL(ON).host
++  page.on('pageerror', (e) => errores.push(`pageerror: ${e.message}`))
++  page.on('console', (m) => {
++    // Un 4xx o 5xx del servicio que se prueba a propósito escribe una línea de red en la consola: no es un error de la página.
++    if (m.type() === 'error' && !/Failed to load resource|net::ERR/.test(m.text())) errores.push(`console: ${m.text()}`)
++  })
++  page.on('request', (r) => {
++    const u = new URL(r.url())
++    if (u.host !== dominio) salidas.push(`${r.method()} ${u.host}`)
++  })
++  await ctx.route('https://zychat.example.com/**', (r) => r.fulfill({ status: 200, contentType: 'text/html', body: '<h1>ZyChat de prueba</h1>' }))
++  await ctx.route(/^https:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\//, (r) => r.fulfill({ status: 200, contentType: 'text/html', body: '<h1>WhatsApp de prueba</h1>' }))
++  return { page, ctx, errores, salidas, perfil }
++}
++
++const servicio = async (b, ruta, cuerpo) => fetch(base(b) + ruta, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(cuerpo ?? {}) }).then((r) => r.json())
++const reiniciar = (b) => servicio(b, '/__reiniciar')
++const forzar = (b, llamada, respuestas) => servicio(b, '/__cola', { llamada, respuestas })
++const registro = (b) => fetch(base(b) + '/__registro').then((r) => r.json())
++
++async function abrirPantalla(t, b = ON) {
++  await t.page.goto(base(b) + PERFILES[t.perfil].ruta, { waitUntil: 'networkidle' })
++  const boton = t.page.locator('[data-probar-zychat]')
++  await boton.waitFor({ state: 'visible' })
++  // El desborde que la página ya tenía antes de abrir nada (a 320 px el resto de la web se pasa unos píxeles: no es de esta pieza).
++  t.baseScroll = await t.page.evaluate(() => document.documentElement.scrollWidth)
++  await boton.click()
++  const dialogo = t.page.locator('dialog[data-entrada-zychat]')
++  await dialogo.waitFor({ state: 'visible' })
++  return { boton, dialogo }
++}
++
++/** Escribe el número y toca el botón de pedir. */
++async function pedir(t, numero = NUMERO, botonNombre = /^(Mandame|Mándame) el código|Me envie o código|Send me the code/) {
++  const campo = t.page.locator('dialog[data-entrada-zychat] input[type="tel"]')
++  await campo.fill(numero)
++  await t.page.getByRole('button', { name: botonNombre }).click()
++}
++
++/** El aviso de la pantalla (la página trae otro `role="alert"`, el del anunciador de rutas de Next: no es éste). */
++const alerta = (t) => t.page.locator('dialog[data-entrada-zychat] [role="alert"]')
++const textoDe = (t) => t.page.locator('dialog[data-entrada-zychat]').innerText()
++const hayTexto = async (t, texto) => (await textoDe(t)).includes(texto)
++const enfocado = (t) => t.page.evaluate(() => { const e = document.activeElement; return e ? `${e.tagName.toLowerCase()}${e.id ? '#' : ''}${e.hasAttribute('data-probar-zychat') ? '[boton]' : ''}` : '' })
++const dentro = (t) => t.page.evaluate(() => !!document.activeElement?.closest('dialog[data-entrada-zychat]'))
++// En Safari el Tab, por defecto, sólo recorre los campos (no botones ni enlaces) y después sale a la barra del navegador: el foco queda en el cuerpo. Lo que no puede pasar nunca es que caiga en la página de atrás.
++const dentroOEnElCuerpo = (t) => t.page.evaluate(() => { const e = document.activeElement; return !e || e === document.body || !!e.closest('dialog[data-entrada-zychat]') })
++const captura = (t, nombre) => t.page.locator('dialog[data-entrada-zychat]').screenshot({ path: path.join(CAPTURAS, `${nombre}.png`), animations: 'disabled' }).catch(() => {})
++
++/** Contraste (WCAG) del texto de un elemento contra el primer fondo opaco que tenga por detrás. null si el navegador no da el color en una forma que se sepa leer. */
++const contraste = (t, selector) =>
++  t.page.evaluate((sel) => {
++    const el = document.querySelector(sel)
++    if (!el) return null
++    const leer = (c) => {
++      let m = c.match(/^rgba?\(([^)]+)\)$/)
++      if (m) {
++        const p = m[1].split(/[ ,/]+/).filter(Boolean).map(Number)
++        return { r: p[0], g: p[1], b: p[2], a: p[3] ?? 1 }
++      }
++      m = c.match(/^color\(srgb ([^)]+)\)$/)
++      if (m) {
++        const p = m[1].split(/[ /]+/).filter(Boolean).map(Number)
++        return { r: p[0] * 255, g: p[1] * 255, b: p[2] * 255, a: p[3] ?? 1 }
++      }
++      return null
++    }
++    const lum = ({ r, g, b }) => {
++      const f = (v) => ((v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)
++      return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b)
++    }
++    const texto = leer(getComputedStyle(el).color)
++    let fondo = null
++    for (let n = el; n; n = n.parentElement) {
++      const c = leer(getComputedStyle(n).backgroundColor)
++      if (c && c.a >= 0.99) {
++        fondo = c
++        break
++      }
++    }
++    if (!texto || !fondo) return null
++    const a = lum(texto)
++    const b = lum(fondo)
++    return Math.round(((Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05)) * 100) / 100
++  }, selector)
++
++/** Los objetivos tocables de la pantalla y cuáles miden menos de 44 px. */
++const objetivos = (t) =>
++  t.page.evaluate(() => {
++    const d = document.querySelector('dialog[data-entrada-zychat]')
++    const malos = []
++    let total = 0
++    for (const el of d.querySelectorAll('button, a[href], input, select')) {
++      const r = el.getBoundingClientRect()
++      if (r.width === 0 && r.height === 0) continue
++      total++
++      if (r.height < 44 || r.width < 44) malos.push(`${el.tagName.toLowerCase()} ${Math.round(r.width)}x${Math.round(r.height)} «${(el.innerText || el.getAttribute('aria-label') || '').slice(0, 30)}»`)
++    }
++    return { total, malos }
++  })
++
++const sinDesborde = (t) =>
++  t.page.evaluate((base) => {
++    const d = document.querySelector('dialog[data-entrada-zychat]')
++    const r = d.getBoundingClientRect()
++    return { dialogo: d.scrollWidth <= d.clientWidth + 1, pagina: document.documentElement.scrollWidth <= Math.max(window.innerWidth + 1, base), dentroDeLaVista: r.left >= 0 && r.right <= window.innerWidth + 0.5 }
++  }, t.baseScroll ?? 0)
++
++try {
++  // ───────────────────────────── 1 · Paraguay, 390 px: el recorrido entero
++  console.log('\n— 1 · es · Paraguay · 390 px · el recorrido entero')
++  await reiniciar(ON)
++  {
++    const t = await nueva('py')
++    const { boton, dialogo } = await abrirPantalla(t)
++    const caja = await boton.boundingBox()
++    check('botón «Probar ZyChat» a la vista y de 44 px o más', !!caja && caja.height >= 44 && caja.width >= 44, JSON.stringify(caja))
++    check('el botón dice «Probar ZyChat»', (await boton.innerText()).trim() === 'Probar ZyChat')
++    check('el cuadro abre y tiene nombre «Entrá a Zymplo»', await t.page.getByRole('dialog', { name: 'Entrá a Zymplo' }).isVisible())
++    check('el foco está en el título al abrir', (await t.page.evaluate(() => document.activeElement?.tagName)) === 'H2')
++    check('la bajada es la del paquete', await hayTexto(t, 'Con tu número de WhatsApp.'))
++    igual('el país ya está elegido por la zona horaria (Paraguay)', await t.page.getByLabel('País de tu número').inputValue(), 'py')
++    check('se ve el +595 junto al número', await hayTexto(t, '+595'))
++    await captura(t, '01-numero-es-py')
++    check('sin desborde a 390 px', Object.values(await sinDesborde(t)).every(Boolean), JSON.stringify(await sinDesborde(t)))
++    const o1 = await objetivos(t)
++    check(`todos los objetivos de la pantalla del número miden 44 px o más (${o1.total} medidos)`, o1.total > 0 && o1.malos.length === 0, o1.malos.join(' | '))
++
++    await pedir(t)
++    await t.page.getByLabel('Código de 6 números').waitFor({ state: 'visible' })
++    const reg1 = await registro(ON)
++    igual('el servicio recibe un solo pedido', reg1.length, 1)
++    igual('el número le llega con el 595 y sin el 0 (12 cifras, empieza por 595)', reg1[0]?.cuerpo?.wa_id, { largo: 12, inicio: '595' })
++    igual('le llega el idioma y de dónde viene', [reg1[0]?.cuerpo?.idioma, reg1[0]?.cuerpo?.origen], ['es', 'web'])
++    check('va como JSON', /application\/json/.test(reg1[0]?.tipo ?? ''))
++    check('no manda nada más que wa_id, idioma, origen (y rubro si lo hay)', Object.keys(reg1[0]?.cuerpo ?? {}).every((k) => ['wa_id', 'idioma', 'origen', 'rubro'].includes(k)), JSON.stringify(Object.keys(reg1[0]?.cuerpo ?? {})))
++    check('el foco pasa al campo del código', (await t.page.evaluate(() => document.activeElement?.getAttribute('autocomplete'))) === 'one-time-code')
++    check('el texto de después de enviar es el del paquete (vos)', await hayTexto(t, 'Si ese número ya usa Zymplo, te llegó un código de 6 números por WhatsApp. Escribilo acá.'))
++    check('«¿No te llegó?» está siempre (vos)', await hayTexto(t, '¿No te llegó? Escribile «entrar» a Zymplo por WhatsApp y después tocá «Mandarme otro».'))
++    const otro = t.page.getByRole('button', { name: /Mandarme otro/ })
++    igual('«Mandarme otro» arranca no disponible', await otro.getAttribute('aria-disabled'), 'true')
++    check('dice en cuánto se habilita', /Podés pedir otro en \d+ s/.test(await textoDe(t)))
++    await captura(t, '02-codigo-es-py')
++    const o2 = await objetivos(t)
++    check(`todos los objetivos de la pantalla del código miden 44 px o más (${o2.total} medidos)`, o2.total > 0 && o2.malos.length === 0, o2.malos.join(' | '))
++    check('sin desborde en la pantalla del código', Object.values(await sinDesborde(t)).every(Boolean))
++    check('el campo del código es numérico y de un solo uso', (await t.page.getByLabel('Código de 6 números').getAttribute('inputmode')) === 'numeric')
++    // un clic en «Mandarme otro» mientras no se habilita no manda nada
++    await otro.click({ force: true })
++    igual('tocar «Mandarme otro» antes de tiempo no pide nada', (await registro(ON)).length, 1)
++
++    // el código se equivoca
++    const campoCodigo = t.page.getByLabel('Código de 6 números')
++    for (const [i, esperado] of ['Ese no es el código. Te quedan 4 intentos.', 'Ese no es el código. Te quedan 3 intentos.', 'Ese no es el código. Te quedan 2 intentos.', 'Ese no es el código. Te queda 1 intento.'].entries()) {
++      await campoCodigo.fill(`00000${i + 1}`)
++      await alerta(t).filter({ hasText: 'Ese no es el código' }).waitFor()
++      check(`código incorrecto n.º ${i + 1}: «${esperado}»`, (await alerta(t).innerText()) === esperado, await alerta(t).innerText())
++      if (i === 0) await captura(t, '03-codigo-incorrecto-es-py')
++      igual(`después del n.º ${i + 1} el campo queda vacío y con el foco`, [await campoCodigo.inputValue(), await dentro(t)], ['', true])
++    }
++    await campoCodigo.fill('000009')
++    await alerta(t).filter({ hasText: 'ya no sirve' }).waitFor()
++    check('el quinto error: «Ese código ya no sirve. Pedí otro.»', (await alerta(t).innerText()) === 'Ese código ya no sirve. Pedí otro.')
++    await captura(t, '04-codigo-agotado-es-py')
++    igual('con el código agotado «Mandarme otro» se habilita al instante', await otro.getAttribute('aria-disabled'), 'false')
++    await otro.click()
++    await t.page.getByText(/Podés pedir otro en \d+ s/).waitFor()
++    igual('pide otro código: son dos pedidos al servicio', (await registro(ON)).filter((x) => x.llamada === 'pedir-codigo').length, 2)
++    await campoCodigo.fill('123456')
++    await t.page.waitForURL(/zychat\.example\.com/)
++    check('con el código bueno se va al enlace que dio el servicio', t.page.url().startsWith('https://zychat.example.com/entrar'), t.page.url())
++    const reg2 = await registro(ON)
++    igual('las llamadas, en orden', reg2.map((x) => x.llamada), ['pedir-codigo', 'verificar-codigo', 'verificar-codigo', 'verificar-codigo', 'verificar-codigo', 'verificar-codigo', 'pedir-codigo', 'verificar-codigo'])
++    check('el pedido de la verificación es el del último pedir', reg2.at(-1)?.cuerpo?.pedido === 'pedido-de-prueba-2', JSON.stringify(reg2.at(-1)?.cuerpo))
++    check('la verificación sólo lleva pedido y código', Object.keys(reg2.at(-1)?.cuerpo ?? {}).sort().join() === 'codigo,pedido')
++
++    // lo que quedó en el navegador
++    t.page.goto = t.page.goto // (sin uso: la página ya salió; se mide en la parte de privacidad)
++    check('sin errores en la consola ni en la página', t.errores.length === 0, t.errores.join(' | '))
++    check('lo único que salió del dominio fue la ida al enlace de ZyChat', t.salidas.every((x) => /zychat\.example\.com/.test(x)), t.salidas.join(' | '))
++    await t.ctx.close()
++  }
++
++  // ───────────────────────────── 2 · los estados, uno por uno (Paraguay · 390 px)
++  console.log('\n— 2 · los estados')
++  const estados = [
++    {
++      nombre: 'tope de pedidos (429)',
++      llamada: 'pedir-codigo',
++      cola: [{ estado: 429, cuerpo: { error: 'demasiados_pedidos' } }],
++      espera: 'Ya pediste varios códigos. Probá de nuevo en una hora, o escribile a Zymplo por WhatsApp.',
++    },
++    { nombre: 'envío fallido (503)', llamada: 'pedir-codigo', cola: [{ estado: 503, cuerpo: { error: 'no_se_pudo_enviar' } }], espera: 'No pudimos mandarte el código. Probá de nuevo en un minuto.' },
++    { nombre: 'envío fallido sin cuerpo (502)', llamada: 'pedir-codigo', cola: [{ estado: 502, cuerpo: null }], espera: 'No pudimos mandarte el código. Probá de nuevo en un minuto.' },
++    { nombre: 'número rechazado por el servicio (422)', llamada: 'pedir-codigo', cola: [{ estado: 422, cuerpo: { error: 'numero_invalido' } }], espera: 'Revisá el número y probá de nuevo.' },
++  ]
++  for (const e of estados) {
++    await reiniciar(ON)
++    await forzar(ON, e.llamada, e.cola)
++    const t = await nueva('py')
++    await abrirPantalla(t)
++    await pedir(t)
++    await alerta(t).waitFor()
++    igual(`${e.nombre}`, await alerta(t).innerText(), e.espera)
++    check(`${e.nombre}: sigue en la pantalla del número y se puede volver a probar`, await t.page.getByLabel('Tu número de WhatsApp').isVisible())
++    if (e.nombre.startsWith('tope')) await captura(t, '05-tope-de-pedidos-es-py')
++    await t.ctx.close()
++  }
++  {
++    // cupo del día al verificar
++    await reiniciar(ON)
++    await forzar(ON, 'verificar-codigo', [{ estado: 409, cuerpo: { error: 'cupo_agotado' } }])
++    const t = await nueva('py')
++    await abrirPantalla(t)
++    await pedir(t)
++    await t.page.getByLabel('Código de 6 números').fill('123456')
++    await t.page.getByText('Hoy ya entró toda la gente que podemos atender bien. Probá de nuevo mañana.').waitFor()
++    check('cupo del día: el texto del paquete (vos)', true)
++    check('cupo del día: el foco queda en el mensaje', (await t.page.evaluate(() => document.activeElement?.tagName)) === 'P')
++    check('cupo del día: no ofrece pedir otro código ni promete escribir mañana', !(await hayTexto(t, 'Mandarme otro')) && !/te escribo/i.test(await textoDe(t)))
++    await captura(t, '06-cupo-del-dia-es-py')
++    await t.page.getByRole('button', { name: 'Cerrar' }).last().click()
++    await t.page.waitForFunction(() => !document.querySelector('dialog[data-entrada-zychat]'), null, { timeout: 3000 }).catch(() => {})
++    check('cupo del día: se cierra', !(await t.page.locator('dialog[data-entrada-zychat]').count()))
++    await t.ctx.close()
++  }
++  {
++    // código vencido
++    await reiniciar(ON)
++    await forzar(ON, 'verificar-codigo', [{ estado: 410, cuerpo: { error: 'codigo_vencido' } }])
++    const t = await nueva('py')
++    await abrirPantalla(t)
++    await pedir(t)
++    await t.page.getByLabel('Código de 6 números').fill('123456')
++    await alerta(t).filter({ hasText: 'venció' }).waitFor()
++    igual('código vencido', await alerta(t).innerText(), 'Ese código ya venció. Pedí otro.')
++    igual('código vencido: «Mandarme otro» queda disponible', await t.page.getByRole('button', { name: /Mandarme otro/ }).getAttribute('aria-disabled'), 'false')
++    await captura(t, '07-codigo-vencido-es-py')
++    await t.ctx.close()
++  }
++  {
++    // el servicio da un enlace que no se sigue
++    await reiniciar(ON)
++    await forzar(ON, 'verificar-codigo', [{ estado: 200, cuerpo: { url: 'http://zychat.example.com/entrar' } }])
++    const t = await nueva('py')
++    await abrirPantalla(t)
++    await pedir(t)
++    await t.page.getByLabel('Código de 6 números').fill('123456')
++    await alerta(t).filter({ hasText: 'No pudimos abrir ZyChat' }).waitFor()
++    igual('enlace no seguro: no se sigue y se avisa', await alerta(t).innerText(), 'No pudimos abrir ZyChat. Probá de nuevo en un minuto.')
++    check('enlace no seguro: la página no se movió', t.page.url().startsWith(base(ON)), t.page.url())
++    await t.ctx.close()
++  }
++  {
++    // sin conexión con el servicio
++    await reiniciar(ON)
++    const t = await nueva('py')
++    await abrirPantalla(t)
++    await t.ctx.route('**/entrada-zychat-prueba/**', (r) => r.abort('connectionrefused'))
++    await pedir(t)
++    await alerta(t).waitFor()
++    igual('sin conexión', await alerta(t).innerText(), 'No pudimos conectar. Revisá tu conexión y probá de nuevo.')
++    await captura(t, '08-sin-conexion-es-py')
++    await t.ctx.unroute('**/entrada-zychat-prueba/**')
++    await t.page.getByRole('button', { name: /Mandame el código/ }).click()
++    await t.page.getByLabel('Código de 6 números').waitFor()
++    check('sin conexión: al volver la red se puede seguir en la misma pantalla', true)
++    await t.ctx.close()
++  }
++  {
++    // cargando, y un doble toque no pide dos veces
++    await reiniciar(ON)
++    await forzar(ON, 'pedir-codigo', [{ estado: 202, cuerpo: { pedido: 'lento-1', reenviar_en_segundos: 60 }, demora: 1500 }])
++    const t = await nueva('py')
++    await abrirPantalla(t)
++    const campo = t.page.getByLabel('Tu número de WhatsApp')
++    await campo.fill(NUMERO)
++    const enviar = t.page.locator('dialog[data-entrada-zychat] button[type="submit"]')
++    await enviar.dblclick()
++    await t.page.getByRole('button', { name: /Enviando/ }).waitFor()
++    igual('cargando: el botón dice «Enviando…» y está ocupado', [(await enviar.innerText()).trim(), await enviar.getAttribute('aria-busy')], ['Enviando…', 'true'])
++    check('cargando: el foco no se pierde (sigue dentro del cuadro: en el botón, o en el campo donde estaba si el navegador no enfoca un botón al tocarlo, como Safari)', await dentro(t))
++    check('cargando: se anuncia a quien no ve', (await t.page.locator('dialog[data-entrada-zychat] [role="status"]').first().innerText()) === 'Enviando…')
++    await captura(t, '09-cargando-es-py')
++    await t.page.getByLabel('Código de 6 números').waitFor()
++    igual('doble toque: un solo pedido al servicio', (await registro(ON)).length, 1)
++    await t.ctx.close()
++  }
++  {
++    // el número malo no sale del navegador
++    await reiniciar(ON)
++    const t = await nueva('py')
++    await abrirPantalla(t)
++    await pedir(t, '12')
++    await alerta(t).waitFor()
++    igual('número demasiado corto', await alerta(t).innerText(), 'Revisá el número y probá de nuevo.')
++    check('número demasiado corto: el foco vuelve al campo y no se llamó al servicio', (await t.page.evaluate(() => document.activeElement?.getAttribute('type'))) === 'tel' && (await registro(ON)).length === 0)
++    igual('número demasiado corto: el campo está marcado como inválido', await t.page.getByLabel('Tu número de WhatsApp').getAttribute('aria-invalid'), 'true')
++    await t.ctx.close()
++  }
++  {
++    // país desconocido: se elige o se escribe con «+»
++    await reiniciar(ON)
++    const t = await nueva('otro')
++    await abrirPantalla(t)
++    igual('país desconocido: el país queda sin elegir', await t.page.getByLabel('Country of your number').inputValue(), '')
++    await pedir(t, '981000000', /Send me the code/)
++    await alerta(t).waitFor()
++    igual('país desconocido y sin «+»: pide elegir país', await alerta(t).innerText(), 'Choose your country')
++    check('país desconocido: el foco va al selector y no se llamó al servicio', (await t.page.evaluate(() => document.activeElement?.tagName)) === 'SELECT' && (await registro(ON)).length === 0)
++    await captura(t, '10-pais-desconocido-en')
++    await t.page.getByLabel('Your WhatsApp number').fill(['+', '595 981 000 000'].join(''))
++    await t.page.getByRole('button', { name: /Send me the code/ }).click()
++    await t.page.getByLabel('6-digit code').waitFor()
++    igual('con «+» se toma el número como se escribió', (await registro(ON))[0]?.cuerpo?.wa_id, { largo: 12, inicio: '595' })
++    await t.ctx.close()
++  }
++
++  // ───────────────────────────── 3 · la voz de cada país y de cada idioma
++  console.log('\n— 3 · la voz de cada país')
++  const voces = [
++    ['py', 'Entrá a Zymplo', 'Mandame el código', 'Escribilo acá.', 'Ya pediste varios códigos. Probá de nuevo en una hora, o escribile a Zymplo por WhatsApp.', '¿Todavía no usás Zymplo?'],
++    ['ar', 'Entrá a Zymplo', 'Mandame el código', 'Escribilo acá.', 'Ya pediste varios códigos. Probá de nuevo en una hora, o escribile a Zymplo por WhatsApp.', '¿Todavía no usás Zymplo?'],
++    ['mx', 'Entra a Zymplo', 'Mándame el código', 'Escríbelo aquí.', 'Ya pediste varios códigos. Prueba de nuevo en una hora, o escríbele a Zymplo por WhatsApp.', '¿Todavía no usas Zymplo?'],
++    ['co', 'Entra a Zymplo', 'Mándame el código', 'Escríbelo aquí.', 'Ya pediste varios códigos. Prueba de nuevo en una hora, o escríbele a Zymplo por WhatsApp.', '¿Todavía no usas Zymplo?'],
++    ['br', 'Entre no Zymplo', 'Me envie o código', 'Digite aqui.', 'Você já pediu vários códigos. Tente de novo em uma hora ou fale com o Zymplo pelo WhatsApp.', 'Ainda não usa o Zymplo?'],
++    ['us', 'Sign in to Zymplo', 'Send me the code', 'Enter it here.', "You've asked for several codes. Try again in an hour, or message Zymplo on WhatsApp.", 'New to Zymplo?'],
++  ]
++  for (const [perfil, titulo, boton, despues, , nueva_] of voces) {
++    await reiniciar(ON)
++    const t = await nueva(perfil)
++    const { boton: b } = await abrirPantalla(t)
++    const texto0 = await textoDe(t)
++    check(`${perfil}: título «${titulo}»`, texto0.includes(titulo), texto0.slice(0, 80))
++    check(`${perfil}: «${nueva_}»`, texto0.includes(nueva_))
++    check(`${perfil}: sin marcas sin resolver ({{ o }} o {n} o {s})`, !/\{\{|\}\}|\{n\}|\{s\}/.test(texto0))
++    await captura(t, `11-numero-${perfil}`)
++    check(`${perfil}: el botón de pedir dice «${boton}»`, texto0.includes(boton), texto0.slice(0, 160))
++    await pedir(t)
++    await t.page.locator('input[autocomplete="one-time-code"]').waitFor()
++    const texto1 = await textoDe(t)
++    check(`${perfil}: «${despues}»`, texto1.includes(despues), texto1.slice(0, 200))
++    check(`${perfil}: sin marcas sin resolver en el código`, !/\{\{|\}\}|\{n\}|\{s\}/.test(texto1))
++    await captura(t, `12-codigo-${perfil}`)
++    await t.ctx.close()
++    void b
++  }
++  {
++    // el tope, en cada voz (se fuerza el primer pedido en 429)
++    for (const [perfil, , , , tope] of voces) {
++      await reiniciar(ON)
++      await forzar(ON, 'pedir-codigo', [{ estado: 429, cuerpo: { error: 'demasiados_pedidos' } }])
++      const t = await nueva(perfil)
++      await abrirPantalla(t)
++      await pedir(t)
++      await alerta(t).waitFor()
++      igual(`${perfil}: el tope de pedidos`, await alerta(t).innerText(), tope)
++      await t.ctx.close()
++    }
++  }
++
++  // ───────────────────────────── 4 · 320 px, teclado, foco, Escape, fondo, contraste, movimiento
++  console.log('\n— 4 · 320 px, teclado, foco, contraste, movimiento')
++  {
++    await reiniciar(ON)
++    const t = await nueva('py', { viewport: { width: 320, height: 568 } })
++    await abrirPantalla(t)
++    check('320 px: sin desborde en el número', Object.values(await sinDesborde(t)).every(Boolean), JSON.stringify(await sinDesborde(t)))
++    const o = await objetivos(t)
++    check(`320 px: objetivos de 44 px o más (${o.total})`, o.malos.length === 0, o.malos.join(' | '))
++    await captura(t, '13-numero-320')
++    await pedir(t)
++    await t.page.getByLabel('Código de 6 números').waitFor()
++    check('320 px: sin desborde en el código', Object.values(await sinDesborde(t)).every(Boolean), JSON.stringify(await sinDesborde(t)))
++    const o2 = await objetivos(t)
++    check(`320 px: objetivos del código (${o2.total})`, o2.malos.length === 0, o2.malos.join(' | '))
++    await captura(t, '14-codigo-320')
++    await t.ctx.close()
++  }
++  {
++    await reiniciar(ON)
++    const t = await nueva('py')
++    const { boton } = await abrirPantalla(t)
++    // Tab no sale del cuadro (probado con muchas vueltas, en los dos sentidos)
++    let siempreDentro = true
++    for (let i = 0; i < 24; i++) {
++      await t.page.keyboard.press('Tab')
++      if (!(await (MOTOR === webkit ? dentroOEnElCuerpo(t) : dentro(t)))) siempreDentro = false
++    }
++    for (let i = 0; i < 24; i++) {
++      await t.page.keyboard.press('Shift+Tab')
++      if (!(await (MOTOR === webkit ? dentroOEnElCuerpo(t) : dentro(t)))) siempreDentro = false
++    }
++    check(MOTOR === webkit ? 'Tab y Shift+Tab: el foco nunca cae en la página de atrás (Safari: el Tab no recorre botones ni enlaces por defecto)' : 'Tab y Shift+Tab dan la vuelta dentro del cuadro y no salen', siempreDentro)
++    // Enter en el campo del número manda el formulario
++    await t.page.getByLabel('Tu número de WhatsApp').fill(NUMERO)
++    await t.page.keyboard.press('Enter')
++    await t.page.getByLabel('Código de 6 números').waitFor()
++    check('Enter en el campo del número pide el código', (await registro(ON)).length === 1)
++    // contraste: texto del error, texto de apoyo y botón principal
++    await t.page.getByLabel('Código de 6 números').fill('000001')
++    await alerta(t).waitFor()
++    const cError = await contraste(t, 'dialog[data-entrada-zychat] [role="alert"]')
++    const cApoyo = await contraste(t, 'dialog[data-entrada-zychat] p')
++    const cBoton = await contraste(t, 'dialog[data-entrada-zychat] button[type="submit"]')
++    check(`contraste del texto del error (${cError}) ≥ 4,5`, cError === null ? false : cError >= 4.5, cError === null ? 'NO_PUDE_MEDIR: color en forma no leída' : '')
++    check(`contraste del texto de apoyo (${cApoyo}) ≥ 4,5`, cApoyo === null ? false : cApoyo >= 4.5, cApoyo === null ? 'NO_PUDE_MEDIR' : '')
++    check(`contraste del botón principal (${cBoton}) ≥ 4,5`, cBoton === null ? false : cBoton >= 4.5, cBoton === null ? 'NO_PUDE_MEDIR' : '')
++    // Escape cierra y el foco vuelve al botón
++    await t.page.keyboard.press('Escape')
++    await t.page.waitForFunction(() => !document.querySelector('dialog[data-entrada-zychat]'))
++    check('Escape cierra la pantalla', true)
++    check('el foco vuelve al botón «Probar ZyChat»', (await enfocado(t)).includes('[boton]'), await enfocado(t))
++    // lo que se escribió no queda: se vuelve a abrir vacío
++    await boton.click()
++    igual('al reabrir, el campo del número está vacío (nada se guardó)', await t.page.getByLabel('Tu número de WhatsApp').inputValue(), '')
++    // un clic en el fondo oscuro cierra
++    await t.page.mouse.click(5, 5)
++    await t.page.waitForFunction(() => !document.querySelector('dialog[data-entrada-zychat]'))
++    check('un clic en el fondo oscuro cierra', true)
++    check('sin errores en la consola ni en la página', t.errores.length === 0, t.errores.join(' | '))
++    await t.ctx.close()
++  }
++  {
++    // movimiento reducido: el giro no gira
++    await reiniciar(ON)
++    await forzar(ON, 'pedir-codigo', [{ estado: 202, cuerpo: { pedido: 'lento-2', reenviar_en_segundos: 60 }, demora: 1500 }])
++    for (const [modo, esperado] of [
++      ['reduce', 'none'],
++      ['no-preference', 'giro'],
++    ]) {
++      await reiniciar(ON)
++      await forzar(ON, 'pedir-codigo', [{ estado: 202, cuerpo: { pedido: 'lento-2', reenviar_en_segundos: 60 }, demora: 1500 }])
++      const t = await nueva('py', { reducedMotion: modo })
++      await abrirPantalla(t)
++      await t.page.getByLabel('Tu número de WhatsApp').fill(NUMERO)
++      await t.page.getByRole('button', { name: /Mandame el código/ }).click()
++      await t.page.getByRole('button', { name: /Enviando/ }).waitFor()
++      const nombre = await t.page.locator('dialog[data-entrada-zychat] button[type="submit"] svg').evaluate((e) => getComputedStyle(e).animationName)
++      check(`movimiento ${modo}: el giro ${esperado === 'none' ? 'no gira' : 'gira'} (${nombre})`, esperado === 'none' ? nombre === 'none' : nombre !== 'none', nombre)
++      await t.ctx.close()
++    }
++  }
++  if (process.env.TIEMPO === '1') {
++    await reiniciar(ON)
++    await forzar(ON, 'pedir-codigo', [{ estado: 202, cuerpo: { pedido: 'x' }, demora: 17000 }])
++    const t = await nueva('py')
++    await abrirPantalla(t)
++    await pedir(t)
++    await alerta(t).waitFor({ timeout: 20000 })
++    igual('a los 15 s sin respuesta: «No pudimos conectar…»', await alerta(t).innerText(), 'No pudimos conectar. Revisá tu conexión y probá de nuevo.')
++    await t.ctx.close()
++  }
++
++  // ───────────────────────────── 5 · computadora: el cartel de los códigos QR no se mete
++  console.log('\n— 5 · 1280 px · el cartel de las computadoras')
++  {
++    await reiniciar(ON)
++    const t = await nueva('py', { viewport: { width: 1280, height: 800 } })
++    await abrirPantalla(t)
++    await captura(t, '15-numero-1280')
++    const [popup] = await Promise.all([t.ctx.waitForEvent('page'), t.page.getByRole('link', { name: /Empezar por WhatsApp/ }).click()])
++    check('«Empezar por WhatsApp» se abre en otra pestaña, al chat', /wa\.me|whatsapp\.com/.test(popup.url()) || (await popup.waitForURL(/wa\.me|whatsapp\.com/).then(() => true).catch(() => false)))
++    await popup.close()
++    igual('el cartel de los códigos QR no se abrió encima', await t.page.locator('dialog.cartel[open]').count(), 1)
++    check('lo que está abierto es la pantalla de «Probar ZyChat»', (await t.page.locator('dialog[data-entrada-zychat][open]').count()) === 1)
++    await t.page.getByLabel('Tu número de WhatsApp').fill(NUMERO)
++    await t.page.getByRole('button', { name: /Mandame el código/ }).click()
++    await t.page.getByLabel('Código de 6 números').waitFor()
++    const [popup2] = await Promise.all([t.ctx.waitForEvent('page'), t.page.getByRole('link', { name: /Escribirle a Zymplo/ }).click()])
++    await popup2.waitForURL(/wa\.me|whatsapp\.com/).catch(() => {})
++    const urlPopup = popup2.url()
++    check('«Escribirle a Zymplo» va al chat con «entrar» ya escrito (el mensaje del paquete)', /wa\.me|whatsapp\.com/.test(urlPopup) && /text=entrar$/.test(urlPopup), urlPopup.replace(/\d{6,}/g, '#'))
++    await popup2.close()
++    igual('el cartel de los códigos QR sigue sin abrirse', await t.page.locator('dialog.cartel[open]').count(), 1)
++    await t.page.keyboard.press('Escape')
++    // el resto de la página sigue como estaba: el botón de siempre abre el cartel
++    await t.page.locator('#inicio a[href*="wa.me"]').first().click()
++    await t.page.locator('dialog.cartel[open]:not([data-entrada-zychat])').waitFor({ timeout: 4000 }).then(() => check('el botón de siempre (Empezar con Zymplo) sigue abriendo el cartel de la computadora', true)).catch(() => check('el botón de siempre (Empezar con Zymplo) sigue abriendo el cartel de la computadora', false, 'no abrió'))
++    await t.ctx.close()
++  }
++
++  // ───────────────────────────── 6 · privacidad: el número no queda ni sale a otro lado
++  console.log('\n— 6 · privacidad')
++  {
++    await reiniciar(ON)
++    const t = await nueva('py')
++    const { boton } = await abrirPantalla(t)
++    await pedir(t)
++    await t.page.getByLabel('Código de 6 números').fill('000001')
++    await alerta(t).waitFor()
++    await t.page.keyboard.press('Escape')
++    const guardado = await t.page.evaluate((d) => {
++      const bolsas = [localStorage, sessionStorage].map((s) => Object.keys(s).map((k) => `${k}=${s.getItem(k)}`).join('\n')).join('\n')
++      return { enBolsas: bolsas.includes(d), enCookies: document.cookie.includes(d), enUrl: location.href.includes(d) || location.hash.includes(d), enTitulo: document.title.includes(d) }
++    }, DIGITOS)
++    igual('el número no está en localStorage, sessionStorage, cookies, dirección ni título', guardado, { enBolsas: false, enCookies: false, enUrl: false, enTitulo: false })
++    check('lo único que salió del dominio de la página es nada (sólo el servicio, que es del mismo dominio)', t.salidas.length === 0, t.salidas.join(' | '))
++    void boton
++    await t.ctx.close()
++  }
++
++  // ───────────────────────────── 7 · apagado: no hay nada
++  console.log('\n— 7 · pieza apagada')
++  {
++    for (const perfil of ['py', 'br', 'us']) {
++      const t = await nueva(perfil)
++      await t.page.goto(base(OFF) + PERFILES[perfil].ruta, { waitUntil: 'networkidle' })
++      igual(`apagado (${perfil}): no hay botón «Probar ZyChat»`, await t.page.locator('[data-probar-zychat]').count(), 0)
++      const html = await t.page.content()
++      check(`apagado (${perfil}): ninguna palabra de la pieza en la página`, !/Probar ZyChat|Testar o ZyChat|Try ZyChat|pedir-codigo|one-time-code/.test(html))
++      check(`apagado (${perfil}): sin errores`, t.errores.length === 0, t.errores.join(' | '))
++      igual(`apagado (${perfil}): nada se pidió al servicio`, (await registro(OFF)).length, 0)
++      await t.ctx.close()
++    }
++    // y en las otras páginas de producto, encendido: no hay botón
++    const t = await nueva('py')
++    await t.page.goto(base(ON) + '/es/zybiz/', { waitUntil: 'networkidle' })
++    igual('encendido: el botón no aparece en la página de otro producto (ZyBiz)', await t.page.locator('[data-probar-zychat]').count(), 0)
++    await t.ctx.close()
++  }
++} catch (e) {
++  fallos++
++  nombresFallidos.push('EXCEPCIÓN')
++  console.log(`FALLA  excepción: ${String(e.stack ?? e).slice(0, 900)}`)
++} finally {
++  await lanzado.close()
++}
++
++console.log(`\n${casos} comprobaciones · ${fallos} fallas${fallos ? ' · ' + nombresFallidos.join(' | ') : ''}`)
++process.exit(fallos ? 1 : 0)
+--- a/herramientas/v2/verificacion/entrada_zychat_logica.mjs
++++ b/herramientas/v2/verificacion/entrada_zychat_logica.mjs
+@@ -0,0 +1,151 @@
++// Prueba de la lógica de «Probar ZyChat» (lib/entrada-zychat): el número, las dos direcciones, el enlace que se sigue y cómo se lee cada respuesta del servicio.
++// Sin navegador y sin red. uso: node entrada_zychat_logica.mjs <raíz del código>
++// Compila los dos archivos con el TypeScript del propio proyecto (sólo en memoria) y los ejecuta. Sale 0 si todo pasa y 1 si algo falla; imprime cada caso.
++import fs from 'node:fs'
++import path from 'node:path'
++import { createRequire } from 'node:module'
++import vm from 'node:vm'
++
++const raiz = path.resolve(process.argv[2] ?? '.')
++const ts = createRequire(path.join(raiz, 'package.json'))('typescript')
++
++function cargar(ruta) {
++  const fuente = fs.readFileSync(path.join(raiz, ruta), 'utf8')
++  const js = ts.transpileModule(fuente, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText
++  const modulo = { exports: {} }
++  vm.runInNewContext(js, { module: modulo, exports: modulo.exports, URL, console }, { filename: ruta })
++  return modulo.exports
++}
++
++const S = cargar('lib/entrada-zychat/servicio.ts')
++const T = cargar('lib/entrada-zychat/textos.ts')
++
++let fallos = 0
++let casos = 0
++const igual = (nombre, real, esperado) => {
++  casos++
++  const ok = JSON.stringify(real) === JSON.stringify(esperado)
++  if (!ok) fallos++
++  console.log(`${ok ? 'OK    ' : 'FALLA '} ${nombre}${ok ? '' : `\n         esperado ${JSON.stringify(esperado)}\n         real     ${JSON.stringify(real)}`}`)
++}
++
++// El número: con el código del país delante, sin el 0 de marcado interno, de 8 a 15 cifras; con «+» o «00» se toma como se escribió.
++// Los números de estas pruebas son inventados y se arman por pedazos (nada que parezca un número de alguien).
++const j = (...partes) => partes.join('')
++igual('número · Paraguay con el 0 de adelante y espacios', S.numeroParaElServicio('595', '0981 000 000'), j('595', '981', '000', '000'))
++igual('número · Brasil con paréntesis y guion', S.numeroParaElServicio('55', '(11) 90000-0000'), j('55', '11', '900000000'))
++igual('número · con «+» no se le pone el código elegido', S.numeroParaElServicio('595', j('+', '54 9 11 0000-0000')), j('54', '9', '11', '00000000'))
++igual('número · con «00» se le quita el 00', S.numeroParaElServicio(null, '0034 000 000 000'), j('34', '000', '000', '000'))
++igual('número · sin país y sin «+» no se adivina', S.numeroParaElServicio(null, '981000000'), null)
++igual('número · demasiado corto', S.numeroParaElServicio('595', '12'), null)
++igual('número · vacío', S.numeroParaElServicio('595', '   '), null)
++igual('número · letras no cuentan', S.numeroParaElServicio('595', 'abc981def000000'), j('595', '981', '000000'))
++igual('número · más de 15 cifras', S.numeroParaElServicio(null, j('+', '1'.repeat(16))), null)
++igual('número · justo 15 cifras', S.numeroParaElServicio(null, j('+', '1'.repeat(15))), '1'.repeat(15))
++igual('número · justo 8 cifras', S.numeroParaElServicio(null, j('+', '1'.repeat(8))), '1'.repeat(8))
++
++// El código: sólo cifras, seis.
++igual('código · pegado con espacios', S.soloCodigo('123 456'), '123456')
++igual('código · de más', S.soloCodigo('1234567'), '123456')
++igual('código · con letras', S.soloCodigo('12a3-4'), '1234')
++
++// La dirección del servicio: una ruta de este dominio o https; lo demás es como si no hubiera.
++igual('dirección · vacía', S.direccionDelServicio('', 'pedir-codigo'), null)
++igual('dirección · ruta del mismo dominio', S.direccionDelServicio('/entrada-zychat', 'pedir-codigo'), '/entrada-zychat/pedir-codigo')
++igual('dirección · ruta con barra final', S.direccionDelServicio('/entrada-zychat/', 'verificar-codigo'), '/entrada-zychat/verificar-codigo')
++igual('dirección · doble barra (sería otro sitio)', S.direccionDelServicio('//otro.example/x', 'pedir-codigo'), null)
++igual('dirección · https', S.direccionDelServicio('https://entrada-zychat.invalid/entrada', 'pedir-codigo'), 'https://entrada-zychat.invalid/entrada/pedir-codigo')
++igual('dirección · http no', S.direccionDelServicio('http://entrada-zychat.invalid/entrada', 'pedir-codigo'), null)
++igual('dirección · sin esquema no', S.direccionDelServicio('entrada-zychat.invalid/entrada', 'pedir-codigo'), null)
++igual('dirección · https vacío no', S.direccionDelServicio('https://', 'pedir-codigo'), null)
++igual('dirección · javascript no', S.direccionDelServicio('javascript:alert(1)', 'pedir-codigo'), null)
++
++// El enlace que da el servicio: https, un nombre, sin usuario, sin puerto raro, ASCII imprimible, hasta 2048.
++const bueno = 'https://zychat.example.com/entrar?t=abc123'
++igual('enlace · bueno', S.enlaceDeZychatSeguro(bueno), bueno)
++igual('enlace · con el puerto 443', S.enlaceDeZychatSeguro('https://zychat.example.com:443/entrar'), 'https://zychat.example.com/entrar')
++for (const [nombre, valor] of [
++  ['http', 'http://zychat.example.com/entrar'],
++  ['IP', 'https://127.0.0.1/entrar'],
++  ['IP en decimal', 'https://' + '2130706' + '433/entrar'],
++  ['IPv6', 'https://[::1]/entrar'],
++  ['localhost', 'https://localhost/entrar'],
++  ['subdominio de localhost', 'https://zychat.localhost/entrar'],
++  ['sin punto', 'https://zychat/entrar'],
++  ['usuario y clave', 'https://usuario:clave@zychat.example.com/entrar'],
++  ['sólo usuario', 'https://usuario@zychat.example.com/entrar'],
++  ['puerto raro', 'https://zychat.example.com:8443/entrar'],
++  ['javascript', 'javascript:alert(1)'],
++  ['data', 'data:text/html,hola'],
++  ['con espacio', 'https://zychat.example.com/a b'],
++  ['con no ASCII', 'https://zychat.example.com/ñ'],
++  ['más de 2048', 'https://zychat.example.com/' + 'a'.repeat(2030)],
++  ['vacío', ''],
++  ['no es texto', 12345],
++  ['nulo', null],
++]) igual(`enlace · se rechaza: ${nombre}`, S.enlaceDeZychatSeguro(valor), null)
++
++// Las respuestas al pedido.
++const ped = (estado, cuerpo) => S.leerElPedido({ estado, cuerpo })
++igual('pedido · 202 con todo', ped(202, { pedido: 'p-1', vence_en_minutos: 5, reenviar_en_segundos: 60 }), { tipo: 'pedido', pedido: 'p-1', reenviarEn: 60 })
++igual('pedido · sin espera dicha: un minuto', ped(202, { pedido: 'p-1' }), { tipo: 'pedido', pedido: 'p-1', reenviarEn: 60 })
++igual('pedido · espera de 1 s sube a 5', ped(202, { pedido: 'p-1', reenviar_en_segundos: 1 }), { tipo: 'pedido', pedido: 'p-1', reenviarEn: 5 })
++igual('pedido · espera de una hora baja a 10 min', ped(202, { pedido: 'p-1', reenviar_en_segundos: 3600 }), { tipo: 'pedido', pedido: 'p-1', reenviarEn: 600 })
++igual('pedido · 200 sin «pedido» es falla', ped(200, {}), { tipo: 'fallo' })
++igual('pedido · 200 sin cuerpo es falla', ped(200, null), { tipo: 'fallo' })
++igual('pedido · 422', ped(422, { error: 'numero_invalido' }), { tipo: 'numero' })
++igual('pedido · 422 sin palabra', ped(422, null), { tipo: 'numero' })
++igual('pedido · 429', ped(429, { error: 'demasiados_pedidos' }), { tipo: 'tope' })
++igual('pedido · 429 sin palabra', ped(429, null), { tipo: 'tope' })
++igual('pedido · 503', ped(503, { error: 'no_se_pudo_enviar' }), { tipo: 'fallo' })
++igual('pedido · 502 sin cuerpo', ped(502, null), { tipo: 'fallo' })
++igual('pedido · 500', ped(500, { error: 'x' }), { tipo: 'fallo' })
++igual('pedido · una palabra de error con 200 no pasa', ped(200, { error: 'no_se_pudo_enviar', pedido: 'p-1' }), { tipo: 'fallo' })
++igual('pedido · cupo', ped(409, { error: 'cupo_agotado' }), { tipo: 'cupo' })
++
++// Las respuestas a la verificación.
++const ver = (estado, cuerpo) => S.leerLaVerificacion({ estado, cuerpo })
++igual('verificación · enlace bueno', ver(200, { url: bueno, vence_en_minutos: 5 }), { tipo: 'enlace', url: bueno })
++igual('verificación · enlace malo es falla', ver(200, { url: 'http://zychat.example.com/' }), { tipo: 'fallo' })
++igual('verificación · sin enlace es falla', ver(200, {}), { tipo: 'fallo' })
++igual('verificación · código incorrecto, quedan 2', ver(400, { error: 'codigo_incorrecto', intentos_restantes: 2 }), { tipo: 'incorrecto', quedan: 2 })
++igual('verificación · código incorrecto, queda 1', ver(400, { error: 'codigo_incorrecto', intentos_restantes: 1 }), { tipo: 'incorrecto', quedan: 1 })
++igual('verificación · código incorrecto, quedan 0 es agotado', ver(400, { error: 'codigo_incorrecto', intentos_restantes: 0 }), { tipo: 'agotado' })
++igual('verificación · código incorrecto sin la cuenta', ver(400, { error: 'codigo_incorrecto' }), { tipo: 'incorrecto', quedan: null })
++igual('verificación · vencido', ver(410, { error: 'codigo_vencido' }), { tipo: 'vencido' })
++igual('verificación · vencido sin palabra', ver(410, null), { tipo: 'vencido' })
++igual('verificación · agotado 423', ver(423, { error: 'intentos_agotados' }), { tipo: 'agotado' })
++igual('verificación · agotado 429 sin palabra', ver(429, null), { tipo: 'agotado' })
++igual('verificación · cupo', ver(409, { error: 'cupo_agotado' }), { tipo: 'cupo' })
++igual('verificación · cupo sin palabra', ver(409, null), { tipo: 'cupo' })
++igual('verificación · 500', ver(500, null), { tipo: 'fallo' })
++igual('verificación · palabra desconocida con 200 no pasa', ver(200, { error: 'raro', url: bueno }), { tipo: 'fallo' })
++
++// Los textos: los tres idiomas con las mismas claves, ninguno vacío, y ninguna palabra que la casa no usa con quien lee.
++const claves = Object.keys(T.ENTRADA_ZYCHAT.es).sort()
++for (const idioma of ['pt', 'en']) igual(`textos · ${idioma} tiene las mismas claves que es`, Object.keys(T.ENTRADA_ZYCHAT[idioma]).sort(), claves)
++const vacios = []
++const prohibidas = /\b(ERP|CRM|SaaS|plataforma|software|soluci[oó]n|solution|dashboard|KPI|gesti[oó]n empresarial|plataforma)\b/i
++const dichas = []
++for (const idioma of ['es', 'pt', 'en'])
++  for (const clave of claves) {
++    const v = T.ENTRADA_ZYCHAT[idioma][clave]
++    if (typeof v !== 'string' || !v.trim()) vacios.push(`${idioma}.${clave}`)
++    else if (prohibidas.test(v)) dichas.push(`${idioma}.${clave}`)
++  }
++igual('textos · ningún texto vacío', vacios, [])
++igual('textos · ninguna palabra prohibida para quien lee', dichas, [])
++// Las marcas {{v:…|…}} de es están completas (abren y cierran) y las de pt y en no llevan ninguna (sólo es se vuelve a escribir por país).
++const marcasRotas = []
++for (const clave of claves) {
++  const v = T.ENTRADA_ZYCHAT.es[clave]
++  const abren = (v.match(/\{\{/g) ?? []).length
++  const cierran = (v.match(/\}\}/g) ?? []).length
++  if (abren !== cierran) marcasRotas.push(`es.${clave}`)
++  for (const m of v.matchAll(/\{\{v:([^}]*)\}\}/g)) if (!m[1].includes('|')) marcasRotas.push(`es.${clave} (${m[0]})`)
++}
++for (const idioma of ['pt', 'en']) for (const clave of claves) if (/\{\{/.test(T.ENTRADA_ZYCHAT[idioma][clave])) marcasRotas.push(`${idioma}.${clave}`)
++igual('textos · las marcas de voz están completas y sólo en es', marcasRotas, [])
++
++console.log(`\n${casos} casos · ${fallos} fallas`)
++process.exit(fallos ? 1 : 0)
+--- a/herramientas/v2/verificacion/servicio_de_prueba_zychat.mjs
++++ b/herramientas/v2/verificacion/servicio_de_prueba_zychat.mjs
+@@ -0,0 +1,87 @@
++// DOBLE DE PRUEBA del servicio que da el código para «Probar ZyChat». NO es el servicio y no se publica: sirve un export estático y, bajo una ruta del mismo dominio,
++// contesta las dos llamadas del contrato (lib/entrada-zychat/servicio.ts) para que se pruebe la pantalla sin tocar nada de nadie.
++// uso: node servicio_de_prueba_zychat.mjs <carpeta del export> <puerto> [ruta del servicio, por defecto /entrada-zychat-prueba]
++//
++// Qué hace. Un código de 6 números que acierta es `123456`; cualquier otro falla con `intentos_restantes` contando desde 5. Cada pedido nuevo vuelve a poner los intentos en 5.
++// Para forzar un caso: POST /__cola  {"llamada":"pedir-codigo"|"verificar-codigo","respuestas":[{"estado":429,"cuerpo":{"error":"demasiados_pedidos"},"demora":0}, …]}
++// (se usan en orden, una por llamada, antes del comportamiento de siempre). GET /__registro devuelve lo que llegó (el número SIN sus cifras: sólo largo y los 3 primeros); POST /__reiniciar lo borra todo.
++// POST /__config {"reenviar_en_segundos": 60} cambia la espera que se anuncia.
++import http from 'node:http'
++import fs from 'node:fs'
++import path from 'node:path'
++
++const raiz = path.resolve(process.argv[2] ?? '.')
++const puerto = Number(process.argv[3] ?? 4650)
++const BASE = (process.argv[4] ?? '/entrada-zychat-prueba').replace(/\/+$/, '')
++const ENLACE = 'https://zychat.example.com/entrar?t=prueba-de-un-solo-uso'
++const TIPOS = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.mp4': 'video/mp4', '.webm': 'video/webm', '.ico': 'image/x-icon' }
++
++let estado
++const reiniciar = () => (estado = { registro: [], cola: { 'pedir-codigo': [], 'verificar-codigo': [] }, n: 0, intentos: 5, espera: 60 })
++reiniciar()
++
++const leerCuerpo = (q) =>
++  new Promise((ok) => {
++    let t = ''
++    q.on('data', (c) => (t += c))
++    q.on('end', () => {
++      try {
++        ok(JSON.parse(t || '{}'))
++      } catch {
++        ok(null)
++      }
++    })
++  })
++
++const responder = (r, status, cuerpo, demora = 0) =>
++  setTimeout(() => {
++    const b = JSON.stringify(cuerpo)
++    r.writeHead(status, { 'content-type': 'application/json', 'content-length': Buffer.byteLength(b), 'cache-control': 'no-store' })
++    r.end(b)
++  }, demora)
++
++http
++  .createServer(async (q, r) => {
++    const ruta = decodeURIComponent(q.url.split('?')[0])
++    if (q.method === 'POST' && ruta.startsWith('/__')) {
++      const c = await leerCuerpo(q)
++      if (ruta === '/__reiniciar') reiniciar()
++      else if (ruta === '/__cola' && c) estado.cola[c.llamada] = [...(c.respuestas ?? [])]
++      else if (ruta === '/__config' && c) estado.espera = c.reenviar_en_segundos ?? estado.espera
++      return responder(r, 200, { ok: true })
++    }
++    if (q.method === 'GET' && ruta === '/__registro') return responder(r, 200, estado.registro)
++    if (q.method === 'POST' && (ruta === `${BASE}/pedir-codigo` || ruta === `${BASE}/verificar-codigo`)) {
++      const llamada = ruta.endsWith('pedir-codigo') ? 'pedir-codigo' : 'verificar-codigo'
++      const c = await leerCuerpo(q)
++      const visto = { llamada, tipo: q.headers['content-type'], cuerpo: {} }
++      if (c && typeof c === 'object') {
++        for (const [k, v] of Object.entries(c)) visto.cuerpo[k] = k === 'wa_id' ? { largo: String(v).length, inicio: String(v).slice(0, 3) } : k === 'codigo' ? { largo: String(v).length, acierta: v === '123456' } : v
++      }
++      estado.registro.push(visto)
++      const forzada = estado.cola[llamada].shift()
++      if (forzada) return responder(r, forzada.estado, forzada.cuerpo ?? null, forzada.demora ?? 0)
++      if (llamada === 'pedir-codigo') {
++        estado.intentos = 5
++        return responder(r, 202, { pedido: `pedido-de-prueba-${++estado.n}`, vence_en_minutos: 5, reenviar_en_segundos: estado.espera })
++      }
++      if (c?.codigo === '123456') return responder(r, 200, { url: ENLACE, vence_en_minutos: 5 })
++      estado.intentos -= 1
++      return responder(r, 400, { error: 'codigo_incorrecto', intentos_restantes: Math.max(0, estado.intentos) })
++    }
++    if (q.method !== 'GET' && q.method !== 'HEAD') return responder(r, 405, { error: 'metodo' })
++    let f = path.join(raiz, ruta)
++    if (!f.startsWith(raiz)) return responder(r, 403, {})
++    try {
++      if (fs.statSync(f).isDirectory()) f = path.join(f, 'index.html')
++    } catch {}
++    fs.readFile(f, (e, b) => {
++      if (e) {
++        r.writeHead(404)
++        return r.end('no')
++      }
++      r.writeHead(200, { 'content-type': TIPOS[path.extname(f)] || 'application/octet-stream', 'content-length': b.length })
++      r.end(b)
++    })
++  })
++  .listen(puerto, '127.0.0.1', () => console.log(`doble de prueba en http://127.0.0.1:${puerto}${BASE} · raíz ${raiz}`))
