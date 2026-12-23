@@ -1,0 +1,20 @@
+---
+// Libro de reclamos de Zymplo en Ecuador · versión «es». Las tres versiones (es · pt · en) comparten el cuerpo y los textos:
+// `src/components/Reclamos/ReclamosEc.astro` y `src/data/reclamos-ec.ts`. El servidor que recibe el formulario: `functions/ec/api/reclamos.ts`.
+import LegalCountryLayout from '@layouts/LegalCountryLayout.astro';
+import ReclamosEc from '@components/Reclamos/ReclamosEc.astro';
+import { CANONICA_DE_LA_PAGINA, TEXTOS } from '@data/reclamos-ec';
+
+const idioma = 'es' as const;
+const t = TEXTOS[idioma];
+// Las tres versiones son un trío de idiomas propio (como los documentos legales del dominio principal): es · pt-BR · en.
+const hreflangs = [
+  { hreflang: 'es', href: CANONICA_DE_LA_PAGINA.es },
+  { hreflang: 'pt-BR', href: CANONICA_DE_LA_PAGINA.pt },
+  { hreflang: 'en', href: CANONICA_DE_LA_PAGINA.en },
+  { hreflang: 'x-default', href: CANONICA_DE_LA_PAGINA.es },
+];
+---
+<LegalCountryLayout lang={t.lang} title={t.titulo} description={t.descripcion} canonical={CANONICA_DE_LA_PAGINA[idioma]} hreflangs={hreflangs}>
+  <ReclamosEc idioma={idioma} />
+</LegalCountryLayout>

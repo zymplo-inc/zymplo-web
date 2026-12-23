@@ -79,6 +79,7 @@ import { copyFileSync, existsSync, linkSync, mkdirSync, readFileSync, readdirSyn
 import { dirname, join, relative, sep } from 'node:path';
 import { COUNTRY_SLUGS, WA_NUMBER, WA_NUMBER_BR, getCountry } from '../src/data/countries';
 import { GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
+import { GUION_DE_RECLAMOS } from './web-nueva-reclamos-ec';
 
 const RAIZ = process.cwd();
 const ORIGEN = join(RAIZ, 'web-nueva');
@@ -482,7 +483,8 @@ if (htmlSinPagina.length > 0) fallar(`HTML del export sin dirección que reescri
 function conGuion(html: string, de: string): string {
   const i = html.indexOf('<head>');
   if (i < 0) fallar(`${de} no tiene <head>`);
-  return `${html.slice(0, i + 6)}<script>${GUION_DEL_ANFITRION}</script>${html.slice(i + 6)}`;
+  // Dos guiones, en este orden: primero el del anfitrión (el candado lo exige al principio del <head>) y después el del enlace de reclamos de Ecuador.
+  return `${html.slice(0, i + 6)}<script>${GUION_DEL_ANFITRION}</script><script>${GUION_DE_RECLAMOS}</script>${html.slice(i + 6)}`;
 }
 
 /** Lo que se escribe para una pieza de página en el anfitrión `pais`. Comprueba que la carga de React siga entera. */

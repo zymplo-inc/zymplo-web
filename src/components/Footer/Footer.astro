@@ -91,6 +91,8 @@ const socials: Array<{ name: string; href: string; svg: string }> = [
           <li><a href={legal.cookies} class="text-paper/65 hover:text-turquesa-light transition">{f.legal_cookies ?? 'Cookies'}</a></li>
           <li><a href={legal.compliance} class="text-paper/65 hover:text-turquesa-light transition">{f.legal_compliance ?? 'Cumplimiento'}</a></li>
           <li><a href={legal.delete_account} class="text-paper/65 hover:text-turquesa-light transition">{f.legal_delete_account ?? 'Eliminar cuenta'}</a></li>
+          {/* Ecuador (EC-12): el libro de reclamos que pide la ley de defensa del consumidor. Va con prefijo de país, igual que los documentos legales. */}
+          {slug === 'ec' && <li><a href="/ec/reclamos/" class="text-paper/65 hover:text-turquesa-light transition">Libro de reclamos</a></li>}
         </ul>
       </div>
     </div>

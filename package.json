@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "tsx scripts/escribir-redirects.ts && node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs && tsx scripts/check-numeros-wa.ts && astro build && tsx scripts/check-seo.ts && tsx scripts/superponer-web-nueva.ts && tsx scripts/check-web-nueva.ts && tsx scripts/check-rubros.ts",
+    "build": "tsx scripts/escribir-redirects.ts && node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs && tsx scripts/check-numeros-wa.ts && npm run test:reclamos && astro build && tsx scripts/check-seo.ts && tsx scripts/superponer-web-nueva.ts && tsx scripts/check-web-nueva.ts && tsx scripts/check-rubros.ts && npm run check:reclamos-paginas",
     "preview": "astro preview",
     "astro": "astro",
     "validate:content": "tsx scripts/validate-content.ts",
@@ -15,7 +15,9 @@
     "check:dominios": "tsx scripts/check-dominios-vivos.ts",
     "check:numeros": "tsx scripts/check-numeros-wa.ts",
     "check:numeros:arnes": "bash scripts/mutar-check-numeros.sh",
-    "test:leyes": "node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs"
+    "test:leyes": "node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs",
+    "test:reclamos": "node --import tsx --test tests/reclamos-ec.test.ts tests/reclamos-ec-pie.test.ts",
+    "check:reclamos-paginas": "node --import tsx --test tests/reclamos-ec-paginas.test.ts"
   },
   "dependencies": {
     "@astrojs/react": "^3.6.2",
