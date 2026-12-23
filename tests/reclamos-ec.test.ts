@@ -524,10 +524,18 @@ test('los textos están completos en es, pt y en, con las mismas piezas y sin la
   }
 });
 
-test('la página no promete un plazo propio: no dice «horas», «días hábiles» ni «en menos de»; sólo cita el plazo de la ley como excepción', () => {
+// Lo único que la página puede decir de un plazo es la cita de la ley, entre paréntesis y con su artículo; todo lo demás (también el
+// resto del párrafo del plazo) no puede traer un número de horas o días, «en menos de», «dentro de» ni los quince días del Reglamento.
+const CITA_LEGAL = /\([^)]*art\. 33[^)]*\)/;
+const PROMETE_UN_PLAZO = /\b\d+\s*(h|horas?|hours?|d[ií]as?|days?|dias?|semanas?|weeks?|minutos?|minutes?)\b|d[ií]as h[aá]biles|business days|dias [uú]teis|en menos de|within \d|em at[eé]|quince|quinze|fifteen/i;
+
+test('la página no promete un plazo propio: ni horas ni días ni «en menos de»; sólo cita, entre paréntesis y con su artículo, el plazo de la ley', () => {
   for (const idioma of ['es', 'pt', 'en'] as const) {
     const t = TEXTOS[idioma];
-    const fuera = todosLosTextos({ ...t, plazo: undefined }).join(' ');
-    assert.ok(!/\b(24|48|72)\s*(horas|hours|h)\b|d[ií]as h[aá]biles|business days|dias [uú]teis|en menos de|within \d|em at[eé]/i.test(fuera), `${idioma}: promete un plazo`);
+    assert.ok(CITA_LEGAL.test(t.plazo.texto), `${idioma}: falta la cita del plazo de la ley con su artículo`);
+    const propio = todosLosTextos({ ...t, plazo: { titulo: t.plazo.titulo, texto: t.plazo.texto.replace(CITA_LEGAL, '') } }).join(' ');
+    assert.ok(!PROMETE_UN_PLAZO.test(propio), `${idioma}: promete un plazo`);
   }
+  // La regla misma se prueba: un plazo prometido DENTRO del párrafo del plazo también se ve.
+  assert.ok(PROMETE_UN_PLAZO.test('Te respondemos en menos de 24 horas.') && PROMETE_UN_PLAZO.test('Respondemos em 3 dias.') && PROMETE_UN_PLAZO.test('We reply within 2 days.'));
 });

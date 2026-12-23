@@ -66,7 +66,13 @@ for (const idioma of ['es', 'pt', 'en'] as const) {
     const html = leer(archivo);
     const visible = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ');
     assert.ok(visible.includes(TEXTOS[idioma].plazo.titulo));
-    assert.ok(!/\b(24|48|72)\s*(horas|hours|h)\b|d[ií]as h[aá]biles|business days|dias [uú]teis|en menos de|within \d|em at[eé]/i.test(visible.replace(TEXTOS[idioma].plazo.texto, '')), 'promete un plazo');
+    // Sólo el plazo de la ley, entre paréntesis y con su artículo, puede nombrar un plazo; nada más de la página (ni el resto del párrafo del plazo).
+    const citaLegal = /\([^)]*art\. 33[^)]*\)/;
+    assert.ok(citaLegal.test(visible), 'falta la cita del plazo de la ley con su artículo');
+    assert.ok(
+      !/\b\d+\s*(h|horas?|hours?|d[ií]as?|days?|dias?|semanas?|weeks?|minutos?|minutes?)\b|d[ií]as h[aá]biles|business days|dias [uú]teis|en menos de|within \d|em at[eé]|quince|quinze|fifteen/i.test(visible.replace(citaLegal, ' ')),
+      'promete un plazo',
+    );
     for (const f of FUENTES_LEGALES) assert.ok(html.includes(`href="${f.url}"`), `falta la fuente ${f.clave}`);
     assert.ok(html.includes(CORREO_DE_SOPORTE));
     assert.ok(/href="(\/ec\/legal\/privacy\/|https:\/\/zymplo\.com\/(pt|en)\/legal\/privacy\/)"/.test(html), 'enlace a la política de privacidad de su idioma');
