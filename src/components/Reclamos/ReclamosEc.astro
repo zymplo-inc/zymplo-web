@@ -1,0 +1,215 @@
+---
+// Libro de reclamos de Zymplo en Ecuador · el cuerpo de la página, en los tres idiomas (es · pt · en).
+// Los textos viven en `src/data/reclamos-ec.ts`; el servidor que recibe el formulario en `functions/ec/api/reclamos.ts`.
+// Qué pide la ley y qué decidió el equipo: ver el encabezado de `src/data/reclamos-ec.ts` (D-EC12-1).
+import {
+  CORREO_DE_SOPORTE,
+  FUENTES_LEGALES,
+  LIMITES,
+  PUNTO_DEL_SERVIDOR,
+  RUTA_DE_LA_PAGINA,
+  TEXTOS,
+  type Idioma,
+} from '../../data/reclamos-ec';
+
+interface Props {
+  idioma: Idioma;
+}
+const { idioma } = Astro.props;
+const t = TEXTOS[idioma];
+const f = t.formulario;
+const politica = idioma === 'es' ? '/ec/legal/privacy/' : idioma === 'pt' ? 'https://zymplo.com/pt/legal/privacy/' : 'https://zymplo.com/en/legal/privacy/';
+const enlaceDeIdioma = (i: Idioma) => RUTA_DE_LA_PAGINA[i];
+const orden: Idioma[] = ['es', 'pt', 'en'];
+const langDe = (i: Idioma) => (i === 'pt' ? 'pt-BR' : i);
+const [sinJsAntes, sinJsDespues] = t.sinJs.split('{correo}');
+const limites = {
+  nombre: LIMITES.nombre,
+  contacto: LIMITES.contacto,
+  motivo: LIMITES.motivo,
+  pedido: LIMITES.pedido,
+  pasaporte: LIMITES.documentoPasaporte,
+  fechaMinima: LIMITES.fechaMinima,
+  mailtoMax: LIMITES.mailtoMaxCaracteres,
+};
+---
+<header>
+  <a href="https://zymplo.com/"><img src="/brand/isotipo.svg" alt="Zymplo" /></a>
+  <h1>{t.h1}</h1>
+  <p class="meta">
+    {orden.map((i, n) => (
+      <>
+        {n > 0 && ' · '}
+        {i === idioma ? <span lang={langDe(i)} aria-current="page">{t.idiomas[i]}</span> : <a href={enlaceDeIdioma(i)} hreflang={langDe(i)} lang={langDe(i)}>{t.idiomas[i]}</a>}
+      </>
+    ))}
+  </p>
+</header>
+
+<p>{t.intro}</p>
+
+<div class="box">
+  <h2 class="rc-sin-margen">{t.comoFunciona.titulo}</h2>
+  <ol>
+    {t.comoFunciona.pasos.map((p) => <li>{p}</li>)}
+  </ol>
+</div>
+
+<h2>{t.plazo.titulo}</h2>
+<p>{t.plazo.texto}</p>
+
+<h2>{t.defensoria.titulo}</h2>
+<p>{t.defensoria.texto}</p>
+
+{/* El aviso de datos va ANTES del formulario: la ley pide informar quién es el responsable, por cuánto tiempo se guardan los datos y cómo reclamar antes de pedirlos. */}
+<h2>{t.datos.titulo}</h2>
+{t.datos.texto.map((p) => <p>{p}</p>)}
+<p><a href={politica}>{t.datos.politica}</a></p>
+
+<h2>{f.titulo}</h2>
+<p class="meta">{f.obligatorio}</p>
+
+<noscript>
+  <div class="box-warning"><p>{sinJsAntes}<a href={`mailto:${CORREO_DE_SOPORTE}`}>{CORREO_DE_SOPORTE}</a>{sinJsDespues}</p></div>
+</noscript>
+
+<form
+  id="reclamo"
+  class="rc-form"
+  hidden
+  novalidate
+  data-punto={PUNTO_DEL_SERVIDOR}
+  data-idioma={idioma}
+  data-correo-soporte={CORREO_DE_SOPORTE}
+  data-textos={JSON.stringify(t.cliente)}
+  data-limites={JSON.stringify(limites)}
+>
+  <div class="rc-campo">
+    <label for="rc-nombre">{f.nombre}</label>
+    <input id="rc-nombre" name="nombre" type="text" autocomplete="name" maxlength={LIMITES.nombre.max} required />
+    <p class="rc-error" id="rc-nombre-e" role="alert"></p>
+  </div>
+
+  <div class="rc-campo rc-marca">
+    <input id="rc-empresa" name="empresa" type="checkbox" />
+    <label for="rc-empresa">{f.empresa}</label>
+  </div>
+
+  <div class="rc-campo" id="rc-ruc-caja" hidden>
+    <label for="rc-ruc">{f.ruc}</label>
+    <input id="rc-ruc" name="ruc" type="text" inputmode="numeric" autocomplete="off" maxlength="13" />
+    <p class="rc-ayuda">{f.rucAyuda}</p>
+    <p class="rc-error" id="rc-ruc-e" role="alert"></p>
+  </div>
+
+  <div class="rc-campo">
+    <label for="rc-documentoTipo">{f.documentoTipo}</label>
+    <select id="rc-documentoTipo" name="documentoTipo">
+      <option value="cedula">{f.cedula}</option>
+      <option value="pasaporte">{f.pasaporte}</option>
+    </select>
+  </div>
+
+  <div class="rc-campo">
+    <label for="rc-documento">{f.documento}</label>
+    <input id="rc-documento" name="documento" type="text" autocomplete="off" maxlength={LIMITES.documentoPasaporte.max} required />
+    <p class="rc-error" id="rc-documento-e" role="alert"></p>
+  </div>
+
+  <div class="rc-campo">
+    <label for="rc-contacto">{f.contacto}</label>
+    <input id="rc-contacto" name="contacto" type="text" autocomplete="off" maxlength={LIMITES.contacto.max} required />
+    <p class="rc-ayuda">{f.contactoAyuda}</p>
+    <p class="rc-error" id="rc-contacto-e" role="alert"></p>
+  </div>
+
+  <div class="rc-campo">
+    <label for="rc-correo">{f.correo}</label>
+    <input id="rc-correo" name="correo" type="email" autocomplete="email" maxlength={LIMITES.correo.max} />
+    <p class="rc-ayuda">{f.correoAyuda}</p>
+    <p class="rc-error" id="rc-correo-e" role="alert"></p>
+  </div>
+
+  <div class="rc-campo">
+    <label for="rc-fecha">{f.fecha}</label>
+    <input id="rc-fecha" name="fecha" type="date" min={LIMITES.fechaMinima} required />
+    <p class="rc-error" id="rc-fecha-e" role="alert"></p>
+  </div>
+
+  <div class="rc-campo">
+    <label for="rc-motivo">{f.motivo}</label>
+    <textarea id="rc-motivo" name="motivo" rows="5" maxlength={LIMITES.motivo.max} required></textarea>
+    <p class="rc-error" id="rc-motivo-e" role="alert"></p>
+  </div>
+
+  <div class="rc-campo">
+    <label for="rc-pedido">{f.pedido}</label>
+    <textarea id="rc-pedido" name="pedido" rows="3" maxlength={LIMITES.pedido.max} required></textarea>
+    <p class="rc-ayuda">{f.pedidoAyuda}</p>
+    <p class="rc-error" id="rc-pedido-e" role="alert"></p>
+  </div>
+
+  <!-- El campo trampa: una persona no lo ve ni lo llena; un programa que llena todo, sí. -->
+  <div class="rc-trampa" aria-hidden="true">
+    <label for="rc-trampa">{f.trampa}</label>
+    <input id="rc-trampa" name="confirmacion_interna" type="text" tabindex="-1" autocomplete="off" />
+  </div>
+
+  <p class="rc-error rc-general" id="rc-general" role="alert"></p>
+  <button type="submit" class="rc-boton">{t.cliente.enviar}</button>
+</form>
+
+<div id="rc-resultado" class="box" role="status" aria-live="polite" tabindex="-1" hidden></div>
+
+<h2>{t.fuentes.titulo}</h2>
+<p>{t.fuentes.intro}</p>
+<ul>
+  {FUENTES_LEGALES.map((s) => <li><a href={s.url} rel="noopener" lang="es">{s.nombre}</a></li>)}
+</ul>
+
+<footer>
+  <p>{t.pie} · <a href={`mailto:${CORREO_DE_SOPORTE}`}>{CORREO_DE_SOPORTE}</a></p>
+  <p><a href="https://zymplo.com/">{t.volver}</a></p>
+</footer>
+
+<style is:global>
+  .rc-sin-margen { margin-top: 0; }
+  .rc-form { margin: 16px 0 32px; }
+  .rc-campo { margin: 0 0 18px; }
+  .rc-campo label { display: block; font-weight: 600; margin-bottom: 6px; }
+  .rc-campo input[type='text'], .rc-campo input[type='email'], .rc-campo input[type='date'], .rc-campo select, .rc-campo textarea {
+    width: 100%; box-sizing: border-box; min-height: 44px; padding: 10px 12px; font: inherit; color: inherit;
+    background: #fff; border: 1px solid #94a3b8; border-radius: 8px;
+  }
+  .rc-campo textarea { resize: vertical; }
+  .rc-campo input:focus-visible, .rc-campo select:focus-visible, .rc-campo textarea:focus-visible, .rc-boton:focus-visible {
+    outline: 3px solid #0f766e; outline-offset: 2px;
+  }
+  .rc-marca { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+  .rc-marca input { width: 22px; height: 22px; margin: 0; }
+  .rc-marca label { margin: 0; font-weight: 600; }
+  .rc-ayuda { margin: 6px 0 0; font-size: 14px; color: #475569; }
+  .rc-error { margin: 6px 0 0; font-size: 14px; color: #b91c1c; font-weight: 600; }
+  .rc-error:empty { display: none; }
+  .rc-campo[data-con-error] input, .rc-campo[data-con-error] select, .rc-campo[data-con-error] textarea { border-color: #b91c1c; }
+  .rc-trampa { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+  .rc-boton {
+    min-height: 48px; padding: 12px 28px; font: inherit; font-weight: 700; color: #fff; background: #0f766e;
+    border: 0; border-radius: 999px; cursor: pointer;
+  }
+  .rc-boton[disabled] { opacity: 0.7; cursor: wait; }
+  .rc-codigo { display: inline-block; margin: 8px 0; padding: 8px 14px; font: 700 22px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0.04em; background: #fff; border: 2px solid #0f766e; border-radius: 8px; user-select: all; }
+  html[data-theme='dark'] .rc-campo input[type='text'], html[data-theme='dark'] .rc-campo input[type='email'], html[data-theme='dark'] .rc-campo input[type='date'],
+  html[data-theme='dark'] .rc-campo select, html[data-theme='dark'] .rc-campo textarea { background: #1a1a1a; border-color: #52525b; color: #e8e8e8; }
+  html[data-theme='dark'] .rc-ayuda { color: #a1a1aa; }
+  html[data-theme='dark'] .rc-error { color: #f87171; }
+  html[data-theme='dark'] .rc-boton { background: #14b8a6; color: #0f0f0f; }
+  html[data-theme='dark'] .rc-codigo { background: #1a1a1a; border-color: #14b8a6; }
+  @media (prefers-reduced-motion: reduce) { .rc-boton { transition: none; } }
+</style>
+
+<script>
+  // Sólo el navegador. La lógica del formulario vive en `src/lib/reclamos-ec-formulario.ts` para poder probarla.
+  import { iniciarFormulario } from '../../lib/reclamos-ec-formulario';
+  iniciarFormulario(document, (...argumentos) => fetch(...argumentos));
+</script>

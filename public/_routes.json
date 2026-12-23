@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "R94 AASA + assetlinks bypass · serve /.well-known/* directly from CF Pages static · skip CF Worker proxy",
-  "include": ["/*"],
+  "description": "Sólo el punto del servidor del libro de reclamos de Ecuador (/ec/api/reclamos) pasa por una Pages Function. Todo lo demás se sirve como archivo estático y no gasta el límite diario de invocaciones del plan. /.well-known/* (R94: AASA + assetlinks) sigue saliendo directo.",
+  "include": ["/ec/api/*"],
   "exclude": ["/.well-known/*"]
 }

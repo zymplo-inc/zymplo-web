@@ -32,7 +32,7 @@ const { base } = Astro.props;
 </header>
 
 <div class="box">
-  <strong>Resumen rápido:</strong> Zymplo recibe tus mensajes de WhatsApp para procesarlos con IA y devolverte respuestas útiles (recordatorios · cobranzas · facturas · etc). No vendemos tus datos · no compartimos con terceros publicitarios · podés borrar tu cuenta cuando quieras desde <a href={`${base}/legal/delete-account/`}>/legal/delete-account/</a>.
+  <strong>Resumen rápido:</strong> Zymplo recibe tus mensajes de WhatsApp para procesarlos con IA y devolverte respuestas útiles (recordatorios · cobranzas · facturas · etc). No vendemos tus datos · no compartimos con terceros publicitarios · puedes borrar tu cuenta cuando quieras desde <a href={`${base}/legal/delete-account/`}>/legal/delete-account/</a>.
 </div>
 
 <h2>1. Quién es responsable de tus datos</h2>
@@ -46,10 +46,10 @@ const { base } = Astro.props;
 
 <h2>2. Qué datos recolectamos</h2>
 <ul>
-  <li><strong>Mensajes de WhatsApp</strong> que enviás al número Zymplo (texto · audio · imágenes · documentos · ubicación).</li>
-  <li><strong>Tu número de teléfono</strong> (provisto automáticamente por la API de Meta cuando escribís).</li>
+  <li><strong>Mensajes de WhatsApp</strong> que envías al número Zymplo (texto · audio · imágenes · documentos · ubicación).</li>
+  <li><strong>Tu número de teléfono</strong> (provisto automáticamente por la API de Meta cuando escribes).</li>
   <li><strong>Metadatos de la conversación:</strong> timestamps · idioma detectado · país detectado vía prefijo telefónico.</li>
-  <li><strong>Datos que vos compartas voluntariamente:</strong> nombres de clientes · montos de cobranza · fotos de comprobantes · números de documentos (CPF · RUC · RFC · etc · solo el que vos elijas usar).</li>
+  <li><strong>Datos que compartas voluntariamente:</strong> nombres de clientes · montos de cobranza · fotos de comprobantes · números de documentos (CPF · RUC · RFC · etc · solo el que elijas usar).</li>
   <li><strong>Datos de uso:</strong> qué herramientas usaste (cobranza · NFS-e · recordatorios · etc) · sin tracking publicitario.</li>
 </ul>
 
@@ -57,7 +57,7 @@ const { base } = Astro.props;
 <ul>
   <li>Tu lista de contactos de WhatsApp.</li>
   <li>Mensajes de otros chats que NO sean con Zymplo.</li>
-  <li>Tu ubicación GPS (a menos que vos compartas explícitamente).</li>
+  <li>Tu ubicación GPS (a menos que compartas explícitamente).</li>
   <li>Datos biométricos · información sensible no relacionada con el negocio.</li>
 </ul>
 
@@ -89,8 +89,8 @@ const { base } = Astro.props;
       <li><strong>Registro de calidad de las conversaciones:</strong> LangSmith (LangChain, Estados Unidos). Cuando está activo, puede recibir el contenido de las conversaciones para revisar su calidad.</li>
     </ul>
   </li>
-  <li><strong>Pluggy:</strong> Open Finance en Brasil, solo si conectás tu banco.</li>
-  <li><strong>Stripe / Mercado Pago:</strong> solo si activás funciones de pago.</li>
+  <li><strong>Pluggy:</strong> Open Finance en Brasil, solo si conectas tu banco.</li>
+  <li><strong>Stripe / Mercado Pago:</strong> solo si activas funciones de pago.</li>
   <li><strong>Cloudflare · Oracle Cloud:</strong> hosting · CDN.</li>
   <li><strong>Resend:</strong> emails transaccionales.</li>
   <li><strong>Sentry:</strong> reportes de errores técnicos.</li>
@@ -100,26 +100,26 @@ const { base } = Astro.props;
 <p>No usamos tus datos para entrenar modelos de IA.</p>
 
 <h2>6. Datos de Google (Google Calendar)</h2>
-<p>Si conectás tu cuenta de Google, Zymplo solicita el permiso mínimo de eventos de tu <strong>Google Calendar</strong> (<code>https://www.googleapis.com/auth/calendar.events</code>) para que, desde WhatsApp, puedas:</p>
+<p>Si conectas tu cuenta de Google, Zymplo solicita el permiso mínimo de eventos de tu <strong>Google Calendar</strong> (<code>https://www.googleapis.com/auth/calendar.events</code>) para que, desde WhatsApp, puedas:</p>
 <ul>
   <li>Ver los eventos de tu agenda del día.</li>
   <li>Crear, actualizar y eliminar eventos y citas a tu pedido (incluyendo cobranzas y recordatorios).</li>
 </ul>
-<p>Procesamos esos datos en tiempo real para ejecutar lo que pediste · no guardamos copias de tu calendario en nuestros servidores más allá de lo necesario para la función activa. Podés desconectar tu cuenta y revocar el acceso cuando quieras desde <a href="https://myaccount.google.com/permissions">tu cuenta de Google</a> o pidiéndomelo por WhatsApp.</p>
+<p>Procesamos esos datos en tiempo real para ejecutar lo que pediste · no guardamos copias de tu calendario en nuestros servidores más allá de lo necesario para la función activa. Puedes desconectar tu cuenta y revocar el acceso cuando quieras desde <a href="https://myaccount.google.com/permissions">tu cuenta de Google</a> o pidiéndomelo por WhatsApp.</p>
 <div class="box">
   <strong>Uso limitado (Google API Services User Data Policy):</strong> el uso y la transferencia que hace Zymplo de la información recibida de las APIs de Google se ajusta a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos de Usuario de los Servicios de API de Google</a>, incluidos sus requisitos de <em>Uso Limitado</em> (Limited Use). En concreto: no usamos los datos de tu Google Calendar para publicidad · no los vendemos ni los transferimos a terceros, salvo para operar la función que pediste, por requerimiento legal válido o con tu consentimiento explícito · y no los usamos para entrenar modelos de IA generalizados.
 </div>
 
 <h2>7. Retención</h2>
-<p>Guardamos tus datos mientras uses Zymplo. Si pedís borrarlos (desde la app o a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>), los borramos o anonimizamos en hasta 15 días, salvo lo que la ley obliga a guardar.</p>
+<p>Guardamos tus datos mientras uses Zymplo. Si pides borrarlos (desde la app o a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>), los borramos o anonimizamos en hasta 15 días, salvo lo que la ley obliga a guardar.</p>
 <ul>
   <li>Notas fiscales (NFS-e) emitidas en Brasil: 5 años, por ley.</li>
-  <li>Audios y fotos: sirven para responderte. Hoy puede quedar una copia en nuestros servidores; si pedís borrar tus datos, también borramos esas copias.</li>
+  <li>Audios y fotos: sirven para responderte. Hoy puede quedar una copia en nuestros servidores; si pides borrar tus datos, también borramos esas copias.</li>
 </ul>
 
 <h2>8. Tus derechos (LGPD · GDPR · CCPA)</h2>
 <ul>
-  <li><strong>Acceso:</strong> pedinos copia de todos tus datos.</li>
+  <li><strong>Acceso:</strong> pídenos copia de todos tus datos.</li>
   <li><strong>Rectificación:</strong> corregir datos incorrectos.</li>
   <li><strong>Borrado ("derecho al olvido"):</strong> ver <a href={`${base}/legal/delete-account/`}>/legal/delete-account/</a>.</li>
   <li><strong>Portabilidad:</strong> exportar tus datos en JSON.</li>
@@ -128,7 +128,7 @@ const { base } = Astro.props;
   <li><strong>Información sobre el consentimiento:</strong> saber que se puede no dar el consentimiento y cuáles son las consecuencias.</li>
   <li><strong>Reclamo ante la autoridad:</strong> en Brasil, presentar una petición ante la ANPD (Autoridad Nacional de Protección de Datos) contra el responsable del tratamiento; en los demás países, ante la autoridad local (sección 13).</li>
 </ul>
-<p>Ejercé tus derechos enviando email a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>. Respondemos en 15 días como máximo.</p>
+<p>Ejerce tus derechos enviando email a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>. Respondemos en 15 días como máximo.</p>
 
 <h2>9. Seguridad</h2>
 <ul>
@@ -138,7 +138,7 @@ const { base } = Astro.props;
 <p>Si un incidente de seguridad puede afectar tus datos personales, avisaremos a la persona afectada y a la autoridad competente. En Brasil, el plazo es de 3 días hábiles desde que sepamos que el incidente afectó datos personales (Res. CD/ANPD n.º 15/2024).</p>
 
 <h2>10. Menores</h2>
-<p>Zymplo NO está dirigido a menores de 18 años. Si descubrimos datos de un menor, los borramos inmediatamente. Si sos tutor y notás esto: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
+<p>Zymplo NO está dirigido a menores de 18 años. Si descubrimos datos de un menor, los borramos inmediatamente. Si eres tutor y notas esto: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
 
 <h2>11. Transferencias internacionales</h2>
 <p>Parte de los proveedores de la sección 5 está fuera de tu país, principalmente en Estados Unidos; por eso tus datos pueden procesarse en USA · Brasil · Paraguay · Países donde operan nuestros proveedores.</p>
@@ -148,7 +148,7 @@ const { base } = Astro.props;
 <p>Te notificaremos por WhatsApp si hay cambios materiales · con 30 días de anticipación. Cambios menores (tipográficos · clarificaciones) sin notificación.</p>
 
 <h2>13. Autoridad reguladora</h2>
-<p>Podés reclamar a la autoridad local: ANPD (Brasil) · MITIC (Paraguay) · INAI (México) · AEPD (España) · SIC (Colombia) · etc.</p>
+<p>Puedes reclamar a la autoridad local: ANPD (Brasil) · MITIC (Paraguay) · INAI (México) · AEPD (España) · SIC (Colombia) · etc.</p>
 
 <footer>
   <p>Brasil: Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Paraguay: Zymplo S.A. · RUC 80170149-0 · San Lorenzo, Central, Paraguay · Demás países: Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664</p>

@@ -2,6 +2,7 @@
 import { COUNTRIES, COUNTRY_SLUGS, SOCIAL, LEGAL, legalLinks, BRAND, APP_STORES, appStoreUrl, type CountrySlug } from '@data/countries';
 import { getContent } from '@data/content';
 import ThemeToggle from '@components/ThemeToggle/ThemeToggle.tsx';
+import { ENLACE_DEL_PIE } from '@data/reclamos-ec';
 interface Props { slug: CountrySlug }
 const { slug } = Astro.props;
 const c = COUNTRIES[slug];
@@ -91,6 +92,8 @@ const socials: Array<{ name: string; href: string; svg: string }> = [
           <li><a href={legal.cookies} class="text-paper/65 hover:text-turquesa-light transition">{f.legal_cookies ?? 'Cookies'}</a></li>
           <li><a href={legal.compliance} class="text-paper/65 hover:text-turquesa-light transition">{f.legal_compliance ?? 'Cumplimiento'}</a></li>
           <li><a href={legal.delete_account} class="text-paper/65 hover:text-turquesa-light transition">{f.legal_delete_account ?? 'Eliminar cuenta'}</a></li>
+          {/* Ecuador (EC-12): el libro de reclamos que pide la ley de defensa del consumidor. Va con prefijo de país, igual que los documentos legales. */}
+          {slug === 'ec' && <li><a href={ENLACE_DEL_PIE[idiomaDelTema].href} class="text-paper/65 hover:text-turquesa-light transition">{ENLACE_DEL_PIE[idiomaDelTema].texto}</a></li>}
         </ul>
       </div>
     </div>

@@ -49,6 +49,7 @@ import { COUNTRY_SLUGS, WA_NUMBER, WA_NUMBER_BR, getCountry } from '../src/data/
 import { NUMEROS_PROHIBIDOS } from '../src/data/numerosProhibidos';
 import { runInNewContext } from 'node:vm';
 import { DOMINIOS_DE_PAIS, GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
+import { GUION_DE_RECLAMOS, MARCA_DEL_GUION_DE_RECLAMOS } from './web-nueva-reclamos-ec';
 
 const RAIZ = process.cwd();
 const ORIGEN = join(RAIZ, 'web-nueva');
@@ -412,6 +413,12 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
     if (cuerpo !== GUION_DEL_ANFITRION) anotar('1 · guion del anfitrión', `${rel}: el guion de la página no es el vigente de web-nueva-anfitrion.ts`);
     guionesVistos.set(cuerpo, guionesVistos.get(cuerpo) ?? rel);
   }
+
+  // El guion del enlace de reclamos de Ecuador (EC-12): una sola vez, justo después del guion del anfitrión y EXACTAMENTE el vigente.
+  // Cómo se comporta en el navegador se prueba aparte (tests/reclamos-ec-pie.test.ts).
+  const vecesReclamos = html.split(`/*${MARCA_DEL_GUION_DE_RECLAMOS}*/`).length - 1;
+  if (vecesReclamos !== 1) anotar('1b · guion de reclamos de Ecuador', `${rel}: aparece ${vecesReclamos} veces (se espera 1)`);
+  else if (!html.includes(`</script><script>${GUION_DE_RECLAMOS}</script>`)) anotar('1b · guion de reclamos de Ecuador', `${rel}: no es el vigente de web-nueva-reclamos-ec.ts o no va justo después del guion del anfitrión`);
 
   // La página del export que es la fuente de esta copia (en br y us, lo SIN prefijo sale del idioma del país) y la dirección que declara:
   // la de su anfitrión (Portugal: la del dominio principal).
