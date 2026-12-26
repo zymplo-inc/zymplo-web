@@ -7,11 +7,16 @@
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { PAGINAS_VIEJAS } from '../src/data/paginas-viejas';
+import { REDIRECTS_DE_PANELES } from '../src/data/paneles-de-muestra';
 
 const lineas = Object.entries(PAGINAS_VIEJAS).map(([origen, destino]) => `${origen} ${destino} 301`);
+// Con y sin barra final: Cloudflare compara la dirección tal cual.
+const deLosPaneles = Object.entries(REDIRECTS_DE_PANELES).flatMap(([origen, destino]) =>
+  [origen.slice(0, -1), origen].map((o) => `${o} ${destino} 301`),
+);
 const cabecera = [
   '# Generado por scripts/escribir-redirects.ts desde src/data/paginas-viejas.ts. No se edita a mano.',
   '# Páginas de la web vieja (precios, arranque y 28 oficios por país) → portada del país, 301.',
 ];
-writeFileSync(join(process.cwd(), 'public', '_redirects'), `${[...cabecera, ...lineas].join('\n')}\n`);
-console.log(`escribir-redirects: ${lineas.length} redirecciones 301 en public/_redirects`);
+writeFileSync(join(process.cwd(), 'public', '_redirects'), `${[...cabecera, ...lineas, '# Paneles de muestra que había bajo /app/ (src/data/paneles-de-muestra.ts) → inicio, 301.', ...deLosPaneles].join('\n')}\n`);
+console.log(`escribir-redirects: ${lineas.length + deLosPaneles.length} redirecciones 301 en public/_redirects`);

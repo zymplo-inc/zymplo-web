@@ -40,6 +40,7 @@ import { join, relative } from 'node:path';
 import { COUNTRY_SLUGS, LEGAL_COUNTRY_SLUGS, getCountry } from '../src/data/countries';
 import { NUMEROS_PROHIBIDOS } from '../src/data/numerosProhibidos';
 import { PAGINAS_VIEJAS } from '../src/data/paginas-viejas';
+import { REDIRECTS_DE_PANELES } from '../src/data/paneles-de-muestra';
 
 const DIST = join(process.cwd(), 'dist');
 const LOCALES = new Set(COUNTRY_SLUGS.map((s) => getCountry(s)!.locale));
@@ -74,6 +75,8 @@ const ALIASES: Record<string, string> = {
 };
 // Las páginas viejas que redirigen a la portada de su país (src/data/paginas-viejas.ts): su canónica es el destino.
 for (const [origen, destino] of Object.entries(PAGINAS_VIEJAS)) ALIASES[origen.slice(1)] = destino;
+// Los paneles de muestra redirigen al inicio: Astro les pone como canónica la portada del dominio principal.
+for (const origen of Object.keys(REDIRECTS_DE_PANELES)) ALIASES[origen.slice(1)] = 'https://zymplo.com/';
 
 // /en/legal/ y /pt/legal/ son secciones del APEX (idioma, no país): el prefijo
 // pt/ colisiona con el slug de Portugal pero estas páginas viven en zymplo.com.

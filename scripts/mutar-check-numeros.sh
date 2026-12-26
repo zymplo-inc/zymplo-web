@@ -48,7 +48,7 @@ control() {
 }
 
 PUERTA="$BANCO/src/data/countries.ts"
-VICTIMA="$BANCO/src/pages/app/dashboard.astro"
+VICTIMA="$BANCO/src/pages/app/login.astro"
 LISTA="$BANCO/src/data/numerosProhibidos.ts"
 
 # El número con el que se muta NO se escribe acá: se lee del propio candado.

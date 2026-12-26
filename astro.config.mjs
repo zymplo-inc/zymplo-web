@@ -4,6 +4,7 @@ import tailwind from '@astrojs/tailwind';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { PAGINAS_VIEJAS } from './src/data/paginas-viejas.ts';
+import { REDIRECTS_DE_PANELES } from './src/data/paneles-de-muestra.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -51,6 +52,8 @@ export default defineConfig({
     // Las páginas de la web vieja que la web nueva reemplaza (precios, arranque y los 28 oficios de cada país):
     // llevan a la portada del país. La lista vive en src/data/paginas-viejas.ts; `public/_redirects` la repite como 301 real.
     ...PAGINAS_VIEJAS,
+    // Los paneles de muestra que había bajo /app/ (D-WEB-PANEL-1): src/data/paneles-de-muestra.ts.
+    ...REDIRECTS_DE_PANELES,
   },
   vite: {
     ssr: { noExternal: ['framer-motion'] },
