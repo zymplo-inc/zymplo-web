@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "tsx scripts/escribir-redirects.ts && node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs && tsx scripts/check-numeros-wa.ts && astro build && tsx scripts/check-seo.ts && tsx scripts/superponer-web-nueva.ts && tsx scripts/check-web-nueva.ts && tsx scripts/check-rubros.ts",
+    "build": "tsx scripts/escribir-redirects.ts && node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs && tsx scripts/check-numeros-wa.ts && astro build && tsx scripts/check-seo.ts && tsx scripts/superponer-web-nueva.ts && tsx scripts/check-web-nueva.ts && tsx scripts/check-rubros.ts && tsx scripts/check-sin-paneles.ts",
     "preview": "astro preview",
     "astro": "astro",
     "validate:content": "tsx scripts/validate-content.ts",

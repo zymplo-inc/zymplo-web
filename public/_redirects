@@ -420,3 +420,12 @@
 /pt/oficios/baba/ https://pt.zymplo.com/ 301
 /pt/oficios/costureira/ https://pt.zymplo.com/ 301
 /pt/oficios/fotografo/ https://pt.zymplo.com/ 301
+# Paneles de muestra que había bajo /app/ (src/data/paneles-de-muestra.ts) → inicio, 301.
+/app/dashboard / 301
+/app/dashboard/ / 301
+/app/agenda / 301
+/app/agenda/ / 301
+/app/cobranzas / 301
+/app/cobranzas/ / 301
+/app/gastos / 301
+/app/gastos/ / 301
