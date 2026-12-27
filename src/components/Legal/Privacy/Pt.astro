@@ -11,7 +11,7 @@
 export const meta = {
   title: 'Política de privacidade · Zymplo',
   description: 'Como o Zymplo coleta, usa e protege seus dados pessoais, e como pedir para apagá-los.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2026-12-27',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -31,7 +31,7 @@ const { base } = Astro.props;
 </header>
 
 <div class="box">
-  <strong>Resumo rápido:</strong> o Zymplo recebe suas mensagens do WhatsApp para processá-las com IA e devolver respostas úteis (lembretes · cobranças · notas fiscais · etc). Não vendemos seus dados · não compartilhamos com terceiros publicitários · você pode excluir sua conta quando quiser em <a href={`${base}/legal/delete-account/`}>/legal/delete-account/</a>.
+  <strong>Resumo rápido:</strong> o Zymplo é um serviço para cuidar do seu negócio pelo WhatsApp (cobranças · notas fiscais · clientes · agenda · caixa); a inteligência artificial é o jeito de pedir. O que chega pelo WhatsApp não treina modelos de terceiros. Não vendemos seus dados · não compartilhamos com terceiros publicitários · você pode excluir sua conta quando quiser em <a href={`${base}/legal/delete-account/`}>/legal/delete-account/</a>.
 </div>
 
 <h2>1. Quem é responsável pelos seus dados</h2>
@@ -57,16 +57,28 @@ const { base } = Astro.props;
   <li>Sua lista de contatos do WhatsApp.</li>
   <li>Mensagens de outros chats que NÃO sejam com o Zymplo.</li>
   <li>Sua localização GPS (a menos que você compartilhe explicitamente).</li>
-  <li>Dados biométricos · informações sensíveis não relacionadas ao negócio.</li>
+  <li>Dados biométricos para identificar você (não usamos sua voz para reconhecer você) · informações sensíveis não relacionadas ao negócio.</li>
 </ul>
 
 <h2>3. Para que usamos seus dados</h2>
 <ul>
   <li>Processar suas mensagens com modelos de IA e transcrever seus áudios (provedores na seção 5).</li>
   <li>Executar as ações que você pediu (criar cobrança · enviar lembrete · emitir NFS-e · etc).</li>
-  <li>Melhorar a qualidade do serviço (analytics agregado e anonimizado).</li>
+  <li>Melhorar a qualidade do serviço (estatísticas agregadas e anonimizadas; isso não é treinar modelos).</li>
   <li>Cumprir obrigações legais locais (LGPD Brasil · Paraguai: Lei nº 7593/2025 de Proteção de Dados Pessoais, à qual o Zymplo já está se adequando, e Lei nº 6534/2020 · etc).</li>
 </ul>
+
+<h3 id="whatsapp">WhatsApp: para que serve o assistente</h3>
+<p>No WhatsApp, o Zymplo é um serviço para cuidar do seu negócio: cobrar, emitir a nota, organizar clientes, agenda e caixa. A IA é o jeito de pedir, não o produto. Se você pedir algo que não é do seu negócio, ele pode não atender e dizer no que pode ajudar.</p>
+<h3 id="entrenamiento">Treinamento de modelos</h3>
+<ul>
+  <li><strong>Modelos de terceiros:</strong> nada do que chega pelo WhatsApp (texto, áudio ou imagem, nem anonimizado, agregado ou derivado) é usado para treinar ou melhorar modelos de terceiros.</li>
+  <li><strong>Modelos de uso exclusivo do Zymplo:</strong> só podemos usar seus dados para ajustar um modelo desse tipo se você der um consentimento explícito, separado deste documento, e com os dados pessoais mascarados. Vem desligado: se você não ativar, não acontece. Você pode retirar quando quiser escrevendo para <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>, e o serviço continua igual.</li>
+</ul>
+<h3 id="audio">Áudios e voz</h3>
+<p>Tratamos sua voz como dado sensível. Os áudios são usados só para prestar o serviço (transcrever para entender o que você pede e, quando preciso, manter seu histórico). Não usamos para identificar você nem para treinar modelos sem o consentimento separado acima. O prazo de exclusão está na seção 7. Se preferir não mandar áudio, pode escrever.</p>
+<h3 id="exportacion">Exportação de conversas</h3>
+<p>Tirar conversas do Zymplo para preparar o ajuste de um modelo exige aprovação prévia e o seu consentimento, mascara telefones, e-mails e documentos, deixa a voz de fora salvo uma permissão específica e fica registrado (quem, quando e para quê). É diferente do seu direito de pedir uma cópia dos seus dados (seção 8).</p>
 
 <h2>4. Bases legais</h2>
 <ul>
@@ -74,6 +86,7 @@ const { base } = Astro.props;
   <li><strong>Execução de contrato:</strong> para entregar o serviço que você pediu.</li>
   <li><strong>Interesse legítimo:</strong> para prevenção de fraude e melhoria do serviço.</li>
   <li><strong>Obrigação legal:</strong> guardar as NFS-e emitidas por 5 anos, por lei (Brasil).</li>
+  <li><strong>Consentimento separado para treinamento:</strong> só para modelos de uso exclusivo do Zymplo (ver seção 3). Não dar ou retirar não muda o serviço.</li>
 </ul>
 
 <h2>5. Com quem compartilhamos</h2>
@@ -96,7 +109,7 @@ const { base } = Astro.props;
   <li><strong>Autoridades:</strong> somente sob ordem judicial válida do país correspondente.</li>
 </ul>
 <p>NÃO vendemos · NÃO alugamos · NÃO compartilhamos para publicidade.</p>
-<p>Nós não usamos seus dados para treinar modelos de IA.</p>
+<p>Seus dados não treinam modelos de terceiros. Sobre os modelos de uso exclusivo do Zymplo, ver “Treinamento de modelos” na seção 3.</p>
 
 <h2>6. Dados do Google (Google Calendar)</h2>
 <p>Se você conectar sua conta do Google, o Zymplo solicita a permissão mínima de eventos do seu <strong>Google Calendar</strong> (<code>https://www.googleapis.com/auth/calendar.events</code>) para que, pelo WhatsApp, você possa:</p>
@@ -113,7 +126,7 @@ const { base } = Astro.props;
 <p>Guardamos seus dados enquanto você usar o Zymplo. Se você pedir para apagá-los (pelo app ou em <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>), nós os apagamos ou anonimizamos em até 15 dias, salvo o que a lei obriga a guardar.</p>
 <ul>
   <li>Notas fiscais (NFS-e) emitidas no Brasil: 5 anos, por lei.</li>
-  <li>Áudios e fotos: servem para responder a você. Hoje pode ficar uma cópia nos nossos servidores; se você pedir para apagar seus dados, também apagamos essas cópias.</li>
+  <li>Áudios e fotos: são usados só para prestar o serviço. Hoje pode ficar uma cópia nos nossos servidores; se você pedir para apagar seus dados ou sua conta, essas cópias são apagadas em até 15 dias.</li>
 </ul>
 
 <h2>8. Seus direitos (LGPD · GDPR · CCPA)</h2>
@@ -127,7 +140,7 @@ const { base } = Astro.props;
   <li><strong>Informação sobre o consentimento:</strong> saber que você pode não dar o consentimento e quais são as consequências.</li>
   <li><strong>Reclamação à autoridade:</strong> no Brasil, peticionar à ANPD (Autoridade Nacional de Proteção de Dados) contra o responsável pelo tratamento; nos demais países, à autoridade local (seção 13).</li>
 </ul>
-<p>Exerça seus direitos enviando email para <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>. Respondemos em no máximo 15 dias.</p>
+<p>Exerça seus direitos enviando email para <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>. Respondemos em no máximo 15 dias, ou antes se a lei do seu país fixar um prazo menor.</p>
 
 <h2>9. Segurança</h2>
 <ul>
@@ -147,7 +160,7 @@ const { base } = Astro.props;
 <p>Notificaremos você pelo WhatsApp se houver mudanças materiais · com 30 dias de antecedência. Mudanças menores (tipográficas · esclarecimentos) sem notificação.</p>
 
 <h2>13. Autoridade reguladora</h2>
-<p>Você pode reclamar à autoridade local: ANPD (Brasil) · MITIC (Paraguai) · INAI (México) · AEPD (Espanha) · SIC (Colômbia) · etc.</p>
+<p>Você pode reclamar à autoridade local: ANPD (Brasil) · AAIP (Argentina) · MITIC (Paraguai) · Agencia de Protección de Datos Personales (Chile) · SIC (Colômbia) · Secretaría Anticorrupción y Buen Gobierno (México) · Autoridade de Proteção de Dados Pessoais (Equador) · AEPD (Espanha) · etc.</p>
 
 <footer>
   <p>Brasil: Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Paraguai: Zymplo S.A. · RUC 80170149-0 · San Lorenzo, Central, Paraguai · Demais países: Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664</p>

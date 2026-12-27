@@ -3,7 +3,7 @@
 export const meta = {
   title: 'Terms of Service · Zymplo',
   description: 'Zymplo service terms of use · responsibilities · plans · cancellation.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2026-12-27',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -32,7 +32,16 @@ const preciosHref = ['', '/en', '/pt'].includes(base) ? null : `${base}/precios/
 <p>For users in Paraguay, the party responsible for this agreement and for the service is <strong>Zymplo S.A.</strong> · RUC 80170149-0 · Sociedad Anónima (stock corporation) · legal address in the City of San Lorenzo, Central Department, Paraguay (Lomas Valentinas 1073, between Madres Paraguayas and Carlos Giménez · postal code 2160). Zymplo Inc. (Delaware, USA) is the holding company of Zymplo S.A.</p>
 
 <h2>3. What we do</h2>
-<p>Zymplo is an AI-powered operational assistant on WhatsApp. It helps you with payment collection · NFS-e invoices · reminders · scheduling · client management · and other operational tasks you choose.</p>
+<p>Zymplo is a service to run your business from WhatsApp: payment collection · NFS-e invoices · reminders · scheduling · client management · cash. Artificial intelligence is how you ask for it.</p>
+
+<h3 id="whatsapp">WhatsApp: business use</h3>
+<p>It is not a general-purpose assistant. If you ask for something unrelated to your business, it may not handle it and may tell you what it can help with.</p>
+<h3 id="entrenamiento">Model training</h3>
+<p>Nothing that arrives through WhatsApp trains or improves third-party models. We may fine-tune models for Zymplo's exclusive use only with your explicit consent, separate from these terms, revocable and with personal data masked. It is off by default and is not a condition for using the service.</p>
+<h3 id="audio">Voice messages</h3>
+<p>The voice messages you send are used only to provide the service. Your voice is treated as sensitive data.</p>
+<h3 id="exportacion">Exporting conversations</h3>
+<p>Exporting conversations to fine-tune a model requires approval and consent, masks personal contact data and ID documents, and is logged. Details are in the <a href={`${base}/legal/privacy/`}>Privacy Policy</a>.</p>
 
 <h2>4. Your account</h2>
 <ul>
