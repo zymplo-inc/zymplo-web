@@ -7,7 +7,7 @@ import { WA_NUMBER_BR } from '@data/countries';
 export const meta = {
   title: 'Ajuda e suporte · Zymplo',
   description: 'Como pedir ajuda na Zymplo: fale com a gente pelo WhatsApp ou email e veja as respostas para as dúvidas mais comuns.',
-  lastUpdated: '2026-08-18',
+  lastUpdated: '2026-12-28',
 };
 const wa = `https://wa.me/${WA_NUMBER_BR}?text=${encodeURIComponent('Olá! Preciso de ajuda com a Zymplo.')}`;
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde se
@@ -26,17 +26,17 @@ const { base } = Astro.props;
   <p class="meta"><a href="https://zymplo.com/legal/support/">Español</a> · Português · <a href="https://zymplo.com/en/legal/support/">English</a></p>
 </header>
 
-<p>A gente está aqui pra te ajudar. Se algo não funcionar ou você tiver uma dúvida, é só chamar: respondemos rápido, pelo mesmo WhatsApp que você já usa.</p>
+<p>A gente está aqui pra te ajudar. Se algo não funcionar ou você tiver uma dúvida, é só chamar pelo mesmo WhatsApp que você já usa.</p>
 
 <div class="box">
-  <p><strong>Fale pelo WhatsApp</strong> (o jeito mais rápido): <a href={wa}>abrir conversa com a Zymplo</a>.</p>
-  <p><strong>Ou por email:</strong> <a href="mailto:support@zymplo.com">support@zymplo.com</a> · respondemos em menos de 24 horas úteis.</p>
+  <p><strong>Fale pelo WhatsApp</strong>: <a href={wa}>abrir conversa com a Zymplo</a>.</p>
+  <p><strong>Ou por email:</strong> <a href="mailto:support@zymplo.com">support@zymplo.com</a></p>
 </div>
 
 <h2>Perguntas frequentes</h2>
 
 <h3>Como eu começo a usar a Zymplo?</h3>
-<p>A Zymplo mora dentro do seu WhatsApp, não tem nada complicado pra instalar. Mande uma mensagem para o bot e siga os passos: em um minuto você já está dentro. Se você baixou o app, entra com o mesmo número de WhatsApp.</p>
+<p>A Zymplo mora dentro do seu WhatsApp, não tem nada complicado pra instalar. Mande uma mensagem para o bot e siga os passos. Se você baixou o app, entra com o mesmo número de WhatsApp.</p>
 
 <h3>Como eu conecto meu WhatsApp?</h3>
 <p>Ao se cadastrar, chega uma mensagem de confirmação no WhatsApp. Você confirma com um botão e pronto: a partir daí a Zymplo te ajuda a organizar seus clientes e seus cobros. Se a mensagem não chegou, confira se o número está certo e fale com a gente.</p>

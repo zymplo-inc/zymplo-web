@@ -8,7 +8,7 @@ export const meta = {
   title: 'Ayuda y soporte · Zymplo',
   // Sin trato: el `meta` es el mismo para todos los países.
   description: 'Cómo pedir ayuda con Zymplo: contacto por WhatsApp o email y respuestas a las dudas más comunes.',
-  lastUpdated: '2026-08-18',
+  lastUpdated: '2026-12-28',
 };
 const wa = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent('Hola, necesito ayuda con Zymplo.')}`;
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde se
@@ -30,17 +30,17 @@ const t = (enVos: string, enTu: string) => (vos ? enVos : enTu);
   <p class="meta">Español · <a href="https://zymplo.com/pt/legal/support/">Português</a> · <a href="https://zymplo.com/en/legal/support/">English</a></p>
 </header>
 
-<p>Estamos para ayudarte. Si algo no anda o {t('tenés', 'tienes')} una duda, {t('escribinos', 'escríbenos')}: te respondemos rápido, por el mismo WhatsApp que ya {t('usás', 'usas')}.</p>
+<p>Estamos para ayudarte. Si algo no anda o {t('tenés', 'tienes')} una duda, {t('escribinos', 'escríbenos')} por el mismo WhatsApp que ya {t('usás', 'usas')}.</p>
 
 <div class="box">
-  <p><strong>{t('Escribinos', 'Escríbenos')} por WhatsApp</strong> (lo más rápido): <a href={wa}>abrir chat con Zymplo</a>.</p>
-  <p><strong>O por email:</strong> <a href="mailto:support@zymplo.com">support@zymplo.com</a> · respondemos en menos de 24 horas hábiles.</p>
+  <p><strong>{t('Escribinos', 'Escríbenos')} por WhatsApp</strong>: <a href={wa}>abrir chat con Zymplo</a>.</p>
+  <p><strong>O por email:</strong> <a href="mailto:support@zymplo.com">support@zymplo.com</a></p>
 </div>
 
 <h2>Preguntas frecuentes</h2>
 
 <h3>¿Cómo empiezo a usar Zymplo?</h3>
-<p>Zymplo vive dentro de tu WhatsApp, no hay nada raro que instalar. {t('Mandale', 'Mándale')} un mensaje al bot y {t('seguí', 'sigue')} los pasos: en un minuto ya estás adentro. Si te bajaste la app, {t('entrás', 'entras')} con el mismo número de WhatsApp.</p>
+<p>Zymplo vive dentro de tu WhatsApp, no hay nada raro que instalar. {t('Mandale', 'Mándale')} un mensaje al bot y {t('seguí', 'sigue')} los pasos. Si te bajaste la app, {t('entrás', 'entras')} con el mismo número de WhatsApp.</p>
 
 <h3>¿Cómo conecto mi WhatsApp?</h3>
 <p>Al registrarte te llega un mensaje de confirmación al WhatsApp. {t('Confirmás', 'Confirmas')} con un botón y listo: desde ahí Zymplo te ayuda a organizar tus clientes y tus cobros. Si nunca te llegó, {t('revisá', 'revisa')} que el número esté bien escrito y {t('escribinos', 'escríbenos')}.</p>

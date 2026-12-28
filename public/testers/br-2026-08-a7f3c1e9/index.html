@@ -206,8 +206,6 @@
   .t-wait { color: var(--wait);   background: var(--wait-soft); }
   .t-note { color: var(--note);   background: var(--note-soft); }
 
-  /* Veredictos · sólo cuando el tester ya probó y contestó. Rellenos, porque
-     son la conclusión del caso y no un estado más. */
   .t-cerrado, .t-sigue {
     color: #fff;
     font-weight: 700;
@@ -309,848 +307,361 @@
 
   <header class="hero">
     <h1>O que testar na Zymplo</h1>
-    <p>
-      Vocês mandaram <strong>43 relatos</strong> em duas rodadas. Quase todos já têm correção escrita. Esta
-      página lista, para cada coisa que vocês relataram, <strong>o que testar e o que tem que
-      acontecer</strong> — e diz com franqueza o que ainda não está pronto e o que já está pronto mas
-      <em>ainda não chegou no celular de vocês</em>.
-    </p>
-    <p>
-      Quando você responde num caso, ele passa a levar um veredicto: <strong>«Testado · resolvido»</strong>
-      ou <strong>«Testado · continua acontecendo»</strong>. Assim ninguém precisa ler o parágrafo inteiro
-      pra saber onde ficou — e o que continua acontecendo fica à vista, não escondido.
-    </p>
-    <p>
-      Se algo continuar errado, é isso mesmo que a gente precisa saber — vale mais que um «funcionou».
-      Pode marcar aqui o que já testou; fica salvo no seu celular.
-    </p>
+    <p>Lista do que testar no app e no bot. Se algo estiver errado, mande um print. Pode marcar aqui o que já testou.</p>
   </header>
 
   <div class="first">
     <h2>Antes de começar</h2>
     <ol>
-      <li><strong>Instale ou atualize pela Play Store</strong> — a versão nova (1.0.31) já está publicada lá. Atenção: se você tinha instalado pelo link direto (APK), <strong>desinstale essa cópia antes</strong> — a Play não atualiza por cima dela. O link direto segue valendo como alternativa: <a href="https://sims.zymplo.com/zymplo-android-latest.apk"><strong>baixar o app (Android)</strong></a>.</li>
-      <li>Entre na sua conta e <strong>conecte o WhatsApp</strong> — quase tudo depende disso.</li>
-      <li>Se você já usava o app, <strong>saia da conta e entre de novo</strong> uma vez.</li>
+      <li>Instale ou atualize o app pela Play Store ou pelo <a href="https://sims.zymplo.com/zymplo-android-latest.apk">link direto (Android)</a>.</li>
+      <li>Entre na sua conta e conecte o WhatsApp.</li>
     </ol>
-    <p>
-      A única coisa que não precisa testar é o que está marcado «ainda não». O resto, pode.
-    </p>
   </div>
 
-    <article class="item" id="pub">
-    <span class="tag t-go">Atualização 27/08 · leia primeiro</span>
-    <p class="said">Agora dá para testar tudo: a 1.0.31 já está na Play Store e o bot já foi atualizado</p>
-    <p>
-      Esta página dizia que seis correções estavam prontas mas ainda não tinham chegado no celular de
-      vocês. Era verdade quando foi escrito. Hoje mudou:
-    </p>
-    <p>
-      <strong>O Google aprovou: a 1.0.31 já está publicada na Play Store.</strong> Dá para
-      instalar ou atualizar direto da loja, como sempre. Ela traz as seis correções e várias
-      outras. Só uma atenção: quem instalou pelo link direto (APK) precisa <strong>desinstalar
-      essa cópia antes</strong> de baixar da Play — a loja não atualiza por cima do link. O link
-      em «Antes de começar» segue valendo como alternativa.
-    </p>
-    <p>
-      <strong>O bot do WhatsApp já foi atualizado.</strong> Para os casos do bot não precisa instalar
-      nada: é só conversar com ele, hoje mesmo.
-    </p>
-    <p>
-      <strong>iPhone: falta pouco.</strong> A 1.0.31 está na revisão da Apple (enviada em 27/08) —
-      quando aprovar, chega pela App Store. Os casos de iPhone continuam marcados até lá.
-    </p>
-    <label class="mark"><input type="checkbox" data-c="pub"> Ok, entendi</label>
-  </article>
-
   <div class="progress">
-    <span id="pcount">0 de 20 testados</span>
+    <span id="pcount">0 de 42 testados</span>
     <span class="bar"><i id="pbar"></i></span>
   </div>
 
-  <!-- ================= BÁRBARA ================= -->
   <section class="person">
     <div class="person-head">
-      <h2>Bárbara</h2>
-      <span>10 relatos</span>
+      <h2>O que testar</h2>
     </div>
 
     <article class="item" id="b1">
-      <span class="tag t-go">Pronto para testar · app novo</span>
-      <p class="said">«Demora em média 3x para vincular o app ao número do WhatsApp»</p>
-      <p>
-        Você estava certa, e o motivo é bem específico: o app parava de esperar depois de um minuto.
-        Como para mandar o código você precisa <em>sair</em> do app, o tempo acabava justo enquanto você
-        estava no WhatsApp. A conexão dava certo e o app não ficava sabendo.
-      </p>
-      <p>
-        <strong>A correção já está no app novo.</strong> E a 1.0.31 já está na Play.
-      </p>
-      <div class="expect warn">
+      <p class="said">Vincular o app ao WhatsApp</p>
+      <div class="expect">
         <b>Como testar</b>
-        <span>Conecte sem pressa, de propósito <strong>demore</strong> uns dois minutos antes de tocar em
-        enviar, e volte para o app. Tem que conectar de primeira, sem «Algo deu errado» e sem gerar código
-        novo.</span>
+        <span>Conecte sem pressa e volte para o app. Ele tem que reconhecer a conexão sem gerar código novo.</span>
       </div>
-      <label class="mark"><input type="checkbox" data-c="b1"> Ok, entendi</label>
+      <label class="mark"><input type="checkbox" data-c="b1"> Testei</label>
     </article>
 
     <article class="item" id="b10">
-      <span class="tag t-sigue">Testado · continua acontecendo</span>
-      <p class="said">«Ele não vincula permanentemente … ou carrega e vincula, mas se vou olhar 1h depois ele já está desvinculado» <em>(26/08)</em></p>
-      <p>
-        <strong>Isso é um problema diferente</strong> do de cima, e vale separar porque é fácil confundir.
-        O de cima é «vinculou e o app não ficou sabendo», na hora. Este é
-        <strong>vinculou de verdade e uma hora depois não está mais</strong>. A correção que vem na versão
-        nova <em>não</em> cobre este caso.
-      </p>
-      <p>
-        Foi o relato mais valioso da sua segunda rodada: sem esse «1h depois» a gente ia dar como fechado
-        junto com o outro.
-      </p>
+      <p class="said">A conexão continua depois de um tempo</p>
       <div class="expect">
-        <b>O que mais ajuda</b>
-        <span>Quando acontecer de novo, anote <strong>a que horas vinculou e a que horas encontrou
-        desvinculado</strong>, e se no meio você fechou o app, trocou de rede ou reiniciou o celular. Com
-        esses dois horários dá para procurar exatamente o que cortou.</span>
+        <b>Como testar</b>
+        <span>Se desvincular, anote a que horas vinculou, a que horas viu desvinculado e o que fez no meio.</span>
       </div>
-      <label class="mark"><input type="checkbox" data-c="b10"> Ok, entendi</label>
+      <label class="mark"><input type="checkbox" data-c="b10"> Testei</label>
     </article>
 
     <article class="item" id="b2">
-      <span class="tag t-sigue">Testado · continua acontecendo</span>
-      <p class="said">«Ao baixar o app depois de atualizar, a mensagem inicial é esse código»</p>
-      <p>
-        Esse código é o que liga o app ao WhatsApp — o app manda sozinho, você não precisa fazer nada.
-        O «não reconheço esse código» era um erro nosso: o nono dígito do celular brasileiro quebrava a
-        conexão e a mensagem culpava o código. Essa parte está corrigida.
-      </p>
-      <p>
-        <strong>E você respondeu certo:</strong> «ele continua realmente aparecendo … até hoje 26/08 às
-        11:51h». O código continuar aparecendo é o esperado por enquanto — o que falta é a explicação
-        antes dele, para que não chegue do nada. Isso <strong>ainda não está feito</strong>, e é bom que
-        você tenha confirmado em vez de a gente supor.
-      </p>
-      <div class="expect warn">
-        <b>Nada para testar aqui</b>
-        <span>Não precisa voltar nessa. A gente te avisa quando a explicação estiver no app; aí sim vale
-        olhar se ela faz sentido para quem nunca viu esse código.</span>
-      </div>
-      <label class="mark"><input type="checkbox" data-c="b2"> Ok, entendi</label>
+      <p class="said">A explicação do código de conexão</p>
+      <p>Anotado.</p>
+      <label class="mark"><input type="checkbox" data-c="b2"> Ok</label>
     </article>
 
     <article class="item" id="b3">
-      <span class="tag t-cerrado">Testado · resolvido</span>
-      <p class="said">«Não salva o contato do fornecedor se não preencher todos os dados (tem fornecedores que não têm CNPJ)»</p>
-      <p>
-        Você descreveu exatamente certo. Duas coisas: o <strong>CNPJ nunca foi obrigatório</strong>, só o
-        nome. E o erro que você via era real, mas não tinha nada a ver com o que você preenchia — o
-        servidor lia os seus dados mais de uma vez, e da segunda leitura em diante chegavam vazios.
-        Por isso dizia «nome requerido» com o nome preenchido.
-      </p>
+      <p class="said">Salvar um fornecedor só com o nome</p>
       <div class="expect">
-        <b>Fechado por você</b>
-        <span>«Perfeito, testei aqui e já consigo salvar novos fornecedores só com nome, obrigada!» —
-        testado e funcionando. Não tem mais nada a fazer aqui.</span>
+        <b>Como testar</b>
+        <span>Cadastre um fornecedor sem CNPJ.</span>
       </div>
-      <label class="mark"><input type="checkbox" data-c="b3"> Ok</label>
+      <label class="mark"><input type="checkbox" data-c="b3"> Testei</label>
     </article>
 
     <article class="item" id="b4">
-      <span class="tag t-go">Pronto para testar · app novo</span>
-      <p class="said">«Não consigo “Adicionar um lembrete”, nem “Cobrar um Serviço” e nem consultar “Quem Me Deve” pelo app»</p>
-      <p>
-        Essas três funções existem. O que acontecia é que, sem o WhatsApp conectado de verdade, o app
-        não tinha permissão de ler os seus dados e respondia «não consegui». Era consequência do problema
-        de conexão, não falta de função.
-      </p>
-      <p>
-        A correção da vinculação já vem no app novo, então isto também ficou destravado.
-      </p>
-      <div class="expect warn">
+      <p class="said">Lembrete, cobrança e Quem me deve pelo app</p>
+      <div class="expect">
         <b>Como testar</b>
-        <span>Com o WhatsApp conectado, peça ao Zy as três coisas separadas. As três têm que responder com
-        os seus dados, e se alguma falhar a mensagem tem que dizer se vale tentar de novo ou não.</span>
+        <span>Faça as três ações pelo app.</span>
       </div>
-      <label class="mark"><input type="checkbox" data-c="b4"> Ok, entendi</label>
+      <label class="mark"><input type="checkbox" data-c="b4"> Testei</label>
     </article>
 
     <article class="item" id="b5">
-      <span class="tag t-go">O servidor subiu · pode testar</span>
-      <p class="said">«Não consegui automatizar a cobrança pelo chat, tive que cobrar manualmente pelo app»</p>
-      <p>
-        Achamos o defeito e a correção está pronta — e <strong>o servidor foi atualizado no dia 27/08</strong>, então agora vale testar.
-      </p>
-      <div class="expect warn">
-        <b>O que testar</b>
-        <span>Pedir a cobrança pelo chat, do começo ao fim. Se ainda precisar terminar na mão pelo app, manda o print na hora: significa que a correção não cobriu esse caminho, e esse dado vale muito.</span>
+      <p class="said">Cobrança automática pelo chat</p>
+      <div class="expect">
+        <b>Como testar</b>
+        <span>Peça pelo chat e veja se vai do começo ao fim.</span>
       </div>
-      <label class="mark"><input type="checkbox" data-c="b5"> Ok, entendi</label>
+      <label class="mark"><input type="checkbox" data-c="b5"> Testei</label>
     </article>
 
     <article class="item" id="b6">
-      <span class="tag t-go">O servidor subiu · pode testar</span>
-      <p class="said">«Consegui que o bot identificasse a cobrança, porém ele não prosseguiu com a solicitação da cobrança automática»</p>
-      <p>
-        Sua captura mostrou duas coisas de uma vez. Uma: você pediu uma <strong>cobrança</strong> e ele
-        respondeu «recibo emitido» — eram coisas diferentes e ele anunciou a errada. Outra: ao escolher
-        «Pro WhatsApp», ele parou. As duas já têm correção, e <strong>o servidor foi atualizado no dia 27/08</strong> — o «recibo emitido» em cima de uma cobrança foi corrigido pontualmente.
-      </p>
-      <div class="expect warn">
-        <b>O que testar</b>
-        <span>O pedido tem que ir do começo ao fim pelo chat, sem terminar na mão pelo app. E se ele disser «recibo» onde você pediu uma cobrança, print na hora.</span>
+      <p class="said">O bot reconhece e segue com a cobrança</p>
+      <div class="expect">
+        <b>Como testar</b>
+        <span>Peça uma cobrança e siga até o envio. A resposta tem que falar de cobrança.</span>
       </div>
-      <label class="mark"><input type="checkbox" data-c="b6"> Ok, entendi</label>
+      <label class="mark"><input type="checkbox" data-c="b6"> Testei</label>
     </article>
 
     <article class="item" id="b7">
-      <span class="tag t-go">Pronto para testar · app novo + bot no ar</span>
-      <p class="said">«Uso do pronome “teu” e “tua” — melhor usar “seu” e “sua”»</p>
-      <p>
-        Você e o Ricardo apontaram isso separados, o que tirou qualquer dúvida. Em português a gente fala
-        de <em>você</em>, então é <em>seu</em> e <em>sua</em>. A troca está feita dos dois lados: 358 linhas
-        de texto do app e 50 arquivos do bot.
-      </p>
-      <p>
-        <strong>Já chegou nos dois lados:</strong> está no app novo (a 1.0.31, já na Play) e no bot que atende hoje.
-      </p>
-      <div class="expect warn">
+      <p class="said">Tratamento com seu e sua</p>
+      <div class="expect">
         <b>Como testar</b>
-        <span>Leia a tela de conectar o WhatsApp e converse qualquer coisa com o Zy. Não pode sobrar nenhum
-        «teu» nem «tua». Se sobrar algum <em>aí sim</em>, me manda onde.</span>
+        <span>Converse com o bot e olhe as telas do app.</span>
       </div>
-      <label class="mark"><input type="checkbox" data-c="b7"> Ok, entendi</label>
+      <label class="mark"><input type="checkbox" data-c="b7"> Testei</label>
     </article>
 
     <article class="item" id="b8">
-      <span class="tag t-go">Corrigido depois do seu teste · escanear de novo</span>
-      <p class="said">«O QR Code do site não direciona pro WhatsApp de primeira»</p>
-      <p>
-        <strong>Você tinha razão e eu estava olhando o site errado.</strong> Eu tinha checado
-        <em>zymplo.com/br</em>, que está certo. Você disse <em>zymplo.com.br</em> — e são
-        <strong>dois sites diferentes</strong>. Fui ver o que você indicou e o número antigo está lá,
-        exatamente como você descreveu, incluindo as três vezes no <em>#faq</em>.
-      </p>
-      <p>
-        A causa: <em>zymplo.com.br</em> é uma publicação separada que ficou <strong>congelada numa
-        versão antiga</strong> do site. O código já estava corrigido; essa publicação nunca recebeu a
-        correção. Sem o endereço exato que você mandou a gente não ia achar — porque do nosso lado
-        tudo parecia certo.
-      </p>
-      <p>
-        E a mesma causa explica a outra coisa que você notou: «o teste demo … não está funcionando».
-        <strong>Essa versão antiga não tinha o demo.</strong> Mas o demo acabou sendo um caso à parte — veja o item seguinte.
-      </p>
+      <p class="said">QR Code do site</p>
       <div class="expect">
-        <b>Atualização 27/08 · foi republicado</b>
-        <span>O site do Brasil foi republicado e hoje a gente mediu: os 16 endereços servem o número novo. Falta a sua parte: escanear de novo o QR do <em>zymplo.com.br/#faq</em> — tem que abrir uma conversa num número <strong>+55</strong>.</span>
+        <b>Como testar</b>
+        <span>Escaneie o código e veja se abre o WhatsApp.</span>
       </div>
-      <label class="mark"><input type="checkbox" data-c="b8"> Ok, entendi</label>
+      <label class="mark"><input type="checkbox" data-c="b8"> Testei</label>
     </article>
 
     <article class="item" id="b9">
-      <span class="tag t-sigue">Testado · continua acontecendo</span>
-      <p class="said">«O teste demo que aparece para clicar e ver uma demonstração de como funciona, não está funcionando»</p>
-      <p>
-        Isso apareceu junto com a sua resposta sobre o QR e vale como relato próprio. Correção, depois de medir melhor: <strong>o demo também não está no site atual</strong> — o botão existe, o componente da demonstração não. Ou seja: você tinha ainda mais razão do que dissemos. Não era só uma página velha; o demo falta de verdade. Continua com a gente.
-      </p>
-      <div class="expect warn">
-        <b>Não teste ainda</b>
-        <span>O site foi republicado, mas o demo falta mesmo assim. A gente avisa quando ele existir de verdade. Gravar a tela foi o que separou «o demo está com bug» de «o demo não está lá».</span>
-      </div>
-      <label class="mark"><input type="checkbox" data-c="b9"> Ok, entendi</label>
+      <p class="said">Demonstração do site</p>
+      <p>Anotado.</p>
+      <label class="mark"><input type="checkbox" data-c="b9"> Ok</label>
     </article>
-  </section>
-
-  <!-- ================= ILTON ================= -->
-  <section class="person">
-    <div class="person-head">
-      <h2>Ilton</h2>
-      <span>6 relatos</span>
-    </div>
 
     <article class="item" id="i1">
-      <span class="tag t-cerrado">Testado · resolvido</span>
-      <p class="said">«Mudar a moeda para Real» — aparecia «Gs.» em todas as telas</p>
-      <p>
-        Não era o app: a sua empresa estava com o Paraguai cadastrado como país no nosso banco de dados, e
-        era dali que saía o «Gs.». Aproveitamos para ver se acontecia com mais alguém e achamos outras três
-        contas iguais — as quatro já ficaram como Brasil.
-      </p>
+      <p class="said">Moeda em real</p>
       <div class="expect">
-        <b>Fechado</b>
-        <span>Confirmado depois de sair e entrar de novo: «Ótimo! Está aparecendo em real brasileiro».</span>
+        <b>Como testar</b>
+        <span>Confira a moeda nas telas.</span>
       </div>
-      <label class="mark"><input type="checkbox" data-c="i1"> Ok</label>
+      <label class="mark"><input type="checkbox" data-c="i1"> Testei</label>
     </article>
 
     <article class="item" id="i2">
-      <span class="tag t-cerrado">Testado · resolvido</span>
-      <p class="said">«Formato do telefone padrão +55 (11) 988559955»</p>
-      <p>
-        Ficou exatamente como você pediu: <strong>+55 (11) 98855-9955</strong>. E o seu pedido não era só
-        de estética: o exemplo antigo não levava o código do país, e quando alguém copiava e salvava o
-        número assim, o botão de WhatsApp da ficha do cliente abria uma conversa errada. Você nos fez achar
-        um problema de verdade.
-      </p>
+      <p class="said">Formato do telefone</p>
       <div class="expect">
-        <b>Fechado</b>
-        <span>Confirmado com um «✅✅✅». Já está na versão publicada.</span>
+        <b>Como testar</b>
+        <span>Cadastre um contato e confira o formato.</span>
       </div>
-      <label class="mark"><input type="checkbox" data-c="i2"> Ok</label>
+      <label class="mark"><input type="checkbox" data-c="i2"> Testei</label>
     </article>
 
     <article class="item" id="i3">
-      <span class="tag t-cerrado">Testado · resolvido</span>
-      <p class="said">«Enviar recibo em PDF por WhatsApp»</p>
-      <p>
-        Está pronto. Aparece um botão <strong>«Enviar recibo em PDF»</strong>: você toca, abre a tela de
-        compartilhar do celular e dali escolhe o WhatsApp. Não dá para anexar direto no chat porque o
-        WhatsApp só aceita texto por link, mas o caminho é o mesmo — e serve para e-mail também.
-      </p>
-      <p>
-        <strong>A pergunta da logo já está respondida</strong>, e com um exemplo desenhado ao lado do
-        recibo atual: sim à logo, mas <em>opcional</em> para cada empreendedor, e com alguns dados a mais no
-        cabeçalho. Isso deixa de ser pergunta e vira um pedido com forma.
-      </p>
+      <p class="said">Enviar recibo em PDF</p>
       <div class="expect">
-        <b>Fechado · e segue como pedido</b>
-        <span>O envio do PDF fica fechado. A logo opcional e os campos extras ficam anotados como trabalho
-        à parte, com o «Modelo sugerido» que você mandou como referência — não precisa testar de novo.</span>
+        <b>Como testar</b>
+        <span>Abra um recibo e toque para enviar em PDF.</span>
       </div>
-      <label class="mark"><input type="checkbox" data-c="i3"> Ok</label>
+      <label class="mark"><input type="checkbox" data-c="i3"> Testei</label>
     </article>
 
     <article class="item" id="i4">
-      <span class="tag t-go">Ajuda a investigar</span>
-      <p class="said">«Cadastrei R$ 500,00 numa conta bancária e depois não consegui identificar onde foi cadastrada. O chat disse que não tem acesso às contas bancárias»</p>
-      <p>
-        Este é o único dos seus que eu ainda não fechei, e vou ser honesta: são dois problemas e nenhum
-        está resolvido. Um é não achar onde a conta ficou depois de salvar. O outro é o chat não conseguir
-        consultar saldos.
-      </p>
-      <h4>O que testar</h4>
-      <ol>
-        <li>Com o WhatsApp conectado, cadastre uma conta bancária com saldo.</li>
-        <li>Procure onde ela ficou — e anote <strong>onde você procurou primeiro</strong>. Isso é ouro
-        para a gente.</li>
-        <li>Pergunte ao chat pelo seu saldo.</li>
-      </ol>
+      <p class="said">Achar uma conta bancária cadastrada</p>
       <div class="expect">
-        <b>O que a gente aprende</b>
-        <span>Se o chat ainda disser «sem conexão» agora que a conexão foi corrigida, isso nos diz que
-        falta a função — e não que faltava permissão. Os dois casos têm soluções bem diferentes.</span>
+        <b>Como testar</b>
+        <span>Cadastre uma conta, procure onde ela ficou e pergunte o saldo ao chat.</span>
       </div>
       <label class="mark"><input type="checkbox" data-c="i4"> Testei</label>
     </article>
 
     <article class="item" id="i5">
-      <span class="tag t-note">Já anotado</span>
-      <p class="said">«Ao cadastrar uma nova conta bancária, aparecer os bancos do Brasil com seus respectivos códigos»</p>
-      <p>Boa ideia e barata de fazer — evita errar o código na digitação. Está na fila, não precisa testar nada.</p>
+      <p class="said">Lista de bancos ao cadastrar conta</p>
+      <p>Anotado.</p>
       <label class="mark"><input type="checkbox" data-c="i5"> Ok</label>
     </article>
 
     <article class="item" id="i6">
-      <span class="tag t-note">Já anotado</span>
-      <p class="said">«É possível o app acessar os dados da agenda, para buscar um cliente em vez de cadastrar tudo de novo?»</p>
-      <p>
-        Faz muito sentido. Depende de pedir permissão de contatos, que é uma conversa à parte com as lojas
-        de aplicativo, então vai levar mais tempo que as outras. Anotado.
-      </p>
+      <p class="said">Buscar cliente na agenda do celular</p>
+      <p>Anotado.</p>
       <label class="mark"><input type="checkbox" data-c="i6"> Ok</label>
     </article>
-  </section>
-
-  <!-- ================= LUCAS ================= -->
-  <section class="person">
-    <div class="person-head">
-      <h2>Lucas</h2>
-      <span>4 relatos</span>
-    </div>
 
     <article class="item" id="l1">
-      <span class="tag t-go">Pode testar</span>
-      <p class="said">«Não consigo criar uma nova conta de cobrança» · «Tentei criar uma cobrança e não deu certo»</p>
-      <p>
-        Tenho uma notícia boa e uma curiosa: <strong>as suas quatro tentativas funcionaram</strong>. As
-        contas foram criadas, todas. O que estava quebrado era a resposta do servidor — vinha mal escrita,
-        o app não conseguia ler e mostrava «erro no servidor» mesmo já tendo salvo. Como você tentou de
-        novo ao ver o erro, ficaram contas repetidas. Já limpamos e deixamos uma de cada.
-      </p>
-      <p>
-        O seu relato foi dos mais úteis que recebemos: ele destapou um defeito que afetava várias telas de
-        uma vez, não só a sua. Obrigado de verdade.
-      </p>
-      <h4>O que testar</h4>
-      <ol>
-        <li>Confira se a sua lista de contas ficou sem repetidas.</li>
-        <li>Crie uma conta de cobrança nova.</li>
-        <li>Se aparecer erro, <strong>não tente de novo</strong>: vá na lista ver se salvou.</li>
-      </ol>
+      <p class="said">Criar conta de cobrança</p>
       <div class="expect">
-        <b>Tem que acontecer</b>
-        <span>Salva sem erro. E se algo falhar, o app não pode mais dizer «erro no servidor» sobre uma
-        coisa que salvou, nem te convidar a repetir quando repetir duplica.</span>
+        <b>Como testar</b>
+        <span>Crie uma conta. Se aparecer erro, veja na lista se salvou antes de tentar de novo.</span>
       </div>
       <label class="mark"><input type="checkbox" data-c="l1"> Testei</label>
     </article>
 
     <article class="item" id="l2">
-      <span class="tag t-go">Pode testar</span>
-      <p class="said">«O sistema não consegue consultar os meus dados» (ao pedir um lembrete)</p>
-      <p>
-        Duas partes. A primeira é um erro nosso e já localizamos: o bot te entendeu perfeitamente — achamos
-        a conversa e lá está escrito que era um lembrete e qual ferramenta usar — mas depois te mandou para
-        o lugar errado e acabou dizendo que não conseguiu consultar. Aquela mensagem existe de propósito
-        para ele nunca inventar uma resposta, mas ficou confusa.
-      </p>
-      <p>
-        A segunda é mais honesta de dizer: lembrete de uma data funciona, mas <strong>«me lembra todo mês»
-        ainda não existe</strong>. Não está quebrado, falta. Ficou anotado como pedido.
-      </p>
-      <h4>O que testar</h4>
-      <ol>
-        <li>«Me lembra dia 1 de outubro de pagar a conta de luz»</li>
-        <li>Depois, de propósito: «me lembra todo mês de pagar a conta de luz»</li>
-      </ol>
+      <p class="said">Lembretes</p>
       <div class="expect">
-        <b>Tem que acontecer</b>
-        <span>O primeiro agenda. O segundo tem que dizer com clareza que o mensal ainda não existe — não
-        pode responder «não consegui consultar seus dados», que é o que acontecia.</span>
+        <b>Como testar</b>
+        <span>Peça um lembrete com data e depois um mensal.</span>
       </div>
       <label class="mark"><input type="checkbox" data-c="l2"> Testei</label>
     </article>
 
     <article class="item" id="l3">
-      <span class="tag t-wait">Ainda não transcreve</span>
-      <p class="said">«Tentei criar uma cobrança com áudio e não deu certo»</p>
-      <p>
-        A transcrição de áudio existe, sim — o aviso que apareceu era mentira nossa. O app estava chamando
-        um endereço errado do servidor e, como não existia, mostrava «logo logo» em vez de dizer que tinha
-        falhado. Essa parte já corrigimos.
-      </p>
-      <p>
-        Mas vou ser sincera: <strong>ainda não transcreve</strong>. Revisando, faltam mais duas coisas do
-        lado do servidor. Prefiro te dizer antes do que te fazer testar algo que não anda. E obrigado,
-        porque escrito daquele jeito parecia pedido de função e era um defeito que estava lá desde sempre.
-      </p>
-      <h4>O que testar</h4>
-      <ol>
-        <li>Mande um áudio para criar uma cobrança — só para ver a mensagem.</li>
-      </ol>
-      <div class="expect warn">
-        <b>Tem que acontecer</b>
-        <span>Um erro honesto. Nada de «já vem» nem «logo logo». A transcrição não vai funcionar, e isso
-        está esperado.</span>
+      <p class="said">Cobrança por áudio</p>
+      <div class="expect">
+        <b>Como testar</b>
+        <span>Mande um áudio pedindo uma cobrança e veja a mensagem.</span>
       </div>
       <label class="mark"><input type="checkbox" data-c="l3"> Testei</label>
     </article>
-  </section>
-
-  <!-- ================= EURAM ================= -->
-  <section class="person">
-    <div class="person-head">
-      <h2>Euram</h2>
-      <span>2 relatos</span>
-    </div>
 
     <article class="item" id="e1">
-      <span class="tag t-go">Pode testar</span>
-      <p class="said">«Erro ao acessar a plataforma do app e continua aparecendo aquele código»</p>
-      <p>
-        As suas duas capturas foram decisivas: nelas dá para ver o WhatsApp confirmando «Tudo certo, app e
-        chat conectados» às 19:09, e o app dizendo «Algo deu errado» às 19:10 — com um código novo já
-        esperando no campo de texto. A conexão funcionava e o app não ficava sabendo, porque parava de
-        esperar depois de um minuto. Corrigido.
-      </p>
-      <h4>O que testar</h4>
-      <ol>
-        <li>Instale o app novo e conecte o WhatsApp.</li>
-        <li>De propósito, demore uns dois minutos antes de enviar o código.</li>
-        <li>Volte para o app.</li>
-      </ol>
+      <p class="said">Conexão quando o código demora</p>
       <div class="expect">
-        <b>Tem que acontecer</b>
-        <span>O app reconhece a conexão quando você volta, mesmo tendo passado mais de um minuto. Sem
-        «Algo deu errado» e sem código novo.</span>
+        <b>Como testar</b>
+        <span>Espere um pouco antes de enviar o código e volte para o app.</span>
       </div>
       <label class="mark"><input type="checkbox" data-c="e1"> Testei</label>
     </article>
 
     <article class="item" id="e2">
-      <span class="tag t-go">Pode testar</span>
-      <p class="said">«Ao editar a meta não mostra o número que está digitando, e o botão de próximo não funciona. Estava sem nome da empresa — é bom pôr mensagem do que precisa preencher»</p>
-      <p>
-        Eram duas coisas e você acertou as duas, incluindo a solução. O teclado tapava o campo, e o botão
-        «Próximo» estava apagado sem dizer que faltava o nome da empresa. Agora um botão apagado tem que
-        dizer o que falta.
-      </p>
-      <h4>O que testar</h4>
-      <ol>
-        <li>Com a empresa sem nome, vá editar a meta.</li>
-        <li>Digite o número e veja se ele aparece enquanto você digita.</li>
-        <li>Toque no «Próximo» estando apagado.</li>
-      </ol>
+      <p class="said">Editar a meta</p>
       <div class="expect">
-        <b>Tem que acontecer</b>
-        <span>O campo fica visível acima do teclado, e o botão apagado diz o que falta preencher.</span>
+        <b>Como testar</b>
+        <span>Edite a meta com a empresa sem nome. O número tem que aparecer e o botão tem que dizer o que falta.</span>
       </div>
       <label class="mark"><input type="checkbox" data-c="e2"> Testei</label>
     </article>
-  </section>
-
-  <!-- ================= RICARDO ================= -->
-  <section class="person">
-    <div class="person-head">
-      <h2>Ricardo</h2>
-      <span>3 relatos</span>
-    </div>
 
     <article class="item" id="r1">
-      <span class="tag t-go">Pode testar</span>
-      <p class="said">«Aqui não registrou múltiplos gastos, deu erro»</p>
-      <p>
-        Você tem razão, e era pior do que parecia: dos cinco gastos que você mandou ficou registrado
-        <strong>um só</strong>. Os outros quatro foram descartados sem te avisar, e ainda por cima o bot
-        perguntou «confirmo?» como se fosse tudo — então você confirmou uma coisa que não era o que tinha
-        mandado. O pior é que não teve nenhum aviso de erro: tudo parecia certo. Esse é justamente o tipo
-        de falha que a gente não acha sem alguém usando de verdade.
-      </p>
-      <p>
-        <strong>Confira o seu caixa</strong>, porque aqueles quatro não ficaram. Te mandei a lista deles
-        no privado.
-      </p>
-      <h4>O que testar</h4>
-      <ol>
-        <li>Mande cinco gastos numa só mensagem, como você fez.</li>
-        <li>Conte quantos ele diz que entendeu, e quantos aparecem depois no caixa.</li>
-      </ol>
+      <p class="said">Vários gastos numa mensagem</p>
       <div class="expect">
-        <b>Tem que acontecer</b>
-        <span>Ele diz quantos entendeu, confirma um, e te devolve os outros escritos para você reenviar
-        sem precisar lembrar de cabeça. Nenhum gasto pode cair calado.</span>
+        <b>Como testar</b>
+        <span>Mande vários gastos juntos e compare com o caixa.</span>
       </div>
       <label class="mark"><input type="checkbox" data-c="r1"> Testei</label>
     </article>
 
-    <article class="item" id="r2">
-      <span class="tag t-go">Pode testar</span>
-      <p class="said">«Uso do pronome “tua” e “teu” muito utilizado»</p>
-      <p>
-        Você e a Bárbara apontaram isso separados, então não ficou dúvida nenhuma. Trocamos para
-        <em>seu</em> e <em>sua</em>, no app e no bot.
-      </p>
-      <h4>O que testar</h4>
-      <ol>
-        <li>Converse com o Zy e veja como ele te trata.</li>
-        <li>Dê uma olhada nas telas do app também.</li>
-      </ol>
-      <div class="expect">
-        <b>Tem que acontecer</b>
-        <span>Nenhum «teu» nem «tua». Se sobrou algum, me manda o print.</span>
-      </div>
-      <label class="mark"><input type="checkbox" data-c="r2"> Testei</label>
-    </article>
-
     <article class="item" id="r3">
-      <span class="tag t-note">Já anotado</span>
-      <p class="said">«Em gasto, ver se é necessário endereço — e se sim, ter um buscador de CEP. Sobre período de pagamento, ter mensal, semanal ou única»</p>
-      <p>
-        São duas ideias e as duas são boas: provavelmente endereço não precisa num gasto, e os períodos
-        ficam mais claros com nome do que deixados para interpretação. Anotado, não precisa testar.
-      </p>
+      <p class="said">Endereço no gasto e período de pagamento</p>
+      <p>Anotado.</p>
       <label class="mark"><input type="checkbox" data-c="r3"> Ok</label>
-    </article>
-  </section>
-
-  <!-- ================= SEGUNDA RODADA ================= -->
-  <section class="person">
-    <div class="person-head">
-      <h2>Segunda rodada</h2>
-      <span>o que vocês mandaram depois</span>
-    </div>
-
-    <article class="item" id="s0">
-      <span class="tag t-note">Leia primeiro</span>
-      <p class="said">Esses relatos foram feitos na versão antiga do app</p>
-      <p>
-        As telas que vocês mandaram são da madrugada do dia 26. Três desses problemas <strong>já estavam corrigidos</strong> quando vocês relataram — sem culpa de ninguém, foi questão de horário. <strong>Atualização 27/08:</strong> agora a correção chegou de verdade — é o app novo do link lá de cima. Se ainda acontecer <em>no app novo</em>, aí é um problema de verdade e a gente precisa saber.
-      </p>
-      <label class="mark"><input type="checkbox" data-c="s0"> Entendi</label>
     </article>
 
     <article class="item" id="s1">
-      <span class="tag t-wait">Corrigido · esperando a versão de iPhone</span>
-      <p class="said">«O teclado do iPhone cobre o espaço do texto e não consigo ver o que escrevo»</p>
-      <p>Corrigido. Era o mesmo defeito que a Euram relatou na tela de meta, e valia para todas as telas. <strong>No Android já está, no app novo. A versão de iPhone ainda não saiu</strong> — e o seu relato era do iPhone.</p>
-      <h4>O que testar (quando sair a de iPhone · no Android já dá para olhar)</h4>
-      <ol>
-        <li>Em «Novo recibo», escrever na observação.</li>
-        <li>Em qualquer outro campo longo do app, a mesma coisa.</li>
-      </ol>
+      <p class="said">Teclado do iPhone sobre o texto</p>
       <div class="expect">
-        <b>Tem que acontecer</b>
-        <span>O campo sobe e fica visível acima do teclado. Se em alguma tela ainda ficar coberto, me manda
-        qual — significa que a correção não chegou nela.</span>
+        <b>Como testar</b>
+        <span>Escreva nos campos longos; o texto tem que ficar visível.</span>
       </div>
       <label class="mark"><input type="checkbox" data-c="s1"> Testei</label>
     </article>
 
     <article class="item" id="s2">
-      <span class="tag t-go">Refazer o teste</span>
-      <p class="said">«Quando falta registrar alguma informação o app não mostra qual está pendente, temos que ir por exclusão»</p>
-      <p>
-        Você acertou o defeito e a solução junto. Corrigido: um botão apagado tem que dizer o que falta.
-      </p>
-      <h4>O que testar</h4>
-      <ol>
-        <li>Em «Registrar gasto», deixar algo em branco e tocar no botão apagado.</li>
-      </ol>
+      <p class="said">Avisar o que falta preencher</p>
       <div class="expect">
-        <b>Tem que acontecer</b>
-        <span>Ele diz <em>qual</em> informação falta. Se só disser «preencha os campos» sem apontar qual,
-        continua sendo o mesmo problema — me avisa.</span>
+        <b>Como testar</b>
+        <span>Deixe um campo em branco e toque no botão apagado.</span>
       </div>
       <label class="mark"><input type="checkbox" data-c="s2"> Testei</label>
     </article>
 
     <article class="item" id="s3">
-      <span class="tag t-go">Refazer o teste</span>
-      <p class="said">«Registro falhou» · com o aviso «Sem internet · pode continuar» em cima</p>
-      <p>
-        A parte do erro está corrigida. Mas tem uma segunda coisa que quero que você confira: aquele aviso
-        promete que <em>pode continuar</em> sem internet, e depois o registro falha. Se isso ainda
-        acontecer, é um problema separado.
-      </p>
-      <h4>O que testar</h4>
-      <ol>
-        <li>Sem internet, cadastrar uma conta até o fim.</li>
-        <li>Voltar a ter internet e ver se ela ficou salva.</li>
-      </ol>
+      <p class="said">Cadastro sem internet</p>
       <div class="expect">
-        <b>Tem que acontecer</b>
-        <span>Ou salva de verdade, ou o aviso não promete que dá para continuar. As duas coisas juntas, não.</span>
+        <b>Como testar</b>
+        <span>Cadastre uma conta sem internet, reconecte e veja se ficou salva.</span>
       </div>
       <label class="mark"><input type="checkbox" data-c="s3"> Testei</label>
     </article>
 
     <article class="item" id="s4">
-      <span class="tag t-go">Corrigido · pode testar</span>
-      <p class="said">«Melhorar o uso da vírgula e do ponto no registro de valores» · aparecia «3708400» e «799»</p>
-      <p>
-        Corrigido em duas telas: «Nova conta» e «Novo pagamento». Agora o número se agrupa enquanto você
-        digita, então <strong>3708400</strong> aparece como <strong>3.708.400</strong> e se lê sem contar
-        os zeros.
-      </p>
-      <p>
-        Sobre o seu pedido de já vir a vírgula (digitar 799 e aparecer 7,99): <strong>isso ainda não
-        está</strong>. É uma mudança em como todos os campos de valor do app funcionam, então vai ser
-        decidida separado. Prefiro te dizer do que você testar esperando outra coisa.
-      </p>
-      <h4>O que testar</h4>
-      <ol>
-        <li>Em «Nova conta», digitar um valor grande e ver se aparece agrupado.</li>
-        <li>Em «Novo pagamento», a mesma coisa.</li>
-        <li>Digitar centavos com a vírgula você mesmo e conferir que o valor salvo é o que você viu.</li>
-      </ol>
+      <p class="said">Vírgula e ponto nos valores</p>
       <div class="expect">
-        <b>Tem que acontecer</b>
-        <span>O número fica legível enquanto você digita, e o valor que salva é o mesmo que apareceu na
-        tela. Se salvar diferente do que você viu, isso é grave e me avisa na hora.</span>
+        <b>Como testar</b>
+        <span>Digite um valor grande com centavos e confira o que ficou salvo.</span>
       </div>
       <label class="mark"><input type="checkbox" data-c="s4"> Testei</label>
     </article>
 
     <article class="item" id="s5">
-      <span class="tag t-go">Corrigido no bot · teste agora</span>
-      <p class="said">O Zy responde certo e no mesmo recado diz que não entendeu</p>
-      <p>
-        Vocês pegaram isso de quatro formas: ele responde certo e emenda «não entendi bem» · ele faz uma
-        pergunta e emenda «não entendi bem» · ele diz «não entendi» e «estou com um probleminha» juntos ·
-        e no «Quem me deve» ele repete três vezes que ninguém deve.
-      </p>
-      <p>
-        <strong>Correção do que dissemos aqui:</strong> a explicação dos «pedaços atrasados» estava errada — medimos e o mecanismo era outro. Quando o bot cobria uma resposta insustentável com um aviso seguro, a resposta coberta <em>ficava</em> na conversa, e podiam sair as duas. Isso já está corrigido e no ar.
-      </p>
-      <div class="expect warn">
-        <b>O que testar</b>
-        <span>Conversar normal com o Zy, hoje mesmo — não precisa instalar nada. Não dá para afirmar que isso cubra as quatro formas: se alguma voltar a aparecer, esse print vale dobro, porque significa que tem uma segunda causa.</span>
+      <p class="said">O bot responde e diz que não entendeu</p>
+      <div class="expect">
+        <b>Como testar</b>
+        <span>Converse com o bot e veja se a resposta se contradiz.</span>
       </div>
-      <label class="mark"><input type="checkbox" data-c="s5"> Ok, entendi</label>
+      <label class="mark"><input type="checkbox" data-c="s5"> Testei</label>
     </article>
 
     <article class="item" id="s6">
-      <span class="tag t-wait">Ainda não</span>
-      <p class="said">O «Confirmo?» não diz o que ele vai fazer, e a categoria aparece só depois</p>
-      <p>
-        Na sua tela ele disse «Vou fazer <strong>esta ação</strong> de R$ 32.000. Confirmo?» — «esta ação»
-        não diz nada. E a categoria (MATERIAL) foi escolhida por ele e só apareceu <em>depois</em> de você
-        confirmar, quando já não dava para mudar. Você está certo: ele tem que induzir a resposta ali.
-      </p>
-      <div class="expect warn">
-        <b>Não teste ainda</b>
-        <span>Quando estiver pronto, o «Confirmo?» tem que dizer o que vai registrar, com a categoria, antes
-        de você responder sim.</span>
-      </div>
-      <label class="mark"><input type="checkbox" data-c="s6"> Ok, entendi</label>
+      <p class="said">A confirmação diz o que vai registrar</p>
+      <p>Anotado.</p>
+      <label class="mark"><input type="checkbox" data-c="s6"> Ok</label>
     </article>
 
     <article class="item" id="s7">
-      <span class="tag t-go">Corrigido no bot · teste agora</span>
-      <p class="said">Somou um valor pendente como se tivesse entrado</p>
-      <p>
-        Este foi o mais sério que vocês acharam. Às 00:28 ele disse que entraram R$ 2.007,99 e às 00:30
-        disse R$ 2.008,00 — e o motivo é que ele está contando o estorno de R$ 7,99 que ainda está
-        <strong>pendente</strong> como dinheiro que entrou. Pendente não é dinheiro recebido.
-      </p>
-      <p>
-        Não é um erro que se vê: parece um número normal. Obrigado por ter mandado as duas telas — foi a diferença entre elas que mostrou a causa. E ao medir apareceram <strong>dois defeitos</strong>: o total era escrito arredondado num lugar (R$ 2.008) e com centavos no outro (R$ 2.007,99) — o mesmo valor, escrito de dois jeitos — e além disso a soma contava pendentes como dinheiro recebido. <strong>Os dois estão corrigidos e no ar.</strong>
-      </p>
+      <p class="said">Valores pendentes e recebidos</p>
       <div class="expect">
-        <b>O que testar</b>
-        <span>Perguntar «quanto entrou esse mês?». A resposta agora separa «entrou de verdade» do «ainda a receber», e o mesmo valor não pode aparecer escrito de dois jeitos. Se dois números não baterem, manda os prints com a hora.</span>
+        <b>Como testar</b>
+        <span>Pergunte quanto entrou no mês. O pendente tem que aparecer separado.</span>
       </div>
       <label class="mark"><input type="checkbox" data-c="s7"> Testei</label>
     </article>
 
     <article class="item" id="s8">
-      <span class="tag t-wait">Ainda não</span>
-      <p class="said">Os atalhos «Cobrei um serviço» e «Cobrar um serviço» não funcionam · e ler imagem também não</p>
-      <p>
-        Os dois atalhos responderam «não consegui fazer isso agora», e o pedido escrito inteiro também não
-        passou. A leitura de imagem é a mesma coisa: você mandou a planilha e ele respondeu «sem conexão».
-      </p>
-      <div class="expect warn">
-        <b>Não teste ainda</b>
-        <span>Nem os atalhos nem a imagem. Áudio também continua sem transcrever.</span>
-      </div>
-      <label class="mark"><input type="checkbox" data-c="s8"> Ok, entendi</label>
+      <p class="said">Atalhos de cobrança e leitura de imagem</p>
+      <p>Anotado.</p>
+      <label class="mark"><input type="checkbox" data-c="s8"> Ok</label>
     </article>
 
     <article class="item" id="s9">
-      <span class="tag t-note">Anotado</span>
-      <p class="said">O botão «+» fica em cima da caixa de texto</p>
-      <p>Confirmado pela sua tela. É da versão do app e entra na próxima.</p>
+      <p class="said">Botão + sobre a caixa de texto</p>
+      <p>Anotado.</p>
       <label class="mark"><input type="checkbox" data-c="s9"> Ok</label>
     </article>
 
     <article class="item" id="s10">
-      <span class="tag t-note">Anotado</span>
-      <p class="said">As datas · em uma tela precisa clicar várias vezes, em outra não tem calendário</p>
-      <p>
-        São duas coisas diferentes e as duas ficaram anotadas: em «Nova conta» o calendário existe mas
-        precisa de mais de um toque; em «Novo recibo» o vencimento só dá para digitar à mão.
-      </p>
+      <p class="said">Escolha de datas</p>
+      <p>Anotado.</p>
       <label class="mark"><input type="checkbox" data-c="s10"> Ok</label>
     </article>
 
     <article class="item" id="s11">
-      <span class="tag t-note">Anotado</span>
-      <p class="said">«Quando cadastra um fornecedor tem que voltar e selecionar ele, deveria estar selecionado»</p>
+      <p class="said">Selecionar o fornecedor recém-cadastrado</p>
+      <p>Anotado.</p>
       <label class="mark"><input type="checkbox" data-c="s11"> Ok</label>
     </article>
 
     <article class="item" id="s12">
-      <span class="tag t-go">Metade corrigida · olhe no app novo</span>
-      <p class="said">«O que é pulso do dia?» · e «o que seria recibo é venda?»</p>
-      <p>
-        As duas observações são certeiras, e tem uma terceira que a sua tela mostrou: dizia «Tudo em dia»
-        com o saldo em <strong>−R$ 32.004,49</strong>. Dizer que está tudo em ordem em cima do pior número
-        da tela é pior que não dizer nada. <strong>Dois dos três já estão:</strong> o título agora diz «Como vai o mês», e com o mês no vermelho ele não diz mais «Tudo em dia» — mostra que está no vermelho e leva para os gastos. Os dois vêm no app novo. O texto de «recibo é venda» continua na fila.
-      </p>
-      <label class="mark"><input type="checkbox" data-c="s12"> Ok</label>
+      <p class="said">Textos do resumo do mês</p>
+      <div class="expect">
+        <b>Como testar</b>
+        <span>Olhe o resumo do mês no app.</span>
+      </div>
+      <label class="mark"><input type="checkbox" data-c="s12"> Testei</label>
     </article>
 
     <article class="item" id="s13">
-      <span class="tag t-note">Anotado</span>
-      <p class="said">«Escolha um ou escreva você mesmo» · mas não tem nada para escolher</p>
+      <p class="said">Tela que pede para escolher sem opções</p>
+      <p>Anotado.</p>
       <label class="mark"><input type="checkbox" data-c="s13"> Ok</label>
     </article>
 
     <article class="item" id="s20">
-      <span class="tag t-note">Anotado</span>
-      <p class="said">«Estes itens são considerados perguntas? Se sim precisa de ?»</p>
-      <p>
-        Faltava nesta página e era um relato seu. Você tem razão: se o texto pergunta, leva interrogação.
-        Vai junto com a reescrita dos outros textos, para não mexer nas mesmas telas duas vezes.
-      </p>
+      <p class="said">Perguntas sem ponto de interrogação</p>
+      <p>Anotado.</p>
       <label class="mark"><input type="checkbox" data-c="s20"> Ok</label>
     </article>
 
     <article class="item" id="s21">
-      <span class="tag t-note">Anotado</span>
-      <p class="said">«Texto errado, favor melhorar a localização do texto»</p>
-      <p>
-        Também faltava aqui. Entra no mesmo repasse de textos de «pulso do dia», «recibo é venda?» e o
-        «Tudo em dia» em cima de um saldo negativo.
-      </p>
+      <p class="said">Revisão de texto de tela</p>
+      <p>Anotado.</p>
       <label class="mark"><input type="checkbox" data-c="s21"> Ok</label>
     </article>
 
     <article class="item" id="s22">
-      <span class="tag t-note">Anotado · pedido bom</span>
-      <p class="said">«No registro de pagamento ela não entendeu a escrita … poderia mostrar um menu ou opções: Você quer receber um valor? / Gostaria de registrar um gasto?»</p>
-      <p>
-        Estava misturado com o item do erro genérico e merece ficar sozinho, porque não é o mesmo pedido:
-        você não pediu que o erro se explique melhor, pediu que <strong>quando ele não entende,
-        ofereça</strong>. É a diferença entre pedir desculpa e ajudar, e as duas opções que você escreveu
-        servem como estão.
-      </p>
+      <p class="said">Oferecer opções quando não entende</p>
+      <p>Anotado.</p>
       <label class="mark"><input type="checkbox" data-c="s22"> Ok</label>
     </article>
 
     <article class="item" id="s14">
-      <span class="tag t-note">Anotado · achado novo</span>
-      <p class="said">O recibo chega, mas o link «Comprovante pelo Zymplo» abre uma conversa, não o comprovante</p>
-      <p>
-        Isso ninguém tinha relatado — apareceu na sua tela das 00:36. O recibo do «Serviço mkt» de
-        R$ 5.000,00 saiu certo, mas quem toca no link esperando o PDF abre um chat de WhatsApp.
-      </p>
-      <label class="mark"><input type="checkbox" data-c="s14"> Ok</label>
+      <p class="said">O link do recibo abre uma conversa</p>
+      <div class="expect">
+        <b>Como testar</b>
+        <span>Toque no link de um recibo e veja o que abre.</span>
+      </div>
+      <label class="mark"><input type="checkbox" data-c="s14"> Testei</label>
     </article>
 
     <article class="item" id="s15">
-      <span class="tag t-note">Anotado · com os seus exemplos</span>
-      <p class="said">Resumo pela manhã e no fim do dia · e aviso de quem está sem usar</p>
-      <p>
-        Os dois exemplos que você mandou (a SELMA e o Meu Assessor) deixaram o pedido bem claro, e tem uma
-        coisa neles que vale copiar: as seções aparecem <strong>mesmo vazias</strong>. «Nenhum pagamento
-        pendente hoje» é informação; silêncio não é.
-      </p>
-      <p>
-        Da SELMA vale copiar a comparação e o ritmo — «29% acima de uma terça normal» — porque é isso que
-        transforma um número em algo que se lê. Ficou anotado em três partes: resumo da manhã, resumo do
-        fim do dia, e aviso de 24/48h sem uso.
-      </p>
+      <p class="said">Resumo diário e aviso de inatividade</p>
+      <p>Anotado.</p>
       <label class="mark"><input type="checkbox" data-c="s15"> Ok</label>
     </article>
 
     <article class="item" id="s16">
-      <span class="tag t-go">Já existe · vai ser ligado</span>
-      <p class="said">«Sobre período de pagamento, bom ter mensal, semanal ou única»</p>
-      <p>
-        Boa notícia: isso <strong>já existe e funciona</strong> no app — o seletor Nenhuma / Semanal /
-        Mensal / Anual está na tela de «Nova conta», dá para ver na sua própria captura. O que falta é ele
-        aparecer também no cadastro de cliente, onde hoje só tem um «valor mensal estimado» que já assume
-        que é mensal. Não é construir, é ligar o que está pronto.
-      </p>
+      <p class="said">Período de pagamento no cadastro de cliente</p>
+      <p>Anotado.</p>
       <label class="mark"><input type="checkbox" data-c="s16"> Ok</label>
     </article>
-
   </section>
 
-
   <footer>
-    <p>
-      <strong>Se algo continuar errado, manda print.</strong> Foi print que resolveu o caso do Euram e o
-      do Ricardo — a hora que aparece na tela nos disse exatamente onde estava o defeito.
-    </p>
-    <p>
-      As marcações ficam salvas só no seu celular. Não vão para lugar nenhum.
-    </p>
+    <p>As marcações ficam salvas só no seu celular.</p>
   </footer>
-
 </div>
 
 <script>
