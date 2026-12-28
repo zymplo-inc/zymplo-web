@@ -10,6 +10,9 @@ export const meta = {
 };
 export interface Props { base: string }
 const { base } = Astro.props;
+// vos: Argentina, Paraguay y Uruguay; tú: los demás países y el apex (base '').
+const vos = ['/ar', '/py', '/uy'].includes(base);
+const t = (enVos: string, enTu: string) => (vos ? enVos : enTu);
 ---
 <header>
   <a href="https://zymplo.com/"><img src="/brand/isotipo.svg" alt="Zymplo" /></a>
@@ -42,7 +45,7 @@ const { base } = Astro.props;
 </ul>
 
 <h2>3. Contra-notificación</h2>
-<p>Si tu contenido fue retirado y considerás que fue un error o una identificación equivocada, podés enviar una contra-notificación con los elementos del <strong>§ 512(g)(3)</strong> a la misma dirección de arriba.</p>
+<p>Si tu contenido fue retirado y {t('considerás', 'consideras')} que fue un error o una identificación equivocada, {t('podés', 'puedes')} enviar una contra-notificación con los elementos del <strong>§ 512(g)(3)</strong> a la misma dirección de arriba.</p>
 
 <h2>4. Infractores reincidentes</h2>
 <p>Conforme al <strong>§ 512(i)</strong>, Zymplo termina, en las circunstancias que correspondan, las cuentas de quienes infringen derechos de autor de forma reincidente.</p>

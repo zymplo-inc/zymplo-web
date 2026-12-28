@@ -1,22 +1,29 @@
 /**
  * Cada página en español habla de una sola manera (vos: ar, py, uy; tú: las demás) y nombra sólo su país.
- * Las listas son copia literal de tools/eslogan_check.py de zymplo-hq (29c2fe1c4202): se cambian allá primero.
+ * Las listas son copia literal de tools/eslogan_check.py de zymplo-hq (rama nube/voseo-legal-2812): se cambian allá primero.
  * PENDIENTES: lo que ya incumplía la regla y espera decisión. Falla con todo caso nuevo y también cuando un pendiente
  * se arregla y sigue anotado.
  *
- *   node --test scripts/cada-pagina-habla-de-su-pais.test.mjs
+ * Las páginas legales se miran además en lo que se publica: el texto visible de dist/.
+ *
+ *   npm run build && node --test scripts/cada-pagina-habla-de-su-pais.test.mjs
  */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 const raiz = join(import.meta.dirname, '..');
 const TRATO = { ar: 'vos', py: 'vos', uy: 'vos', bo: 'tú', cl: 'tú', co: 'tú', cr: 'tú', ec: 'tú', es: 'tú', mx: 'tú', pe: 'tú' };
 
-const FORMAS_VOS = new Set("abrí agendame agendá ahorrás avisame ayudame calculá cancelás cobrale cobrá cobrás contanos conversá decidís decí descargá emití empezá envianos enviá escaneá escribinos escribís esperá facturá facturás hablá hacé hacés intentá invitá llevate metele mirá movéle necesitás organizá pagá pagás perseguís podés preguntá probá querés sabé sabés sos tenés trabajá usás vos".split(' '));
-const FORMAS_TU = new Set("agéndame ahorras avísame ayúdame cancelas cobras contigo cuéntanos cóbrale decides envíanos eres escribes escríbenos haces haz llévate métele necesitas pagas persigues puedes quieres sabes ti tienes tú usas".split(' '));
-const IMPERATIVOS_TU = new Set("abre agenda calcula cobra conversa descarga di emite empieza envía escanea espera factura habla intenta invita mira mueve organiza paga pregunta prueba sabe trabaja".split(' '));
+const FORMAS_VOS = new Set('abrí aceptás activá activás agendame agendá agregá ahorrá ahorrás anotás aprovechá arrancás avisame ayudame borrá buscá calculá cancelás cargás cobrale cobrá cobrás comenzá compará comprá conectá conectás configurá confirmá confirmás conocé conocés considerás contame contanos controlá contá conversá cortá creá creás debés decidís decinos decí decís dejá descargate descargá descubrí ejercé elegí elegís emití emitís empezá enterate entrá entrás envianos enviá escaneá escribile escribinos escribís esperá facturá facturás fijate ganá generás gestioná hablá hacé hacés incluí intentá intercambiás invitá llamá llevate mandale mandá mandás metele mirá mirás mostrá movele mové navegás necesitás notás obtené olvidate organizá pagá pagás pedinos pedís perseguís podés poné preferís preguntá probalo probá querés recuperá registrate registrás respondé revisá sabé sabés sacá seguí seguís sentís sos sumate sumá suscribite tenés tocá trabajá trabajás unite usá usás vendé vendés vení vos'.split(' '));
+const FORMAS_TU = new Set('aceptas agéndame ahorras anotas arrancas avísame avísanos ayúdame buscas cancelas cobras conectas confirmas conoces consideras contigo contáctanos creas cuéntame cuéntanos cóbrale debes decides descárgate descúbrelo dices dinos déjanos eliges emites entras envíanos envías eres escribes escríbele escríbeme escríbenos fíjate generas haces haz intercambias llámanos llévate mandas miras muévele mándale métele navegas necesitas obtén olvídate pagas persigues pides pon prefieres pruébalo puedes pídenos quieres registras regístrate sabes sientes sigues súmate ti tienes trabajas tú usas vendes únete'.split(' '));
+const MAL_ESCRITAS = new Set('agendáme avisáme cobrále contáme contános dejále descubri elegi empeza enviános escribíle escribínos fijáte mandále metéle mirála mirálo movéle podes ponéle proba probálo queres registráte sumáte tenes'.split(' '));
+const IMPERATIVOS_TU = new Set('abre activa agenda ahorra automatiza borra busca calcula cobra comienza comparte conecta confirma conoce consulta controla conversa crea deja descarga descubre di ejerce elige emite empieza entra envía escanea espera factura gana gestiona habla intenta invita lleva manda mira mueve olvida organiza paga pide pregunta prueba recibe recupera registra revisa sabe saca sigue suma toca trabaja usa ven'.split(' '));
+const VOS_O_PASADO = new Set('pedí recibí'.split(' '));
+/** Adverbios que no cambian que el verbo abra la oración. */
+const ADVERBIOS = /(?:(?<![\p{L}\p{N}_])(?:solo|sólo|ahora|hoy|ya|luego|después|entonces|y)(?![\p{L}\p{N}_])[\s,]*)+$/u;
+const ABRE = (previo) => !/[\p{L}\p{N}_]/u.test(previo) || '.!?¿¡·—:;"'.includes(previo.at(-1));
 const SUSTANTIVO = {
   factura: "^(?:\\s*(en\\b|electrónica|emitida|#|$))",
   agenda: "^(?:\\s*(inteligente|organizada|desordenada|\\+|$))",
@@ -122,7 +129,8 @@ const PENDIENTES = {
       'voice_lang.no_match: intenta',
       'footer.tagline: conversa',
       'footer.section_apps: descarga',
-      'how_it_works.steps.1.desc: cobra',
+      'how_it_works.steps.1.desc: cobra, agenda',
+      'roi.subtitle: movéle',
     ],
   },
   py: {
@@ -162,6 +170,7 @@ const PENDIENTES = {
       'footer.tagline: conversa',
       'footer.section_apps: descarga',
       'how_it_works.steps.1.desc: cobra, agenda',
+      'roi.subtitle: movéle',
     ],
     pais: [
       'chat.messages.1.text: $N',
@@ -204,6 +213,7 @@ const PENDIENTES = {
       'footer.tagline: conversa',
       'footer.section_apps: descarga',
       'how_it_works.steps.1.desc: cobra, agenda',
+      'roi.subtitle: movéle',
     ],
     pais: [
       'trust_bar.items.3.icon: 🇵🇾',
@@ -214,22 +224,24 @@ const PENDIENTES = {
   },
   bo: {
     trato: [
-      'hero.headline_c: vos',
+      'hero.headline_c: vos, trabajás',
       'hero.rotate.0: vos',
       'hero.subline: vos',
       'hero.subline_bold: vos',
-      'hero.subheadline_ai: vos',
+      'hero.subheadline_ai: vos, mandás',
       'hero.referral_banner: llevate',
       'hero.headline_d: vos, hacés',
       'hero.subline_d: vos',
+      'hero.cta_primary_v2: escribile',
       'hero.superpowers.0.title: vos',
       'hero.demo_lines.10.text: cobrale',
       'hero.demo_lines.12.text: avisame',
+      'hero.demo_lines.13.text: sumá',
       'hero.tagline_warm: vos',
       'features.title: vos',
       'features.items.0.title: vos',
       'faq.items.0.a: usás, tenés',
-      'faq.items.1.a: tenés, vos, vos, escribís, vos',
+      'faq.items.1.a: tenés, vos, vos, escribís, mandás, vos',
       'faq.items.2.a: podés',
       'faq.items.3.a: cancelás',
       'faq.items.4.a: cobrás',
@@ -274,22 +286,24 @@ const PENDIENTES = {
   },
   cr: {
     trato: [
-      'hero.headline_c: vos',
+      'hero.headline_c: vos, trabajás',
       'hero.rotate.0: vos',
       'hero.subline: vos',
       'hero.subline_bold: vos',
-      'hero.subheadline_ai: vos',
+      'hero.subheadline_ai: vos, mandás',
       'hero.referral_banner: llevate',
       'hero.headline_d: vos, hacés',
       'hero.subline_d: vos',
+      'hero.cta_primary_v2: escribile',
       'hero.superpowers.0.title: vos',
       'hero.demo_lines.10.text: cobrale',
       'hero.demo_lines.12.text: avisame',
+      'hero.demo_lines.13.text: sumá',
       'hero.tagline_warm: vos',
       'features.title: vos',
       'features.items.0.title: vos',
       'faq.items.0.a: usás, tenés',
-      'faq.items.1.a: tenés, vos, vos, escribís, vos',
+      'faq.items.1.a: tenés, vos, vos, escribís, mandás, vos',
       'faq.items.2.a: podés',
       'faq.items.3.a: cancelás',
       'faq.items.4.a: cobrás',
@@ -358,7 +372,7 @@ const PENDIENTES = {
 
 /** Devuelve las formas de vos y de tú que hay en un texto. */
 function formas(original) {
-  const texto = original.toLowerCase();
+  const texto = original.replace(/\bUSA\b/g, 'EEUU').toLowerCase(); // la sigla no es «usa»
   const vos = [], tu = [];
   let finTu = null;
   for (const m of texto.matchAll(/[\p{L}\p{N}_]+/gu)) {
@@ -366,16 +380,22 @@ function formas(original) {
     if (FORMAS_VOS.has(p)) vos.push(p);
     else if (FORMAS_TU.has(p)) tu.push(p);
     else if (p === 'facturas' && antes.endsWith('cuánto')) tu.push(p);
-    else if (IMPERATIVOS_TU.has(p)) {
-      const previo = antes.replace(/(?<![\p{L}\p{N}_])solo$/u, '').trimEnd();
-      const abre = !/[\p{L}\p{N}_]/u.test(previo) || '.!?¿¡·—:;"'.includes(previo.at(-1));
-      const enSerie = finTu !== null && texto.slice(finTu, m.index).trim() === ',';
+    else if (VOS_O_PASADO.has(p)) {
+      if (ABRE(antes) && /^\s+(?:a\s+)?tus?(?![\p{L}\p{N}_])/u.test(texto.slice(fin))) vos.push(p);
+    } else if (IMPERATIVOS_TU.has(p)) {
+      const previo = antes.replace(ADVERBIOS, '').trimEnd();
+      const enSerie = finTu !== null && [',', 'y', 'o'].includes(texto.slice(finTu, m.index).trim());
       const esNombre = p in SUSTANTIVO && new RegExp(SUSTANTIVO[p]).test(texto.slice(fin));
-      if ((abre || enSerie) && !esNombre) { tu.push(p); finTu = fin; }
+      const anteTu = antes.endsWith(',') && /^\s+(?:a\s+)?tus?(?![\p{L}\p{N}_])/u.test(texto.slice(fin));
+      if ((ABRE(previo) || enSerie || anteTu) && !esNombre) { tu.push(p); finTu = fin; }
     }
+    if (FORMAS_TU.has(p)) finTu = fin;
   }
   return { vos, tu };
 }
+
+/** Las formas mal acentuadas fallan en cualquier página, sea de vos o de tú. */
+const malEscritas = (texto) => (texto.toLowerCase().match(/[\p{L}\p{N}_]+/gu) ?? []).filter((p) => MAL_ESCRITAS.has(p));
 
 /** Lo que en un texto delata un país que no es el de la página. */
 function otroPais(pais, ruta, texto) {
@@ -401,7 +421,7 @@ function* textos(nodo, ruta = '') {
 function casos(pais, que) {
   const datos = JSON.parse(readFileSync(join(raiz, `src/i18n/es-${pais}.json`), 'utf8'));
   return [...textos(datos)].flatMap(([ruta, texto]) => {
-    const hallado = que === 'trato' ? formas(texto)[TRATO[pais] === 'vos' ? 'tu' : 'vos'] : otroPais(pais, ruta, texto);
+    const hallado = que === 'trato' ? [...malEscritas(texto), ...formas(texto)[TRATO[pais] === 'vos' ? 'tu' : 'vos']] : otroPais(pais, ruta, texto);
     return hallado.length ? [`${ruta}: ${hallado.join(', ').replace(/\$ ?\d[\d.,]*/g, '$N')}`] : [];
   });
 }
@@ -419,3 +439,70 @@ test('están las once páginas en español', () => {
   const enDisco = readdirSync(join(raiz, 'src/i18n')).filter((f) => f.startsWith('es-')).sort();
   assert.deepEqual(enDisco, Object.keys(TRATO).map((p) => `es-${p}.json`).sort());
 });
+
+// ── Páginas legales armadas: el texto visible de dist/ ─────────────────────
+// El apex (zymplo.com/legal/) no tiene país: va en tú.
+const DOCS = ['compliance', 'cookies', 'data-deletion', 'delete-account', 'privacy', 'support', 'terms'];
+const ENTIDADES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+
+/** Líneas que ve una persona (más la descripción para buscadores), una por bloque. */
+function visible(html) {
+  const descripcion = html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? '';
+  const cuerpo = html
+    .replace(/<!--[\s\S]*?-->|<(script|style|svg|template|noscript)\b[\s\S]*?<\/\1>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .replace(/<\/?(?:title|p|li|h[1-6]|td|th|tr|div|ul|ol|header|footer|br|button|label|table)\b[^>]*>/g, '\n')
+    .replace(/<[^>]+>/g, '');
+  return `${descripcion}\n${cuerpo}`
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&(\w+);/g, (todo, n) => ENTIDADES[n] ?? todo)
+    .split('\n').map((l) => l.trim()).filter(Boolean);
+}
+
+/**
+ * Países, monedas, organismos y leyes que hoy nombra cada documento legal (el mismo texto para todos los países).
+ * Es deuda sin decidir (identificación de las sociedades y tabla por país, REV-WEB-VOSEO-DATOS M2): un nombre
+ * nuevo, o uno que desaparece, pone rojo.
+ */
+const LEGAL_NOMBRA = {
+  "compliance": {"Argentina":1,"Bolivia":1,"Brasil":8,"CFDI":1,"Chile":1,"Colombia":1,"Costa Rica":1,"DAS":1,"DGI":1,"Ecuador":1,"España":1,"LGPD":2,"MEI":1,"Monotributo":2,"México":1,"NFS-e":1,"NIT":2,"Paraguay":6,"Perú":2,"RESICO":1,"RETA":1,"RGPD":1,"RIMPE":1,"RIRE":1,"RUC":5,"RUT":3,"SII":1,"SIN":1,"SRI":1,"SUNAT":1,"San Lorenzo":2,"Uruguay":1,"guaraníes":1,"₲":1,"🇦🇷":1,"🇧🇴":1,"🇧🇷":1,"🇨🇱":1,"🇨🇴":1,"🇨🇷":1,"🇪🇨":1,"🇪🇸":1,"🇲🇽":1,"🇵🇪":1,"🇵🇾":1,"🇺🇸":1,"🇺🇾":1},
+  "cookies": {"Brasil":2},
+  "data-deletion": {"Brasil":3,"NFS-e":2},
+  "delete-account": {"Brasil":2,"NFS-e":1},
+  "privacy": {"Brasil":12,"Colombia":1,"España":1,"GDPR":1,"LGPD":5,"México":1,"NFS-e":4,"Paraguay":8,"Paraguayas":1,"RUC":3,"San Lorenzo":2},
+  "support": {"Brasil":3,"NFS-e":1,"Pix":1},
+  "terms": {"Brasil":7,"LGPD":1,"NFS-e":1,"Paraguay":7,"Paraguayas":1,"RUC":3,"San Lorenzo":3},
+  "dmca": {"Brasil":1},
+};
+
+function nombra(lineas) {
+  const cuenta = {};
+  for (const x of lineas.flatMap((l) => otroPais('xx', '', l))) {
+    const clave = x.replace(/\$ ?\d[\d.,]*/g, '$N');
+    cuenta[clave] = (cuenta[clave] ?? 0) + 1;
+  }
+  return Object.fromEntries(Object.entries(cuenta).sort(([a], [b]) => (a < b ? -1 : 1)));
+}
+
+for (const pais of ['', ...Object.keys(TRATO)]) {
+  const trato = TRATO[pais] ?? 'tú';
+  const docs = pais ? DOCS : [...DOCS, 'dmca'];
+  const paginas = () => docs.map((doc) => {
+    const ruta = join('dist', pais, 'legal', doc, 'index.html');
+    assert.ok(existsSync(join(raiz, ruta)), `falta ${ruta}: antes hay que correr «npm run build»`);
+    const lineas = visible(readFileSync(join(raiz, ruta), 'utf8'));
+    assert.ok(lineas.length > 10, `${ruta}: sólo ${lineas.length} líneas de texto, no se midió`);
+    return { doc, ruta, lineas };
+  });
+  test(`dist ${pais || 'apex'}: las páginas legales hablan en ${trato}`, () => {
+    const mal = paginas().flatMap(({ ruta, lineas }) => lineas.flatMap((l) => {
+      const hallado = [...malEscritas(l), ...formas(l)[trato === 'vos' ? 'tu' : 'vos']];
+      return hallado.length ? [`${ruta}: ${hallado.join(', ')} en «${l.slice(0, 90)}»`] : [];
+    }));
+    assert.deepEqual(mal, []);
+  });
+  test(`dist ${pais || 'apex'}: las páginas legales no suman nombres de países`, () => {
+    for (const { doc, ruta, lineas } of paginas()) assert.deepEqual(nombra(lineas), LEGAL_NOMBRA[doc], ruta);
+  });
+}
