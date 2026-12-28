@@ -461,12 +461,12 @@ function visible(html) {
 }
 
 /**
- * Países, monedas, organismos y leyes que hoy nombra cada documento legal (el mismo texto para todos los países).
+ * Países, monedas, organismos y leyes que hoy nombra cada documento legal (el mismo texto para todos los países, salvo cumplimiento).
  * Es deuda sin decidir (identificación de las sociedades y tabla por país, REV-WEB-VOSEO-DATOS M2): un nombre
  * nuevo, o uno que desaparece, pone rojo.
  */
 const LEGAL_NOMBRA = {
-  "compliance": {"Argentina":1,"Bolivia":1,"Brasil":8,"CFDI":1,"Chile":1,"Colombia":1,"Costa Rica":1,"DAS":1,"DGI":1,"Ecuador":1,"España":1,"LGPD":2,"MEI":1,"Monotributo":2,"México":1,"NFS-e":1,"NIT":2,"Paraguay":6,"Perú":2,"RESICO":1,"RETA":1,"RGPD":1,"RIMPE":1,"RIRE":1,"RUC":5,"RUT":3,"SII":1,"SIN":1,"SRI":1,"SUNAT":1,"San Lorenzo":2,"Uruguay":1,"guaraníes":1,"₲":1,"🇦🇷":1,"🇧🇴":1,"🇧🇷":1,"🇨🇱":1,"🇨🇴":1,"🇨🇷":1,"🇪🇨":1,"🇪🇸":1,"🇲🇽":1,"🇵🇪":1,"🇵🇾":1,"🇺🇸":1,"🇺🇾":1},
+  "compliance": {"Argentina":1,"Bolivia":1,"Brasil":8,"CFDI":1,"Chile":1,"Colombia":1,"Costa Rica":1,"DAS":1,"DGI":1,"DNIT":1,"Ecuador":1,"España":1,"IRE":1,"LGPD":2,"MEI":1,"Monotributo":2,"México":1,"NFS-e":1,"NIT":2,"Paraguay":6,"Perú":2,"RESICO":1,"RETA":1,"RGPD":1,"RIMPE":1,"RUC":5,"RUT":3,"SII":1,"SIN":1,"SRI":1,"SUNAT":1,"San Lorenzo":2,"Uruguay":1,"guaraníes":1,"₲":1,"🇦🇷":1,"🇧🇴":1,"🇧🇷":1,"🇨🇱":1,"🇨🇴":1,"🇨🇷":1,"🇪🇨":1,"🇪🇸":1,"🇲🇽":1,"🇵🇪":1,"🇵🇾":1,"🇺🇸":1,"🇺🇾":1},
   "cookies": {"Brasil":2},
   "data-deletion": {"Brasil":3,"NFS-e":2},
   "delete-account": {"Brasil":2,"NFS-e":1},
@@ -474,6 +474,21 @@ const LEGAL_NOMBRA = {
   "support": {"Brasil":3,"NFS-e":1,"Pix":1},
   "terms": {"Brasil":7,"LGPD":1,"NFS-e":1,"Paraguay":7,"Paraguayas":1,"RUC":3,"San Lorenzo":3},
   "dmca": {"Brasil":1},
+};
+
+// Cumplimiento en página de país: sólo su fila (más la identificación de las sociedades).
+const CUMPLIMIENTO_DE = {
+  "ar": {"Argentina":1,"Brasil":3,"Monotributo":1,"Paraguay":2,"RUC":2,"San Lorenzo":2,"🇦🇷":1},
+  "py": {"Brasil":3,"DNIT":1,"IRE":1,"Paraguay":6,"RUC":3,"San Lorenzo":2,"guaraníes":1,"₲":1,"🇵🇾":1},
+  "uy": {"Brasil":3,"DGI":1,"Monotributo":1,"Paraguay":2,"RUC":2,"RUT":1,"San Lorenzo":2,"Uruguay":1,"🇺🇾":1},
+  "bo": {"Bolivia":1,"Brasil":3,"NIT":1,"Paraguay":2,"RUC":2,"SIN":1,"San Lorenzo":2,"🇧🇴":1},
+  "cl": {"Brasil":3,"Chile":1,"Paraguay":2,"RUC":2,"RUT":1,"SII":1,"San Lorenzo":2,"🇨🇱":1},
+  "co": {"Brasil":3,"Colombia":1,"NIT":1,"Paraguay":2,"RUC":2,"RUT":1,"San Lorenzo":2,"🇨🇴":1},
+  "cr": {"Brasil":3,"Costa Rica":1,"Paraguay":2,"RUC":2,"San Lorenzo":2,"🇨🇷":1},
+  "ec": {"Brasil":3,"Ecuador":1,"Paraguay":2,"RIMPE":1,"RUC":3,"SRI":1,"San Lorenzo":2,"🇪🇨":1},
+  "es": {"Brasil":3,"España":1,"Paraguay":2,"RETA":1,"RGPD":1,"RUC":2,"San Lorenzo":2,"🇪🇸":1},
+  "mx": {"Brasil":3,"CFDI":1,"México":1,"Paraguay":2,"RESICO":1,"RUC":2,"San Lorenzo":2,"🇲🇽":1},
+  "pe": {"Brasil":3,"Paraguay":2,"Perú":2,"RUC":3,"SUNAT":1,"San Lorenzo":2,"🇵🇪":1},
 };
 
 function nombra(lineas) {
@@ -503,6 +518,6 @@ for (const pais of ['', ...Object.keys(TRATO)]) {
     assert.deepEqual(mal, []);
   });
   test(`dist ${pais || 'apex'}: las páginas legales no suman nombres de países`, () => {
-    for (const { doc, ruta, lineas } of paginas()) assert.deepEqual(nombra(lineas), LEGAL_NOMBRA[doc], ruta);
+    for (const { doc, ruta, lineas } of paginas()) assert.deepEqual(nombra(lineas), (doc === 'compliance' && CUMPLIMIENTO_DE[pais]) || LEGAL_NOMBRA[doc], ruta);
   });
 }

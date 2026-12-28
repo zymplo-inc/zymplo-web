@@ -124,7 +124,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
       { name: 'Carmen', role: 'peluquera' },
       { name: 'Luis', role: 'plomero' },
     ],
-    compliance: ['RIRE', 'IVA', 'Ley 6534/20'],
+    compliance: ['IRE', 'IRP', 'IVA', 'Ley 6534/20'],
     // VENTA-5 (G295 · 2-dic): los dos medios de pago que se anunciaban «integrados» no tienen integración
     // en el código. Lista vacía = la franja de medios de pago no se dibuja (c.payments.length > 0).
     payments: [],
