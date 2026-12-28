@@ -6,10 +6,10 @@
 import { WA_NUMBER_BR } from '@data/countries';
 export const meta = {
   title: 'Ajuda e suporte · Zymplo',
-  description: 'Como pedir ajuda no Zymplo: fale com a gente pelo WhatsApp ou email e veja as respostas para as dúvidas mais comuns.',
+  description: 'Como pedir ajuda na Zymplo: fale com a gente pelo WhatsApp ou email e veja as respostas para as dúvidas mais comuns.',
   lastUpdated: '2026-08-18',
 };
-const wa = `https://wa.me/${WA_NUMBER_BR}?text=${encodeURIComponent('Olá! Preciso de ajuda com o Zymplo.')}`;
+const wa = `https://wa.me/${WA_NUMBER_BR}?text=${encodeURIComponent('Olá! Preciso de ajuda com a Zymplo.')}`;
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde se
 // renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex de
 // idioma, '/{slug}' bajo /[country]/legal/*. Todo link interno "mismo contexto,
@@ -29,23 +29,23 @@ const { base } = Astro.props;
 <p>A gente está aqui pra te ajudar. Se algo não funcionar ou você tiver uma dúvida, é só chamar: respondemos rápido, pelo mesmo WhatsApp que você já usa.</p>
 
 <div class="box">
-  <p><strong>Fale pelo WhatsApp</strong> (o jeito mais rápido): <a href={wa}>abrir conversa com o Zymplo</a>.</p>
+  <p><strong>Fale pelo WhatsApp</strong> (o jeito mais rápido): <a href={wa}>abrir conversa com a Zymplo</a>.</p>
   <p><strong>Ou por email:</strong> <a href="mailto:support@zymplo.com">support@zymplo.com</a> · respondemos em menos de 24 horas úteis.</p>
 </div>
 
 <h2>Perguntas frequentes</h2>
 
-<h3>Como eu começo a usar o Zymplo?</h3>
-<p>O Zymplo mora dentro do seu WhatsApp, não tem nada complicado pra instalar. Mande uma mensagem para o bot e siga os passos: em um minuto você já está dentro. Se você baixou o app, entra com o mesmo número de WhatsApp.</p>
+<h3>Como eu começo a usar a Zymplo?</h3>
+<p>A Zymplo mora dentro do seu WhatsApp, não tem nada complicado pra instalar. Mande uma mensagem para o bot e siga os passos: em um minuto você já está dentro. Se você baixou o app, entra com o mesmo número de WhatsApp.</p>
 
 <h3>Como eu conecto meu WhatsApp?</h3>
-<p>Ao se cadastrar, chega uma mensagem de confirmação no WhatsApp. Você confirma com um botão e pronto: a partir daí o Zymplo te ajuda a organizar seus clientes e seus cobros. Se a mensagem não chegou, confira se o número está certo e fale com a gente.</p>
+<p>Ao se cadastrar, chega uma mensagem de confirmação no WhatsApp. Você confirma com um botão e pronto: a partir daí a Zymplo te ajuda a organizar seus clientes e seus cobros. Se a mensagem não chegou, confira se o número está certo e fale com a gente.</p>
 
 <h3>Como eu cobro um cliente?</h3>
-<p>Você diz ao Zymplo de quem e quanto quer cobrar, e ele monta a mensagem de cobrança pronta pra enviar. No Brasil, a mensagem leva o Pix da sua chave; nos outros países, você registra cada pagamento que recebe, seja qual for o meio. Ele também te avisa quando um cliente ainda não pagou, pra nenhum passar batido.</p>
+<p>Você diz à Zymplo de quem e quanto quer cobrar, e ela monta a mensagem de cobrança pronta pra enviar. No Brasil, a mensagem leva o Pix da sua chave; nos outros países, você registra cada pagamento que recebe, seja qual for o meio. Ela também te avisa quando um cliente ainda não pagou, pra nenhum passar batido.</p>
 
 <h3>Como eu emito uma nota?</h3>
-<p>É só pedir ao Zymplo pelo WhatsApp pra emitir a nota (NFS-e) de um cobro, que ele gera pra você. Se faltar algum dado fiscal, o Zymplo te diz exatamente qual, pra a nota sair certinha.</p>
+<p>É só pedir à Zymplo pelo WhatsApp pra emitir a nota (NFS-e) de um cobro, que ela gera pra você. Se faltar algum dado fiscal, a Zymplo te diz exatamente qual, pra a nota sair certinha.</p>
 
 <h3>Como eu excluo minha conta?</h3>
 <p>Você pode excluir sua conta e todos os seus dados quando quiser. Está tudo explicado, passo a passo, em <a href={`${base}/legal/delete-account/`}>Excluir minha conta</a>.</p>
