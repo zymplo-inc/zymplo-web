@@ -466,7 +466,7 @@ function visible(html) {
  * nuevo, o uno que desaparece, pone rojo.
  */
 const LEGAL_NOMBRA = {
-  "compliance": {"Argentina":1,"Bolivia":1,"Brasil":8,"CFDI":1,"Chile":1,"Colombia":1,"Costa Rica":1,"DAS":1,"DGI":1,"DNIT":1,"Ecuador":1,"España":1,"IRE":1,"LGPD":2,"MEI":1,"Monotributo":2,"México":1,"NFS-e":1,"NIT":2,"Paraguay":6,"Perú":2,"RESICO":1,"RETA":1,"RGPD":1,"RIMPE":1,"RUC":5,"RUT":3,"SII":1,"SIN":1,"SRI":1,"SUNAT":1,"San Lorenzo":2,"Uruguay":1,"guaraníes":1,"₲":1,"🇦🇷":1,"🇧🇴":1,"🇧🇷":1,"🇨🇱":1,"🇨🇴":1,"🇨🇷":1,"🇪🇨":1,"🇪🇸":1,"🇲🇽":1,"🇵🇪":1,"🇵🇾":1,"🇺🇸":1,"🇺🇾":1},
+  "compliance": {"Argentina":1,"Bolivia":1,"Brasil":8,"CFDI":1,"Chile":1,"Colombia":1,"Costa Rica":1,"DAS":1,"DGI":1,"DIAN":1,"DNIT":1,"Ecuador":1,"España":1,"Hacienda":2,"IRE":1,"IRPF":1,"LGPD":2,"MEI":1,"Monotributo":2,"México":1,"NFS-e":1,"NIT":2,"Paraguay":6,"Perú":2,"RESICO":1,"RETA":1,"RGPD":1,"RIMPE":1,"RUC":5,"RUT":3,"SAT":1,"SII":1,"SIN":1,"SRI":1,"SUNAT":1,"San Lorenzo":2,"Uruguay":1,"guaraníes":1,"₲":1,"🇦🇷":1,"🇧🇴":1,"🇧🇷":1,"🇨🇱":1,"🇨🇴":1,"🇨🇷":1,"🇪🇨":1,"🇪🇸":1,"🇲🇽":1,"🇵🇪":1,"🇵🇾":1,"🇺🇸":1,"🇺🇾":1},
   "cookies": {"Brasil":2},
   "data-deletion": {"Brasil":3,"NFS-e":2},
   "delete-account": {"Brasil":2,"NFS-e":1},
@@ -483,11 +483,11 @@ const CUMPLIMIENTO_DE = {
   "uy": {"Brasil":3,"DGI":1,"Monotributo":1,"Paraguay":2,"RUC":2,"RUT":1,"San Lorenzo":2,"Uruguay":1,"🇺🇾":1},
   "bo": {"Bolivia":1,"Brasil":3,"NIT":1,"Paraguay":2,"RUC":2,"SIN":1,"San Lorenzo":2,"🇧🇴":1},
   "cl": {"Brasil":3,"Chile":1,"Paraguay":2,"RUC":2,"RUT":1,"SII":1,"San Lorenzo":2,"🇨🇱":1},
-  "co": {"Brasil":3,"Colombia":1,"NIT":1,"Paraguay":2,"RUC":2,"RUT":1,"San Lorenzo":2,"🇨🇴":1},
-  "cr": {"Brasil":3,"Costa Rica":1,"Paraguay":2,"RUC":2,"San Lorenzo":2,"🇨🇷":1},
+  "co": {"Brasil":3,"Colombia":1,"DIAN":1,"NIT":1,"Paraguay":2,"RUC":2,"RUT":1,"San Lorenzo":2,"🇨🇴":1},
+  "cr": {"Brasil":3,"Costa Rica":1,"Hacienda":1,"Paraguay":2,"RUC":2,"San Lorenzo":2,"🇨🇷":1},
   "ec": {"Brasil":3,"Ecuador":1,"Paraguay":2,"RIMPE":1,"RUC":3,"SRI":1,"San Lorenzo":2,"🇪🇨":1},
-  "es": {"Brasil":3,"España":1,"Paraguay":2,"RETA":1,"RGPD":1,"RUC":2,"San Lorenzo":2,"🇪🇸":1},
-  "mx": {"Brasil":3,"CFDI":1,"México":1,"Paraguay":2,"RESICO":1,"RUC":2,"San Lorenzo":2,"🇲🇽":1},
+  "es": {"Brasil":3,"España":1,"Hacienda":1,"IRPF":1,"Paraguay":2,"RETA":1,"RGPD":1,"RUC":2,"San Lorenzo":2,"🇪🇸":1},
+  "mx": {"Brasil":3,"CFDI":1,"México":1,"Paraguay":2,"RESICO":1,"RUC":2,"SAT":1,"San Lorenzo":2,"🇲🇽":1},
   "pe": {"Brasil":3,"Paraguay":2,"Perú":2,"RUC":3,"SUNAT":1,"San Lorenzo":2,"🇵🇪":1},
 };
 

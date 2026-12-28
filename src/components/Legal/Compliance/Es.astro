@@ -41,18 +41,18 @@ const de = (cc: string) => !pais || pais === cc;
   <thead><tr><th>País</th><th>Privacidad</th><th>Tributario / facturación</th></tr></thead>
   <tbody>
     {de('br') && (<tr><td>🇧🇷 Brasil</td><td>LGPD (Ley 13.709/2018) · ANPD</td><td>NFS-e municipal · MEI · DAS · CPF/CNPJ</td></tr>)}
-    {de('mx') && (<tr><td>🇲🇽 México</td><td>LFPDPPP · Secretaría Anticorrupción y Buen Gobierno</td><td>RESICO · CFDI · RFC/CURP</td></tr>)}
-    {de('us') && (<tr><td>🇺🇸 USA</td><td>CCPA (California) · COPPA · varias leyes estatales</td><td>EIN · Sole Prop · LLC · Sched-C</td></tr>)}
-    {de('co') && (<tr><td>🇨🇴 Colombia</td><td>Ley 1581 / 2012 · SIC</td><td>Régimen Simple (RST) · NIT/Cédula/RUT</td></tr>)}
-    {de('es') && (<tr><td>🇪🇸 España</td><td>RGPD (UE) · LOPDGDD · AEPD</td><td>Autónomos (RETA) · NIF/NIE/DNI</td></tr>)}
+    {de('mx') && (<tr><td>🇲🇽 México</td><td>LFPDPPP · Secretaría Anticorrupción y Buen Gobierno</td><td>RESICO · CFDI · RFC/CURP · SAT</td></tr>)}
+    {de('us') && (<tr><td>🇺🇸 USA</td><td>CCPA (California) · COPPA · varias leyes estatales</td><td>EIN · Sole Prop · LLC · Sched-C · IRS</td></tr>)}
+    {de('co') && (<tr><td>🇨🇴 Colombia</td><td>Ley 1581 / 2012 · SIC</td><td>Régimen Simple (RST) · NIT/Cédula/RUT · DIAN</td></tr>)}
+    {de('es') && (<tr><td>🇪🇸 España</td><td>RGPD (UE) · LOPDGDD · AEPD</td><td>Autónomos (RETA) · NIF/NIE/DNI · IRPF · IVA · Hacienda</td></tr>)}
     {de('ar') && (<tr><td>🇦🇷 Argentina</td><td>Ley 25.326 · AAIP</td><td>Monotributo (A-K) · DNI/CUIT</td></tr>)}
     {de('py') && (<tr><td>🇵🇾 Paraguay</td><td>Ley N° 7593/2025 de Protección de Datos Personales (Zymplo ya se adecua a ella) · Ley N° 6534/2020 · MITIC</td><td>IRE · IRP · IVA · RUC/Cédula · DNIT (Ley 7143/2023)</td></tr>)}
     {de('pe') && (<tr><td>🇵🇪 Perú</td><td>Ley 29733 · ANPD-Perú</td><td>RUS / Nuevo RUS / MYPE · RUC/DNI · SUNAT</td></tr>)}
-    {de('ec') && (<tr><td>🇪🇨 Ecuador</td><td>Ley Orgánica de Protección de Datos · SPDP</td><td>RIMPE Emprendedor · RUC/Cédula · SRI</td></tr>)}
-    {de('cl') && (<tr><td>🇨🇱 Chile</td><td>Ley 19.628 · CPLT</td><td>Pro PyME / 14 ter · RUT chileno · SII</td></tr>)}
-    {de('uy') && (<tr><td>🇺🇾 Uruguay</td><td>Ley 18.331 · URCDP</td><td>Monotributo Social MIDES · RUT/Cédula · DGI</td></tr>)}
-    {de('bo') && (<tr><td>🇧🇴 Bolivia</td><td>Sin ley general de datos personales</td><td>RTS Simplificado · NIT/Cédula · SIN</td></tr>)}
-    {de('cr') && (<tr><td>🇨🇷 Costa Rica</td><td>Ley 8968 · PRODHAB</td><td>Tributación Simplificada · Cédula Jurídica · MH</td></tr>)}
+    {de('ec') && (<tr><td>🇪🇨 Ecuador</td><td>Ley Orgánica de Protección de Datos · SPDP</td><td>RIMPE Emprendedor · RUC/Cédula · SRI · IVA</td></tr>)}
+    {de('cl') && (<tr><td>🇨🇱 Chile</td><td>Ley 19.628 · CPLT</td><td>Pro PyME / 14 ter · RUT chileno · SII · IVA</td></tr>)}
+    {de('uy') && (<tr><td>🇺🇾 Uruguay</td><td>Ley 18.331 · URCDP</td><td>Monotributo Social MIDES · RUT/Cédula · DGI · IVA</td></tr>)}
+    {de('bo') && (<tr><td>🇧🇴 Bolivia</td><td>Sin ley general de datos personales</td><td>RTS Simplificado · NIT/Cédula · SIN · IVA</td></tr>)}
+    {de('cr') && (<tr><td>🇨🇷 Costa Rica</td><td>Ley 8968 · PRODHAB</td><td>Tributación Simplificada · Cédula Jurídica · Ministerio de Hacienda (MH) · IVA</td></tr>)}
   </tbody>
 </table>
 
