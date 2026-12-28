@@ -1,6 +1,6 @@
 # Zymplo
 
-> Zymplo · Tu negocio, por WhatsApp. / Seu negócio, pelo WhatsApp. / Your business, on WhatsApp.
+> Zymplo · {{eslogan:es}} / {{eslogan:pt}} / {{eslogan:en}}
 > Agenda, ventas, mensajes, llamadas y vehículos, para quien trabaja por su cuenta o tiene un negocio chico. / Agenda, vendas, mensagens, chamadas e veículos. / Scheduling, sales, messages, calls, and vehicles.
 
 Este archivo repite lo que dice la web de Zymplo hoy, en español, português e inglés. No trae importes: los precios se consultan en cada página, por producto y por país. / Este arquivo repete o que o site da Zymplo diz hoje. Não traz valores: os preços são consultados em cada página, por produto e por país. / This file repeats what the Zymplo website says today. It carries no amounts: prices are shown on each page, by product and country.

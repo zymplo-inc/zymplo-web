@@ -21,8 +21,8 @@
  *      y el `og:locale` que Astro tenía (el manifiesto los trae), en las etiquetas, en la carga de React del HTML y en los `.txt`;
  *      `lang` y `og:locale` son los de countries.ts, el título empieza con la marca y el nombre del país (sin bandera), y los 13 títulos y las 13 descripciones
  *      son distintos entre sí y distintos de los de la raíz (que las 14 portadas no colapsen a las de una sola página).
- *   3. No trae cifras ni números prohibidos (las mismas listas de `check-seo.ts`) ni la firma de antes («Tu mundo. Más simple.» y sus
- *      versiones en portugués e inglés), ni en el HTML ni en la carga de React de sus `.txt`.
+ *   3. No trae cifras ni números prohibidos (las mismas listas de `check-seo.ts`) ni las firmas anteriores al eslogan oficial
+ *      (las de `FIRMAS_VIEJAS`), ni en el HTML ni en la carga de React de sus `.txt`.
  *   4. Todo enlace interno termina en barra (o es un archivo) y existe, en la raíz y visto desde cada país con las
  *      mismas reglas del proxy de los subdominios; todo archivo que la página pide (`/_next/`, `/media/`…) existe.
  *   5. La copia de cada país es igual a la de la raíz: lo que no es página, byte a byte (mismo inodo o mismo sha256); las
@@ -47,6 +47,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { COUNTRY_SLUGS, WA_NUMBER, WA_NUMBER_BR, getCountry } from '../src/data/countries';
 import { NUMEROS_PROHIBIDOS } from '../src/data/numerosProhibidos';
+import ESLOGAN from '../src/data/eslogan.json';
 import { runInNewContext } from 'node:vm';
 import { DOMINIOS_DE_PAIS, GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
 
@@ -58,8 +59,8 @@ const SITIO = 'https://zymplo.com';
 
 /** Lo mismo que rechaza `check-seo.ts`. */
 const CIFRAS_PROHIBIDAS = ['12.847', '12,847'];
-/** La firma de antes de la web nueva. Desde el 21-dic-2026 es «Tu negocio, por WhatsApp.» (pt «Seu negócio, pelo WhatsApp.», en «Your business, on WhatsApp.»): no puede volver a ninguna página ni a su carga de React. */
-const FIRMAS_VIEJAS = ['Tu mundo. Más simple.', 'Seu mundo. Mais simples.', 'Your world. Simpler.'];
+/** Las firmas anteriores al eslogan de src/data/eslogan.json: no pueden volver a ninguna página ni a su carga de React. */
+const FIRMAS_VIEJAS = ['Tu negocio, por WhatsApp.', 'Seu negócio, pelo WhatsApp.', 'Your business, on WhatsApp.', 'Your world. Simpler.'].filter((f) => !Object.values(ESLOGAN).includes(f));
 const DOMINIOS_DE_PRUEBA = ['rediseno.zymplo.com', 'localhost', '127.0.0.1', '.pages.dev', '.vercel.app'];
 
 /**
