@@ -8,6 +8,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { GRUPOS, huella, huellaDelEslogan } from './sellar-imagenes.mjs';
+import { cargarWebNueva } from './leer-web-nueva.mjs';
 
 const raiz = join(import.meta.dirname, '..');
 const leer = (ruta) => readFileSync(join(raiz, ruta), 'utf8');
@@ -54,6 +55,36 @@ test('la web nueva lleva la versión de voseo del eslogan (Argentina, Paraguay y
   const guiones = recorrer('web-nueva/_next').filter((f) => f.endsWith('.js'));
   assert.ok(guiones.some((f) => leer(f).includes(ESLOGAN.es_voseo)), '¿falta re-armar web-nueva/?');
 });
+
+/**
+ * Lo que ve la persona en /es/ según su país: el diccionario en castellano de la web nueva pasado por su resolvedor,
+ * que son los que pintan el renglón de la primera pantalla y el pie. Que la frase exista en algún guion no alcanza.
+ */
+const DE_VOS = ['ar', 'py', 'uy'];
+const web = cargarWebNueva(join(raiz, 'web-nueva/_next/static/chunks'));
+const exportado = (contiene, sirve, que) => {
+  const valor = web.buscar((codigo) => codigo.includes(contiene)).flatMap((m) => Object.values(m)).find(sirve);
+  assert.ok(valor, `web-nueva: no encuentro ${que} (¿cambió la forma del export?)`);
+  return valor;
+};
+const PAISES = exportado('voz:"tu"', (v) => Array.isArray(v) && v.includes('py') && v.includes('mx'), 'la lista de países');
+
+test('la web nueva: la lista de países trae los de voseo y otros de tú', () => {
+  for (const pais of [...DE_VOS, 'mx', 'co', 'es', 'us', 'otro']) assert.ok(PAISES.includes(pais), pais);
+});
+
+for (const pais of PAISES) {
+  const clave = DE_VOS.includes(pais) ? 'es_voseo' : 'es';
+  test(`web nueva en es-${pais}: la pantalla dice el eslogan en ${clave === 'es' ? 'tú' : 'voseo'}`, () => {
+    const resolver = exportado('.voz', (v) => {
+      try { return typeof v === 'function' && v.length === 3 && PAISES.some((p) => v('Vos trabajás', p, 'es') === 'Tú trabajas'); } catch { return false; }
+    }, 'el resolvedor por país');
+    const diccionario = exportado(',"es"),variantes:', (v) => v?.v2?.base?.home, 'el diccionario en castellano');
+    const { home } = resolver(diccionario.v2.base, pais, 'es');
+    assert.equal(home.inicio.tagline, ESLOGAN[clave], 'renglón de la primera pantalla');
+    assert.equal(home.pie.tagline, ESLOGAN[clave], 'pie');
+  });
+}
 
 for (const [idioma, eslogan] of Object.entries(ESLOGAN).filter(([i]) => i !== 'es_voseo')) {
   test(`web nueva en ${idioma}: pie y datos estructurados en las 6 páginas`, () => {

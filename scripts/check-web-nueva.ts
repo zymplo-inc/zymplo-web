@@ -50,6 +50,7 @@ import { NUMEROS_PROHIBIDOS } from '../src/data/numerosProhibidos';
 import ESLOGAN from '../src/data/eslogan.json';
 import { runInNewContext } from 'node:vm';
 import { DOMINIOS_DE_PAIS, GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
+import { DESCRIPCION_EN_VOSEO, PAISES_DE_VOS, SLOGAN_DE_TU, SLOGAN_DE_VOS } from './voseo-de-las-paginas';
 
 const RAIZ = process.cwd();
 const ORIGEN = join(RAIZ, 'web-nueva');
@@ -263,6 +264,8 @@ const UNIDAD_ALTERNATE_DE_REACT_SEGUIDAS = new RegExp(`${UNIDAD_ALTERNATE_DE_REA
 const ENLACE_GENERAL = `href="https://wa.me/${WA_NUMBER}?`;
 const ENLACE_DE_BRASIL = `href="https://wa.me/${WA_NUMBER_BR}?`;
 const sinCanalPropio = (html: string, pais: string) => {
+  // En los países de vos el slogan va en voseo (lo exige el grupo «2 · voseo»): para comparar con la raíz se le devuelve el de tú.
+  if (PAISES_DE_VOS.includes(pais)) return SLOGAN_DE_VOS.reduce((h, forma, i) => h.split(forma).join(SLOGAN_DE_TU[i]), html);
   if (pais !== 'br') return html;
   if (html.includes(ENLACE_GENERAL)) anotar('5b · canal de Brasil', 'una página de br/ conserva un enlace de chat con el número general');
   return html.split(ENLACE_DE_BRASIL).join(ENLACE_GENERAL);
@@ -458,6 +461,17 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
       }
     }
     portadasMedidas.set(pais, { titulo: dicho.titulo, descripcion: dicho.descripcion });
+  }
+  // Argentina, Paraguay y Uruguay: lo que se lee sin JavaScript en la descripción y en el slogan va en voseo; el resto, en tú.
+  const deVos = PAISES_DE_VOS.includes(pais) && idiomaFuente === 'es';
+  const par = deVos ? DESCRIPCION_EN_VOSEO[pagina.x] : undefined;
+  if (par) idiomaEsperado = { ...idiomaEsperado, descripcion: par[1], ogDescripcion: par[1], twDescripcion: par[1] };
+  if (idiomaFuente === 'es') {
+    const [si, no] = deVos ? [SLOGAN_DE_VOS, SLOGAN_DE_TU] : [SLOGAN_DE_TU, SLOGAN_DE_VOS];
+    for (const texto of [html, ...pagina.txt.map((n) => readFileSync(join(DIST, rel.replace(/index\.html$/, n)), 'utf8'))]) {
+      if (no.some((forma) => texto.includes(forma))) anotar('2 · voseo', `${rel}: el slogan de los datos estructurados no es el de su país`);
+    }
+    if (!si.some((forma) => html.includes(forma))) anotar('2 · voseo', `${rel}: falta el slogan de los datos estructurados de su país`);
   }
   if (!dicho.lang.toLowerCase().startsWith(idiomaFuente)) anotar('2 · idioma de la página', `${rel}: <html lang="${dicho.lang}"> y la página debe salir en «${idiomaFuente}»`);
   if (!dicho.locale.toLowerCase().startsWith(`${idiomaFuente}_`)) anotar('2 · idioma de la página', `${rel}: og:locale «${dicho.locale}» y la página debe salir en «${idiomaFuente}»`);

@@ -79,6 +79,7 @@ import { copyFileSync, existsSync, linkSync, mkdirSync, readFileSync, readdirSyn
 import { dirname, join, relative, sep } from 'node:path';
 import { COUNTRY_SLUGS, WA_NUMBER, WA_NUMBER_BR, getCountry } from '../src/data/countries';
 import { GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
+import { DESCRIPCION_EN_VOSEO, PAISES_DE_VOS, SLOGAN_DE_TU, SLOGAN_DE_VOS } from './voseo-de-las-paginas';
 
 const RAIZ = process.cwd();
 const ORIGEN = join(RAIZ, 'web-nueva');
@@ -433,6 +434,11 @@ function reescribir(pg: Pagina, pais: string, de: string, nueva?: Identidad): st
       } else t = cambiarUna(t, viejaJson[campo], nuevaJson[campo], `${de} · carga de React (${campo})`);
     }
   }
+  // Argentina, Paraguay y Uruguay: el `slogan` de los datos estructurados en voseo.
+  if (PAISES_DE_VOS.includes(pais) && pg.idioma === 'es') {
+    if (pg.esHtml && !SLOGAN_DE_TU.some((forma) => t.includes(forma))) fallar(`${de}: no encuentro el slogan de los datos estructurados`);
+    SLOGAN_DE_TU.forEach((forma, i) => (t = t.split(forma).join(SLOGAN_DE_VOS[i])));
+  }
   return t;
 }
 
@@ -473,7 +479,7 @@ for (const p of piezas) {
   if (!Buffer.from(texto, 'utf8').equals(bytes)) fallar(`${p.destino} no es UTF-8 válido: no se reescribe`);
   const flujo = esHtml ? flujoDelHtml(texto) : bytes;
   p.pagina = { ...ubicar(p.destino), texto, esHtml, forma: formaDe(flujo, p.destino) };
-  if (p.pagina.x === '') p.pagina.identidad = identidadDeLaCarga(flujo.toString('utf8'), p.destino);
+  if (p.pagina.x === '' || (p.pagina.idioma === 'es' && p.pagina.x in DESCRIPCION_EN_VOSEO)) p.pagina.identidad = identidadDeLaCarga(flujo.toString('utf8'), p.destino);
   comprobarFilas(flujo, cadenasDeLaCarga(p.pagina), p.destino);
 }
 const htmlSinPagina = piezas.filter((p) => p.destino.endsWith('.html') && !p.pagina);
@@ -584,7 +590,15 @@ for (const pais of COUNTRY_SLUGS) {
       const portada = p0.deEspanol && p.pagina.x === '' ? portadasDeAstro.get(pais) : undefined;
       const identidad = portada && !portada.omitida ? { lang: portada.lang, titulo: portada.titulo, descripcion: portada.descripcion, locale: portada.locale } : undefined;
       if (identidad) conIdentidadDeAstro++;
-      writeFileSync(destino, paginaPara(p, pais, rel, identidad));
+      // ZyBiz y Zymplo en los países de vos: misma identidad del export, con la descripción en voseo.
+      let enVoseo: Identidad | undefined;
+      const par = p0.deEspanol && PAISES_DE_VOS.includes(pais) ? DESCRIPCION_EN_VOSEO[p.pagina.x] : undefined;
+      if (par) {
+        const actual = p.pagina.identidad as Identidad;
+        if (actual.descripcion !== par[0]) fallar(`${rel}: la descripción del export cambió y no sé su voseo: «${actual.descripcion}»`);
+        enVoseo = { ...actual, descripcion: par[1] };
+      }
+      writeFileSync(destino, paginaPara(p, pais, rel, identidad ?? enVoseo));
       propios++;
       continue;
     }
