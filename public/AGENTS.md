@@ -25,7 +25,7 @@ Discoverable agent capabilities specification for AI agents and programmatic int
 |---|---|
 | **Cobranças** | Charge tracking · reminders to you of who owes · multi-currency |
 | **NFS-e** | Brazil MEI fiscal note: Zymplo prepares it, the MEI sends it |
-| **Tax** | DAS reminders (BR R$ 75.90/month) · RIRE (PY) etc |
+| **Tax** | DAS reminders (BR R$ 75.90/month) · IRE/IRP (PY) etc |
 | **Reminders** | Calendar agendamentos via WhatsApp |
 | **Notes** | Quick-capture knowledge base |
 | **Finances** | Expense tracking · revenue summaries · monthly digest |
