@@ -1,9 +1,10 @@
 ---
+import { vigenteDesde } from '../../../lib/legalVigencia';
 import TemaLegalHead from '@components/ThemeToggle/TemaLegalHead.astro';
 import TemaLegal from '@components/ThemeToggle/TemaLegal.astro';
 const title = 'Termos de serviço · Zymplo';
 const description = 'Condições de uso do serviço Zymplo · responsabilidades · planos · cancelamento.';
-const lastUpdated = '2026-12-17';
+const lastUpdated = '2026-12-27';
 ---
 
 <!doctype html>
@@ -38,9 +39,11 @@ const lastUpdated = '2026-12-17';
     <header>
       <a href="https://zymplo.com/"><img src="/brand/isotipo.svg" alt="Zymplo" /></a>
       <h1>Termos de serviço</h1>
-      <p class="meta">Última atualização: {lastUpdated}</p>
+      <p class="meta">Última atualização: {lastUpdated} · Vigente desde: {vigenteDesde('pt')}</p>
       <p class="meta"><a href="/legal/terms/">Español</a> · Português · <a href="/en/legal/terms/">English</a></p>
     </header>
+
+    <p><strong>Mudança de regras:</strong> esta versão muda o que dizemos sobre WhatsApp, treinamento, áudios, exportação, bases legais, prazos e reclamações. Vale 30 dias depois de publicada; até lá continua a versão vigente desde 2026-05-04, que você pode pedir em <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
 
     <h2>1. Aceitação</h2>
     <p>Ao usar o Zymplo (bot no WhatsApp · app móvel · web · qualquer interface futura) você aceita estes termos. Se não concorda · não use o serviço.</p>
@@ -50,7 +53,16 @@ const lastUpdated = '2026-12-17';
     <p>Para usuários no Paraguai, a responsável por este contrato e pelo serviço é a <strong>Zymplo S.A.</strong> · RUC 80170149-0 · Sociedad Anónima · domicílio legal na Cidade de San Lorenzo, Departamento Central, Paraguai (Lomas Valentinas 1073 entre Madres Paraguayas e Carlos Giménez · CP 2160). A Zymplo Inc. (Delaware, EUA) é a holding da Zymplo S.A.</p>
 
     <h2>3. O que fazemos</h2>
-    <p>Zymplo é uma secretária operacional com IA no WhatsApp. Ela ajuda você com cobranças · NFS-e · lembretes · agendamentos · gestão de clientes · e outras tarefas operacionais que você escolher.</p>
+    <p>O Zymplo é um serviço para cuidar do seu negócio pelo WhatsApp: cobranças · NFS-e · lembretes · agendamentos · gestão de clientes · caixa. A inteligência artificial é o jeito de pedir.</p>
+
+    <h3 id="whatsapp">WhatsApp: uso do negócio</h3>
+    <p>O assistente foi pensado para ajudar você com o seu negócio.</p>
+    <h3 id="entrenamiento">Treinamento de modelos</h3>
+    <p>Suas mensagens são processadas por provedores externos de IA e de voz; a exclusão do treinamento de terceiros está sendo aplicada e ainda não está completa. Hoje podem ficar cópias de áudios e fotos, inclusive as guardadas pensando em um treinamento futuro sem uma permissão à parte; a mudança está a caminho. Ajustar um modelo de uso exclusivo do Zymplo com seus dados vai exigir seu consentimento explícito, separado destes termos, revogável e desligado por padrão; não é condição para usar o serviço e ainda não oferecemos a forma de dá-lo.</p>
+    <h3 id="audio">Áudios e voz</h3>
+    <p>Os áudios que você envia são usados para prestar o serviço. Não usamos sua voz para identificar você. Sobre as cópias guardadas, ver “Treinamento de modelos”.</p>
+    <h3 id="exportacion">Exportação de conversas</h3>
+    <p>Os controles para exportar conversas para ajustar modelos (sua permissão, aprovação prévia, mascaramento e registro) estão a caminho e ainda não funcionam. Quando funcionarem, telefones, e-mails e números de documento são mascarados; nomes de pessoas não são detectados. Os detalhes estão na <a href="/pt/legal/privacy/">Política de privacidade</a>.</p>
 
     <h2>4. Sua conta</h2>
     <ul>

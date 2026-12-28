@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "tsx scripts/escribir-redirects.ts && node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs && tsx scripts/check-numeros-wa.ts && astro build && tsx scripts/check-seo.ts && tsx scripts/superponer-web-nueva.ts && tsx scripts/check-web-nueva.ts && tsx scripts/check-rubros.ts && tsx scripts/check-sin-paneles.ts",
+    "build": "tsx scripts/escribir-redirects.ts && node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs scripts/las-secciones-legales-coinciden.test.mjs && tsx scripts/check-numeros-wa.ts && astro build && tsx scripts/check-seo.ts && tsx scripts/superponer-web-nueva.ts && tsx scripts/check-web-nueva.ts && tsx scripts/check-rubros.ts && tsx scripts/check-sin-paneles.ts",
     "preview": "astro preview",
     "astro": "astro",
     "validate:content": "tsx scripts/validate-content.ts",
@@ -15,7 +15,8 @@
     "check:dominios": "tsx scripts/check-dominios-vivos.ts",
     "check:numeros": "tsx scripts/check-numeros-wa.ts",
     "check:numeros:arnes": "bash scripts/mutar-check-numeros.sh",
-    "test:leyes": "node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs"
+    "test:leyes": "node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs",
+    "test:legal": "node --test scripts/las-secciones-legales-coinciden.test.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^3.6.2",

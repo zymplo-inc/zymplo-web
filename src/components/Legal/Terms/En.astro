@@ -1,9 +1,10 @@
 ---
+import { vigenteDesde } from '../../../lib/legalVigencia';
 // EN legal content · Terms of Service · copied verbatim from src/pages/en/legal/terms.astro
 export const meta = {
   title: 'Terms of Service · Zymplo',
   description: 'Zymplo service terms of use · responsibilities · plans · cancellation.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2026-12-27',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -20,9 +21,11 @@ const preciosHref = ['', '/en', '/pt'].includes(base) ? null : `${base}/precios/
 <header>
   <a href="https://zymplo.com/"><img src="/brand/isotipo.svg" alt="Zymplo" /></a>
   <h1>Terms of Service</h1>
-  <p class="meta">Last updated: {meta.lastUpdated}</p>
+  <p class="meta">Last updated: {meta.lastUpdated} · Effective from: {vigenteDesde('en')}</p>
   <p class="meta"><a href="https://zymplo.com/legal/terms/">Español</a> · <a href="https://zymplo.com/pt/legal/terms/">Português</a> · English</p>
 </header>
+
+<p><strong>Change of rules:</strong> this version changes what we say about WhatsApp, training, voice messages, exporting, legal bases, deadlines and complaints. It takes effect 30 days after publication; until then the version in force since 2026-05-04 still applies, and you can request it at <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
 
 <h2>1. Acceptance</h2>
 <p>By using Zymplo (WhatsApp bot · mobile app · web · any future interface) you accept these terms. If you do not agree · do not use the service.</p>
@@ -32,7 +35,16 @@ const preciosHref = ['', '/en', '/pt'].includes(base) ? null : `${base}/precios/
 <p>For users in Paraguay, the party responsible for this agreement and for the service is <strong>Zymplo S.A.</strong> · RUC 80170149-0 · Sociedad Anónima (stock corporation) · legal address in the City of San Lorenzo, Central Department, Paraguay (Lomas Valentinas 1073, between Madres Paraguayas and Carlos Giménez · postal code 2160). Zymplo Inc. (Delaware, USA) is the holding company of Zymplo S.A.</p>
 
 <h2>3. What we do</h2>
-<p>Zymplo is an AI-powered operational assistant on WhatsApp. It helps you with payment collection · NFS-e invoices · reminders · scheduling · client management · and other operational tasks you choose.</p>
+<p>Zymplo is a service to run your business from WhatsApp: payment collection · NFS-e invoices · reminders · scheduling · client management · cash. Artificial intelligence is how you ask for it.</p>
+
+<h3 id="whatsapp">WhatsApp: business use</h3>
+<p>The assistant is designed to help you with your business.</p>
+<h3 id="entrenamiento">Model training</h3>
+<p>Your messages are processed by external AI and voice providers; the opt-out from third-party training is being applied and is not complete yet. Today copies of voice messages and photos may remain, including ones saved with future training in mind without a separate permission; the change is on the way. Fine-tuning a model for Zymplo’s exclusive use with your data will require your explicit consent, separate from these terms, revocable and off by default; it is not a condition for using the service and we do not yet offer a way to give it.</p>
+<h3 id="audio">Voice messages</h3>
+<p>The voice messages you send are used to provide the service. We do not use your voice to identify you. For saved copies, see “Model training”.</p>
+<h3 id="exportacion">Exporting conversations</h3>
+<p>The controls for exporting conversations to fine-tune models (your permission, prior approval, masking and logging) are on the way and do not work yet. Once they work, phone numbers, emails and ID document numbers are masked; people’s names are not detected. Details are in the <a href={`${base}/legal/privacy/`}>Privacy Policy</a>.</p>
 
 <h2>4. Your account</h2>
 <ul>
