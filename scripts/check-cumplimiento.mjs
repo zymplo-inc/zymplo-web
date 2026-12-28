@@ -10,30 +10,51 @@ import { join, relative } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 /**
- * «SET» suelto también es código e inglés («ALL SET», «SET NULL»): sólo cuenta si está solo en su celda, cadena o
- * tramo de lista, si lo precede un artículo o preposición de organismo, o si lo sigue Paraguay o SIFEN.
+ * «SET» en mayúsculas es la autoridad vieja de Paraguay salvo que el texto de al lado diga que es otra cosa. Se listan
+ * las excepciones (inglés, SQL, código, botones) y no las formas de nombrarla, que no se terminan.
  */
 const SET = new RegExp(
   [
-    String.raw`(?:^|[>·|/(\["'“:])\s*(?:[Ee]x[- ])?SET\s*(?:$|[<·|/)\]"'”.,;])`,
-    String.raw`(?:\b(?:[Ll]a|[Aa]nte|[Dd]el?|[Pp]or|[Nn]a|[Dd]a|[Pp]ela|[Tt]he|[Ww]ith|[Bb]y|(?:[Pp]erante|[Pp]ara|[Cc]om) a)|à) SET\b(?![-=]| ?=)`,
-    String.raw`\bSET\b(?= ?\(?(?:(?:de|do|of) )?(?:Paragua[yi]|SIFEN)\b)`,
-  ].join('|'),
+    // Antes: frases hechas, rótulos de botón, claves de código y <button>.
+    String.raw`(?<!\b(?:ALL|GET|TV|DATA|BOX|SKILL|CHARACTER|RESULT|READY,?|[Bb]ot[óo]n|[Bb]otão|[Bb]utton|[Tt]ecla) )`,
+    String.raw`(?<!\b(?:type|action|op)["'\x60]?\s?[:=]\s?["'\x60])`,
+    String.raw`(?<!<button(?:\s[^<>]*)?>\s?)`,
+    String.raw`\bSET\b`,
+    // Después: SQL, asignaciones, inglés.
+    String.raw`(?!-(?:TOP|UP)\b|\s?=| (?:NULL|DEFAULT|UP|GO|NAMES|TRANSACTION|SESSION|LOCAL|YOUR|THE|AN?|IT|button|key|command|statement|clause|keyword)\b)`,
+    String.raw`(?! [\w.]+\s?=)`,
+    String.raw`(?!,? GO\b| of (?!(?:the )?(?:Paragua|[Tt]ax)))`,
+  ].join(''),
+);
+
+/** El instituto de México se disolvió: contarlo es correcto; nombrarlo como autoridad vigente, no. */
+const DISUELTO = String.raw`(?:disuelto|extinto|extinguido|dissolvido|dissolved|abolished)`;
+const INAI = new RegExp(
+  [
+    String.raw`(?<!\b(?:[Ff]ormer|[Ee]x|[Aa]ntiguo|[Aa]ntigo|[Ee]xtinto|[Dd]isuelto|[Dd]efunct)[ -])`,
+    String.raw`\b(?:INAI|Inai)\b`,
+    String.raw`(?!\)?(?:,? (?:(?:que|which|that) )?(?:(?:fue|foi|was|ha sido|has been) )?| \()${DISUELTO}\b)`,
+  ].join(''),
+);
+
+/** La Ley 1928 de Colombia es de 2018 (Convenio de Budapest) y se puede citar, con la fecha como venga. */
+const FECHA = String.raw`(?:\d{1,2}[°º]? (?:de )?[a-zç]+ (?:de |del )?|[a-z]+ \d{1,2}(?:st|nd|rd|th)?,? (?:de )?)?2018\b`;
+const LEY_1928 = new RegExp(
+  [
+    String.raw`\b(?:ley|lei|law)\s+(?:(?:n\.?\s?[°º]\.?|nro\.?|n[úu]m(?:ero|\.)?|no\.?|n\.|de)\s*)?1\.?928\b`,
+    String.raw`(?!,?\s*(?:(?:de|del|of|\/)\s*|\(\s*)${FECHA}|\s*\(Colombia\))`,
+  ].join(''),
+  'i',
 );
 
 export const RETIRADOS = [
   ['RIRE', /\b(?:R\.?I\.?R\.?E|Rire)\b/],
   [
     'SET como oficina de impuestos de Paraguay (hoy es DNIT)',
-    new RegExp(`${SET.source}|[Ss][Ee][Tt] [Dd][Ee] [Tt][Rr][Ii][Bb][Uu][Tt][Aa]|[Ss][Uu][Bb][Ss][Ee][Cc][Rr][Ee][Tt][Aa][Rr][IiÍí][Aa] [Dd][Ee] [Ee][Ss][Tt][Aa][Dd][Oo] [Dd][Ee] [Tt][Rr][Ii][Bb][Uu][Tt][Aa][Cc][Ii][OoÓó][Nn]`),
+    new RegExp(`${SET.source}|\\bS\\.E\\.T\\.|[Ss][Ee][Tt] [Dd][Ee] [Tt][Rr][Ii][Bb][Uu][Tt][Aa]|[Ss][Uu][Bb][Ss][Ee][Cc][Rr][Ee][Tt][Aa][Rr][IiÍí][Aa] [Dd][Ee] [Ee][Ss][Tt][Aa][Dd][Oo] [Dd][Ee] [Tt][Rr][Ii][Bb][Uu][Tt][Aa][Cc][Ii][OoÓó][Nn]`),
   ],
-  // Contar que el instituto se disolvió es correcto; nombrarlo como autoridad vigente, no.
-  ['INAI', /\b(?:INAI|Inai)\b(?!\)?,? (?:fue|foi|was) (?:disuelto|extinto|dissolvido|dissolved|abolished))/],
-  // La Ley 1928 de 2018 de Colombia (Convenio de Budapest) existe y se puede citar.
-  [
-    'Ley 1928',
-    /\b(?:ley|lei|law)\s+(?:(?:n\.?\s?[°º]|nro\.?|n[úu]m\.?|no\.?|n\.|de)\s*)?1\.?928\b(?!\s*(?:(?:de|of|\/)\s*2018|\(Colombia\)))/i,
-  ],
+  ['INAI', INAI],
+  ['Ley 1928', LEY_1928],
 ];
 export const CARPETAS = ['dist', 'src', 'public', 'web-nueva'];
 
@@ -47,6 +68,7 @@ function comoSeLee(texto) {
       return codigo <= 0x10ffff ? String.fromCodePoint(codigo) : todo;
     })
     .replace(/&([a-z]+);/gi, (todo, nombre) => ENTIDADES[nombre] ?? todo)
+    .replace(/<br\s*\/?>/gi, ' ')
     .replace(/<\/?(?:strong|b|em|i|u|span|sup|a|mark|small|abbr)(?:\s[^<>]*)?>/gi, '')
     .normalize('NFC')
     .replace(/\s+/g, ' ');

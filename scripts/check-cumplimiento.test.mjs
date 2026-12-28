@@ -38,6 +38,30 @@ test('deja pasar textos legítimos en inglés, en código y sobre leyes vigentes
   }
 });
 
+test('la autoridad vieja de Paraguay se reconoce en cualquier redacción', () => {
+  for (const texto of ['registrado en SET', 'timbrado SET', 'DNIT, antes SET', 'DNIT, ex SET', 'antes llamada SET', 'IVA, SET',
+    '**SET**', 'SET exige timbrado', 'factura electrónica SET', 'para SET', 'Facturación SET y SIFEN', 'normas SET vigentes',
+    'comprobantes SET', 'ANTE LA SET', 'SET: timbrado', 'SET - Paraguay', 'SET en Paraguay', 'the SET of Paraguay', 'S.E.T.']) {
+    assert.equal(retiradosEn(texto).length, 1, texto);
+  }
+});
+
+test('no marca SET en inglés o código, ni citas correctas del INAI y de la Ley 1928', () => {
+  for (const texto of ['the SET of rules', 'with the SET button', 'type: "SET"', '{type:"SET"}', '<button>SET</button>',
+    '<button class="x"> SET </button>', 'UPDATE t SET nombre = 1', 'READY, SET, GO', 'SET YOUR PASSWORD',
+    'INAI, disuelto en 2025', 'el INAI, que fue disuelto', 'INAI (disuelto)', 'INAI fue extinguido', 'the former INAI', 'el ex INAI',
+    'Ley 1928 de 24 de julio de 2018', 'Ley 1928 del 2018', 'Ley 1928 (2018)', 'Law 1928 of July 24, 2018',
+    'Lei 1928 de 24 de julho de 2018']) {
+    assert.deepEqual(retiradosEn(texto), [], texto);
+  }
+});
+
+test('la Ley 1928 sin su año se reconoce con número abreviado o cortado de línea', () => {
+  for (const texto of ['Law Nº. 1928', 'LEY NÚMERO 1928', 'Ley<br>1928', 'Ley<br />1928', 'Ley 1928 de 2012']) {
+    assert.equal(retiradosEn(texto).length, 1, texto);
+  }
+});
+
 test('el IVA de Uruguay, Bolivia y Costa Rica dice cómo lo trata el régimen nombrado', () => {
   const NOTAS = {
     '': { uy: 'ese régimen lo sustituye', bo: 'junto con IUE e IT', cr: 'sin créditos fiscales' },
