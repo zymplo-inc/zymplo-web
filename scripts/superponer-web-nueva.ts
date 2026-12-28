@@ -7,6 +7,7 @@
  * Qué pone y dónde
  *   - `web-nueva/` es la exportación común (tutea). `web-nueva/voseo/` es la misma web exportada en voseo: en Argentina,
  *     Paraguay y Uruguay el español sale de ahí, así que habla de vos ya en el HTML. pt y en salen de la común.
+ *     En esas páginas en español, `og:image` y `twitter:image` piden la imagen en voseo de su país.
  *   - En la raíz (`zymplo.com`): español sin prefijo (`/`, `/zymplo/`…), portugués en `/pt/…`, inglés en `/en/…`.
  *   - En la carpeta de cada país (`/py/`, `/br/`…): la MISMA web completa. El proxy de los subdominios de país antepone
  *     la carpeta del país a todo lo que se pide (`py.zymplo.com/_next/x` → `/py/_next/x`), así que cada carpeta
@@ -413,6 +414,27 @@ function cadenasDeLaCarga(pg: Pagina): string[] {
   return [c.bloqueViejo, c.ogViejo, ...(pg.identidad ? Object.values(jsonDeIdentidad(pg.identidad)) : [])];
 }
 
+/**
+ * En los países de vos, `og:image` y `twitter:image` piden la imagen en voseo de SU país (`ar.zymplo.com/…`, que sirve
+ * `dist/ar/…`). La dirección que trae la exportación (`zymplo.com/es/…`) es la de la imagen común, que tutea.
+ */
+function conImagenDelPais(t: string, pg: Pagina, pais: string, de: string): string {
+  for (const [atributo, nombre, archivo] of [['property', 'og:image', 'opengraph-image'], ['name', 'twitter:image', 'twitter-image']]) {
+    const base = `${SITIO}/es/${pg.x}${archivo}?`;
+    const vistas = new Set([...pg.texto.matchAll(new RegExp(`${base.replace(/[.?]/g, '\\$&')}[\\w-]+`, 'g'))].map((m) => m[0]));
+    if (vistas.size !== 1) fallar(`${de}: trae ${vistas.size} direcciones de ${nombre} (se espera 1)`);
+    const [comun] = vistas;
+    const delPais = comun.replace(`${SITIO}/es/`, `${anfitrion(pais)}/`);
+    const json = (href: string) => `{"${atributo}":"${nombre}","content":"${href}"}`;
+    if (pg.esHtml) {
+      const etiqueta = (href: string) => `<meta ${atributo}="${nombre}" content="${href}"/>`;
+      t = cambiarUna(t, etiqueta(comun), etiqueta(delPais), `${de} · etiqueta ${nombre}`);
+      t = cambiarUna(t, escapada(json(comun)), escapada(json(delPais)), `${de} · carga de React (${nombre})`);
+    } else t = cambiarUna(t, json(comun), json(delPais), `${de} · carga de React (${nombre})`);
+  }
+  return t;
+}
+
 /** El texto de la página tal como queda en el anfitrión `pais` ('' = el dominio principal). `de` = para los mensajes. */
 function reescribir(pg: Pagina, pais: string, de: string, nueva?: Identidad): string {
   const c = cambiosDe(pg, pais);
@@ -427,6 +449,7 @@ function reescribir(pg: Pagina, pais: string, de: string, nueva?: Identidad): st
     t = cambiarUna(t, c.bloqueViejo, c.bloqueNuevo, `${de} · carga de React (canonical y alternates)`);
     t = cambiarUna(t, c.ogViejo, c.ogNuevo, `${de} · carga de React (og:url)`);
   }
+  if (PAISES_DE_VOS.includes(pais) && pg.idioma === 'es') t = conImagenDelPais(t, pg, pais, de);
   // La portada de un país conserva lo que Astro tenía: idioma regional, título, descripción y og:locale, en los mismos tres lugares.
   if (nueva && pg.identidad) {
     const viejaHtml = htmlDeIdentidad(pg.identidad);

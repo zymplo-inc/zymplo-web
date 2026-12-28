@@ -24,7 +24,9 @@
  *   3. No trae cifras ni números prohibidos (las mismas listas de `check-seo.ts`) ni las firmas anteriores al eslogan oficial
  *      (las de `FIRMAS_VIEJAS`), ni en el HTML ni en la carga de React de sus `.txt`.
  *   4. Todo enlace interno termina en barra (o es un archivo) y existe, en la raíz y visto desde cada país con las
- *      mismas reglas del proxy de los subdominios; todo archivo que la página pide (`/_next/`, `/media/`…) existe.
+ *      mismas reglas del proxy de los subdominios; todo archivo que la página pide (`/_next/`, `/media/`…) existe, también
+ *      sus `<script src>`, los trozos que nombra la carga de React y los que ese JavaScript carga después.
+ *      En ar, py y uy, `og:image` y `twitter:image` son la imagen en voseo de su país (grupo 2).
  *   5. La copia de cada país es igual a la de la raíz: lo que no es página, byte a byte (mismo inodo o mismo sha256); las
  *      páginas (HTML y `.txt` de React), iguales salvo la canónica, el `og:url` y los alternates, que se comparan tras
  *      normalizarlos (en Portugal, byte a byte). En Brasil y Estados Unidos lo SIN prefijo se compara con la copia de su idioma, y
@@ -410,6 +412,41 @@ const espanolBajoEsMirado = new Set<string>();
 /** Cada texto distinto del guion del anfitrión que traen las páginas, con la primera página donde apareció. */
 const guionesVistos = new Map<string, string>();
 
+/** Sitio → los trozos de `_next/` que sus páginas piden. */
+const trozosPedidos = new Map<string, Set<string>>();
+function pedirTrozo(pais: string, ruta: string, quien: string) {
+  const limpia = ruta.split('#')[0].split('?')[0];
+  const cola = trozosPedidos.get(pais) ?? new Set<string>();
+  trozosPedidos.set(pais, cola);
+  if (cola.has(limpia)) return;
+  cola.add(limpia);
+  if (!existeParaElNavegador(pais, limpia)) anotar('4 · enlaces y archivos que no existen', `${quien}: pide «${limpia}», que no existe en ${pais || 'la raíz'}`);
+}
+
+/**
+ * ar, py y uy: la imagen para compartir es la de la exportación en voseo, servida desde su país. Se mira en la etiqueta,
+ * en la carga de React del HTML y en sus `.txt`; la imagen común, que tutea, no puede estar.
+ */
+function comprobarImagenes(rel: string, html: string, pagina: Pagina, pais: string) {
+  const g = '2 · imagen en voseo';
+  const cargas = [flujoDelHtml(html).toString('utf8'), ...pagina.txt.map((n) => join(DIST, rel.replace(/index\.html$/, n))).filter(esArchivo).map((a) => readFileSync(a, 'utf8'))];
+  const metas = [...html.replace(/<script\b[\s\S]*?<\/script>/g, '').matchAll(/<meta\b[^>]*>/g)].map((m) => atributos(m[0]));
+  for (const [atributo, nombre, archivo] of [['property', 'og:image', 'opengraph-image'], ['name', 'twitter:image', 'twitter-image']]) {
+    const esperada = `${anfitrion(pais)}/${pagina.x}${archivo}?`;
+    const declaradas = [
+      metas.filter((a) => a[atributo] === nombre).map((a) => a.content ?? ''),
+      ...cargas.map((c) => [...c.matchAll(new RegExp(`\\{"${atributo}":"${nombre}","content":"([^"]*)"\\}`, 'g'))].map((m) => m[1])),
+    ];
+    for (const lista of declaradas) {
+      if (lista.length !== 1 || !lista[0].startsWith(esperada)) anotar(g, `${rel}: ${nombre} es «${lista.join(' | ')}» y se espera la imagen en voseo «${esperada}…»`);
+    }
+    const publicada = join(DIST, pais, pagina.x, archivo);
+    const enVoseo = join(ORIGEN_VOS, 'es', pagina.x, archivo);
+    if (!esArchivo(publicada) || huella(publicada) !== huella(enVoseo)) anotar(g, `${rel}: ${pais}/${pagina.x}${archivo} no es la imagen de la exportación en voseo`);
+    if (huella(enVoseo) === huella(join(ORIGEN, 'es', pagina.x, archivo))) anotar(g, `voseo/es/${pagina.x}${archivo} es la misma imagen que la común, que tutea`);
+  }
+}
+
 for (const { pais, pagina, rel, bajoEs } of copias) {
   const archivo = join(DIST, rel);
   if (!esArchivo(archivo)) {
@@ -472,6 +509,10 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
   const deVos = PAISES_DE_VOS.includes(pais) && idiomaFuente === 'es';
   const par = deVos ? DESCRIPCION_EN_VOSEO[pagina.x] : undefined;
   if (par) idiomaEsperado = { ...idiomaEsperado, descripcion: par[1], ogDescripcion: par[1], twDescripcion: par[1] };
+  if (deVos) {
+    idiomaEsperado = { ...idiomaEsperado, imagen: idiomaEsperado.imagen.replace(`${SITIO}/es/`, `${anfitrion(pais)}/`) };
+    comprobarImagenes(rel, html, pagina, pais);
+  }
   if (idiomaFuente === 'es') {
     const [si, no] = deVos ? [SLOGAN_DE_VOS, SLOGAN_DE_TU] : [SLOGAN_DE_TU, SLOGAN_DE_VOS];
     for (const texto of [html, ...pagina.txt.map((n) => readFileSync(join(DIST, rel.replace(/index\.html$/, n)), 'utf8'))]) {
@@ -550,7 +591,19 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
     if (sinGuiones.includes(no)) anotar('2 · voseo', `${rel}: dice «${no}», la voz de otro país`);
   }
 
-  // Sólo se miran los atributos de etiquetas; el texto de los guiones incrustados no cuenta.
+  // Los `<script src>`: se leen de la etiqueta que abre cada guion, sin mirar lo que hay adentro.
+  for (const m of html.matchAll(/<script\b([^>]*)>[\s\S]*?<\/script>/g)) {
+    const src = decodificar(/\ssrc="([^"]*)"/.exec(m[1])?.[1] ?? '');
+    if (!src.startsWith('/') || src.startsWith('//')) continue;
+    archivosPedidos++;
+    pedirTrozo(pais, src, rel);
+  }
+  // Y los trozos que nombra la carga de React (dentro del HTML y en sus `.txt`).
+  for (const texto of [html, ...pagina.txt.map((n) => join(DIST, rel.replace(/index\.html$/, n))).filter(esArchivo).map((a) => readFileSync(a, 'utf8'))]) {
+    for (const m of texto.matchAll(/\/_next\/static\/chunks\/[^"'\\\s?#<>]+\.(?:js|css)/g)) pedirTrozo(pais, m[0], rel);
+  }
+
+  // En lo que queda, sólo se miran los atributos de etiquetas; el texto de los guiones incrustados no cuenta.
   for (const m of sinGuiones.matchAll(/\s(href|src|poster)="(\/[^"]*)"/g)) {
     const destino = m[2].replace(/&amp;/g, '&');
     if (destino.startsWith('//')) continue;
@@ -569,6 +622,20 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
       archivosPedidos++;
       if (!existeParaElNavegador(pais, destino)) anotar('4 · enlaces y archivos que no existen', `${rel}: «${destino}» (srcset) no existe en ${pais || 'la raíz'}`);
     }
+  }
+}
+
+// 4 · (cierre) Lo que el JavaScript pedido va a buscar después (carga diferida): en cada sitio, siguiendo de trozo en trozo.
+const referenciasDe = new Map<string, string[]>();
+for (const [pais, cola] of trozosPedidos) {
+  for (const ruta of cola) {
+    // `cola` es un Set: lo que se agrega mientras se recorre también se recorre.
+    if (!ruta.endsWith('.js') || !existeParaElNavegador(pais, ruta)) continue;
+    const archivo = join(DIST, pais, ruta);
+    const { dev, ino } = statSync(archivo);
+    const clave = `${dev}:${ino}`;
+    if (!referenciasDe.has(clave)) referenciasDe.set(clave, [...readFileSync(archivo, 'utf8').matchAll(/["'](static\/chunks\/[^"'\\\s]+\.(?:js|css))["']/g)].map((m) => `/_next/${m[1]}`));
+    for (const otro of referenciasDe.get(clave)!) pedirTrozo(pais, otro, ruta);
   }
 }
 
@@ -629,7 +696,10 @@ for (const pais of COUNTRY_SLUGS) {
         normalizadoDeLaRaiz.set(clave, normalizar(deVos ? original.replace('<head>', () => `<head><script>${GUION_DEL_ANFITRION}</script>`) : original));
       }
       comparadosNormalizados++;
-      if (normalizar(sinCanalPropio(readFileSync(enPais, 'utf8'), pais)) !== normalizadoDeLaRaiz.get(clave)) anotar('5 · copia por país', `${pais}/${p.destino} no es igual al de ${deVos ? 'la exportación en voseo' : 'la raíz'}, ni siquiera normalizando canónica, og:url y alternates`);
+      // En los países de vos la imagen para compartir es la de su país (se mide en el grupo 2): se le devuelve la de la exportación.
+      const publicado = sinCanalPropio(readFileSync(enPais, 'utf8'), pais);
+      const comparable = deVos ? publicado.replace(new RegExp(`https://${pais}\\.zymplo\\.com/((?:[a-z]+/)?(?:opengraph|twitter)-image)`, 'g'), `${SITIO}/es/$1`) : publicado;
+      if (normalizar(comparable) !== normalizadoDeLaRaiz.get(clave)) anotar('5 · copia por país', `${pais}/${p.destino} no es igual al de ${deVos ? 'la exportación en voseo' : 'la raíz'}, ni siquiera normalizando canónica, og:url y alternates`);
       continue;
     }
     if (mismoArchivo) continue; // enlace duro: es el mismo archivo
