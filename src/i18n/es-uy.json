@@ -616,25 +616,25 @@
       {
         "initials": "JG",
         "name_short": "José G.",
-        "role": "Electricista · Asunción",
-        "quote": "Recuperé 40 minutos al día. En serio, metele.",
-        "metric": "+₲ 7M/mes",
+        "role": "Electricista · Montevideo",
+        "quote": "Recuperé 40 minutos al día. En serio.",
+        "metric": "cobros al día",
         "color": "#14B8A6"
       },
       {
         "initials": "CO",
         "name_short": "Carmen O.",
-        "role": "Peluquera · CDE",
+        "role": "Peluquera · Salto",
         "quote": "Zymplo me dice a quién cobrar · no se me pasa nadie.",
-        "metric": "+₲ 4M/mes",
+        "metric": "sin cobros olvidados",
         "color": "#623AE6"
       },
       {
         "initials": "LR",
         "name_short": "Luis R.",
-        "role": "Plomero · Encarnación",
+        "role": "Plomero · Paysandú",
         "quote": "Me prepara la factura en el chat · no lo podía creer.",
-        "metric": "+₲ 5.5M/mes",
+        "metric": "cuentas al día",
         "color": "#1E4AD4"
       },
       {

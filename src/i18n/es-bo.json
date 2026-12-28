@@ -317,7 +317,7 @@
     "messages": [
       {
         "from": "user",
-        "text": "Recibí $480 de María"
+        "text": "Recibí un pago de María"
       },
       {
         "from": "bot",
@@ -560,7 +560,7 @@
     "label_billing": "¿Cuánto facturas al mes?",
     "label_clients": "¿Cuántos clientes tienes?",
     "label_hours": "Horas/semana cobrando o facturando?",
-    "place_billing": "ej: $5,000",
+    "place_billing": "ej: tu total del mes",
     "place_clients": "ej: 25",
     "place_hours": "ej: 8",
     "calculate": "Calcular mi score",
@@ -616,25 +616,25 @@
       {
         "initials": "JG",
         "name_short": "José G.",
-        "role": "Electricista · Asunción",
+        "role": "Electricista · La Paz",
         "quote": "Recuperé 40 minutos al día. En serio, metele.",
-        "metric": "+₲ 7M/mes",
+        "metric": "cobros al día",
         "color": "#14B8A6"
       },
       {
         "initials": "CO",
         "name_short": "Carmen O.",
-        "role": "Peluquera · CDE",
+        "role": "Peluquera · Santa Cruz",
         "quote": "Zymplo me dice a quién cobrar · no se me pasa nadie.",
-        "metric": "+₲ 4M/mes",
+        "metric": "sin cobros olvidados",
         "color": "#623AE6"
       },
       {
         "initials": "LR",
         "name_short": "Luis R.",
-        "role": "Plomero · Encarnación",
+        "role": "Plomero · Cochabamba",
         "quote": "Me prepara la factura en el chat · no lo podía creer.",
-        "metric": "+₲ 5.5M/mes",
+        "metric": "cuentas al día",
         "color": "#1E4AD4"
       },
       {

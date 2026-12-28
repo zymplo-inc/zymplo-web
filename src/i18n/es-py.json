@@ -312,7 +312,7 @@
     "messages": [
       {
         "from": "user",
-        "text": "Recibí $480 de María"
+        "text": "Recibí un pago de María"
       },
       {
         "from": "bot",
@@ -549,7 +549,7 @@
     "label_billing": "¿Cuánto facturas al mes?",
     "label_clients": "¿Cuántos clientes tienes?",
     "label_hours": "Horas/semana cobrando o facturando?",
-    "place_billing": "ej: $5,000",
+    "place_billing": "ej: tu total del mes",
     "place_clients": "ej: 25",
     "place_hours": "ej: 8",
     "calculate": "Calcular mi score",

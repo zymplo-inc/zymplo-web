@@ -46,7 +46,7 @@
     "joined_today_label": "se sumaron hoy",
     "founding_label": "Founding members · lugares restantes",
     "founding_perk": "−20% de por vida",
-    "referral_banner": "🎁 Invita 3 amigos · llevate Pro gratis 1 año",
+    "referral_banner": "🎁 Invita 3 amigos · llévate Pro gratis 1 año",
     "share_label": "Compartir",
     "challenge_label": "#ZymploChallenge",
     "watch_demo": "Ver demo · 90s",
@@ -448,7 +448,7 @@
       },
       {
         "q": "¿Funciona si no tengo registro fiscal?",
-        "a": "Funciona. Autónomo, freelancer, profesional. Si cobrás a clientes, Zymplo te sirve."
+        "a": "Funciona. Autónomo, freelancer, profesional. Si cobras a clientes, Zymplo te sirve."
       }
     ]
   },
@@ -616,25 +616,25 @@
       {
         "initials": "JG",
         "name_short": "José G.",
-        "role": "Electricista · Asunción",
-        "quote": "Recuperé 40 minutos al día. En serio, metele.",
-        "metric": "+₲ 7M/mes",
+        "role": "Electricista · Santiago",
+        "quote": "Recuperé 40 minutos al día. En serio.",
+        "metric": "cobros al día",
         "color": "#14B8A6"
       },
       {
         "initials": "CO",
         "name_short": "Carmen O.",
-        "role": "Peluquera · CDE",
+        "role": "Peluquera · Valparaíso",
         "quote": "Zymplo me dice a quién cobrar · no se me pasa nadie.",
-        "metric": "+₲ 4M/mes",
+        "metric": "sin cobros olvidados",
         "color": "#623AE6"
       },
       {
         "initials": "LR",
         "name_short": "Luis R.",
-        "role": "Plomero · Encarnación",
+        "role": "Plomero · Concepción",
         "quote": "Me prepara la factura en el chat · no lo podía creer.",
-        "metric": "+₲ 5.5M/mes",
+        "metric": "cuentas al día",
         "color": "#1E4AD4"
       },
       {
