@@ -27,7 +27,7 @@ const recorrer = (dir) => readdirSync(join(raiz, dir)).flatMap((n) => {
 const plano = (t) => t.toLowerCase().replace(/[\s.,:;!·]+/g, ' ').trim();
 
 test('el eslogan está en los tres idiomas', () => {
-  assert.deepEqual(Object.keys(ESLOGAN).sort(), ['en', 'es', 'pt']);
+  assert.deepEqual(Object.keys(ESLOGAN).sort(), ['en', 'es', 'es_voseo', 'pt']);
   for (const [idioma, texto] of Object.entries(ESLOGAN)) assert.match(texto, /^[^"'<>{}\\]+\.$/, idioma);
 });
 
@@ -42,14 +42,20 @@ test('nadie escribe el eslogan a mano fuera de src/data/eslogan.json (y de web-n
 test('las páginas de Astro y los archivos estáticos leen de ese lugar', () => {
   assert.match(leer('src/components/Footer/Footer.astro'), /\{ESLOGAN\[idiomaDelTema\]\}/);
   const layout = leer('src/layouts/CountryLayout.astro');
-  assert.match(layout, /const LEMA_DE_LA_WEB = ESLOGAN\[idiomaDelPais\];/);
+  assert.match(layout, /const LEMA_DE_LA_WEB = hablaDeVos \? ESLOGAN\.es_voseo : ESLOGAN\[idiomaDelPais\];/);
   assert.match(layout, /slogan: LEMA_DE_LA_WEB,/);
+  assert.match(layout, /const hablaDeVos = \['ar', 'py', 'uy'\]\.includes\(slug\);/);
   assert.match(leer('src/pages/index.astro'), /slogan: ESLOGAN\.es,/);
   assert.ok(leer('public/llms.txt').includes('> Zymplo · {{eslogan:es}} / {{eslogan:pt}} / {{eslogan:en}}\n'), 'llms.txt');
   assert.match(leer('package.json'), /astro build && tsx scripts\/poner-eslogan\.ts && /);
 });
 
-for (const [idioma, eslogan] of Object.entries(ESLOGAN)) {
+test('la web nueva lleva la versión de voseo del eslogan (Argentina, Paraguay y Uruguay)', () => {
+  const guiones = recorrer('web-nueva/_next').filter((f) => f.endsWith('.js'));
+  assert.ok(guiones.some((f) => leer(f).includes(ESLOGAN.es_voseo)), '¿falta re-armar web-nueva/?');
+});
+
+for (const [idioma, eslogan] of Object.entries(ESLOGAN).filter(([i]) => i !== 'es_voseo')) {
   test(`web nueva en ${idioma}: pie y datos estructurados en las 6 páginas`, () => {
     for (const pagina of PAGINAS) {
       const ruta = `web-nueva/${idioma}/${pagina}index.html`;

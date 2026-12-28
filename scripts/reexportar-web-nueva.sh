@@ -16,7 +16,7 @@ fi
 (
   cd "$COPIA"
   EXPORTAR=1 NEXT_PUBLIC_BASE= NEXT_PUBLIC_SITIO=https://zymplo.com NEXT_TELEMETRY_DISABLED=1 \
-  NEXT_PUBLIC_ESLOGAN_ES="$(leer es)" NEXT_PUBLIC_ESLOGAN_PT="$(leer pt)" NEXT_PUBLIC_ESLOGAN_EN="$(leer en)" \
+  NEXT_PUBLIC_ESLOGAN_ES="$(leer es)" NEXT_PUBLIC_ESLOGAN_ES_VOSEO="$(leer es_voseo)" NEXT_PUBLIC_ESLOGAN_PT="$(leer pt)" NEXT_PUBLIC_ESLOGAN_EN="$(leer en)" \
   ./node_modules/.bin/next build
 )
 rm -rf "$RAIZ/web-nueva"

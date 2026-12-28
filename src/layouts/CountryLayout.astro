@@ -32,8 +32,10 @@ const trust = dict.hero.trust;
 // buscador. Sin bandera: un título se lee igual en todos los equipos. `headlineC`, `subAI` y `trust` siguen
 // arriba porque el resto de la plantilla los usa.
 const idiomaDelPais: keyof typeof ESLOGAN = country.locale.toLowerCase().startsWith('pt') ? 'pt' : country.locale.toLowerCase().startsWith('en') ? 'en' : 'es';
-const LEMA_DE_LA_WEB = ESLOGAN[idiomaDelPais];
-const DESCRIPCION_DE_LA_WEB = {
+// Argentina, Paraguay y Uruguay hablan de vos: su título, su descripción y su eslogan también (D-ESLOGAN-5, D-VOSEO-1).
+const hablaDeVos = ['ar', 'py', 'uy'].includes(slug);
+const LEMA_DE_LA_WEB = hablaDeVos ? ESLOGAN.es_voseo : ESLOGAN[idiomaDelPais];
+const DESCRIPCION_DE_LA_WEB = hablaDeVos ? 'Agenda, ventas, mensajes, llamadas y vehículos. Encontrá la herramienta que necesitás' : {
   es: 'Agenda, ventas, mensajes, llamadas y vehículos. Encuentra la herramienta que necesitas',
   pt: 'Agenda, vendas, mensagens, chamadas e veículos. Encontre a ferramenta de que você precisa',
   en: 'Scheduling, sales, messages, calls, and vehicles. Find the tool you need',
