@@ -1,4 +1,4 @@
-/** npm run build && node --test scripts/check-cumplimiento.test.mjs */
+/** Corre al final de «npm run build»: necesita dist/. */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -19,6 +19,39 @@ test('reconoce cada organismo y ley retirados', () => {
 test('no confunde lo que se le parece', () => {
   for (const texto of ['new Set()', 'set up', 'SETTINGS', 'OFFSET', 'INAIGEM', 'fundada en 1928', 'Ley 19.628', 'DNIT', 'IRE · IRP']) {
     assert.deepEqual(retiradosEn(texto), [], texto);
+  }
+});
+
+test('reconoce las variantes de escritura', () => {
+  for (const texto of ['Ley N.º 1928', 'Ley n.º 1928', 'Ley núm. 1928', 'Ley nro. 1928', 'Ley de 1928', 'Lei n. 1928',
+    'Ley &#xa0;1928', 'Ley <strong>1928</strong>', 'Set de Tributación', 'SUBSECRETARÍA DE ESTADO DE TRIBUTACIÓN',
+    'Subsecretaría de Estado\n  de Tributación', 'Subsecretar&iacute;a de Estado de Tributaci&oacute;n', 'R.I.R.E.', 'Rire', 'Inai',
+    'ante la SET (SIFEN)', 'perante a SET', 'with the SET', 'autoridad:r("SET")', '<td>RUC · SET</td>']) {
+    assert.equal(retiradosEn(texto).length, 1, texto);
+  }
+});
+
+test('deja pasar textos legítimos en inglés, en código y sobre leyes vigentes', () => {
+  for (const texto of ['<button>ALL SET</button>', 'GET SET GO', 'TV SET', 'SET UP YOUR ACCOUNT', 'SET-TOP', 'ON DELETE SET NULL',
+    'const SET = 1', 'el INAI fue disuelto', 'Law 1928 of 2018 (Colombia)', 'Ley 1928 de 2018 · Colombia (Convenio de Budapest)']) {
+    assert.deepEqual(retiradosEn(texto), [], texto);
+  }
+});
+
+test('el IVA de Uruguay, Bolivia y Costa Rica dice cómo lo trata el régimen nombrado', () => {
+  const NOTAS = {
+    '': { uy: 'ese régimen lo sustituye', bo: 'junto con IUE e IT', cr: 'sin créditos fiscales' },
+    pt: { uy: 'esse regime o substitui', bo: 'junto com IUE e IT', cr: 'sem créditos fiscais' },
+    en: { uy: 'replaced by that regime', bo: 'together with IUE and IT', cr: 'no input tax credits' },
+  };
+  for (const [general, notas] of Object.entries(NOTAS)) {
+    for (const [pais, nota] of Object.entries(notas)) {
+      const bandera = String.fromCodePoint(...[...pais].map((c) => c.charCodeAt(0) - 97 + 0x1F1E6));
+      for (const ruta of general ? [general] : ['', pais]) {
+        const fila = pagina(ruta).split(/<tr[\s>]/).find((f) => f.includes(bandera))?.split('</tr>')[0];
+        assert.ok(fila?.includes(nota), `${ruta || 'es'} · ${pais}: falta «${nota}»`);
+      }
+    }
   }
 });
 

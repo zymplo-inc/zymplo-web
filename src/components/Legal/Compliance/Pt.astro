@@ -47,9 +47,9 @@ const de = (cc: string) => !pais || pais === cc;
     {de('pe') && (<tr><td>🇵🇪 Peru</td><td>Lei 29733 · ANPD-Peru</td><td>RUS / Nuevo RUS / MYPE · RUC/DNI · SUNAT</td></tr>)}
     {de('ec') && (<tr><td>🇪🇨 Equador</td><td>Lei Orgânica de Proteção de Dados · SPDP</td><td>RIMPE Emprendedor · RUC/Cédula · SRI · IVA</td></tr>)}
     {de('cl') && (<tr><td>🇨🇱 Chile</td><td>Lei 19.628 · CPLT</td><td>Pro PyME / 14 ter · RUT chileno · SII · IVA</td></tr>)}
-    {de('uy') && (<tr><td>🇺🇾 Uruguai</td><td>Lei 18.331 · URCDP</td><td>Monotributo Social MIDES · RUT/Cédula · DGI · IVA</td></tr>)}
-    {de('bo') && (<tr><td>🇧🇴 Bolívia</td><td>Sem lei geral de dados pessoais</td><td>RTS Simplificado · NIT/Cédula · SIN · IVA</td></tr>)}
-    {de('cr') && (<tr><td>🇨🇷 Costa Rica</td><td>Lei 8968 · PRODHAB</td><td>Tributação Simplificada · Cédula Jurídica · Ministerio de Hacienda (MH) · IVA</td></tr>)}
+    {de('uy') && (<tr><td>🇺🇾 Uruguai</td><td>Lei 18.331 · URCDP</td><td>Monotributo Social MIDES · RUT/Cédula · DGI · IVA (esse regime o substitui, salvo o de importações)</td></tr>)}
+    {de('bo') && (<tr><td>🇧🇴 Bolívia</td><td>Sem lei geral de dados pessoais</td><td>RTS Simplificado · NIT/Cédula · SIN · IVA (no RTS, pagamento único junto com IUE e IT)</td></tr>)}
+    {de('cr') && (<tr><td>🇨🇷 Costa Rica</td><td>Lei 8968 · PRODHAB</td><td>Tributação Simplificada · Cédula Jurídica · Ministerio de Hacienda (MH) · IVA (na Tributação Simplificada, sem créditos fiscais)</td></tr>)}
   </tbody>
 </table>
 
