@@ -50,7 +50,7 @@ const MARCAS_PAIS = [
   ["pe", "S/(?= ?\\d)|PEN"],
   ["py", "₲|[Gg]uaraní(?:es)?"],
   ["uy", "\\$U|UYU"],
-  ["ar", "AFIP|ARCA|CAE"],
+  ["ar", "ARCA|CAE"],
   ["ar uy", "[Mm]onotributo|[Mm]onotributistas?"],
   ["bo", "SIN"],
   ["bo co", "NIT"],
@@ -64,10 +64,9 @@ const MARCAS_PAIS = [
   ["mx", "SAT|CFDI|RESICO"],
   ["pe", "SUNAT"],
   ["ec pe py", "RUC"],
-  ["py", "DGT|DNIT|IRACIS"],
+  ["py", "DNIT|IRE"],
   ["uy", "DGI"],
   ["br", "Pix"],
-  ["bo", "Soli"],
   ["bo py", "Tigo Money"],
   ["ar py", "Personal Pay"],
   ["bo pe", "Yape"],
@@ -79,6 +78,11 @@ const MARCAS_PAIS = [
   ["es", "Bizum"],
   ["mx", "SPEI|CoDi|OXXO"],
   ["uy", "Redpagos"],
+  // D-DATOS-PAIS-1 / D-DATOS-LEY-1: leyes y organismos que no van. Sin países = en ninguna página.
+  ["", "LGPD"],
+  ["es", "RGPD|GDPR"],
+  ["cr es", "DGT"],
+  ["", "AFIP|IRACIS|RIRE|Soli"],
 ];
 const USAN_SIGNO_PESO = ["ar", "br", "cl", "co", "ec", "mx", "uy"];
 const EXENTAS_PESO = /^(?:pricing\.|hero\.challenge_prize$)/;
