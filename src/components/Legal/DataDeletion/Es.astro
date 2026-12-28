@@ -22,14 +22,14 @@
 //     (0 REFERENCES en la migración) → no hay cascada. Por eso la página dice
 //     en voz alta que ese borrado se pide por correo y se hace a mano.
 // Plazos: los de la sección 7 de src/components/Legal/Privacy/Es.astro (borrado o
-// anonimización en hasta 15 días · NFS-e 5 años, por ley). 2-nov-2026: se quitaron
+// anonimización en el plazo legal de cada país · NFS-e 5 años, por ley). 2-nov-2026: se quitaron
 // los plazos automáticos (30 días, 90 días, backups 30 días) porque ningún código
 // los ejecuta.
 export const meta = {
   title: 'Borrado de datos · Zymplo',
   description:
     'Cómo pedir que Zymplo borre tus datos, incluidos los que llegan desde Instagram y Facebook.',
-  lastUpdated: '2026-11-02',
+  lastUpdated: '2026-12-27',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -107,7 +107,7 @@ const { base } = Astro.props;
 
 <h2>En cuánto tiempo</h2>
 <ul>
-  <li>Si pedís borrar tus datos (desde la app o a privacy@zymplo.com), los borramos o anonimizamos en hasta <strong>15 días</strong>, salvo lo que la ley obliga a guardar.</li>
+  <li>Si pedís borrar tus datos (desde la app o a privacy@zymplo.com), atendemos la solicitud en el plazo que fija la ley de tu país y los borramos o anonimizamos, salvo lo que la ley obliga a guardar.</li>
   <li>Si pedís borrar tus datos, también borramos las copias de audios y fotos que haya en nuestros servidores.</li>
 </ul>
 
@@ -124,6 +124,6 @@ const { base } = Astro.props;
 <p>Escribinos a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
 
 <footer>
-  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
+  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Zymplo S.A. · RUC 80170149-0 · San Lorenzo, Central, Paraguay</p>
   <p><a href="/">Volver a zymplo.com</a> · <a href={`${base}/legal/privacy/`}>Política de privacidad</a> · <a href={`${base}/legal/delete-account/`}>Eliminar mi cuenta</a></p>
 </footer>

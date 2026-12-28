@@ -1,4 +1,5 @@
 ---
+import { vigenteDesde } from '../../../lib/legalVigencia';
 // Conteúdo legal PT-BR · Termos de serviço · copiado verbatim de src/pages/pt/legal/terms.astro
 export const meta = {
   title: 'Termos de serviço · Zymplo',
@@ -20,9 +21,11 @@ const preciosHref = ['', '/en', '/pt'].includes(base) ? null : `${base}/precios/
 <header>
   <a href="https://zymplo.com/"><img src="/brand/isotipo.svg" alt="Zymplo" /></a>
   <h1>Termos de serviço</h1>
-  <p class="meta">Última atualização: {meta.lastUpdated}</p>
+  <p class="meta">Última atualização: {meta.lastUpdated} · Vigente desde: {vigenteDesde('pt')}</p>
   <p class="meta"><a href="https://zymplo.com/legal/terms/">Español</a> · Português · <a href="https://zymplo.com/en/legal/terms/">English</a></p>
 </header>
+
+<p><strong>Mudança de regras:</strong> esta versão muda o que dizemos sobre WhatsApp, treinamento, áudios, exportação, bases legais, prazos e reclamações. Vale 30 dias depois de publicada; até lá continua a versão vigente desde 2026-05-04, que você pode pedir em <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
 
 <h2>1. Aceitação</h2>
 <p>Ao usar o Zymplo (bot no WhatsApp · app móvel · web · qualquer interface futura) você aceita estes termos. Se não concorda · não use o serviço.</p>
@@ -35,13 +38,13 @@ const preciosHref = ['', '/en', '/pt'].includes(base) ? null : `${base}/precios/
 <p>O Zymplo é um serviço para cuidar do seu negócio pelo WhatsApp: cobranças · NFS-e · lembretes · agendamentos · gestão de clientes · caixa. A inteligência artificial é o jeito de pedir.</p>
 
 <h3 id="whatsapp">WhatsApp: uso do negócio</h3>
-<p>Não é um assistente de uso geral. Se você pedir algo que não é do seu negócio, ele pode não atender e dizer no que pode ajudar.</p>
+<p>O assistente foi pensado para ajudar você com o seu negócio.</p>
 <h3 id="entrenamiento">Treinamento de modelos</h3>
-<p>Nada do que chega pelo WhatsApp treina ou melhora modelos de terceiros. Só podemos ajustar modelos de uso exclusivo do Zymplo com um consentimento seu explícito, separado destes termos, revogável e com os dados pessoais mascarados. Vem desligado e não é condição para usar o serviço.</p>
+<p>Suas mensagens são processadas por provedores externos de IA e de voz; a exclusão do treinamento de terceiros está sendo aplicada e ainda não está completa. Hoje podem ficar cópias de áudios e fotos, inclusive as guardadas pensando em um treinamento futuro sem uma permissão à parte; a mudança está a caminho. Ajustar um modelo de uso exclusivo do Zymplo com seus dados vai exigir seu consentimento explícito, separado destes termos, revogável e desligado por padrão; não é condição para usar o serviço e ainda não oferecemos a forma de dá-lo.</p>
 <h3 id="audio">Áudios e voz</h3>
-<p>Os áudios que você envia são usados só para prestar o serviço. Sua voz é tratada como dado sensível.</p>
+<p>Os áudios que você envia são usados para prestar o serviço. Não usamos sua voz para identificar você. Sobre as cópias guardadas, ver “Treinamento de modelos”.</p>
 <h3 id="exportacion">Exportação de conversas</h3>
-<p>A exportação de conversas para ajustar um modelo exige aprovação e consentimento, mascara dados pessoais de contato e documentos, e fica registrada. Os detalhes estão na <a href={`${base}/legal/privacy/`}>Política de privacidade</a>.</p>
+<p>Os controles para exportar conversas para ajustar modelos (sua permissão, aprovação prévia, mascaramento e registro) estão a caminho e ainda não funcionam. Quando funcionarem, telefones, e-mails e números de documento são mascarados; nomes de pessoas não são detectados. Os detalhes estão na <a href={`${base}/legal/privacy/`}>Política de privacidade</a>.</p>
 
 <h2>4. Sua conta</h2>
 <ul>

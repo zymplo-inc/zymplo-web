@@ -3,7 +3,7 @@
 export const meta = {
   title: 'Regulatory Compliance · Zymplo',
   description: 'The data protection and invoicing laws Zymplo uses as reference in each country where it operates.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2026-12-27',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -54,7 +54,7 @@ const { base } = Astro.props;
 <p>The full list is in the <a href={`${base}/legal/privacy/`}>privacy policy</a> (section 5). In short:</p>
 <ul>
   <li><strong>Meta (WhatsApp Business API):</strong> messaging infrastructure.</li>
-  <li><strong>Anthropic, Groq, Deepgram and OpenAI:</strong> AI and voice · they process the content of your messages in real time. We do not use your data to train models.</li>
+  <li><strong>Anthropic, Groq, Deepgram and OpenAI:</strong> AI and voice · they process the content of your messages in real time. For model training, see the privacy policy (section 3).</li>
   <li><strong>Pluggy:</strong> Open Finance in Brazil · only if you connect your bank.</li>
   <li><strong>Stripe / Mercado Pago:</strong> payments · only if you activate payment features (Mercado Pago, depending on the country; not in Paraguay).</li>
   <li><strong>Cloudflare · Oracle Cloud Infrastructure:</strong> hosting and CDN.</li>
@@ -80,7 +80,7 @@ const { base } = Astro.props;
   <li>Object to non-essential uses</li>
   <li>Withdraw consent without affecting prior processing</li>
 </ul>
-<p>Exercise your rights: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> · we respond within 15 days. If you ask us to delete your data, we delete or anonymize it within 15 days, except for what the law requires us to keep (tax receipts: 5 years).</p>
+<p>Exercise your rights: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> · we handle your request within the period set by the law of your country. If you ask us to delete your data, we delete or anonymize it, except for what the law requires us to keep (tax receipts: 5 years).</p>
 
 <h2>6. Breach notification</h2>
 <p>If a security incident may affect personal data:</p>

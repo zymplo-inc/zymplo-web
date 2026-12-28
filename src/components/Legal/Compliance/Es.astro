@@ -3,7 +3,7 @@
 export const meta = {
   title: 'Cumplimiento normativo · Zymplo',
   description: 'Las leyes de protección de datos y de facturación que Zymplo usa como referencia en cada país donde opera.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2026-12-27',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -54,7 +54,7 @@ const { base } = Astro.props;
 <p>La lista completa está en la <a href={`${base}/legal/privacy/`}>política de privacidad</a> (sección 5). En resumen:</p>
 <ul>
   <li><strong>Meta (WhatsApp Business API):</strong> infraestructura de mensajería.</li>
-  <li><strong>Anthropic, Groq, Deepgram y OpenAI:</strong> IA y voz · procesan el contenido de tus mensajes en tiempo real. No usamos tus datos para entrenar modelos.</li>
+  <li><strong>Anthropic, Groq, Deepgram y OpenAI:</strong> IA y voz · procesan el contenido de tus mensajes en tiempo real. Sobre el entrenamiento de modelos, ver la política de privacidad (sección 3).</li>
   <li><strong>Pluggy:</strong> Open Finance en Brasil · solo si conectás tu banco.</li>
   <li><strong>Stripe / Mercado Pago:</strong> pagos · solo si activás funciones de pago (Mercado Pago, según el país; no en Paraguay).</li>
   <li><strong>Cloudflare · Oracle Cloud Infrastructure:</strong> hosting y CDN.</li>
@@ -80,7 +80,7 @@ const { base } = Astro.props;
   <li>Oponerse a usos no esenciales</li>
   <li>Revocar consentimiento sin afectar tratamientos previos</li>
 </ul>
-<p>Ejercé tus derechos: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> · respondemos en hasta 15 días. Si pedís borrar tus datos, los borramos o anonimizamos en hasta 15 días, salvo lo que la ley obliga a guardar (notas fiscales: 5 años).</p>
+<p>Ejercé tus derechos: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> · atendemos tu solicitud en el plazo que fija la ley de tu país. Si pedís borrar tus datos, los borramos o anonimizamos, salvo lo que la ley obliga a guardar (notas fiscales: 5 años).</p>
 
 <h2>6. Notificación de brechas</h2>
 <p>Si un incidente de seguridad puede afectar datos personales:</p>
