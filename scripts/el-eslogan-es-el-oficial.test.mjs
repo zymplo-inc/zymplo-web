@@ -7,13 +7,14 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { GRUPOS, huella, huellaDelEslogan } from './sellar-imagenes.mjs';
 
 const raiz = join(import.meta.dirname, '..');
 const leer = (ruta) => readFileSync(join(raiz, ruta), 'utf8');
 const LUGAR = 'src/data/eslogan.json';
 const ESLOGAN = JSON.parse(leer(LUGAR));
 const PAGINAS = ['', 'zymplo/', 'zybiz/', 'zychat/', 'zycall/', 'zymap/'];
-const ANTERIORES = ['Tu negocio, por WhatsApp.', 'Seu negócio, pelo WhatsApp.', 'Your business, on WhatsApp.', 'Your world. Simpler.', 'Tu vida, más simple.', 'Sua vida, mais simples.', 'Your life, simpler.']
+const ANTERIORES = ['Tu mundo. Más simple.', 'Seu mundo. Mais simples.', 'Your world. Made simple.', 'Tu negocio, por WhatsApp.', 'Seu negócio, pelo WhatsApp.', 'Your business, on WhatsApp.', 'Your world. Simpler.', 'Tu vida, más simple.', 'Sua vida, mais simples.', 'Your life, simpler.']
   .filter((f) => !Object.values(ESLOGAN).includes(f));
 const TEXTO = /\.(html|txt|js|mjs|cjs|json|astro|ts|tsx|css|md|sh|py|svg|webmanifest|ya?ml)$|(^|\/)_(headers|redirects)$/;
 
@@ -44,7 +45,6 @@ test('las páginas de Astro y los archivos estáticos leen de ese lugar', () => 
   assert.match(layout, /const LEMA_DE_LA_WEB = ESLOGAN\[idiomaDelPais\];/);
   assert.match(layout, /slogan: LEMA_DE_LA_WEB,/);
   assert.match(leer('src/pages/index.astro'), /slogan: ESLOGAN\.es,/);
-  assert.ok(leer('public/manifest.webmanifest').includes('"description": "{{eslogan:pt}}"'), 'manifest (declara pt-BR)');
   assert.ok(leer('public/llms.txt').includes('> Zymplo · {{eslogan:es}} / {{eslogan:pt}} / {{eslogan:en}}\n'), 'llms.txt');
   assert.match(leer('package.json'), /astro build && tsx scripts\/poner-eslogan\.ts && /);
 });
@@ -68,6 +68,15 @@ for (const [idioma, eslogan] of Object.entries(ESLOGAN)) {
     assert.equal(html.split(`>${eslogan}</p>`).length - 1, 2, 'renglón de la primera pantalla y pie');
   });
 }
+
+test('las imágenes para compartir que dicen el eslogan se generaron con el vigente', () => {
+  const sellos = JSON.parse(leer('scripts/eslogan-imagenes.json'));
+  for (const [grupo, rutas] of Object.entries(GRUPOS)) {
+    assert.equal(sellos[grupo]?.eslogan, huellaDelEslogan(ESLOGAN), `${grupo}: las imágenes son de otro eslogan; volvé a generarlas`);
+    assert.deepEqual(Object.keys(sellos[grupo].imagenes), rutas, grupo);
+    for (const ruta of rutas) assert.equal(huella(join(raiz, ruta)), sellos[grupo].imagenes[ruta], `${ruta}: no es la que se generó con el eslogan vigente`);
+  }
+});
 
 test('ninguna firma anterior queda en lo que se publica', () => {
   const archivos = ['web-nueva', 'public', 'src'].flatMap(recorrer).filter((f) => TEXTO.test(f));

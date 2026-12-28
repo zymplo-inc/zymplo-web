@@ -59,8 +59,15 @@ const SITIO = 'https://zymplo.com';
 
 /** Lo mismo que rechaza `check-seo.ts`. */
 const CIFRAS_PROHIBIDAS = ['12.847', '12,847'];
-/** Las firmas anteriores al eslogan de src/data/eslogan.json: no pueden volver a ninguna página ni a su carga de React. */
-const FIRMAS_VIEJAS = ['Tu negocio, por WhatsApp.', 'Seu negócio, pelo WhatsApp.', 'Your business, on WhatsApp.', 'Your world. Simpler.'].filter((f) => !Object.values(ESLOGAN).includes(f));
+/**
+ * Las firmas anteriores al eslogan de src/data/eslogan.json: no pueden volver a ninguna página ni a su carga de React.
+ * «Tu mundo. Más simple.» y sus versiones pt y en se vedan por D-ESLOGAN-2: riesgo de marca en México.
+ */
+const FIRMAS_VIEJAS = [
+  'Tu mundo. Más simple.', 'Seu mundo. Mais simples.', 'Your world. Made simple.', 'Your world. Simpler.',
+  'Tu negocio, por WhatsApp.', 'Seu negócio, pelo WhatsApp.', 'Your business, on WhatsApp.',
+  'Tu vida, más simple.', 'Sua vida, mais simples.', 'Your life, simpler.',
+].filter((f) => !Object.values(ESLOGAN).includes(f));
 const DOMINIOS_DE_PRUEBA = ['rediseno.zymplo.com', 'localhost', '127.0.0.1', '.pages.dev', '.vercel.app'];
 
 /**

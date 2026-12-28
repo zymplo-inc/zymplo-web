@@ -22,4 +22,5 @@ fi
 rm -rf "$RAIZ/web-nueva"
 cp -R "$COPIA/out" "$RAIZ/web-nueva"
 rm -rf "$COPIA"
+node "$RAIZ/scripts/sellar-imagenes.mjs" web
 echo "web-nueva/ re-armada. Ahora: npm run build"

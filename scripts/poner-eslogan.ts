@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import ESLOGAN from '../src/data/eslogan.json';
 
-for (const archivo of ['llms.txt', 'manifest.webmanifest']) {
+for (const archivo of ['llms.txt']) {
   const ruta = join(process.cwd(), 'dist', archivo);
   const antes = readFileSync(ruta, 'utf8');
   const despues = antes.replace(/\{\{eslogan:(es|pt|en)\}\}/g, (_, idioma: keyof typeof ESLOGAN) => ESLOGAN[idioma]);
@@ -16,4 +16,4 @@ for (const archivo of ['llms.txt', 'manifest.webmanifest']) {
   }
   writeFileSync(ruta, despues);
 }
-console.log('✅ poner-eslogan: llms.txt y manifest.webmanifest');
+console.log('✅ poner-eslogan: llms.txt');
