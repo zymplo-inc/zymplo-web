@@ -561,41 +561,6 @@
     "legal_cookies": "Cookies",
     "legal_lgpd": "Datos personales · Ley 25.326",
     "legal_sitemap": "Sitemap",
-    "testimonial_eyebrow": "Más de 12 mil personas como vos hablando",
-    "testimonial_quotes": [
-      {
-        "initials": "JG",
-        "name_short": "Juan G.",
-        "role": "Electricista · CABA",
-        "quote": "Recuperé 40 minutos al día. En serio, posta.",
-        "metric": "+$600k ARS/mes",
-        "color": "#14B8A6"
-      },
-      {
-        "initials": "LO",
-        "name_short": "Lucía O.",
-        "role": "Peluquera · Córdoba",
-        "quote": "Zymplo me dice a quién cobrar · no se me pasa nadie.",
-        "metric": "+$320k ARS/mes",
-        "color": "#623AE6"
-      },
-      {
-        "initials": "SR",
-        "name_short": "Sofía R.",
-        "role": "Pastelera · Mendoza",
-        "quote": "Me olvidé del monotributo una vez. Nunca más.",
-        "metric": "+$280k ARS/mes",
-        "color": "#5EEAD4"
-      },
-      {
-        "initials": "MV",
-        "name_short": "Martín V.",
-        "role": "Mecánico · La Plata",
-        "quote": "Es re fácil, viste. Solo conversar.",
-        "metric": "+$420k ARS/mes",
-        "color": "#F59E0B"
-      }
-    ],
     "subline_v2": "En WhatsApp y en la app · sin registro.",
     "link_news": "Novedades",
     "warm_made": "hecho con calidez en LATAM",

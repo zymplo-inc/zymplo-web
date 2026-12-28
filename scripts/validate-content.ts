@@ -71,7 +71,7 @@ const REQUIRED_KEYS = [
   'exit_intent.title', 'exit_intent.cta',
   'microbiz_score.title', 'microbiz_score.calculate',
   'voice_lang.tooltip',
-  'footer.tagline', 'footer.rights', 'footer.testimonial_quotes',
+  'footer.tagline', 'footer.rights',
 ];
 
 // R102 NO-CONTIQ-FOREVER · these keys MUST NOT appear in any locale JSON.

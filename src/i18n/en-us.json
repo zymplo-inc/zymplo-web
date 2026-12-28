@@ -562,41 +562,6 @@
     "legal_cookies": "Cookies",
     "legal_lgpd": "GDPR/CCPA",
     "legal_sitemap": "Sitemap",
-    "testimonial_eyebrow": "12,000+ people like you talking",
-    "testimonial_quotes": [
-      {
-        "initials": "MK",
-        "name_short": "Mike K.",
-        "role": "Electrician · Miami",
-        "quote": "Got back 40 minutes a day. For real.",
-        "metric": "+$4,800/mo",
-        "color": "#14B8A6"
-      },
-      {
-        "initials": "MS",
-        "name_short": "Maria S.",
-        "role": "Hairstylist · Austin",
-        "quote": "Zymplo tells me who owes me · nobody slips through.",
-        "metric": "+$2,100/mo",
-        "color": "#623AE6"
-      },
-      {
-        "initials": "AB",
-        "name_short": "Anna B.",
-        "role": "Baker · Chicago",
-        "quote": "Forgot a tax once. Never again.",
-        "metric": "+$1,900/mo",
-        "color": "#5EEAD4"
-      },
-      {
-        "initials": "CT",
-        "name_short": "Carl T.",
-        "role": "Painter · NY",
-        "quote": "Stupidly easy. Just chatting.",
-        "metric": "+$2,700/mo",
-        "color": "#F59E0B"
-      }
-    ],
     "subline_v2": "On WhatsApp and in the app · no signup.",
     "link_news": "What's new",
     "warm_made": "made with care in Latin America",

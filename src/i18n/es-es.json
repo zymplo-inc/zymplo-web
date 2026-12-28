@@ -615,49 +615,6 @@
     "legal_cookies": "Cookies",
     "legal_lgpd": "RGPD",
     "legal_sitemap": "Sitemap",
-    "testimonial_eyebrow": "Más de 12 mil personas como tú hablando",
-    "testimonial_quotes": [
-      {
-        "initials": "AG",
-        "name_short": "Antonio G.",
-        "role": "Electricista · Madrid",
-        "quote": "Recuperé 40 minutos al día. Vale, en serio.",
-        "metric": "+€2.400/mes",
-        "color": "#14B8A6"
-      },
-      {
-        "initials": "CL",
-        "name_short": "Carmen L.",
-        "role": "Peluquera · Barcelona",
-        "quote": "Zymplo me dice a quién cobrar · no se me escapa nadie.",
-        "metric": "+€1.300/mes",
-        "color": "#623AE6"
-      },
-      {
-        "initials": "PR",
-        "name_short": "Pablo R.",
-        "role": "Fontanero · Valencia",
-        "quote": "Me prepara la factura en el chat. No me lo creía.",
-        "metric": "+€1.900/mes",
-        "color": "#1E4AD4"
-      },
-      {
-        "initials": "MS",
-        "name_short": "María S.",
-        "role": "Pastelera · Sevilla",
-        "quote": "Olvidé el IVA una vez. Nunca más.",
-        "metric": "+€1.100/mes",
-        "color": "#5EEAD4"
-      },
-      {
-        "initials": "JM",
-        "name_short": "Javier M.",
-        "role": "Mecánico · Bilbao",
-        "quote": "Es absurdo de fácil. Solo conversar.",
-        "metric": "+€1.700/mes",
-        "color": "#F59E0B"
-      }
-    ],
     "subline_v2": "En WhatsApp y en la app · sin registro.",
     "link_news": "Novedades",
     "warm_made": "hecho con calidez en LATAM",

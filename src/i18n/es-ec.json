@@ -611,41 +611,6 @@
     "legal_cookies": "Cookies",
     "legal_lgpd": "Protección de datos · LOPDP",
     "legal_sitemap": "Sitemap",
-    "testimonial_eyebrow": "Más de 12 mil personas como tú hablando",
-    "testimonial_quotes": [
-      {
-        "initials": "JG",
-        "name_short": "José G.",
-        "role": "Electricista · Quito",
-        "quote": "Recuperé 40 minutos al día. En serio.",
-        "metric": "cobros al día",
-        "color": "#14B8A6"
-      },
-      {
-        "initials": "CO",
-        "name_short": "Carmen O.",
-        "role": "Peluquera · Guayaquil",
-        "quote": "Zymplo me dice a quién cobrar · no se me pasa nadie.",
-        "metric": "sin cobros olvidados",
-        "color": "#623AE6"
-      },
-      {
-        "initials": "LR",
-        "name_short": "Luis R.",
-        "role": "Plomero · Cuenca",
-        "quote": "Me prepara la factura en el chat · no lo podía creer.",
-        "metric": "cuentas al día",
-        "color": "#1E4AD4"
-      },
-      {
-        "initials": "MM",
-        "name_short": "Miguel M.",
-        "role": "Mecánico · Lambaré",
-        "quote": "Es muy fácil · solo conversar.",
-        "metric": "+₲ 5M/mes",
-        "color": "#F59E0B"
-      }
-    ],
     "subline_v2": "En WhatsApp y en la app · sin registro.",
     "link_news": "Novedades",
     "warm_made": "hecho con calidez en LATAM",

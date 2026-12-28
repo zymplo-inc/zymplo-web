@@ -84,15 +84,6 @@ export interface VideoTestimonialItem {
   gradient: string; // tailwind gradient classes
 }
 
-export interface FooterTestimonialQuote {
-  initials: string;
-  name_short: string;
-  role: string;
-  quote: string;
-  metric: string;
-  color: string; // hex
-}
-
 // =====================================================================
 // SECTIONS
 // =====================================================================
@@ -314,8 +305,6 @@ export interface FooterSection {
   legal_cookies: string;
   legal_lgpd: string;
   legal_sitemap: string;
-  testimonial_eyebrow: string;
-  testimonial_quotes: FooterTestimonialQuote[];
 }
 
 // =====================================================================
@@ -422,7 +411,7 @@ export const REQUIRED_KEYS = [
   'exit_intent.title', 'exit_intent.cta',
   'microbiz_score.title', 'microbiz_score.calculate',
   'voice_lang.tooltip',
-  'footer.tagline', 'footer.rights', 'footer.testimonial_quotes',
+  'footer.tagline', 'footer.rights',
   // Variant G v4.7 merge
   'how_it_works.title', 'how_it_works.steps',
   'sin_con.title', 'sin_con.sin_items', 'sin_con.con_items',

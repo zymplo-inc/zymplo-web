@@ -218,8 +218,6 @@ const PENDIENTES = {
     pais: [
       'trust_bar.items.3.icon: 🇵🇾',
       'trust_bar.items.3.text: Paraguay',
-      'footer.testimonial_quotes.3.role: Lambaré',
-      'footer.testimonial_quotes.3.metric: ₲',
     ],
   },
   bo: {
@@ -249,8 +247,6 @@ const PENDIENTES = {
       'geo_testimonials.title: vos',
       'video_testimonials.subtitle: vos',
       'footer.made_in: vos',
-      'footer.testimonial_eyebrow: vos',
-      'footer.testimonial_quotes.0.quote: metele',
       'how_it_works.subtitle: escribís',
       'how_it_works.steps.0.title: escribís, necesitás',
       'how_it_works.steps.0.desc: cobrale, agendame',
@@ -263,8 +259,6 @@ const PENDIENTES = {
       'chat.messages.1.text: $N',
       'trust_bar.items.3.icon: 🇵🇾',
       'trust_bar.items.3.text: Paraguay',
-      'footer.testimonial_quotes.3.role: Lambaré',
-      'footer.testimonial_quotes.3.metric: ₲',
     ],
   },
   cl: {
@@ -275,8 +269,6 @@ const PENDIENTES = {
     pais: [
       'trust_bar.items.3.icon: 🇵🇾',
       'trust_bar.items.3.text: Paraguay',
-      'footer.testimonial_quotes.3.role: Lambaré',
-      'footer.testimonial_quotes.3.metric: ₲',
     ],
   },
   co: {
@@ -311,8 +303,6 @@ const PENDIENTES = {
       'geo_testimonials.title: vos',
       'video_testimonials.subtitle: vos',
       'footer.made_in: vos',
-      'footer.testimonial_eyebrow: vos',
-      'footer.testimonial_quotes.0.quote: metele',
       'how_it_works.subtitle: escribís',
       'how_it_works.steps.0.title: escribís, necesitás',
       'how_it_works.steps.0.desc: cobrale, agendame',
@@ -325,8 +315,6 @@ const PENDIENTES = {
       'chat.messages.1.text: $N',
       'trust_bar.items.3.icon: 🇵🇾',
       'trust_bar.items.3.text: Paraguay',
-      'footer.testimonial_quotes.3.role: Lambaré',
-      'footer.testimonial_quotes.3.metric: ₲',
     ],
   },
   ec: {
@@ -337,8 +325,6 @@ const PENDIENTES = {
     pais: [
       'trust_bar.items.3.icon: 🇵🇾',
       'trust_bar.items.3.text: Paraguay',
-      'footer.testimonial_quotes.3.role: Lambaré',
-      'footer.testimonial_quotes.3.metric: ₲',
     ],
   },
   es: {
@@ -364,8 +350,6 @@ const PENDIENTES = {
       'chat.messages.1.text: $N',
       'trust_bar.items.3.icon: 🇵🇾',
       'trust_bar.items.3.text: Paraguay',
-      'footer.testimonial_quotes.3.role: Lambaré',
-      'footer.testimonial_quotes.3.metric: ₲',
     ],
   },
 };

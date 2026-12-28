@@ -495,49 +495,6 @@
     "legal_cookies": "Cookies",
     "legal_lgpd": "LGPD",
     "legal_sitemap": "Sitemap",
-    "testimonial_eyebrow": "Mais de 12 mil pessoas como você falando",
-    "testimonial_quotes": [
-      {
-        "initials": "DS",
-        "name_short": "Diego S.",
-        "role": "Eletricista · SP",
-        "quote": "Recuperei 40 minutos por dia. Sério.",
-        "metric": "+R$ 4.800/mo",
-        "color": "#14B8A6"
-      },
-      {
-        "initials": "LO",
-        "name_short": "Luana O.",
-        "role": "Cabeleireira · BH",
-        "quote": "A Zymplo me diz quem cobrar · não esqueço ninguém.",
-        "metric": "+R$ 2.100/mo",
-        "color": "#623AE6"
-      },
-      {
-        "initials": "RC",
-        "name_short": "Raimundo C.",
-        "role": "Encanador · Recife",
-        "quote": "Ele prepara a NFS-e no chat. Não acreditei até ver.",
-        "metric": "+R$ 3.500/mo",
-        "color": "#1E4AD4"
-      },
-      {
-        "initials": "AM",
-        "name_short": "Ana M.",
-        "role": "Confeiteira · Curitiba",
-        "quote": "Esqueci do DAS uma vez. Nunca mais.",
-        "metric": "+R$ 1.900/mo",
-        "color": "#5EEAD4"
-      },
-      {
-        "initials": "JS",
-        "name_short": "Júnior S.",
-        "role": "Pintor · Salvador",
-        "quote": "É absurdo de fácil. Só conversa.",
-        "metric": "+R$ 2.700/mo",
-        "color": "#F59E0B"
-      }
-    ],
     "subline_v2": "No WhatsApp e no app · sem cadastro.",
     "link_news": "Novidades",
     "warm_made": "feito com carinho na América Latina",

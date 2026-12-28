@@ -611,49 +611,6 @@
     "legal_cookies": "Cookies",
     "legal_lgpd": "Datos personales · LFPDPPP",
     "legal_sitemap": "Sitemap",
-    "testimonial_eyebrow": "Más de 12 mil personas como tú hablando",
-    "testimonial_quotes": [
-      {
-        "initials": "MS",
-        "name_short": "Mario S.",
-        "role": "Electricista · CDMX",
-        "quote": "Recuperé 40 minutos al día. En serio.",
-        "metric": "+$4,800/mes",
-        "color": "#14B8A6"
-      },
-      {
-        "initials": "SO",
-        "name_short": "Sofía O.",
-        "role": "Estilista · Guadalajara",
-        "quote": "Zymplo me dice a quién cobrar · no se me pasa nadie.",
-        "metric": "+$2,100/mes",
-        "color": "#623AE6"
-      },
-      {
-        "initials": "PG",
-        "name_short": "Pedro G.",
-        "role": "Plomero · Monterrey",
-        "quote": "Me prepara el CFDI en el chat. No lo creí hasta verlo.",
-        "metric": "+$3,500/mes",
-        "color": "#1E4AD4"
-      },
-      {
-        "initials": "AR",
-        "name_short": "Ana R.",
-        "role": "Repostera · Mérida",
-        "quote": "Olvidé el RESICO una vez. Nunca más.",
-        "metric": "+$1,900/mes",
-        "color": "#5EEAD4"
-      },
-      {
-        "initials": "JL",
-        "name_short": "Juan L.",
-        "role": "Pintor · Tijuana",
-        "quote": "Es absurdo de fácil. Solo es conversar.",
-        "metric": "+$2,700/mes",
-        "color": "#F59E0B"
-      }
-    ],
     "subline_v2": "En WhatsApp y en la app · sin registro.",
     "link_news": "Novedades",
     "warm_made": "hecho con calidez en LATAM",

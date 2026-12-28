@@ -439,41 +439,6 @@
     "legal_cookies": "Cookies",
     "legal_lgpd": "RGPD",
     "legal_sitemap": "Sitemap",
-    "testimonial_eyebrow": "Mais de 12 mil pessoas como tu falando",
-    "testimonial_quotes": [
-      {
-        "initials": "DS",
-        "name_short": "Diego S.",
-        "role": "Eletricista · SP",
-        "quote": "Recuperei 40 minutos por dia. Sério.",
-        "metric": "+€ 4.800/mo",
-        "color": "#14B8A6"
-      },
-      {
-        "initials": "LO",
-        "name_short": "Luana O.",
-        "role": "Cabeleireira · BH",
-        "quote": "A Zymplo diz-me a quem cobrar · não me escapa ninguém.",
-        "metric": "+€ 2.100/mo",
-        "color": "#623AE6"
-      },
-      {
-        "initials": "AM",
-        "name_short": "Ana M.",
-        "role": "Confeiteira · Curitiba",
-        "quote": "Esqueci do IRS uma vez. Nunca mais.",
-        "metric": "+€ 1.900/mo",
-        "color": "#5EEAD4"
-      },
-      {
-        "initials": "JS",
-        "name_short": "Júnior S.",
-        "role": "Pintor · Salvador",
-        "quote": "É absurdo de fácil. Só conversa.",
-        "metric": "+€ 2.700/mo",
-        "color": "#F59E0B"
-      }
-    ],
     "subline_v2": "No WhatsApp e no app · sem cadastro.",
     "link_news": "Novidades",
     "warm_made": "feito com carinho na América Latina",

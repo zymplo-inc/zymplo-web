@@ -611,49 +611,6 @@
     "legal_cookies": "Cookies",
     "legal_lgpd": "Datos personales · Ley 1581",
     "legal_sitemap": "Sitemap",
-    "testimonial_eyebrow": "Más de 12 mil personas como tú hablando",
-    "testimonial_quotes": [
-      {
-        "initials": "CM",
-        "name_short": "Carlos M.",
-        "role": "Electricista · Medellín",
-        "quote": "Recuperé 40 minutos al día. Parce, en serio.",
-        "metric": "+$3.2M COP/mes",
-        "color": "#14B8A6"
-      },
-      {
-        "initials": "AG",
-        "name_short": "Andrea G.",
-        "role": "Estilista · Bogotá",
-        "quote": "Zymplo me dice a quién cobrar · no se me pasa nadie.",
-        "metric": "+$1.8M COP/mes",
-        "color": "#623AE6"
-      },
-      {
-        "initials": "RP",
-        "name_short": "Ricardo P.",
-        "role": "Plomero · Cali",
-        "quote": "Me prepara la factura en el chat. No lo creí hasta verlo.",
-        "metric": "+$2.5M COP/mes",
-        "color": "#1E4AD4"
-      },
-      {
-        "initials": "AB",
-        "name_short": "Ana B.",
-        "role": "Repostera · Barranquilla",
-        "quote": "Olvidé un impuesto una vez. Nunca más.",
-        "metric": "+$1.4M COP/mes",
-        "color": "#5EEAD4"
-      },
-      {
-        "initials": "JR",
-        "name_short": "Juan R.",
-        "role": "Mecánico · Cartagena",
-        "quote": "Bacano de fácil. Solo es conversar.",
-        "metric": "+$2M COP/mes",
-        "color": "#F59E0B"
-      }
-    ],
     "subline_v2": "En WhatsApp y en la app · sin registro.",
     "link_news": "Novedades",
     "warm_made": "hecho con calidez en LATAM",

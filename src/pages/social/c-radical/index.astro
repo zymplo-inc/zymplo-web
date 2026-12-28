@@ -227,9 +227,6 @@ const TOP_5_RADICAL = [
       .brave-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 18px; padding: 24px 26px; transition: transform 0.2s, border-color 0.2s; position: relative; overflow: hidden; }
       .brave-card:hover { transform: translateY(-3px); border-color: rgba(245,158,11,0.4); }
       .brave-card::before { content: '🔥'; position: absolute; top: -24px; right: -10px; font-size: 80px; opacity: 0.06; }
-      .brave-card .meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
-      .brave-card .meta .by { color: rgba(255,255,255,0.45); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; }
-      .brave-card .meta .impact { background: rgba(245,158,11,0.15); border: 1px solid rgba(245,158,11,0.3); color: var(--warning); padding: 4px 10px; border-radius: 999px; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; }
       .brave-card h3 { font-family: 'Sora', sans-serif; font-size: 22px; font-weight: 700; line-height: 1.15; letter-spacing: -0.025em; color: var(--paper); }
       .brave-card .desc { margin-top: 10px; color: rgba(255,255,255,0.7); font-size: 14px; line-height: 1.55; }
 
@@ -298,8 +295,6 @@ const TOP_5_RADICAL = [
       <div class="brave-grid">
         {BRAVE_IDEAS.map((b) => (
           <div class="brave-card">
-            <div class="meta">
-            </div>
             <h3>{b.title}</h3>
             <p class="desc">{b.desc}</p>
           </div>

@@ -5,6 +5,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync, statSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const DIST = fileURLToPath(new URL('../dist', import.meta.url));
@@ -24,6 +25,12 @@ const texto = (p) =>
     .replace(/&amp;|&#38;/g, '&')
     .replace(/\s+/g, ' ');
 
+// Los nombres de los probadores no se escriben en el repo: sólo su huella (sha256 del nombre
+// en minúsculas y sin tildes). Cada palabra de la zona se compara contra esas huellas.
+const HUELLAS = new Set(JSON.parse(readFileSync(new URL('./huellas-probadores.json', import.meta.url), 'utf8')));
+const huella = (palabra) =>
+  createHash('sha256').update(palabra.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()).digest('hex');
+
 const REGLAS = [
   {
     nombre: '/social: cifras, rótulo de MEI real y avales sin prueba',
@@ -36,13 +43,16 @@ const REGLAS = [
       /Retention \+/i, /K-factor/i, /1M (views|impressions|reach)/i, /100k UGC/i,
       /\d+ ?% (nuevos|de )?signups/i, /0% fee/i, /3\.5 ?%/, /Pro gr[aá]tis 1 ano/i, /Pro 1 año/i,
       /\d+ LLMs/i, /Cal\.com growth/i,
+      // citas en primera persona sin autor real
+      /No vuelvo a cobrar/i, /Vejo meu colega/i, /enquanto eu tomo caf/i,
     ],
   },
   {
-    nombre: '/testers: citas, nombres y conteos de probadores',
+    nombre: '/testers: citas, conteos y tarjetas sin nada que probar',
     zona: /^testers\//,
     prohibido: [
-      /[«“]/, /relatos|reportes/i, /Bárbara|Ilton|Lucas|Euram|Ricardo/, /(Testado|Probado) · /i,
+      /[«“]/, /relatos|reportes/i, /(Testado|Probado) · /i,
+      /<p>Anotado\.<\/p>/,
       /\b\d{1,2}\/(08|09)\b/, /R\$ ?\d/, /✅✅✅/,
     ],
   },
@@ -87,3 +97,19 @@ for (const { nombre, zona, prohibido } of REGLAS) {
     assert.deepEqual(hallados, []);
   });
 }
+
+test('/testers: ningún nombre de probador (por huella)', () => {
+  assert.ok(HUELLAS.size > 0, 'sin huellas: el control no miraría nada');
+  const mirados = archivos(DIST).filter((p) => /^testers\//.test(p.slice(DIST.length + 1)));
+  assert.ok(mirados.length > 0, 'ningún archivo en testers/: el control no miraría nada');
+  const hallados = [];
+  for (const p of mirados) {
+    const palabras = new Set(texto(p).match(/[\p{L}\p{M}]+/gu) ?? []);
+    for (const w of palabras) {
+      const h = huella(w);
+      // nunca se imprime el nombre: sólo el comienzo de su huella
+      if (HUELLAS.has(h)) hallados.push(`${p.slice(DIST.length + 1)} · huella ${h.slice(0, 8)}`);
+    }
+  }
+  assert.deepEqual(hallados, []);
+});
