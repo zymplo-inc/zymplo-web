@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const raiz = join(import.meta.dirname, '..');
 export const GRUPOS = {
-  web: ['es', 'pt', 'en'].flatMap((i) => [`web-nueva/${i}/opengraph-image`, `web-nueva/${i}/twitter-image`]),
+  web: ['es', 'pt', 'en', 'voseo/es'].flatMap((i) => [`web-nueva/${i}/opengraph-image`, `web-nueva/${i}/twitter-image`]),
   global: ['public/brand/og/zymplo.png'],
 };
 export const huella = (ruta) => createHash('sha256').update(readFileSync(ruta)).digest('hex');

@@ -1,14 +1,12 @@
 /**
- * El export de `web-nueva/` es uno solo y sale en «tú»: antes de ejecutar JavaScript, Argentina, Paraguay y Uruguay
- * leerían «tú» en la descripción de ZyBiz y de Zymplo y en el `slogan` de los datos estructurados. `superponer-web-nueva.ts`
- * escribe ahí el voseo y `check-web-nueva.ts` lo exige. El texto visible de la página no se toca acá (lo cambia React al
- * cargar; cambiarlo en el HTML rompería la hidratación).
+ * Argentina, Paraguay y Uruguay leen en voseo. Su español sale de `web-nueva/voseo/` (la web exportada en voseo), así que
+ * acá no se reemplaza nada: es lo que `check-web-nueva.ts` exige encontrar sin ejecutar JavaScript.
  */
 import ESLOGAN from '../src/data/eslogan.json';
 
 export const PAISES_DE_VOS = ['ar', 'py', 'uy'];
 
-/** Por ruta de página en castellano: la descripción que trae el export → la misma en voseo. */
+/** Por ruta de página en castellano: la descripción de la exportación común → la que tiene que decir la de voseo. */
 export const DESCRIPCION_EN_VOSEO: Record<string, [string, string]> = {
   'zymplo/': [
     'Agenda, gastos y recibos, con funciones disponibles por WhatsApp y en la app. Revisa qué puedes hacer en cada canal.',

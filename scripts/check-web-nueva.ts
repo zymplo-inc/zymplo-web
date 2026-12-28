@@ -54,6 +54,9 @@ import { DESCRIPCION_EN_VOSEO, PAISES_DE_VOS, SLOGAN_DE_TU, SLOGAN_DE_VOS } from
 
 const RAIZ = process.cwd();
 const ORIGEN = join(RAIZ, 'web-nueva');
+/** La exportación en voseo: de ahí sale el español de los países de vos. */
+const ORIGEN_VOS = join(ORIGEN, 'voseo');
+const origenDe = (pais: string, idioma: Idioma) => (idioma === 'es' && PAISES_DE_VOS.includes(pais) ? ORIGEN_VOS : ORIGEN);
 const DIST = join(RAIZ, 'dist');
 const MANIFIESTO = join(RAIZ, '.web-nueva-manifiesto.json');
 const SITIO = 'https://zymplo.com';
@@ -264,8 +267,6 @@ const UNIDAD_ALTERNATE_DE_REACT_SEGUIDAS = new RegExp(`${UNIDAD_ALTERNATE_DE_REA
 const ENLACE_GENERAL = `href="https://wa.me/${WA_NUMBER}?`;
 const ENLACE_DE_BRASIL = `href="https://wa.me/${WA_NUMBER_BR}?`;
 const sinCanalPropio = (html: string, pais: string) => {
-  // En los países de vos el slogan va en voseo (lo exige el grupo «2 · voseo»): para comparar con la raíz se le devuelve el de tú.
-  if (PAISES_DE_VOS.includes(pais)) return SLOGAN_DE_VOS.reduce((h, forma, i) => h.split(forma).join(SLOGAN_DE_TU[i]), html);
   if (pais !== 'br') return html;
   if (html.includes(ENLACE_GENERAL)) anotar('5b · canal de Brasil', 'una página de br/ conserva un enlace de chat con el número general');
   return html.split(ENLACE_DE_BRASIL).join(ENLACE_GENERAL);
@@ -336,6 +337,11 @@ for (const archivo of recorrer(ORIGEN)) {
   const rel = aPosix(relative(ORIGEN, archivo));
   const [primero, ...resto] = rel.split('/');
   if (['404', '404.html', '_not-found', 'sitemap.xml', 'robots.txt'].includes(primero)) continue;
+  // De la exportación en voseo, en todos los sitios sólo va su `_next/`; su `es/` se compara aparte (grupo 5).
+  if (primero === 'voseo') {
+    if (resto[0] === '_next') piezas.push({ destino: resto.join('/'), deEspanol: false });
+    continue;
+  }
   piezas.push({ destino: primero === 'es' ? resto.join('/') : rel, deEspanol: primero === 'es' });
 }
 /** Los archivos que declaran la dirección de una página (el HTML y sus `.txt`), vistos desde la raíz de un sitio. */
@@ -439,7 +445,7 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
   for (const d of DOMINIOS_DE_PRUEBA) if (html.includes(d)) anotar('2 · dominios de prueba', `${rel}: nombra «${d}»`);
 
   // El idioma de la página: el de su país y, ademas, el mismo que el de la página del export de la que sale (lang, título, og:locale, og:image y description).
-  const exportFuente = join(ORIGEN, idiomaFuente, pagina.x, 'index.html');
+  const exportFuente = join(origenDe(pais, idiomaFuente), idiomaFuente, pagina.x, 'index.html');
   if (!idiomaDelExport.has(exportFuente)) idiomaDelExport.set(exportFuente, etiquetasDelHtml(readFileSync(exportFuente, 'utf8').replace(/<script\b[\s\S]*?<\/script>/g, '')).idioma);
   let idiomaEsperado = idiomaDelExport.get(exportFuente) as Esperada;
   const dicho = etiquetas.idioma;
@@ -507,7 +513,7 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
 
   // Lo mismo en cada `.txt` de la página, y la forma de la carga (sus filas y sus textos de largo declarado) igual a la del export.
   const idiomaDe = idiomaFuente;
-  const exportHtml = join(ORIGEN, idiomaDe, pagina.x, 'index.html');
+  const exportHtml = join(origenDe(pais, idiomaDe), idiomaDe, pagina.x, 'index.html');
   if (!formaDelExport.has(exportHtml)) formaDelExport.set(exportHtml, formaDe(flujoDelHtml(readFileSync(exportHtml, 'utf8'))));
   const formaHtml = formaDe(flujo);
   if (formaHtml === null || formaHtml !== formaDelExport.get(exportHtml)) anotar('9 · forma de la carga de React', `${rel}: la carga de React ya no tiene la forma del export (filas o textos de largo declarado)`);
@@ -526,7 +532,7 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
     if ((texto.match(/"rel":"canonical"/g) ?? []).length !== 1) anotar('2 · carga de React', `${relTxt}: trae la canónica ${(texto.match(/"rel":"canonical"/g) ?? []).length} veces (se espera 1)`);
     if (pais && pais !== 'pt' && VIEJA_DEL_PRINCIPAL.test(texto)) anotar('2 · carga de React', `${relTxt}: queda una canónica u og:url de https://zymplo.com/ dentro de una copia de país`);
     for (const firma of FIRMAS_VIEJAS) if (texto.includes(firma)) anotar('3 · firma vieja', `${relTxt}: trae la firma de antes «${firma}»`);
-    const origenTxt = join(ORIGEN, idiomaDe, pagina.x, nombre);
+    const origenTxt = join(origenDe(pais, idiomaDe), idiomaDe, pagina.x, nombre);
     if (!formaDelExport.has(origenTxt)) formaDelExport.set(origenTxt, formaDe(readFileSync(origenTxt)));
     const forma = formaDe(bytes);
     if (forma === null || forma !== formaDelExport.get(origenTxt)) anotar('9 · forma de la carga de React', `${relTxt}: la carga de React ya no tiene la forma del export (filas o textos de largo declarado)`);
@@ -536,6 +542,13 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
   for (const cifra of CIFRAS_PROHIBIDAS) if (html.includes(cifra)) anotar('3 · cifras prohibidas', `${rel}: trae una cifra de la lista`);
   for (const firma of FIRMAS_VIEJAS) if (html.includes(firma)) anotar('3 · firma vieja', `${rel}: trae la firma de antes «${firma}»`);
   for (const numero of NUMEROS_PROHIBIDOS) if (html.includes(numero)) anotar('3 · números prohibidos', `${rel}: trae un número de la lista (no se imprime)`);
+
+  // La voz del eslogan en toda la página (título y texto): vos en los países de vos, tú en el resto del español.
+  if (idiomaFuente === 'es') {
+    const [si, no] = (PAISES_DE_VOS.includes(pais) ? [ESLOGAN.es_voseo, ESLOGAN.es] : [ESLOGAN.es, ESLOGAN.es_voseo]).map((e) => e.split('.')[0]);
+    if (!sinGuiones.includes(si)) anotar('2 · voseo', `${rel}: no dice «${si}» sin ejecutar JavaScript`);
+    if (sinGuiones.includes(no)) anotar('2 · voseo', `${rel}: dice «${no}», la voz de otro país`);
+  }
 
   // Sólo se miran los atributos de etiquetas; el texto de los guiones incrustados no cuenta.
   for (const m of sinGuiones.matchAll(/\s(href|src|poster)="(\/[^"]*)"/g)) {
@@ -587,8 +600,10 @@ for (const pais of COUNTRY_SLUGS) {
     if (pais === 'pt' && p.deEspanol) continue;
     // En br y us lo SIN prefijo sale del árbol de su idioma: se compara con esa copia de la raíz (`pt/…`, `en/…`), no con la española.
     const origenEnRaiz = p.deEspanol && pais !== 'pt' && IDIOMA_PROPIO[pais] ? `${IDIOMA_PROPIO[pais]}/${p.destino}` : p.destino;
-    const enRaiz = join(DIST, origenEnRaiz);
     const enPais = join(DIST, pais, p.destino);
+    // En los países de vos el español no es el de la raíz: es el de la exportación en voseo.
+    const deVos = p.deEspanol && PAISES_DE_VOS.includes(pais);
+    const enRaiz = deVos ? join(ORIGEN_VOS, 'es', p.destino) : join(DIST, origenEnRaiz);
     if (!esArchivo(enRaiz)) {
       if (pais === COUNTRY_SLUGS[0]) anotar('5 · archivos de la web nueva', `falta ${p.destino} en la raíz`);
       continue;
@@ -607,9 +622,14 @@ for (const pais of COUNTRY_SLUGS) {
         anotar('5 · copia por país', `${pais}/${p.destino} es el mismo archivo que el de la raíz: su canónica no puede ser la del país`);
         continue;
       }
-      if (!normalizadoDeLaRaiz.has(origenEnRaiz)) normalizadoDeLaRaiz.set(origenEnRaiz, normalizar(readFileSync(enRaiz, 'utf8')));
+      const clave = `${deVos ? 'voseo:' : ''}${origenEnRaiz}`;
+      if (!normalizadoDeLaRaiz.has(clave)) {
+        const original = readFileSync(enRaiz, 'utf8');
+        // La exportación todavía no tiene el guion del anfitrión (la raíz sí).
+        normalizadoDeLaRaiz.set(clave, normalizar(deVos ? original.replace('<head>', () => `<head><script>${GUION_DEL_ANFITRION}</script>`) : original));
+      }
       comparadosNormalizados++;
-      if (normalizar(sinCanalPropio(readFileSync(enPais, 'utf8'), pais)) !== normalizadoDeLaRaiz.get(origenEnRaiz)) anotar('5 · copia por país', `${pais}/${p.destino} no es igual al de la raíz, ni siquiera normalizando canónica, og:url y alternates`);
+      if (normalizar(sinCanalPropio(readFileSync(enPais, 'utf8'), pais)) !== normalizadoDeLaRaiz.get(clave)) anotar('5 · copia por país', `${pais}/${p.destino} no es igual al de ${deVos ? 'la exportación en voseo' : 'la raíz'}, ni siquiera normalizando canónica, og:url y alternates`);
       continue;
     }
     if (mismoArchivo) continue; // enlace duro: es el mismo archivo

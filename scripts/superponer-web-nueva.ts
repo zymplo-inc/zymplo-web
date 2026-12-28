@@ -5,6 +5,8 @@
  * este repo por su cuenta, así que lo que este paso escribe sale en los dos.
  *
  * Qué pone y dónde
+ *   - `web-nueva/` es la exportación común (tutea). `web-nueva/voseo/` es la misma web exportada en voseo: en Argentina,
+ *     Paraguay y Uruguay el español sale de ahí, así que habla de vos ya en el HTML. pt y en salen de la común.
  *   - En la raíz (`zymplo.com`): español sin prefijo (`/`, `/zymplo/`…), portugués en `/pt/…`, inglés en `/en/…`.
  *   - En la carpeta de cada país (`/py/`, `/br/`…): la MISMA web completa. El proxy de los subdominios de país antepone
  *     la carpeta del país a todo lo que se pide (`py.zymplo.com/_next/x` → `/py/_next/x`), así que cada carpeta
@@ -79,16 +81,20 @@ import { copyFileSync, existsSync, linkSync, mkdirSync, readFileSync, readdirSyn
 import { dirname, join, relative, sep } from 'node:path';
 import { COUNTRY_SLUGS, WA_NUMBER, WA_NUMBER_BR, getCountry } from '../src/data/countries';
 import { GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
-import { DESCRIPCION_EN_VOSEO, PAISES_DE_VOS, SLOGAN_DE_TU, SLOGAN_DE_VOS } from './voseo-de-las-paginas';
+import { PAISES_DE_VOS } from './voseo-de-las-paginas';
 
 const RAIZ = process.cwd();
 const ORIGEN = join(RAIZ, 'web-nueva');
+/** La segunda exportación, en voseo: sólo su árbol `es/` y los archivos de `_next/` que la común no trae. */
+const ORIGEN_VOS = join(ORIGEN, 'voseo');
 const DIST = join(RAIZ, 'dist');
 const MANIFIESTO = join(RAIZ, '.web-nueva-manifiesto.json');
 
 /** Qué hace este paso con cada entrada de primer nivel del export. Una que no esté acá es un error: no se adivina. */
 const PRIMER_NIVEL: Record<string, 'sin-prefijo' | 'igual' | 'no-va'> = {
   es: 'sin-prefijo',
+  // La exportación en voseo entra aparte (paso 2a): su `_next/` se suma a la común y su `es/` va sólo a los países de vos.
+  voseo: 'no-va',
   pt: 'igual',
   en: 'igual',
   _next: 'igual',
@@ -434,11 +440,6 @@ function reescribir(pg: Pagina, pais: string, de: string, nueva?: Identidad): st
       } else t = cambiarUna(t, viejaJson[campo], nuevaJson[campo], `${de} · carga de React (${campo})`);
     }
   }
-  // Argentina, Paraguay y Uruguay: el `slogan` de los datos estructurados en voseo.
-  if (PAISES_DE_VOS.includes(pais) && pg.idioma === 'es') {
-    if (pg.esHtml && !SLOGAN_DE_TU.some((forma) => t.includes(forma))) fallar(`${de}: no encuentro el slogan de los datos estructurados`);
-    SLOGAN_DE_TU.forEach((forma, i) => (t = t.split(forma).join(SLOGAN_DE_VOS[i])));
-  }
   return t;
 }
 
@@ -469,8 +470,22 @@ for (const archivo of recorrer(ORIGEN)) {
 }
 if (!piezas.some((p) => p.destino === 'index.html')) fallar('el export no trae es/index.html');
 
+// 2a · La exportación en voseo: su `_next/` nuevo va con el resto; su `es/` queda aparte, para los países de vos.
+if (!existsSync(join(ORIGEN_VOS, 'es', 'index.html'))) fallar('no existe web-nueva/voseo/es/: falta la exportación en voseo (scripts/reexportar-web-nueva.sh)');
+const enVoseo: Pieza[] = [];
+for (const archivo of recorrer(ORIGEN_VOS)) {
+  const rel = aPosix(relative(ORIGEN_VOS, archivo));
+  const [primero, ...resto] = rel.split('/');
+  if (primero === 'es') enVoseo.push({ origen: archivo, destino: resto.join('/'), deEspanol: true });
+  else if (primero !== '_next') fallar(`web-nueva/voseo/ trae «${primero}»: sólo lleva es/ y _next/`);
+  else if (piezas.some((p) => p.destino === rel)) fallar(`«${rel}» está en las dos exportaciones: web-nueva/voseo/ sólo lleva lo que la común no trae`);
+  else piezas.push({ origen: archivo, destino: rel, deEspanol: false });
+}
+const delEspanol = piezas.filter((p) => p.deEspanol).map((p) => p.destino).sort();
+if (delEspanol.join() !== enVoseo.map((p) => p.destino).sort().join()) fallar('las dos exportaciones no traen los mismos archivos en es/: se re-arman juntas');
+
 // 2b · Cuáles son páginas (HTML, o `.txt` de React con la canónica o el og:url) y que sus cadenas se puedan cambiar con seguridad.
-for (const p of piezas) {
+for (const p of [...piezas, ...enVoseo]) {
   const esHtml = p.destino.endsWith('.html');
   if (!esHtml && !p.destino.endsWith('.txt')) continue;
   const bytes = readFileSync(p.origen);
@@ -479,10 +494,10 @@ for (const p of piezas) {
   if (!Buffer.from(texto, 'utf8').equals(bytes)) fallar(`${p.destino} no es UTF-8 válido: no se reescribe`);
   const flujo = esHtml ? flujoDelHtml(texto) : bytes;
   p.pagina = { ...ubicar(p.destino), texto, esHtml, forma: formaDe(flujo, p.destino) };
-  if (p.pagina.x === '' || (p.pagina.idioma === 'es' && p.pagina.x in DESCRIPCION_EN_VOSEO)) p.pagina.identidad = identidadDeLaCarga(flujo.toString('utf8'), p.destino);
+  if (p.pagina.x === '') p.pagina.identidad = identidadDeLaCarga(flujo.toString('utf8'), p.destino);
   comprobarFilas(flujo, cadenasDeLaCarga(p.pagina), p.destino);
 }
-const htmlSinPagina = piezas.filter((p) => p.destino.endsWith('.html') && !p.pagina);
+const htmlSinPagina = [...piezas, ...enVoseo].filter((p) => p.destino.endsWith('.html') && !p.pagina);
 if (htmlSinPagina.length > 0) fallar(`HTML del export sin dirección que reescribir: ${htmlSinPagina[0].destino}`);
 
 function conGuion(html: string, de: string): string {
@@ -538,6 +553,8 @@ let conIdentidadDeAstro = 0;
 let espanolEnPaisDeOtroIdioma = 0;
 let duros = true;
 const piezaDe = new Map(piezas.map((p) => [p.destino, p]));
+const piezaEnVoseo = new Map(enVoseo.map((p) => [p.destino, p]));
+let deLaExportacionEnVoseo = 0;
 /** Enlace duro de `fuente` en `destino` (o copia, si el disco no los admite). */
 function enlazarOCopiar(fuente: string, destino: string): void {
   if (existsSync(destino)) rmSync(destino);
@@ -574,15 +591,20 @@ for (const pais of COUNTRY_SLUGS) {
       espanolEnPaisDeOtroIdioma++;
     }
     // En un país con idioma propio (br, us) lo que va SIN prefijo sale del árbol de su idioma (`pt/…`, `en/…`) y no del español.
-    const p = propio && p0.deEspanol ? (piezaDe.get(`${propio}/${p0.destino}`) ?? fallar(`el export no trae ${propio}/${p0.destino}, que es la copia de «${p0.destino}» en ${pais}`)) : p0;
+    let p = propio && p0.deEspanol ? (piezaDe.get(`${propio}/${p0.destino}`) ?? fallar(`el export no trae ${propio}/${p0.destino}, que es la copia de «${p0.destino}» en ${pais}`)) : p0;
     if (p !== p0) conIdiomaPropio++;
+    // Argentina, Paraguay y Uruguay: el español sale de la exportación en voseo.
+    const deVos = p0.deEspanol && PAISES_DE_VOS.includes(pais);
+    if (deVos) {
+      p = piezaEnVoseo.get(p0.destino) as Pieza;
+      deLaExportacionEnVoseo++;
+    }
     const rel = `${pais}/${p0.destino}`;
     if (escritos.has(rel)) fallar(`«${rel}» ya lo escribió la raíz y un país lo pisaría`);
     if (rel in antes) {
       if (!REEMPLAZA.has(rel)) fallar(`«${rel}» ya existe en dist/ y la web nueva lo pisaría`);
       reemplazados.push(rel);
     }
-    const fuente = join(DIST, p.destino);
     const destino = join(DIST, rel);
     mkdirSync(dirname(destino), { recursive: true });
     if (existsSync(destino)) rmSync(destino);
@@ -590,19 +612,17 @@ for (const pais of COUNTRY_SLUGS) {
       const portada = p0.deEspanol && p.pagina.x === '' ? portadasDeAstro.get(pais) : undefined;
       const identidad = portada && !portada.omitida ? { lang: portada.lang, titulo: portada.titulo, descripcion: portada.descripcion, locale: portada.locale } : undefined;
       if (identidad) conIdentidadDeAstro++;
-      // ZyBiz y Zymplo en los países de vos: misma identidad del export, con la descripción en voseo.
-      let enVoseo: Identidad | undefined;
-      const par = p0.deEspanol && PAISES_DE_VOS.includes(pais) ? DESCRIPCION_EN_VOSEO[p.pagina.x] : undefined;
-      if (par) {
-        const actual = p.pagina.identidad as Identidad;
-        if (actual.descripcion !== par[0]) fallar(`${rel}: la descripción del export cambió y no sé su voseo: «${actual.descripcion}»`);
-        enVoseo = { ...actual, descripcion: par[1] };
-      }
-      writeFileSync(destino, paginaPara(p, pais, rel, identidad ?? enVoseo));
+      writeFileSync(destino, paginaPara(p, pais, rel, identidad));
       propios++;
       continue;
     }
-    enlazarOCopiar(fuente, destino);
+    // Lo de voseo que no es página (imágenes para compartir) no está en la raíz: se copia desde su exportación.
+    if (deVos) {
+      copyFileSync(p.origen, destino);
+      propios++;
+      continue;
+    }
+    enlazarOCopiar(join(DIST, p.destino), destino);
     enlazados++;
   }
 }
@@ -649,6 +669,6 @@ writeFileSync(
 
 console.log(
   `superponer-web-nueva: ${copiados} archivos en la raíz (${reescritosEnRaiz} de página con su grupo de ${ALTERNATES_ESPERADOS} alternates) · ` +
-    `${enlazados} enlazados y ${propios} propios (páginas con su canónica) en ${COUNTRY_SLUGS.length} países (${duros ? 'enlaces duros' : 'copias'}; ${conIdiomaPropio} sin prefijo salen del idioma propio del país; ${espanolEnPaisDeOtroIdioma} archivos del español bajo es/ en ${Object.keys(IDIOMA_PROPIO).filter((s) => s !== 'pt').join(' y ')}) · ` +
+    `${enlazados} enlazados y ${propios} propios (páginas con su canónica) en ${COUNTRY_SLUGS.length} países (${duros ? 'enlaces duros' : 'copias'}; ${deLaExportacionEnVoseo} del español de ${PAISES_DE_VOS.join(', ')} salen de la exportación en voseo; ${conIdiomaPropio} sin prefijo salen del idioma propio del país; ${espanolEnPaisDeOtroIdioma} archivos del español bajo es/ en ${Object.keys(IDIOMA_PROPIO).filter((s) => s !== 'pt').join(' y ')}) · ` +
     `${new Set(reemplazados).size} portadas de Astro reemplazadas (${conIdentidadDeAstro / 4} con el idioma, título y descripción que ya tenían${portadasOmitidas.length ? `; SIN copiar por promesa vedada: ${portadasOmitidas.join(', ')}` : ''}) · mapa: ${nuevos.length} páginas nuevas, ${quedan.length} de Astro`,
 );
