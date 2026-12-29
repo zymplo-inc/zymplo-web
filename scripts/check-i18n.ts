@@ -5,6 +5,8 @@
  * Las listas cuentan por posición (`hero.rotate.3`): una lista más corta que la de otro diccionario es una clave que falta.
  * Además: ningún valor dice «demo», «ejemplo», «exemplo» ni «example», y donde no hay ruta de emisión
  * (es-ar, en-us, pt-pt · `PAISES_SIN_RUTA_DE_NOTA`) ningún valor nombra factura ni nota fiscal.
+ * Un país con el contenido de otro: dos diccionarios no pueden tener exactamente los mismos valores, y
+ * `footer.made_in` termina con el país del nombre del archivo.
  * Uso: tsx scripts/check-i18n.ts [carpeta]   (por defecto, src/i18n)
  */
 import { readFileSync, readdirSync } from 'node:fs';
@@ -40,6 +42,21 @@ const YA_ESTABAN: Record<string, string> = {
   'pt-pt.json:microbiz_score.label_hours': 'Horas/semana cobrando ou faturando?',
 };
 const TOPE_YA_ESTABAN = 6;
+
+// Pares de países que pueden tener exactamente los mismos valores. Lista cerrada, hoy vacía: ninguno de
+// los 91 pares de los 14 diccionarios es idéntico. Para agregar uno se escribe por qué, como
+// ['es-aa.json', 'es-bb.json'], y hay que subir a la vista el tope de abajo.
+const PARES_IGUALES: ReadonlyArray<readonly [string, string]> = [];
+const TOPE_PARES_IGUALES = 0;
+
+// `footer.made_in` firma cada diccionario con su país («… · Bolivia»).
+const CLAVE_PAIS = 'footer.made_in';
+const PAIS: Record<string, string> = {
+  'en-us.json': 'USA', 'es-ar.json': 'Argentina', 'es-bo.json': 'Bolivia', 'es-cl.json': 'Chile',
+  'es-co.json': 'Colombia', 'es-cr.json': 'Costa Rica', 'es-ec.json': 'Ecuador', 'es-es.json': 'España',
+  'es-mx.json': 'México', 'es-pe.json': 'Perú', 'es-py.json': 'Paraguay', 'es-uy.json': 'Uruguay',
+  'pt-br.json': 'Brasil', 'pt-pt.json': 'Portugal',
+};
 
 const hojas = (valor: unknown, ruta = '', salida = new Map<string, unknown>()) => {
   if (valor !== null && typeof valor === 'object') {
@@ -87,9 +104,36 @@ if (Object.keys(YA_ESTABAN).length > TOPE_YA_ESTABAN) {
   promesas.push(`la lista YA_ESTABAN creció: ${Object.keys(YA_ESTABAN).length} (tope ${TOPE_YA_ESTABAN})`);
 }
 
-if (archivos.length || faltan.length || vacios.length || rotulos.length || promesas.length) {
-  console.error(`\n🔴 check-i18n: ${diccionarios.length} diccionarios (esperados ${ESPERADOS.length}) · ${archivos.length} de más o de menos · ${union.size} claves en la unión · ${faltan.length} faltantes · ${vacios.length} vacías · ${rotulos.length} con rótulo · ${promesas.length} promesas de factura\n`);
-  for (const lista of [archivos, faltan, vacios, rotulos, promesas]) for (const e of lista.slice(0, 15)) console.error('  · ' + e);
+// Mismos valores en las mismas claves, sin importar el orden en que estén escritas.
+const iguales: string[] = [];
+const huella = (claves: Map<string, unknown>) => JSON.stringify([...claves].sort(([a], [b]) => (a < b ? -1 : 1)));
+const huellas = diccionarios.map(([archivo, claves]) => [archivo, huella(claves)] as const);
+const admitidos = new Set(PARES_IGUALES.map((par) => [...par].sort().join(' y ')));
+const hallados = new Set<string>();
+for (const [i, [a, ha]] of huellas.entries()) {
+  for (const [b, hb] of huellas.slice(i + 1)) {
+    if (ha !== hb) continue;
+    hallados.add(`${a} y ${b}`);
+    if (!admitidos.has(`${a} y ${b}`)) iguales.push(`${a} y ${b} tienen exactamente los mismos valores`);
+  }
+}
+for (const par of admitidos) {
+  if (!hallados.has(par)) iguales.push(`PARES_IGUALES nombra un par que no es idéntico: ${par}`);
+}
+if (PARES_IGUALES.length > TOPE_PARES_IGUALES) {
+  iguales.push(`la lista PARES_IGUALES creció: ${PARES_IGUALES.length} (tope ${TOPE_PARES_IGUALES})`);
+}
+
+const ajenos: string[] = [];
+for (const [archivo, claves] of diccionarios) {
+  if (PAIS[archivo] && !String(claves.get(CLAVE_PAIS)).endsWith(`· ${PAIS[archivo]}`)) {
+    ajenos.push(`${archivo}: ${CLAVE_PAIS} no termina con el país del archivo`);
+  }
+}
+
+if (archivos.length || faltan.length || vacios.length || rotulos.length || promesas.length || iguales.length || ajenos.length) {
+  console.error(`\n🔴 check-i18n: ${diccionarios.length} diccionarios (esperados ${ESPERADOS.length}) · ${archivos.length} de más o de menos · ${union.size} claves en la unión · ${faltan.length} faltantes · ${vacios.length} vacías · ${rotulos.length} con rótulo · ${promesas.length} promesas de factura · ${iguales.length} de pares iguales · ${ajenos.length} con otro país\n`);
+  for (const lista of [archivos, faltan, vacios, rotulos, promesas, iguales, ajenos]) for (const e of lista.slice(0, 15)) console.error('  · ' + e);
   process.exit(1);
 }
-console.log(`✅ check-i18n: ${diccionarios.length} diccionarios · ${union.size} claves cada uno · 0 faltantes · 0 vacías · 0 con rótulo · 0 promesas de factura`);
+console.log(`✅ check-i18n: ${diccionarios.length} diccionarios · ${union.size} claves cada uno · 0 faltantes · 0 vacías · 0 con rótulo · 0 promesas de factura · 0 pares iguales fuera de la lista · 0 con otro país`);
