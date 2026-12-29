@@ -1,0 +1,18 @@
+---
+import Login from '@components/Login/Login.astro';
+
+const t = {
+  description: 'Access to your Zymplo account',
+  heading: 'Welcome',
+  sub: 'We send a link to your WhatsApp · one tap and you are in',
+  submit: 'Send me the link',
+  back: '← Back',
+  sending: 'Sending...',
+  sent: 'Link sent',
+  ok: 'Done · check your WhatsApp · Zymplo sent you the link',
+  error: 'Error · try again in a few seconds',
+  offline: 'No connection · check your internet and retry',
+  invalid: 'Type your number with the country code: 8 to 15 digits, no letters',
+};
+---
+<Login lang="en" home="/en/" t={t} />

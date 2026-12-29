@@ -1,7 +1,8 @@
 /**
  * Candado de D-WEB-PANEL-1. Corre al final de `npm run build`, sobre `dist/`.
  *
- *   1. Bajo `dist/app/` sólo puede haber la pantalla de ingreso y la redirección al inicio de cada panel de muestra.
+ *   1. Bajo `/app/` sólo puede haber la pantalla de ingreso (es, pt y en: las tres tienen que salir) y la redirección al
+ *      inicio de cada panel de muestra.
  *      Cualquier otra página es un panel que volvió (o uno nuevo).
  *   2. Ninguna página bajo `/app/` muestra cifras fijas (importes, porcentajes u horas).
  *   3. Ninguna página fuera de los documentos legales muestra el nombre y apellido de una persona del equipo. Los
@@ -17,7 +18,7 @@ import { PANELES_DE_MUESTRA } from '../src/data/paneles-de-muestra';
 
 const RAIZ = process.cwd();
 const DIST = join(RAIZ, 'dist');
-const INGRESO = 'app/login/index.html';
+const INGRESOS = ['app/login/index.html', 'pt/app/login/index.html', 'en/app/login/index.html'];
 const CON_PERSONAS_DECLARADAS = ['src/pages/index.astro', 'src/layouts/CountryLayout.astro'];
 const CIFRA_FIJA = /(?:₲|R\$|US\$|S\/|\$|€|Gs\.?)\s?\d|\d\s?(?:%|₲|€)|\b\d{1,2}:\d{2}\b|\b\d{1,3}(?:\.\d{3})+\b/;
 
@@ -67,7 +68,7 @@ for (const ruta of redirecciones) {
 for (const { ruta, html } of paginas) {
   const texto = textoVisible(html);
   if (/(?:^|\/)app\//.test(ruta)) {
-    if (ruta !== INGRESO && !redirecciones.has(ruta)) problemas.push(`${ruta}: página bajo /app/ que no está permitida`);
+    if (!INGRESOS.includes(ruta) && !redirecciones.has(ruta)) problemas.push(`${ruta}: página bajo /app/ que no está permitida`);
     const cifra = texto.match(CIFRA_FIJA);
     if (cifra && !redirecciones.has(ruta)) problemas.push(`${ruta}: cifra fija bajo /app/ («${cifra[0]}»)`);
   }
@@ -77,6 +78,9 @@ for (const { ruta, html } of paginas) {
   if ([...nombres].some((n) => plano.includes(sinAcentos(n))))
     problemas.push(`${ruta}: muestra el nombre propio de una persona del equipo`);
 }
+
+for (const ingreso of INGRESOS)
+  if (!existsSync(join(DIST, ingreso))) problemas.push(`${ingreso}: falta la pantalla de ingreso`);
 
 if (!existsSync(join(RAIZ, 'public', '_redirects'))) noPude('no existe public/_redirects');
 const reglas = readFileSync(join(RAIZ, 'public', '_redirects'), 'utf8').split('\n');
