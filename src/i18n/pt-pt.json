@@ -10,21 +10,21 @@
     "theme_toggle": "Trocar tema"
   },
   "hero": {
-    "eyebrow": "Deixa com o Zymplo",
-    "headline_a": "O Zymplo cobra, lembra e organiza.",
+    "eyebrow": "Deixa com a Zymplo",
+    "headline_a": "A Zymplo cobra, lembra e organiza.",
     "headline_b": "O teu WhatsApp agora fecha o serviço.",
-    "headline_c": "Tu trabalhas. O Zymplo cobra.",
+    "headline_c": "Tu trabalhas. A Zymplo cobra.",
     "rotate": [
-      "O Zymplo cobra por ti",
-      "O Zymplo anota o horário",
-      "O Zymplo diz-te quanto entrou"
+      "A Zymplo cobra por ti",
+      "A Zymplo anota o horário",
+      "A Zymplo diz-te quanto entrou"
     ],
     "subline": "Cobrado e agendado. Tu só conversas.",
-    "subline_premium": "Cobrança e agenda: o Zymplo trata e avisa-te no WhatsApp.",
-    "subline_bold": "O Zymplo trata das tuas cobranças. Tu recuperas o teu tempo.",
+    "subline_premium": "Cobrança e agenda: a Zymplo trata e avisa-te no WhatsApp.",
+    "subline_bold": "A Zymplo trata das tuas cobranças. Tu recuperas o teu tempo.",
     "trust": "Feito para eletricistas, canalizadores, cabeleireiras",
     "persona_badge": "exemplo",
-    "subheadline_ai": "Tu envias · o Zymplo faz · avisa-te quando está feito",
+    "subheadline_ai": "Tu envias · a Zymplo faz · avisa-te quando está feito",
     "cta_microcopy": "Grátis para sempre · começa no primeiro 'olá'",
     "stats": [
       {
@@ -109,9 +109,9 @@
       "disclaimer": "As marcas mencionadas são propriedade dos respectivos titulares. Comparação baseada em informação pública disponível. Tem fins informativos · sem denigração nem associação comercial implícita.",
       "eyebrow": "vs · toda a concorrência atual"
     },
-    "headline_d": "Tu fazes o serviço. O Zymplo fecha.",
-    "subline_d": "Tu fazes a instalação, cortas o cabelo, reparas a fuga. Tratar das cobranças é com o Zymplo.",
-    "cta_primary_v2": "Chamar o Zymplo no WhatsApp",
+    "headline_d": "Tu fazes o serviço. A Zymplo fecha.",
+    "subline_d": "Tu fazes a instalação, cortas o cabelo, reparas a fuga. Tratar das cobranças é com a Zymplo.",
+    "cta_primary_v2": "Chamar a Zymplo no WhatsApp",
     "cta_demo_v2": "Ver demo · 47s",
     "fomo_bar": "Acesso antecipado · seja um dos primeiros negócios na Zymplo",
     "superpowers": [
@@ -273,7 +273,7 @@
         "time": "23:14"
       }
     ],
-    "tagline_warm": "O Zymplo trata das tuas cobranças. Tu recuperas o teu tempo.",
+    "tagline_warm": "A Zymplo trata das tuas cobranças. Tu recuperas o teu tempo.",
     "trust_strip_label": "13 PAÍSES · PORTUGAL, EM BREVE · 1 MESMO BOT",
     "cta_micro_main": "Grátis para sempre",
     "cta_micro_sub": "Começa no primeiro 'olá'",
@@ -297,7 +297,7 @@
     ]
   },
   "features": {
-    "title": "O Zymplo faz. Tu recebes pronto.",
+    "title": "A Zymplo faz. Tu recebes pronto.",
     "items": [
       {
         "icon": "💰",
@@ -385,11 +385,11 @@
     "items": [
       {
         "q": "Preciso instalar algum app?",
-        "a": "Não é preciso: o Zymplo funciona dentro do WhatsApp que já usas. Mas também tens a app, no Google Play e na App Store."
+        "a": "Não é preciso: a Zymplo funciona dentro do WhatsApp que já usas. Mas também tens a app, no Google Play e na App Store."
       },
       {
         "q": "Como conecto meus clientes?",
-        "a": "Não precisas de ligar ninguém. Os teus clientes continuam a escrever-te como sempre. Falas com o Zymplo e ele monta a cobrança; quem envia ao cliente és tu."
+        "a": "Não precisas de ligar ninguém. Os teus clientes continuam a escrever-te como sempre. Falas com a Zymplo e ela monta a cobrança; quem envia ao cliente és tu."
       },
       {
         "q": "É seguro? Meus dados ficam protegidos?",
@@ -415,7 +415,7 @@
     "universal_terms": "Termos universais de serviço",
     "payments_supported": "Meios de pagamento suportados",
     "soon_label": "Já disponível",
-    "apps_subtitle": "O Zymplo funciona no WhatsApp e também no app, para iPhone e Android.",
+    "apps_subtitle": "A Zymplo funciona no WhatsApp e também no app, para iPhone e Android.",
     "section_product": "Produto",
     "section_company": "Empresa",
     "section_support": "Suporte",
@@ -453,7 +453,7 @@
         "initials": "LO",
         "name_short": "Luana O.",
         "role": "Cabeleireira · BH",
-        "quote": "O Zymplo diz-me a quem cobrar · não me escapa ninguém.",
+        "quote": "A Zymplo diz-me a quem cobrar · não me escapa ninguém.",
         "metric": "+€ 2.100/mo",
         "color": "#623AE6"
       },
@@ -474,8 +474,6 @@
         "color": "#F59E0B"
       }
     ],
-    "tagline_v2_line1": "Sua vida, mais simples.",
-    "tagline_v2_line2": "Só conversando.",
     "subline_v2": "No WhatsApp e no app · sem cadastro.",
     "link_news": "Novidades",
     "warm_made": "feito com carinho na América Latina",
@@ -532,7 +530,7 @@
     "app_sub": "Já disponível",
     "app_eyebrow": "Já disponível",
     "app_title": "Apps nativos · iOS · Android",
-    "app_intro": "O Zymplo funciona no WhatsApp e também na app, para iPhone e Android.",
+    "app_intro": "A Zymplo funciona no WhatsApp e também na app, para iPhone e Android.",
     "open_cta": "Abrir WhatsApp agora",
     "soon_label": "Já disponível"
   },
@@ -604,7 +602,7 @@
     "recap": "Economia mensal estimada",
     "fit_low": "Tá começando · Zymplo cresce com tu.",
     "fit_mid": "Match forte · vai economizar tempo desde o dia 1.",
-    "fit_high": "Match perfeito · o Zymplo organiza as cobranças.",
+    "fit_high": "Match perfeito · a Zymplo organiza as cobranças.",
     "cta": "Bora começar"
   },
   "voice_lang": {
@@ -616,8 +614,8 @@
   },
   "how_it_works": {
     "eyebrow": "Como funciona",
-    "title": "Como funciona o Zymplo.",
-    "subtitle": "Tu escreve no WhatsApp. O Zymplo faz o resto.",
+    "title": "Como funciona a Zymplo.",
+    "subtitle": "Tu escreve no WhatsApp. A Zymplo resolve o resto.",
     "steps": [
       {
         "n": "1",
@@ -626,7 +624,7 @@
       },
       {
         "n": "2",
-        "title": "O Zymplo faz",
+        "title": "A Zymplo faz",
         "desc": "Cobra e agenda. E avisa-te quando está feito."
       },
       {
@@ -650,15 +648,15 @@
       "Tudo na cabeça"
     ],
     "con_items": [
-      "O Zymplo cobra",
-      "O Zymplo anota o horário",
-      "O Zymplo lembra-te do horário",
+      "A Zymplo cobra",
+      "A Zymplo anota o horário",
+      "A Zymplo lembra-te do horário",
       "Tudo no WhatsApp"
     ]
   },
   "roi": {
     "eyebrow": "Calcula o que tu economiza",
-    "title_a": "Quanto o Zymplo",
+    "title_a": "Quanto a Zymplo",
     "title_b": "te economiza por mês?",
     "subtitle": "Mexe nos sliders · resultado em tempo real.",
     "label_clients": "Quantos clientes por mês?",

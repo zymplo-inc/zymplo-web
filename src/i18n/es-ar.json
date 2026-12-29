@@ -596,8 +596,6 @@
         "color": "#F59E0B"
       }
     ],
-    "tagline_v2_line1": "Tu vida, más simple.",
-    "tagline_v2_line2": "Solo conversando.",
     "subline_v2": "En WhatsApp y en la app · sin registro.",
     "link_news": "Novedades",
     "warm_made": "hecho con calidez en LATAM",
@@ -612,7 +610,7 @@
   "how_it_works": {
     "eyebrow": "Así funciona",
     "title": "Así funciona Zymplo.",
-    "subtitle": "Escribís en WhatsApp. Zymplo hace el resto.",
+    "subtitle": "Escribís en WhatsApp. Zymplo se ocupa del resto.",
     "steps": [
       {
         "n": "1",

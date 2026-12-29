@@ -21,10 +21,12 @@
  *      y el `og:locale` que Astro tenía (el manifiesto los trae), en las etiquetas, en la carga de React del HTML y en los `.txt`;
  *      `lang` y `og:locale` son los de countries.ts, el título empieza con la marca y el nombre del país (sin bandera), y los 13 títulos y las 13 descripciones
  *      son distintos entre sí y distintos de los de la raíz (que las 14 portadas no colapsen a las de una sola página).
- *   3. No trae cifras ni números prohibidos (las mismas listas de `check-seo.ts`) ni la firma de antes («Tu mundo. Más simple.» y sus
- *      versiones en portugués e inglés), ni en el HTML ni en la carga de React de sus `.txt`.
+ *   3. No trae cifras ni números prohibidos (las mismas listas de `check-seo.ts`) ni las firmas anteriores al eslogan oficial
+ *      (las de `FIRMAS_VIEJAS`), ni en el HTML ni en la carga de React de sus `.txt`.
  *   4. Todo enlace interno termina en barra (o es un archivo) y existe, en la raíz y visto desde cada país con las
- *      mismas reglas del proxy de los subdominios; todo archivo que la página pide (`/_next/`, `/media/`…) existe.
+ *      mismas reglas del proxy de los subdominios; todo archivo que la página pide (`/_next/`, `/media/`…) existe, también
+ *      sus `<script src>`, los trozos que nombra la carga de React y los que ese JavaScript carga después.
+ *      En ar, py y uy, `og:image` y `twitter:image` son la imagen en voseo de su país (grupo 2).
  *   5. La copia de cada país es igual a la de la raíz: lo que no es página, byte a byte (mismo inodo o mismo sha256); las
  *      páginas (HTML y `.txt` de React), iguales salvo la canónica, el `og:url` y los alternates, que se comparan tras
  *      normalizarlos (en Portugal, byte a byte). En Brasil y Estados Unidos lo SIN prefijo se compara con la copia de su idioma, y
@@ -47,19 +49,31 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { COUNTRY_SLUGS, WA_NUMBER, WA_NUMBER_BR, getCountry } from '../src/data/countries';
 import { NUMEROS_PROHIBIDOS } from '../src/data/numerosProhibidos';
+import ESLOGAN from '../src/data/eslogan.json';
 import { runInNewContext } from 'node:vm';
 import { DOMINIOS_DE_PAIS, GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
+import { DESCRIPCION_EN_VOSEO, PAISES_DE_VOS, SLOGAN_DE_TU, SLOGAN_DE_VOS } from './voseo-de-las-paginas';
 
 const RAIZ = process.cwd();
 const ORIGEN = join(RAIZ, 'web-nueva');
+/** La exportación en voseo: de ahí sale el español de los países de vos. */
+const ORIGEN_VOS = join(ORIGEN, 'voseo');
+const origenDe = (pais: string, idioma: Idioma) => (idioma === 'es' && PAISES_DE_VOS.includes(pais) ? ORIGEN_VOS : ORIGEN);
 const DIST = join(RAIZ, 'dist');
 const MANIFIESTO = join(RAIZ, '.web-nueva-manifiesto.json');
 const SITIO = 'https://zymplo.com';
 
 /** Lo mismo que rechaza `check-seo.ts`. */
 const CIFRAS_PROHIBIDAS = ['12.847', '12,847'];
-/** La firma de antes de la web nueva. Desde el 21-dic-2026 es «Tu negocio, por WhatsApp.» (pt «Seu negócio, pelo WhatsApp.», en «Your business, on WhatsApp.»): no puede volver a ninguna página ni a su carga de React. */
-const FIRMAS_VIEJAS = ['Tu mundo. Más simple.', 'Seu mundo. Mais simples.', 'Your world. Simpler.'];
+/**
+ * Las firmas anteriores al eslogan de src/data/eslogan.json: no pueden volver a ninguna página ni a su carga de React.
+ * «Tu mundo. Más simple.» y sus versiones pt y en se vedan por D-ESLOGAN-2: riesgo de marca en México.
+ */
+const FIRMAS_VIEJAS = [
+  'Tu mundo. Más simple.', 'Seu mundo. Mais simples.', 'Your world. Made simple.', 'Your world. Simpler.',
+  'Tu negocio, por WhatsApp.', 'Seu negócio, pelo WhatsApp.', 'Your business, on WhatsApp.',
+  'Tu vida, más simple.', 'Sua vida, mais simples.', 'Your life, simpler.',
+].filter((f) => !Object.values(ESLOGAN).includes(f));
 const DOMINIOS_DE_PRUEBA = ['rediseno.zymplo.com', 'localhost', '127.0.0.1', '.pages.dev', '.vercel.app'];
 
 /**
@@ -325,6 +339,11 @@ for (const archivo of recorrer(ORIGEN)) {
   const rel = aPosix(relative(ORIGEN, archivo));
   const [primero, ...resto] = rel.split('/');
   if (['404', '404.html', '_not-found', 'sitemap.xml', 'robots.txt'].includes(primero)) continue;
+  // De la exportación en voseo, en todos los sitios sólo va su `_next/`; su `es/` se compara aparte (grupo 5).
+  if (primero === 'voseo') {
+    if (resto[0] === '_next') piezas.push({ destino: resto.join('/'), deEspanol: false });
+    continue;
+  }
   piezas.push({ destino: primero === 'es' ? resto.join('/') : rel, deEspanol: primero === 'es' });
 }
 /** Los archivos que declaran la dirección de una página (el HTML y sus `.txt`), vistos desde la raíz de un sitio. */
@@ -393,6 +412,41 @@ const espanolBajoEsMirado = new Set<string>();
 /** Cada texto distinto del guion del anfitrión que traen las páginas, con la primera página donde apareció. */
 const guionesVistos = new Map<string, string>();
 
+/** Sitio → los trozos de `_next/` que sus páginas piden. */
+const trozosPedidos = new Map<string, Set<string>>();
+function pedirTrozo(pais: string, ruta: string, quien: string) {
+  const limpia = ruta.split('#')[0].split('?')[0];
+  const cola = trozosPedidos.get(pais) ?? new Set<string>();
+  trozosPedidos.set(pais, cola);
+  if (cola.has(limpia)) return;
+  cola.add(limpia);
+  if (!existeParaElNavegador(pais, limpia)) anotar('4 · enlaces y archivos que no existen', `${quien}: pide «${limpia}», que no existe en ${pais || 'la raíz'}`);
+}
+
+/**
+ * ar, py y uy: la imagen para compartir es la de la exportación en voseo, servida desde su país. Se mira en la etiqueta,
+ * en la carga de React del HTML y en sus `.txt`; la imagen común, que tutea, no puede estar.
+ */
+function comprobarImagenes(rel: string, html: string, pagina: Pagina, pais: string) {
+  const g = '2 · imagen en voseo';
+  const cargas = [flujoDelHtml(html).toString('utf8'), ...pagina.txt.map((n) => join(DIST, rel.replace(/index\.html$/, n))).filter(esArchivo).map((a) => readFileSync(a, 'utf8'))];
+  const metas = [...html.replace(/<script\b[\s\S]*?<\/script>/g, '').matchAll(/<meta\b[^>]*>/g)].map((m) => atributos(m[0]));
+  for (const [atributo, nombre, archivo] of [['property', 'og:image', 'opengraph-image'], ['name', 'twitter:image', 'twitter-image']]) {
+    const esperada = `${anfitrion(pais)}/${pagina.x}${archivo}?`;
+    const declaradas = [
+      metas.filter((a) => a[atributo] === nombre).map((a) => a.content ?? ''),
+      ...cargas.map((c) => [...c.matchAll(new RegExp(`\\{"${atributo}":"${nombre}","content":"([^"]*)"\\}`, 'g'))].map((m) => m[1])),
+    ];
+    for (const lista of declaradas) {
+      if (lista.length !== 1 || !lista[0].startsWith(esperada)) anotar(g, `${rel}: ${nombre} es «${lista.join(' | ')}» y se espera la imagen en voseo «${esperada}…»`);
+    }
+    const publicada = join(DIST, pais, pagina.x, archivo);
+    const enVoseo = join(ORIGEN_VOS, 'es', pagina.x, archivo);
+    if (!esArchivo(publicada) || huella(publicada) !== huella(enVoseo)) anotar(g, `${rel}: ${pais}/${pagina.x}${archivo} no es la imagen de la exportación en voseo`);
+    if (huella(enVoseo) === huella(join(ORIGEN, 'es', pagina.x, archivo))) anotar(g, `voseo/es/${pagina.x}${archivo} es la misma imagen que la común, que tutea`);
+  }
+}
+
 for (const { pais, pagina, rel, bajoEs } of copias) {
   const archivo = join(DIST, rel);
   if (!esArchivo(archivo)) {
@@ -428,7 +482,7 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
   for (const d of DOMINIOS_DE_PRUEBA) if (html.includes(d)) anotar('2 · dominios de prueba', `${rel}: nombra «${d}»`);
 
   // El idioma de la página: el de su país y, ademas, el mismo que el de la página del export de la que sale (lang, título, og:locale, og:image y description).
-  const exportFuente = join(ORIGEN, idiomaFuente, pagina.x, 'index.html');
+  const exportFuente = join(origenDe(pais, idiomaFuente), idiomaFuente, pagina.x, 'index.html');
   if (!idiomaDelExport.has(exportFuente)) idiomaDelExport.set(exportFuente, etiquetasDelHtml(readFileSync(exportFuente, 'utf8').replace(/<script\b[\s\S]*?<\/script>/g, '')).idioma);
   let idiomaEsperado = idiomaDelExport.get(exportFuente) as Esperada;
   const dicho = etiquetas.idioma;
@@ -450,6 +504,21 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
       }
     }
     portadasMedidas.set(pais, { titulo: dicho.titulo, descripcion: dicho.descripcion });
+  }
+  // Argentina, Paraguay y Uruguay: lo que se lee sin JavaScript en la descripción y en el slogan va en voseo; el resto, en tú.
+  const deVos = PAISES_DE_VOS.includes(pais) && idiomaFuente === 'es';
+  const par = deVos ? DESCRIPCION_EN_VOSEO[pagina.x] : undefined;
+  if (par) idiomaEsperado = { ...idiomaEsperado, descripcion: par[1], ogDescripcion: par[1], twDescripcion: par[1] };
+  if (deVos) {
+    idiomaEsperado = { ...idiomaEsperado, imagen: idiomaEsperado.imagen.replace(`${SITIO}/es/`, `${anfitrion(pais)}/`) };
+    comprobarImagenes(rel, html, pagina, pais);
+  }
+  if (idiomaFuente === 'es') {
+    const [si, no] = deVos ? [SLOGAN_DE_VOS, SLOGAN_DE_TU] : [SLOGAN_DE_TU, SLOGAN_DE_VOS];
+    for (const texto of [html, ...pagina.txt.map((n) => readFileSync(join(DIST, rel.replace(/index\.html$/, n)), 'utf8'))]) {
+      if (no.some((forma) => texto.includes(forma))) anotar('2 · voseo', `${rel}: el slogan de los datos estructurados no es el de su país`);
+    }
+    if (!si.some((forma) => html.includes(forma))) anotar('2 · voseo', `${rel}: falta el slogan de los datos estructurados de su país`);
   }
   if (!dicho.lang.toLowerCase().startsWith(idiomaFuente)) anotar('2 · idioma de la página', `${rel}: <html lang="${dicho.lang}"> y la página debe salir en «${idiomaFuente}»`);
   if (!dicho.locale.toLowerCase().startsWith(`${idiomaFuente}_`)) anotar('2 · idioma de la página', `${rel}: og:locale «${dicho.locale}» y la página debe salir en «${idiomaFuente}»`);
@@ -485,7 +554,7 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
 
   // Lo mismo en cada `.txt` de la página, y la forma de la carga (sus filas y sus textos de largo declarado) igual a la del export.
   const idiomaDe = idiomaFuente;
-  const exportHtml = join(ORIGEN, idiomaDe, pagina.x, 'index.html');
+  const exportHtml = join(origenDe(pais, idiomaDe), idiomaDe, pagina.x, 'index.html');
   if (!formaDelExport.has(exportHtml)) formaDelExport.set(exportHtml, formaDe(flujoDelHtml(readFileSync(exportHtml, 'utf8'))));
   const formaHtml = formaDe(flujo);
   if (formaHtml === null || formaHtml !== formaDelExport.get(exportHtml)) anotar('9 · forma de la carga de React', `${rel}: la carga de React ya no tiene la forma del export (filas o textos de largo declarado)`);
@@ -504,7 +573,7 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
     if ((texto.match(/"rel":"canonical"/g) ?? []).length !== 1) anotar('2 · carga de React', `${relTxt}: trae la canónica ${(texto.match(/"rel":"canonical"/g) ?? []).length} veces (se espera 1)`);
     if (pais && pais !== 'pt' && VIEJA_DEL_PRINCIPAL.test(texto)) anotar('2 · carga de React', `${relTxt}: queda una canónica u og:url de https://zymplo.com/ dentro de una copia de país`);
     for (const firma of FIRMAS_VIEJAS) if (texto.includes(firma)) anotar('3 · firma vieja', `${relTxt}: trae la firma de antes «${firma}»`);
-    const origenTxt = join(ORIGEN, idiomaDe, pagina.x, nombre);
+    const origenTxt = join(origenDe(pais, idiomaDe), idiomaDe, pagina.x, nombre);
     if (!formaDelExport.has(origenTxt)) formaDelExport.set(origenTxt, formaDe(readFileSync(origenTxt)));
     const forma = formaDe(bytes);
     if (forma === null || forma !== formaDelExport.get(origenTxt)) anotar('9 · forma de la carga de React', `${relTxt}: la carga de React ya no tiene la forma del export (filas o textos de largo declarado)`);
@@ -515,7 +584,26 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
   for (const firma of FIRMAS_VIEJAS) if (html.includes(firma)) anotar('3 · firma vieja', `${rel}: trae la firma de antes «${firma}»`);
   for (const numero of NUMEROS_PROHIBIDOS) if (html.includes(numero)) anotar('3 · números prohibidos', `${rel}: trae un número de la lista (no se imprime)`);
 
-  // Sólo se miran los atributos de etiquetas; el texto de los guiones incrustados no cuenta.
+  // La voz del eslogan en toda la página (título y texto): vos en los países de vos, tú en el resto del español.
+  if (idiomaFuente === 'es') {
+    const [si, no] = (PAISES_DE_VOS.includes(pais) ? [ESLOGAN.es_voseo, ESLOGAN.es] : [ESLOGAN.es, ESLOGAN.es_voseo]).map((e) => e.split('.')[0]);
+    if (!sinGuiones.includes(si)) anotar('2 · voseo', `${rel}: no dice «${si}» sin ejecutar JavaScript`);
+    if (sinGuiones.includes(no)) anotar('2 · voseo', `${rel}: dice «${no}», la voz de otro país`);
+  }
+
+  // Los `<script src>`: se leen de la etiqueta que abre cada guion, sin mirar lo que hay adentro.
+  for (const m of html.matchAll(/<script\b([^>]*)>[\s\S]*?<\/script>/g)) {
+    const src = decodificar(/\ssrc="([^"]*)"/.exec(m[1])?.[1] ?? '');
+    if (!src.startsWith('/') || src.startsWith('//')) continue;
+    archivosPedidos++;
+    pedirTrozo(pais, src, rel);
+  }
+  // Y los trozos que nombra la carga de React (dentro del HTML y en sus `.txt`).
+  for (const texto of [html, ...pagina.txt.map((n) => join(DIST, rel.replace(/index\.html$/, n))).filter(esArchivo).map((a) => readFileSync(a, 'utf8'))]) {
+    for (const m of texto.matchAll(/\/_next\/static\/chunks\/[^"'\\\s?#<>]+\.(?:js|css)/g)) pedirTrozo(pais, m[0], rel);
+  }
+
+  // En lo que queda, sólo se miran los atributos de etiquetas; el texto de los guiones incrustados no cuenta.
   for (const m of sinGuiones.matchAll(/\s(href|src|poster)="(\/[^"]*)"/g)) {
     const destino = m[2].replace(/&amp;/g, '&');
     if (destino.startsWith('//')) continue;
@@ -534,6 +622,20 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
       archivosPedidos++;
       if (!existeParaElNavegador(pais, destino)) anotar('4 · enlaces y archivos que no existen', `${rel}: «${destino}» (srcset) no existe en ${pais || 'la raíz'}`);
     }
+  }
+}
+
+// 4 · (cierre) Lo que el JavaScript pedido va a buscar después (carga diferida): en cada sitio, siguiendo de trozo en trozo.
+const referenciasDe = new Map<string, string[]>();
+for (const [pais, cola] of trozosPedidos) {
+  for (const ruta of cola) {
+    // `cola` es un Set: lo que se agrega mientras se recorre también se recorre.
+    if (!ruta.endsWith('.js') || !existeParaElNavegador(pais, ruta)) continue;
+    const archivo = join(DIST, pais, ruta);
+    const { dev, ino } = statSync(archivo);
+    const clave = `${dev}:${ino}`;
+    if (!referenciasDe.has(clave)) referenciasDe.set(clave, [...readFileSync(archivo, 'utf8').matchAll(/["'](static\/chunks\/[^"'\\\s]+\.(?:js|css))["']/g)].map((m) => `/_next/${m[1]}`));
+    for (const otro of referenciasDe.get(clave)!) pedirTrozo(pais, otro, ruta);
   }
 }
 
@@ -565,8 +667,10 @@ for (const pais of COUNTRY_SLUGS) {
     if (pais === 'pt' && p.deEspanol) continue;
     // En br y us lo SIN prefijo sale del árbol de su idioma: se compara con esa copia de la raíz (`pt/…`, `en/…`), no con la española.
     const origenEnRaiz = p.deEspanol && pais !== 'pt' && IDIOMA_PROPIO[pais] ? `${IDIOMA_PROPIO[pais]}/${p.destino}` : p.destino;
-    const enRaiz = join(DIST, origenEnRaiz);
     const enPais = join(DIST, pais, p.destino);
+    // En los países de vos el español no es el de la raíz: es el de la exportación en voseo.
+    const deVos = p.deEspanol && PAISES_DE_VOS.includes(pais);
+    const enRaiz = deVos ? join(ORIGEN_VOS, 'es', p.destino) : join(DIST, origenEnRaiz);
     if (!esArchivo(enRaiz)) {
       if (pais === COUNTRY_SLUGS[0]) anotar('5 · archivos de la web nueva', `falta ${p.destino} en la raíz`);
       continue;
@@ -585,9 +689,17 @@ for (const pais of COUNTRY_SLUGS) {
         anotar('5 · copia por país', `${pais}/${p.destino} es el mismo archivo que el de la raíz: su canónica no puede ser la del país`);
         continue;
       }
-      if (!normalizadoDeLaRaiz.has(origenEnRaiz)) normalizadoDeLaRaiz.set(origenEnRaiz, normalizar(readFileSync(enRaiz, 'utf8')));
+      const clave = `${deVos ? 'voseo:' : ''}${origenEnRaiz}`;
+      if (!normalizadoDeLaRaiz.has(clave)) {
+        const original = readFileSync(enRaiz, 'utf8');
+        // La exportación todavía no tiene el guion del anfitrión (la raíz sí).
+        normalizadoDeLaRaiz.set(clave, normalizar(deVos ? original.replace('<head>', () => `<head><script>${GUION_DEL_ANFITRION}</script>`) : original));
+      }
       comparadosNormalizados++;
-      if (normalizar(sinCanalPropio(readFileSync(enPais, 'utf8'), pais)) !== normalizadoDeLaRaiz.get(origenEnRaiz)) anotar('5 · copia por país', `${pais}/${p.destino} no es igual al de la raíz, ni siquiera normalizando canónica, og:url y alternates`);
+      // En los países de vos la imagen para compartir es la de su país (se mide en el grupo 2): se le devuelve la de la exportación.
+      const publicado = sinCanalPropio(readFileSync(enPais, 'utf8'), pais);
+      const comparable = deVos ? publicado.replace(new RegExp(`https://${pais}\\.zymplo\\.com/((?:[a-z]+/)?(?:opengraph|twitter)-image)`, 'g'), `${SITIO}/es/$1`) : publicado;
+      if (normalizar(comparable) !== normalizadoDeLaRaiz.get(clave)) anotar('5 · copia por país', `${pais}/${p.destino} no es igual al de ${deVos ? 'la exportación en voseo' : 'la raíz'}, ni siquiera normalizando canónica, og:url y alternates`);
       continue;
     }
     if (mismoArchivo) continue; // enlace duro: es el mismo archivo

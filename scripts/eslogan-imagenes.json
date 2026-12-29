@@ -1,0 +1,21 @@
+{
+  "web": {
+    "eslogan": "cee2326667723b99f8d2645ea8efb05822cf3b82cd955689d1c2ca1200cbb1c1",
+    "imagenes": {
+      "web-nueva/es/opengraph-image": "f7a82c4540a954dc7dddd2a9bb92e9ac6a0e4c1623d73b67f0812bc4b851fcdd",
+      "web-nueva/es/twitter-image": "f7a82c4540a954dc7dddd2a9bb92e9ac6a0e4c1623d73b67f0812bc4b851fcdd",
+      "web-nueva/pt/opengraph-image": "562357ed8694d116b9deef549bc2c83969af7543c7855e6fd6f6d3ceb947d3c7",
+      "web-nueva/pt/twitter-image": "562357ed8694d116b9deef549bc2c83969af7543c7855e6fd6f6d3ceb947d3c7",
+      "web-nueva/en/opengraph-image": "bad15cc3cfa1b72b6a36ed130463fceff6732531316dc8dedc57f552d831901b",
+      "web-nueva/en/twitter-image": "bad15cc3cfa1b72b6a36ed130463fceff6732531316dc8dedc57f552d831901b",
+      "web-nueva/voseo/es/opengraph-image": "1888468c60bccaaa8b6d593a63bc9413dfe055ef1dfa1322534e7dba2ee7e79f",
+      "web-nueva/voseo/es/twitter-image": "1888468c60bccaaa8b6d593a63bc9413dfe055ef1dfa1322534e7dba2ee7e79f"
+    }
+  },
+  "global": {
+    "eslogan": "cee2326667723b99f8d2645ea8efb05822cf3b82cd955689d1c2ca1200cbb1c1",
+    "imagenes": {
+      "public/brand/og/zymplo.png": "b143a1a458fe7b2c5e5adf61dccf4d3e6f9c72ae3c2aa492f6446730d32a678d"
+    }
+  }
+}

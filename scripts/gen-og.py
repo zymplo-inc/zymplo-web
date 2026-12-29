@@ -19,6 +19,8 @@ No pretende ser mejor que un diseño por país hecho a mano: pretende que exista
 una vista previa donde hoy no hay ninguna. Si aparecen las originales, se
 reemplazan los .png y no hay que tocar código.
 """
+import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -31,9 +33,10 @@ BLANCO = (255, 255, 255)
 
 RAIZ = Path('/Users/cr/Zymplo-HQ')
 LOGO_SVG = RAIZ / 'brand-assets/logos/svg/zymplo-logo-horizontal-blanco.svg'
-FUENTE = RAIZ / 'repos/zymplo/zymplo-mobile/node_modules/@expo-google-fonts/manrope/600SemiBold/Manrope_600SemiBold.ttf'
+FUENTE = Path(os.environ.get('OG_FUENTE') or RAIZ / 'repos/zymplo/zymplo-mobile/node_modules/@expo-google-fonts/manrope/600SemiBold/Manrope_600SemiBold.ttf')
+REPO = Path(__file__).resolve().parent.parent
 
-SALIDA = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).parent.parent / 'public/brand/og'
+SALIDA = Path(sys.argv[1]) if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else Path(__file__).parent.parent / 'public/brand/og'
 
 
 def logo_png(ancho: int) -> Image.Image:
@@ -63,6 +66,15 @@ def tarjeta(nombre_pais: str) -> Image.Image:
     return img
 
 
+def global_con_eslogan():
+    """La imagen global lleva el eslogan de src/data/eslogan.json (es). `--solo-global` genera sólo esta."""
+    p = REPO / 'public/brand/og/zymplo.png'
+    eslogan = json.loads((REPO / 'src/data/eslogan.json').read_text(encoding='utf-8'))['es']
+    tarjeta(eslogan).save(p, 'PNG', optimize=True)
+    print(f'  {p}  {p.stat().st_size // 1024} KB  (global)')
+    subprocess.run(['node', str(REPO / 'scripts/sellar-imagenes.mjs'), 'global'], check=True)
+
+
 def main():
     if not LOGO_SVG.exists():
         sys.exit(f'no está el logo: {LOGO_SVG}')
@@ -78,11 +90,9 @@ def main():
 
     # Fallback para la home global (`src/pages/index.astro`) y para cualquier
     # país nuevo que todavía no tenga su .png.
-    p = SALIDA / 'zymplo.png'
-    tarjeta('WhatsApp que trabaja para vos').save(p, 'PNG', optimize=True)
-    print(f'  {p}  {p.stat().st_size // 1024} KB  (global)')
+    global_con_eslogan()
     print(f'total: {len(paises) + 1} imágenes')
 
 
 if __name__ == '__main__':
-    main()
+    global_con_eslogan() if '--solo-global' in sys.argv else main()

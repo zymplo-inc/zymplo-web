@@ -2,6 +2,7 @@
 import '../styles/tokens.css';
 import { getCountry, type CountrySlug, COUNTRY_SLUGS, EU_SLUGS, waLink } from '@data/countries';
 import { planAMano } from '@data/alcanceHoy';
+import ESLOGAN from '@data/eslogan.json';
 import { getDict } from '@i18n/index';
 import LangSwitcher from '@components/LangSwitcher/LangSwitcher.tsx';
 import CookieBanner from '@components/CookieBanner/CookieBanner.tsx';
@@ -30,9 +31,11 @@ const trust = dict.hero.trust;
 // anota un cobro, no mueve la plata, y no promete avisos; esas dos frases no pueden ser lo primero que lee un
 // buscador. Sin bandera: un título se lee igual en todos los equipos. `headlineC`, `subAI` y `trust` siguen
 // arriba porque el resto de la plantilla los usa.
-const idiomaDelPais = country.locale.toLowerCase().startsWith('pt') ? 'pt' : country.locale.toLowerCase().startsWith('en') ? 'en' : 'es';
-const LEMA_DE_LA_WEB = { es: 'Tu negocio, por WhatsApp.', pt: 'Seu negócio, pelo WhatsApp.', en: 'Your business, on WhatsApp.' }[idiomaDelPais];
-const DESCRIPCION_DE_LA_WEB = {
+const idiomaDelPais: keyof typeof ESLOGAN = country.locale.toLowerCase().startsWith('pt') ? 'pt' : country.locale.toLowerCase().startsWith('en') ? 'en' : 'es';
+// Argentina, Paraguay y Uruguay hablan de vos: su título, su descripción y su eslogan también (D-ESLOGAN-5, D-VOSEO-1).
+const hablaDeVos = ['ar', 'py', 'uy'].includes(slug);
+const LEMA_DE_LA_WEB = hablaDeVos ? ESLOGAN.es_voseo : ESLOGAN[idiomaDelPais];
+const DESCRIPCION_DE_LA_WEB = hablaDeVos ? 'Agenda, ventas, mensajes, llamadas y vehículos. Encontrá la herramienta que necesitás' : {
   es: 'Agenda, ventas, mensajes, llamadas y vehículos. Encuentra la herramienta que necesitas',
   pt: 'Agenda, vendas, mensagens, chamadas e veículos. Encontre a ferramenta de que você precisa',
   en: 'Scheduling, sales, messages, calls, and vehicles. Find the tool you need',
@@ -110,6 +113,7 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
       "@id": "https://zymplo.com/#organization",
       name: "Zymplo",
       legalName: "Zymplo, Inc.",
+      slogan: LEMA_DE_LA_WEB,
       url: "https://zymplo.com",
       logo: { "@type": "ImageObject", url: "https://zymplo.com/brand/isotipo.svg", width: 512, height: 512 },
       description: pageDesc,
@@ -197,7 +201,7 @@ const ogImg = ogImage ?? `https://${slug}.zymplo.com/brand/og/${slug}.png`;
         {
           "@type": "Question",
           name: country.locale.startsWith("pt") ? "Preciso instalar um app?" : (country.locale.startsWith("en") ? "Do I need to install an app?" : "¿Necesito instalar una app?"),
-          acceptedAnswer: { "@type": "Answer", text: country.locale.startsWith("pt") ? "Não precisa. O Zymplo funciona dentro do WhatsApp, e você também pode usar o app no Google Play e na App Store." : (country.locale.startsWith("en") ? "You don't have to. Zymplo works inside WhatsApp, and you can also use the app on Google Play and the App Store." : "No hace falta. Zymplo funciona dentro de WhatsApp, y también podés usar la app en Google Play y en App Store.") }
+          acceptedAnswer: { "@type": "Answer", text: country.locale.startsWith("pt") ? "Não precisa. A Zymplo funciona dentro do WhatsApp, e você também pode usar o app no Google Play e na App Store." : (country.locale.startsWith("en") ? "You don't have to. Zymplo works inside WhatsApp, and you can also use the app on Google Play and the App Store." : "No hace falta. Zymplo funciona dentro de WhatsApp, y también podés usar la app en Google Play y en App Store.") }
         },
         {
           "@type": "Question",
