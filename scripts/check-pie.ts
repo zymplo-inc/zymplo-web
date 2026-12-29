@@ -8,6 +8,8 @@
  * Ninguna página puede salir bajo `testers/`: las hojas de pruebas nombran personas y no van en la web pública.
  * Ninguna página dice `demo`, `ejemplo`, `exemplo` ni `example` (palabra entera) en el texto que se ve ni en
  * `aria-label`, `title` o `alt`; tampoco las frases que React pinta después (JS y `.txt` de la web nueva).
+ * Tampoco dice «demostración», «demonstração» ni «demonstration», ni sus plurales, en ese mismo texto ni en el
+ * JSON-LD. La única excepción es el término contable «Demonstração de Resultados», por valor exacto y con tope.
  * Uso: tsx scripts/check-pie.ts [carpeta]   (por defecto, dist)
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -51,6 +53,24 @@ const PAGINA_CON_EXCEPCION = /(^|\/)legal\/cookies(\.html|\/index\.html)$/;
 const EN_FRASE = /(?:\p{L} (?:demo|ejemplo|exemplo|example)(?![\p{L}\p{N}_:-])|(?<![\p{L}\p{N}_.-])(?:demo|ejemplo|exemplo|example) \p{L})/giu;
 const CARGA_DE_LA_WEB_NUEVA = /(^|\/)_next\/.*\.js$|\.txt$/;
 const NO_SON_PAGINAS = /(^|\/)(?:llms|robots|ai)\.txt$/;
+
+const DEMOSTRACION = /(?<![\p{L}\p{N}_])(?:demostraci(?:ón|ones)|demonstra(?:ção|ções)|demonstrations?)(?![\p{L}\p{N}_])/giu;
+// El estado contable, escrito así y en ningún otro caso. El tope es lo que hoy se publica: si sube, se decide.
+const TERMINO_CONTABLE = 'Demonstração de Resultados';
+const TOPE_CONTABLE = 16;
+
+/** Los valores de texto del JSON-LD de la página. Un bloque que no se puede leer se mira entero. */
+const delJsonLd = (crudo: string): string[] => {
+  const textos = (v: unknown): string[] =>
+    typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(textos) : [];
+  return [...crudo.matchAll(/<script\b[^>]*\btype\s*=\s*["']?application\/ld\+json\b[^>]*>([\s\S]*?)<\/script\s*>/gi)].flatMap((m) => {
+    try {
+      return textos(JSON.parse(m[1]));
+    } catch {
+      return [m[1]];
+    }
+  });
+};
 
 /** El texto que se ve y el de `aria-label`, `title` y `alt`, en trozos. */
 const loQueSeLee = (crudo: string): string[] => {
@@ -119,11 +139,18 @@ for (const archivo of paginas(DIST)) {
 
 const conEjemplo: string[] = [];
 let exceptuadas = 0;
+let contables = 0;
 let cargas = 0;
 for (const archivo of archivos(DIST)) {
   const rel = relative(DIST, archivo).replaceAll('\\', '/');
   if (rel.endsWith('.html')) {
-    let trozos = loQueSeLee(readFileSync(archivo, 'utf8'));
+    const crudo = readFileSync(archivo, 'utf8');
+    let trozos = loQueSeLee(crudo);
+    for (const t of [...trozos, ...delJsonLd(crudo)]) {
+      const partes = t.normalize('NFC').split(TERMINO_CONTABLE);
+      contables += partes.length - 1;
+      for (const m of partes.join(' ').matchAll(DEMOSTRACION)) conEjemplo.push(`${rel}: «${m[0]}» en «${t.trim().slice(0, 100)}»`);
+    }
     if (PAGINA_CON_EXCEPCION.test(rel)) {
       for (const frase of EXCEPCIONES) {
         const i = trozos.findIndex((t) => t.includes(frase));
@@ -143,10 +170,12 @@ for (const archivo of archivos(DIST)) {
 if (EXCEPCIONES.length !== 6) conEjemplo.push(`la lista de excepciones tiene ${EXCEPCIONES.length} frases y se fijó en 6`);
 if (exceptuadas === 0 || cargas === 0) conEjemplo.push(`el control mira de menos: ${exceptuadas} excepciones usadas, ${cargas} cargas de la web nueva`);
 
+if (contables > TOPE_CONTABLE) conEjemplo.push(`«${TERMINO_CONTABLE}» aparece ${contables} veces y el tope es ${TOPE_CONTABLE}`);
+
 const listas = [conEjemplo, deTesters, sinRedes, conFiscal, conCiudad, legalSinPie, sinLinea];
 if (conPie === 0 || conLinea < MINIMO_CON_LINEA || listas.some((l) => l.length)) {
-  console.error(`\n🔴 check-pie: ${conEjemplo.length} con «demo», «ejemplo», «exemplo» o «example» · ${conPie} páginas con pie · ${deTesters.length} bajo testers/ · ${sinRedes.length} sin TikTok, X o © 2027 · ${conFiscal.length} con número fiscal · ${conCiudad.length} con ciudad · ${legalSinPie.length} legales sin pie · ${sinLinea.length} de ${conLinea} sin la línea de privacidad (mínimo ${MINIMO_CON_LINEA} páginas)\n`);
+  console.error(`\n🔴 check-pie: ${conEjemplo.length} con «demo», «ejemplo», «demostración» o sus formas en otro idioma · ${conPie} páginas con pie · ${deTesters.length} bajo testers/ · ${sinRedes.length} sin TikTok, X o © 2027 · ${conFiscal.length} con número fiscal · ${conCiudad.length} con ciudad · ${legalSinPie.length} legales sin pie · ${sinLinea.length} de ${conLinea} sin la línea de privacidad (mínimo ${MINIMO_CON_LINEA} páginas)\n`);
   for (const lista of listas) for (const e of lista.slice(0, 15)) console.error('  · ' + e);
   process.exit(1);
 }
-console.log(`✅ check-pie: ${conPie} páginas con pie · todas con TikTok, X y © 2027 · 0 con número fiscal · 0 con ciudad · 0 legales sin pie · 0 bajo testers/ · ${conLinea} con la línea de privacidad · 0 rótulos de ejemplo o demo (${exceptuadas} excepciones de prosa legal, ${cargas} cargas de la web nueva miradas)`);
+console.log(`✅ check-pie: ${conPie} páginas con pie · todas con TikTok, X y © 2027 · 0 con número fiscal · 0 con ciudad · 0 legales sin pie · 0 bajo testers/ · ${conLinea} con la línea de privacidad · 0 rótulos de ejemplo o demo · 0 «demostración» (${contables} de ${TOPE_CONTABLE} del término contable) (${exceptuadas} excepciones de prosa legal, ${cargas} cargas de la web nueva miradas)`);
