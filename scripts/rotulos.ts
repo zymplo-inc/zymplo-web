@@ -2,33 +2,37 @@
  * Los rótulos que la web no lleva (regla del 19-dic), en singular y en plural. Lo usan `check-pie` y `check-i18n`.
  *
  * No son rótulos:
- * - «demos» como verbo («la info que te demos», «já demos baixa», «demos um jeito»). El plural cuenta sólo si está
- *   solo o como título: suelto, con dos puntos o signos al lado, «Demos en vivo», o nombrado como cosa
- *   («ver demos», «nuestras demos»). Con otra palabra pegada adelante o atrás, es una frase;
+ * - «demos» como verbo («la info que te demos», «já demos baixa», «demos um jeito», «si podemos, demos»). El plural
+ *   cuenta siempre, salvo que las palabras de al lado lo hagan verbo: la lista está abajo y es corta a propósito,
+ *   porque lo que no está en ella se frena;
  * - la palabra dentro de una dirección `http(s)://`.
  * «demostración», «demonstrate» o «exemplar» son otras palabras y no entran.
  */
-const VERBO = '(?<!(?<!\\p{L})(?:te|le|les|se|nos|que|nós) )';
 const HUECO = '[ \\t\\u00a0]+';
-// Palabras que, delante, hacen de «demos» un sustantivo.
-const NOMBRA =
-  '(?<![\\p{L}\\p{N}_])(?:las|los|as|os|unas|unos|umas|uns|mis|tus|sus|suas|seus|minhas|meus|nuestr[ao]s|noss[ao]s|' +
-  'estas|estos|esas|esos|essas|esses|nuevas|nuevos|novas|novos|new|our|the|your|these|more|más|mais|all|free|live|' +
-  'videos?|vídeos?|products?|producto|interactive|zymplo|ver|veja|vea|mirá|mira|miren|probá|prueba|experimente|' +
-  'agendar|agendá|agende|pedir|pedí|watch|see|try|explore|book|de|sobre|con|com|with|of|\\p{N}+)';
-// Después de una conjunción es sustantivo sólo si ahí termina el texto («Precios y demos»).
-const CONJUNCION = '(?<![\\p{L}\\p{N}_])(?:y|e|and)';
-// Lo que puede seguir a un título que empieza con «Demos».
-const COMPLEMENTO =
-  '(?:(?:en vivo|ao vivo|em vivo|en directo|en línea|online|on-line|gratis|grátis|gratuit\\p{L}*|free|live|' +
-  'interactiv\\p{L}*|interativ\\p{L}*|disponibles|disponíveis|available|y|e|and)(?![\\p{L}\\p{N}_])|' +
-  '(?:de|do|of) (?:producto|produto|product|v[ií]deo|zymplo))';
-const DEMOS =
-  `(?:(?<=${NOMBRA}${HUECO})demos` +
-  `|(?<=${CONJUNCION}${HUECO})demos(?!${HUECO}\\p{L})` +
-  `|(?<!\\p{L}${HUECO})demos(?!${HUECO}(?!${COMPLEMENTO})\\p{L}))`;
+// Delante: con esto, «demos» es verbo.
+const ARTICULO_OBJETO = '(?:lo|los|la|las|o|os|a|as)';
+const ANTES_VERBAL = [
+  'te|le|les|se|nos|que|nós',
+  `(?:ya|já)(?: ${ARTICULO_OBJETO})?`,
+  `(?:no|não|nunca|cuando|quando)(?: ${ARTICULO_OBJETO})?`,
+  `si ${ARTICULO_OBJETO}`,
+  'en más|quanto mais',
+  '(?:podemos|podamos|queremos|debemos),',
+].join('|');
+// Detrás: lo que sólo sigue a un verbo. «a» y «o» quedan fuera («Demos a tu medida», «demos o videos»).
+const DESPUES_VERBAL = [
+  'un|una|um|uma|el|la|los|las|lo|gracias|graças|baixa|conta|comienzo|início',
+  'de (?:alta|baja|baixa)',
+  'por (?:perdid|entreg|hech|feit|sentad|terminad)\\p{L}*',
+  'as boas|os parabéns',
+].join('|');
+const DEMOS = `(?<!(?<!\\p{L})(?:${ANTES_VERBAL}) )demos(?!${HUECO}(?:${DESPUES_VERBAL})(?!\\p{L}))`;
 // Dentro de una dirección: un paréntesis que cierra sin haber abierto la termina.
 const DIRECCION = 'https?:\\/\\/(?:[^\\s"\'<>()]|\\([^\\s"\'<>()]*\\)|\\()*';
 export const PALABRA =
-  `(?<![\\p{L}\\p{N}_])(?:${VERBO}${DEMOS}|demo|ejemplos?|exemplos?|examples?)` +
+  `(?<![\\p{L}\\p{N}_])(?:${DEMOS}|demo|ejemplos?|exemplos?|examples?)` +
   `(?<!${DIRECCION})(?![\\p{L}\\p{N}_])`;
+
+/** Saca la cursiva o negrita de guion bajo pegada a un rótulo («_Ejemplo_:»): el guion bajo cuenta como letra. */
+const CURSIVA = /(?<![\p{L}\p{N}_])(_{1,2})((?:demos?|ejemplos?|exemplos?|examples?)[:：]?)\1(?![\p{L}\p{N}_])/giu;
+export const sinCursiva = (s: string) => s.replace(CURSIVA, (_m, g: string, palabra: string) => `${'*'.repeat(g.length)}${palabra}${'*'.repeat(g.length)}`);
