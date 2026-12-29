@@ -16,6 +16,7 @@
     "headline_c": "Vos trabajás. Zymplo cobra.",
     "rotate": [
       "Zymplo cobra por vos",
+      "Zymplo prepara la factura en el chat",
       "Zymplo anota el turno",
       "Zymplo te dice cuánto entró"
     ],
@@ -41,14 +42,14 @@
       }
     ],
     "live_activity": [],
-    "live_counter_label": "",
+    "live_counter_label": "cobrado hoy",
     "joined_today_label": "se sumaron hoy",
     "founding_label": "Founding members · lugares restantes",
     "founding_perk": "−20% de por vida",
     "referral_banner": "🎁 Invita 3 amigos · llevate Pro gratis 1 año",
     "share_label": "Compartir",
     "challenge_label": "#ZymploChallenge",
-    "watch_demo": "Ver demo · 90s",
+    "watch_demo": "Ver ejemplo · 90s",
     "scan_label": "Escanea",
     "scan_on_phone": "con tu celular",
     "vs_label": "Por qué Zymplo gana",
@@ -79,6 +80,24 @@
           ]
         },
         {
+          "feature": "La IA te prepara la factura",
+          "values": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "feature": "Prepara la factura para el Monotributo",
+          "values": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        {
           "feature": "Agenda + recordatorios IA",
           "values": [
             true,
@@ -104,6 +123,15 @@
             true,
             true
           ]
+        },
+        {
+          "feature": "Lleva la cuenta de quién te debe",
+          "values": [
+            true,
+            true,
+            false,
+            false
+          ]
         }
       ],
       "disclaimer": "Las marcas mencionadas son propiedad de sus respectivos titulares. Comparación basada en información pública disponible. Fines informativos · sin denigración ni asociación comercial implícita.",
@@ -112,13 +140,18 @@
     "headline_d": "Vos hacés el trabajo. Zymplo lo cierra.",
     "subline_d": "Vos arreglás la instalación, cortás el pelo, destapás la cañería. De llevar los cobros se encarga Zymplo.",
     "cta_primary_v2": "Escribile a Zymplo en WhatsApp",
-    "cta_demo_v2": "Ver demo · 47s",
+    "cta_demo_v2": "Ver ejemplo · 47s",
     "fomo_bar": "Acceso anticipado · sé de los primeros negocios en Zymplo",
     "superpowers": [
       {
         "icon": "💰",
         "title": "Cobra por vos",
         "desc": "Anota cada cobro y te dice quién te debe"
+      },
+      {
+        "icon": "📄",
+        "title": "Prepara la factura",
+        "desc": "Te la deja lista en el chat"
       },
       {
         "icon": "📊",
@@ -191,6 +224,11 @@
         "from": "bot",
         "text": "✅ Cobro de Roberto registrado · $ 120.000 · queda pendiente hasta que te pague",
         "time": "13:45"
+      },
+      {
+        "from": "bot",
+        "text": "🧾 Cuando Roberto te pague, avisame y te preparo la factura",
+        "time": "14:32"
       },
       {
         "from": "user",
@@ -282,7 +320,7 @@
   "chat": {
     "title": "Mira cómo funciona",
     "online": "en línea",
-    "demo_label": "demo · 90s",
+    "demo_label": "ejemplo · 90s",
     "persona_intro": "{name}, {role}, conversa con Zymplo como si fuera su secretaria.",
     "placeholder": "Mensaje",
     "messages": [
@@ -293,6 +331,14 @@
       {
         "from": "bot",
         "text": "¡Anotado! ✅ $480 de María."
+      },
+      {
+        "from": "user",
+        "text": "¿Me preparás la factura?"
+      },
+      {
+        "from": "bot",
+        "text": "Listo, la factura de María está preparada 🧾"
       }
     ]
   },
@@ -303,6 +349,11 @@
         "icon": "💰",
         "title": "Cobra por vos",
         "desc": "Anota cada cobro y te dice quién te debe guita."
+      },
+      {
+        "icon": "🧾",
+        "title": "Prepara la factura",
+        "desc": "Te la deja lista en el chat, para mandarla."
       },
       {
         "icon": "📊",
@@ -330,6 +381,7 @@
       "Gastos",
       "Ingresos",
       "Resúmenes",
+      "Preparar facturas",
       "Pagos",
       "Cobros",
       "Impuestos",
@@ -362,15 +414,18 @@
     "cta_secondary": "Conocer más",
     "features_free": [
       "100 mensajes/mes",
-      "5 cobros"
+      "5 cobros",
+      "1 factura preparada"
     ],
     "features_starter": [
       "500 mensajes/mes",
-      "20 cobros"
+      "20 cobros",
+      "10 facturas preparadas"
     ],
     "features_pro": [
       "1500 mensajes/mes",
       "Cobros ilimitados",
+      "Facturas preparadas sin límite",
       "Recordatorios IA"
     ],
     "features_gold": [
@@ -475,6 +530,14 @@
       {
         "icon": "🌎",
         "text": "13 países · Portugal, pronto · 3 idiomas"
+      },
+      {
+        "icon": "🧾",
+        "text": "Prepara la factura"
+      },
+      {
+        "icon": "📱",
+        "text": "También en la app, para iPhone y Android"
       }
     ]
   },
@@ -594,6 +657,14 @@
         "quote": "Es re fácil, viste. Solo conversar.",
         "metric": "+$420k ARS/mes",
         "color": "#F59E0B"
+      },
+      {
+        "initials": "ZY",
+        "name_short": "Tu nombre",
+        "role": "Tu oficio · tu ciudad",
+        "quote": "Este lugar es para tu historia con Zymplo.",
+        "metric": "Tu resultado",
+        "color": "#F59E0B"
       }
     ],
     "subline_v2": "En WhatsApp y en la app · sin registro.",
@@ -605,7 +676,9 @@
     "link_developers": "Devs",
     "link_community": "Comunidad",
     "legal_compliance": "Cumplimiento",
-    "legal_delete_account": "Eliminar cuenta"
+    "legal_delete_account": "Eliminar cuenta",
+    "legal_name_br": "Zymplo Brasil LTDA · Brasil",
+    "legal_name_full": "Zymplo Inc. (Estados Unidos) · Zymplo Brasil LTDA (Brasil)"
   },
   "how_it_works": {
     "eyebrow": "Así funciona",

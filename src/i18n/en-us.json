@@ -16,6 +16,7 @@
     "headline_c": "You do the work. Zymplo collects.",
     "rotate": [
       "Zymplo collects for you",
+      "Zymplo prepares the invoice in chat",
       "Zymplo books the appointment",
       "Zymplo tells you what came in"
     ],
@@ -41,14 +42,14 @@
       }
     ],
     "live_activity": [],
-    "live_counter_label": "",
+    "live_counter_label": "collected today",
     "joined_today_label": "joined today",
     "founding_label": "Founding members · spots left",
     "founding_perk": "−20% for life",
     "referral_banner": "🎁 Invite 3 friends · get Pro free for 1 year",
     "share_label": "Share",
     "challenge_label": "#ZymploChallenge",
-    "watch_demo": "Watch demo · 90s",
+    "watch_demo": "See an example · 90s",
     "scan_label": "Scan",
     "scan_on_phone": "on your phone",
     "vs_label": "Why Zymplo wins",
@@ -79,6 +80,24 @@
           ]
         },
         {
+          "feature": "AI prepares your invoice",
+          "values": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "feature": "Prepares the invoice for your tax records",
+          "values": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        {
           "feature": "AI schedule + reminders",
           "values": [
             true,
@@ -104,6 +123,15 @@
             true,
             true
           ]
+        },
+        {
+          "feature": "Keeps track of who owes you",
+          "values": [
+            true,
+            true,
+            false,
+            false
+          ]
         }
       ],
       "disclaimer": "Trademarks mentioned are property of their respective owners. Comparison based on publicly available information. For informational purposes only · no denigration or commercial association implied.",
@@ -112,13 +140,18 @@
     "headline_d": "You do the job. Zymplo closes it.",
     "subline_d": "You fix the wiring, cut the hair, stop the leak. Keeping track of who owes you is Zymplo's job.",
     "cta_primary_v2": "Message Zymplo on WhatsApp",
-    "cta_demo_v2": "Watch demo · 47s",
+    "cta_demo_v2": "See an example · 47s",
     "fomo_bar": "Early access · be one of the first businesses on Zymplo",
     "superpowers": [
       {
         "icon": "💰",
         "title": "Collects for you",
         "desc": "Logs every charge, tells you who owes you"
+      },
+      {
+        "icon": "📄",
+        "title": "Prepares the invoice",
+        "desc": "Leaves it ready in the chat"
       },
       {
         "icon": "📊",
@@ -191,6 +224,11 @@
         "from": "bot",
         "text": "✅ Roberto's charge is logged · $380 · pending until he pays",
         "time": "1:45 PM"
+      },
+      {
+        "from": "bot",
+        "text": "🧾 When Roberto pays you, let me know and I'll prepare the invoice",
+        "time": "14:32"
       },
       {
         "from": "user",
@@ -282,7 +320,7 @@
   "chat": {
     "title": "See how it works",
     "online": "online",
-    "demo_label": "demo · 90s",
+    "demo_label": "example · 90s",
     "persona_intro": "{name}, {role}, chats with Zymplo as if it were their personal secretary.",
     "placeholder": "Message",
     "messages": [
@@ -293,6 +331,14 @@
       {
         "from": "bot",
         "text": "Logged! ✅ $480 from Maria."
+      },
+      {
+        "from": "user",
+        "text": "Can you prepare the invoice?"
+      },
+      {
+        "from": "bot",
+        "text": "Done, Maria's invoice is ready 🧾"
       }
     ]
   },
@@ -303,6 +349,11 @@
         "icon": "💰",
         "title": "Collects for you",
         "desc": "Logs every charge and tells you who owes you."
+      },
+      {
+        "icon": "🧾",
+        "title": "Prepares the invoice",
+        "desc": "Leaves it ready in the chat, for you to send."
       },
       {
         "icon": "📊",
@@ -363,15 +414,18 @@
     "cta_secondary": "Learn more",
     "features_free": [
       "100 messages/month",
-      "5 payments"
+      "5 payments",
+      "1 prepared invoice"
     ],
     "features_starter": [
       "500 messages/month",
-      "20 payments"
+      "20 payments",
+      "10 prepared invoices"
     ],
     "features_pro": [
       "1500 messages/month",
       "Unlimited payments",
+      "Unlimited prepared invoices",
       "AI reminders"
     ],
     "features_gold": [
@@ -476,6 +530,14 @@
       {
         "icon": "🌎",
         "text": "13 countries · Portugal coming soon · 3 languages"
+      },
+      {
+        "icon": "🧾",
+        "text": "Prepares your invoice"
+      },
+      {
+        "icon": "📱",
+        "text": "Also in the app for iPhone and Android"
       }
     ]
   },
@@ -595,6 +657,14 @@
         "quote": "Stupidly easy. Just chatting.",
         "metric": "+$2,700/mo",
         "color": "#F59E0B"
+      },
+      {
+        "initials": "ZY",
+        "name_short": "Your name",
+        "role": "Your trade · your city",
+        "quote": "This spot is for your story with Zymplo.",
+        "metric": "Your result",
+        "color": "#F59E0B"
       }
     ],
     "subline_v2": "On WhatsApp and in the app · no signup.",
@@ -606,7 +676,9 @@
     "link_developers": "Developers",
     "link_community": "Community",
     "legal_compliance": "Compliance",
-    "legal_delete_account": "Delete account"
+    "legal_delete_account": "Delete account",
+    "legal_name_br": "Zymplo Brasil LTDA · Brazil",
+    "legal_name_full": "Zymplo Inc. (United States) · Zymplo Brasil LTDA (Brazil)"
   },
   "how_it_works": {
     "eyebrow": "How it works",

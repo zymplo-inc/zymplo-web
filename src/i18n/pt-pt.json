@@ -16,6 +16,7 @@
     "headline_c": "Tu trabalhas. A Zymplo cobra.",
     "rotate": [
       "A Zymplo cobra por ti",
+      "A Zymplo prepara a fatura no chat",
       "A Zymplo anota o horário",
       "A Zymplo diz-te quanto entrou"
     ],
@@ -41,14 +42,14 @@
       }
     ],
     "live_activity": [],
-    "live_counter_label": "",
+    "live_counter_label": "cobrado hoje",
     "joined_today_label": "se juntaram hoje",
     "founding_label": "Founding members · vagas restantes",
     "founding_perk": "−20% de por vida",
     "referral_banner": "🎁 Convida 3 amigos · ganha Pro grátis 1 ano",
     "share_label": "Compartilhar",
     "challenge_label": "#ZymploChallenge",
-    "watch_demo": "Ver demo · 90s",
+    "watch_demo": "Ver exemplo · 90s",
     "scan_label": "Escaneie",
     "scan_on_phone": "no celular",
     "vs_label": "Por que Zymplo > resto",
@@ -79,6 +80,24 @@
           ]
         },
         {
+          "feature": "A IA prepara-te a fatura",
+          "values": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        {
+          "feature": "Prepara a fatura para as Finanças · NIF",
+          "values": [
+            true,
+            true,
+            false,
+            false
+          ]
+        },
+        {
           "feature": "Agenda + lembretes inteligentes",
           "values": [
             true,
@@ -104,6 +123,15 @@
             true,
             true
           ]
+        },
+        {
+          "feature": "Regista quem te deve",
+          "values": [
+            true,
+            true,
+            false,
+            false
+          ]
         }
       ],
       "disclaimer": "As marcas mencionadas são propriedade dos respectivos titulares. Comparação baseada em informação pública disponível. Tem fins informativos · sem denigração nem associação comercial implícita.",
@@ -112,13 +140,18 @@
     "headline_d": "Tu fazes o serviço. A Zymplo fecha.",
     "subline_d": "Tu fazes a instalação, cortas o cabelo, reparas a fuga. Tratar das cobranças é com a Zymplo.",
     "cta_primary_v2": "Chamar a Zymplo no WhatsApp",
-    "cta_demo_v2": "Ver demo · 47s",
+    "cta_demo_v2": "Ver exemplo · 47s",
     "fomo_bar": "Acesso antecipado · seja um dos primeiros negócios na Zymplo",
     "superpowers": [
       {
         "icon": "💰",
         "title": "Cobra por ti",
         "desc": "Regista cada cobrança e diz-te quem te deve"
+      },
+      {
+        "icon": "📄",
+        "title": "Prepara a fatura",
+        "desc": "Deixa a fatura pronta no chat"
       },
       {
         "icon": "📊",
@@ -191,6 +224,11 @@
         "from": "bot",
         "text": "✅ Cobrança do Roberto registada · € 380 · fica pendente até ele pagar",
         "time": "13:45"
+      },
+      {
+        "from": "bot",
+        "text": "🧾 Quando o Roberto te pagar, avisa-me e preparo a fatura",
+        "time": "14:32"
       },
       {
         "from": "user",
@@ -282,7 +320,7 @@
   "chat": {
     "title": "Veja como funciona",
     "online": "online",
-    "demo_label": "demo · 90s",
+    "demo_label": "exemplo · 90s",
     "persona_intro": "{name}, {role}, conversa com a Zymplo como se fosse sua secretária.",
     "placeholder": "Mensagem",
     "messages": [
@@ -293,6 +331,14 @@
       {
         "from": "bot",
         "text": "Anotei! ✅ €480 de Maria — venda registrada."
+      },
+      {
+        "from": "user",
+        "text": "Podes preparar a fatura?"
+      },
+      {
+        "from": "bot",
+        "text": "Pronto, a fatura da Maria está preparada 🧾"
       }
     ]
   },
@@ -303,6 +349,11 @@
         "icon": "💰",
         "title": "Cobra por ti",
         "desc": "Regista cada cobrança e diz-te quem te deve."
+      },
+      {
+        "icon": "🧾",
+        "title": "Prepara a fatura",
+        "desc": "Deixa a fatura pronta no chat, para enviares."
       },
       {
         "icon": "📊",
@@ -330,8 +381,10 @@
       "Gastos",
       "Receitas",
       "Resumos",
+      "Preparar faturas",
       "Pagamentos",
       "Cobranças",
+      "Impostos",
       "Moeda",
       "Cripto",
       "Áudio",
@@ -358,18 +411,21 @@
     "gold_label": "Equipo",
     "month": "/mês",
     "popular": "Mais popular",
-    "cta_secondary": "",
+    "cta_secondary": "Saber mais",
     "features_free": [
       "100 mensagens/mês",
-      "5 cobranças"
+      "5 cobranças",
+      "1 fatura preparada"
     ],
     "features_starter": [
       "500 mensagens/mês",
-      "20 cobranças"
+      "20 cobranças",
+      "10 faturas preparadas"
     ],
     "features_pro": [
       "1500 mensagens/mês",
       "Cobranças ilimitadas",
+      "Faturas preparadas sem limite",
       "Lembretes IA"
     ],
     "features_gold": [
@@ -472,6 +528,14 @@
         "quote": "É absurdo de fácil. Só conversa.",
         "metric": "+€ 2.700/mo",
         "color": "#F59E0B"
+      },
+      {
+        "initials": "ZY",
+        "name_short": "O teu nome",
+        "role": "O teu ofício · a tua cidade",
+        "quote": "Este espaço é para a tua história com a Zymplo.",
+        "metric": "O teu resultado",
+        "color": "#F59E0B"
       }
     ],
     "subline_v2": "No WhatsApp e no app · sem cadastro.",
@@ -555,6 +619,10 @@
       {
         "icon": "🇧🇷",
         "text": "Feito para Portugal · em breve"
+      },
+      {
+        "icon": "🧾",
+        "text": "Prepara a fatura"
       },
       {
         "icon": "🌎",
