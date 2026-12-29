@@ -338,7 +338,7 @@ const piezas: { destino: string; deEspanol: boolean }[] = [];
 for (const archivo of recorrer(ORIGEN)) {
   const rel = aPosix(relative(ORIGEN, archivo));
   const [primero, ...resto] = rel.split('/');
-  if (['404', '404.html', '_not-found', 'sitemap.xml', 'robots.txt'].includes(primero)) continue;
+  if (['404', '404.html', '_not-found', 'sitemap.xml', 'robots.txt', 'rubros.json'].includes(primero)) continue;
   // De la exportación en voseo, en todos los sitios sólo va su `_next/`; su `es/` se compara aparte (grupo 5).
   if (primero === 'voseo') {
     if (resto[0] === '_next') piezas.push({ destino: resto.join('/'), deEspanol: false });
