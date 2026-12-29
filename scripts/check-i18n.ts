@@ -74,6 +74,14 @@ for (const [archivo, claves] of diccionarios) {
   }
 }
 
+// Una excepción cuya clave ya no existe es una entrada muerta: se saca de la lista.
+for (const entrada of Object.keys(YA_ESTABAN)) {
+  const [archivo, clave] = entrada.split(':');
+  if (!diccionarios.find(([f]) => f === archivo)?.[1].has(clave)) {
+    promesas.push(`YA_ESTABAN nombra una clave que no existe: ${entrada}`);
+  }
+}
+
 if (Object.keys(YA_ESTABAN).length > TOPE_YA_ESTABAN) {
   promesas.push(`la lista YA_ESTABAN creció: ${Object.keys(YA_ESTABAN).length} (tope ${TOPE_YA_ESTABAN})`);
 }
