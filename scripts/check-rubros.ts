@@ -11,11 +11,18 @@
  * `herramientas/v2/verificacion/controlar_rubros.mjs` del código fuente de la web; acá se mira lo que de verdad quedó publicado.
  *
  * Si algo no se puede leer (una portada sin carga de rubros, un archivo que falta) termina con error: un 0 sin leer nada no es un 0.
+ * Además sigue los enlaces, en cada idioma y en cada portada de país (`portales-rubros.ts`):
+ *   4. cada rubro del directorio lleva a SU página en `dist/`: la dirección que la web arma con `"pagina"` de la carga (ni la portada ni un
+ *      404), en el idioma de la portada, y no hay páginas de rubro de más;
+ *   5. la cifra que se ve en la primera pantalla («+N rubros») es la cantidad de rubros menos las sugerencias que están a la vista.
+ *
  * Prueba de rotura: `RUBROS_QUITAR=<id> tsx scripts/check-rubros.ts` borra ese rubro de lo que se mide y tiene que salir 1;
- * `RUBROS_SOBRAN=<id>` suma uno que no está en el CSV y también tiene que salir 1.
+ * `RUBROS_SOBRAN=<id>` suma uno que no está en el CSV y también tiene que salir 1; `RUBROS_ROMPER=<id>` hace que su enlace
+ * vaya a la portada, y también tiene que salir 1.
  */
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { PORTALES, carpetaDeRubro } from './portales-rubros';
 
 const DIST = join(process.cwd(), 'dist');
 const ESPERADO = JSON.parse(readFileSync(join(process.cwd(), 'scripts', 'rubros-267.json'), 'utf8')) as { filas: number; rubros: { id: string; caso: string }[] };
@@ -30,6 +37,7 @@ const PAGINAS: { nombre: string; ruta: string; idioma: 'es' | 'pt' | 'en' }[] = 
 const LARGO_MAXIMO = 28;
 const quitar = process.env.RUBROS_QUITAR ?? '';
 const sobran = process.env.RUBROS_SOBRAN ?? '';
+const romper = process.env.RUBROS_ROMPER ?? '';
 
 // Un rubro dentro de la carga de React del HTML: las comillas vienen escapadas (`\"`).
 const RUBRO = /\\"id\\":\\"([a-z0-9-]+)\\",\\"n\\":\\"((?:(?!\\").)*?)\\",\\"caso\\":\\"([a-z-]+)\\",\\"b\\":\\"((?:(?!\\").)*?)\\"/g;
@@ -87,11 +95,58 @@ for (const pagina of PAGINAS) {
   porIdioma[pagina.idioma] = Math.max(porIdioma[pagina.idioma] ?? 0, ids.size);
 }
 
+// 4 y 5 · Cada rubro lleva a su página, y la cifra que se ve es la de los rubros.
+const PAGINA_DE_LA_CARGA = /\\"pagina\\":\\"(\/[a-z-]+\/)\\"/;
+const CIFRA = /\+(\d+)(?:<!-- -->)? (?:rubros|ramos|trades)\b/g;
+const LANG: Record<string, RegExp> = { es: /<html lang="es(?:-[A-Z]{2})?"/, pt: /<html lang="pt(?:-[A-Z]{2})?"/, en: /<html lang="en(?:-[A-Z]{2})?"/ };
+let seguidos = 0;
+let llegan = 0;
+let cifras = 0;
+const enOrden = new Set(idsEsperados);
+for (const p of PORTALES) {
+  const ruta = join(DIST, p.portada);
+  if (!existsSync(ruta)) {
+    problemas.push(`${p.portada}: no existe en dist/ (no se pudo medir)`);
+    continue;
+  }
+  const html = readFileSync(ruta, 'utf8');
+  const ids = new Set([...html.matchAll(RUBRO)].map((m) => m[1]));
+  const faltan = idsEsperados.filter((i) => !ids.has(i));
+  if (ids.size !== enOrden.size || faltan.length) problemas.push(`${p.portada}: el directorio trae ${ids.size} rubros y faltan ${faltan.length} del CSV`);
+  const base = html.match(PAGINA_DE_LA_CARGA)?.[1];
+  if (!base) {
+    problemas.push(`${p.portada}: la carga no dice dónde están las páginas de los rubros`);
+    continue;
+  }
+  const sinEnlace: string[] = [];
+  for (const id of ids) {
+    seguidos++;
+    // La dirección que arma la web al tocar, vista desde la raíz del dominio de esa portada.
+    const enlace = id === romper ? '/' : `/${p.prefijo}${base.slice(1)}${id}/`;
+    const archivo = join(DIST, p.anfitrion, enlace.slice(1), 'index.html');
+    const pagina = enlace !== '/' && existsSync(archivo) ? readFileSync(archivo, 'utf8') : '';
+    if (archivo === join(DIST, carpetaDeRubro(p, id), 'index.html') && pagina.includes(`data-rubro="${id}"`) && LANG[p.idioma].test(pagina)) llegan++;
+    else sinEnlace.push(`${id} → ${enlace}`);
+  }
+  if (sinEnlace.length) problemas.push(`${p.portada}: ${sinEnlace.length} rubros no llegan a su página (${sinEnlace.slice(0, 4).join(', ')})`);
+  const carpeta = join(DIST, p.anfitrion, p.prefijo, 'rubros');
+  const escritas = existsSync(carpeta) ? readdirSync(carpeta).length : 0;
+  if (escritas !== ids.size) problemas.push(`${p.portada}: hay ${escritas} páginas de rubro y ${ids.size} rubros en el directorio`);
+  // La cifra visible: «+N rubros» más las sugerencias a la vista son todos los rubros.
+  const visibles = html.replace(/<script\b[\s\S]*?<\/script>/g, '');
+  const sugeridas = visibles.match(/<ul\b[^>]*data-portada-ejemplos[\s\S]*?<\/ul>/)?.[0].match(/data-actividad="/g)?.length ?? 0;
+  const dichas = [...visibles.matchAll(CIFRA)].map((m) => Number(m[1]));
+  if (!sugeridas || !dichas.length) problemas.push(`${p.portada}: no se pudo medir la cifra (${dichas.length} cifras, ${sugeridas} sugerencias)`);
+  else if (dichas.some((n) => n + sugeridas !== ids.size)) problemas.push(`${p.portada}: dice +${dichas.join(', +')} con ${sugeridas} a la vista y el directorio tiene ${ids.size}`);
+  else cifras++;
+}
+
 if (problemas.length) {
-  console.error('❌ check-rubros: los rubros publicados no son los 267 del CSV');
+  console.error('❌ check-rubros: los rubros publicados no son los del CSV, no llegan a su página o la cifra no es la suya');
   for (const p of problemas.slice(0, 40)) console.error(`   - ${p}`);
   if (problemas.length > 40) console.error(`   … y ${problemas.length - 40} más`);
   process.exit(1);
 }
+console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${PORTALES.length} portadas) · cifra igual al directorio en ${cifras} de ${PORTALES.length}`);
 console.log(`✅ check-rubros: 267 rubros en cada portada (${PAGINAS.length} páginas · es ${porIdioma.es} · pt ${porIdioma.pt} · en ${porIdioma.en}), ids iguales a lote-267.csv, casos iguales, nombres de hasta ${LARGO_MAXIMO} letras`);
 for (const r of resumen) console.log(`   ${r}`);

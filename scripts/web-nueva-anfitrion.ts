@@ -76,7 +76,7 @@ export const GUION_DEL_ANFITRION = [
   `var o=${JSON.stringify(IDIOMA_DEL_PAIS)}[c];if(!o)return;`,
   `var R="${RUTAS_DE_LA_WEB.join('|')}";`,
   // La ruta sin prefijo (`/`, `/zybiz/`, con `?consulta` o `#ancla`) y la de un idioma con prefijo (`/pt/`, `/en/zybiz/`).
-  'var P=new RegExp("^\\\\/((?:"+R+")\\\\/)?([?#].*)?$"),Q=new RegExp("^\\\\/(pt|en)\\\\/((?:"+R+")\\\\/)?([?#].*)?$");',
+  'var P=new RegExp("^\\\\/((?:"+R+"|rubros\\\\/[a-z0-9-]+)\\\\/)?([?#].*)?$"),Q=new RegExp("^\\\\/(pt|en)\\\\/((?:"+R+")\\\\/)?([?#].*)?$");',
   'var f=function(v){try{',
   'var t=v.target,a=t&&t.closest?t.closest("a[href]"):null;if(!a)return;',
   // Una sola regla por tipo de enlace, que depende SÓLO del atributo `hreflang` y del `href` original, nunca del `href` ya corregido: el mismo
