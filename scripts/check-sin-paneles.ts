@@ -17,7 +17,8 @@ import { PANELES_DE_MUESTRA } from '../src/data/paneles-de-muestra';
 
 const RAIZ = process.cwd();
 const DIST = join(RAIZ, 'dist');
-const INGRESO = 'app/login/index.html';
+// La pantalla de ingreso, en sus tres idiomas.
+const INGRESOS = new Set(['app/login/index.html', 'pt/app/login/index.html', 'en/app/login/index.html']);
 const CON_PERSONAS_DECLARADAS = ['src/pages/index.astro', 'src/layouts/CountryLayout.astro'];
 const CIFRA_FIJA = /(?:₲|R\$|US\$|S\/|\$|€|Gs\.?)\s?\d|\d\s?(?:%|₲|€)|\b\d{1,2}:\d{2}\b|\b\d{1,3}(?:\.\d{3})+\b/;
 
@@ -67,7 +68,7 @@ for (const ruta of redirecciones) {
 for (const { ruta, html } of paginas) {
   const texto = textoVisible(html);
   if (/(?:^|\/)app\//.test(ruta)) {
-    if (ruta !== INGRESO && !redirecciones.has(ruta)) problemas.push(`${ruta}: página bajo /app/ que no está permitida`);
+    if (!INGRESOS.has(ruta) && !redirecciones.has(ruta)) problemas.push(`${ruta}: página bajo /app/ que no está permitida`);
     const cifra = texto.match(CIFRA_FIJA);
     if (cifra && !redirecciones.has(ruta)) problemas.push(`${ruta}: cifra fija bajo /app/ («${cifra[0]}»)`);
   }

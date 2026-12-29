@@ -18,5 +18,7 @@ const cabecera = [
   '# Generado por scripts/escribir-redirects.ts desde src/data/paginas-viejas.ts. No se edita a mano.',
   '# Páginas de la web vieja (precios, arranque y 28 oficios por país) → portada del país, 301.',
 ];
-writeFileSync(join(process.cwd(), 'public', '_redirects'), `${[...cabecera, ...lineas, '# Paneles de muestra que había bajo /app/ (src/data/paneles-de-muestra.ts) → inicio, 301.', ...deLosPaneles].join('\n')}\n`);
-console.log(`escribir-redirects: ${lineas.length + deLosPaneles.length} redirecciones 301 en public/_redirects`);
+// Material interno de campaña (interno/social/): no se publica.
+const deLoInterno = ['/social', '/social/*'].map((o) => `${o} / 301`);
+writeFileSync(join(process.cwd(), 'public', '_redirects'), `${[...cabecera, ...lineas, '# Paneles de muestra que había bajo /app/ (src/data/paneles-de-muestra.ts) → inicio, 301.', ...deLosPaneles, '# Material interno que no se publica → inicio, 301.', ...deLoInterno].join('\n')}\n`);
+console.log(`escribir-redirects: ${lineas.length + deLosPaneles.length + deLoInterno.length} redirecciones 301 en public/_redirects`);

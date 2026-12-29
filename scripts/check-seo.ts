@@ -82,9 +82,6 @@ for (const origen of Object.keys(REDIRECTS_DE_PANELES)) ALIASES[origen.slice(1)]
 // pt/ colisiona con el slug de Portugal pero estas páginas viven en zymplo.com.
 const APEX_LANG_PREFIXES = ['en/legal/', 'pt/legal/'];
 
-// Deuda declarada (GSC 2026-08-07): experimentos sin canónica ni noindex.
-const NO_CANONICAL_OK = new Set(['social/', 'social/c/', 'social/c-radical/']);
-
 // Espejo del worker `zymplo-country-proxy` (leído del script vivo vía CF API
 // 2026-08-07): estas rutas se sirven desde la RAÍZ del build en CUALQUIER
 // subdominio de país, así que un link a ellas nunca se resuelve contra /{cc}/.
@@ -202,7 +199,7 @@ for (const file of walk(DIST)) {
   const canonical = html.match(/<link[^>]*rel="canonical"[^>]*href="([^"]*)"/i)?.[1];
   if (!canonical) {
     // Una página noindex no necesita canónica: Google no la va a indexar.
-    if (!noindex && !NO_CANONICAL_OK.has(dirPath)) errors.push(`${rel}: SIN canónica`);
+    if (!noindex) errors.push(`${rel}: SIN canónica`);
   } else if (canonical !== expected) errors.push(`${rel}: canónica ${canonical} ≠ ${expected}`);
 
   const hreflangs = [...html.matchAll(/<link[^>]*hreflang="([^"]*)"/gi)].map((m) => m[1]);
