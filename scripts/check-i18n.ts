@@ -1,0 +1,75 @@
+/**
+ * Candado de los diccionarios. Corre dentro de `npm run build`.
+ *
+ * Todo diccionario de `src/i18n/` tiene todas las claves de la unión de todos, y ningún valor vacío.
+ * Las listas cuentan por posición (`hero.rotate.3`): una lista más corta que la de otro diccionario es una clave que falta.
+ * Además: ningún valor dice «demo», «ejemplo», «exemplo» ni «example», y donde no hay ruta de emisión
+ * (es-ar, en-us, pt-pt · `PAISES_SIN_RUTA_DE_NOTA`) ningún valor nombra factura ni nota fiscal.
+ * Uso: tsx scripts/check-i18n.ts [carpeta]   (por defecto, src/i18n)
+ */
+import { readFileSync, readdirSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+
+const CARPETA = resolve(process.argv[2] ?? 'src/i18n');
+// Uno por país. Si se leen menos, el control estaría mirando de menos.
+const MINIMO = 14;
+
+// Palabra entera, sin distinguir mayúsculas: la web no lleva esos rótulos (D-WEB-DEMO-1).
+const ROTULO = /(?<![\p{L}\p{N}_])(demo|ejemplo|exemplo|example)(?![\p{L}\p{N}_])/iu;
+
+// Argentina, Estados Unidos y Portugal no tienen ruta de emisión (`src/data/alcanceHoy.ts`, D-C1751).
+const SIN_NOTA = ['es-ar.json', 'en-us.json', 'pt-pt.json'];
+const FACTURA = /factur|fatura|invoic|nota fiscal/i;
+// Lista cerrada: textos que ya estaban en la base y que no prometen emitir. Va el valor exacto, así
+// que cambiar el texto también pone rojo. Para agregar una hay que subir a la vista el tope de abajo.
+const YA_ESTABAN: Record<string, string> = {
+  // Pregunta del usuario sobre cuánto vendió (en la base, una posición antes en la lista).
+  'es-ar.json:hero.demo_lines.17.text': '¿Cuánto facturé hoy?',
+  // Preguntas del formulario sobre el negocio del visitante; Zymplo no ofrece nada ahí.
+  'es-ar.json:microbiz_score.label_billing': '¿Cuánto facturas al mes?',
+  'es-ar.json:microbiz_score.label_hours': 'Horas/semana cobrando o facturando?',
+  'en-us.json:microbiz_score.label_hours': 'Hours/week chasing or invoicing?',
+  'pt-pt.json:microbiz_score.label_billing': 'Quanto fatura por mês?',
+  'pt-pt.json:microbiz_score.label_hours': 'Horas/semana cobrando ou faturando?',
+};
+const TOPE_YA_ESTABAN = 6;
+
+const hojas = (valor: unknown, ruta = '', salida = new Map<string, unknown>()) => {
+  if (valor !== null && typeof valor === 'object') {
+    for (const [k, v] of Object.entries(valor)) hojas(v, ruta ? `${ruta}.${k}` : k, salida);
+  } else salida.set(ruta, valor);
+  return salida;
+};
+
+const diccionarios = readdirSync(CARPETA)
+  .filter((f) => f.endsWith('.json'))
+  .sort()
+  .map((f) => [f, hojas(JSON.parse(readFileSync(join(CARPETA, f), 'utf8')))] as const);
+const union = new Set(diccionarios.flatMap(([, claves]) => [...claves.keys()]));
+
+const faltan: string[] = [];
+const vacios: string[] = [];
+const rotulos: string[] = [];
+const promesas: string[] = [];
+for (const [archivo, claves] of diccionarios) {
+  for (const clave of union) if (!claves.has(clave)) faltan.push(`${archivo}: falta ${clave}`);
+  for (const [clave, valor] of claves) {
+    if (valor === null || (typeof valor === 'string' && !valor.trim())) vacios.push(`${archivo}: ${clave} está vacía`);
+    if (typeof valor !== 'string') continue;
+    if (ROTULO.test(valor)) rotulos.push(`${archivo}: ${clave} dice «${valor}»`);
+    if (SIN_NOTA.includes(archivo) && FACTURA.test(valor) && YA_ESTABAN[`${archivo}:${clave}`] !== valor) {
+      promesas.push(`${archivo}: ${clave} nombra factura donde no se emite: «${valor}»`);
+    }
+  }
+}
+
+if (Object.keys(YA_ESTABAN).length > TOPE_YA_ESTABAN) {
+  promesas.push(`la lista YA_ESTABAN creció: ${Object.keys(YA_ESTABAN).length} (tope ${TOPE_YA_ESTABAN})`);
+}
+
+if (diccionarios.length < MINIMO || faltan.length || vacios.length || rotulos.length || promesas.length) {
+  console.error(`\n🔴 check-i18n: ${diccionarios.length} diccionarios (mínimo ${MINIMO}) · ${union.size} claves en la unión · ${faltan.length} faltantes · ${vacios.length} vacías · ${rotulos.length} con rótulo · ${promesas.length} promesas de factura\n`);
+  for (const lista of [faltan, vacios, rotulos, promesas]) for (const e of lista.slice(0, 15)) console.error('  · ' + e);
+  process.exit(1);
+}
+console.log(`✅ check-i18n: ${diccionarios.length} diccionarios · ${union.size} claves cada uno · 0 faltantes · 0 vacías · 0 con rótulo · 0 promesas de factura`);

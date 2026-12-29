@@ -24,7 +24,7 @@
     "subline_premium": "Cobrança, nota preparada, agenda e DAS: a Zymplo faz e te avisa no WhatsApp.",
     "subline_bold": "A Zymplo cuida das suas cobranças. Você recupera seu tempo.",
     "trust": "Feito pra eletricista, encanador, cabeleireira",
-    "persona_badge": "exemplo",
+    "persona_badge": "um dia de trabalho",
     "subheadline_ai": "Você manda · a Zymplo faz · te avisa quando está feito",
     "cta_microcopy": "Grátis para sempre · começa no primeiro 'oi'",
     "stats": [
@@ -42,14 +42,14 @@
       }
     ],
     "live_activity": [],
-    "live_counter_label": "",
+    "live_counter_label": "recebido hoje",
     "joined_today_label": "se juntaram hoje",
     "founding_label": "Founding members · vagas restantes",
     "founding_perk": "−20% de por vida",
     "referral_banner": "🎁 Convida 3 amigos · ganha Pro grátis 1 ano",
     "share_label": "Compartilhar",
     "challenge_label": "#ZymploChallenge",
-    "watch_demo": "Ver demo · 90s",
+    "watch_demo": "Veja como funciona · 90 s",
     "scan_label": "Escaneie",
     "scan_on_phone": "no celular",
     "vs_label": "Por que Zymplo > resto",
@@ -140,7 +140,7 @@
     "headline_d": "Você faz o serviço. A Zymplo fecha.",
     "subline_d": "Você mexe com a fiação, corta o cabelo, conserta o vazamento. Quem cuida das cobranças é a Zymplo.",
     "cta_primary_v2": "Chamar a Zymplo no WhatsApp",
-    "cta_demo_v2": "Ver demo · 47s",
+    "cta_demo_v2": "Veja como funciona · 47 s",
     "fomo_bar": "Acesso antecipado · seja um dos primeiros negócios na Zymplo",
     "superpowers": [
       {
@@ -320,7 +320,7 @@
   "chat": {
     "title": "Veja como funciona",
     "online": "online",
-    "demo_label": "demo · 90s",
+    "demo_label": "em 90 segundos",
     "persona_intro": "{name}, {role}, conversa com a Zymplo como se fosse sua secretária.",
     "placeholder": "Mensagem",
     "messages": [
@@ -411,7 +411,7 @@
     "gold_label": "Equipo",
     "month": "/mês",
     "popular": "Mais popular",
-    "cta_secondary": "",
+    "cta_secondary": "Saber mais",
     "features_free": [
       "100 mensagens/mês",
       "5 cobranças",

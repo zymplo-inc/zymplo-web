@@ -24,7 +24,7 @@
     "subline_premium": "Cobros, factura preparada, agenda e impuestos: Zymplo lo hace y te avisa por WhatsApp.",
     "subline_bold": "Zymplo lleva tus cobros. Tú recuperas tu tiempo.",
     "trust": "Hecho para electricistas, fontaneros y peluqueras",
-    "persona_badge": "ejemplo",
+    "persona_badge": "un día de trabajo",
     "subheadline_ai": "Tú mandas · Zymplo hace · te avisa cuando está listo",
     "cta_microcopy": "Gratis para siempre · empieza con tu primer 'hola'",
     "stats": [
@@ -42,14 +42,14 @@
       }
     ],
     "live_activity": [],
-    "live_counter_label": "",
+    "live_counter_label": "cobrado hoy",
     "joined_today_label": "se sumaron hoy",
     "founding_label": "Founding members · lugares restantes",
     "founding_perk": "−20% de por vida",
     "referral_banner": "🎁 Invita 3 amigos · llevate Pro gratis 1 año",
     "share_label": "Compartir",
     "challenge_label": "#ZymploChallenge",
-    "watch_demo": "Ver demo · 90s",
+    "watch_demo": "Ver cómo funciona · 90 s",
     "scan_label": "Escanea",
     "scan_on_phone": "con tu celular",
     "vs_label": "Por qué Zymplo gana",
@@ -123,6 +123,15 @@
             true,
             true
           ]
+        },
+        {
+          "feature": "Lleva la cuenta de quién te debe",
+          "values": [
+            true,
+            true,
+            false,
+            false
+          ]
         }
       ],
       "disclaimer": "Las marcas mencionadas son propiedad de sus respectivos titulares. Comparación basada en información pública disponible. Fines informativos · sin denigración ni asociación comercial implícita.",
@@ -131,7 +140,7 @@
     "headline_d": "Tú haces el trabajo. Zymplo lo cierra.",
     "subline_d": "Tú arreglas la instalación, cortas el pelo, desatascas la tubería. De llevar los cobros se encarga Zymplo.",
     "cta_primary_v2": "Escríbele a Zymplo en WhatsApp",
-    "cta_demo_v2": "Ver demo · 47s",
+    "cta_demo_v2": "Ver cómo funciona · 47 s",
     "fomo_bar": "Acceso anticipado · sé de los primeros negocios en Zymplo",
     "superpowers": [
       {
@@ -311,7 +320,7 @@
   "chat": {
     "title": "Mira cómo funciona",
     "online": "en línea",
-    "demo_label": "demo · 90s",
+    "demo_label": "en 90 segundos",
     "persona_intro": "{name}, {role}, conversa con Zymplo como si fuera su secretaria.",
     "placeholder": "Mensaje",
     "messages": [
@@ -667,7 +676,9 @@
     "link_developers": "Devs",
     "link_community": "Comunidad",
     "legal_compliance": "Cumplimiento",
-    "legal_delete_account": "Eliminar cuenta"
+    "legal_delete_account": "Eliminar cuenta",
+    "legal_name_br": "Zymplo Brasil LTDA · Brasil",
+    "legal_name_full": "Zymplo Inc. (Estados Unidos) · Zymplo Brasil LTDA (Brasil)"
   },
   "how_it_works": {
     "eyebrow": "Así funciona",
