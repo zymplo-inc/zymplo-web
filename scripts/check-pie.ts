@@ -6,6 +6,10 @@
  * Las páginas de cookies, data-deletion, delete-account, support y dmca, que no identifican a las empresas en el
  * cuerpo, llevan antes del pie la línea que lleva a la Política de privacidad de su idioma.
  * Ninguna página puede salir bajo `testers/`: las hojas de pruebas nombran personas y no van en la web pública.
+ * Ninguna página dice `demo`, `ejemplo`, `exemplo` ni `example` (palabra entera) en el texto que se ve ni en
+ * `aria-label`, `title` o `alt`; tampoco las frases que React pinta después (JS y `.txt` de la web nueva).
+ * Tampoco dice «demostración», «demonstração» ni «demonstration», ni sus plurales, en ese mismo texto ni en el
+ * JSON-LD. La única excepción es el término contable «Demonstração de Resultados», por valor exacto y con tope.
  * Uso: tsx scripts/check-pie.ts [carpeta]   (por defecto, dist)
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -34,15 +38,59 @@ const LINEA: Record<string, [string, string]> = {
 };
 const idiomaDe = (html: string) => html.match(/<html\b[^>]*\blang="([a-z]{2})/i)?.[1].toLowerCase() ?? '';
 
+// Las webs no llevan rótulos de «ejemplo» ni de «demo» (regla del 19-dic).
+const PROHIBIDA = /(?<![\p{L}\p{N}_])(?:demo|ejemplo|exemplo|example)(?![\p{L}\p{N}_])/giu;
+// Lista cerrada de excepciones. Las seis son el «por ejemplo» de la prosa legal de cookies, que no rotula nada.
+// Cada frase vale sólo en las páginas de cookies y una vez por página. Agregar otra exige cambiar además el número.
+const EXCEPCIONES = [
+  'por país (por ejemplo', 'son varias; por ejemplo,',
+  'por país (por exemplo', 'são vários; por exemplo,',
+  'country pages (for example', 'there are several; for example,',
+];
+const PAGINA_CON_EXCEPCION = /(^|\/)legal\/cookies(\.html|\/index\.html)$/;
+// En el JS y en los `.txt` no hay marcado: se mira la palabra metida en una frase (con otra palabra al lado),
+// que es como aparece un texto y no como aparece un nombre técnico (`demo:`, `data-demo-escenario`).
+const EN_FRASE = /(?:\p{L} (?:demo|ejemplo|exemplo|example)(?![\p{L}\p{N}_:-])|(?<![\p{L}\p{N}_.-])(?:demo|ejemplo|exemplo|example) \p{L})/giu;
+const CARGA_DE_LA_WEB_NUEVA = /(^|\/)_next\/.*\.js$|\.txt$/;
+const NO_SON_PAGINAS = /(^|\/)(?:llms|robots|ai)\.txt$/;
+
+const DEMOSTRACION = /(?<![\p{L}\p{N}_])(?:demostraci(?:ón|ones)|demonstra(?:ção|ções)|demonstrations?)(?![\p{L}\p{N}_])/giu;
+// El estado contable, escrito así y en ningún otro caso. El tope es lo que hoy se publica: si sube, se decide.
+const TERMINO_CONTABLE = 'Demonstração de Resultados';
+const TOPE_CONTABLE = 16;
+
+/** Los valores de texto del JSON-LD de la página. Un bloque que no se puede leer se mira entero. */
+const delJsonLd = (crudo: string): string[] => {
+  const textos = (v: unknown): string[] =>
+    typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(textos) : [];
+  return [...crudo.matchAll(/<script\b[^>]*\btype\s*=\s*["']?application\/ld\+json\b[^>]*>([\s\S]*?)<\/script\s*>/gi)].flatMap((m) => {
+    try {
+      return textos(JSON.parse(m[1]));
+    } catch {
+      return [m[1]];
+    }
+  });
+};
+
+/** El texto que se ve y el de `aria-label`, `title` y `alt`, en trozos. */
+const loQueSeLee = (crudo: string): string[] => {
+  const html = crudo.replace(/<!--[\s\S]*?-->|<(script|style)\b[\s\S]*?<\/\1\s*>/gi, (m) => (m === '<!-- -->' ? '' : ' '));
+  const atributos: string[] = [];
+  const texto = html.replace(/<[a-zA-Z/!](?:[^>"']|"[^"]*"|'[^']*')*>/g, (etiqueta) => {
+    for (const m of etiqueta.matchAll(/\s(?:aria-label|title|alt)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi)) atributos.push(m[1] ?? m[2] ?? m[3]);
+    return '\n';
+  });
+  return [...texto.split('\n'), ...atributos].map((t) => t.replace(/\s+/g, ' '));
+};
+
 if (!existsSync(DIST)) {
   console.error(`check-pie: no existe ${DIST}`);
   process.exit(1);
 }
 
-const paginas = (dir: string): string[] =>
-  readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
-    e.isDirectory() ? paginas(join(dir, e.name)) : e.name.endsWith('.html') ? [join(dir, e.name)] : [],
-  );
+const archivos = (dir: string): string[] =>
+  readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? archivos(join(dir, e.name)) : [join(dir, e.name)]));
+const paginas = (dir: string): string[] => archivos(dir).filter((f) => f.endsWith('.html'));
 
 let conPie = 0;
 const sinRedes: string[] = [];
@@ -89,10 +137,45 @@ for (const archivo of paginas(DIST)) {
   if (ciudad) conCiudad.push(`${rel}: el pie trae una ciudad (${ciudad[0]})`);
 }
 
-const listas = [deTesters, sinRedes, conFiscal, conCiudad, legalSinPie, sinLinea];
+const conEjemplo: string[] = [];
+let exceptuadas = 0;
+let contables = 0;
+let cargas = 0;
+for (const archivo of archivos(DIST)) {
+  const rel = relative(DIST, archivo).replaceAll('\\', '/');
+  if (rel.endsWith('.html')) {
+    const crudo = readFileSync(archivo, 'utf8');
+    let trozos = loQueSeLee(crudo);
+    for (const t of [...trozos, ...delJsonLd(crudo)]) {
+      const partes = t.normalize('NFC').split(TERMINO_CONTABLE);
+      contables += partes.length - 1;
+      for (const m of partes.join(' ').matchAll(DEMOSTRACION)) conEjemplo.push(`${rel}: «${m[0]}» en «${t.trim().slice(0, 100)}»`);
+    }
+    if (PAGINA_CON_EXCEPCION.test(rel)) {
+      for (const frase of EXCEPCIONES) {
+        const i = trozos.findIndex((t) => t.includes(frase));
+        if (i < 0) continue;
+        trozos[i] = trozos[i].replace(frase, ' ');
+        exceptuadas++;
+      }
+    }
+    for (const t of trozos) for (const m of t.matchAll(PROHIBIDA)) conEjemplo.push(`${rel}: «${m[0]}» en «${t.trim().slice(0, 100)}»`);
+  } else if (CARGA_DE_LA_WEB_NUEVA.test(rel) && !NO_SON_PAGINAS.test(rel)) {
+    cargas++;
+    const s = readFileSync(archivo, 'utf8');
+    for (const m of s.matchAll(EN_FRASE)) conEjemplo.push(`${rel}: «${s.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\s+/g, ' ')}»`);
+  }
+}
+// Una excepción que nadie usa sobra, y una lista más larga es una decisión: las dos cosas se dicen.
+if (EXCEPCIONES.length !== 6) conEjemplo.push(`la lista de excepciones tiene ${EXCEPCIONES.length} frases y se fijó en 6`);
+if (exceptuadas === 0 || cargas === 0) conEjemplo.push(`el control mira de menos: ${exceptuadas} excepciones usadas, ${cargas} cargas de la web nueva`);
+
+if (contables > TOPE_CONTABLE) conEjemplo.push(`«${TERMINO_CONTABLE}» aparece ${contables} veces y el tope es ${TOPE_CONTABLE}`);
+
+const listas = [conEjemplo, deTesters, sinRedes, conFiscal, conCiudad, legalSinPie, sinLinea];
 if (conPie === 0 || conLinea < MINIMO_CON_LINEA || listas.some((l) => l.length)) {
-  console.error(`\n🔴 check-pie: ${conPie} páginas con pie · ${deTesters.length} bajo testers/ · ${sinRedes.length} sin TikTok, X o © 2027 · ${conFiscal.length} con número fiscal · ${conCiudad.length} con ciudad · ${legalSinPie.length} legales sin pie · ${sinLinea.length} de ${conLinea} sin la línea de privacidad (mínimo ${MINIMO_CON_LINEA} páginas)\n`);
+  console.error(`\n🔴 check-pie: ${conEjemplo.length} con «demo», «ejemplo», «demostración» o sus formas en otro idioma · ${conPie} páginas con pie · ${deTesters.length} bajo testers/ · ${sinRedes.length} sin TikTok, X o © 2027 · ${conFiscal.length} con número fiscal · ${conCiudad.length} con ciudad · ${legalSinPie.length} legales sin pie · ${sinLinea.length} de ${conLinea} sin la línea de privacidad (mínimo ${MINIMO_CON_LINEA} páginas)\n`);
   for (const lista of listas) for (const e of lista.slice(0, 15)) console.error('  · ' + e);
   process.exit(1);
 }
-console.log(`✅ check-pie: ${conPie} páginas con pie · todas con TikTok, X y © 2027 · 0 con número fiscal · 0 con ciudad · 0 legales sin pie · 0 bajo testers/ · ${conLinea} con la línea de privacidad`);
+console.log(`✅ check-pie: ${conPie} páginas con pie · todas con TikTok, X y © 2027 · 0 con número fiscal · 0 con ciudad · 0 legales sin pie · 0 bajo testers/ · ${conLinea} con la línea de privacidad · 0 rótulos de ejemplo o demo · 0 «demostración» (${contables} de ${TOPE_CONTABLE} del término contable) (${exceptuadas} excepciones de prosa legal, ${cargas} cargas de la web nueva miradas)`);
