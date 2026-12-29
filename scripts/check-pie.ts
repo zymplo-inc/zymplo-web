@@ -10,6 +10,8 @@
  * `aria-label`, `title` o `alt`; tampoco las frases que React pinta después (JS y `.txt` de la web nueva).
  * Tampoco dice «demostración», «demonstração» ni «demonstration», ni sus plurales, en ese mismo texto ni en el
  * JSON-LD. La única excepción es el término contable «Demonstração de Resultados», por valor exacto y con tope.
+ * Lo mismo vale en lo compilado, aunque no se vea: todos los `.js` y `.txt` y las cargas `<script>` de los HTML
+ * (ahí el término contable va sin tope). En los `.js` y `.txt` tampoco puede haber un texto que sea sólo «Demo».
  * Uso: tsx scripts/check-pie.ts [carpeta]   (por defecto, dist)
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -58,6 +60,19 @@ const DEMOSTRACION = /(?<![\p{L}\p{N}_])(?:demostraci(?:ón|ones)|demonstra(?:ç
 // El estado contable, escrito así y en ningún otro caso. El tope es lo que hoy se publica: si sube, se decide.
 const TERMINO_CONTABLE = 'Demonstração de Resultados';
 const TOPE_CONTABLE = 16;
+
+// El valor de texto «Demo» a secas, con mayúscula. En minúscula es un nombre técnico (`"data-section":"demo"`).
+const DEMO_SUELTO = /(["'])Demos?\\?\1/g;
+/** Deshace los `\uXXXX` y `\xXX`, para que una palabra escapada no pase. */
+const sinEscapes = (s: string) =>
+  s.replace(/\\+(?:u([0-9a-fA-F]{4})|x([0-9a-fA-F]{2}))/g, (_m, u, x) => String.fromCharCode(parseInt(u ?? x, 16))).normalize('NFC');
+/** Las «demostración» y sus formas en lo compilado, fuera del término contable. */
+const enLoCompilado = (rel: string, s: string): string[] => {
+  const limpio = sinEscapes(s).replaceAll(TERMINO_CONTABLE, ' ');
+  return [...limpio.matchAll(DEMOSTRACION)].map(
+    (m) => `${rel}: «${m[0]}» en lo compilado: «${limpio.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\s+/g, ' ')}»`,
+  );
+};
 
 /** Los valores de texto del JSON-LD de la página. Un bloque que no se puede leer se mira entero. */
 const delJsonLd = (crudo: string): string[] => {
@@ -146,6 +161,7 @@ for (const archivo of archivos(DIST)) {
   if (rel.endsWith('.html')) {
     const crudo = readFileSync(archivo, 'utf8');
     let trozos = loQueSeLee(crudo);
+    for (const m of crudo.matchAll(/<script\b(?![^>]*application\/ld\+json)[^>]*>([\s\S]*?)<\/script\s*>/gi)) conEjemplo.push(...enLoCompilado(rel, m[1]));
     for (const t of [...trozos, ...delJsonLd(crudo)]) {
       const partes = t.normalize('NFC').split(TERMINO_CONTABLE);
       contables += partes.length - 1;
@@ -160,10 +176,14 @@ for (const archivo of archivos(DIST)) {
       }
     }
     for (const t of trozos) for (const m of t.matchAll(PROHIBIDA)) conEjemplo.push(`${rel}: «${m[0]}» en «${t.trim().slice(0, 100)}»`);
-  } else if (CARGA_DE_LA_WEB_NUEVA.test(rel) && !NO_SON_PAGINAS.test(rel)) {
-    cargas++;
+  } else if (/\.(?:js|txt)$/.test(rel)) {
     const s = readFileSync(archivo, 'utf8');
-    for (const m of s.matchAll(EN_FRASE)) conEjemplo.push(`${rel}: «${s.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\s+/g, ' ')}»`);
+    conEjemplo.push(...enLoCompilado(rel, s));
+    for (const m of s.matchAll(DEMO_SUELTO)) conEjemplo.push(`${rel}: «${m[0]}» como texto suelto`);
+    if (CARGA_DE_LA_WEB_NUEVA.test(rel) && !NO_SON_PAGINAS.test(rel)) {
+      cargas++;
+      for (const m of s.matchAll(EN_FRASE)) conEjemplo.push(`${rel}: «${s.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\s+/g, ' ')}»`);
+    }
   }
 }
 // Una excepción que nadie usa sobra, y una lista más larga es una decisión: las dos cosas se dicen.
