@@ -49,6 +49,12 @@ const PAGINA_CON_EXCEPCION = /(^|\/)legal\/cookies(\.html|\/index\.html)$/;
 // En el JS y en los `.txt` no hay marcado: se mira la palabra metida en una frase (con otra palabra al lado),
 // que es como aparece un texto y no como aparece un nombre técnico (`demo:`, `data-demo-escenario`).
 const EN_FRASE = /(?:\p{L} (?:demo|ejemplo|exemplo|example)(?![\p{L}\p{N}_:-])|(?<![\p{L}\p{N}_.-])(?:demo|ejemplo|exemplo|example) \p{L})/giu;
+// Un rótulo de una sola palabra: la cadena entera es la palabra. No cuenta la clave (`"demo":`), y en
+// minúscula y sin puntuación sólo cuenta si va en una propiedad que se ve; lo demás es un nombre técnico.
+const PALABRA_SOLA = /(["'`])\s*(demo|ejemplo|exemplo|example)\s*([:.!?…]*)\s*\1(?!\s*:)/giu;
+const PROPIEDAD_VISIBLE = /(?<![\p{L}\p{N}_-])(?:label|title|children|aria-label|ariaLabel|alt|placeholder|text)["'`]?\s*:\s*\[?\s*$/u;
+const rotulosSueltos = (s: string) => [...s.matchAll(PALABRA_SOLA)].filter((m) =>
+  /^\p{Lu}/u.test(m[2]) || m[3] !== '' || PROPIEDAD_VISIBLE.test(s.slice(Math.max(0, m.index - 20), m.index)));
 const CARGA_DE_LA_WEB_NUEVA = /(^|\/)_next\/.*\.js$|\.txt$/;
 const NO_SON_PAGINAS = /(^|\/)(?:llms|robots|ai)\.txt$/;
 
@@ -136,7 +142,7 @@ for (const archivo of archivos(DIST)) {
   } else if (CARGA_DE_LA_WEB_NUEVA.test(rel) && !NO_SON_PAGINAS.test(rel)) {
     cargas++;
     const s = readFileSync(archivo, 'utf8');
-    for (const m of s.matchAll(EN_FRASE)) conEjemplo.push(`${rel}: «${s.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\s+/g, ' ')}»`);
+    for (const m of [...s.matchAll(EN_FRASE), ...rotulosSueltos(s)]) conEjemplo.push(`${rel}: «${s.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\s+/g, ' ')}»`);
   }
 }
 // Una excepción que nadie usa sobra, y una lista más larga es una decisión: las dos cosas se dicen.
