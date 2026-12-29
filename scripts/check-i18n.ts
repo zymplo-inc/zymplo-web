@@ -24,7 +24,8 @@ const ROTULO = /(?<![\p{L}\p{N}_])(demo|ejemplo|exemplo|example)(?![\p{L}\p{N}_]
 
 // Argentina, Estados Unidos y Portugal no tienen ruta de emisión (`src/data/alcanceHoy.ts`, D-C1751).
 const SIN_NOTA = ['es-ar.json', 'en-us.json', 'pt-pt.json'];
-const FACTURA = /factur|fatura|invoic|nota fiscal/i;
+// Raíces, para que entren también «faturei», «faturar» o «faturação».
+const FACTURA = /factur|fatur|invoic|nota fiscal/i;
 // Lista cerrada: textos que ya estaban en la base y que no prometen emitir. Va el valor exacto, así
 // que cambiar el texto también pone rojo. Para agregar una hay que subir a la vista el tope de abajo.
 const YA_ESTABAN: Record<string, string> = {
