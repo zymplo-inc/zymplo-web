@@ -1,4 +1,5 @@
 ---
+import PieViejas from '@components/Footer/PieViejas.astro';
 // Contenido legal ES · Borrado de datos (Data Deletion Instructions).
 //
 // Es la URL que pide el panel de Meta para el App Review de Instagram/Facebook
@@ -123,7 +124,4 @@ const { base } = Astro.props;
 <h2>Preguntas</h2>
 <p>Escribinos a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
 
-<footer>
-  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
-  <p><a href="/">Volver a zymplo.com</a> · <a href={`${base}/legal/privacy/`}>Política de privacidad</a> · <a href={`${base}/legal/delete-account/`}>Eliminar mi cuenta</a></p>
-</footer>
+<PieViejas idioma="es" base={base} />

@@ -1,4 +1,5 @@
 ---
+import PieViejas from '@components/Footer/PieViejas.astro';
 // Contenido legal ES · Cumplimiento normativo · copiado verbatim de src/pages/legal/compliance.astro
 export const meta = {
   title: 'Cumplimiento normativo · Zymplo',
@@ -102,7 +103,4 @@ const { base } = Astro.props;
   <li>Las notificaciones de retirada deben incluir los elementos del § 512(c)(3); contra-notificaciones según § 512(g)(3). Zymplo termina cuentas de infractores reincidentes en las circunstancias correspondientes (§ 512(i)).</li>
 </ul>
 
-<footer>
-  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Zymplo S.A. · RUC 80170149-0 · San Lorenzo PY</p>
-  <p><a href="/">Volver a zymplo.com</a> · <a href={`${base}/legal/privacy/`}>Privacidad</a> · <a href={`${base}/legal/terms/`}>Términos</a> · <a href={`${base}/legal/cookies/`}>Cookies</a> · <a href={`${base}/legal/delete-account/`}>Eliminar cuenta</a></p>
-</footer>
+<PieViejas idioma="es" base={base} />

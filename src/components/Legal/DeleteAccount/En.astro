@@ -1,4 +1,5 @@
 ---
+import PieViejas from '@components/Footer/PieViejas.astro';
 // EN legal content · Delete account · copied verbatim from src/pages/en/legal/delete-account.astro
 export const meta = {
   title: 'Delete my account · Zymplo',
@@ -69,7 +70,4 @@ const { base } = Astro.props;
 <h2>Questions</h2>
 <p><a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a></p>
 
-<footer>
-  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
-  <p><a href="/">Back to zymplo.com</a> · <a href={`${base}/legal/privacy/`}>Privacy Policy</a> · <a href={`${base}/legal/terms/`}>Terms</a></p>
-</footer>
+<PieViejas idioma="en" base={base} />

@@ -1,4 +1,5 @@
 ---
+import PieViejas from '@components/Footer/PieViejas.astro';
 // EN content · DMCA · Designated Agent · fragment reused by the apex
 // (src/pages/en/legal/dmca.astro) and by the language apex.
 // Publishes the § 512(c)(2) information at its own stable URL: until today it
@@ -47,7 +48,4 @@ const { base } = Astro.props;
 <h2>4. Repeat infringers</h2>
 <p>In accordance with <strong>§ 512(i)</strong>, Zymplo terminates, in appropriate circumstances, the accounts of subscribers who are repeat infringers.</p>
 
-<footer>
-  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
-  <p><a href="/">Back to zymplo.com</a> · <a href={`${base}/legal/privacy/`}>Privacy Policy</a> · <a href={`${base}/legal/terms/`}>Terms</a> · <a href={`${base}/legal/compliance/`}>Compliance</a></p>
-</footer>
+<PieViejas idioma="en" base={base} />

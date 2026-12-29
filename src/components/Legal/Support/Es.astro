@@ -4,6 +4,7 @@
 // Links internos relativos /legal/... = shared prefix del country-proxy: se resuelven al idioma
 // del subdominio en runtime y existen en la raíz del dist (no rompen check-seo).
 import { WA_NUMBER } from '@data/countries';
+import PieViejas from '@components/Footer/PieViejas.astro';
 export const meta = {
   title: 'Ayuda y soporte · Zymplo',
   description: 'Cómo pedir ayuda con Zymplo: escribinos por WhatsApp o email y mirá las respuestas a las dudas más comunes.',
@@ -53,7 +54,4 @@ const { base } = Astro.props;
 <h3>¿Puedo hablar con una persona?</h3>
 <p>Sí. Escribinos a <a href="mailto:support@zymplo.com">support@zymplo.com</a> o por <a href={wa}>WhatsApp</a> y te atiende alguien del equipo, no un robot.</p>
 
-<footer>
-  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
-  <p><a href="/">Volver a zymplo.com</a> · <a href={`${base}/legal/privacy/`}>Política de privacidad</a> · <a href={`${base}/legal/terms/`}>Términos</a> · <a href={`${base}/legal/delete-account/`}>Eliminar cuenta</a></p>
-</footer>
+<PieViejas idioma="es" base={base} />

@@ -1,6 +1,7 @@
 ---
 import TemaLegalHead from '@components/ThemeToggle/TemaLegalHead.astro';
 import TemaLegal from '@components/ThemeToggle/TemaLegal.astro';
+import PieViejas from '@components/Footer/PieViejas.astro';
 const title = 'Excluir minha conta · Zymplo';
 const description = 'Como excluir permanentemente sua conta e todos os seus dados na Zymplo.';
 const lastUpdated = '2026-11-02';
@@ -92,9 +93,6 @@ const lastUpdated = '2026-11-02';
     <h2>Dúvidas</h2>
     <p><a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a></p>
 
-    <footer>
-      <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
-      <p><a href="/">Voltar para zymplo.com</a> · <a href="/pt/legal/privacy/">Política de privacidade</a> · <a href="/pt/legal/terms/">Termos</a></p>
-    </footer>
+    <PieViejas idioma="pt" base="/pt" />
   </body>
 </html>

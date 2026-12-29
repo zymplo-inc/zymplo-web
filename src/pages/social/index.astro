@@ -1,4 +1,5 @@
 ---
+import PieViejas from '@components/Footer/PieViejas.astro';
 const title = 'Zymplo · Social media templates';
 const description = 'Templates listos para Instagram, TikTok, X, LinkedIn, YouTube Shorts y WhatsApp Status. Hooks consensuados por 10 LLMs (Claude · GPT · Grok · Qwen).';
 
@@ -225,10 +226,7 @@ const TEMPLATES = [
         </section>
       ))}
 
-      <footer>
-        <p>Zymplo · Social Templates V1 · 10 LLMs debate · 2026-04-30</p>
-        <p style="margin-top: 8px;">Estos templates son base creative · adaptá copy/imagery por país. Brand: turquesa #14B8A6 · Sora SemiBold.</p>
-      </footer>
+      <PieViejas idioma="es" />
     </div>
   </body>
 </html>

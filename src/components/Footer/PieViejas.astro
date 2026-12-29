@@ -1,0 +1,93 @@
+---
+/**
+ * Pie único de las páginas viejas de Astro (legales y plantillas de social).
+ * Mismos enlaces, redes y © que el pie de `web-nueva/`. Sin ciudades ni números fiscales: la identificación
+ * de la empresa responsable vive en el cuerpo de cada documento. Lo vigila `scripts/check-pie.ts`.
+ */
+import { WA_NUMBER } from '@data/countries';
+
+interface Props {
+  idioma: 'es' | 'pt' | 'en';
+  /** '' (dominio principal en español), '/pt', '/en' o '/{país}'. */
+  base?: string;
+}
+const { idioma, base = '' } = Astro.props;
+
+// Absolutas: las portadas y las páginas de producto las pone `superponer-web-nueva.ts` después de `check-seo`.
+const pais = ['', '/pt', '/en'].includes(base) ? '' : base.slice(1);
+const prefijo = idioma === 'es' ? '' : `/${idioma}`;
+const portada = `https://${pais ? `${pais}.` : ''}zymplo.com${prefijo}/`;
+
+const T = {
+  es: {
+    redes: 'Redes sociales', productos: 'Productos', decidir: 'Para decidir', ayuda: 'Ayuda e información',
+    anclas: ['Encontrar mi herramienta', 'Cómo funciona', 'Precios', 'Antes de empezar'],
+    contacto: 'Contacto', correo: 'Correo:', privacidad: 'Privacidad', terminos: 'Condiciones',
+    cookies: 'Preferencias de cookies', cumplimiento: 'Cumplimiento', borrar: 'Eliminar mi cuenta',
+    paises: ['Estados Unidos', 'Paraguay', 'Brasil'],
+  },
+  pt: {
+    redes: 'Redes sociais', productos: 'Produtos', decidir: 'Para decidir', ayuda: 'Ajuda e informações',
+    anclas: ['Encontrar minha ferramenta', 'Como funciona', 'Preços', 'Antes de começar'],
+    contacto: 'Contato', correo: 'Escreva para', privacidad: 'Privacidade', terminos: 'Termos',
+    cookies: 'Preferências de cookies', cumplimiento: 'Conformidade', borrar: 'Excluir minha conta',
+    paises: ['Estados Unidos', 'Paraguai', 'Brasil'],
+  },
+  en: {
+    redes: 'Social networks', productos: 'Products', decidir: 'Explore your options', ayuda: 'Help and information',
+    anclas: ['Find my tool', 'How it works', 'Pricing', 'Before you get started'],
+    contacto: 'Contact', correo: 'Write to', privacidad: 'Privacy', terminos: 'Terms',
+    cookies: 'Cookie preferences', cumplimiento: 'Compliance', borrar: 'Delete my account',
+    paises: ['United States', 'Paraguay', 'Brazil'],
+  },
+}[idioma];
+
+const redes = [
+  ['YouTube', 'https://www.youtube.com/@zymplo'],
+  ['LinkedIn', 'https://www.linkedin.com/company/zymplo'],
+  ['Instagram', idioma === 'pt' ? 'https://www.instagram.com/zymplobr/' : 'https://www.instagram.com/zymplolatam/'],
+  ['TikTok', 'https://www.tiktok.com/@zymplo'],
+  ['X', 'https://x.com/zymplolatam'],
+];
+const productos = ['Zymplo', 'ZyBiz', 'ZyChat', 'ZyCall', 'ZyMAP'];
+const anclas = ['oficios', 'demostracion-directa', 'precios', 'preguntas'];
+---
+<footer class="pie-viejas">
+  <ul class="redes" aria-label={T.redes}>
+    {redes.map(([nombre, href]) => <li><a href={href} target="_blank" rel="noopener noreferrer">{nombre}</a></li>)}
+  </ul>
+  <div class="columnas">
+    <nav aria-label={T.productos}>
+      <strong>{T.productos}</strong>
+      <ul>{productos.map((p) => <li><a href={`${portada}${p.toLowerCase()}/`}>{p}</a></li>)}</ul>
+    </nav>
+    <nav aria-label={T.decidir}>
+      <strong>{T.decidir}</strong>
+      <ul>{anclas.map((a, i) => <li><a href={`${portada}#${a}`}>{T.anclas[i]}</a></li>)}</ul>
+    </nav>
+    <nav aria-label={T.ayuda}>
+      <strong>{T.ayuda}</strong>
+      <ul>
+        <li><a href={`https://wa.me/${WA_NUMBER}`} target="_blank" rel="noopener noreferrer">{T.contacto}</a></li>
+        <li><a href="mailto:support@zymplo.com">{T.correo} support@zymplo.com</a></li>
+        <li><a href={`${base}/legal/privacy/`}>{T.privacidad}</a></li>
+        <li><a href={`${base}/legal/terms/`}>{T.terminos}</a></li>
+        <li><a href={`${base}/legal/cookies/`}>{T.cookies}</a></li>
+        <li><a href={`${base}/legal/compliance/`}>{T.cumplimiento}</a></li>
+        <li><a href={`${base}/legal/delete-account/`}>{T.borrar}</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="derechos">© 2027 Zymplo Inc. · {T.paises[0]}, Zymplo S.A. · {T.paises[1]}, Zymplo Brasil LTDA · {T.paises[2]}.</p>
+</footer>
+
+<style>
+  .pie-viejas { text-align: left; font-size: 14px; }
+  .pie-viejas ul { list-style: none; margin: 0; padding: 0; }
+  .pie-viejas li { font-size: 14px; margin: 0; }
+  .pie-viejas a { color: #14B8A6; display: inline-block; padding: 6px 0; overflow-wrap: anywhere; }
+  .pie-viejas .redes { display: flex; flex-wrap: wrap; column-gap: 20px; margin-bottom: 16px; }
+  .pie-viejas .columnas { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px 24px; }
+  .pie-viejas strong { display: block; margin-bottom: 4px; }
+  .pie-viejas .derechos { font-size: 13px; margin: 24px 0 0; }
+</style>

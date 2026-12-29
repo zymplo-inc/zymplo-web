@@ -284,7 +284,7 @@
   .mark:hover { color: var(--text); }
   .mark input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
-  footer {
+  .cierre {
     border-top: 1px solid var(--border);
     padding-top: 22px;
     color: var(--muted);
@@ -293,14 +293,17 @@
     flex-direction: column;
     gap: 10px;
   }
-  footer p { margin: 0; }
-  footer strong { color: var(--text); }
+  .cierre p { margin: 0; }
+  .cierre strong { color: var(--text); }
 
   @media (max-width: 560px) {
     .wrap { padding: 28px 15px 70px; gap: 30px; }
     body { font-size: 16.5px; }
     .item { padding: 16px 16px; border-radius: 12px; }
   }
+  .pie { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: 14px; }
+  .pie a { color: inherit; padding: 6px 0; }
+  .pie p { flex-basis: 100%; margin: 0; }
 </style>
 </head>
 <body>
@@ -1141,7 +1144,7 @@
   </section>
 
 
-  <footer>
+  <div class="cierre">
     <p>
       <strong>Se algo continuar errado, manda print.</strong> Foi print que resolveu o caso do Euram e o
       do Ricardo — a hora que aparece na tela nos disse exatamente onde estava o defeito.
@@ -1149,6 +1152,18 @@
     <p>
       As marcações ficam salvas só no seu celular. Não vão para lugar nenhum.
     </p>
+  </div>
+
+  <footer class="pie" aria-label="Redes sociais">
+    <a href="https://www.youtube.com/@zymplo" target="_blank" rel="noopener noreferrer">YouTube</a>
+    <a href="https://www.linkedin.com/company/zymplo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://www.instagram.com/zymplobr/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a href="https://www.tiktok.com/@zymplo" target="_blank" rel="noopener noreferrer">TikTok</a>
+    <a href="https://x.com/zymplolatam" target="_blank" rel="noopener noreferrer">X</a>
+    <a href="/pt/legal/privacy/">Privacidade</a>
+    <a href="/pt/legal/terms/">Termos</a>
+    <a href="mailto:support@zymplo.com">support@zymplo.com</a>
+    <p>© 2027 Zymplo Inc. · Estados Unidos, Zymplo S.A. · Paraguai, Zymplo Brasil LTDA · Brasil.</p>
   </footer>
 
 </div>
