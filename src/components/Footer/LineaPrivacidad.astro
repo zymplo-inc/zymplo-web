@@ -1,0 +1,20 @@
+---
+/**
+ * Para las páginas legales cuyo cuerpo no identifica a las empresas (cookies, data-deletion, delete-account,
+ * support, dmca): lleva a la Política de privacidad del mismo idioma, que sí las identifica.
+ * Va al final del cuerpo, antes del pie. La vigila `scripts/check-pie.ts`.
+ */
+interface Props {
+  idioma: 'es' | 'pt' | 'en';
+  /** '' (dominio principal en español), '/pt', '/en' o '/{país}'. */
+  base?: string;
+}
+const { idioma, base = '' } = Astro.props;
+
+const [antes, enlace] = {
+  es: ['Quién es responsable de los datos y cómo escribirnos:', 'Política de privacidad'],
+  pt: ['Quem é responsável pelos dados e como falar com a gente:', 'Política de privacidade'],
+  en: ['Who is responsible for your data and how to reach us:', 'Privacy Policy'],
+}[idioma];
+---
+<p>{antes} <a href={`${base}/legal/privacy/`}>{enlace}</a>.</p>

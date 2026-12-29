@@ -1,4 +1,6 @@
 ---
+import LineaPrivacidad from '@components/Footer/LineaPrivacidad.astro';
+import PieViejas from '@components/Footer/PieViejas.astro';
 // Conteúdo PT-BR · DMCA · Agente Designado · fragment reutilizado pelo apex
 // (src/pages/pt/legal/dmca.astro) e pelo apex de idioma.
 // Publica a informação do § 512(c)(2) em uma URL própria e estável: até hoje ela
@@ -47,7 +49,5 @@ const { base } = Astro.props;
 <h2>4. Infratores reincidentes</h2>
 <p>De acordo com o <strong>§ 512(i)</strong>, a Zymplo encerra, nas circunstâncias cabíveis, as contas de quem viola direitos autorais de forma reincidente.</p>
 
-<footer>
-  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
-  <p><a href="/">Voltar para zymplo.com</a> · <a href={`${base}/legal/privacy/`}>Política de privacidade</a> · <a href={`${base}/legal/terms/`}>Termos</a> · <a href={`${base}/legal/compliance/`}>Conformidade</a></p>
-</footer>
+<LineaPrivacidad idioma="pt" base={base} />
+<PieViejas idioma="pt" base={base} />

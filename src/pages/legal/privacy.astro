@@ -1,6 +1,7 @@
 ---
 import TemaLegalHead from '@components/ThemeToggle/TemaLegalHead.astro';
 import TemaLegal from '@components/ThemeToggle/TemaLegal.astro';
+import PieViejas from '@components/Footer/PieViejas.astro';
 // 2026-11-02 · texto corregido para que diga lo que el código hace (responsable por país, proveedores de IA y voz, retención, base de transferencia). El mismo texto vive en src/pages/legal/privacy.astro: se editan juntos.
 const title = 'Política de privacidad · Zymplo';
 const description = 'Cómo Zymplo recolecta, usa y protege tus datos personales, y cómo pedir que los borremos.';
@@ -166,9 +167,6 @@ const lastUpdated = '2026-12-17';
     <h2>13. Autoridad reguladora</h2>
     <p>Podés reclamar a la autoridad local: ANPD (Brasil) · MITIC (Paraguay) · INAI (México) · AEPD (España) · SIC (Colombia) · etc.</p>
 
-    <footer>
-      <p>Brasil: Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Paraguay: Zymplo S.A. · RUC 80170149-0 · San Lorenzo, Central, Paraguay · Demás países: Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664</p>
-      <p><a href="/">Volver a zymplo.com</a> · <a href="/legal/terms/">Términos de servicio</a> · <a href="/legal/delete-account/">Eliminar cuenta</a></p>
-    </footer>
+    <PieViejas idioma="es" />
   </body>
 </html>

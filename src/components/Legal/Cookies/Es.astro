@@ -1,4 +1,6 @@
 ---
+import LineaPrivacidad from '@components/Footer/LineaPrivacidad.astro';
+import PieViejas from '@components/Footer/PieViejas.astro';
 // Contenido legal ES · Política de cookies · copiado verbatim de src/pages/legal/cookies.astro
 export const meta = {
   title: 'Política de cookies · Zymplo',
@@ -62,7 +64,5 @@ const { base } = Astro.props;
 <h2>6. Contacto</h2>
 <p>Cookies / privacidad: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a></p>
 
-<footer>
-  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
-  <p><a href="/">Volver a zymplo.com</a> · <a href={`${base}/legal/privacy/`}>Privacidad</a> · <a href={`${base}/legal/terms/`}>Términos</a> · <a href={`${base}/legal/delete-account/`}>Eliminar cuenta</a></p>
-</footer>
+<LineaPrivacidad idioma="es" base={base} />
+<PieViejas idioma="es" base={base} />

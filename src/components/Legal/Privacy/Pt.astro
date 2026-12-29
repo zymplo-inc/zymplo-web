@@ -1,4 +1,5 @@
 ---
+import PieViejas from '@components/Footer/PieViejas.astro';
 // Contenido legal PT-BR · Política de privacidade · copiado verbatim de src/pages/pt/legal/privacy.astro
 // Ajuste mecánico (NO de significado): switcher de idioma → URLs absolutas zymplo.com.
 // Texto legal 100% sin cambios.
@@ -149,7 +150,4 @@ const { base } = Astro.props;
 <h2>13. Autoridade reguladora</h2>
 <p>Você pode reclamar à autoridade local: ANPD (Brasil) · MITIC (Paraguai) · INAI (México) · AEPD (Espanha) · SIC (Colômbia) · etc.</p>
 
-<footer>
-  <p>Brasil: Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Paraguai: Zymplo S.A. · RUC 80170149-0 · San Lorenzo, Central, Paraguai · Demais países: Zymplo Inc. · Delaware USA · EIN 30-1486305 · DUNS 145007664</p>
-  <p><a href="/">Voltar para zymplo.com</a> · <a href={`${base}/legal/terms/`}>Termos de serviço</a> · <a href={`${base}/legal/delete-account/`}>Excluir conta</a></p>
-</footer>
+<PieViejas idioma="pt" base={base} />

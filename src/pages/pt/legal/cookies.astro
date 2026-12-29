@@ -1,6 +1,8 @@
 ---
 import TemaLegalHead from '@components/ThemeToggle/TemaLegalHead.astro';
 import TemaLegal from '@components/ThemeToggle/TemaLegal.astro';
+import LineaPrivacidad from '@components/Footer/LineaPrivacidad.astro';
+import PieViejas from '@components/Footer/PieViejas.astro';
 const title = 'Política de cookies · Zymplo';
 const description = 'Como a Zymplo usa cookies e tecnologias similares em seu site.';
 const lastUpdated = '2026-12-22';
@@ -86,9 +88,7 @@ const lastUpdated = '2026-12-22';
     <h2>6. Contato</h2>
     <p>Cookies / privacidade: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a></p>
 
-    <footer>
-      <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
-      <p><a href="/">Voltar para zymplo.com</a> · <a href="/pt/legal/privacy/">Privacidade</a> · <a href="/pt/legal/terms/">Termos</a> · <a href="/pt/legal/delete-account/">Excluir conta</a></p>
-    </footer>
+    <LineaPrivacidad idioma="pt" base="/pt" />
+    <PieViejas idioma="pt" base="/pt" />
   </body>
 </html>

@@ -1,4 +1,5 @@
 ---
+import PieViejas from '@components/Footer/PieViejas.astro';
 // Conteúdo legal PT-BR · Termos de serviço · copiado verbatim de src/pages/pt/legal/terms.astro
 export const meta = {
   title: 'Termos de serviço · Zymplo',
@@ -86,7 +87,4 @@ const preciosHref = ['', '/en', '/pt'].includes(base) ? null : `${base}/precios/
 <h2>13. Contato</h2>
 <p><a href="mailto:legal@zymplo.com">legal@zymplo.com</a> · privacidade: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> · suporte: <a href="mailto:support@zymplo.com">support@zymplo.com</a>.</p>
 
-<footer>
-  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE · Zymplo S.A. · RUC 80170149-0 · San Lorenzo, Central, Paraguai</p>
-  <p><a href="/">Voltar para zymplo.com</a> · <a href={`${base}/legal/privacy/`}>Privacidade</a> · <a href={`${base}/legal/delete-account/`}>Excluir conta</a></p>
-</footer>
+<PieViejas idioma="pt" base={base} />

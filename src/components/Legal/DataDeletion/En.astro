@@ -1,4 +1,6 @@
 ---
+import LineaPrivacidad from '@components/Footer/LineaPrivacidad.astro';
+import PieViejas from '@components/Footer/PieViejas.astro';
 // EN legal content · Data deletion (Data Deletion Instructions).
 // Measured sources: see the comment in src/components/Legal/DataDeletion/Es.astro.
 export const meta = {
@@ -99,7 +101,5 @@ const { base } = Astro.props;
 <h2>Questions</h2>
 <p>Write to <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
 
-<footer>
-  <p>Zymplo Inc. · Delaware USA · EIN 30-1486305 · Zymplo Brasil LTDA · CNPJ 66.667.634/0001-00 · Fortaleza CE</p>
-  <p><a href="/">Back to zymplo.com</a> · <a href={`${base}/legal/privacy/`}>Privacy Policy</a> · <a href={`${base}/legal/delete-account/`}>Delete my account</a></p>
-</footer>
+<LineaPrivacidad idioma="en" base={base} />
+<PieViejas idioma="en" base={base} />
