@@ -13,6 +13,7 @@ const TEMPLATES = [
       {
         size: '1080×1080 · post',
         hook: 'Você passa 2h/dia\ncobrando clientes?\n\nO Zymplo monta a cobrança\npra você só mandar.',
+        langArte: 'pt-BR',
         copy: 'Carrusel 5 slides · pain → solution → result → stats → CTA · Sora ExtraBold',
         bg: '#14B8A6', text: '#FFFFFF', accent: '#FFFFFF', isoColor: '#FFFFFF',
         ratio: '1/1',
@@ -20,6 +21,7 @@ const TEMPLATES = [
       {
         size: '1080×1920 · reel cover',
         hook: 'Sua rotina de MEI\nem 60 segundos 🤯',
+        langArte: 'pt-BR',
         copy: 'Before/After 60s · caos sin Zymplo vs sereno con Zymplo · trending audio',
         bg: '#0A0B14', text: '#FFFFFF', accent: '#14B8A6', isoColor: '#14B8A6',
         ratio: '9/16',
@@ -27,6 +29,7 @@ const TEMPLATES = [
       {
         size: '1080×1080 · post',
         hook: 'Cobrar.\nSem enrolação.\nCliente.',
+        langArte: 'pt-BR',
         copy: 'Typography play · turquesa bg · Sora ExtraBold 96px · 1 word per line',
         bg: '#14B8A6', text: '#FFFFFF', accent: '#FFFFFF', isoColor: '#FFFFFF',
         ratio: '1/1',
@@ -42,13 +45,15 @@ const TEMPLATES = [
       {
         size: '1080×1920 · short',
         hook: 'POV:\nSua secretária IA\nnunca dorme 😴',
-        copy: 'Before/After MEI · sem Zymplo vs com Zymplo · "A Zymplo te lembra quem te deve"',
+        langArte: 'pt-BR',
+        copy: ['Before/After MEI · ', { pt: 'sem Zymplo vs com Zymplo · "A Zymplo te lembra quem te deve"' }],
         bg: '#14B8A6', text: '#FFFFFF', accent: '#FFFFFF', isoColor: '#FFFFFF',
         ratio: '9/16',
       },
       {
         size: '1080×1920 · short',
         hook: 'Minha secretária IA\nmonta a cobrança\nenquanto eu tomo café ☕💰',
+        langArte: 'pt-BR',
         copy: 'Day-in-life MEI · cobro armado por WhatsApp mientras está en la calle · Vibes relajadas',
         bg: '#0A0B14', text: '#FFFFFF', accent: '#14B8A6', isoColor: '#14B8A6',
         ratio: '9/16',
@@ -93,6 +98,7 @@ const TEMPLATES = [
       {
         size: '1080×1080 · post',
         hook: 'A máquina cobra\nmelhor que humano?\n\nAqui está a resposta...',
+        langArte: 'pt-BR',
         copy: 'Thought leadership · 12K MEI BR · cómo IA optimiza cobranza · educational',
         bg: '#14B8A6', text: '#FFFFFF', accent: '#FFFFFF', isoColor: '#FFFFFF',
         ratio: '1/1',
@@ -115,14 +121,16 @@ const TEMPLATES = [
       {
         size: '1080×1920 · short',
         hook: 'Vejo meu colega MEI\nmandar a cobrança\nsem sair do WhatsApp... 🤯',
-        copy: 'Screencast real · WhatsApp com a IA montando o link · sped 2x · "link de R$800 em 2 min"',
+        langArte: 'pt-BR',
+        copy: ['Screencast real · ', { pt: 'WhatsApp com a IA montando o link' }, ' · sped 2x · ', { pt: '"link de R$800 em 2 min"' }],
         bg: '#14B8A6', text: '#FFFFFF', accent: '#FFFFFF', isoColor: '#FFFFFF',
         ratio: '9/16',
       },
       {
         size: '1080×1920 · short',
         hook: 'Deixa a Zymplo montar\na cobrança\n(você só manda)',
-        copy: 'Recorrido rápido · testimonial MEI background · music trending',
+        langArte: 'pt-BR',
+        copy: 'Tour rápido · testimonial MEI background · music trending',
         bg: '#0A0B14', text: '#FFFFFF', accent: '#14B8A6', isoColor: '#14B8A6',
         ratio: '9/16',
       },
@@ -137,6 +145,7 @@ const TEMPLATES = [
       {
         size: '1080×1920 · status',
         hook: 'Tá pagando\nsecretária?\n\nDespede. 🚀',
+        langArte: 'pt-BR',
         copy: 'Micro-story 3 frames · IA arma el cobro, vos lo mandás · CTA link',
         bg: '#14B8A6', text: '#FFFFFF', accent: '#FFFFFF', isoColor: '#FFFFFF',
         ratio: '9/16',
@@ -144,6 +153,7 @@ const TEMPLATES = [
       {
         size: '1080×1920 · status',
         hook: 'Você:\n"Quem ainda me deve?" 🤔\n\nZymplo:\n"Já te mostro e monto\nos links" ✅',
+        langArte: 'pt-BR',
         copy: '3-story sequence · pain → solution → CTA · 5-8 seg cada frame',
         bg: '#0A0B14', text: '#FFFFFF', accent: '#14B8A6', isoColor: '#14B8A6',
         ratio: '9/16',
@@ -153,12 +163,12 @@ const TEMPLATES = [
 ];
 
 const TOP_HOOKS_VIRAL = [
-  '"POV: Sua secretária IA nunca dorme 😴" · TikTok',
-  '"Você passa 2h/dia cobrando clientes? A Zymplo monta a cobrança pra você só mandar." · Instagram',
-  '"La verdad incómoda de ser MEI en 2026: perseguir 30 clientes por R$5 ☠️" · X',
-  '"Tá pagando secretária? Despede. 🚀" · WhatsApp Status',
-  '"Vejo meu colega MEI mandar a cobrança sem sair do WhatsApp... 🤯" · YouTube Shorts',
-  '"A máquina cobra melhor que humano?" · LinkedIn',
+  { texto: '"POV: Sua secretária IA nunca dorme 😴" · TikTok', lang: 'pt-BR' },
+  { texto: '"Você passa 2h/dia cobrando clientes? A Zymplo monta a cobrança pra você só mandar." · Instagram', lang: 'pt-BR' },
+  { texto: '"La verdad incómoda de ser MEI en 2026: perseguir 30 clientes por R$5 ☠️" · X' },
+  { texto: '"Tá pagando secretária? Despede. 🚀" · WhatsApp Status', lang: 'pt-BR' },
+  { texto: '"Vejo meu colega MEI mandar a cobrança sem sair do WhatsApp... 🤯" · YouTube Shorts', lang: 'pt-BR' },
+  { texto: '"A máquina cobra melhor que humano?" · LinkedIn', lang: 'pt-BR' },
 ];
 ---
 <!doctype html>
@@ -269,7 +279,7 @@ const TOP_HOOKS_VIRAL = [
 
       <div class="hooks-band">
         <div class="container">
-          {TOP_HOOKS_VIRAL.map((h) => <div class="hook-pill">🔥 {h}</div>)}
+          {TOP_HOOKS_VIRAL.map((h) => <div class="hook-pill" lang={h.lang}>🔥 {h.texto}</div>)}
         </div>
       </div>
 
@@ -282,7 +292,7 @@ const TOP_HOOKS_VIRAL = [
           <div class="templates-grid">
             {t.formats.map((f) => (
               <div class="template-card">
-                <div class={`template-preview r-${f.ratio.replace('/','-')}`} style={`background: ${f.bg}; color: ${f.text};`}>
+                <div class={`template-preview r-${f.ratio.replace('/','-')}`} style={`background: ${f.bg}; color: ${f.text};`} lang={f.langArte}>
                   <div class="badge-zy" style={`color: ${f.text};`}>zymplo</div>
                   <div class="hook" style={`color: ${f.text};`}>{f.hook}</div>
                   <div class="iso">
@@ -296,7 +306,7 @@ const TOP_HOOKS_VIRAL = [
                 </div>
                 <div class="template-meta">
                   <span class="size">{f.size}</span>
-                  <span class="copy">{f.copy}</span>
+                  <span class="copy">{[f.copy].flat().map((p) => typeof p === 'string' ? p : <span lang="pt-BR">{p.pt}</span>)}</span>
                 </div>
               </div>
             ))}
