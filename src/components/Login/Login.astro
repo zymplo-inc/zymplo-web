@@ -1,0 +1,124 @@
+---
+/** Pantalla de ingreso, una sola para los tres idiomas. Las rutas: /app/login/ (es), /pt/app/login/ y /en/app/login/. */
+export interface Props { idioma: 'es' | 'pt' | 'en' }
+const { idioma } = Astro.props;
+
+const TEXTOS = {
+  es: {
+    lang: 'es', titulo: 'Zymplo · Login', descripcion: 'Acceso a tu cuenta Zymplo', saludo: 'Bienvenido',
+    bajada: 'Te mandamos un link a tu WhatsApp · 1 tap y entrás', boton: 'Mandame el link', volver: '← Volver', inicio: '/',
+    mandando: 'Mandando...', listo: 'Listo · revisá tu WhatsApp · te llegó un mensaje del bot Zymplo con el link',
+    enviado: 'Link enviado ✓', error: 'Error · probá de nuevo en unos segundos', sinConexion: 'Sin conexión · revisá internet y reintentá',
+  },
+  pt: {
+    lang: 'pt-BR', titulo: 'Zymplo · Entrar', descripcion: 'Acesso à sua conta Zymplo', saludo: 'Boas-vindas',
+    bajada: 'A gente manda um link no seu WhatsApp · 1 toque e você entra', boton: 'Me manda o link', volver: '← Voltar', inicio: 'https://zymplo.com/pt/',
+    mandando: 'Enviando...', listo: 'Pronto · olhe seu WhatsApp · chegou uma mensagem do bot Zymplo com o link',
+    enviado: 'Link enviado ✓', error: 'Erro · tente de novo em alguns segundos', sinConexion: 'Sem conexão · confira a internet e tente de novo',
+  },
+  en: {
+    lang: 'en', titulo: 'Zymplo · Log in', descripcion: 'Sign in to your Zymplo account', saludo: 'Welcome',
+    bajada: "We'll send a link to your WhatsApp · 1 tap and you're in", boton: 'Send me the link', volver: '← Back', inicio: 'https://zymplo.com/en/',
+    mandando: 'Sending...', listo: 'Done · check your WhatsApp · you got a message from the Zymplo bot with the link',
+    enviado: 'Link sent ✓', error: 'Error · try again in a few seconds', sinConexion: 'No connection · check your internet and try again',
+  },
+};
+const t = TEXTOS[idioma];
+// Absolutas: en el subdominio de un país, /pt/ y /en/ se resolverían dentro de la carpeta del país.
+const IDIOMAS = [
+  { id: 'es', nombre: 'Español', href: 'https://zymplo.com/app/login/' },
+  { id: 'pt', nombre: 'Português', href: 'https://zymplo.com/pt/app/login/' },
+  { id: 'en', nombre: 'English', href: 'https://zymplo.com/en/app/login/' },
+];
+// Lo que el guion necesita para pintar, leído de atributos: así el guion es el mismo en los tres idiomas.
+const paraElGuion = { 'data-boton': t.boton, 'data-mandando': t.mandando, 'data-listo': t.listo, 'data-enviado': t.enviado, 'data-error': t.error, 'data-sin-conexion': t.sinConexion };
+---
+<!DOCTYPE html>
+<html lang={t.lang}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{t.titulo}</title>
+  <meta name="description" content={t.descripcion}>
+  <link rel="icon" href="/brand/isotipo.svg">
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+  <link rel="stylesheet" href="/brand/brand-guidelines/brand-tokens.css">
+  <style>
+    body { font-family: Manrope, system-ui, sans-serif; background: #FAFBFF; color: #0A0B14; margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+    .card { max-width: 420px; width: 100%; background: white; border-radius: 16px; padding: 32px; box-shadow: 0 4px 24px rgba(10,11,20,0.06); }
+    .iso { width: 56px; height: 56px; margin: 0 auto 16px; display: block; }
+    h1 { color: #14B8A6; font-size: 24px; margin: 0 0 8px; text-align: center; }
+    p.sub { color: #475569; text-align: center; margin: 0 0 24px; }
+    label { font-weight: 600; font-size: 14px; display: block; margin-bottom: 6px; }
+    input[type=tel], input[type=email] { width: 100%; box-sizing: border-box; padding: 12px 14px; border: 1px solid #E2E8F0; border-radius: 10px; font-size: 16px; font-family: inherit; }
+    input:focus { outline: 2px solid #14B8A6; border-color: #14B8A6; }
+    button { width: 100%; background: #14B8A6; color: white; border: none; padding: 14px; font-size: 16px; font-weight: 700; border-radius: 10px; margin-top: 16px; cursor: pointer; font-family: inherit; }
+    button:hover { background: #0F9488; }
+    button:disabled { background: #94A3B8; cursor: not-allowed; }
+    .footer { text-align: center; color: #94A3B8; font-size: 12px; margin-top: 24px; }
+    .footer a { color: #14B8A6; text-decoration: none; }
+    .msg { padding: 12px; border-radius: 8px; margin-top: 12px; font-size: 14px; display: none; }
+    .msg.ok { background: #D1FAE5; color: #065F46; display: block; }
+    .msg.err { background: #FEE2E2; color: #991B1B; display: block; }
+    .idiomas { text-align: center; color: #94A3B8; font-size: 12px; margin-top: 12px; }
+    .idiomas a { color: #14B8A6; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img class="iso" src="/brand/isotipo.svg" alt="Zymplo">
+    <h1>{t.saludo}</h1>
+    <p class="sub">{t.bajada}</p>
+    <form id="login-form" {...paraElGuion}>
+      <label for="phone">WhatsApp</label>
+      <input type="tel" id="phone" name="phone" placeholder="+5511912345678" required pattern="[+ ]*([0-9] *){8,15}">
+      <button type="submit" id="submit-btn">{t.boton}</button>
+      <div id="msg" class="msg"></div>
+    </form>
+    <div class="footer">
+      <a href={t.inicio}>{t.volver}</a>
+    </div>
+    <div class="idiomas">
+      {IDIOMAS.map((i, n) => (<>{n > 0 && ' · '}{i.id === idioma ? i.nombre : <a href={i.href}>{i.nombre}</a>}</>))}
+    </div>
+  </div>
+
+  <script is:inline>
+    const form = document.getElementById('login-form');
+    const msg = document.getElementById('msg');
+    const btn = document.getElementById('submit-btn');
+    const t = form.dataset;
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      btn.disabled = true;
+      btn.textContent = t.mandando;
+      msg.className = 'msg';
+      msg.textContent = '';
+      const phone = document.getElementById('phone').value.trim().replace(/\s+/g, '').replace(/^\+/, '');
+      try {
+        const r = await fetch('https://magic.zymplo.com/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ wa_id: phone })
+        });
+        if (r.ok) {
+          msg.className = 'msg ok';
+          msg.textContent = t.listo;
+          btn.textContent = t.enviado;
+        } else {
+          msg.className = 'msg err';
+          msg.textContent = t.error;
+          btn.disabled = false;
+          btn.textContent = t.boton;
+        }
+      } catch (err) {
+        msg.className = 'msg err';
+        msg.textContent = t.sinConexion;
+        btn.disabled = false;
+        btn.textContent = t.boton;
+      }
+    });
+  </script>
+</body>
+</html>

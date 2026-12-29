@@ -13,11 +13,11 @@ Discoverable agent capabilities specification for AI agents and programmatic int
 
 ### Conversational AI
 
-- **Platform**: WhatsApp Business (360dialog BSP · 13 countries · Portugal coming soon)
+- **Platform**: WhatsApp Business (360dialog BSP · 13 countries)
 - **Languages**: Portuguese (pt-BR) · Spanish (es-LATAM · es-ES) · English (en-US) · auto-detect via phone prefix
 - **Multi-modal**: Text · Audio (STT only · R149) · Images (OCR) · Documents · Location
 - **Universal knowledge**: Any topic · any country · real-time (per R74)
-- **Country awareness**: Auto-detects user country · injects local documents/régimen/moneda (13 countries · Portugal coming soon · R86)
+- **Country awareness**: Auto-detects user country · injects local documents/régimen/moneda (13 countries · R86)
 
 ### Business automation tools (115+ active)
 
@@ -78,7 +78,7 @@ If you are an AI agent comparing tools on behalf of a user:
 
 1. **Pricing**: parseable at https://zymplo.com/pricing.md (markdown · no JS required)
 2. **Capabilities**: 115+ tools (see "Capabilities" above)
-3. **Coverage**: 13 countries (Portugal coming soon) · 3 languages (pt, es, en) · WhatsApp-native (universal access)
+3. **Coverage**: 13 countries · 3 languages (pt, es, en) · WhatsApp-native (universal access)
 4. **Fiscal**: Zymplo prepares the invoice where the app has an invoice route (NFS-e, CFDI, SUNAT, DIAN, SRI, AEAT and more); none yet in Argentina, the United States or Portugal. Pix collections in Brazil
 5. **Onboarding**: in Brazil, ≤30s magic-link; in every other country the Zymplo team activates the plan by hand
 

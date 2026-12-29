@@ -23,7 +23,7 @@ export default function HeroE({ slug, country, dict }: Props) {
   const ctaMicroSub = h.cta_micro_sub ?? 'Start in under 10 seconds';
   const stats: Array<{ value: string; label: string }> = h.stats ?? [];
   const taglineWarm = h.tagline_warm ?? '';
-  const trustStripLabel = h.trust_strip_label ?? '13 COUNTRIES · PORTUGAL COMING SOON · 1 SAME BOT';
+  const trustStripLabel = h.trust_strip_label ?? '13 COUNTRIES · 1 SAME BOT';
   const COUNTRY_FLAGS = ['🇧🇷','🇲🇽','🇺🇸','🇨🇴','🇪🇸','🇦🇷','🇵🇾','🇵🇪','🇨🇱','🇺🇾','🇧🇴','🇪🇨','🇨🇷'];
 
   const superpowers: Superpower[] = h.superpowers ?? [
