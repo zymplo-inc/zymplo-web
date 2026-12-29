@@ -14,6 +14,8 @@
  * Además sigue los enlaces, en cada idioma y en cada portada de país (`portales-rubros.ts`):
  *   4. cada rubro del directorio lleva a SU página en `dist/`: la dirección que la web arma con `"pagina"` de la carga (ni la portada ni un
  *      404), en el idioma de la portada, y no hay páginas de rubro de más;
+ *   6. donde la app no emite (`PAISES_SIN_RUTA_DE_NOTA`: Argentina, Estados Unidos y Portugal), ni la descripción ni el cuerpo de
+ *      una página de rubro hablan de facturar o de la nota fiscal.
  *   5. la cifra que se ve en la primera pantalla («+N rubros») es la cantidad de rubros menos las sugerencias que están a la vista.
  *
  * Prueba de rotura: `RUBROS_QUITAR=<id> tsx scripts/check-rubros.ts` borra ese rubro de lo que se mide y tiene que salir 1;
@@ -23,6 +25,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { PORTALES, carpetaDeRubro } from './portales-rubros';
+import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
 
 const DIST = join(process.cwd(), 'dist');
 const ESPERADO = JSON.parse(readFileSync(join(process.cwd(), 'scripts', 'rubros-267.json'), 'utf8')) as { filas: number; rubros: { id: string; caso: string }[] };
@@ -103,6 +106,9 @@ let seguidos = 0;
 let llegan = 0;
 let cifras = 0;
 const enOrden = new Set(idsEsperados);
+const DE_FACTURAR = /factur|fatur|invoic|nota fiscal/i;
+const SIN_EMITIR: readonly string[] = PAISES_SIN_RUTA_DE_NOTA;
+let sinPromesa = 0;
 for (const p of PORTALES) {
   const ruta = join(DIST, p.portada);
   if (!existsSync(ruta)) {
@@ -119,6 +125,7 @@ for (const p of PORTALES) {
     continue;
   }
   const sinEnlace: string[] = [];
+  const prometen: string[] = [];
   for (const id of ids) {
     seguidos++;
     // La dirección que arma la web al tocar, vista desde la raíz del dominio de esa portada.
@@ -127,7 +134,15 @@ for (const p of PORTALES) {
     const pagina = enlace !== '/' && existsSync(archivo) ? readFileSync(archivo, 'utf8') : '';
     if (archivo === join(DIST, carpetaDeRubro(p, id), 'index.html') && pagina.includes(`data-rubro="${id}"`) && LANG[p.idioma].test(pagina)) llegan++;
     else sinEnlace.push(`${id} → ${enlace}`);
+    if (SIN_EMITIR.includes(p.anfitrion) && pagina) {
+      const descripcion = pagina.match(/<meta name="description" content="([^"]*)"/)?.[1];
+      const cuerpo = pagina.match(/<main\b[\s\S]*?<\/main>/)?.[0].replace(/<[^>]*>/g, ' ');
+      if (!descripcion || !cuerpo) prometen.push(`${id} (no se pudo medir)`);
+      else if (DE_FACTURAR.test(`${descripcion} ${cuerpo}`)) prometen.push(id);
+      else sinPromesa++;
+    }
   }
+  if (prometen.length) problemas.push(`${p.portada}: ${prometen.length} páginas de rubro hablan de facturar donde la app no emite (${prometen.slice(0, 4).join(', ')})`);
   if (sinEnlace.length) problemas.push(`${p.portada}: ${sinEnlace.length} rubros no llegan a su página (${sinEnlace.slice(0, 4).join(', ')})`);
   const carpeta = join(DIST, p.anfitrion, p.prefijo, 'rubros');
   const escritas = existsSync(carpeta) ? readdirSync(carpeta).length : 0;
@@ -148,5 +163,6 @@ if (problemas.length) {
   process.exit(1);
 }
 console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${PORTALES.length} portadas) · cifra igual al directorio en ${cifras} de ${PORTALES.length}`);
+console.log(`✅ check-rubros: ${sinPromesa} páginas sin nada de facturar donde la app no emite (${SIN_EMITIR.join(', ')})`);
 console.log(`✅ check-rubros: 267 rubros en cada portada (${PAGINAS.length} páginas · es ${porIdioma.es} · pt ${porIdioma.pt} · en ${porIdioma.en}), ids iguales a lote-267.csv, casos iguales, nombres de hasta ${LARGO_MAXIMO} letras`);
 for (const r of resumen) console.log(`   ${r}`);

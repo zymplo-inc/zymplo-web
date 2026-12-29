@@ -21,13 +21,16 @@ const portal = (anfitrion: string, idioma: Idioma, prefijo: Portal['prefijo'], p
   portada: [anfitrion, prefijo.slice(0, -1), 'index.html'].filter(Boolean).join('/'),
 });
 
-/** Portugal no tiene web propia: su carpeta es el portugués del dominio principal, así que se lee con el contexto neutro. */
+/**
+ * Portugal no tiene web propia: su carpeta es el portugués del dominio principal. Las páginas de rubro leen su propia entrada de
+ * `rubros.json` (`portugal`): el contexto neutro, sin nada de facturar (`src/data/alcanceHoy.ts`, decisión 4).
+ */
 export const PORTALES: Portal[] = [
   portal('', 'es', '', 'otro'),
   portal('', 'pt', 'pt/', 'otro'),
   portal('', 'en', 'en/', 'otro'),
-  portal('pt', 'pt', 'pt/', 'otro'),
-  portal('pt', 'en', 'en/', 'otro'),
+  portal('pt', 'pt', 'pt/', 'portugal'),
+  portal('pt', 'en', 'en/', 'portugal'),
   ...COUNTRY_SLUGS.filter((s) => s !== 'pt').flatMap((cc) => {
     const propio = getCountry(cc)!.locale.slice(0, 2) as Idioma;
     return IDIOMAS.map((idioma) =>
