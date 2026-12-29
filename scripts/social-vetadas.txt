@@ -1,0 +1,24 @@
+# Nombres de modelos y empresas de IA que las guías de redes no publican.
+# Una entrada por línea; se compara como palabra completa, sin distinguir mayúsculas ni acentos.
+anthropic
+claude
+haiku
+sonnet
+openai
+chatgpt
+gpt
+grok
+xai
+qwen
+alibaba
+llama
+meta ai
+gemini
+deepmind
+deepseek
+mistral
+cohere
+perplexity
+copilot
+groq
+deepgram
