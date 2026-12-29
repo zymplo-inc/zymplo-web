@@ -13,7 +13,7 @@
  */
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { PALABRA } from './rotulos';
+import { PALABRA, sinCursiva } from './rotulos';
 
 const CARPETA = resolve(process.argv[2] ?? 'src/i18n');
 // Espacios, ignorables de Unicode (ancho cero, guion opcional, marcas de dirección) y el braille en blanco U+2800:
@@ -91,7 +91,7 @@ for (const [archivo, claves] of diccionarios) {
   for (const [clave, valor] of claves) {
     if (valor === null || (typeof valor === 'string' && !valor.replace(INVISIBLES, ''))) vacios.push(`${archivo}: ${clave} está vacía`);
     if (typeof valor !== 'string') continue;
-    if (ROTULO.test(valor)) rotulos.push(`${archivo}: ${clave} dice «${valor}»`);
+    if (ROTULO.test(sinCursiva(valor))) rotulos.push(`${archivo}: ${clave} dice «${valor}»`);
     if (SIN_NOTA.includes(archivo) && FACTURA.test(valor) && YA_ESTABAN[`${archivo}:${clave}`] !== valor) {
       promesas.push(`${archivo}: ${clave} nombra factura donde no se emite: «${valor}»`);
     }
