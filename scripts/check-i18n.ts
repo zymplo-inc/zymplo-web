@@ -6,7 +6,9 @@
  * Además: ningún valor dice «demo», «ejemplo», «exemplo» ni «example», y donde no hay ruta de emisión
  * (es-ar, en-us, pt-pt · `PAISES_SIN_RUTA_DE_NOTA`) ningún valor nombra factura ni nota fiscal.
  * Un país con el contenido de otro: dos diccionarios con exactamente los mismos valores dan rojo siempre,
- * sin excepción, y `footer.made_in` termina con el país del nombre del archivo.
+ * sin excepción, y también los que difieren en menos de 4 claves. `footer.made_in` termina con el país del
+ * nombre del archivo, y un diccionario sin país en el mapa `PAIS` da rojo.
+ * Un archivo que no se puede leer como JSON (roto o vacío) da rojo con su nombre.
  * Uso: tsx scripts/check-i18n.ts [carpeta]   (por defecto, src/i18n)
  */
 import { readFileSync, readdirSync } from 'node:fs';
@@ -59,10 +61,19 @@ const hojas = (valor: unknown, ruta = '', salida = new Map<string, unknown>()) =
   return salida;
 };
 
+const leer = (archivo: string): unknown => {
+  try {
+    return JSON.parse(readFileSync(join(CARPETA, archivo), 'utf8'));
+  } catch {
+    console.error(`\n🔴 check-i18n: ${archivo} no se puede leer como JSON (roto, vacío o ilegible)\n`);
+    process.exit(1);
+  }
+};
+
 const diccionarios = readdirSync(CARPETA)
   .filter((f) => f.endsWith('.json'))
   .sort()
-  .map((f) => [f, hojas(JSON.parse(readFileSync(join(CARPETA, f), 'utf8')))] as const);
+  .map((f) => [f, hojas(leer(f))] as const);
 const union = new Set(diccionarios.flatMap(([, claves]) => [...claves.keys()]));
 
 const leidos = diccionarios.map(([archivo]) => archivo);
@@ -98,26 +109,33 @@ if (Object.keys(YA_ESTABAN).length > TOPE_YA_ESTABAN) {
   promesas.push(`la lista YA_ESTABAN creció: ${Object.keys(YA_ESTABAN).length} (tope ${TOPE_YA_ESTABAN})`);
 }
 
-// Mismos valores en las mismas claves, sin importar el orden en que estén escritas.
+// Un país copiado de otro: se cuentan las claves cuyo valor cambia entre los dos, sin importar el orden
+// en que estén escritas. Una clave que está en uno solo cuenta como distinta.
+const MINIMO_DISTINTAS = 4;
 const iguales: string[] = [];
-const huella = (claves: Map<string, unknown>) => JSON.stringify([...claves].sort(([a], [b]) => (a < b ? -1 : 1)));
-const huellas = diccionarios.map(([archivo, claves]) => [archivo, huella(claves)] as const);
-for (const [i, [a, ha]] of huellas.entries()) {
-  for (const [b, hb] of huellas.slice(i + 1)) {
-    if (ha === hb) iguales.push(`${a} y ${b} tienen exactamente los mismos valores`);
+for (const [i, [a, ca]] of diccionarios.entries()) {
+  for (const [b, cb] of diccionarios.slice(i + 1)) {
+    let distintas = 0;
+    for (const clave of union) if (ca.get(clave) !== cb.get(clave)) distintas++;
+    if (distintas === 0) iguales.push(`${a} y ${b} tienen exactamente los mismos valores`);
+    else if (distintas < MINIMO_DISTINTAS) {
+      iguales.push(`${a} y ${b} sólo tienen ${distintas} de las claves distintas (mínimo ${MINIMO_DISTINTAS})`);
+    }
   }
 }
 
 const ajenos: string[] = [];
 for (const [archivo, claves] of diccionarios) {
-  if (PAIS[archivo] && !String(claves.get(CLAVE_PAIS)).endsWith(`· ${PAIS[archivo]}`)) {
+  if (!PAIS[archivo]) {
+    ajenos.push(`${archivo}: no tiene país en el mapa PAIS`);
+  } else if (!String(claves.get(CLAVE_PAIS)).endsWith(`· ${PAIS[archivo]}`)) {
     ajenos.push(`${archivo}: ${CLAVE_PAIS} no termina con el país del archivo`);
   }
 }
 
 if (archivos.length || faltan.length || vacios.length || rotulos.length || promesas.length || iguales.length || ajenos.length) {
-  console.error(`\n🔴 check-i18n: ${diccionarios.length} diccionarios (esperados ${ESPERADOS.length}) · ${archivos.length} de más o de menos · ${union.size} claves en la unión · ${faltan.length} faltantes · ${vacios.length} vacías · ${rotulos.length} con rótulo · ${promesas.length} promesas de factura · ${iguales.length} de pares iguales · ${ajenos.length} con otro país\n`);
+  console.error(`\n🔴 check-i18n: ${diccionarios.length} diccionarios (esperados ${ESPERADOS.length}) · ${archivos.length} de más o de menos · ${union.size} claves en la unión · ${faltan.length} faltantes · ${vacios.length} vacías · ${rotulos.length} con rótulo · ${promesas.length} promesas de factura · ${iguales.length} de pares casi iguales · ${ajenos.length} con otro país\n`);
   for (const lista of [archivos, faltan, vacios, rotulos, promesas, iguales, ajenos]) for (const e of lista.slice(0, 15)) console.error('  · ' + e);
   process.exit(1);
 }
-console.log(`✅ check-i18n: ${diccionarios.length} diccionarios · ${union.size} claves cada uno · 0 faltantes · 0 vacías · 0 con rótulo · 0 promesas de factura · 0 pares iguales · 0 con otro país`);
+console.log(`✅ check-i18n: ${diccionarios.length} diccionarios · ${union.size} claves cada uno · 0 faltantes · 0 vacías · 0 con rótulo · 0 promesas de factura · 0 pares con menos de ${MINIMO_DISTINTAS} claves distintas · 0 con otro país`);
