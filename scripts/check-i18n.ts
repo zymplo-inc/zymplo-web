@@ -3,12 +3,13 @@
  *
  * Todo diccionario de `src/i18n/` tiene todas las claves de la unión de todos, y ningún valor vacío.
  * Las listas cuentan por posición (`hero.rotate.3`): una lista más corta que la de otro diccionario es una clave que falta.
- * Además: ningún valor dice «demo», «ejemplo», «exemplo» ni «example», y donde no hay ruta de emisión
+ * Además: ningún valor dice «demo», «ejemplo», «exemplo» ni «example», ni sus plurales (`rotulos.ts`), y donde no hay ruta de emisión
  * (es-ar, en-us, pt-pt · `PAISES_SIN_RUTA_DE_NOTA`) ningún valor nombra factura ni nota fiscal.
  * Uso: tsx scripts/check-i18n.ts [carpeta]   (por defecto, src/i18n)
  */
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+import { PALABRA } from './rotulos';
 
 const CARPETA = resolve(process.argv[2] ?? 'src/i18n');
 // Espacios, ignorables de Unicode (ancho cero, guion opcional, marcas de dirección) y el braille en blanco U+2800:
@@ -21,7 +22,7 @@ const ESPERADOS = [
 ].map((n) => `${n}.json`);
 
 // Palabra entera, sin distinguir mayúsculas: la web no lleva esos rótulos (D-WEB-DEMO-1).
-const ROTULO = /(?<![\p{L}\p{N}_])(demo|ejemplo|exemplo|example)(?![\p{L}\p{N}_])/iu;
+const ROTULO = new RegExp(PALABRA, 'iu');
 
 // Argentina, Estados Unidos y Portugal no tienen ruta de emisión (`src/data/alcanceHoy.ts`, D-C1751).
 const SIN_NOTA = ['es-ar.json', 'en-us.json', 'pt-pt.json'];
