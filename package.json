@@ -15,7 +15,8 @@
     "check:dominios": "tsx scripts/check-dominios-vivos.ts",
     "check:numeros": "tsx scripts/check-numeros-wa.ts",
     "check:numeros:arnes": "bash scripts/mutar-check-numeros.sh",
-    "test:leyes": "node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs"
+    "test:leyes": "node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs",
+    "test:login": "node --test scripts/login-campo.test.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^3.6.2",
