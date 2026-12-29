@@ -7,7 +7,8 @@
  * cuerpo, llevan antes del pie la línea que lleva a la Política de privacidad de su idioma.
  * Ninguna página puede salir bajo `testers/`: las hojas de pruebas nombran personas y no van en la web pública.
  * Ninguna página dice `demo`, `ejemplo`, `exemplo` ni `example` (palabra entera) en el texto que se ve ni en
- * `aria-label`, `title` o `alt`; tampoco las frases que React pinta después (JS y `.txt` de la web nueva).
+ * `aria-label`, `title` o `alt`; tampoco las frases que se pintan después: en todos los `.js` y `.txt` y en los
+ * `<script>` de los HTML se mira la palabra metida en una frase.
  * Tampoco dice «demostración», «demonstração» ni «demonstration», ni sus plurales, en ese mismo texto ni en el
  * JSON-LD. La única excepción es el término contable «Demonstração de Resultados», por valor exacto y con tope.
  * Lo mismo vale en lo compilado, aunque no se vea: todos los `.js` y `.txt` y las cargas `<script>` de los HTML
@@ -71,6 +72,14 @@ const enLoCompilado = (rel: string, s: string): string[] => {
   const limpio = sinEscapes(s).replaceAll(TERMINO_CONTABLE, ' ');
   return [...limpio.matchAll(DEMOSTRACION)].map(
     (m) => `${rel}: «${m[0]}» en lo compilado: «${limpio.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\s+/g, ' ')}»`,
+  );
+};
+
+/** Las palabras prohibidas metidas en una frase, en lo compilado. */
+const enUnaFrase = (rel: string, s: string): string[] => {
+  const limpio = sinEscapes(s);
+  return [...limpio.matchAll(EN_FRASE)].map(
+    (m) => `${rel}: «${limpio.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\s+/g, ' ')}»`,
   );
 };
 
@@ -161,7 +170,11 @@ for (const archivo of archivos(DIST)) {
   if (rel.endsWith('.html')) {
     const crudo = readFileSync(archivo, 'utf8');
     let trozos = loQueSeLee(crudo);
-    for (const m of crudo.matchAll(/<script\b(?![^>]*application\/ld\+json)[^>]*>([\s\S]*?)<\/script\s*>/gi)) conEjemplo.push(...enLoCompilado(rel, m[1]));
+    for (const [, atributos, cuerpo] of crudo.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)) {
+      // El JSON-LD se mira abajo por sus valores; acá sólo le falta la frase.
+      if (!/application\/ld\+json/i.test(atributos)) conEjemplo.push(...enLoCompilado(rel, cuerpo));
+      conEjemplo.push(...enUnaFrase(rel, cuerpo));
+    }
     for (const t of [...trozos, ...delJsonLd(crudo)]) {
       const partes = t.normalize('NFC').split(TERMINO_CONTABLE);
       contables += partes.length - 1;
@@ -180,10 +193,8 @@ for (const archivo of archivos(DIST)) {
     const s = readFileSync(archivo, 'utf8');
     conEjemplo.push(...enLoCompilado(rel, s));
     for (const m of s.matchAll(DEMO_SUELTO)) conEjemplo.push(`${rel}: «${m[0]}» como texto suelto`);
-    if (CARGA_DE_LA_WEB_NUEVA.test(rel) && !NO_SON_PAGINAS.test(rel)) {
-      cargas++;
-      for (const m of s.matchAll(EN_FRASE)) conEjemplo.push(`${rel}: «${s.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\s+/g, ' ')}»`);
-    }
+    conEjemplo.push(...enUnaFrase(rel, s));
+    if (CARGA_DE_LA_WEB_NUEVA.test(rel) && !NO_SON_PAGINAS.test(rel)) cargas++;
   }
 }
 // Una excepción que nadie usa sobra, y una lista más larga es una decisión: las dos cosas se dicen.

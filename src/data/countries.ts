@@ -37,7 +37,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     compliance: ['NFS-e MEI', 'DAS', 'LGPD'],
     payments: ['Pix'],
     slang: ['véi', 'oxe', 'uai', 'tchê'],
-    cta: { primary: 'Bora começar 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'Bora começar 💪', secondary: 'Ver como funciona 90s ▶' },
     pricing: { free: 'Grátis', starter: 'R$ 19,90', pro: 'R$ 29,90', gold: 'R$ 69,90' },
   },
   mx: {
@@ -52,7 +52,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     compliance: ['CFDI 4.0', 'SAT', 'RESICO', 'LFPDPPP'],
     payments: [],
     slang: ['chido', 'güey', 'órale', 'neta'],
-    cta: { primary: 'Vamos a empezar 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'Vamos a empezar 💪', secondary: 'Ver cómo funciona 90s ▶' },
     pricing: { free: 'Gratis', starter: '$69 MXN', pro: '$99 MXN', gold: '$239 MXN' },
   },
   us: {
@@ -67,7 +67,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     compliance: ['CCPA'],
     payments: [],
     slang: ["y'all", 'gonna', 'totally'],
-    cta: { primary: "Let's go 💪", secondary: 'Watch demo 90s ▶' },
+    cta: { primary: "Let's go 💪", secondary: 'See how it works 90s ▶' },
     pricing: { free: 'Free', starter: '$3.99', pro: '$5.99', gold: '$13.99' },
   },
   co: {
@@ -82,7 +82,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     compliance: ['DIAN', 'RUT', 'Habeas Data'],
     payments: [],
     slang: ['bacano', 'parce', 'rumba'],
-    cta: { primary: 'Dale parce 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'Dale parce 💪', secondary: 'Ver cómo funciona 90s ▶' },
     pricing: { free: 'Gratis', starter: '$14.900 COP', pro: '$22.900 COP', gold: '$54.900 COP' },
   },
   es: {
@@ -97,7 +97,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     compliance: ['AEAT', 'SII', 'RETA', 'GDPR'],
     payments: [],
     slang: ['tío', 'vale', 'majo', 'guay'],
-    cta: { primary: 'A por ello 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'A por ello 💪', secondary: 'Ver cómo funciona 90s ▶' },
     pricing: { free: 'Gratis', starter: '€3,49', pro: '€4,99', gold: '€12,49' },
   },
   ar: {
@@ -112,7 +112,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     compliance: ['Ley 25.326'],
     payments: [],
     slang: ['che', 'boludo', 'viste', 're'],
-    cta: { primary: 'Dale que 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'Dale que 💪', secondary: 'Mirá cómo funciona 90s ▶' },
     pricing: { free: 'Gratis', starter: '$4.490 ARS', pro: '$6.890 ARS', gold: '$17.490 ARS' },
   },
   py: {
@@ -129,7 +129,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     // en el código. Lista vacía = la franja de medios de pago no se dibuja (c.payments.length > 0).
     payments: [],
     slang: ['metele', 'dale que', 'estamos arreglando', 'pio'],
-    cta: { primary: 'Metele 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'Metele 💪', secondary: 'Mirá cómo funciona 90s ▶' },
     pricing: { free: 'Gratis', starter: '₲ 29.000', pro: '₲ 43.500', gold: '₲ 102.000' },
   },
   pe: {
@@ -144,7 +144,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     compliance: ['SUNAT', 'RUC', 'IGV', 'Ley 29733'],
     payments: [],
     slang: ['causa', 'pata', 'chévere', 'jato'],
-    cta: { primary: 'Vamos causa 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'Vamos causa 💪', secondary: 'Ver cómo funciona 90s ▶' },
     pricing: { free: 'Gratis', starter: 'S/ 12,90', pro: 'S/ 19,90', gold: 'S/ 49,90' },
   },
   ec: {
@@ -159,7 +159,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     compliance: ['SRI', 'RUC', 'IVA', 'RIMPE Emprendedor', 'LOPDP'],
     payments: [],
     slang: ['chévere', 'bacán', 'pana', 'simón'],
-    cta: { primary: 'Dale pana 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'Dale pana 💪', secondary: 'Ver cómo funciona 90s ▶' },
     pricing: { free: 'Gratis', starter: '$3.99', pro: '$5.99', gold: '$13.99' },
   },
   cl: {
@@ -174,7 +174,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     compliance: ['SII', 'RUT', 'IVA', 'Ley 19.628'],
     payments: [],
     slang: ['po', 'cachai', 'bacán', 'fome'],
-    cta: { primary: 'Dale po 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'Dale po 💪', secondary: 'Ver cómo funciona 90s ▶' },
     pricing: { free: 'Gratis', starter: '$3.490 CLP', pro: '$5.490 CLP', gold: '$12.990 CLP' },
   },
   uy: {
@@ -189,7 +189,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     compliance: ['DGI', 'RUT', 'IVA', 'Ley 18.331'],
     payments: [],
     slang: ['bo', 'ta', 'de pinga', 'masa'],
-    cta: { primary: 'Dale bo 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'Dale bo 💪', secondary: 'Mirá cómo funciona 90s ▶' },
     pricing: { free: 'Gratis', starter: '$U 159', pro: '$U 239', gold: '$U 559' },
   },
   bo: {
@@ -206,7 +206,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     // Lista vacía = la franja de medios de pago no se dibuja (c.payments.length > 0).
     payments: [],
     slang: ['pues', 'jaila', 'choco', 'qué pasó'],
-    cta: { primary: 'Vamos pues 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'Vamos pues 💪', secondary: 'Ver cómo funciona 90s ▶' },
     pricing: { free: 'Gratis', starter: 'Bs 27,90', pro: 'Bs 41,90', gold: 'Bs 97,90' },
   },
   cr: {
@@ -221,7 +221,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     compliance: ['Hacienda', 'Cédula Jurídica', 'IVA', 'Ley 8968'],
     payments: [],
     slang: ['pura vida', 'mae', 'tuanis', 'vacilón'],
-    cta: { primary: 'Pura vida 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'Pura vida 💪', secondary: 'Ver cómo funciona 90s ▶' },
     pricing: { free: 'Pura vida', starter: '₡ 1.990', pro: '₡ 2.990', gold: '₡ 6.990' },
   },
   pt: {
@@ -236,7 +236,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
     compliance: ['RGPD'],
     payments: [],
     slang: ['fixe', 'porreiro', 'altamente', 'bué da fixe'],
-    cta: { primary: 'Bora começar 💪', secondary: 'Ver demo 90s ▶' },
+    cta: { primary: 'Bora começar 💪', secondary: 'Ver como funciona 90s ▶' },
     pricing: { free: 'Grátis', starter: '€3,49', pro: '€4,99', gold: '€12,49' },
   },
 };
