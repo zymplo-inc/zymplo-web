@@ -18,9 +18,9 @@ const DIST = join(process.cwd(), 'dist');
 const TOPE_DE_ARCHIVOS = 20_000;
 
 type Paso = { title: string; body: string };
-type Caso = { producto: string; nombre: string; pagina: string; motto: string; lineas: { strong?: string; text: string }[]; primerDia: Paso[]; hace: Paso[]; nota: string };
+type Caso = { producto: string; aLaVenta: boolean; nombre: string; pagina: string; motto: string; lineas: { strong?: string; text: string }[]; primerDia: Paso[]; hace: Paso[]; nota: string };
 type Lugar = {
-  ui: Record<'titulo' | 'herramienta' | 'primerDia' | 'hace' | 'empezar' | 'conocer' | 'otro' | 'inicio', string>;
+  ui: Record<'titulo' | 'herramienta' | 'primerDia' | 'hace' | 'empezar' | 'consultar' | 'aunNo' | 'conocer' | 'otro' | 'inicio', string>;
   casos: Record<string, Caso>;
   saludo: string;
   whatsapp: string;
@@ -148,6 +148,8 @@ for (const p of PORTALES) {
       return `${raizDe(otro.anfitrion)}/${otro.prefijo}rubros/${r.id}/`;
     };
     const propia = direccion(p.idioma);
+    // Lo que todavía no está a la venta se consulta, no se empieza, y la página lo dice.
+    const boton = esc(c.aLaVenta ? ui.empezar : ui.consultar);
     const descripcion = `${c.nombre}: ${c.motto}. ${c.lineas.map((l) => `${l.strong ? `${l.strong} ` : ''}${l.text}`).join(' ')}`;
     const empezar = `${lugar.whatsapp}?text=${encodeURIComponent(`${lugar.saludo}: ${r.n}`)}`;
     const html =
@@ -166,14 +168,15 @@ for (const p of PORTALES) {
       `<div data-product="${c.producto}" class="product-plate caja-entra ru-placa"><p class="ru-sub">${esc(r.familia)}</p>` +
       `<span aria-hidden="true" class="product-bar" style="display:block;width:4rem;height:.375rem;border-radius:999px"></span>` +
       `<h1 class="ru-titulo font-display">${esc(titulo)}</h1><p class="ru-sub">${esc(ui.herramienta.replace('{producto}', c.nombre))} · ${esc(c.motto)}</p>` +
+      (c.aLaVenta ? '' : `<p class="ru-sub" data-aun-no="">${esc(ui.aunNo)}</p>`) +
       `<ul class="ru-lineas">${c.lineas
         .map((l, i) => `<li><span aria-hidden="true" class="ru-tilde caja-tilde" style="--i:${i}">${TILDE}</span><span>${l.strong ? `<strong class="font-display">${esc(l.strong)}</strong> ` : ''}${esc(l.text)}</span></li>`)
         .join('')}</ul>` +
-      `<div class="ru-acciones"><a class="ru-boton" data-empezar="${r.id}" href="${esc(empezar)}" rel="noopener noreferrer">${esc(ui.empezar)}</a>` +
+      `<div class="ru-acciones"><a class="ru-boton" data-empezar="${r.id}" href="${esc(empezar)}" rel="noopener noreferrer">${boton}</a>` +
       `<a class="ru-enlace" href="${inicio}${c.pagina.slice(1)}/">${esc(ui.conocer.replace('{producto}', c.nombre))}</a></div></div></div></div>` +
       tarjetas(ui.primerDia, c.primerDia) +
       tarjetas(ui.hace.replace('{producto}', c.nombre), c.hace) +
-      `<div class="ru-ancho ru-seccion">${c.nota ? `<p class="ru-nota">${esc(c.nota)}</p>` : ''}<div class="ru-acciones"><a class="ru-boton" href="${esc(empezar)}" rel="noopener noreferrer">${esc(ui.empezar)}</a>` +
+      `<div class="ru-ancho ru-seccion">${c.nota ? `<p class="ru-nota">${esc(c.nota)}</p>` : ''}<div class="ru-acciones"><a class="ru-boton" href="${esc(empezar)}" rel="noopener noreferrer">${boton}</a>` +
       `<a class="ru-enlace" href="${inicio}">${esc(ui.inicio)}</a></div></div></main>${pie}</body></html>`;
     const destino = join(DIST, carpetaDeRubro(p, r.id), 'index.html');
     if (existsSync(destino)) fallar(`ya existe ${carpetaDeRubro(p, r.id)}/index.html`);

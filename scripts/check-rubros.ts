@@ -18,6 +18,10 @@
  *      una página de rubro hablan de facturar o de la nota fiscal.
  *   5. la cifra que se ve en la primera pantalla («+N rubros») es la cantidad de rubros menos las sugerencias que están a la vista.
  *
+ *   7. cada página es la de SU rubro: el título lleva su nombre, la placa y el WhatsApp son los de su caso y su país según
+ *      `web-nueva/rubros.json`, y lo que no está a la venta se consulta y lo dice; los enlaces de rubro que ya vienen escritos en
+ *      la portada llevan a una página que existe; las raíces de `br.` y `us.` (en su idioma) también se miran.
+ *
  * Prueba de rotura: `RUBROS_QUITAR=<id> tsx scripts/check-rubros.ts` borra ese rubro de lo que se mide y tiene que salir 1;
  * `RUBROS_SOBRAN=<id>` suma uno que no está en el CSV y también tiene que salir 1; `RUBROS_ROMPER=<id>` hace que su enlace
  * vaya a la portada, y también tiene que salir 1.
@@ -106,10 +110,18 @@ let seguidos = 0;
 let llegan = 0;
 let cifras = 0;
 const enOrden = new Set(idsEsperados);
+type Datos = Record<string, Record<string, { ui: { titulo: string; consultar: string; aunNo: string; empezar: string }; casos: Record<string, { producto: string; aLaVenta: boolean }>; saludo: string; whatsapp: string; rubros: { id: string; n: string; caso: string }[] }>>;
+const DATOS = JSON.parse(readFileSync(join(process.cwd(), 'web-nueva', 'rubros.json'), 'utf8')) as Datos;
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+/** Las raíces de `br.` y `us.` muestran su idioma y enlazan con prefijo: se miran como un portal más, con las páginas de ese idioma. */
+const RAICES = (['br', 'us'] as const).map((cc) => {
+  const idioma = cc === 'br' ? ('pt' as const) : ('en' as const);
+  return { anfitrion: cc, idioma, prefijo: `${idioma}/` as const, pais: cc, portada: `${cc}/index.html` };
+});
 const DE_FACTURAR = /factur|fatur|invoic|nota fiscal/i;
 const SIN_EMITIR: readonly string[] = PAISES_SIN_RUTA_DE_NOTA;
 let sinPromesa = 0;
-for (const p of PORTALES) {
+for (const p of [...PORTALES, ...RAICES]) {
   const ruta = join(DIST, p.portada);
   if (!existsSync(ruta)) {
     problemas.push(`${p.portada}: no existe en dist/ (no se pudo medir)`);
@@ -126,6 +138,8 @@ for (const p of PORTALES) {
   }
   const sinEnlace: string[] = [];
   const prometen: string[] = [];
+  const ajenas: string[] = [];
+  const lugar = DATOS[p.idioma][p.pais];
   for (const id of ids) {
     seguidos++;
     // La dirección que arma la web al tocar, vista desde la raíz del dominio de esa portada.
@@ -134,6 +148,18 @@ for (const p of PORTALES) {
     const pagina = enlace !== '/' && existsSync(archivo) ? readFileSync(archivo, 'utf8') : '';
     if (archivo === join(DIST, carpetaDeRubro(p, id), 'index.html') && pagina.includes(`data-rubro="${id}"`) && LANG[p.idioma].test(pagina)) llegan++;
     else sinEnlace.push(`${id} → ${enlace}`);
+    const r = lugar.rubros.find((x) => x.id === id);
+    if (pagina && r) {
+      const c = lugar.casos[r.caso];
+      const boton = pagina.match(/<a class="ru-boton" data-empezar="[^"]*" href="([^"]*)"[^>]*>([^<]*)<\/a>/);
+      const suya =
+        pagina.includes(`<h1 class="ru-titulo font-display">${esc(lugar.ui.titulo.replace('{rubro}', r.n))}</h1>`) &&
+        pagina.includes(`data-product="${c.producto}"`) &&
+        boton?.[1] === esc(`${lugar.whatsapp}?text=${encodeURIComponent(`${lugar.saludo}: ${r.n}`)}`) &&
+        boton[2] === esc(c.aLaVenta ? lugar.ui.empezar : lugar.ui.consultar) &&
+        (c.aLaVenta || pagina.includes(`data-aun-no="">${esc(lugar.ui.aunNo)}<`));
+      if (!suya) ajenas.push(id);
+    }
     if (SIN_EMITIR.includes(p.anfitrion) && pagina) {
       const descripcion = pagina.match(/<meta name="description" content="([^"]*)"/)?.[1];
       const cuerpo = pagina.match(/<main\b[\s\S]*?<\/main>/)?.[0].replace(/<[^>]*>/g, ' ');
@@ -141,6 +167,11 @@ for (const p of PORTALES) {
       else if (DE_FACTURAR.test(`${descripcion} ${cuerpo}`)) prometen.push(id);
       else sinPromesa++;
     }
+  }
+  if (ajenas.length) problemas.push(`${p.portada}: ${ajenas.length} páginas de rubro no dicen lo de su rubro (${ajenas.slice(0, 4).join(', ')})`);
+  // Los enlaces de rubro que la portada ya trae escritos (las sugerencias): los que ve la persona, no los que arma este control.
+  for (const [, href] of html.matchAll(/<a\b[^>]*\shref="([^"]*\/rubros\/[^"]*)"/g)) {
+    if (!href.startsWith('/') || !existsSync(join(DIST, p.anfitrion, href.split(/[?#]/)[0], 'index.html'))) problemas.push(`${p.portada}: el enlace ${href} no llega a una página`);
   }
   if (prometen.length) problemas.push(`${p.portada}: ${prometen.length} páginas de rubro hablan de facturar donde la app no emite (${prometen.slice(0, 4).join(', ')})`);
   if (sinEnlace.length) problemas.push(`${p.portada}: ${sinEnlace.length} rubros no llegan a su página (${sinEnlace.slice(0, 4).join(', ')})`);
@@ -162,7 +193,7 @@ if (problemas.length) {
   if (problemas.length > 40) console.error(`   … y ${problemas.length - 40} más`);
   process.exit(1);
 }
-console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${PORTALES.length} portadas) · cifra igual al directorio en ${cifras} de ${PORTALES.length}`);
+console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${PORTALES.length + RAICES.length} portadas) · cifra igual al directorio en ${cifras} de ${PORTALES.length + RAICES.length}`);
 console.log(`✅ check-rubros: ${sinPromesa} páginas sin nada de facturar donde la app no emite (${SIN_EMITIR.join(', ')})`);
 console.log(`✅ check-rubros: 267 rubros en cada portada (${PAGINAS.length} páginas · es ${porIdioma.es} · pt ${porIdioma.pt} · en ${porIdioma.en}), ids iguales a lote-267.csv, casos iguales, nombres de hasta ${LARGO_MAXIMO} letras`);
 for (const r of resumen) console.log(`   ${r}`);
