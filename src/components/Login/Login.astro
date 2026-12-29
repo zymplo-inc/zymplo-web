@@ -15,10 +15,15 @@ export interface Props {
     ok: string;
     error: string;
     offline: string;
+    invalid: string;
   };
 }
 const { lang, home, t } = Astro.props;
 const title = 'Zymplo · Login';
+// Spaces (also no-break), dots, parentheses and hyphens are how people write a number.
+// The field takes them, the script sends digits only. It must reach the input as an
+// expression: a backslash written inside a literal attribute is lost in the build.
+const phonePattern = String.raw`[ \u00A0.\(\)\-]*[+]?([ \u00A0.\(\)\-]*[0-9]){8,15}[ \u00A0.\(\)\-]*`;
 const site = 'https://zymplo.com';
 const languages = [
   { lang: 'es', name: 'Español', path: '/app/login/' },
@@ -64,9 +69,9 @@ const languages = [
     <img class="iso" src="/brand/isotipo.svg" alt="Zymplo">
     <h1>{t.heading}</h1>
     <p class="sub">{t.sub}</p>
-    <form id="login-form" data-sending={t.sending} data-sent={t.sent} data-ok={t.ok} data-error={t.error} data-offline={t.offline} data-submit={t.submit}>
+    <form id="login-form" data-sending={t.sending} data-sent={t.sent} data-ok={t.ok} data-error={t.error} data-offline={t.offline} data-submit={t.submit} data-invalid={t.invalid}>
       <label for="phone">WhatsApp</label>
-      <input type="tel" id="phone" name="phone" placeholder="+55 11 90000 0000" required pattern=" *[+]?( *[0-9]){8,15} *">
+      <input type="tel" id="phone" name="phone" placeholder="+55 11 90000 0000" required pattern={phonePattern}>
       <button type="submit" id="submit-btn">{t.submit}</button>
       <div id="msg" class="msg"></div>
     </form>
@@ -83,13 +88,23 @@ const languages = [
     const msg = document.getElementById('msg');
     const btn = document.getElementById('submit-btn');
     const t = form.dataset;
+    const field = document.getElementById('phone');
+    // The browser's own bubble says why, in the language of the page.
+    const explain = () => {
+      field.setCustomValidity('');
+      if (!field.validity.valid) field.setCustomValidity(t.invalid);
+    };
+    explain();
+    field.addEventListener('input', explain);
+    // Also before sending: a value restored or autofilled may not fire "input".
+    btn.addEventListener('click', explain);
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       btn.disabled = true;
       btn.textContent = t.sending;
       msg.className = 'msg';
       msg.textContent = '';
-      const phone = document.getElementById('phone').value.trim().replace(/\s+/g, '').replace(/^\+/, '');
+      const phone = field.value.replace(/[^0-9]/g, '');
       try {
         const r = await fetch('https://magic.zymplo.com/login', {
           method: 'POST',
