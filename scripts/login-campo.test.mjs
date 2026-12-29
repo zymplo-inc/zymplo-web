@@ -1,4 +1,4 @@
-// The phone field of the sign-in pages (es in src/pages, pt and en in the component).
+// The phone field of the sign-in pages. es, pt and en render the same component.
 // The pattern is read from the source and compiled the way browsers do (flag v).
 // A backslash is refused: the built page came out without it and the browser then
 // ignored the whole pattern.
@@ -6,9 +6,11 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-const files = ['src/pages/app/login.astro', 'src/components/Login/Login.astro'];
+const files = ['src/components/Login/Login.astro'];
+const pages = ['src/pages/app/login.astro', 'src/pages/pt/app/login.astro', 'src/pages/en/app/login.astro'];
+const read = (file) => readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
 const pattern = (file) => {
-  const source = readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
+  const source = read(file);
   return source.match(/<input[^>]*id="phone"[^>]*pattern="([^"]*)"/)[1];
 };
 
@@ -27,6 +29,12 @@ for (const file of files) {
   });
 }
 
-test('both files use the same pattern', () => {
-  assert.equal(pattern(files[0]), pattern(files[1]));
-});
+// A page with its own field would escape the check above.
+for (const page of pages) {
+  test(`${page} takes the field from the component`, () => {
+    const source = read(page);
+    assert.match(source, /^import Login from '@components\/Login\/Login\.astro';$/m);
+    assert.match(source, /^<Login [^\n]*\/>$/m);
+    assert.ok(!/<(input|form|script)\b/i.test(source), 'no field, form or script of its own');
+  });
+}

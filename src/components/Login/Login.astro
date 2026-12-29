@@ -1,6 +1,6 @@
 ---
-// Sign-in page for Portuguese and English. Spanish lives in src/pages/app/login.astro:
-// keep markup, styles and the link request in step with it.
+// Sign-in page in es, pt and en. The three routes only pass their texts: the markup,
+// the styles, the form address and the script live here.
 export interface Props {
   lang: string;
   home: string;
@@ -19,6 +19,12 @@ export interface Props {
 }
 const { lang, home, t } = Astro.props;
 const title = 'Zymplo · Login';
+const site = 'https://zymplo.com';
+const languages = [
+  { lang: 'es', name: 'Español', path: '/app/login/' },
+  { lang: 'pt-BR', name: 'Português', path: '/pt/app/login/' },
+  { lang: 'en', name: 'English', path: '/en/app/login/' },
+];
 ---
 <!DOCTYPE html>
 <html lang={lang}>
@@ -28,6 +34,7 @@ const title = 'Zymplo · Login';
   <meta name="robots" content="noindex, nofollow">
   <title>{title}</title>
   <meta name="description" content={t.description}>
+  {languages.map((l) => <link rel="alternate" hreflang={l.lang} href={site + l.path}>)}
   <link rel="icon" href="/brand/isotipo.svg">
   <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
   <link rel="stylesheet" href="/brand/brand-guidelines/brand-tokens.css">
@@ -40,11 +47,13 @@ const title = 'Zymplo · Login';
     label { font-weight: 600; font-size: 14px; display: block; margin-bottom: 6px; }
     input[type=tel], input[type=email] { width: 100%; box-sizing: border-box; padding: 12px 14px; border: 1px solid #E2E8F0; border-radius: 10px; font-size: 16px; font-family: inherit; }
     input:focus { outline: 2px solid #14B8A6; border-color: #14B8A6; }
-    button { width: 100%; background: #14B8A6; color: white; border: none; padding: 14px; font-size: 16px; font-weight: 700; border-radius: 10px; margin-top: 16px; cursor: pointer; font-family: inherit; }
-    button:hover { background: #0F9488; }
+    button { width: 100%; background: #0F766E; color: white; border: none; padding: 14px; font-size: 16px; font-weight: 700; border-radius: 10px; margin-top: 16px; cursor: pointer; font-family: inherit; }
+    button:hover { background: #115E59; }
     button:disabled { background: #94A3B8; cursor: not-allowed; }
     .footer { text-align: center; color: #94A3B8; font-size: 12px; margin-top: 24px; }
     .footer a { color: #14B8A6; text-decoration: none; }
+    .langs { display: flex; justify-content: center; gap: 16px; margin-top: 12px; }
+    .footer .langs a { color: #0F766E; padding: 6px 0; }
     .msg { padding: 12px; border-radius: 8px; margin-top: 12px; font-size: 14px; display: none; }
     .msg.ok { background: #D1FAE5; color: #065F46; display: block; }
     .msg.err { background: #FEE2E2; color: #991B1B; display: block; }
@@ -63,6 +72,9 @@ const title = 'Zymplo · Login';
     </form>
     <div class="footer">
       <a href={home}>{t.back}</a>
+      <nav class="langs">
+        {languages.filter((l) => l.lang !== lang).map((l) => <a href={l.path} hreflang={l.lang} lang={l.lang}>{l.name}</a>)}
+      </nav>
     </div>
   </div>
 
