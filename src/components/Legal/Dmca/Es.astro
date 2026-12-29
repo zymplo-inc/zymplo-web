@@ -1,4 +1,5 @@
 ---
+import LineaPrivacidad from '@components/Footer/LineaPrivacidad.astro';
 import PieViejas from '@components/Footer/PieViejas.astro';
 // Contenido ES · DMCA · Agente Designado · fragment reutilizado por el apex
 // (src/pages/legal/dmca.astro) y por el apex de idioma (/en, /pt).
@@ -48,4 +49,5 @@ const { base } = Astro.props;
 <h2>4. Infractores reincidentes</h2>
 <p>Conforme al <strong>§ 512(i)</strong>, Zymplo termina, en las circunstancias que correspondan, las cuentas de quienes infringen derechos de autor de forma reincidente.</p>
 
+<LineaPrivacidad idioma="es" base={base} />
 <PieViejas idioma="es" base={base} />

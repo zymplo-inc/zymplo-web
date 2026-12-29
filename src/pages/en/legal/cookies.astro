@@ -1,6 +1,7 @@
 ---
 import TemaLegalHead from '@components/ThemeToggle/TemaLegalHead.astro';
 import TemaLegal from '@components/ThemeToggle/TemaLegal.astro';
+import LineaPrivacidad from '@components/Footer/LineaPrivacidad.astro';
 import PieViejas from '@components/Footer/PieViejas.astro';
 const title = 'Cookie Policy · Zymplo';
 const description = 'How Zymplo uses cookies and similar technologies on its website.';
@@ -87,6 +88,7 @@ const lastUpdated = '2026-12-22';
     <h2>6. Contact</h2>
     <p>Cookies / privacy: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a></p>
 
+    <LineaPrivacidad idioma="en" base="/en" />
     <PieViejas idioma="en" base="/en" />
   </body>
 </html>

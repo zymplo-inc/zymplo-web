@@ -1,4 +1,5 @@
 ---
+import LineaPrivacidad from '@components/Footer/LineaPrivacidad.astro';
 import PieViejas from '@components/Footer/PieViejas.astro';
 // Contenido legal ES · Borrado de datos (Data Deletion Instructions).
 //
@@ -124,4 +125,5 @@ const { base } = Astro.props;
 <h2>Preguntas</h2>
 <p>Escribinos a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
 
+<LineaPrivacidad idioma="es" base={base} />
 <PieViejas idioma="es" base={base} />

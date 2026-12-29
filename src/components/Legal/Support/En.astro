@@ -4,6 +4,7 @@
 // Relative internal /legal/... links = country-proxy shared prefix: they resolve to the subdomain's
 // language at runtime and exist at the dist root (they do not break check-seo).
 import { WA_NUMBER } from '@data/countries';
+import LineaPrivacidad from '@components/Footer/LineaPrivacidad.astro';
 import PieViejas from '@components/Footer/PieViejas.astro';
 export const meta = {
   title: 'Help & support · Zymplo',
@@ -54,4 +55,5 @@ const { base } = Astro.props;
 <h3>Can I talk to a person?</h3>
 <p>Yes. Write to <a href="mailto:support@zymplo.com">support@zymplo.com</a> or message us on <a href={wa}>WhatsApp</a> and someone on the team will help you — not a robot.</p>
 
+<LineaPrivacidad idioma="en" base={base} />
 <PieViejas idioma="en" base={base} />

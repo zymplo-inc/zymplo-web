@@ -1,4 +1,5 @@
 ---
+import LineaPrivacidad from '@components/Footer/LineaPrivacidad.astro';
 import PieViejas from '@components/Footer/PieViejas.astro';
 // Contenido legal ES · Política de cookies · copiado verbatim de src/pages/legal/cookies.astro
 export const meta = {
@@ -63,4 +64,5 @@ const { base } = Astro.props;
 <h2>6. Contacto</h2>
 <p>Cookies / privacidad: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a></p>
 
+<LineaPrivacidad idioma="es" base={base} />
 <PieViejas idioma="es" base={base} />

@@ -1,4 +1,5 @@
 ---
+import LineaPrivacidad from '@components/Footer/LineaPrivacidad.astro';
 import PieViejas from '@components/Footer/PieViejas.astro';
 // EN legal content · Delete account · copied verbatim from src/pages/en/legal/delete-account.astro
 export const meta = {
@@ -70,4 +71,5 @@ const { base } = Astro.props;
 <h2>Questions</h2>
 <p><a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a></p>
 
+<LineaPrivacidad idioma="en" base={base} />
 <PieViejas idioma="en" base={base} />
