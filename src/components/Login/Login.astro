@@ -72,7 +72,7 @@ const paraElGuion = { 'data-boton': t.boton, 'data-mandando': t.mandando, 'data-
     <p class="sub">{t.bajada}</p>
     <form id="login-form" {...paraElGuion}>
       <label for="phone">WhatsApp</label>
-      <input type="tel" id="phone" name="phone" placeholder="+5511912345678" required pattern="\+?[0-9]{8,15}">
+      <input type="tel" id="phone" name="phone" placeholder="+5511912345678" required pattern="[+ ]*([0-9] *){8,15}">
       <button type="submit" id="submit-btn">{t.boton}</button>
       <div id="msg" class="msg"></div>
     </form>

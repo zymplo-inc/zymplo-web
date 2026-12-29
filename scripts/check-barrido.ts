@@ -3,9 +3,13 @@
  *
  *   1. El material interno de campaña no se publica: nada bajo `social/`, y `/social` redirige al inicio.
  *   2. Los términos de cada país enlazan a los planes de la portada de ese país, en su idioma, y no a `/precios/`.
- *   3. El ingreso existe en es, pt y en, cada uno en su idioma y con el mismo servicio.
+ *   3. El ingreso existe en es, pt y en, cada uno con sus textos (los de la tabla `INGRESO`) y con el mismo
+ *      servicio, y su campo de teléfono tiene un patrón que el navegador acepta y que frena lo que no es un número.
  *   4. Los términos en español no dicen «forever free».
- *   5. La página de cumplimiento no anuncia lo que todavía no está («Portugal, pronto»).
+ *   5. Ni la página de cumplimiento ni otro archivo de texto publicado anuncia lo que todavía no está («Portugal, pronto»).
+ *
+ * Si cambia un texto del ingreso, cambia también en `INGRESO`: la tabla está escrita acá a propósito, porque
+ * leerla del mismo componente daría por bueno un texto puesto en el idioma equivocado.
  *
  * Uso: tsx scripts/check-barrido.ts [carpeta]   (por defecto, dist)
  * Sale con 0 (bien), 1 (está mal) o 2 (no pude medir).
@@ -35,11 +39,31 @@ const leer = (ruta: string): string | undefined => {
 };
 const idiomaDe = (html: string) => html.match(/<html\b[^>]*\blang="([a-z]{2})/i)?.[1].toLowerCase() ?? '';
 
+const DOMINIO = String.raw`(?:https?:)?(?://(?:[a-z0-9-]+\.)*zymplo\.com)?`;
+const enlaceA = (camino: string) => new RegExp(String.raw`<a\b[^>]*\shref="${DOMINIO}${camino}(?:[/?#][^"]*)?"`, 'i');
+const A_SOCIAL = enlaceA('/social');
+const A_PRECIOS = enlaceA(String.raw`(?:/[a-z]{2})?/precios`);
+const titulo = (texto: string) => texto.match(/<title>([^<]*)<\/title>/i)?.[1];
+
+// Los títulos del material interno: si aparecen publicados, es el mismo material con otro nombre u otra carpeta.
+const INTERNO = resolve('interno/social');
+const titulosInternos = existsSync(INTERNO)
+  ? archivos(INTERNO).flatMap((f) => readFileSync(f, 'utf8').match(/^const title = '([^']+)';/m)?.[1] ?? [])
+  : [];
+if (titulosInternos.length === 0) noPude('no encontré los títulos del material interno en interno/social/');
+
 // 1 · material interno
 for (const ruta of todos.filter((r) => /(^|\/)social\//.test(r))) problemas.push(`${ruta}: material interno publicado`);
 const reglas = (leer('_redirects') ?? '').split('\n');
 for (const origen of ['/social', '/social/*'])
   if (!reglas.includes(`${origen} / 301`)) problemas.push(`_redirects: falta «${origen} / 301»`);
+
+for (const ruta of todos.filter((r) => r.endsWith('.html'))) {
+  const html = readFileSync(join(DIST, ruta), 'utf8');
+  if (titulosInternos.includes(titulo(html) ?? '')) problemas.push(`${ruta}: material interno publicado`);
+  if (A_SOCIAL.test(html)) problemas.push(`${ruta}: enlaza al material interno (/social)`);
+  if (A_PRECIOS.test(html)) problemas.push(`${ruta}: enlaza a /precios/, que redirige a la portada`);
+}
 
 // 2 · términos → planes
 let enlaces = 0;
@@ -48,7 +72,6 @@ for (const pais of LEGAL_COUNTRY_SLUGS) {
   const terminos = leer(ruta);
   const portada = leer(`${pais}/index.html`);
   if (!terminos || !portada) continue;
-  if (/href="[^"]*\/precios\/"/.test(terminos)) problemas.push(`${ruta}: enlaza a /precios/, que redirige a la portada`);
   // Sólo el texto del documento: el pie ya trae su propio enlace a los planes y taparía la falta de éste.
   const cuerpo = terminos.split(/<footer\b/i)[0];
   if (!cuerpo.includes(`href="https://${pais}.zymplo.com/#precios"`)) problemas.push(`${ruta}: no enlaza a los planes de su país`);
@@ -59,11 +82,65 @@ for (const pais of LEGAL_COUNTRY_SLUGS) {
 }
 
 // 3 · ingreso
-for (const [ruta, idioma] of [['app/login', 'es'], ['pt/app/login', 'pt'], ['en/app/login', 'en']]) {
+const SELECTOR = 'Español Português English';
+const INGRESO = [
+  {
+    ruta: 'app/login', idioma: 'es', titulo: 'Zymplo · Login', descripcion: 'Acceso a tu cuenta Zymplo',
+    saludo: 'Bienvenido', bajada: 'Te mandamos un link a tu WhatsApp · 1 tap y entrás', boton: 'Mandame el link', volver: '← Volver',
+    mandando: 'Mandando...', listo: 'Listo · revisá tu WhatsApp · te llegó un mensaje del bot Zymplo con el link',
+    enviado: 'Link enviado ✓', error: 'Error · probá de nuevo en unos segundos', 'sin-conexion': 'Sin conexión · revisá internet y reintentá',
+  },
+  {
+    ruta: 'pt/app/login', idioma: 'pt', titulo: 'Zymplo · Entrar', descripcion: 'Acesso à sua conta Zymplo',
+    saludo: 'Boas-vindas', bajada: 'A gente manda um link no seu WhatsApp · 1 toque e você entra', boton: 'Me manda o link', volver: '← Voltar',
+    mandando: 'Enviando...', listo: 'Pronto · olhe seu WhatsApp · chegou uma mensagem do bot Zymplo com o link',
+    enviado: 'Link enviado ✓', error: 'Erro · tente de novo em alguns segundos', 'sin-conexion': 'Sem conexão · confira a internet e tente de novo',
+  },
+  {
+    ruta: 'en/app/login', idioma: 'en', titulo: 'Zymplo · Log in', descripcion: 'Sign in to your Zymplo account',
+    saludo: 'Welcome', bajada: "We'll send a link to your WhatsApp · 1 tap and you're in", boton: 'Send me the link', volver: '← Back',
+    mandando: 'Sending...', listo: 'Done · check your WhatsApp · you got a message from the Zymplo bot with the link',
+    enviado: 'Link sent ✓', error: 'Error · try again in a few seconds', 'sin-conexion': 'No connection · check your internet and try again',
+  },
+] as const;
+const sinEntidades = (s: string) =>
+  s.replace(/&#39;|&#x27;/g, "'").replace(/&quot;|&#34;/g, '"').replace(/&middot;/g, '·').replace(/&amp;/g, '&');
+const limpio = (s: string) => sinEntidades(s).replace(/\s+/g, ' ').trim();
+const atributo = (html: string, nombre: string) => limpio(html.match(new RegExp(`\\s${nombre}="([^"]*)"`))?.[1] ?? '');
+
+for (const t of INGRESO) {
+  const { ruta, idioma } = t;
   const html = leer(`${ruta}/index.html`);
   if (!html) continue;
   if (idiomaDe(html) !== idioma) problemas.push(`${ruta}: lang «${idiomaDe(html)}», esperaba «${idioma}»`);
   if (!html.includes('https://magic.zymplo.com/login')) problemas.push(`${ruta}: no llama al servicio de ingreso`);
+  const exigir = (donde: string, hay: string, va: string) => {
+    if (hay !== va) problemas.push(`${ruta}: ${donde} «${hay}», esperaba «${va}»`);
+  };
+  exigir('título', limpio(titulo(html) ?? ''), t.titulo);
+  exigir('descripción', limpio(html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? ''), t.descripcion);
+  for (const clave of ['boton', 'mandando', 'listo', 'enviado', 'error', 'sin-conexion'] as const)
+    exigir(`data-${clave}`, atributo(html, `data-${clave}`), t[clave]);
+  // Todo lo que se ve, entero: así tampoco pasa un texto de más.
+  const visible = (html.match(/<body\b[^>]*>([\s\S]*)<\/body>/i)?.[1] ?? '')
+    .replace(/<(script|style)\b[\s\S]*?<\/\1>|<!--[\s\S]*?-->/gi, ' ')
+    .replace(/<[^>]*>/g, ' ')
+    .replaceAll('·', ' · ');
+  const sinPuntos = (s: string) => limpio(s.replaceAll('·', ' · '));
+  exigir(
+    'texto visible',
+    limpio(visible).replace('Español · Português · English', SELECTOR),
+    sinPuntos([t.saludo, t.bajada, 'WhatsApp', t.boton, t.volver].join(' ')) + ` ${SELECTOR}`,
+  );
+  if (/textContent\s*=\s*(['"`])(?!\1)/.test(html)) problemas.push(`${ruta}: el guion escribe un texto fijo, igual en los tres idiomas`);
+  // El navegador lee `pattern` con la bandera v, y si no compila lo descarta y envía cualquier cosa.
+  const patron = atributo(html, 'pattern');
+  try {
+    const regla = new RegExp(`^(?:${patron})$`, 'v');
+    if (!patron || regla.test('abc') || !regla.test('+12345678')) problemas.push(`${ruta}: el patrón del teléfono no distingue un número`);
+  } catch {
+    problemas.push(`${ruta}: el navegador descarta el patrón del teléfono «${patron}»`);
+  }
 }
 
 // 4 · términos en español sin la frase en inglés
@@ -72,13 +149,15 @@ for (const ruta of todos.filter((r) => /(^|\/)legal\/terms\/index\.html$/.test(r
   const html = readFileSync(join(DIST, ruta), 'utf8');
   if (idiomaDe(html) !== 'es') continue;
   enEspanol++;
-  if (/forever\s+free/i.test(html)) problemas.push(`${ruta}: «forever free» en un texto en español`);
+  if (/forever\s+free|free\s+forever/i.test(html)) problemas.push(`${ruta}: «forever free» en un texto en español`);
 }
 
 // 5 · cumplimiento sin anuncios
 const cumplimiento = todos.filter((r) => /(^|\/)legal\/compliance\/index\.html$/.test(r));
-for (const ruta of cumplimiento)
-  if (/Portugal,?\s*(?:pronto|em breve|coming soon)/i.test(readFileSync(join(DIST, ruta), 'utf8')))
+const PRONTO = String.raw`(?:pronto|próximamente|em breve|coming soon)`;
+const ANUNCIO = new RegExp(String.raw`Portugal[^.<>"']{0,12}?${PRONTO}|${PRONTO}[^.<>"'\w]{0,4}Portugal`, 'i');
+for (const ruta of todos.filter((r) => /\.(html|md|txt|js|json|xml|webmanifest)$/.test(r)))
+  if (ANUNCIO.test(readFileSync(join(DIST, ruta), 'utf8')))
     problemas.push(`${ruta}: anuncia lo que todavía no está`);
 
 if (enEspanol === 0 || cumplimiento.length === 0) noPude('no encontré términos en español o páginas de cumplimiento');
