@@ -11,6 +11,8 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
 const CARPETA = resolve(process.argv[2] ?? 'src/i18n');
+// Espacios (incluye U+00A0 y U+FEFF) y caracteres de ancho cero: un valor hecho sólo de esto está vacío.
+const INVISIBLES = /[\s\u200B\u200C\u200D\uFEFF\u00A0]/g;
 // Uno por país. Si se leen menos, el control estaría mirando de menos.
 const MINIMO = 14;
 
@@ -54,7 +56,7 @@ const promesas: string[] = [];
 for (const [archivo, claves] of diccionarios) {
   for (const clave of union) if (!claves.has(clave)) faltan.push(`${archivo}: falta ${clave}`);
   for (const [clave, valor] of claves) {
-    if (valor === null || (typeof valor === 'string' && !valor.trim())) vacios.push(`${archivo}: ${clave} está vacía`);
+    if (valor === null || (typeof valor === 'string' && !valor.replace(INVISIBLES, ''))) vacios.push(`${archivo}: ${clave} está vacía`);
     if (typeof valor !== 'string') continue;
     if (ROTULO.test(valor)) rotulos.push(`${archivo}: ${clave} dice «${valor}»`);
     if (SIN_NOTA.includes(archivo) && FACTURA.test(valor) && YA_ESTABAN[`${archivo}:${clave}`] !== valor) {
