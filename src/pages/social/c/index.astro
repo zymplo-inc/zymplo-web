@@ -45,8 +45,8 @@ const TEMPLATES = [
       {
         size: '1080×1920 · short',
         hook: 'POV:\nSua secretária IA\nnunca dorme 😴',
-        langPieza: 'pt-BR',
-        copy: 'Before/After MEI · sem Zymplo vs com Zymplo · "A Zymplo te lembra quem te deve"',
+        langArte: 'pt-BR',
+        copy: ['Before/After MEI · ', { pt: 'sem Zymplo vs com Zymplo · "A Zymplo te lembra quem te deve"' }],
         bg: '#14B8A6', text: '#FFFFFF', accent: '#FFFFFF', isoColor: '#FFFFFF',
         ratio: '9/16',
       },
@@ -121,15 +121,15 @@ const TEMPLATES = [
       {
         size: '1080×1920 · short',
         hook: 'Vejo meu colega MEI\nmandar a cobrança\nsem sair do WhatsApp... 🤯',
-        langPieza: 'pt-BR',
-        copy: 'Screencast real · WhatsApp com a IA montando o link · sped 2x · "link de R$800 em 2 min"',
+        langArte: 'pt-BR',
+        copy: ['Screencast real · ', { pt: 'WhatsApp com a IA montando o link' }, ' · sped 2x · ', { pt: '"link de R$800 em 2 min"' }],
         bg: '#14B8A6', text: '#FFFFFF', accent: '#FFFFFF', isoColor: '#FFFFFF',
         ratio: '9/16',
       },
       {
         size: '1080×1920 · short',
         hook: 'Deixa a Zymplo montar\na cobrança\n(você só manda)',
-        langPieza: 'pt-BR',
+        langArte: 'pt-BR',
         copy: 'Tour rápido · testimonial MEI background · music trending',
         bg: '#0A0B14', text: '#FFFFFF', accent: '#14B8A6', isoColor: '#14B8A6',
         ratio: '9/16',
@@ -291,7 +291,7 @@ const TOP_HOOKS_VIRAL = [
           </div>
           <div class="templates-grid">
             {t.formats.map((f) => (
-              <div class="template-card" lang={f.langPieza}>
+              <div class="template-card">
                 <div class={`template-preview r-${f.ratio.replace('/','-')}`} style={`background: ${f.bg}; color: ${f.text};`} lang={f.langArte}>
                   <div class="badge-zy" style={`color: ${f.text};`}>zymplo</div>
                   <div class="hook" style={`color: ${f.text};`}>{f.hook}</div>
@@ -306,7 +306,7 @@ const TOP_HOOKS_VIRAL = [
                 </div>
                 <div class="template-meta">
                   <span class="size">{f.size}</span>
-                  <span class="copy">{f.copy}</span>
+                  <span class="copy">{[f.copy].flat().map((p) => typeof p === 'string' ? p : <span lang="pt-BR">{p.pt}</span>)}</span>
                 </div>
               </div>
             ))}
