@@ -13,8 +13,11 @@ import { join, resolve } from 'node:path';
 const CARPETA = resolve(process.argv[2] ?? 'src/i18n');
 // Espacios (incluye U+00A0 y U+FEFF) y caracteres de ancho cero: un valor hecho sólo de esto está vacío.
 const INVISIBLES = /[\s\u200B\u200C\u200D\uFEFF\u00A0]/g;
-// Uno por país. Si se leen menos, el control estaría mirando de menos.
-const MINIMO = 14;
+// Lista exacta, uno por país: ni uno de menos ni uno de más.
+const ESPERADOS = [
+  'en-us', 'es-ar', 'es-bo', 'es-cl', 'es-co', 'es-cr', 'es-ec',
+  'es-es', 'es-mx', 'es-pe', 'es-py', 'es-uy', 'pt-br', 'pt-pt',
+].map((n) => `${n}.json`);
 
 // Palabra entera, sin distinguir mayúsculas: la web no lleva esos rótulos (D-WEB-DEMO-1).
 const ROTULO = /(?<![\p{L}\p{N}_])(demo|ejemplo|exemplo|example)(?![\p{L}\p{N}_])/iu;
@@ -49,6 +52,11 @@ const diccionarios = readdirSync(CARPETA)
   .map((f) => [f, hojas(JSON.parse(readFileSync(join(CARPETA, f), 'utf8')))] as const);
 const union = new Set(diccionarios.flatMap(([, claves]) => [...claves.keys()]));
 
+const leidos = diccionarios.map(([archivo]) => archivo);
+const archivos = [
+  ...ESPERADOS.filter((f) => !leidos.includes(f)).map((f) => `falta el diccionario ${f}`),
+  ...leidos.filter((f) => !ESPERADOS.includes(f)).map((f) => `sobra el diccionario ${f}`),
+];
 const faltan: string[] = [];
 const vacios: string[] = [];
 const rotulos: string[] = [];
@@ -69,9 +77,9 @@ if (Object.keys(YA_ESTABAN).length > TOPE_YA_ESTABAN) {
   promesas.push(`la lista YA_ESTABAN creció: ${Object.keys(YA_ESTABAN).length} (tope ${TOPE_YA_ESTABAN})`);
 }
 
-if (diccionarios.length < MINIMO || faltan.length || vacios.length || rotulos.length || promesas.length) {
-  console.error(`\n🔴 check-i18n: ${diccionarios.length} diccionarios (mínimo ${MINIMO}) · ${union.size} claves en la unión · ${faltan.length} faltantes · ${vacios.length} vacías · ${rotulos.length} con rótulo · ${promesas.length} promesas de factura\n`);
-  for (const lista of [faltan, vacios, rotulos, promesas]) for (const e of lista.slice(0, 15)) console.error('  · ' + e);
+if (archivos.length || faltan.length || vacios.length || rotulos.length || promesas.length) {
+  console.error(`\n🔴 check-i18n: ${diccionarios.length} diccionarios (esperados ${ESPERADOS.length}) · ${archivos.length} de más o de menos · ${union.size} claves en la unión · ${faltan.length} faltantes · ${vacios.length} vacías · ${rotulos.length} con rótulo · ${promesas.length} promesas de factura\n`);
+  for (const lista of [archivos, faltan, vacios, rotulos, promesas]) for (const e of lista.slice(0, 15)) console.error('  · ' + e);
   process.exit(1);
 }
 console.log(`✅ check-i18n: ${diccionarios.length} diccionarios · ${union.size} claves cada uno · 0 faltantes · 0 vacías · 0 con rótulo · 0 promesas de factura`);
