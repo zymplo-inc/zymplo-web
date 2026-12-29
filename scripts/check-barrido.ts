@@ -49,7 +49,9 @@ for (const pais of LEGAL_COUNTRY_SLUGS) {
   const portada = leer(`${pais}/index.html`);
   if (!terminos || !portada) continue;
   if (/href="[^"]*\/precios\/"/.test(terminos)) problemas.push(`${ruta}: enlaza a /precios/, que redirige a la portada`);
-  if (!terminos.includes(`href="https://${pais}.zymplo.com/#precios"`)) problemas.push(`${ruta}: no enlaza a los planes de su país`);
+  // Sólo el texto del documento: el pie ya trae su propio enlace a los planes y taparía la falta de éste.
+  const cuerpo = terminos.split(/<footer\b/i)[0];
+  if (!cuerpo.includes(`href="https://${pais}.zymplo.com/#precios"`)) problemas.push(`${ruta}: no enlaza a los planes de su país`);
   else enlaces++;
   if (!/\sid="precios"/.test(portada)) problemas.push(`${pais}/index.html: la portada no tiene la sección de planes`);
   if (idiomaDe(portada) !== idiomaDe(terminos))
