@@ -6,17 +6,19 @@
  * Las páginas de cookies, data-deletion, delete-account, support y dmca, que no identifican a las empresas en el
  * cuerpo, llevan antes del pie la línea que lleva a la Política de privacidad de su idioma.
  * Ninguna página puede salir bajo `testers/`: las hojas de pruebas nombran personas y no van en la web pública.
- * Ninguna página dice `demo`, `ejemplo`, `exemplo` ni `example` (palabra entera) en el texto que se ve ni en
+ * Ninguna página dice `demo`, `ejemplo`, `exemplo` ni `example`, ni sus plurales (`scripts/rotulos.ts`), en el texto que se ve ni en
  * `aria-label`, `title` o `alt`; tampoco las frases que se pintan después: en todos los `.js` y `.txt` y en los
- * `<script>` de los HTML se mira la palabra metida en una frase.
+ * `<script>` de los HTML se mira la palabra metida en una frase o usada como rótulo con dos puntos.
  * Tampoco dice «demostración», «demonstração» ni «demonstration», ni sus plurales, en ese mismo texto ni en el
  * JSON-LD. La única excepción es el término contable «Demonstração de Resultados», por valor exacto y con tope.
  * Lo mismo vale en lo compilado, aunque no se vea: todos los `.js` y `.txt` y las cargas `<script>` de los HTML
- * (ahí el término contable va sin tope). En los `.js` y `.txt` tampoco puede haber un texto que sea sólo «Demo».
+ * (ahí el término contable va sin tope). En los `.js` y `.txt` tampoco puede haber un texto que sea sólo «Demo»,
+ * «Ejemplo» o «Example», ni en plural.
  * Uso: tsx scripts/check-pie.ts [carpeta]   (por defecto, dist)
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
+import { PALABRA } from './rotulos';
 
 const DIST = resolve(process.argv[2] ?? 'dist');
 const EXIGIDO: [string, RegExp][] = [
@@ -42,7 +44,7 @@ const LINEA: Record<string, [string, string]> = {
 const idiomaDe = (html: string) => html.match(/<html\b[^>]*\blang="([a-z]{2})/i)?.[1].toLowerCase() ?? '';
 
 // Las webs no llevan rótulos de «ejemplo» ni de «demo» (regla del 19-dic).
-const PROHIBIDA = /(?<![\p{L}\p{N}_])(?:demo|ejemplo|exemplo|example)(?![\p{L}\p{N}_])/giu;
+const PROHIBIDA = new RegExp(PALABRA, 'giu');
 // Lista cerrada de excepciones. Las seis son el «por ejemplo» de la prosa legal de cookies, que no rotula nada.
 // Cada frase vale sólo en las páginas de cookies y una vez por página. Agregar otra exige cambiar además el número.
 const EXCEPCIONES = [
@@ -53,7 +55,15 @@ const EXCEPCIONES = [
 const PAGINA_CON_EXCEPCION = /(^|\/)legal\/cookies(\.html|\/index\.html)$/;
 // En el JS y en los `.txt` no hay marcado: se mira la palabra metida en una frase (con otra palabra al lado),
 // que es como aparece un texto y no como aparece un nombre técnico (`demo:`, `data-demo-escenario`).
-const EN_FRASE = /(?:\p{L} (?:demo|ejemplo|exemplo|example)(?![\p{L}\p{N}_:-])|(?<![\p{L}\p{N}_.-])(?:demo|ejemplo|exemplo|example) \p{L})/giu;
+const EN_FRASE = new RegExp(`(?:\\p{L} ${PALABRA}(?![:-])|(?<![\\p{L}\\p{N}_.-])${PALABRA} \\p{L})`, 'giu');
+// El rótulo con dos puntos («Ejemplo:», «Por ejemplo: …»). No lo es una clave de código: esa va pegada a un nombre,
+// a `{` o a `,`, y detrás de los dos puntos no trae ni un espacio ni el cierre del texto (`{demo:u}`, `example:"x"`).
+const CON_DOS_PUNTOS = new RegExp(
+  `(?<![\\p{L}\\p{N}_.$-])(?<![{,])(?<!\\{\\s+)${PALABRA}[ \\t\\u00a0]*:(?=\\s|["'\`<\\\\]|\\$\\{|$)`,
+  'giu',
+);
+// En un `.txt`, la palabra sola en su renglón también es un rótulo.
+const RENGLON_SOLO = new RegExp(`^[\\s#*>-]*${PALABRA}[ \\t]*$`, 'gimu');
 const CARGA_DE_LA_WEB_NUEVA = /(^|\/)_next\/.*\.js$|\.txt$/;
 const NO_SON_PAGINAS = /(^|\/)(?:llms|robots|ai)\.txt$/;
 
@@ -62,8 +72,8 @@ const DEMOSTRACION = /(?<![\p{L}\p{N}_])(?:demostraci(?:ón|ones)|demonstra(?:ç
 const TERMINO_CONTABLE = 'Demonstração de Resultados';
 const TOPE_CONTABLE = 16;
 
-// El valor de texto «Demo» a secas, con mayúscula. En minúscula es un nombre técnico (`"data-section":"demo"`).
-const DEMO_SUELTO = /(["'])Demos?\\?\1/g;
+// El valor de texto «Demo», «Ejemplo» o «Example» a secas, con mayúscula. En minúscula es un nombre técnico (`"data-section":"demo"`).
+const DEMO_SUELTO = /(["'])(?:Demos?|Ejemplos?|Exemplos?|Examples?)\\?\1/g;
 /** Deshace los `\uXXXX` y `\xXX`, para que una palabra escapada no pase. */
 const sinEscapes = (s: string) =>
   s.replace(/\\+(?:u([0-9a-fA-F]{4})|x([0-9a-fA-F]{2}))/g, (_m, u, x) => String.fromCharCode(parseInt(u ?? x, 16))).normalize('NFC');
@@ -78,7 +88,7 @@ const enLoCompilado = (rel: string, s: string): string[] => {
 /** Las palabras prohibidas metidas en una frase, en lo compilado. */
 const enUnaFrase = (rel: string, s: string): string[] => {
   const limpio = sinEscapes(s);
-  return [...limpio.matchAll(EN_FRASE)].map(
+  return [...limpio.matchAll(EN_FRASE), ...limpio.matchAll(CON_DOS_PUNTOS)].map(
     (m) => `${rel}: «${limpio.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\s+/g, ' ')}»`,
   );
 };
@@ -194,6 +204,7 @@ for (const archivo of archivos(DIST)) {
     conEjemplo.push(...enLoCompilado(rel, s));
     for (const m of s.matchAll(DEMO_SUELTO)) conEjemplo.push(`${rel}: «${m[0]}» como texto suelto`);
     conEjemplo.push(...enUnaFrase(rel, s));
+    if (rel.endsWith('.txt')) for (const m of s.matchAll(RENGLON_SOLO)) conEjemplo.push(`${rel}: «${m[0].trim()}» solo en su renglón`);
     if (CARGA_DE_LA_WEB_NUEVA.test(rel) && !NO_SON_PAGINAS.test(rel)) cargas++;
   }
 }
