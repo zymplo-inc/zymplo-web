@@ -16,7 +16,7 @@
     "headline_c": "Tu trabalhas. A Zymplo cobra.",
     "rotate": [
       "A Zymplo cobra por ti",
-      "A Zymplo prepara a fatura no chat",
+      "A Zymplo prepara o lembrete no chat",
       "A Zymplo anota o horário",
       "A Zymplo diz-te quanto entrou"
     ],
@@ -24,7 +24,7 @@
     "subline_premium": "Cobrança e agenda: a Zymplo trata e avisa-te no WhatsApp.",
     "subline_bold": "A Zymplo trata das tuas cobranças. Tu recuperas o teu tempo.",
     "trust": "Feito para eletricistas, canalizadores, cabeleireiras",
-    "persona_badge": "exemplo",
+    "persona_badge": "um dia de trabalho",
     "subheadline_ai": "Tu envias · a Zymplo faz · avisa-te quando está feito",
     "cta_microcopy": "Grátis para sempre · começa no primeiro 'olá'",
     "stats": [
@@ -49,7 +49,7 @@
     "referral_banner": "🎁 Convida 3 amigos · ganha Pro grátis 1 ano",
     "share_label": "Compartilhar",
     "challenge_label": "#ZymploChallenge",
-    "watch_demo": "Ver exemplo · 90s",
+    "watch_demo": "Vê como funciona · 90 s",
     "scan_label": "Escaneie",
     "scan_on_phone": "no celular",
     "vs_label": "Por que Zymplo > resto",
@@ -80,7 +80,7 @@
           ]
         },
         {
-          "feature": "A IA prepara-te a fatura",
+          "feature": "Regista as tuas cobranças",
           "values": [
             true,
             true,
@@ -89,7 +89,7 @@
           ]
         },
         {
-          "feature": "Prepara a fatura para as Finanças · NIF",
+          "feature": "Organiza as cobranças por cliente",
           "values": [
             true,
             true,
@@ -140,7 +140,7 @@
     "headline_d": "Tu fazes o serviço. A Zymplo fecha.",
     "subline_d": "Tu fazes a instalação, cortas o cabelo, reparas a fuga. Tratar das cobranças é com a Zymplo.",
     "cta_primary_v2": "Chamar a Zymplo no WhatsApp",
-    "cta_demo_v2": "Ver exemplo · 47s",
+    "cta_demo_v2": "Vê como funciona · 47 s",
     "fomo_bar": "Acesso antecipado · seja um dos primeiros negócios na Zymplo",
     "superpowers": [
       {
@@ -150,8 +150,8 @@
       },
       {
         "icon": "📄",
-        "title": "Prepara a fatura",
-        "desc": "Deixa a fatura pronta no chat"
+        "title": "Prepara o lembrete",
+        "desc": "Deixa o lembrete pronto no chat para enviares"
       },
       {
         "icon": "📊",
@@ -227,7 +227,7 @@
       },
       {
         "from": "bot",
-        "text": "🧾 Quando o Roberto te pagar, avisa-me e preparo a fatura",
+        "text": "💰 Quando o Roberto te pagar, avisa-me e registo como pago",
         "time": "14:32"
       },
       {
@@ -252,7 +252,7 @@
       },
       {
         "from": "user",
-        "text": "Quanto faturei hoje?",
+        "text": "Quanto recebi hoje?",
         "time": "18:42"
       },
       {
@@ -320,7 +320,7 @@
   "chat": {
     "title": "Veja como funciona",
     "online": "online",
-    "demo_label": "exemplo · 90s",
+    "demo_label": "em 90 segundos",
     "persona_intro": "{name}, {role}, conversa com a Zymplo como se fosse sua secretária.",
     "placeholder": "Mensagem",
     "messages": [
@@ -334,11 +334,11 @@
       },
       {
         "from": "user",
-        "text": "Podes preparar a fatura?"
+        "text": "Quem me deve?"
       },
       {
         "from": "bot",
-        "text": "Pronto, a fatura da Maria está preparada 🧾"
+        "text": "Pronto, aqui estão as cobranças pendentes 📋"
       }
     ]
   },
@@ -352,8 +352,8 @@
       },
       {
         "icon": "🧾",
-        "title": "Prepara a fatura",
-        "desc": "Deixa a fatura pronta no chat, para enviares."
+        "title": "Prepara o lembrete",
+        "desc": "Deixa o lembrete pronto no chat, para enviares."
       },
       {
         "icon": "📊",
@@ -381,7 +381,7 @@
       "Gastos",
       "Receitas",
       "Resumos",
-      "Preparar faturas",
+      "Pendentes",
       "Pagamentos",
       "Cobranças",
       "Impostos",
@@ -415,17 +415,17 @@
     "features_free": [
       "100 mensagens/mês",
       "5 cobranças",
-      "1 fatura preparada"
+      "Assistente no WhatsApp"
     ],
     "features_starter": [
       "500 mensagens/mês",
       "20 cobranças",
-      "10 faturas preparadas"
+      "Assistente no WhatsApp"
     ],
     "features_pro": [
       "1500 mensagens/mês",
       "Cobranças ilimitadas",
-      "Faturas preparadas sem limite",
+      "Assistente no WhatsApp",
       "Lembretes IA"
     ],
     "features_gold": [
@@ -622,7 +622,7 @@
       },
       {
         "icon": "🧾",
-        "text": "Prepara a fatura"
+        "text": "Assistente no WhatsApp"
       },
       {
         "icon": "🌎",

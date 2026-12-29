@@ -16,7 +16,7 @@
     "headline_c": "You do the work. Zymplo collects.",
     "rotate": [
       "Zymplo collects for you",
-      "Zymplo prepares the invoice in chat",
+      "Zymplo drafts the reminder in chat",
       "Zymplo books the appointment",
       "Zymplo tells you what came in"
     ],
@@ -24,7 +24,7 @@
     "subline_premium": "Payments and scheduling: Zymplo does it and pings you on WhatsApp.",
     "subline_bold": "Zymplo keeps track of your payments. You get your time back.",
     "trust": "Built for electricians, plumbers, hair stylists",
-    "persona_badge": "example",
+    "persona_badge": "a workday",
     "subheadline_ai": "You text · Zymplo does it · pings you when it's done",
     "cta_microcopy": "Free forever · starts with your first 'hi'",
     "stats": [
@@ -49,7 +49,7 @@
     "referral_banner": "🎁 Invite 3 friends · get Pro free for 1 year",
     "share_label": "Share",
     "challenge_label": "#ZymploChallenge",
-    "watch_demo": "See an example · 90s",
+    "watch_demo": "See how it works · 90 s",
     "scan_label": "Scan",
     "scan_on_phone": "on your phone",
     "vs_label": "Why Zymplo wins",
@@ -80,7 +80,7 @@
           ]
         },
         {
-          "feature": "AI prepares your invoice",
+          "feature": "Logs your payments",
           "values": [
             true,
             true,
@@ -89,7 +89,7 @@
           ]
         },
         {
-          "feature": "Prepares the invoice for your tax records",
+          "feature": "Organizes payments by client",
           "values": [
             true,
             true,
@@ -140,7 +140,7 @@
     "headline_d": "You do the job. Zymplo closes it.",
     "subline_d": "You fix the wiring, cut the hair, stop the leak. Keeping track of who owes you is Zymplo's job.",
     "cta_primary_v2": "Message Zymplo on WhatsApp",
-    "cta_demo_v2": "See an example · 47s",
+    "cta_demo_v2": "See how it works · 47 s",
     "fomo_bar": "Early access · be one of the first businesses on Zymplo",
     "superpowers": [
       {
@@ -150,8 +150,8 @@
       },
       {
         "icon": "📄",
-        "title": "Prepares the invoice",
-        "desc": "Leaves it ready in the chat"
+        "title": "Drafts the reminder",
+        "desc": "Leaves it ready in the chat for you to send"
       },
       {
         "icon": "📊",
@@ -227,7 +227,7 @@
       },
       {
         "from": "bot",
-        "text": "🧾 When Roberto pays you, let me know and I'll prepare the invoice",
+        "text": "💰 When Roberto pays you, let me know and I'll log it as paid",
         "time": "14:32"
       },
       {
@@ -320,7 +320,7 @@
   "chat": {
     "title": "See how it works",
     "online": "online",
-    "demo_label": "example · 90s",
+    "demo_label": "in 90 seconds",
     "persona_intro": "{name}, {role}, chats with Zymplo as if it were their personal secretary.",
     "placeholder": "Message",
     "messages": [
@@ -334,11 +334,11 @@
       },
       {
         "from": "user",
-        "text": "Can you prepare the invoice?"
+        "text": "Who owes me?"
       },
       {
         "from": "bot",
-        "text": "Done, Maria's invoice is ready 🧾"
+        "text": "Sure, here are your pending payments 📋"
       }
     ]
   },
@@ -352,7 +352,7 @@
       },
       {
         "icon": "🧾",
-        "title": "Prepares the invoice",
+        "title": "Drafts the reminder",
         "desc": "Leaves it ready in the chat, for you to send."
       },
       {
@@ -415,17 +415,17 @@
     "features_free": [
       "100 messages/month",
       "5 payments",
-      "1 prepared invoice"
+      "Assistant on WhatsApp"
     ],
     "features_starter": [
       "500 messages/month",
       "20 payments",
-      "10 prepared invoices"
+      "Assistant on WhatsApp"
     ],
     "features_pro": [
       "1500 messages/month",
       "Unlimited payments",
-      "Unlimited prepared invoices",
+      "Assistant on WhatsApp",
       "AI reminders"
     ],
     "features_gold": [
@@ -533,7 +533,7 @@
       },
       {
         "icon": "🧾",
-        "text": "Prepares your invoice"
+        "text": "Assistant on WhatsApp"
       },
       {
         "icon": "📱",
