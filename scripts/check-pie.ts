@@ -126,7 +126,15 @@ const loQueSeLee = (crudo: string): string[] => {
   const html = crudo.replace(/<!--[\s\S]*?-->|<(script|style)\b[\s\S]*?<\/\1\s*>/gi, (m) => (m === '<!-- -->' ? '' : ' '));
   const atributos: string[] = [];
   const texto = html.replace(/<[a-zA-Z/!](?:[^>"']|"[^"]*"|'[^']*')*>/g, (etiqueta) => {
-    for (const m of etiqueta.matchAll(/\s(?:aria-label|title|alt|placeholder|value|content)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi)) atributos.push(m[1] ?? m[2] ?? m[3]);
+    const oculto = /\stype\s*=\s*["']?hidden\b/i.test(etiqueta);
+    for (const m of etiqueta.matchAll(/\s(aria-label|title|alt|placeholder|value|content)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi)) {
+      const nombre = m[1].toLowerCase();
+      const valor = m[2] ?? m[3] ?? m[4];
+      // En `value` y `content`, una ruta (sin espacios y con «/») es una dirección, y un campo oculto no se lee.
+      if ((nombre === 'value' || nombre === 'content') && /^\S*\/\S*$/.test(valor)) continue;
+      if (nombre === 'value' && oculto) continue;
+      atributos.push(valor);
+    }
     return '\n';
   });
   return [...texto.split('\n'), ...atributos].map((t) => t.replace(/\s+/g, ' '));
