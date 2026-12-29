@@ -38,3 +38,12 @@ export const PORTALES: Portal[] = [
 ];
 
 export const carpetaDeRubro = (p: Portal, id: string) => [p.anfitrion, p.prefijo.slice(0, -1), 'rubros', id].filter(Boolean).join('/');
+
+/**
+ * Las raíces que no están en el idioma de su país en español: `br.zymplo.com/` (portugués) y `us.zymplo.com/` (inglés). Llevan el
+ * mismo directorio y enlazan las páginas de su carpeta con prefijo: no escriben páginas propias, pero sus enlaces se siguen.
+ */
+export const RAICES: Portal[] = PORTALES.filter((p) => p.anfitrion && p.anfitrion !== 'pt' && p.prefijo && p.idioma === getCountry(p.anfitrion)!.locale.slice(0, 2)).map((p) => ({
+  ...p,
+  portada: `${p.anfitrion}/index.html`,
+}));

@@ -5,20 +5,26 @@
  * (el directorio, la caja de la primera pantalla y el bloque de cada herramienta). El aspecto sale de la portada ya publicada en
  * `dist/`: su hoja de estilos (con las animaciones de la caja), su guion de tema y su pie. Acá no se escribe ningún texto.
  *
- * Corre después de `superponer-web-nueva.ts` y de su candado, y antes de `check-rubros.ts`, que sigue cada enlace.
+ * El país: la portada lo decide en el navegador y cambia sus textos (voz, nombres, lo que no se dice de facturar). La página de
+ * un rubro sigue la misma regla: lleva el MISMO guion de país de la portada y, en una <template> por cada país que lee otra cosa,
+ * su contenido. En el dominio principal van todos los países; en la carpeta de un país, sólo los que no tienen ruta de nota
+ * (un visitante puede haber elegido otro país y su portada ya no le habla de facturar).
+ *
+ * Corre después de `superponer-web-nueva.ts` y antes de sus candados: `check-web-nueva.ts`, que no deja enlaces sin destino, y `check-rubros.ts`.
  */
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { PORTALES, carpetaDeRubro, type Idioma, type Portal } from './portales-rubros';
 import { GUION_DEL_ANFITRION } from './web-nueva-anfitrion';
+import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
 
 const DIST = join(process.cwd(), 'dist');
 /** Cloudflare Pages no publica más archivos que éstos por sitio. */
 const TOPE_DE_ARCHIVOS = 20_000;
 
 type Paso = { title: string; body: string };
-type Caso = { producto: string; nombre: string; pagina: string; motto: string; lineas: { strong?: string; text: string }[]; primerDia: Paso[]; hace: Paso[]; nota: string };
+type Caso = { boton: string; producto: string; nombre: string; pagina: string; motto: string; lineas: { strong?: string; text: string }[]; primerDia: Paso[]; hace: Paso[]; nota: string };
 type Lugar = {
   ui: Record<'titulo' | 'herramienta' | 'primerDia' | 'hace' | 'empezar' | 'conocer' | 'otro' | 'inicio', string>;
   casos: Record<string, Caso>;
@@ -67,6 +73,9 @@ function deLaPortada(p: Portal) {
   const clase = unica(html, /<html\b[^>]*>/, '<html>', p.portada).match(/class="([^"]*)"/)?.[1] ?? '';
   const lang = unica(html, /<html\b[^>]*>/, '<html>', p.portada).match(/lang="([^"]*)"/)?.[1] ?? fallar(`${p.portada}: sin lang`);
   const tema = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]).find((s) => s.includes('zymplo-theme')) ?? fallar(`${p.portada}: sin el guion del tema`);
+  const pais =
+    [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]).find((s) => s.startsWith('(function(){try{var d=document.documentElement') && s.includes('"zymplo-pais"')) ??
+    fallar(`${p.portada}: sin el guion del país`);
   const sinGuiones = html.replace(/<script\b[\s\S]*?<\/script>/g, '');
   const pies = [...sinGuiones.matchAll(/<footer\b[\s\S]*?<\/footer>/g)];
   if (pies.length !== 1) fallar(`${p.portada}: trae ${pies.length} pies (se espera 1)`);
@@ -77,7 +86,7 @@ function deLaPortada(p: Portal) {
     .replace(/href="#/g, `href="${inicio}#`);
   const marca = unica(pie, /<svg viewBox="0 0 96 96"[\s\S]*?<\/svg>/, 'el isotipo', p.portada);
   const imagen = html.match(/<meta property="og:image" content="([^"]*)"/)?.[1] ?? '';
-  return { estilos, clase, lang, tema, pie, marca, imagen };
+  return { estilos, clase, lang, tema, pais, pie, marca, imagen };
 }
 
 /* Lo poco que arma la página, con las variables y las piezas de la web (la placa, las tildes y las entradas son las de la caja). */
@@ -130,51 +139,90 @@ function hojaDe(anfitrion: string, estilos: string): string {
 }
 
 const raizDe = (anfitrion: string) => (anfitrion && anfitrion !== 'pt' ? `https://${anfitrion}.zymplo.com` : 'https://zymplo.com');
+
+/* Pone en la página lo que lee el país del visitante. Corre al final del cuerpo, antes de pintar. */
+const GUION_DE_LA_VARIANTE =
+  "(function(){try{var d=document,p=d.documentElement.getAttribute('data-pais'),t=p&&d.querySelector('template[data-ru-pais~=\"'+p+'\"]');if(!t)return;" +
+  "d.querySelector('[data-ru-cuerpo]').innerHTML=t.innerHTML;d.title=t.getAttribute('data-titulo');" +
+  "var q=function(s,v){var e=d.querySelector(s);if(e)e.setAttribute('content',v)};q('meta[name=\"description\"]',t.getAttribute('data-descripcion'));" +
+  "q('meta[property=\"og:title\"]',d.title);q('meta[property=\"og:description\"]',t.getAttribute('data-descripcion'))}catch(e){}})()";
+
+/** Lo que dice la página de un rubro a quien está en un país: título, descripción y cuerpo (cabecera y contenido). */
+function contenidoDe(p: Portal, lugar: Lugar, id: string, marca: string) {
+  const r = lugar.rubros.find((x) => x.id === id) ?? fallar(`«${id}» no está en todos los países`);
+  const c = lugar.casos[r.caso] ?? fallar(`«${r.id}» tiene el caso «${r.caso}», que no existe`);
+  const { ui } = lugar;
+  const inicio = `/${p.prefijo}`;
+  const titulo = ui.titulo.replace('{rubro}', r.n);
+  const resumen = c.lineas.length ? c.lineas.map((l) => `${l.strong ? `${l.strong} ` : ''}${l.text}`) : c.hace.map((h) => h.title);
+  const descripcion = `${c.nombre}: ${c.motto}. ${resumen.join(' ')}`;
+  const empezar = `${lugar.whatsapp}?text=${encodeURIComponent(`${lugar.saludo}: ${r.n}`)}`;
+  const boton = esc(c.boton || ui.empezar);
+  const lineas = c.lineas.length
+    ? `<ul class="ru-lineas">${c.lineas
+        .map((l, i) => `<li><span aria-hidden="true" class="ru-tilde caja-tilde" style="--i:${i}">${TILDE}</span><span>${l.strong ? `<strong class="font-display">${esc(l.strong)}</strong> ` : ''}${esc(l.text)}</span></li>`)
+        .join('')}</ul>`
+    : '';
+  const cuerpo =
+    `<header class="ru-ancho ru-cabeza"><a class="ru-marca font-display" href="${inicio}">${marca.replace(' role="img" aria-label="Zymplo"', ' aria-hidden="true"')}Zymplo</a>` +
+    `<a class="ru-enlace" href="${inicio}#rubros">${esc(ui.otro)}</a></header><main id="contenido">` +
+    `<div class="theme-dark bg-background text-foreground"><div class="ru-ancho" style="padding-top:2rem;padding-bottom:2rem">` +
+    `<div data-product="${c.producto}" class="product-plate caja-entra ru-placa"><p class="ru-sub">${esc(r.familia)}</p>` +
+    `<span aria-hidden="true" class="product-bar" style="display:block;width:4rem;height:.375rem;border-radius:999px"></span>` +
+    `<h1 class="ru-titulo font-display">${esc(titulo)}</h1><p class="ru-sub">${esc(ui.herramienta.replace('{producto}', c.nombre))} · ${esc(c.motto)}</p>` +
+    lineas +
+    `<div class="ru-acciones"><a class="ru-boton" data-empezar="${r.id}" href="${esc(empezar)}" rel="noopener noreferrer">${boton}</a>` +
+    `<a class="ru-enlace" href="${inicio}${c.pagina.slice(1)}/">${esc(ui.conocer.replace('{producto}', c.nombre))}</a></div></div></div></div>` +
+    tarjetas(ui.primerDia, c.primerDia) +
+    tarjetas(ui.hace.replace('{producto}', c.nombre), c.hace) +
+    `<div class="ru-ancho ru-seccion">${c.nota ? `<p class="ru-nota">${esc(c.nota)}</p>` : ''}<div class="ru-acciones"><a class="ru-boton" href="${esc(empezar)}" rel="noopener noreferrer">${boton}</a>` +
+    `<a class="ru-enlace" href="${inicio}">${esc(ui.inicio)}</a></div></div></main>`;
+  return { titulo, descripcion, cuerpo };
+}
+
 const paginas = new Map<string, number>();
 const delMapa: string[] = [];
 
 for (const p of PORTALES) {
-  const lugar = datos[p.idioma]?.[p.pais] ?? fallar(`rubros.json no trae ${p.idioma}/${p.pais}`);
-  const { estilos, clase, lang, tema, pie, marca, imagen } = deLaPortada(p);
+  const porPais = datos[p.idioma] ?? fallar(`rubros.json no trae ${p.idioma}`);
+  const lugar = porPais[p.pais] ?? fallar(`rubros.json no trae ${p.idioma}/${p.pais}`);
+  const { estilos, clase, lang, tema, pais, pie, marca, imagen } = deLaPortada(p);
   const hoja = hojaDe(p.anfitrion, estilos);
-  const inicio = `/${p.prefijo}`;
-  const { ui } = lugar;
+  const otrosPaises = (p.pais === 'otro' ? Object.keys(porPais) : (PAISES_SIN_RUTA_DE_NOTA as readonly string[]).filter((x) => x in porPais)).filter((x) => x !== p.pais);
   for (const r of lugar.rubros) {
-    const c = lugar.casos[r.caso] ?? fallar(`«${r.id}» tiene el caso «${r.caso}», que no existe`);
-    const titulo = ui.titulo.replace('{rubro}', r.n);
+    const base = contenidoDe(p, lugar, r.id, marca);
+    // Una <template> por contenido distinto, con los países que lo leen.
+    const variantes = new Map<string, { paises: string[]; v: typeof base }>();
+    for (const otro of otrosPaises) {
+      const v = contenidoDe(p, porPais[otro], r.id, marca);
+      const clave = JSON.stringify(v);
+      if (clave === JSON.stringify(base)) continue;
+      const ya = variantes.get(clave);
+      if (ya) ya.paises.push(otro);
+      else variantes.set(clave, { paises: [otro], v });
+    }
     const direccion = (idioma: Idioma) => {
       // La misma página en otro idioma, en el mismo dominio.
       const otro = PORTALES.find((o) => o.anfitrion === p.anfitrion && o.idioma === idioma) ?? PORTALES.find((o) => !o.anfitrion && o.idioma === idioma)!;
       return `${raizDe(otro.anfitrion)}/${otro.prefijo}rubros/${r.id}/`;
     };
     const propia = direccion(p.idioma);
-    const descripcion = `${c.nombre}: ${c.motto}. ${c.lineas.map((l) => `${l.strong ? `${l.strong} ` : ''}${l.text}`).join(' ')}`;
-    const empezar = `${lugar.whatsapp}?text=${encodeURIComponent(`${lugar.saludo}: ${r.n}`)}`;
     const html =
       `<!DOCTYPE html><html lang="${esc(lang)}" class="${esc(clase)}" data-pais-listo=""><head><meta charset="utf-8"/>` +
-      `<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><title>${esc(titulo)}</title>` +
-      `<meta name="description" content="${esc(descripcion)}"/><link rel="canonical" href="${propia}"/>` +
+      `<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><title>${esc(base.titulo)}</title>` +
+      `<meta name="description" content="${esc(base.descripcion)}"/><link rel="canonical" href="${propia}"/>` +
       (['es', 'pt', 'en'] as const).map((i) => `<link rel="alternate" hreflang="${i}" href="${direccion(i)}"/>`).join('') +
-      `<meta property="og:title" content="${esc(titulo)}"/><meta property="og:description" content="${esc(descripcion)}"/><meta property="og:url" content="${propia}"/>` +
+      `<meta property="og:title" content="${esc(base.titulo)}"/><meta property="og:description" content="${esc(base.descripcion)}"/><meta property="og:url" content="${propia}"/>` +
       (imagen ? `<meta property="og:image" content="${imagen}"/>` : '') +
       `<link rel="icon" href="/icon.svg" type="image/svg+xml"/><link rel="stylesheet" href="${hoja}"/>` +
-      `<script>${tema}</script><script>${GUION_DEL_ANFITRION}</script></head>` +
+      `<script>${tema}</script><script>${GUION_DEL_ANFITRION}</script><script>${pais}</script></head>` +
       `<body class="antialiased bg-background text-foreground" data-rubro="${r.id}">` +
-      `<header class="ru-ancho ru-cabeza"><a class="ru-marca font-display" href="${inicio}">${marca.replace(' role="img" aria-label="Zymplo"', ' aria-hidden="true"')}Zymplo</a>` +
-      `<a class="ru-enlace" href="${inicio}#rubros">${esc(ui.otro)}</a></header><main id="contenido">` +
-      `<div class="theme-dark bg-background text-foreground"><div class="ru-ancho" style="padding-top:2rem;padding-bottom:2rem">` +
-      `<div data-product="${c.producto}" class="product-plate caja-entra ru-placa"><p class="ru-sub">${esc(r.familia)}</p>` +
-      `<span aria-hidden="true" class="product-bar" style="display:block;width:4rem;height:.375rem;border-radius:999px"></span>` +
-      `<h1 class="ru-titulo font-display">${esc(titulo)}</h1><p class="ru-sub">${esc(ui.herramienta.replace('{producto}', c.nombre))} · ${esc(c.motto)}</p>` +
-      `<ul class="ru-lineas">${c.lineas
-        .map((l, i) => `<li><span aria-hidden="true" class="ru-tilde caja-tilde" style="--i:${i}">${TILDE}</span><span>${l.strong ? `<strong class="font-display">${esc(l.strong)}</strong> ` : ''}${esc(l.text)}</span></li>`)
-        .join('')}</ul>` +
-      `<div class="ru-acciones"><a class="ru-boton" data-empezar="${r.id}" href="${esc(empezar)}" rel="noopener noreferrer">${esc(ui.empezar)}</a>` +
-      `<a class="ru-enlace" href="${inicio}${c.pagina.slice(1)}/">${esc(ui.conocer.replace('{producto}', c.nombre))}</a></div></div></div></div>` +
-      tarjetas(ui.primerDia, c.primerDia) +
-      tarjetas(ui.hace.replace('{producto}', c.nombre), c.hace) +
-      `<div class="ru-ancho ru-seccion">${c.nota ? `<p class="ru-nota">${esc(c.nota)}</p>` : ''}<div class="ru-acciones"><a class="ru-boton" href="${esc(empezar)}" rel="noopener noreferrer">${esc(ui.empezar)}</a>` +
-      `<a class="ru-enlace" href="${inicio}">${esc(ui.inicio)}</a></div></div></main>${pie}</body></html>`;
+      `<div data-ru-cuerpo="">${base.cuerpo}</div>` +
+      [...variantes.values()]
+        .map(({ paises, v }) => `<template data-ru-pais="${paises.join(' ')}" data-titulo="${esc(v.titulo)}" data-descripcion="${esc(v.descripcion)}">${v.cuerpo}</template>`)
+        .join('') +
+      (variantes.size ? `<script>${GUION_DE_LA_VARIANTE}</script>` : '') +
+      `${pie}</body></html>`;
     const destino = join(DIST, carpetaDeRubro(p, r.id), 'index.html');
     if (existsSync(destino)) fallar(`ya existe ${carpetaDeRubro(p, r.id)}/index.html`);
     mkdirSync(dirname(destino), { recursive: true });

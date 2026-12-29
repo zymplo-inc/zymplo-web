@@ -16,13 +16,20 @@
  *      404), en el idioma de la portada, y no hay páginas de rubro de más;
  *   5. la cifra que se ve en la primera pantalla («+N rubros») es la cantidad de rubros menos las sugerencias que están a la vista.
  *
+ *   6. a quien está en un país sin ruta de nota (`PAISES_SIN_RUTA_DE_NOTA`) ninguna página de rubro le nombra facturas, ni con el
+ *      contenido de la página ni con el que se pone para su país; y en el dominio principal quien vosea no lee de tú;
+ *   7. el enlace que se DIBUJA (el de la portada y el del guion compilado) es el de la página del rubro, ningún `_redirects` se la
+ *      lleva, y toda portada con directorio está en la lista que se sigue (incluidas `br/` y `us/`);
+ *   8. las líneas de la caja vieja que el sitio no publica en otro lado no vuelven.
+ *
  * Prueba de rotura: `RUBROS_QUITAR=<id> tsx scripts/check-rubros.ts` borra ese rubro de lo que se mide y tiene que salir 1;
  * `RUBROS_SOBRAN=<id>` suma uno que no está en el CSV y también tiene que salir 1; `RUBROS_ROMPER=<id>` hace que su enlace
  * vaya a la portada, y también tiene que salir 1.
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { PORTALES, carpetaDeRubro } from './portales-rubros';
+import { PORTALES, RAICES, carpetaDeRubro } from './portales-rubros';
+import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
 
 const DIST = join(process.cwd(), 'dist');
 const ESPERADO = JSON.parse(readFileSync(join(process.cwd(), 'scripts', 'rubros-267.json'), 'utf8')) as { filas: number; rubros: { id: string; caso: string }[] };
@@ -103,7 +110,33 @@ let seguidos = 0;
 let llegan = 0;
 let cifras = 0;
 const enOrden = new Set(idsEsperados);
-for (const p of PORTALES) {
+const SEGUIDAS = [...PORTALES, ...RAICES];
+/* Un `_redirects` que alcance la dirección de un rubro se la lleva aunque el archivo exista. */
+const reglas = (existsSync(join(DIST, '_redirects')) ? readFileSync(join(DIST, '_redirects'), 'utf8') : (problemas.push('no hay dist/_redirects (no se pudo medir)'), ''))
+  .split('\n')
+  .map((l) => l.trim().split(/\s+/)[0])
+  .filter((l) => l && !l.startsWith('#'))
+  .map((l) => l.replace(/^https?:\/\/[^/]+/, ''));
+const exactas = new Set(reglas.filter((r) => !/[*:]/.test(r)));
+const conComodin = reglas.filter((r) => /[*:]/.test(r)).map((r) => new RegExp(`^${r.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/:[a-z_]+/gi, '[^/]+')}$`));
+const redirigida = (d: string) => [d, d.replace(/\/$/, '')].some((x) => exactas.has(x) || conComodin.some((re) => re.test(x)));
+
+/* El enlace que arma el guion compilado en cada fila del directorio: `href:<link>(\`\${…}\${rubro.id}\`)`. */
+const enlacesDe = new Map<string, string[]>();
+function enlacesCompilados(anfitrion: string, src: string): string[] {
+  const archivo = [join(DIST, anfitrion, src), join(DIST, src)].find((x) => existsSync(x));
+  if (!archivo) return [];
+  let hallados = enlacesDe.get(archivo);
+  if (!hallados) {
+    hallados = [...readFileSync(archivo, 'utf8').matchAll(/\("a",\{href:([^,]*),"data-actividad":/g)].map((m) => m[1]);
+    enlacesDe.set(archivo, hallados);
+  }
+  return hallados;
+}
+// En la primera pantalla va con condición: el HTML armado lleva la dirección de la elección y la página ya montada, la del rubro.
+const DIBUJADO = /^(?:[\w$]+\?)?[\w$]+\(`\$\{[\w$]+\.r\}\$\{[\w$]+\.rubro\.id\}`\)(?::`\?necesidad=[^,]*#tu-caso`)?$/;
+
+for (const p of SEGUIDAS) {
   const ruta = join(DIST, p.portada);
   if (!existsSync(ruta)) {
     problemas.push(`${p.portada}: no existe en dist/ (no se pudo medir)`);
@@ -123,6 +156,7 @@ for (const p of PORTALES) {
     seguidos++;
     // La dirección que arma la web al tocar, vista desde la raíz del dominio de esa portada.
     const enlace = id === romper ? '/' : `/${p.prefijo}${base.slice(1)}${id}/`;
+    if (redirigida(enlace) || (p.anfitrion && redirigida(`/${p.anfitrion}${enlace}`))) sinEnlace.push(`${id} → ${enlace} (lo redirige _redirects)`);
     const archivo = join(DIST, p.anfitrion, enlace.slice(1), 'index.html');
     const pagina = enlace !== '/' && existsSync(archivo) ? readFileSync(archivo, 'utf8') : '';
     if (archivo === join(DIST, carpetaDeRubro(p, id), 'index.html') && pagina.includes(`data-rubro="${id}"`) && LANG[p.idioma].test(pagina)) llegan++;
@@ -135,11 +169,77 @@ for (const p of PORTALES) {
   // La cifra visible: «+N rubros» más las sugerencias a la vista son todos los rubros.
   const visibles = html.replace(/<script\b[\s\S]*?<\/script>/g, '');
   const sugeridas = visibles.match(/<ul\b[^>]*data-portada-ejemplos[\s\S]*?<\/ul>/)?.[0].match(/data-actividad="/g)?.length ?? 0;
+  // El enlace dibujado: el que ya está en el HTML y el que arma el guion al abrir el directorio o buscar.
+  for (const m of visibles.matchAll(/<a\b[^>]*\sdata-actividad="([a-z0-9-]+)"[^>]*>/g)) {
+    const href = m[0].match(/\shref="([^"]*)"/)?.[1] ?? '';
+    if (href.startsWith('?') && href.includes(`actividad=${m[1]}`)) continue;
+    if (href.replace(/\/$/, '') !== `/${p.prefijo}${base.slice(1)}${m[1]}`) problemas.push(`${p.portada}: el enlace dibujado de «${m[1]}» va a ${href}`);
+  }
+  const compilados = [...html.matchAll(/<script\b[^>]*\ssrc="\/([^"]+\.js)"/g)].flatMap((m) => enlacesCompilados(p.anfitrion, m[1]));
+  if (compilados.length < 2) problemas.push(`${p.portada}: no se pudo medir el enlace que dibuja el guion (${compilados.length} filas halladas, se esperan 2 o más)`);
+  else for (const h of compilados) if (!DIBUJADO.test(h)) problemas.push(`${p.portada}: el guion dibuja una fila con href:${h.slice(0, 40)}, que no es la página del rubro`);
   const dichas = [...visibles.matchAll(CIFRA)].map((m) => Number(m[1]));
   if (!sugeridas || !dichas.length) problemas.push(`${p.portada}: no se pudo medir la cifra (${dichas.length} cifras, ${sugeridas} sugerencias)`);
   else if (dichas.some((n) => n + sugeridas !== ids.size)) problemas.push(`${p.portada}: dice +${dichas.join(', +')} con ${sugeridas} a la vista y el directorio tiene ${ids.size}`);
   else cifras++;
 }
+
+// Toda portada con directorio tiene que estar en la lista que se sigue.
+const enLista = new Set(SEGUIDAS.map((p) => p.portada));
+const buscar = (dir: string, nivel: number): string[] =>
+  readdirSync(join(DIST, dir), { withFileTypes: true }).flatMap((e) => {
+    const ruta = dir ? `${dir}/${e.name}` : e.name;
+    if (e.isDirectory()) return nivel < 2 && e.name !== '_next' && e.name !== 'rubros' ? buscar(ruta, nivel + 1) : [];
+    return e.name === 'index.html' && PAGINA_DE_LA_CARGA.test(readFileSync(join(DIST, ruta), 'utf8')) ? [ruta] : [];
+  });
+for (const sinSeguir of buscar('', 0).filter((r) => !enLista.has(r))) problemas.push(`${sinSeguir}: lleva el directorio y sus enlaces no se siguen`);
+
+// 6 y 8 · Lo que lee cada país en las páginas de rubro.
+const FACTURAR = /factur|fatur|invoic|nota fiscal/i;
+const DE_TU = /(?<![\p{L}])(Abre|Cuéntanos|Puedes|Hablas|Sacas|Vendes|Compras y|Elige|Mira|Revisa|Conoce|Consulta tus)(?![\p{L}])/u;
+const VOSEAN = ['ar', 'py', 'uy'];
+const CAJA_VIEJA = [
+  /en la contabilidad\.|na contabilidade\.|in the books\./,
+  /a una sola bandeja|em uma só caixa|in one inbox/,
+  /El bot atiende primero|O bot atende primeiro|The bot answers first/,
+  /Explica su caso|Ele explica o caso|They explain their case/,
+  /mapa que se mueve solo|mapa que se move sozinho|map that moves by itself/,
+  /como una película|como um filme|like a movie/,
+  /cerrada con motivo|fechado com motivo|closed with a reason/,
+];
+const leido = (t: string) => t.replace(/<(style|script|template)\b[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]*>/g, ' ');
+let revisadas = 0;
+const fallas = new Map<string, string[]>();
+const anotar = (que: string, donde: string) => fallas.set(que, [...(fallas.get(que) ?? []), donde]);
+for (const p of PORTALES) {
+  const carpeta = join(DIST, p.anfitrion, p.prefijo, 'rubros');
+  for (const id of existsSync(carpeta) ? readdirSync(carpeta) : []) {
+    const archivo = join(carpeta, id, 'index.html');
+    if (!existsSync(archivo)) continue;
+    const html = readFileSync(archivo, 'utf8');
+    const donde = carpetaDeRubro(p, id);
+    revisadas++;
+    if (CAJA_VIEJA.some((re) => re.test(html))) anotar('trae una línea de la caja vieja', donde);
+    const plantillas = [...html.matchAll(/<template data-ru-pais="([^"]*)" data-titulo="([^"]*)" data-descripcion="([^"]*)">([\s\S]*?)<\/template>/g)];
+    const cambia = html.includes('"zymplo-pais"') && html.includes("template[data-ru-pais~=");
+    if (plantillas.length && !cambia) anotar('trae variantes por país y no el guion que las pone', donde);
+    /** Lo que lee quien está en `pais`: la variante de su país, si hay, o la página tal cual. */
+    const lee = (pais: string) => {
+      const t = pais === p.pais || !cambia ? undefined : plantillas.find((m) => m[1].split(' ').includes(pais));
+      if (!t) return { todo: `${leido(html)} ${[...html.matchAll(/<meta[^>]*content="([^"]*)"/g)].map((m) => m[1]).join(' ')}`, cuerpo: leido(html) };
+      const pie = html.match(/<footer\b[\s\S]*<\/footer>/)?.[0] ?? '';
+      return { todo: `${t[2]} ${t[3]} ${leido(t[4])} ${leido(pie)}`, cuerpo: leido(t[4]) };
+    };
+    for (const pais of PAISES_SIN_RUTA_DE_NOTA) {
+      // Portugal no tiene contexto propio en la web nueva: lee el neutro, como su portada.
+      if (pais === 'pt') continue;
+      if (FACTURAR.test(lee(pais).todo)) anotar(`le nombra facturas a quien está en ${pais}`, donde);
+    }
+    if (p.pais === 'otro' && p.idioma === 'es') for (const pais of VOSEAN) if (DE_TU.test(lee(pais).cuerpo)) anotar(`le habla de tú a quien está en ${pais}`, donde);
+  }
+}
+if (!revisadas) problemas.push('no se revisó ninguna página de rubro');
+for (const [que, donde] of fallas) problemas.push(`${donde.length} páginas: ${que} (${donde.slice(0, 3).join(', ')})`);
 
 if (problemas.length) {
   console.error('❌ check-rubros: los rubros publicados no son los del CSV, no llegan a su página o la cifra no es la suya');
@@ -147,6 +247,7 @@ if (problemas.length) {
   if (problemas.length > 40) console.error(`   … y ${problemas.length - 40} más`);
   process.exit(1);
 }
-console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${PORTALES.length} portadas) · cifra igual al directorio en ${cifras} de ${PORTALES.length}`);
+console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${SEGUIDAS.length} portadas) · cifra igual al directorio en ${cifras} de ${SEGUIDAS.length}`);
+console.log(`✅ check-rubros: ${revisadas} páginas de rubro sin facturas para ${PAISES_SIN_RUTA_DE_NOTA.filter((x) => x !== 'pt').join(' ni ')}, con voseo donde se vosea y sin líneas de la caja vieja`);
 console.log(`✅ check-rubros: 267 rubros en cada portada (${PAGINAS.length} páginas · es ${porIdioma.es} · pt ${porIdioma.pt} · en ${porIdioma.en}), ids iguales a lote-267.csv, casos iguales, nombres de hasta ${LARGO_MAXIMO} letras`);
 for (const r of resumen) console.log(`   ${r}`);
