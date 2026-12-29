@@ -82,7 +82,7 @@ for (const origen of Object.keys(REDIRECTS_DE_PANELES)) ALIASES[origen.slice(1)]
 // pt/ colisiona con el slug de Portugal pero estas páginas viven en zymplo.com.
 const APEX_LANG_PREFIXES = ['en/legal/', 'pt/legal/'];
 
-// Deuda declarada (GSC 2026-08-07): experimentos sin canónica ni noindex.
+// Guías de redes: llevan noindex y no declaran canónica.
 const NO_CANONICAL_OK = new Set(['social/', 'social/c/', 'social/c-radical/']);
 
 // Espejo del worker `zymplo-country-proxy` (leído del script vivo vía CF API
