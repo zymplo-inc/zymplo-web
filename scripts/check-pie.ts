@@ -8,7 +8,7 @@
  * Ninguna página puede salir bajo `testers/`: las hojas de pruebas nombran personas y no van en la web pública.
  * Ninguna página dice `demo`, `ejemplo`, `exemplo` ni `example`, ni sus plurales (`scripts/rotulos.ts`), en el texto que se ve ni en
  * `aria-label` y los demás atributos de `ATRIBUTOS` (en `value` y `content` no cuentan las rutas, los campos
- * ocultos, los correos y dominios de muestra ni los valores internos de opciones y casillas); tampoco las frases que se pintan después: en todos los `.js` y `.txt` y en los
+ * ocultos, los correos y dominios de muestra ni los valores internos de botones, casillas y opciones con texto propio); tampoco las frases que se pintan después: en todos los `.js` y `.txt` y en los
  * `<script>` de los HTML se mira la palabra metida en una frase o usada como rótulo con dos puntos.
  * Tampoco dice «demostración», «demonstração» ni «demonstration», ni sus plurales, en ese mismo texto ni en el
  * JSON-LD. La única excepción es el término contable «Demonstração de Resultados», por valor exacto y con tope.
@@ -19,7 +19,7 @@
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
-import { PALABRA, sinCursiva } from './rotulos';
+import { ANTES_VERBAL, PALABRA, sinCursiva } from './rotulos';
 
 const DIST = resolve(process.argv[2] ?? 'dist');
 const EXIGIDO: [string, RegExp][] = [
@@ -83,6 +83,10 @@ const DOS_PUNTOS_PEGADOS = new RegExp(
   `(?<=^|[\\s"'\`>*~“‘«(])${NO_ES_CODIGO}${PALABRA}:(?=[\\p{L}\\p{N}¿¡(\\[—–\\p{Extended_Pictographic}])`,
   'giu',
 );
+// Una etiqueta HTML que se cierra justo ahí: su «>» no es el de un código.
+const CIERRA_ETIQUETA = /<\/?[a-z][\w-]*(?:\s(?:[^<>"']|"[^"]*"|'[^']*')*)?\/?>$/i;
+// Los nombres que valen detrás de «demo:» entre comillas: un evento, una clase o una llave. La lista es cerrada.
+const NOMBRE_DE_CODIGO = /^(?:ready|change|flex|hidden|v\d+)["'`]/;
 /** «demo:» y «example:» en minúscula también son nombres técnicos (eventos, clases, llaves, ternarios minificados). */
 const esNombreTecnico = (s: string, m: RegExpMatchArray): boolean => {
   if (!/^(?:demo|example):$/.test(m[0])) return false;
@@ -90,11 +94,10 @@ const esNombreTecnico = (s: string, m: RegExpMatchArray): boolean => {
   const despues = s.slice(m.index! + m[0].length, m.index! + m[0].length + 60);
   return (
     // Un texto que es sólo el nombre («"demo:ready"») o una clase detrás de otra («"sm:flex demo:hidden"»).
-    ((/["'`]$/.test(antes) || /:[\w-]+ $/.test(antes)) && /^[a-z0-9_-]+(?::[a-z0-9_-]+)*["'`]/.test(despues)) ||
-    (/[\w$)\]]>$/.test(antes) && /^[\w$]{1,2}(?![\p{L}\p{N}_$])/u.test(despues)) ||
+    ((/["'`]$/.test(antes) || /:[\w-]+ $/.test(antes)) && NOMBRE_DE_CODIGO.test(despues)) ||
+    (/[\w$)\]]>$/.test(antes) && !CIERRA_ETIQUETA.test(s.slice(Math.max(0, m.index! - 2000), m.index)) && /^[\w$]{1,2}(?=[;,:)}\]]|$)/.test(despues)) ||
     /^(?:true|false|null)(?![\p{L}\p{N}_])/u.test(despues) ||
-    /^[(\[\d]/.test(despues) ||
-    /\($/.test(antes)
+    /^[(\[\d]/.test(despues)
   );
 };
 // En un `.txt`, la palabra sola en su renglón también es un rótulo.
@@ -136,17 +139,23 @@ const enLoCompilado = (rel: string, s: string): string[] => {
   );
 };
 
-/** Las palabras prohibidas metidas en una frase, en lo compilado. */
+/**
+ * Las palabras prohibidas metidas en una frase, en lo compilado. El texto se mira tres veces: como está, sin las
+ * etiquetas de formato («<b>Ejemplo</b>: …») y con un espacio en su lugar («<b>Nuevo</b><span>Ejemplo: …»). Se suman
+ * los aciertos.
+ */
 const enUnaFrase = (rel: string, s: string): string[] => {
-  const limpio = sinCursiva(sinPorcentajes(sinEscapes(s)).replace(MARCADO, ''));
-  return [
-    ...limpio.matchAll(EN_FRASE),
-    ...limpio.matchAll(CON_DOS_PUNTOS),
-    ...limpio.matchAll(CON_CIERRE),
-    ...[...limpio.matchAll(DOS_PUNTOS_PEGADOS)].filter((m) => !esNombreTecnico(limpio, m)),
-  ].map(
-    (m) => `${rel}: «${limpio.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\s+/g, ' ')}»`,
-  );
+  const plano = sinPorcentajes(sinEscapes(s));
+  const aciertos = [plano, plano.replace(MARCADO, ''), plano.replace(MARCADO, ' ')].flatMap((vista) => {
+    const limpio = sinCursiva(vista);
+    return [
+      ...limpio.matchAll(EN_FRASE),
+      ...limpio.matchAll(CON_DOS_PUNTOS),
+      ...limpio.matchAll(CON_CIERRE),
+      ...[...limpio.matchAll(DOS_PUNTOS_PEGADOS)].filter((m) => !esNombreTecnico(limpio, m)),
+    ].map((m) => `${rel}: «${limpio.slice(Math.max(0, m.index - 40), m.index + 40).replace(/\s+/g, ' ')}»`);
+  });
+  return [...new Set(aciertos)];
 };
 
 /** Los valores de texto del JSON-LD de la página. Un bloque que no se puede leer se mira entero. */
@@ -168,16 +177,30 @@ const ATRIBUTOS =
 // Una dirección: con esquema o barra al principio, o sin mayúsculas, espacios ni dos puntos («ejemplos/foto.png»).
 const RUTA = /^(?:(?:[a-z][a-z+.-]*:\/\/|\.{0,2}\/)\S*|[^\s\p{Lu}:]+\/[^\s\p{Lu}:]*)$/u;
 // Un correo o un dominio de muestra («you@example.com», «www.example.com», «com.example.app»).
-const CORREO_O_DOMINIO = /^(?:[\w.%+-]+@)?(?:[\p{L}\p{N}-]+\.)+\p{Ll}{2,}$/u;
+// Sólo con una terminación de esta lista: «Ej.ejemplo» o «Ver.demos» no son dominios.
+const TERMINACIONES = 'com|net|org|io|app|dev|ai|co|py|br|ar|mx|es|cl|bo|ec|pe|uy|us|cr|pt';
+const CORREO_O_DOMINIO = new RegExp(`^(?:[\\w.%+-]+@)?(?:[\\p{L}\\p{N}-]+\\.)+(?:${TERMINACIONES})$`, 'u');
+
+// El verbo con formato («Já <b>demos</b> baixa»): se le sacan las etiquetas para que no quede solo.
+const VERBO_CON_FORMATO = new RegExp(`(?<=(?<!\\p{L})(?:${ANTES_VERBAL})\\s+)<(b|strong|i|em)>(demos)</\\1>(?=\\s+baixa(?!\\p{L}))`, 'giu');
 
 /** El texto que se ve y el de los atributos de `ATRIBUTOS`, en trozos. */
 const loQueSeLee = (crudo: string): string[] => {
-  const html = crudo.replace(/<!--[\s\S]*?-->|<(script|style)\b[\s\S]*?<\/\1\s*>/gi, (m) => (m === '<!-- -->' ? '' : ' '));
+  const html = crudo
+    .replace(/<!--[\s\S]*?-->|<(script|style)\b[\s\S]*?<\/\1\s*>/gi, (m) => (m === '<!-- -->' ? '' : ' '))
+    .replace(VERBO_CON_FORMATO, '$2');
+  // En un `datalist` lo que se ve es el `value`, aunque la opción tenga texto.
+  const listas = [...html.matchAll(/<datalist\b[\s\S]*?(?:<\/datalist\s*>|$)/gi)].map((m) => [m.index, m.index + m[0].length]);
   const atributos: string[] = [];
-  const texto = html.replace(/<[a-zA-Z/!](?:[^>"']|"[^"]*"|'[^']*')*>/g, (etiqueta) => {
+  const texto = html.replace(/<[a-zA-Z/!](?:[^>"']|"[^"]*"|'[^']*')*>/g, (etiqueta, desde: number) => {
     const oculto = /\stype\s*=\s*["']?hidden\b/i.test(etiqueta);
-    // En una opción, un botón o una casilla, el `value` en minúscula y de una sola palabra es interno: no se ve.
-    const interno = /^<(?:option|button)\b|\stype\s*=\s*["']?(?:checkbox|radio)\b/i.test(etiqueta);
+    // En un botón, una casilla o una opción con texto propio y fuera de un `datalist`, el `value` en minúscula y de
+    // una sola palabra es interno: no se ve.
+    const opcionInterna =
+      /^<option\b/i.test(etiqueta) &&
+      /^\s*[^<\s]/.test(html.slice(desde + etiqueta.length)) &&
+      !listas.some(([a, b]) => desde > a && desde < b);
+    const interno = opcionInterna || /^<button\b|\stype\s*=\s*["']?(?:checkbox|radio)\b/i.test(etiqueta);
     for (const m of etiqueta.matchAll(ATRIBUTOS)) {
       const nombre = m[1].toLowerCase();
       const valor = m[2] ?? m[3] ?? m[4];

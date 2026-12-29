@@ -9,24 +9,24 @@
  * «demostración», «demonstrate» o «exemplar» son otras palabras y no entran.
  */
 const HUECO = '[ \\t\\u00a0]+';
-// Delante: con esto, «demos» es verbo.
-const ARTICULO_OBJETO = '(?:lo|los|la|las|o|os|a|as)';
-const ANTES_VERBAL = [
+// Delante: con esto, «demos» es verbo. El artículo o posesivo en plural, y «más», no están: con ellos es sustantivo.
+const PRONOMBRE = '(?:lo|la|o|a)';
+export const ANTES_VERBAL = [
   'te|le|les|se|nos|que|nós',
-  `(?:ya|já)(?: ${ARTICULO_OBJETO})?`,
-  `(?:no|não|nunca|cuando|quando)(?: ${ARTICULO_OBJETO})?`,
-  `si ${ARTICULO_OBJETO}`,
-  'en más|quanto mais',
-  '(?:podemos|podamos|queremos|debemos),',
+  `(?:ya|já)(?: ${PRONOMBRE})?`,
+  `(?:no|não|nunca|cuando|quando)(?: ${PRONOMBRE})?`,
+  `si ${PRONOMBRE}`,
 ].join('|');
-// Detrás: lo que sólo sigue a un verbo. «a» y «o» quedan fuera («Demos a tu medida», «demos o videos»).
-const DESPUES_VERBAL = [
-  'un|una|um|uma|el|la|los|las|lo|gracias|graças|baixa|conta|comienzo|início',
-  'de (?:alta|baja|baixa)',
-  'por (?:perdid|entreg|hech|feit|sentad|terminad)\\p{L}*',
-  'as boas|os parabéns',
+// Detrás: sólo cuando «demos» abre la frase (sin otra palabra delante), y sólo las formas que tienen un caso en
+// `el-control-de-rotulos.test.mjs` o en una revisión. La palabra que sigue no convierte un título en verbo.
+const DESPUES_VERBAL = ['um jeito', 'un paso', 'forma a', 'a conocer', 'juntos el'].join('|');
+const ABRE_Y_ES_VERBO = `(?<![\\p{L}\\p{N}]${HUECO})demos${HUECO}(?:${DESPUES_VERBAL})(?!\\p{L})`;
+// Dos verbos que valen sólo en la frase entera: con otra palabra detrás vuelven a frenar.
+const FRASE_VERBAL = [
+  `(?<=(?<!\\p{L})quanto mais${HUECO})demos(?=${HUECO}baixa(?!\\p{L}))`,
+  `(?<=(?<!\\p{L})(?:podemos|podamos|queremos|debemos),${HUECO})demos(?=\\.(?![\\p{L}\\p{N}]))`,
 ].join('|');
-const DEMOS = `(?<!(?<!\\p{L})(?:${ANTES_VERBAL}) )demos(?!${HUECO}(?:${DESPUES_VERBAL})(?!\\p{L}))`;
+const DEMOS = `(?!${FRASE_VERBAL})(?<!(?<!\\p{L})(?:${ANTES_VERBAL})${HUECO})(?!${ABRE_Y_ES_VERBO})demos`;
 // Dentro de una dirección: un paréntesis que cierra sin haber abierto la termina.
 const DIRECCION = 'https?:\\/\\/(?:[^\\s"\'<>()]|\\([^\\s"\'<>()]*\\)|\\()*';
 export const PALABRA =
