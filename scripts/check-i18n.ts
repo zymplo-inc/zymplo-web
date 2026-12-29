@@ -11,8 +11,9 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
 const CARPETA = resolve(process.argv[2] ?? 'src/i18n');
-// Espacios (incluye U+00A0 y U+FEFF) y caracteres de ancho cero: un valor hecho sólo de esto está vacío.
-const INVISIBLES = /[\s\u200B\u200C\u200D\uFEFF\u00A0]/g;
+// Espacios, ignorables de Unicode (ancho cero, guion opcional, marcas de dirección) y el braille en blanco U+2800:
+// un valor hecho sólo de esto está vacío. Con texto real al lado, sigue siendo válido.
+const INVISIBLES = /[\p{White_Space}\p{Default_Ignorable_Code_Point}\u2800]/gu;
 // Lista exacta, uno por país: ni uno de menos ni uno de más.
 const ESPERADOS = [
   'en-us', 'es-ar', 'es-bo', 'es-cl', 'es-co', 'es-cr', 'es-ec',
