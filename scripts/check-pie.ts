@@ -5,6 +5,7 @@
  * Toda página bajo `legal/` tiene pie.
  * Las páginas de cookies, data-deletion, delete-account, support y dmca, que no identifican a las empresas en el
  * cuerpo, llevan antes del pie la línea que lleva a la Política de privacidad de su idioma.
+ * Ninguna página puede salir bajo `testers/`: las hojas de pruebas nombran personas y no van en la web pública.
  * Uso: tsx scripts/check-pie.ts [carpeta]   (por defecto, dist)
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -50,11 +51,13 @@ const conCiudad: string[] = [];
 const legalSinPie: string[] = [];
 const sinLinea: string[] = [];
 let conLinea = 0;
+const deTesters: string[] = [];
 for (const archivo of paginas(DIST)) {
   // Los <script> se quitan: las cargas de React repiten el texto del pie y no son el pie que se ve.
   const html = readFileSync(archivo, 'utf8').replace(/<script\b[\s\S]*?<\/script>|<!--(?! -->)[\s\S]*?-->/gi, ' ');
   const pies = html.match(/<footer\b[\s\S]*?<\/footer>/gi);
   const rel = relative(DIST, archivo).replaceAll('\\', '/');
+  if (/(^|\/)testers\//i.test(rel)) deTesters.push(`${rel}: página de pruebas publicada`);
 
   const doc = rel.match(CON_LINEA);
   if (doc) {
@@ -86,10 +89,10 @@ for (const archivo of paginas(DIST)) {
   if (ciudad) conCiudad.push(`${rel}: el pie trae una ciudad (${ciudad[0]})`);
 }
 
-const listas = [sinRedes, conFiscal, conCiudad, legalSinPie, sinLinea];
+const listas = [deTesters, sinRedes, conFiscal, conCiudad, legalSinPie, sinLinea];
 if (conPie === 0 || conLinea < MINIMO_CON_LINEA || listas.some((l) => l.length)) {
-  console.error(`\n🔴 check-pie: ${conPie} páginas con pie · ${sinRedes.length} sin TikTok, X o © 2027 · ${conFiscal.length} con número fiscal · ${conCiudad.length} con ciudad · ${legalSinPie.length} legales sin pie · ${sinLinea.length} de ${conLinea} sin la línea de privacidad (mínimo ${MINIMO_CON_LINEA} páginas)\n`);
+  console.error(`\n🔴 check-pie: ${conPie} páginas con pie · ${deTesters.length} bajo testers/ · ${sinRedes.length} sin TikTok, X o © 2027 · ${conFiscal.length} con número fiscal · ${conCiudad.length} con ciudad · ${legalSinPie.length} legales sin pie · ${sinLinea.length} de ${conLinea} sin la línea de privacidad (mínimo ${MINIMO_CON_LINEA} páginas)\n`);
   for (const lista of listas) for (const e of lista.slice(0, 15)) console.error('  · ' + e);
   process.exit(1);
 }
-console.log(`✅ check-pie: ${conPie} páginas con pie · todas con TikTok, X y © 2027 · 0 con número fiscal · 0 con ciudad · 0 legales sin pie · ${conLinea} con la línea de privacidad`);
+console.log(`✅ check-pie: ${conPie} páginas con pie · todas con TikTok, X y © 2027 · 0 con número fiscal · 0 con ciudad · 0 legales sin pie · 0 bajo testers/ · ${conLinea} con la línea de privacidad`);
