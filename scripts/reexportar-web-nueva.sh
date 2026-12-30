@@ -7,6 +7,9 @@ RAIZ=$(cd "$(dirname "$0")/.." && pwd)
 grep -q NEXT_PUBLIC_ESLOGAN_ES "$FUENTE/lib/eslogan.ts" || { echo "La fuente no lee el eslogan de este repo (lib/eslogan.ts)"; exit 1; }
 leer() { node -p 'require(process.argv[1])[process.argv[2]]' "$RAIZ/src/data/eslogan.json" "$1"; }
 grep -q NEXT_PUBLIC_VOZ_ARMADA "$FUENTE/lib/pais/voz-armada.ts" || { echo "La fuente no sabe exportar en voseo (lib/pais/voz-armada.ts)"; exit 1; }
+grep -rq NEXT_PUBLIC_RUBROS_CUBIERTOS "$FUENTE/lib" || { echo "La fuente no lee cuántos rubros cubre (lib/caja/cubiertos.ts)"; exit 1; }
+# El «+N rubros» de la portada sale de la lista de niveles, nunca escrito a mano.
+CUBIERTOS=$(cd "$RAIZ" && npx tsx scripts/niveles-rubros.ts)
 # Dos exportaciones: la común (tutea) y la de voseo, que el armado usa para Argentina, Paraguay y Uruguay.
 exportar() { # <voz armada>: deja la exportación en $COPIA/out
 COPIA=$(mktemp -d)
@@ -18,7 +21,7 @@ if [ -f "$COPIA/.fuera-al-exportar" ]; then
 fi
 (
   cd "$COPIA"
-  EXPORTAR=1 NEXT_PUBLIC_BASE= NEXT_PUBLIC_SITIO=https://zymplo.com NEXT_TELEMETRY_DISABLED=1 NEXT_PUBLIC_VOZ_ARMADA="$1" \
+  EXPORTAR=1 NEXT_PUBLIC_BASE= NEXT_PUBLIC_SITIO=https://zymplo.com NEXT_TELEMETRY_DISABLED=1 NEXT_PUBLIC_VOZ_ARMADA="$1" NEXT_PUBLIC_RUBROS_CUBIERTOS="$CUBIERTOS" \
   NEXT_PUBLIC_ESLOGAN_ES="$(leer es)" NEXT_PUBLIC_ESLOGAN_ES_VOSEO="$(leer es_voseo)" NEXT_PUBLIC_ESLOGAN_PT="$(leer pt)" NEXT_PUBLIC_ESLOGAN_EN="$(leer en)" \
   ./node_modules/.bin/next build
 )

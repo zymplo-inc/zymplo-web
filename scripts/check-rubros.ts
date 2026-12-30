@@ -14,7 +14,9 @@
  * Además sigue los enlaces, en cada idioma y en cada portada de país (`portales-rubros.ts`):
  *   4. cada rubro del directorio lleva a SU página en `dist/`: la dirección que la web arma con `"pagina"` de la carga (ni la portada ni un
  *      404), en el idioma de la portada, y no hay páginas de rubro de más;
- *   5. la cifra que se ve en la primera pantalla («+N rubros») es la cantidad de rubros menos las sugerencias que están a la vista.
+ *   5. la cifra que se ve en la primera pantalla («+N rubros») es la cantidad de rubros cubiertos (con página y `N3`,
+ *      `niveles-rubros.ts`) menos las sugerencias que están a la vista, y lleva a `/todos-los-rubros/`; las dos partes de esa lista
+ *      traen cada una sus rubros y dicen su número, en los tres idiomas.
  *
  *   6. a quien está en un país sin ruta de nota (`PAISES_SIN_RUTA_DE_NOTA`) ninguna página de rubro le nombra facturas, ni con el
  *      contenido de la página ni con el que se pone para su país; y en el dominio principal quien vosea no lee de tú;
@@ -37,6 +39,7 @@ import { join } from 'node:path';
 import { PORTALES, RAICES, carpetaDeRubro } from './portales-rubros';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
 import { CARPETA_DE_LA_LISTA, IDIOMAS, INVESTIGADOS } from './rubros-investigados';
+import { nivelesDeLaWeb } from './niveles-rubros';
 import { GRUPO_DE_COMERCIO, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
 
 // Un archivo que no está, que es una carpeta o que el disco no deja leer sale con el mensaje del control, no con la traza de Node.
@@ -47,6 +50,7 @@ process.on('uncaughtException', (e: NodeJS.ErrnoException) => {
 });
 
 const DIST = join(process.cwd(), 'dist');
+const { cubiertos: CUBIERTOS } = nivelesDeLaWeb();
 const ESPERADO = JSON.parse(readFileSync(join(process.cwd(), 'scripts', 'rubros-267.json'), 'utf8')) as { filas: number; rubros: { id: string; caso: string }[] };
 const PAGINAS: { nombre: string; ruta: string; idioma: 'es' | 'pt' | 'en' }[] = [
   { nombre: 'zymplo.com (es)', ruta: 'index.html', idioma: 'es' },
@@ -117,7 +121,7 @@ for (const pagina of PAGINAS) {
   porIdioma[pagina.idioma] = Math.max(porIdioma[pagina.idioma] ?? 0, ids.size);
 }
 
-// 4 y 5 · Cada rubro lleva a su página, y la cifra que se ve es la de los rubros.
+// 4 y 5 · Cada rubro lleva a su página, y la cifra que se ve es la de los rubros cubiertos.
 const PAGINA_DE_LA_CARGA = /\\"pagina\\":\\"(\/[a-z-]+\/)\\"/;
 const CIFRA = /\+(\d+)(?:<!-- -->)? (?:rubros|ramos|trades)\b/g;
 const LANG: Record<string, RegExp> = { es: /<html lang="es(?:-[A-Z]{2})?"/, pt: /<html lang="pt(?:-[A-Z]{2})?"/, en: /<html lang="en(?:-[A-Z]{2})?"/ };
@@ -183,7 +187,7 @@ for (const p of SEGUIDAS) {
   const investigados = new Set(!p.anfitrion && !p.prefijo ? INVESTIGADOS.rubros.map((r) => r.id) : []);
   const escritas = existsSync(carpeta) ? readdirSync(carpeta).filter((x) => !investigados.has(x) && (p.anfitrion || p.prefijo || ids.has(x))).length : 0;
   if (escritas !== ids.size) problemas.push(`${p.portada}: hay ${escritas} páginas de rubro y ${ids.size} rubros en el directorio`);
-  // La cifra visible: «+N rubros» más las sugerencias a la vista son todos los rubros.
+  // La cifra visible: «+N rubros» más las sugerencias a la vista son los rubros cubiertos, y el cartel lleva a la lista.
   const visibles = html.replace(/<script\b[\s\S]*?<\/script>/g, '');
   const sugeridas = visibles.match(/<ul\b[^>]*data-portada-ejemplos[\s\S]*?<\/ul>/)?.[0].match(/data-actividad="/g)?.length ?? 0;
   // El enlace dibujado: el que ya está en el HTML y el que arma el guion al abrir el directorio o buscar.
@@ -197,8 +201,13 @@ for (const p of SEGUIDAS) {
   else for (const h of compilados) if (!DIBUJADO.test(h)) problemas.push(`${p.portada}: el guion dibuja una fila con href:${h.slice(0, 40)}, que no es la página del rubro`);
   const dichas = [...visibles.matchAll(CIFRA)].map((m) => Number(m[1]));
   if (!sugeridas || !dichas.length) problemas.push(`${p.portada}: no se pudo medir la cifra (${dichas.length} cifras, ${sugeridas} sugerencias)`);
-  else if (dichas.some((n) => n + sugeridas !== ids.size)) problemas.push(`${p.portada}: dice +${dichas.join(', +')} con ${sugeridas} a la vista y el directorio tiene ${ids.size}`);
-  else cifras++;
+  else if (dichas.some((n) => n + sugeridas !== CUBIERTOS.size)) problemas.push(`${p.portada}: dice +${dichas.join(', +')} con ${sugeridas} a la vista y los cubiertos son ${CUBIERTOS.size}`);
+  else {
+    const cartel = [...visibles.matchAll(/<a\b[^>]*\sdata-ver-todos=""[^>]*>/g)].map((m) => m[0].match(/\shref="([^"]*)"/)?.[1] ?? '');
+    const lista = new RegExp(`^https://zymplo\\.com/${CARPETA_DE_LA_LISTA}/\\?lang=${p.idioma}$`);
+    if (cartel.length !== 1 || !lista.test(cartel[0])) problemas.push(`${p.portada}: el cartel «+N» va a ${cartel.join(', ') || 'ningún lado'} y no a la lista de rubros`);
+    else cifras++;
+  }
 }
 
 // Los comercios están en el grupo de comercio en el directorio de cada portada (`agrupar-comercios.ts`): en el HTML y en las
@@ -345,7 +354,19 @@ if (investigadasBien !== INVESTIGADOS.rubros.length) problemas.push(`rubros inve
 const lista = join(DIST, CARPETA_DE_LA_LISTA, 'index.html');
 const htmlDeLaLista = existsSync(lista) ? readFileSync(lista, 'utf8') : '';
 const cuentas = [...htmlDeLaLista.matchAll(/data-cuenta="(\d+)"/g)].map((m) => Number(m[1]));
-const filas = (htmlDeLaLista.match(/data-fila=""/g) ?? []).length;
+const filas = (htmlDeLaLista.match(/data-fila="/g) ?? []).length;
+// Las dos partes, en cada idioma: el número dicho es el de sus filas y el de los datos, y cada rubro está en la suya.
+const partes = [...htmlDeLaLista.matchAll(/<div data-parte="(cubiertos|resto)" data-cuantos="(\d+)">([\s\S]*?)(?=<div data-parte=|<\/main>)/g)];
+if (partes.length !== IDIOMAS.length * 2) problemas.push(`${CARPETA_DE_LA_LISTA}: trae ${partes.length} partes y se esperan ${IDIOMAS.length * 2}`);
+for (const [, parte, cuantos, cuerpo] of partes) {
+  const ids = [...cuerpo.matchAll(/data-fila="([^"]*)"/g)].map((m) => m[1]);
+  const debidos = parte === 'cubiertos' ? CUBIERTOS.size : esperados.size - CUBIERTOS.size;
+  const dicho = cuerpo.match(/<p class="ru-sub">(\d+) /)?.[1];
+  const ajenos = ids.filter((id) => CUBIERTOS.has(id) !== (parte === 'cubiertos'));
+  if (Number(cuantos) !== debidos || Number(dicho) !== debidos || new Set(ids).size !== debidos || ids.length !== debidos || ajenos.length) {
+    problemas.push(`${CARPETA_DE_LA_LISTA}, parte «${parte}»: dice ${dicho ?? 'nada'} (${cuantos}) con ${ids.length} filas, ${ajenos.length} de la otra parte; por los datos son ${debidos}`);
+  }
+}
 if (cuentas.length !== IDIOMAS.length || cuentas.some((n) => n !== esperados.size || n !== hay.size) || filas !== esperados.size * IDIOMAS.length) {
   problemas.push(`${CARPETA_DE_LA_LISTA}: dice ${cuentas.join(', ') || 'nada'} con ${filas} filas; hay ${hay.size} páginas y ${esperados.size} rubros`);
 }
@@ -404,7 +425,8 @@ if (problemas.length) {
   process.exit(1);
 }
 console.log(`✅ check-rubros: ${investigadasBien} páginas de rubros investigados (es, pt, en) · lista con ${esperados.size} rubros, igual a las páginas`);
-console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${SEGUIDAS.length} portadas) · cifra igual al directorio en ${cifras} de ${SEGUIDAS.length}`);
+console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${SEGUIDAS.length} portadas) · cifra igual a los cubiertos en ${cifras} de ${SEGUIDAS.length}`);
+console.log(`✅ check-rubros: ${CUBIERTOS.size} rubros cubiertos y ${esperados.size - CUBIERTOS.size} con lo básico, en las dos partes de la lista`);
 console.log(`✅ check-rubros: ${revisadas} páginas de rubro sin facturas para ${PAISES_SIN_RUTA_DE_NOTA.filter((x) => x !== 'pt').join(' ni ')}, con voseo donde se vosea y sin líneas de la caja vieja`);
 console.log(`✅ check-rubros: 267 rubros en cada portada (${PAGINAS.length} páginas · es ${porIdioma.es} · pt ${porIdioma.pt} · en ${porIdioma.en}), ids iguales a lote-267.csv, casos iguales, nombres de hasta ${LARGO_MAXIMO} letras`);
 for (const r of resumen) console.log(`   ${r}`);

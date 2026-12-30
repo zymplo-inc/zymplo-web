@@ -19,6 +19,8 @@ import { PORTALES, carpetaDeRubro, type Idioma, type Portal } from './portales-r
 import { GUION_DEL_ANFITRION } from './web-nueva-anfitrion';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
 import { CARPETA_DE_LA_LISTA, FUNCIONES, GRUPOS, GUION_DEL_IDIOMA, IDIOMAS, INVESTIGADOS, UI, funcionesDe, type Nuevo } from './rubros-investigados';
+import { nivelesDeLaWeb } from './niveles-rubros';
+import { PARTES } from './textos-lista-de-rubros';
 import { RUBRO_DE_REFERENCIA, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
 
 const DIST = join(process.cwd(), 'dist');
@@ -252,6 +254,8 @@ const delDirectorio = es.lugar.rubros.length;
 const totalDeRubros = delDirectorio + INVESTIGADOS.rubros.length;
 if (INVESTIGADOS.nuevos !== INVESTIGADOS.rubros.length) fallar(`rubros-investigados.json dice ${INVESTIGADOS.nuevos} y trae ${INVESTIGADOS.rubros.length}`);
 
+const CUBIERTOS = nivelesDeLaWeb().cubiertos;
+
 type Vista = { titulo: string; descripcion: string; cuerpo: string };
 type Principal = (typeof principales)[number];
 
@@ -306,27 +310,42 @@ function vistaDelRubro(x: Principal, r: Nuevo): Vista {
   return { titulo, descripcion, cuerpo };
 }
 
-/** La lista de todos los rubros, con la cuenta que sale de los datos. Los del directorio llevan a su página de siempre. */
+/**
+ * La lista de todos los rubros, en dos partes (los cubiertos y los demás), cada una con la cuenta que sale de los datos.
+ * Los del directorio llevan a su página de siempre.
+ */
 function vistaDeLaLista(x: Principal): Vista {
-  const cuenta = UI[x.idioma].cuenta.replace('{n}', String(totalDeRubros));
-  const porGrupo = new Map<string, { nombre: string; href: string }[]>();
-  const sumar = (grupo: string, nombre: string, href: string) => porGrupo.set(grupo, [...(porGrupo.get(grupo) ?? []), { nombre, href }]);
-  for (const r of x.lugar.rubros) sumar(r.familia, r.n, `/${x.p.prefijo}rubros/${r.id}/`);
-  for (const r of INVESTIGADOS.rubros) sumar(GRUPOS[r.grupo][x.idioma], r[x.idioma], `/rubros/${r.id}/?lang=${x.idioma}`);
+  const cuantos = (n: number) => UI[x.idioma].cuenta.replace('{n}', String(n));
+  const todos: { id: string; grupo: string; nombre: string; href: string }[] = [
+    ...x.lugar.rubros.map((r) => ({ id: r.id, grupo: r.familia, nombre: r.n, href: `/${x.p.prefijo}rubros/${r.id}/` })),
+    ...INVESTIGADOS.rubros.map((r) => ({ id: r.id, grupo: GRUPOS[r.grupo][x.idioma], nombre: r[x.idioma], href: `/rubros/${r.id}/?lang=${x.idioma}` })),
+  ];
+  const parte = (clave: 'cubiertos' | 'resto') => {
+    const suyos = todos.filter((r) => CUBIERTOS.has(r.id) === (clave === 'cubiertos'));
+    const porGrupo = new Map<string, typeof todos>();
+    for (const r of suyos) porGrupo.set(r.grupo, [...(porGrupo.get(r.grupo) ?? []), r]);
+    return (
+      `<div data-parte="${clave}" data-cuantos="${suyos.length}"><div class="ru-ancho ru-seccion"><h2 class="ru-encabezado font-display">${esc(PARTES[x.idioma][clave])}</h2><p class="ru-sub">${esc(cuantos(suyos.length))}</p></div>` +
+      [...porGrupo]
+        .sort((a, b) => a[0].localeCompare(b[0], x.idioma))
+        .map(
+          ([grupo, rubros]) =>
+            `<section class="ru-ancho ru-seccion sol-entra"><h3 class="ru-sub font-display">${esc(grupo)}</h3><ul>${rubros
+              .sort((a, b) => a.nombre.localeCompare(b.nombre, x.idioma))
+              .map((r) => `<li><a class="ru-enlace" data-fila="${r.id}" href="${r.href}">${esc(r.nombre)}</a></li>`)
+              .join('')}</ul></section>`,
+        )
+        .join('') +
+      `</div>`
+    );
+  };
+  const cuenta = cuantos(totalDeRubros);
   const titulo = `${cuenta} · Zymplo`;
   const cuerpo =
     cabeza(x, `/${CARPETA_DE_LA_LISTA}/`) +
     `<main id="contenido"><div class="ru-ancho ru-seccion"><h1 class="ru-titulo font-display" data-cuenta="${totalDeRubros}">${esc(cuenta)}</h1></div>` +
-    [...porGrupo]
-      .sort((a, b) => a[0].localeCompare(b[0], x.idioma))
-      .map(
-        ([grupo, rubros]) =>
-          `<section class="ru-ancho ru-seccion sol-entra"><h2 class="ru-encabezado font-display">${esc(grupo)}</h2><ul>${rubros
-            .sort((a, b) => a.nombre.localeCompare(b.nombre, x.idioma))
-            .map((r) => `<li><a class="ru-enlace" data-fila="" href="${r.href}">${esc(r.nombre)}</a></li>`)
-            .join('')}</ul></section>`,
-      )
-      .join('') +
+    parte('cubiertos') +
+    parte('resto') +
     `</main>` +
     x.pie;
   return { titulo, descripcion: titulo, cuerpo };
