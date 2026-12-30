@@ -1,0 +1,474 @@
+{
+ "id": "optica",
+ "textos": {
+  "es": {
+   "persona": "óptica u óptico",
+   "titulo": "Cada lente encargado con su fecha, su seña y su saldo",
+   "bajada": "Para la óptica de barrio: avisos de retiro para ti, lo que falta cobrar, lo que compraste al laboratorio y lo que entró en el mes.",
+   "dolores": [
+    {
+     "titulo": "Lentes que esperan en el cajón",
+     "texto": "Llegaron hace semanas y nadie avisó que ya están."
+    },
+    {
+     "titulo": "Señas y saldos cruzados",
+     "texto": "Uno dejó adelanto, otro paga al retirar, y el papelito se perdió."
+    },
+    {
+     "titulo": "El laboratorio y sus plazos",
+     "texto": "Prometieron el viernes y tú prometiste lo mismo al cliente."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Fecha del laboratorio y retiro",
+     "texto": "Zymplo te avisa a ti para chequear si llegó y llamar al cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el viernes a las 12 llamar a Claudia por sus lentes",
+      "zymplo": "Te aviso el viernes a las 12."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Seña y saldo por cliente",
+     "texto": "Anota lo que quedó debiendo y pregunta el saldo cuando venga a retirar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto le falta a Claudia?",
+      "zymplo": "Te muestro el saldo pendiente anotado de Claudia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes guardados",
+     "texto": "Nombre y teléfono a mano para el próximo cambio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Sergio, de marco azul",
+      "zymplo": "Guardado Sergio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué quedó con cada cliente",
+     "texto": "Pregunta qué cobros y compromisos tiene registrados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo de Sergio?",
+      "zymplo": "De Sergio: los cobros y avisos que anotaste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Pedidos al laboratorio",
+     "texto": "Registra lo que compraste en cristales y armazones.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré un pedido de cristales al laboratorio",
+      "zymplo": "Compra registrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo en el retiro",
+     "texto": "En la app armas el recibo y compartes su enlace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo para Claudia",
+      "zymplo": "Ármalo desde el cobro en la app y compártelo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Armazones en stock, en camino",
+     "texto": "Pronto vas a poder saber qué modelos quedan.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Queda el marco azul en talla chica?",
+      "zymplo": "Sí, queda una unidad del marco azul."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto de lentes, en camino",
+     "texto": "Vas a poder armarlo por chat y mandarlo a quien consultó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma un presupuesto para Sergio con marco y cristales",
+      "zymplo": "Presupuesto armado. Revísalo antes de compartir."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cobro en mostrador",
+     "texto": "En camino: registrar la venta en el mismo momento."
+    },
+    {
+     "titulo": "Varias ópticas",
+     "texto": "Pronto vas a poder mirar cada local y el total."
+    },
+    {
+     "titulo": "Recordar el control anual",
+     "texto": "En camino: un mensaje a quienes compraron hace un año."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo le avisa al cliente que llegaron los lentes?",
+     "r": "No. Hoy te avisa a ti y tú llamas o escribes."
+    },
+    {
+     "p": "¿Guarda la receta del cliente?",
+     "r": "No maneja datos de salud. Puedes guardar tus documentos del local."
+    },
+    {
+     "p": "¿Puedo exportar mis datos?",
+     "r": "Sí, cuando quieras."
+    }
+   ],
+   "cta": "Ordena la óptica por WhatsApp"
+  },
+  "pt": {
+   "persona": "óptica ou óptico",
+   "titulo": "Cada óculos encomendado com data, sinal e saldo",
+   "bajada": "Pra ótica de bairro: aviso de retirada pra você, o que falta receber, o que comprou no laboratório e o que entrou no mês.",
+   "dolores": [
+    {
+     "titulo": "Óculos esperando na gaveta",
+     "texto": "Chegou faz semanas e ninguém avisou."
+    },
+    {
+     "titulo": "Sinal e saldo misturados",
+     "texto": "Um deixou entrada, outro paga na retirada, e o papelzinho sumiu."
+    },
+    {
+     "titulo": "Laboratório e prazo",
+     "texto": "Prometeram pra sexta e você prometeu o mesmo pro cliente."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Data do laboratório e da retirada",
+     "texto": "O Zymplo avisa você pra conferir se chegou e ligar pro cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra sexta ao meio-dia de ligar pra Cláudia por causa dos óculos",
+      "zymplo": "Sexta ao meio-dia te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Sinal e saldo por cliente",
+     "texto": "Anote o que ficou devendo e pergunte o saldo na retirada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto falta a Cláudia?",
+      "zymplo": "Te mostro o saldo pendente anotado da Cláudia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes salvos",
+     "texto": "Nome e telefone à mão pra próxima troca.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o Sérgio, da armação azul",
+      "zymplo": "Sérgio salvo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que ficou com cada cliente",
+     "texto": "Pergunte os pagamentos e compromissos registrados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho do Sérgio?",
+      "zymplo": "Do Sérgio: os pagamentos e avisos que você anotou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Pedidos ao laboratório",
+     "texto": "Registre o que comprou de lente e armação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei um pedido de lentes no laboratório",
+      "zymplo": "Compra registrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo na retirada",
+     "texto": "No app você monta o recibo e compartilha o link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo pra Cláudia",
+      "zymplo": "Monte pelo pagamento no app e compartilhe."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Armações em estoque, em breve",
+     "texto": "Em breve você vai poder saber quais modelos sobraram.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Tem a armação azul no tamanho pequeno?",
+      "zymplo": "Tem sim, sobra uma unidade da armação azul."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento de óculos, em breve",
+     "texto": "Você vai poder montar pela conversa e mandar pra quem consultou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta um orçamento pro Sérgio com armação e lente",
+      "zymplo": "Orçamento montado. Confere antes de mandar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Venda no balcão",
+     "texto": "Em breve: registrar a venda na hora."
+    },
+    {
+     "titulo": "Várias óticas",
+     "texto": "Em breve você vai poder olhar cada loja e o total."
+    },
+    {
+     "titulo": "Lembrar a revisão anual",
+     "texto": "Em breve: um recado pra quem comprou há um ano."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo avisa o cliente que os óculos chegaram?",
+     "r": "Não. Hoje ele avisa você, e você liga ou escreve."
+    },
+    {
+     "p": "Ele guarda a receita do cliente?",
+     "r": "Ele não lida com dado de saúde. Você pode guardar os documentos da loja."
+    },
+    {
+     "p": "Posso exportar meus dados?",
+     "r": "Pode, quando quiser."
+    }
+   ],
+   "cta": "Organizar a ótica no WhatsApp"
+  },
+  "en": {
+   "persona": "optician",
+   "titulo": "Every glasses order with its date, deposit and balance",
+   "bajada": "For the local optical shop: pickup pings for you, what is left to collect, lab purchases and what came in this month.",
+   "dolores": [
+    {
+     "titulo": "Glasses waiting in a drawer",
+     "texto": "They arrived weeks ago and nobody said so."
+    },
+    {
+     "titulo": "Deposits and balances mixed up",
+     "texto": "One left a deposit, another pays at pickup, and the slip is gone."
+    },
+    {
+     "titulo": "Lab deadlines",
+     "texto": "The lab promised Friday and you promised the customer the same."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lab dates and pickups",
+     "texto": "Zymplo pings you to check arrival and call the customer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Friday at noon to call Claudia about her glasses",
+      "zymplo": "I will ping you Friday at noon."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Deposit and balance per customer",
+     "texto": "Note what is still owed and ask for the balance at pickup.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is left for Claudia?",
+      "zymplo": "Here is the open balance noted for Claudia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Customers saved",
+     "texto": "Name and phone ready for the next pair.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Sergio, blue frame",
+      "zymplo": "Sergio saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What is on record per customer",
+     "texto": "Ask which payments and commitments are noted.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Sergio?",
+      "zymplo": "For Sergio: the payments and pings you noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lab orders",
+     "texto": "Record what you bought in lenses and frames.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought a lens order from the lab",
+      "zymplo": "Purchase recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Receipt at pickup",
+     "texto": "In the app you create the receipt and share its link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Receipt for Claudia",
+      "zymplo": "Create it from the payment in the app and share it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Frames in stock, coming soon",
+     "texto": "You'll be able to know which models are left.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Is the blue frame left in small?",
+      "zymplo": "Yes, one blue frame is left."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Eyewear quotes, coming soon",
+     "texto": "You'll be able to build one by chat and send it to whoever asked.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Draft a quote for Sergio with frame and lenses",
+      "zymplo": "Quote drafted. Check it before sharing."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Counter checkout",
+     "texto": "Coming soon: record the sale as it happens."
+    },
+    {
+     "titulo": "Several shops",
+     "texto": "You'll be able to view each store and the total."
+    },
+    {
+     "titulo": "Yearly check-up nudge",
+     "texto": "Coming soon: a note to people who bought a year ago."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo tell the customer the glasses arrived?",
+     "r": "No. Today it pings you, and you call or write."
+    },
+    {
+     "p": "Does it store the customer's prescription?",
+     "r": "It does not handle health data. You can store your shop documents."
+    },
+    {
+     "p": "Can I export my data?",
+     "r": "Yes, any time."
+    }
+   ],
+   "cta": "Organize my optical shop"
+  }
+ },
+ "voseo": {
+  "bajada": "Para la óptica de barrio: avisos de retiro para vos, lo que falta cobrar, lo que compraste al laboratorio y lo que entró en el mes.",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Prometieron el viernes y vos prometiste lo mismo al cliente."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Zymplo te avisa a vos para chequear si llegó y llamar al cliente.",
+    "ejemplo": {
+     "persona": "Recordame el viernes a las 12 llamar a Claudia por sus lentes"
+    }
+   },
+   {
+    "texto": "Anotá lo que quedó debiendo y preguntá el saldo cuando venga a retirar."
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá a Sergio, de marco azul"
+    }
+   },
+   {
+    "texto": "Preguntá qué cobros y compromisos tiene registrados."
+   },
+   {
+    "texto": "Registrá lo que compraste en cristales y armazones."
+   },
+   {
+    "texto": "En la app armás el recibo y compartís su enlace.",
+    "ejemplo": {
+     "zymplo": "Armalo desde el cobro en la app y compartilo."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Armá un presupuesto para Sergio con marco y cristales",
+     "zymplo": "Presupuesto armado. Revisalo antes de compartir."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Hoy te avisa a vos y vos llamás o escribís."
+   },
+   {
+    "r": "No maneja datos de salud. Podés guardar tus documentos del local."
+   },
+   {}
+  ],
+  "cta": "Ordená la óptica por WhatsApp"
+ }
+}

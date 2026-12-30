@@ -1,0 +1,400 @@
+{
+ "id": "servicios-agricolas",
+ "textos": {
+  "es": {
+   "persona": "contratista agrícola",
+   "titulo": "Cada trabajo en campo ajeno anotado y después cobrado",
+   "bajada": "Para contratistas de siembra, pulverización y cosecha: turnos, registros para el cliente y cobros al día.",
+   "dolores": [
+    {
+     "titulo": "Las hectáreas de memoria",
+     "texto": "Se termina un campo y se arranca otro. Al facturar, nadie recuerda bien qué se hizo."
+    },
+    {
+     "titulo": "El clima corre la fila",
+     "texto": "Una lluvia mueve todo y hay que reacomodar clientes por teléfono."
+    },
+    {
+     "titulo": "Cobrar al final de la campaña",
+     "texto": "El productor paga cuando vende. Las deudas se acumulan y se mezclan."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "La fila de trabajos",
+     "texto": "Cada campo con su fecha; si llueve, dices el cambio y listo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pasa la pulverización de Leiva al miércoles, llovió.",
+      "zymplo": "Cambiado: pulverización de Leiva pasa al miércoles."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Registros para el cliente",
+     "texto": "Guarda fotos del monitor y planillas de aplicación para enviar cuando las pidan.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda esta foto del monitor, trabajo de Leiva.",
+      "zymplo": "Guardada como registro del trabajo de Leiva."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos por productor",
+     "texto": "Quién debe qué trabajo, y el mensaje sale de tu WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me debe Leiva?",
+      "zymplo": "Te muestro los trabajos de Leiva sin pagar. ¿Preparo el mensaje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gasoil y repuestos",
+     "texto": "Foto del ticket en la estación, gasto cargado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del gasoil de hoy, para el trabajo de Leiva.",
+      "zymplo": "Anotado el gasoil con la nota del trabajo de Leiva."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Mantenimiento pendiente",
+     "texto": "Cambiar picos, engrasar, revisar cubiertas. Todo en una lista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota: cambiar los picos antes del viernes.",
+      "zymplo": "Tarea anotada para antes del viernes: cambiar los picos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura o nota del servicio",
+     "texto": "Donde está disponible según el país, sin volver a tipear.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura el trabajo de cosecha de Leiva.",
+      "zymplo": "Si en tu país está disponible, preparo la factura para que la revises."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Máquinas en el mapa",
+     "texto": "En camino: saber dónde está cada equipo."
+    },
+    {
+     "titulo": "Recorrido entre campos",
+     "texto": "En camino: ordenar el traslado de un lote a otro."
+    },
+    {
+     "titulo": "Pedidos de turno en línea",
+     "texto": "En camino: el productor pide fecha desde un enlace."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Mis operarios lo usan?",
+     "r": "Hoy lo usas tú. Cargar el parte cada operario está en camino."
+    },
+    {
+     "p": "¿Mide las hectáreas solo?",
+     "r": "No. Tú dices lo trabajado y queda en la nota del servicio."
+    },
+    {
+     "p": "¿Funciona en el medio del campo?",
+     "r": "Necesita conexión para guardar. Con señal, mandas el audio pendiente."
+    }
+   ],
+   "cta": "Ordenar mis trabajos por WhatsApp"
+  },
+  "pt": {
+   "persona": "prestador de serviço agrícola",
+   "titulo": "Cada serviço na terra dos outros anotado e depois recebido",
+   "bajada": "Pra quem planta, pulveriza e colhe pros outros: agenda, registro pro cliente e recebimento em dia.",
+   "dolores": [
+    {
+     "titulo": "Hectare de cabeça",
+     "texto": "Acaba uma área, começa outra. Na hora de cobrar, ninguém lembra direito."
+    },
+    {
+     "titulo": "O tempo bagunça a fila",
+     "texto": "Uma chuva muda tudo e é preciso remarcar cliente por telefone."
+    },
+    {
+     "titulo": "Receber no fim da safra",
+     "texto": "O produtor paga quando vende. As dívidas juntam e se misturam."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "A fila de serviços",
+     "texto": "Cada área com sua data; se chover, você fala a mudança e pronto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Passa a pulverização do Leiva pra quarta, choveu.",
+      "zymplo": "Mudado: pulverização do Leiva vai pra quarta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Registros pro cliente",
+     "texto": "Guarde foto do monitor e ficha de aplicação pra enviar quando pedirem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda essa foto do monitor, serviço do Leiva.",
+      "zymplo": "Guardada como registro do serviço do Leiva."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo por produtor",
+     "texto": "Quem deve que serviço, e a mensagem sai do seu WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que o Leiva tá me devendo?",
+      "zymplo": "Te mostro os serviços do Leiva sem pagar. Preparo a mensagem?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Diesel e peças",
+     "texto": "Foto do cupom no posto, gasto lançado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto do diesel de hoje, pro serviço do Leiva.",
+      "zymplo": "Diesel anotado com a observação do serviço do Leiva."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Manutenção pendente",
+     "texto": "Trocar bico, engraxar, ver pneu. Tudo numa lista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota: trocar os bicos antes de sexta.",
+      "zymplo": "Tarefa anotada pra antes de sexta: trocar os bicos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota do serviço",
+     "texto": "Onde estiver disponível no país, sem digitar de novo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota da colheita do Leiva.",
+      "zymplo": "Se estiver disponível no seu país, preparo a nota pra você conferir."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Máquinas no mapa",
+     "texto": "Em breve: saber onde está cada equipamento."
+    },
+    {
+     "titulo": "Rota entre áreas",
+     "texto": "Em breve: organizar o deslocamento de uma área à outra."
+    },
+    {
+     "titulo": "Pedido de data online",
+     "texto": "Em breve: o produtor pede data por um link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Meus operadores usam?",
+     "r": "Hoje é você que usa. Cada operador lançar o próprio serviço está a caminho."
+    },
+    {
+     "p": "Mede os hectares sozinho?",
+     "r": "Não. Você fala o que fez e fica na observação do serviço."
+    },
+    {
+     "p": "Funciona no meio da lavoura?",
+     "r": "Precisa de conexão pra salvar. Com sinal, você manda o áudio pendente."
+    }
+   ],
+   "cta": "Organizar meus serviços pelo WhatsApp"
+  },
+  "en": {
+   "persona": "farm contractor",
+   "titulo": "Every job on a client field noted and then paid",
+   "bajada": "For planting, spraying and harvest contractors: bookings, client records and payments on track.",
+   "dolores": [
+    {
+     "titulo": "Acres from memory",
+     "texto": "One field ends and the next starts. At billing time nobody recalls exactly."
+    },
+    {
+     "titulo": "Weather reshuffles the line",
+     "texto": "One rain moves everything and you rearrange clients by phone."
+    },
+    {
+     "titulo": "Paid at season end",
+     "texto": "Growers pay when they sell. Balances pile up and blur."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "The job queue",
+     "texto": "Each field with its date; if it rains, say the change and done.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Move the Leiva spraying to Wednesday, it rained.",
+      "zymplo": "Changed: Leiva spraying moves to Wednesday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Records for the client",
+     "texto": "Keep monitor photos and application sheets to send on request.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save this monitor photo, Leiva job.",
+      "zymplo": "Saved as the Leiva job record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balances per grower",
+     "texto": "Who owes for which job, and the message goes from your WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What does Leiva owe me?",
+      "zymplo": "Here are Leiva unpaid jobs. Shall I draft the message?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Diesel and parts",
+     "texto": "Snap the slip at the pump, expense logged.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of today diesel, for the Leiva job.",
+      "zymplo": "Diesel saved with a note for the Leiva job."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pending upkeep",
+     "texto": "Swap nozzles, grease, check tires. All on one list.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note: change the nozzles before Friday.",
+      "zymplo": "Task saved for before Friday: change the nozzles."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Service invoice",
+     "texto": "Where available in your country, without retyping.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Leiva harvest job.",
+      "zymplo": "If available in your country, I will prepare the invoice for your review."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Machines on a map",
+     "texto": "Coming: see where each rig is."
+    },
+    {
+     "titulo": "Routes between fields",
+     "texto": "Coming: plan moves from field to field."
+    },
+    {
+     "titulo": "Online job requests",
+     "texto": "Coming: growers request dates from a link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can my operators use it?",
+     "r": "Today you use it. Each operator logging their own work is coming."
+    },
+    {
+     "p": "Does it measure acreage?",
+     "r": "No. You tell it what you worked and it stays with the job."
+    },
+    {
+     "p": "Does it work mid-field?",
+     "r": "It needs a connection to save. Once you have signal, send the note."
+    }
+   ],
+   "cta": "Organize my jobs on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Cada campo con su fecha; si llueve, decís el cambio y listo.",
+    "ejemplo": {
+     "persona": "Pasá la pulverización de Leiva al miércoles, llovió."
+    }
+   },
+   {
+    "texto": "Guardá fotos del monitor y planillas de aplicación para enviar cuando las pidan.",
+    "ejemplo": {
+     "persona": "Guardá esta foto del monitor, trabajo de Leiva."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Anotá: cambiar los picos antes del viernes."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Facturá el trabajo de cosecha de Leiva."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Hoy lo usás vos. Cargar el parte cada operario está en camino."
+   },
+   {
+    "r": "No. Vos decís lo trabajado y queda en la nota del servicio."
+   },
+   {
+    "r": "Necesita conexión para guardar. Con señal, mandás el audio pendiente."
+   }
+  ]
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "Al facturar,",
+    "Al cobrar,"
+   ]
+  ]
+ }
+}

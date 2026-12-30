@@ -1,0 +1,409 @@
+{
+ "id": "articulos-religiosos",
+ "textos": {
+  "es": {
+   "persona": "quien vende artículos religiosos",
+   "titulo": "Atiende con calma: lo vendido y lo fiado queda anotado",
+   "bajada": "Para santerías y casas de artículos religiosos: fiados, ventas, proveedores y compras por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El fiado de gente de la comunidad",
+     "texto": "Da vergüenza insistir, no anotaste bien y la deuda de las velas se diluye."
+    },
+    {
+     "titulo": "Fiestas que vacían los estantes",
+     "texto": "Se acerca una fecha de devoción y no recuerdas cuánto compraste el año pasado."
+    },
+    {
+     "titulo": "El encargo especial de una imagen",
+     "texto": "La pediste al proveedor, pasaron semanas y no sabes a quién era ni qué dejó."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado con respeto",
+     "texto": "Anota quién debe y lo que va pagando, sin cuaderno a la vista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que doña Amalia llevó velas y paga la otra semana",
+      "zymplo": "Anoto la deuda de doña Amalia. ¿Cuál es el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Las ventas del día",
+     "texto": "Cuenta lo vendido y mira después.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí un rosario y dos estampas",
+      "zymplo": "Anoto las ventas. ¿Qué importes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras para las fechas",
+     "texto": "Cada compra guardada para mirar después.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota la compra de velas para la fiesta patronal",
+      "zymplo": "Compra anotada. ¿Cuál es el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus proveedores",
+     "texto": "La lista de quién te trae cada cosa, en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dónde veo quién me provee las imágenes",
+      "zymplo": "En la app tienes tu lista de proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura cuando la piden",
+     "texto": "Factura o nota desde el chat, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme la factura para la parroquia",
+      "zymplo": "Te muestro los datos antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro de encargos",
+     "texto": "Crea un cobro por Pix o enlace según tu país y la cuenta conectada, y compártelo tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el cobro de la imagen que encargó Benito",
+      "zymplo": "Listo, con el importe que me dijiste. Compártelo con Benito."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock",
+     "texto": "Vas a poder saber qué velas e imágenes quedan."
+    },
+    {
+     "titulo": "Punto de venta",
+     "texto": "Vas a poder cobrar en el mostrador y dejarlo registrado."
+    },
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "Vas a poder recibir encargos por internet."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Le cobra solo al que debe?",
+     "r": "No. Te avisa a ti y tú decides cómo hablarle."
+    },
+    {
+     "p": "¿Controla cuántas velas quedan?",
+     "r": "Todavía no. El stock está en camino."
+    },
+    {
+     "p": "¿Es difícil de usar?",
+     "r": "No. Le hablas por WhatsApp como a cualquier contacto."
+    }
+   ],
+   "cta": "Ordenar mi santería"
+  },
+  "pt": {
+   "persona": "quem vende artigos religiosos",
+   "titulo": "Atenda com calma: venda e fiado ficam anotados",
+   "bajada": "Pra lojas de artigos religiosos: fiado, vendas, fornecedores e compras pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O fiado da gente da comunidade",
+     "texto": "Dá vergonha insistir, você não anotou direito e a dívida das velas se perde."
+    },
+    {
+     "titulo": "Festa que esvazia a prateleira",
+     "texto": "Vem uma data de devoção e você não lembra quanto comprou no ano passado."
+    },
+    {
+     "titulo": "A imagem sob encomenda",
+     "texto": "Pediu ao fornecedor, passaram semanas e não sabe pra quem era nem o que deixou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado com respeito",
+     "texto": "Anote quem deve e o que vai pagando, sem caderno à mostra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a dona Amália levou velas e paga semana que vem",
+      "zymplo": "Anoto a dívida da dona Amália. Qual é o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "As vendas do dia",
+     "texto": "Conte o que vendeu e consulte depois.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi um terço e dois santinhos",
+      "zymplo": "Anoto as vendas. Quais valores?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras pras datas",
+     "texto": "Cada compra guardada pra olhar depois.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a compra de velas pra festa do padroeiro",
+      "zymplo": "Compra anotada. Qual é o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Seus fornecedores",
+     "texto": "A lista de quem traz cada coisa, no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo quem me fornece as imagens",
+      "zymplo": "No app está sua lista de fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota quando pedem",
+     "texto": "Nota pelo chat, nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota pra paróquia",
+      "zymplo": "Te mostro os dados antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança de encomendas",
+     "texto": "Gera Pix ou link conforme seu país e a conta conectada, e você manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a cobrança da imagem que o Benedito encomendou",
+      "zymplo": "Pronto, com o valor que você disse. Manda pro Benedito."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque",
+     "texto": "Você vai poder saber quais velas e imagens sobraram."
+    },
+    {
+     "titulo": "Ponto de venda",
+     "texto": "Você vai poder cobrar no balcão e já registrar."
+    },
+    {
+     "titulo": "Pedidos on-line",
+     "texto": "Você vai poder receber encomendas pela internet."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele cobra sozinho quem deve?",
+     "r": "Não. Avisa você, e você decide como falar."
+    },
+    {
+     "p": "Controla quantas velas sobraram?",
+     "r": "Ainda não. O estoque está chegando."
+    },
+    {
+     "p": "É difícil de usar?",
+     "r": "Não. Você fala pelo WhatsApp como com qualquer contato."
+    }
+   ],
+   "cta": "Organizar minha loja"
+  },
+  "en": {
+   "persona": "someone who sells religious goods",
+   "titulo": "Serve with calm: sales and tabs are all written down",
+   "bajada": "For religious goods shops: tabs, sales, suppliers and purchases over WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Tabs from your own community",
+     "texto": "It feels awkward to insist, you didn't write it down and the candle debt fades."
+    },
+    {
+     "titulo": "Feast days that empty the shelves",
+     "texto": "A devotion date is near and you can't recall how much you bought last year."
+    },
+    {
+     "titulo": "The special statue order",
+     "texto": "You asked your supplier, weeks passed and you don't know who it was for."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Tabs with respect",
+     "texto": "Note who owes and what they pay back, with no notebook on show.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Mrs. Amalia took candles and pays next week",
+      "zymplo": "Adding Mrs. Amalia's debt. What's the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "The day's sales",
+     "texto": "Say what sold and check later.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I sold a rosary and two prayer cards",
+      "zymplo": "Noting the sales. What amounts?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Buying for the feasts",
+     "texto": "Every purchase saved to look back on.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note the candle purchase for the patron feast",
+      "zymplo": "Purchase noted. What's the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Your suppliers",
+     "texto": "The list of who brings what, in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see who supplies the statues",
+      "zymplo": "Your supplier list is in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices when asked",
+     "texto": "Invoices from the chat, in the countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the invoice for the parish",
+      "zymplo": "I'll show you the details before issuing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Charging for orders",
+     "texto": "Create a Pix or payment link, depending on your country and connected account, and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up the charge for the statue Benedict ordered",
+      "zymplo": "Done, with the amount you told me. Share it with Benedict."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock",
+     "texto": "You'll be able to see which candles and statues are left."
+    },
+    {
+     "titulo": "Point of sale",
+     "texto": "You'll be able to ring up at the counter and record it."
+    },
+    {
+     "titulo": "Online orders",
+     "texto": "You'll be able to take orders online."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it chase debtors on its own?",
+     "r": "No. It alerts you and you decide how to talk to them."
+    },
+    {
+     "p": "Does it count the candles left?",
+     "r": "Not yet. Stock is on the way."
+    },
+    {
+     "p": "Is it hard to use?",
+     "r": "No. You talk to it on WhatsApp like any contact."
+    }
+   ],
+   "cta": "Organize my shop"
+  }
+ },
+ "voseo": {
+  "titulo": "Atendé con calma: lo vendido y lo fiado queda anotado",
+  "dolores": [
+   {},
+   {
+    "texto": "Se acerca una fecha de devoción y no recordás cuánto compraste el año pasado."
+   },
+   {
+    "texto": "La pediste al proveedor, pasaron semanas y no sabés a quién era ni qué dejó."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá quién debe y lo que va pagando, sin cuaderno a la vista.",
+    "ejemplo": {
+     "persona": "Anotá que doña Amalia llevó velas y paga la otra semana"
+    }
+   },
+   {
+    "texto": "Contá lo vendido y mirá después."
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá la compra de velas para la fiesta patronal"
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "En la app tenés tu lista de proveedores."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Haceme la factura para la parroquia"
+    }
+   },
+   {
+    "texto": "Creá un cobro por Pix o enlace según tu país y la cuenta conectada, y compartilo vos.",
+    "ejemplo": {
+     "persona": "Armá el cobro de la imagen que encargó Benito",
+     "zymplo": "Listo, con el importe que me dijiste. Compartilo con Benito."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te avisa a vos y vos decidís cómo hablarle."
+   },
+   {
+    "p": "¿Controlá cuántas velas quedan?"
+   },
+   {
+    "r": "No. Le hablás por WhatsApp como a cualquier contacto."
+   }
+  ]
+ }
+}

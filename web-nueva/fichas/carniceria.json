@@ -1,0 +1,426 @@
+{
+ "id": "carniceria",
+ "textos": {
+  "es": {
+   "persona": "carnicero",
+   "titulo": "El asado encargado, el fiado anotado y la media res al día",
+   "bajada": "Para carniceros: encargos de fin de semana, fiado del barrio y compras de hacienda, hablando por WhatsApp sin soltar el cuchillo.",
+   "dolores": [
+    {
+     "titulo": "El encargo del domingo",
+     "texto": "Vacío, costillas y chorizos pedidos el jueves y confundidos el sábado."
+    },
+    {
+     "titulo": "La media res que no rinde",
+     "texto": "Entra mercadería pesada, sale en cortes y no está claro cuánto dejó."
+    },
+    {
+     "titulo": "Fiado de fin de mes",
+     "texto": "Vecinos de toda la vida que llevan carne y pagan cuando cobran."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Encargos con día",
+     "texto": "Agendas el pedido y Zymplo te lo recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame el asado de don Víctor para el sábado",
+      "zymplo": "Agendado. Te lo recuerdo a ti el sábado temprano."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "El fiado del barrio",
+     "texto": "Cuánto debe cada vecino y cuánto va pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que la señora Elena llevó milanesas al fiado",
+      "zymplo": "Anotado en la cuenta de Elena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Hacienda y proveedores",
+     "texto": "Cada compra al frigorífico, con foto del remito o comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando el comprobante de la media res",
+      "zymplo": "Anoto la compra con la foto. ¿Del frigorífico de siempre?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro del encargo",
+     "texto": "Según tu país y cuenta conectada: creas el cobro y tú lo mandas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme un cobro por el asado de Víctor",
+      "zymplo": "Lo creo con el importe que me dijiste. Aquí está el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué lleva cada cliente",
+     "texto": "Historial de cobros y trabajos para atender mejor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué historial tengo de don Víctor?",
+      "zymplo": "Sus cobros anotados y el encargo del mes pasado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Si el mes da",
+     "texto": "Ingresos y gastos, incluida la luz de las heladeras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto gasté en carne este mes?",
+      "zymplo": "Te muestro el total en compras de carne frente a lo que entró."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no se pase la limpieza",
+     "texto": "Recordatorios para ti, también cada semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame limpiar la picadora cada noche",
+      "zymplo": "Hecho. Te aviso todas las noches."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: stock",
+     "texto": "Vas a saber qué queda en la cámara."
+    },
+    {
+     "titulo": "En camino: delivery",
+     "texto": "Vas a poder organizar los repartos a domicilio."
+    },
+    {
+     "titulo": "En camino: punto de venta",
+     "texto": "Vas a poder cobrar en el mostrador desde un solo lugar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Pesa o lleva el stock de cortes?",
+     "r": "Todavía no. El stock está en camino. Hoy te ayuda con compras, fiado y encargos en la agenda."
+    },
+    {
+     "p": "¿Toma pedidos de mis clientes?",
+     "r": "No. Tú anotas el encargo. El delivery y los pedidos están en camino."
+    },
+    {
+     "p": "¿Cobra solo a los que deben?",
+     "r": "No. Te muestra quién debe y tú decides cuándo hablarles."
+    }
+   ],
+   "cta": "Anotar mis encargos"
+  },
+  "pt": {
+   "persona": "açougueiro",
+   "titulo": "Encomenda do churrasco, fiado anotado e compra em dia",
+   "bajada": "Pra açougueiros: encomendas do fim de semana, fiado do bairro e compra de carne, falando no WhatsApp sem largar a faca.",
+   "dolores": [
+    {
+     "titulo": "A encomenda de domingo",
+     "texto": "Picanha, costela e linguiça pedidas na quinta e trocadas no sábado."
+    },
+    {
+     "titulo": "A peça que não rende",
+     "texto": "A carne entra inteira, sai em cortes e fica difícil saber quanto sobrou."
+    },
+    {
+     "titulo": "Fiado de fim de mês",
+     "texto": "Vizinho de anos que leva carne e paga quando recebe."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Encomenda com dia",
+     "texto": "Você agenda o pedido e o Zymplo lembra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda o churrasco do seu Victor pro sábado",
+      "zymplo": "Agendado. Lembro você no sábado cedo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O fiado do bairro",
+     "texto": "Quanto cada vizinho deve e quanto já pagou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a dona Elena levou bife fiado",
+      "zymplo": "Anotado na conta da Elena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Carne e fornecedores",
+     "texto": "Cada compra do frigorífico, com foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vou mandar o comprovante da meia carcaça",
+      "zymplo": "Anoto a compra com a foto. Do frigorífico de sempre?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança da encomenda",
+     "texto": "Conforme país e conta conectada: você cria a cobrança e manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz uma cobrança do churrasco do Victor",
+      "zymplo": "Crio com o valor que você disse. Aqui está o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que cada cliente leva",
+     "texto": "Histórico de recebimentos e trabalhos pra atender melhor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Qual o histórico do seu Victor?",
+      "zymplo": "Os recebimentos anotados e a encomenda do mês passado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Se o mês fecha",
+     "texto": "Entradas e gastos, incluindo a luz das geladeiras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto gastei com carne este mês?",
+      "zymplo": "Mostro o total em compras de carne contra o que entrou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "A limpeza não passa",
+     "texto": "Lembretes pra você, inclusive toda semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de limpar o moedor toda noite",
+      "zymplo": "Feito. Aviso você toda noite."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: estoque",
+     "texto": "Você vai saber o que resta na câmara."
+    },
+    {
+     "titulo": "Chegando: entregas",
+     "texto": "Você vai poder organizar as entregas em casa."
+    },
+    {
+     "titulo": "Chegando: ponto de venda",
+     "texto": "Você vai poder cobrar no balcão num lugar só."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Pesa ou controla o estoque de cortes?",
+     "r": "Ainda não. O estoque está a caminho. Hoje anota compras, fiado e encomendas na agenda."
+    },
+    {
+     "p": "Pega pedido dos clientes?",
+     "r": "Não. Você anota a encomenda. Entregas e pedidos estão a caminho."
+    },
+    {
+     "p": "Cobra sozinho quem deve?",
+     "r": "Não. Mostra quem deve e você decide quando falar."
+    }
+   ],
+   "cta": "Anotar minhas encomendas"
+  },
+  "en": {
+   "persona": "butcher",
+   "titulo": "Barbecue orders booked, tabs logged, supply in check",
+   "bajada": "For butchers: weekend orders, neighbourhood tabs and meat purchases, just by talking on WhatsApp without putting the knife down.",
+   "dolores": [
+    {
+     "titulo": "The Sunday order",
+     "texto": "Flank, ribs and sausage asked on Thursday and mixed up on Saturday."
+    },
+    {
+     "titulo": "A side that does not pay off",
+     "texto": "Meat comes in whole, leaves as cuts and it is unclear what was left."
+    },
+    {
+     "titulo": "Month-end tabs",
+     "texto": "Long-time neighbours take meat and pay when they get paid."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Orders with a day",
+     "texto": "Schedule the order and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Victor's barbecue for Saturday",
+      "zymplo": "Booked. I will remind you early Saturday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Neighbourhood tabs",
+     "texto": "What each owes and how much they have paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Elena took cutlets on tab",
+      "zymplo": "Added to Elena's account."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Meat and suppliers",
+     "texto": "Every meat plant purchase with a photo of the slip.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sending the side of beef receipt",
+      "zymplo": "Logging the purchase with the photo. Usual meat plant?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Charge for the order",
+     "texto": "By country and connected account: you create the charge and send it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a charge for Victor's barbecue",
+      "zymplo": "I will create it with the amount you told me. Here is the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What each customer takes",
+     "texto": "Payment and job history, to serve them better.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What history do I have on Victor?",
+      "zymplo": "His logged payments and last month's order."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Whether the month works",
+     "texto": "Income and expenses, fridge power included.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much did I spend on meat this month?",
+      "zymplo": "Here is meat purchases against what came in."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Cleaning not skipped",
+     "texto": "Reminders for you, weekly too.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to clean the grinder every night",
+      "zymplo": "Done. I will alert you every night."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: stock",
+     "texto": "You will know what is left in the cold room."
+    },
+    {
+     "titulo": "Coming: delivery",
+     "texto": "You will be able to organise home deliveries."
+    },
+    {
+     "titulo": "Coming: point of sale",
+     "texto": "You will be able to charge at the counter from one place."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it weigh or track cuts?",
+     "r": "Not yet. Stock is on the way. Today it logs purchases, tabs and scheduled orders."
+    },
+    {
+     "p": "Does it take customer orders?",
+     "r": "No. You note the order. Delivery and ordering are on the way."
+    },
+    {
+     "p": "Does it chase debtors on its own?",
+     "r": "No. It shows who owes and you choose when to talk."
+    }
+   ],
+   "cta": "Note my orders"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Agendás el pedido y Zymplo te lo recuerda a vos.",
+    "ejemplo": {
+     "persona": "Agendame el asado de don Víctor para el sábado",
+     "zymplo": "Agendado. Te lo recuerdo a vos el sábado temprano."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que la señora Elena llevó milanesas al fiado"
+    }
+   },
+   {},
+   {
+    "texto": "Según tu país y cuenta conectada: creás el cobro y vos lo mandás.",
+    "ejemplo": {
+     "persona": "Haceme un cobro por el asado de Víctor"
+    }
+   },
+   {},
+   {},
+   {
+    "texto": "Recordatorios para vos, también cada semana.",
+    "ejemplo": {
+     "persona": "Recordame limpiar la picadora cada noche"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Vos anotás el encargo. El delivery y los pedidos están en camino."
+   },
+   {
+    "r": "No. Te muestra quién debe y vos decidís cuándo hablarles."
+   }
+  ]
+ }
+}

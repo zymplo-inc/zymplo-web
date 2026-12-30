@@ -1,0 +1,389 @@
+{
+ "id": "depilacion",
+ "textos": {
+  "es": {
+   "persona": "depiladora",
+   "titulo": "Sesiones seguidas, piel anotada y cobros sin olvidos",
+   "bajada": "Para depiladoras: turnos en cadena, ciclo de cada clienta, cuidados de piel y lo que quedó por cobrar.",
+   "dolores": [
+    {
+     "titulo": "La piel que reaccionó",
+     "texto": "Si no queda escrito, la próxima vez se repite la cera que le hizo mal."
+    },
+    {
+     "titulo": "Cada ciclo es distinto",
+     "texto": "Unas vuelven a las tres semanas, otras a las seis. Sin aviso, se enfrían."
+    },
+    {
+     "titulo": "Paquetes a medio pagar",
+     "texto": "Varias sesiones pagadas en partes y nadie sabe cuántas van."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Piel y zonas de cada clienta",
+     "texto": "Qué cera, qué zonas y cómo reaccionó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Gisela le irritó la cera de miel en axilas.",
+      "zymplo": "Guardado en el historial de Gisela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Turnos encadenados",
+     "texto": "Cada sesión corta entra en tu agenda con un audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gisela piernas a las nueve y Romina cejas a las diez.",
+      "zymplo": "Agendadas: Gisela a las nueve y Romina a las diez."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vuelta según el ciclo",
+     "texto": "Un aviso a tu medida para cada clienta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame en cuatro semanas para escribirle a Gisela.",
+      "zymplo": "Listo. En cuatro semanas te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Paquetes pagados en partes",
+     "texto": "Anotas lo pendiente y te pregunta antes de marcar pagado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Romina pagó parte del paquete y debe el resto.",
+      "zymplo": "¿Dejo el resto como pendiente de Romina? Confírmame."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Consentimientos guardados",
+     "texto": "Foto de la ficha firmada, a mano cuando haga falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la ficha firmada de Gisela.",
+      "zymplo": "Guardada como ficha firmada de Gisela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cera, bandas y descartables",
+     "texto": "Foto del comprobante y queda el gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de cera y espátulas.",
+      "zymplo": "Anotada la compra de cera y espátulas."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Turnos desde un enlace",
+     "texto": "En camino: la clienta elige zona y hora."
+    },
+    {
+     "titulo": "Avisos por mensaje de texto",
+     "texto": "En camino: otra vía para quien no usa chat."
+    },
+    {
+     "titulo": "Fichas de productos",
+     "texto": "En camino: modo de uso y cuidados de cada cera."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Descuenta las sesiones del paquete?",
+     "r": "No automáticamente. Anotas cada sesión y ves el historial."
+    },
+    {
+     "p": "¿Bloquea turnos si la piel no está apta?",
+     "r": "No. La nota de la piel queda en el historial y tú la revisas."
+    },
+    {
+     "p": "Hago láser, ¿sirve?",
+     "r": "Sirve para agenda, notas y cobros. El registro de potencia y disparos va como nota."
+    }
+   ],
+   "cta": "Ordenar mis sesiones por WhatsApp"
+  },
+  "pt": {
+   "persona": "depiladora",
+   "titulo": "Sessões em sequência, pele anotada e cobrança sem esquecer",
+   "bajada": "Pra depiladoras: horário em sequência, ciclo de cada cliente, cuidado com a pele e o que ficou a receber.",
+   "dolores": [
+    {
+     "titulo": "A pele que reagiu",
+     "texto": "Sem anotar, na próxima vai de novo a cera que fez mal."
+    },
+    {
+     "titulo": "Cada ciclo é de um jeito",
+     "texto": "Umas voltam em três semanas, outras em seis. Sem aviso, esfriam."
+    },
+    {
+     "titulo": "Pacote pago pela metade",
+     "texto": "Várias sessões pagas aos poucos e ninguém sabe quantas já foram."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Pele e áreas de cada cliente",
+     "texto": "Que cera, que área e como reagiu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Gisela irritou com cera de mel nas axilas.",
+      "zymplo": "Guardado no histórico da Gisela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Horários em sequência",
+     "texto": "Cada sessão curta entra na agenda por áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gisela perna às nove e Romina sobrancelha às dez.",
+      "zymplo": "Marcadas: Gisela às nove e Romina às dez."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Retorno conforme o ciclo",
+     "texto": "Um aviso na medida de cada cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa em quatro semanas pra chamar a Gisela.",
+      "zymplo": "Feito. Em quatro semanas te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Pacote pago em partes",
+     "texto": "Anota o pendente e pergunta antes de marcar pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Romina pagou parte do pacote e deve o resto.",
+      "zymplo": "Deixo o resto como pendente da Romina? Me confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Termos guardados",
+     "texto": "Foto da ficha assinada, à mão quando precisar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a ficha assinada da Gisela.",
+      "zymplo": "Guardada como ficha assinada da Gisela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cera, tiras e descartáveis",
+     "texto": "Foto do comprovante e fica o gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de cera e espátula.",
+      "zymplo": "Anotada a compra de cera e espátula."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Horário por link",
+     "texto": "Em breve: a cliente escolhe área e horário."
+    },
+    {
+     "titulo": "Aviso por mensagem de texto",
+     "texto": "Em breve: outro caminho pra quem não usa chat."
+    },
+    {
+     "titulo": "Fichas dos produtos",
+     "texto": "Em breve: modo de uso e cuidados de cada cera."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Desconta as sessões do pacote?",
+     "r": "Não sozinho. Você anota cada sessão e vê o histórico."
+    },
+    {
+     "p": "Bloqueia horário se a pele não está boa?",
+     "r": "Não. A nota da pele fica no histórico e você confere."
+    },
+    {
+     "p": "Faço laser, serve?",
+     "r": "Serve pra agenda, notas e cobranças. Potência e disparos entram como anotação."
+    }
+   ],
+   "cta": "Organizar minhas sessões pelo WhatsApp"
+  },
+  "en": {
+   "persona": "waxing specialist",
+   "titulo": "Back-to-back sessions, skin notes and payments not forgotten",
+   "bajada": "For waxing pros: chained bookings, each client cycle, skin care notes and what is left to collect.",
+   "dolores": [
+    {
+     "titulo": "Skin that reacted",
+     "texto": "Without a note, next time the same wax goes back on."
+    },
+    {
+     "titulo": "Every cycle differs",
+     "texto": "Some return in three weeks, others in six. Without a nudge they drift."
+    },
+    {
+     "titulo": "Half paid packages",
+     "texto": "Several sessions paid in parts and nobody knows how many are done."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Skin and areas per client",
+     "texto": "Which wax, which areas and the reaction.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Gisela reacted to honey wax on underarms.",
+      "zymplo": "Saved to Gisela history."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Chained slots",
+     "texto": "Each short session goes on your calendar by voice.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gisela legs at nine and Romina brows at ten.",
+      "zymplo": "Booked: Gisela at nine and Romina at ten."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Return by cycle",
+     "texto": "An alert tuned to each client.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me in four weeks to message Gisela.",
+      "zymplo": "Done. In four weeks I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Packages paid in parts",
+     "texto": "Note what is pending and it asks before marking paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Romina paid part of the package and owes the rest.",
+      "zymplo": "Should I keep the rest as Romina pending? Please confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Consent forms kept",
+     "texto": "A photo of the signed form, ready when needed.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Gisela signed form.",
+      "zymplo": "Saved as Gisela signed form."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Wax and disposables",
+     "texto": "Snap the receipt and the cost is saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of wax and spatula purchase.",
+      "zymplo": "Wax and spatula purchase saved."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Slots from a link",
+     "texto": "Coming: clients choose area and time."
+    },
+    {
+     "titulo": "Text message alerts",
+     "texto": "Coming: another route for people not on chat."
+    },
+    {
+     "titulo": "Product sheets",
+     "texto": "Coming: usage and care notes for each wax."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it count down package sessions?",
+     "r": "Not automatically. You note each session and see the history."
+    },
+    {
+     "p": "Does it block bookings for skin issues?",
+     "r": "No. Skin notes live in the history for you to check."
+    },
+    {
+     "p": "I do laser, does it work?",
+     "r": "It works for calendar, notes and payments. Settings go in as notes."
+    }
+   ],
+   "cta": "Organize my sessions on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Anotá que a Gisela le irritó la cera de miel en axilas."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Avisame en cuatro semanas para escribirle a Gisela."
+    }
+   },
+   {
+    "texto": "Anotás lo pendiente y te pregunta antes de marcar pagado.",
+    "ejemplo": {
+     "zymplo": "¿Dejo el resto como pendiente de Romina? Confirmame."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá la ficha firmada de Gisela."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No automáticamente. Anotás cada sesión y ves el historial."
+   },
+   {
+    "r": "No. La nota de la piel queda en el historial y vos la revisás."
+   },
+   {}
+  ]
+ }
+}

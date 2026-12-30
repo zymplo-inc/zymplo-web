@@ -1,0 +1,394 @@
+{
+ "id": "estacionamiento",
+ "textos": {
+  "es": {
+   "persona": "encargado de estacionamiento",
+   "titulo": "Abonos y cobros del estacionamiento sin confusiones",
+   "bajada": "Para playas de estacionamiento: quién pagó el mes, quién está atrasado y cuánto entró por hora y por abono.",
+   "dolores": [
+    {
+     "titulo": "¿Pagó este mes?",
+     "texto": "El abonado asegura que sí y el cuaderno no dice nada."
+    },
+    {
+     "titulo": "Cambio de turno",
+     "texto": "El que cierra la noche no sabe qué cobró el de la mañana."
+    },
+    {
+     "titulo": "Plata suelta",
+     "texto": "Las horas se pagan en efectivo y se juntan sin anotar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Abonados al día o atrasados",
+     "texto": "Anota lo que cada uno debe y márcalo cuando paga.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El señor Ortiz debe el abono de este mes.",
+      "zymplo": "¿Anoto el abono de Ortiz como pendiente? Responde sí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Ingresos del día",
+     "texto": "Di lo que cobraste por horas y queda como ingreso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobré las estadías de la mañana.",
+      "zymplo": "Anotado como ingreso: estadías de la mañana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cómo quedó el mes",
+     "texto": "Registra gastos de luz, limpieza o alquiler del predio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota el gasto de la luz del predio.",
+      "zymplo": "Gasto anotado en servicios."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Lista de abonados",
+     "texto": "Guarda a cada abonado con su vehículo en la nota.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Graciela, abonada, auto azul.",
+      "zymplo": "Graciela ya está en tu lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no se te pasen los vencimientos",
+     "texto": "Zymplo te avisa a ti cuándo revisar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el día cinco revisar abonos.",
+      "zymplo": "El día cinco te aviso para revisar los abonos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Abonos que se repiten, en camino",
+     "texto": "Pronto vas a poder programar cobros mensuales.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Se cobra solo el abono de Ortiz?",
+      "zymplo": "Todavía no: el cobro automático está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reservar lugar",
+     "texto": "En camino: que el conductor reserve su lugar."
+    },
+    {
+     "titulo": "Caja de la entrada",
+     "texto": "En camino: cobrar en la entrada con detalle."
+    },
+    {
+     "titulo": "Control de ingreso",
+     "texto": "En camino: registrar entradas y salidas de vehículos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Controla las barreras o las patentes?",
+     "r": "No. Hoy sirve para cobros, abonados y gastos."
+    },
+    {
+     "p": "¿Le escribe al abonado atrasado?",
+     "r": "No. Te avisa a ti y tú le hablas."
+    },
+    {
+     "p": "¿Puedo bajar los datos para revisarlos?",
+     "r": "Sí, puedes exportarlos desde la app."
+    }
+   ],
+   "cta": "Ordenar mi estacionamiento"
+  },
+  "pt": {
+   "persona": "responsável pelo estacionamento",
+   "titulo": "Mensalidades e recebimentos do estacionamento sem confusão",
+   "bajada": "Para estacionamentos: saiba quem pagou o mês, quem está atrasado e quanto entrou por hora e por mensalista.",
+   "dolores": [
+    {
+     "titulo": "Pagou esse mês?",
+     "texto": "O mensalista garante que sim e o caderno não diz nada."
+    },
+    {
+     "titulo": "Troca de turno",
+     "texto": "Quem fecha à noite não sabe o que o da manhã recebeu."
+    },
+    {
+     "titulo": "Dinheiro miúdo",
+     "texto": "A hora avulsa é paga em dinheiro e vai juntando sem anotar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Mensalistas em dia ou atrasados",
+     "texto": "Anote o que cada um deve e dê baixa quando pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O seu Ortiz deve a mensalidade desse mês.",
+      "zymplo": "Anoto a mensalidade do Ortiz em aberto? Responde sim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Entradas do dia",
+     "texto": "Fale o que recebeu por hora e vira receita.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recebi as horas da manhã.",
+      "zymplo": "Anotado como entrada: horas da manhã."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Como ficou o mês",
+     "texto": "Registre luz, limpeza ou aluguel do terreno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o gasto da luz do pátio.",
+      "zymplo": "Gasto anotado em serviços."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Lista de mensalistas",
+     "texto": "Guarde cada mensalista com o carro na observação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloca a Graça, mensalista, carro azul.",
+      "zymplo": "A Graça já está na lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Sem perder vencimento",
+     "texto": "O Zymplo te avisa quando conferir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra dia cinco de conferir as mensalidades.",
+      "zymplo": "Dia cinco eu te aviso pra conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cobrança que se repete, em breve",
+     "texto": "Em breve você vai programar cobranças mensais.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A mensalidade do Ortiz é cobrada sozinha?",
+      "zymplo": "Ainda não: a cobrança automática está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reservar vaga",
+     "texto": "Em breve: o motorista reserva a vaga."
+    },
+    {
+     "titulo": "Caixa da entrada",
+     "texto": "Em breve: cobrar na entrada com detalhe."
+    },
+    {
+     "titulo": "Controle de entrada",
+     "texto": "Em breve: registrar entrada e saída de veículos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele controla cancela ou placa?",
+     "r": "Não. Hoje serve pra cobranças, mensalistas e gastos."
+    },
+    {
+     "p": "Ele cobra o mensalista atrasado?",
+     "r": "Não. Avisa você, e você fala com ele."
+    },
+    {
+     "p": "Dá pra baixar os dados?",
+     "r": "Dá, pelo app você exporta."
+    }
+   ],
+   "cta": "Organizar meu estacionamento"
+  },
+  "en": {
+   "persona": "parking lot attendant",
+   "titulo": "Monthly parkers and daily takings without mix-ups",
+   "bajada": "For parking lots: track who paid this month, who's behind and what came in from hourly and monthly customers.",
+   "dolores": [
+    {
+     "titulo": "Did they pay?",
+     "texto": "A monthly customer swears they did and the notebook is silent."
+    },
+    {
+     "titulo": "Shift changes",
+     "texto": "The night closer can't tell what the morning shift collected."
+    },
+    {
+     "titulo": "Loose cash",
+     "texto": "Hourly stays get paid in cash and pile up unrecorded."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Monthly customers, paid or behind",
+     "texto": "Log what each owes and mark it when paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mr. Ortiz owes this month's pass.",
+      "zymplo": "Log Mr. Ortiz's pass as pending? Reply yes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "The day's income",
+     "texto": "Say what you collected hourly and it's saved as income.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Collected the morning stays.",
+      "zymplo": "Logged as income: morning stays."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "How the month went",
+     "texto": "Record power, cleaning or lot rent.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Log the lot's power bill.",
+      "zymplo": "Expense logged under utilities."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Monthly customer list",
+     "texto": "Keep each one with their car in the note.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Grace, monthly, blue car.",
+      "zymplo": "Grace is on your list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Never miss a due date",
+     "texto": "Zymplo reminds you when to check.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me on the fifth to check passes.",
+      "zymplo": "I'll remind you on the fifth."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Repeating passes, coming soon",
+     "texto": "Soon you'll be able to schedule monthly charges.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Does Mr. Ortiz get charged automatically?",
+      "zymplo": "Not yet: automatic charging is on the way."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Spot reservations",
+     "texto": "Coming soon: drivers reserve a spot."
+    },
+    {
+     "titulo": "Gate checkout",
+     "texto": "Coming soon: charge at the gate with details."
+    },
+    {
+     "titulo": "Entry control",
+     "texto": "Coming soon: record vehicles in and out."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it control barriers or plates?",
+     "r": "No. Today it covers charges, monthly customers and expenses."
+    },
+    {
+     "p": "Does it message late customers?",
+     "r": "No. It alerts you and you talk to them."
+    },
+    {
+     "p": "Can I download my data?",
+     "r": "Yes, you can export it from the app."
+    }
+   ],
+   "cta": "Organize my parking lot"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Anotá lo que cada uno debe y marcalo cuando paga.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el abono de Ortiz como pendiente? Respondé sí."
+    }
+   },
+   {
+    "texto": "Decí lo que cobraste por horas y queda como ingreso."
+   },
+   {
+    "texto": "Registrá gastos de luz, limpieza o alquiler del predio.",
+    "ejemplo": {
+     "persona": "Anotá el gasto de la luz del predio."
+    }
+   },
+   {
+    "texto": "Guardá a cada abonado con su vehículo en la nota.",
+    "ejemplo": {
+     "persona": "Agregá a Graciela, abonada, auto azul."
+    }
+   },
+   {
+    "texto": "Zymplo te avisa a vos cuándo revisar.",
+    "ejemplo": {
+     "persona": "Recordame el día cinco revisar abonos."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te avisa a vos y vos le hablás."
+   },
+   {
+    "r": "Sí, podés exportarlos desde la app."
+   }
+  ]
+ }
+}

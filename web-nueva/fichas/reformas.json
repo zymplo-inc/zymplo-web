@@ -1,0 +1,433 @@
+{
+ "id": "reformas",
+ "textos": {
+  "es": {
+   "persona": "reformista",
+   "titulo": "La reforma cambia cada semana. Tus notas la siguen.",
+   "bajada": "Clientes, compras, cambios pedidos y cobros de cada refacción, anotados por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "«Ya que están, ¿pueden cambiar esto?»",
+     "texto": "El cliente agrega cosas de palabra y al cobrar nadie se acuerda."
+    },
+    {
+     "titulo": "Comprar de a poco",
+     "texto": "Pegamento, una canilla, dos caños. Los viajes al corralón se comen tu ganancia sin que la veas."
+    },
+    {
+     "titulo": "El cliente quiere saber fechas",
+     "texto": "Cuándo viene el pintor, cuándo llega la mesada. Si se te pasa, se enoja con razón."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "La ficha de cada casa",
+     "texto": "Guarda al cliente con sus datos y lo que fueron hablando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Silvia, reforma de cocina",
+      "zymplo": "Silvia quedó guardada con esa nota."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto de la reforma en PDF",
+     "texto": "Estamos preparando presupuestos prolijos para enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pasa el presupuesto del baño a PDF",
+      "zymplo": "El PDF está en camino. Por ahora puedo anotar el trabajo y los datos de Silvia."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar cada etapa con QR o enlace",
+     "texto": "De una deuda anotada se genera el cobro y lo envías tú. Depende del país y de la cuenta que conectes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el cobro de la segunda etapa de Silvia",
+      "zymplo": "Si tu país y tu cuenta lo permiten, te paso el enlace para que se lo mandes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Las compras de cada reforma",
+     "texto": "Manda la foto del comprobante y el gasto queda anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del comprobante de la grifería",
+      "zymplo": "Gasto anotado. ¿Quieres sumar que es de la cocina de Silvia?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Los extras, anotados al momento",
+     "texto": "Deja cada cambio como pendiente apenas te lo piden.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: Silvia pidió un enchufe más en la mesada",
+      "zymplo": "Anotada. ¿Quieres un aviso antes de cobrar la etapa?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Quién entra y cuándo",
+     "texto": "Anota la visita de cada gremio y recibe el aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El pintor entra el lunes a las ocho",
+      "zymplo": "Anotado el lunes a las ocho. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato firmado antes de romper",
+     "texto": "En camino: firma de contratos para dejar claro el alcance.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que Silvia firme lo acordado",
+      "zymplo": "La firma está en camino. Por ahora anoto el acuerdo como tarea."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Respuestas al que pide precio",
+     "texto": "En camino: ayuda para atender las primeras consultas mientras estás en obra."
+    },
+    {
+     "titulo": "Medidas del ambiente",
+     "texto": "Estamos preparando el registro de medidas de cada espacio."
+    },
+    {
+     "titulo": "Turnos de tu equipo",
+     "texto": "En camino: organizar quién va a cada casa."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Mi cliente ve el avance de la obra?",
+     "r": "Todavía no hay una vista para el cliente. Los datos los ves tú."
+    },
+    {
+     "p": "¿Sirve si trabajo solo?",
+     "r": "Sí. Está pensado para anotar rápido entre una tarea y otra."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y guardas a tu cliente de ahora."
+    }
+   ],
+   "cta": "Guarda tu próxima reforma por WhatsApp"
+  },
+  "pt": {
+   "persona": "profissional de reformas",
+   "titulo": "A reforma muda toda semana. Suas anotações acompanham.",
+   "bajada": "Clientes, compras, mudanças pedidas e recebimentos de cada reforma, anotados no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "«Já que está aí, dá para mudar isso?»",
+     "texto": "O cliente pede extra de boca e na hora de cobrar ninguém lembra."
+    },
+    {
+     "titulo": "Comprar aos poucos",
+     "texto": "Argamassa, uma torneira, dois canos. As idas à loja comem seu ganho sem você ver."
+    },
+    {
+     "titulo": "O cliente quer saber as datas",
+     "texto": "Quando vem o pintor, quando chega a bancada. Se passar batido, ele reclama com razão."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "A ficha de cada casa",
+     "texto": "Guarde o cliente com os dados e o que vocês conversaram.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Silvia, reforma de cozinha",
+      "zymplo": "Silvia salva com essa observação."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento da reforma em PDF",
+     "texto": "Estamos preparando orçamentos caprichados para enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Passa o orçamento do banheiro para PDF",
+      "zymplo": "O PDF está a caminho. Por enquanto posso anotar o serviço e os dados da Silvia."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar cada etapa com QR Pix ou link",
+     "texto": "De uma dívida anotada sai a cobrança e você envia. Depende do país e da conta que conectar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera a cobrança da segunda etapa da Silvia",
+      "zymplo": "Se o país e a conta permitirem, te passo o link para você mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "As compras de cada reforma",
+     "texto": "Mande a foto do comprovante e o gasto fica anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto do comprovante dos metais",
+      "zymplo": "Gasto anotado. Quer marcar que é da cozinha da Silvia?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Os extras anotados na hora",
+     "texto": "Deixe cada mudança como pendência assim que pedirem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: Silvia pediu mais uma tomada na bancada",
+      "zymplo": "Anotada. Quer um aviso antes de cobrar a etapa?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Quem entra e quando",
+     "texto": "Anote a visita de cada profissional e receba o aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O pintor entra segunda às oito",
+      "zymplo": "Anotado segunda às oito. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato assinado antes do quebra-quebra",
+     "texto": "A caminho: assinatura de contratos para deixar o escopo claro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que a Silvia assine o combinado",
+      "zymplo": "A assinatura está a caminho. Por enquanto anoto o combinado como tarefa."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Resposta a quem pede preço",
+     "texto": "A caminho: ajuda para atender o primeiro contato enquanto você está na obra."
+    },
+    {
+     "titulo": "Medidas do ambiente",
+     "texto": "Estamos preparando o registro das medidas de cada espaço."
+    },
+    {
+     "titulo": "Escala da equipe",
+     "texto": "A caminho: organizar quem vai em cada casa."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O cliente acompanha a obra?",
+     "r": "Ainda não há uma tela para o cliente. Quem vê os dados é você."
+    },
+    {
+     "p": "Serve se trabalho sozinho?",
+     "r": "Serve. Foi feito para anotar rápido entre um serviço e outro."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande mensagem no WhatsApp e salve o cliente de agora."
+    }
+   ],
+   "cta": "Salve sua próxima reforma pelo WhatsApp"
+  },
+  "en": {
+   "persona": "renovation pro",
+   "titulo": "The remodel changes weekly. Your notes keep up.",
+   "bajada": "Clients, purchases, change requests and payments for every renovation, noted on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "While you are at it, can you change this?",
+     "texto": "Extras get added by word of mouth and nobody recalls them at billing time."
+    },
+    {
+     "titulo": "Buying bit by bit",
+     "texto": "Adhesive, a tap, two pipes. Store runs eat your margin without you seeing it."
+    },
+    {
+     "titulo": "The client wants dates",
+     "texto": "When the painter comes, when the countertop arrives. Miss one and they are right to be upset."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "A record for each home",
+     "texto": "Save the client with details and what you talked about.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Silvia, kitchen remodel",
+      "zymplo": "Silvia is saved with that note."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Renovation quote as PDF",
+     "texto": "We are preparing tidy quotes you can send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Turn the bathroom quote into a PDF",
+      "zymplo": "PDF is on the way. For now I can note the job and Silvia's details."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Charge each stage by QR or link",
+     "texto": "From a recorded debt you get a charge to send yourself. It depends on your country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create the second stage charge for Silvia",
+      "zymplo": "If your country and account allow it, I give you the link to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Purchases per renovation",
+     "texto": "Send a photo of the slip and the expense is noted.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the tap fittings slip",
+      "zymplo": "Expense noted. Add that it is for Silvia's kitchen?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Extras noted right away",
+     "texto": "Save each change as a to-do the moment they ask.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: Silvia asked for one more socket at the counter",
+      "zymplo": "Noted. Want an alert before billing the stage?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Who comes in and when",
+     "texto": "Note each trade visit and get an alert before.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The painter comes Monday at eight",
+      "zymplo": "Noted Monday at eight. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Signed contract before demolition",
+     "texto": "On the way: contract signing to make the scope clear.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Have Silvia sign what we agreed",
+      "zymplo": "Signing is on the way. For now I note the agreement as a task."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Replies to price enquiries",
+     "texto": "On the way: help with first enquiries while you are on site."
+    },
+    {
+     "titulo": "Room measurements",
+     "texto": "We are preparing a record of sizes for each space."
+    },
+    {
+     "titulo": "Team shifts",
+     "texto": "On the way: plan who goes to which home."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can my client follow progress?",
+     "r": "There is no client view yet. You are the one who sees the data."
+    },
+    {
+     "p": "Is it useful if I work alone?",
+     "r": "Yes. It is made for quick notes between tasks."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message and save your current client."
+    }
+   ],
+   "cta": "Save your next renovation on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Guardá al cliente con sus datos y lo que fueron hablando.",
+    "ejemplo": {
+     "persona": "Guardá a Silvia, reforma de cocina"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Pasá el presupuesto del baño a PDF"
+    }
+   },
+   {
+    "texto": "De una deuda anotada se genera el cobro y lo enviás vos. Depende del país y de la cuenta que conectes.",
+    "ejemplo": {
+     "persona": "Generá el cobro de la segunda etapa de Silvia"
+    }
+   },
+   {
+    "texto": "Mandá la foto del comprobante y el gasto queda anotado.",
+    "ejemplo": {
+     "zymplo": "Gasto anotado. ¿Querés sumar que es de la cocina de Silvia?"
+    }
+   },
+   {
+    "texto": "Dejá cada cambio como pendiente apenas te lo piden.",
+    "ejemplo": {
+     "zymplo": "Anotada. ¿Querés un aviso antes de cobrar la etapa?"
+    }
+   },
+   {
+    "texto": "Anotá la visita de cada gremio y recibí el aviso antes."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no hay una vista para el cliente. Los datos los ves vos."
+   },
+   {},
+   {
+    "r": "Escribís por WhatsApp y guardás a tu cliente de ahora."
+   }
+  ],
+  "cta": "Guardá tu próxima reforma por WhatsApp"
+ }
+}

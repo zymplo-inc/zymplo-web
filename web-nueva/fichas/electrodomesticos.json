@@ -1,0 +1,466 @@
+{
+ "id": "electrodomesticos",
+ "textos": {
+  "es": {
+   "persona": "técnico de electrodomésticos",
+   "titulo": "Sabe qué lavarropas espera repuesto y qué visita sigue",
+   "bajada": "Para quien repara heladeras, lavarropas y hornos a domicilio o en taller: visitas, repuestos, señas y saldos por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El repuesto que no llega",
+     "texto": "La heladera espera una pieza y el cliente pregunta. Necesitas saber qué pediste y a quién."
+    },
+    {
+     "titulo": "Visitas cruzadas",
+     "texto": "Entre domicilios se te solapan la visita de diagnóstico y la de entrega."
+    },
+    {
+     "titulo": "Seña y saldo",
+     "texto": "Cobraste una parte para comprar la pieza. El resto queda en la cabeza."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Diagnósticos y entregas",
+     "texto": "Anota cada visita con el equipo y la falla, y muévela si el cliente cambia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a las 3 ir a ver el lavarropas de Graciela que no centrifuga",
+      "zymplo": "Anotado a las 3: lavarropas de Graciela, no centrifuga."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus casas de repuestos",
+     "texto": "Guarda a quién le pides cada cosa, sin buscar el contacto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Repuestos Norte como proveedor de motores",
+      "zymplo": "Repuestos Norte quedó entre tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "La pieza pendiente",
+     "texto": "Pide un aviso para reclamar el repuesto o avisar al cliente tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el miércoles preguntar por la placa de la heladera de Omar",
+      "zymplo": "El miércoles te aviso: placa de la heladera de Omar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Señas y saldos",
+     "texto": "Anota lo que falta cobrar y consulta quién te debe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Omar me debe el saldo de la heladera",
+      "zymplo": "¿Anoto el saldo pendiente de Omar por la heladera?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué se registró con cada casa",
+     "texto": "Pregunta antes de volver: compromisos y cobros de ese cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué hay de Graciela?",
+      "zymplo": "La visita por el lavarropas y el cobro anotado del mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo de la reparación",
+     "texto": "En la app lo armas a partir de un cobro anotado y lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo le paso recibo a Graciela?",
+      "zymplo": "En la app, desde su cobro anotado, armas el recibo y compartes el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Pronto, la ficha de cada equipo",
+     "texto": "Vas a poder guardar marca, modelo y falla de cada artefacto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Carga el equipo de Omar, heladera con freezer",
+      "zymplo": "Así se va a ver: ficha de la heladera de Omar con modelo y falla."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Pronto, tus repuestos en stock",
+     "texto": "Vas a poder saber qué piezas tienes antes de salir.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Me quedan correas de lavarropas?",
+      "zymplo": "Así se va a ver: la cantidad que queda y cuál hay que reponer."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Presupuesto del arreglo",
+     "texto": "Pronto vas a poder armar mano de obra y piezas para que el cliente decida."
+    },
+    {
+     "titulo": "Ordenar para el contador",
+     "texto": "En camino: preparar la información contable del taller."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo le avisa al cliente que ya está listo?",
+     "r": "No. Zymplo te avisa a ti y el mensaje lo mandas tú."
+    },
+    {
+     "p": "¿Guarda el número de serie del equipo?",
+     "r": "Todavía no hay ficha por equipo; eso está en camino."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribe por WhatsApp. Para la primera consulta no hace falta instalar nada."
+    }
+   ],
+   "cta": "Ordenar mis reparaciones por WhatsApp"
+  },
+  "pt": {
+   "persona": "técnico de eletrodomésticos",
+   "titulo": "Saiba qual máquina espera peça e qual é a próxima visita",
+   "bajada": "Pra quem conserta geladeira, máquina de lavar e forno: visitas, peças, sinal e saldo anotados pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Peça que não chega",
+     "texto": "A geladeira está esperando e o cliente pergunta. Você precisa saber o que pediu e pra quem."
+    },
+    {
+     "titulo": "Visita em cima de visita",
+     "texto": "Entre um bairro e outro, o diagnóstico e a entrega se atropelam."
+    },
+    {
+     "titulo": "Sinal e restante",
+     "texto": "Você recebeu uma parte pra comprar a peça. O resto ficou na cabeça."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Avaliação e entrega",
+     "texto": "Anote cada visita com o aparelho e o defeito, e mude se o cliente remarcar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca às 3 ver a máquina de lavar da Graça que não centrifuga",
+      "zymplo": "Marcado às 3: máquina da Graça, não centrifuga."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Suas lojas de peça",
+     "texto": "Guarde de quem você pede cada coisa, sem caçar contato.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Peças Norte como fornecedor de motor",
+      "zymplo": "Peças Norte está nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "A peça pendente",
+     "texto": "Peça um aviso pra cobrar a loja ou dar retorno ao cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra quarta de perguntar da placa da geladeira do Omar",
+      "zymplo": "Quarta eu te aviso: placa da geladeira do Omar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Sinal e saldo",
+     "texto": "Anote o que falta receber e pergunte quem deve.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Omar me deve o resto da geladeira",
+      "zymplo": "Anoto o saldo pendente do Omar pela geladeira?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que já foi registrado",
+     "texto": "Antes de voltar, pergunte os compromissos e pagamentos daquele cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tem da Graça?",
+      "zymplo": "A visita da máquina de lavar e o recebimento anotado do mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo do conserto",
+     "texto": "No app você monta a partir de um pagamento anotado e compartilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como mando recibo pra Graça?",
+      "zymplo": "No app, pelo pagamento anotado dela, monte o recibo e compartilhe o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Em breve, a ficha de cada aparelho",
+     "texto": "Você vai poder guardar marca, modelo e defeito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cadastra a geladeira do Omar, duas portas",
+      "zymplo": "Vai aparecer assim: ficha da geladeira do Omar com modelo e defeito."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Em breve, suas peças em estoque",
+     "texto": "Você vai poder saber o que tem antes de sair.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ainda tem correia de máquina?",
+      "zymplo": "Vai aparecer assim: quantas sobraram e o que repor."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Orçamento do conserto",
+     "texto": "Em breve você vai poder montar mão de obra e peça pro cliente decidir."
+    },
+    {
+     "titulo": "Arrumar pro contador",
+     "texto": "Em breve: preparar a informação contábil da oficina."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo avisa o cliente que ficou pronto?",
+     "r": "Não. Ele avisa você, e a mensagem sai por você."
+    },
+    {
+     "p": "Guarda o número de série do aparelho?",
+     "r": "Ficha por aparelho ainda não tem; está a caminho."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Manda mensagem no WhatsApp. Pra primeira consulta não precisa instalar nada."
+    }
+   ],
+   "cta": "Organizar meus consertos no zap"
+  },
+  "en": {
+   "persona": "appliance repair technician",
+   "titulo": "Know which washer is waiting on a part and which visit is next",
+   "bajada": "For fridge, washer and oven repairs at home or in the shop: visits, parts, deposits and balances on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The part that hasn't arrived",
+     "texto": "A fridge is waiting and the customer asks. You need to know what you ordered and from whom."
+    },
+    {
+     "titulo": "Visits on top of visits",
+     "texto": "Across town, a diagnosis and a drop-off end up overlapping."
+    },
+    {
+     "titulo": "Deposit and balance",
+     "texto": "You took money to buy the part. The rest lives in your head."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Diagnoses and drop-offs",
+     "texto": "Add each visit with the appliance and fault, and move it if the customer reschedules.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add at 3, check Grace's washer that won't spin",
+      "zymplo": "Added at 3: Grace's washer, won't spin."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Your parts suppliers",
+     "texto": "Save who you order each thing from, no hunting for contacts.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save North Parts as my motor supplier",
+      "zymplo": "North Parts is now among your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "The pending part",
+     "texto": "Ask for a nudge to chase the part or update the customer yourself.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Wednesday to ask about the board for Omar's fridge",
+      "zymplo": "On Wednesday I'll remind you: board for Omar's fridge."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Deposits and balances",
+     "texto": "Log what's left to collect and ask who owes you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Omar owes me the rest for the fridge",
+      "zymplo": "Shall I record Omar's pending balance for the fridge?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What's on file for each home",
+     "texto": "Before going back, ask about that customer's appointments and payments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What's on record for Grace?",
+      "zymplo": "The washer visit and this month's logged payment."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "A receipt for the repair",
+     "texto": "In the app, make one from a logged payment and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How do I send Grace a receipt?",
+      "zymplo": "In the app, open her logged payment, create the receipt and share the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Coming soon, a record per appliance",
+     "texto": "You'll be able to save make, model and fault.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Omar's fridge-freezer",
+      "zymplo": "Here's how it will look: Omar's fridge record with model and fault."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Coming soon, your parts stock",
+     "texto": "You'll be able to know what you have before heading out.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Do I still have washer belts?",
+      "zymplo": "Here's how it will look: how many are left and what to restock."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Repair quotes",
+     "texto": "Soon you'll be able to put together labor and parts so the customer can decide."
+    },
+    {
+     "titulo": "Tidy up for your accountant",
+     "texto": "Coming soon: prepare the shop's accounting information."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo tell the customer it's ready?",
+     "r": "No. It reminds you, and you send the message."
+    },
+    {
+     "p": "Does it keep serial numbers?",
+     "r": "Per-appliance records aren't here yet; they're on the way."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Message on WhatsApp. Nothing to install for your first question."
+    }
+   ],
+   "cta": "Organize my repairs on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé qué lavarropas espera repuesto y qué visita sigue",
+  "dolores": [
+   {
+    "texto": "La heladera espera una pieza y el cliente pregunta. Necesitás saber qué pediste y a quién."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá cada visita con el equipo y la falla, y movela si el cliente cambia.",
+    "ejemplo": {
+     "persona": "Anotá a las 3 ir a ver el lavarropas de Graciela que no centrifuga"
+    }
+   },
+   {
+    "texto": "Guardá a quién le pedís cada cosa, sin buscar el contacto.",
+    "ejemplo": {
+     "persona": "Guardá a Repuestos Norte como proveedor de motores"
+    }
+   },
+   {
+    "texto": "Pedí un aviso para reclamar el repuesto o avisar al cliente vos.",
+    "ejemplo": {
+     "persona": "Recordame el miércoles preguntar por la placa de la heladera de Omar"
+    }
+   },
+   {
+    "texto": "Anotá lo que falta cobrar y consultá quién te debe."
+   },
+   {
+    "texto": "Preguntá antes de volver: compromisos y cobros de ese cliente."
+   },
+   {
+    "texto": "En la app lo armás a partir de un cobro anotado y lo compartís.",
+    "ejemplo": {
+     "zymplo": "En la app, desde su cobro anotado, armás el recibo y compartís el enlace."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cargá el equipo de Omar, heladera con freezer"
+    }
+   },
+   {
+    "texto": "Vas a poder saber qué piezas tenés antes de salir."
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Zymplo te avisa a vos y el mensaje lo mandás vos."
+   },
+   {},
+   {
+    "r": "Escribí por WhatsApp. Para la primera consulta no hace falta instalar nada."
+   }
+  ]
+ }
+}

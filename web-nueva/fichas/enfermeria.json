@@ -1,0 +1,439 @@
+{
+ "id": "enfermeria",
+ "textos": {
+  "es": {
+   "persona": "enfermera o enfermero a domicilio",
+   "titulo": "De casa en casa, sin olvidar un horario ni un cobro",
+   "bajada": "Para quien hace visitas a domicilio: la ronda del día, avisos para ti y lo que cada familia quedó debiendo, todo desde el teléfono.",
+   "dolores": [
+    {
+     "titulo": "La ronda en la cabeza",
+     "texto": "Varias casas, distintos horarios y un cambio de último momento que desarma la mañana."
+    },
+    {
+     "titulo": "Familias que pagan por semana",
+     "texto": "La hija paga el viernes, el hijo el lunes, y tú haciendo cuentas en el colectivo."
+    },
+    {
+     "titulo": "Gasas y guantes de tu bolsillo",
+     "texto": "Compras insumos y nunca sabes cuánto te queda limpio."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "La ronda del día",
+     "texto": "Dicta las visitas con hora y barrio, y cambia la que se corra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mañana doña Rosa a las 7 y don Luis a las 9",
+      "zymplo": "Anotadas las dos visitas de mañana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para no atrasarte",
+     "texto": "Zymplo te avisa a ti cuando toque salir o vacunar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame a las 6 y media para salir a lo de doña Rosa",
+      "zymplo": "Te aviso a las 6 y media."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Qué familia debe",
+     "texto": "Anota el pendiente y marca como pagado cuando transfieran.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La hija de don Luis quedó en pagar el viernes",
+      "zymplo": "¿Anoto un cobro pendiente a nombre de don Luis para el viernes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Insumos registrados al comprar",
+     "texto": "Registra guantes, gasas o alcohol en la puerta de la farmacia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré guantes y gasas",
+      "zymplo": "Registrada la compra. ¿Quieres poner el monto?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Familias que preguntan",
+     "texto": "Anota quién consultó por el servicio y por dónde llegó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preguntó la señora Norma, la mandó la doctora del barrio",
+      "zymplo": "Anotada Norma como interesada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus familias en una lista",
+     "texto": "Contacto y referente de cada casa a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Matías, hijo de doña Rosa",
+      "zymplo": "Guardado Matías en tu lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Turnos de equipo, en camino",
+     "texto": "Si trabajas con colegas, pronto vas a poder repartir guardias.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Quién cubre la noche del sábado?",
+      "zymplo": "El sábado de noche le toca a Gabriela."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Recorrido a la vista",
+     "texto": "En camino: ver por dónde va la ronda si trabajan varias personas."
+    },
+    {
+     "titulo": "Pagos al equipo",
+     "texto": "Pronto vas a poder calcular lo que corresponde a cada colega."
+    },
+    {
+     "titulo": "Que te encuentren",
+     "texto": "En camino: un espacio donde familias busquen atención a domicilio."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Guarda datos de salud de mis pacientes?",
+     "r": "Zymplo organiza tu trabajo: horarios, cobros y gastos. No mandes diagnósticos ni datos de salud."
+    },
+    {
+     "p": "¿Sirve sin señal en la casa?",
+     "r": "Necesitas conexión para escribir por WhatsApp; puedes anotar al salir."
+    },
+    {
+     "p": "¿Le avisa a la familia que voy en camino?",
+     "r": "No. Los avisos son solo para ti."
+    }
+   ],
+   "cta": "Arma tu ronda por WhatsApp"
+  },
+  "pt": {
+   "persona": "enfermeira ou enfermeiro domiciliar",
+   "titulo": "De casa em casa, sem perder horário nem pagamento",
+   "bajada": "Pra quem faz visita em domicílio: o roteiro do dia, avisos pra você e o que cada família ficou devendo, direto no celular.",
+   "dolores": [
+    {
+     "titulo": "O roteiro na cabeça",
+     "texto": "Várias casas, horários diferentes e uma mudança de última hora que bagunça a manhã."
+    },
+    {
+     "titulo": "Família que paga por semana",
+     "texto": "A filha paga sexta, o filho segunda, e você fazendo conta no ônibus."
+    },
+    {
+     "titulo": "Gaze e luva do seu bolso",
+     "texto": "Você compra material e nunca sabe quanto sobra limpo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "O roteiro do dia",
+     "texto": "Fale as visitas com hora e bairro e mude a que atrasar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Amanhã dona Rosa às 7 e seu Luiz às 9",
+      "zymplo": "Anotei as duas visitas de amanhã."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos pra não atrasar",
+     "texto": "O Zymplo avisa você na hora de sair ou de aplicar vacina.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa às 6 e meia pra sair pra casa da dona Rosa",
+      "zymplo": "Te aviso às 6 e meia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Qual família deve",
+     "texto": "Anote o pendente e marque como pago quando cair o Pix.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A filha do seu Luiz ficou de pagar sexta",
+      "zymplo": "Anoto um recebimento pendente do seu Luiz pra sexta?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Material registrado na compra",
+     "texto": "Registre luva, gaze ou álcool ainda na porta da farmácia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei luva e gaze",
+      "zymplo": "Compra registrada. Quer colocar o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Famílias que perguntam",
+     "texto": "Anote quem consultou sobre o atendimento e por onde chegou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A dona Norma perguntou, quem indicou foi a médica do bairro",
+      "zymplo": "Anotei a Norma como interessada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Suas famílias numa lista",
+     "texto": "Contato e responsável de cada casa à mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o Matheus, filho da dona Rosa",
+      "zymplo": "Matheus salvo na sua lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Escala de equipe, em breve",
+     "texto": "Se você trabalha com colegas, em breve vai poder dividir os plantões.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quem cobre a noite de sábado?",
+      "zymplo": "Sábado à noite é a Gabriela."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Trajeto à vista",
+     "texto": "Em breve: ver por onde anda o roteiro quando várias pessoas trabalham."
+    },
+    {
+     "titulo": "Pagamento da equipe",
+     "texto": "Em breve você vai poder calcular o que cabe a cada colega."
+    },
+    {
+     "titulo": "Ser encontrada por famílias",
+     "texto": "Em breve: um espaço onde famílias procurem atendimento em casa."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele guarda dado de saúde dos pacientes?",
+     "r": "O Zymplo organiza seu trabalho: horários, pagamentos e gastos. Não mande diagnóstico nem dado de saúde."
+    },
+    {
+     "p": "Funciona sem sinal na casa?",
+     "r": "Pra falar no WhatsApp precisa de conexão; dá pra anotar na saída."
+    },
+    {
+     "p": "Ele avisa a família que estou chegando?",
+     "r": "Não. Os avisos são só pra você."
+    }
+   ],
+   "cta": "Montar meu roteiro no WhatsApp"
+  },
+  "en": {
+   "persona": "home care nurse",
+   "titulo": "From house to house without missing a time or a payment",
+   "bajada": "For nurses doing home visits: the day's round, pings for you and what each family still owes, all from your phone.",
+   "dolores": [
+    {
+     "titulo": "The round in your head",
+     "texto": "Several homes, different times and a last-minute change that wrecks the morning."
+    },
+    {
+     "titulo": "Families who pay weekly",
+     "texto": "The daughter pays Friday, the son Monday, and you do the math on the bus."
+    },
+    {
+     "titulo": "Gauze and gloves from your pocket",
+     "texto": "You buy supplies and never know what is really left for you."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Today's round",
+     "texto": "Say the visits with time and neighborhood, and move the one that slips.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tomorrow Mrs. Rose at 7 and Mr. Lewis at 9",
+      "zymplo": "Both of tomorrow's visits are saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pings so you are not late",
+     "texto": "Zymplo pings you when it is time to leave or give a shot.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ping me at half past six to leave for Mrs. Rose",
+      "zymplo": "I will ping you at half past six."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Which family owes",
+     "texto": "Note the pending amount and mark it paid when the transfer lands.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mr. Lewis's daughter will pay on Friday",
+      "zymplo": "Should I note a pending payment for Mr. Lewis on Friday?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Supplies logged as you buy",
+     "texto": "Record gloves, gauze or alcohol right outside the pharmacy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought gloves and gauze",
+      "zymplo": "Purchase logged. Want to add the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Families who ask",
+     "texto": "Note who enquired about your care and how they found you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mrs. Norma asked, the neighborhood doctor sent her",
+      "zymplo": "Noted Norma as a prospect."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your families in one list",
+     "texto": "Contact and point person for each home at hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Matthew, Mrs. Rose's son",
+      "zymplo": "Matthew is on your list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Team shifts, coming soon",
+     "texto": "If you work with colleagues, you'll be able to split shifts.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Who covers Saturday night?",
+      "zymplo": "Saturday night is Gabriela's."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "The route in view",
+     "texto": "Coming soon: see where the round stands when several people work it."
+    },
+    {
+     "titulo": "Paying the team",
+     "texto": "You'll be able to work out what each colleague is owed."
+    },
+    {
+     "titulo": "Being found by families",
+     "texto": "Coming soon: a place where families look for care at home."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it keep my patients' health details?",
+     "r": "Zymplo organizes your work: times, payments and expenses. Do not send diagnoses or health data."
+    },
+    {
+     "p": "Does it work with no signal in the house?",
+     "r": "You need a connection to chat on WhatsApp; you can note things on your way out."
+    },
+    {
+     "p": "Does it tell the family I am on my way?",
+     "r": "No. Pings are only for you."
+    }
+   ],
+   "cta": "Plan my round on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien hace visitas a domicilio: la ronda del día, avisos para vos y lo que cada familia quedó debiendo, todo desde el teléfono.",
+  "dolores": [
+   {},
+   {
+    "texto": "La hija paga el viernes, el hijo el lunes, y vos haciendo cuentas en el colectivo."
+   },
+   {
+    "texto": "Comprás insumos y nunca sabés cuánto te queda limpio."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Dictá las visitas con hora y barrio, y cambiá la que se corra."
+   },
+   {
+    "texto": "Zymplo te avisa a vos cuando toque salir o vacunar.",
+    "ejemplo": {
+     "persona": "Avisame a las 6 y media para salir a lo de doña Rosa"
+    }
+   },
+   {
+    "texto": "Anotá el pendiente y marcá como pagado cuando transfieran."
+   },
+   {
+    "texto": "Registrá guantes, gasas o alcohol en la puerta de la farmacia.",
+    "ejemplo": {
+     "zymplo": "Registrada la compra. ¿Querés poner el monto?"
+    }
+   },
+   {
+    "texto": "Anotá quién consultó por el servicio y por dónde llegó."
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá a Matías, hijo de doña Rosa"
+    }
+   },
+   {
+    "texto": "Si trabajás con colegas, pronto vas a poder repartir guardias."
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Necesitás conexión para escribir por WhatsApp; podés anotar al salir."
+   },
+   {
+    "r": "No. Los avisos son solo para vos."
+   }
+  ],
+  "cta": "Armá tu ronda por WhatsApp"
+ }
+}

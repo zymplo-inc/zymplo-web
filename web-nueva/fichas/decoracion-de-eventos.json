@@ -1,0 +1,435 @@
+{
+ "id": "decoracion-de-eventos",
+ "textos": {
+  "es": {
+   "persona": "decoradora o decorador de eventos",
+   "titulo": "Cada montaje con su fecha, gasto y saldo al día",
+   "bajada": "Para quien arma mesas, arcos y ambientaciones: fechas de montaje, compras de flores y telas y lo que falta cobrar, por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Compras sin registro",
+     "texto": "Flores, globos y telas salen de tu bolsillo y no sabes si el trabajo dejó ganancia."
+    },
+    {
+     "titulo": "Montaje y desarme cruzados",
+     "texto": "Entregas un salón en la mañana y retiras otro la misma noche."
+    },
+    {
+     "titulo": "Cambios de último momento",
+     "texto": "Cambian el color de la paleta por audio y queda perdido entre fotos de referencia."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Montajes y retiros",
+     "texto": "Anota los dos momentos de cada evento para no chocar horarios.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda montaje de la boda de Paula el sábado a las 7 y desarme el domingo a las 10.",
+      "zymplo": "Quedaron los dos: montaje sábado 7 h, desarme domingo 10 h."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras para el evento",
+     "texto": "Registra flores, velas o cintas apenas pagas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré rosas y eucalipto para la boda de Paula.",
+      "zymplo": "Registro la compra de rosas y eucalipto, boda de Paula."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Ganancia del trabajo",
+     "texto": "Ingresos y gastos anotados para ver cuánto quedó en el mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró y salió este mes?",
+      "zymplo": "Te muestro lo anotado: ingresos y gastos del mes, con las categorías."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para empresas",
+     "texto": "Emite tu factura o nota según tu país para quien te la pida.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La empresa de Julia necesita factura de la decoración.",
+      "zymplo": "Preparamos el comprobante según tu país. Revisa cliente y detalle antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos antes del evento",
+     "texto": "Sabe quién falta pagar antes de salir con la camioneta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Paula ya pagó el saldo?",
+      "zymplo": "Figura pendiente. Si te pagó, puedo marcarlo como pagado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propuesta con piezas",
+     "texto": "Pronto vas a poder detallar centros de mesa, arco y montaje en la cotización.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza diez centros de mesa y un arco para Julia.",
+      "zymplo": "Así se verá: piezas, montaje y retiro separados para que apruebes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Lo que tienes en depósito",
+     "texto": "En camino: saber cuántos floreros y manteles hay libres.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántos candelabros me quedan?",
+      "zymplo": "Pronto vas a poder consultarlo desde acá."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Contrato del montaje",
+     "texto": "Vas a poder firmar fecha, devolución y daños antes de confirmar."
+    },
+    {
+     "titulo": "Consultas de fecha",
+     "texto": "En camino: que pidan tu fecha desde un enlace."
+    },
+    {
+     "titulo": "Tus ambientaciones",
+     "texto": "Pronto, una página con fotos de tus montajes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Puedo mandar la foto del ticket de la florería?",
+     "r": "Sí, Zymplo la recibe y antes de anotar el gasto lo revisas."
+    },
+    {
+     "p": "¿Sirve para llevar el control de floreros?",
+     "r": "Todavía no hay stock. Hoy organiza fechas, compras, gastos y cobros."
+    },
+    {
+     "p": "¿Cómo arranco con el evento de este fin de semana?",
+     "r": "Escribe por WhatsApp la fecha de montaje y listo."
+    }
+   ],
+   "cta": "Ordenar mis montajes"
+  },
+  "pt": {
+   "persona": "decoradora ou decorador de festas",
+   "titulo": "Cada montagem com data, gasto e saldo em dia",
+   "bajada": "Pra quem monta mesa, arco e cenário: datas de montagem, compra de flor e tecido e o que falta receber, pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Compra sem registro",
+     "texto": "Flor, balão e tecido saem do seu bolso e você não sabe se o serviço deu lucro."
+    },
+    {
+     "titulo": "Montagem e retirada cruzadas",
+     "texto": "Entrega um salão de manhã e busca as peças de outro à noite."
+    },
+    {
+     "titulo": "Mudança de última hora",
+     "texto": "Trocam a cor por áudio e a informação some entre fotos de inspiração."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Montagem e retirada",
+     "texto": "Anote os dois momentos de cada festa pra não bater horário.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca montagem do casamento da Paula sábado às 7h e retirada domingo às 10h.",
+      "zymplo": "Anotei os dois: montagem sábado 7h, retirada domingo 10h."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras pra festa",
+     "texto": "Registre flor, vela ou fita assim que pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei rosas e eucalipto pro casamento da Paula.",
+      "zymplo": "Registro a compra de rosas e eucalipto, casamento da Paula."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto sobrou",
+     "texto": "Entradas e saídas anotadas pra ver o resultado do mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou e saiu este mês?",
+      "zymplo": "Aqui está o que foi anotado: entradas e saídas do mês, por categoria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pra empresa",
+     "texto": "Emita sua nota pra quem pedir, dependendo do seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A empresa da Júlia precisa de nota da decoração.",
+      "zymplo": "Vamos preparar, dependendo do seu país. Confira cliente e descrição antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo antes da festa",
+     "texto": "Saiba quem falta pagar antes de carregar o carro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Paula já pagou o restante?",
+      "zymplo": "Está pendente. Se ela pagou, posso marcar como pago."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento por peça",
+     "texto": "Em breve vai dar pra listar centros de mesa, arco e montagem na proposta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orça dez centros de mesa e um arco pra Júlia.",
+      "zymplo": "Vai ficar assim: peças, montagem e retirada separadas pra você aprovar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "O que tem no depósito",
+     "texto": "Vem aí: saber quantos vasos e toalhas estão livres.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantos castiçais sobraram?",
+      "zymplo": "Em breve você vai consultar por aqui."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Contrato de montagem",
+     "texto": "Vai dar pra assinar data, devolução e avarias antes de fechar."
+    },
+    {
+     "titulo": "Consulta de data",
+     "texto": "Vem aí: pedirem sua data por um link."
+    },
+    {
+     "titulo": "Seus cenários",
+     "texto": "Em breve, uma página com fotos das suas montagens."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Posso mandar a foto do cupom da floricultura?",
+     "r": "Pode, o Zymplo recebe e você confere antes de anotar o gasto."
+    },
+    {
+     "p": "Dá pra controlar meus vasos?",
+     "r": "Ainda não tem estoque. Hoje ele organiza datas, compras, gastos e recebimentos."
+    },
+    {
+     "p": "Como começo com a festa deste fim de semana?",
+     "r": "Mande no WhatsApp a data da montagem."
+    }
+   ],
+   "cta": "Organizar minhas montagens"
+  },
+  "en": {
+   "persona": "event decorator",
+   "titulo": "Every setup with its date, costs and balance",
+   "bajada": "For people who build tables, arches and backdrops: setup dates, flower and fabric purchases and money still due, on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Unrecorded purchases",
+     "texto": "Flowers, balloons and fabric come out of your pocket and you can't tell if the job paid off."
+    },
+    {
+     "titulo": "Setups and pickups crossing",
+     "texto": "One venue to dress in the morning, another to clear the same night."
+    },
+    {
+     "titulo": "Late changes",
+     "texto": "The colour palette changes by voice note and vanishes among reference photos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Setup and teardown",
+     "texto": "Note both moments of each event so times don't clash.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book Paula's wedding setup Saturday 7 am and teardown Sunday 10 am.",
+      "zymplo": "Both noted: setup Saturday 7 am, teardown Sunday 10 am."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Event purchases",
+     "texto": "Log flowers, candles or ribbon as soon as you pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought roses and eucalyptus for Paula's wedding.",
+      "zymplo": "Recording roses and eucalyptus, Paula's wedding."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the job left you",
+     "texto": "Money in and out recorded so you see the month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What came in and went out this month?",
+      "zymplo": "Here's what you've logged: income and costs for the month, by category."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices for companies",
+     "texto": "Issue your invoice to whoever asks, where available in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Julia's company needs an invoice for the decor.",
+      "zymplo": "Let's prepare it, where available in your country. Check client and detail first."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balances before the day",
+     "texto": "Know who still owes before you load the van.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Has Paula paid the balance?",
+      "zymplo": "It shows as pending. If she paid, I can mark it paid."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Itemised quotes",
+     "texto": "Soon you'll be able to list centrepieces, arch and setup in the quote.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote ten centrepieces and an arch for Julia.",
+      "zymplo": "This is how it will look: pieces, setup and pickup apart for your approval."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "What's in storage",
+     "texto": "Coming soon: know how many vases and linens are free.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many candelabras are left?",
+      "zymplo": "Soon you'll be able to check that here."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Setup contract",
+     "texto": "You'll be able to sign date, returns and damage terms before confirming."
+    },
+    {
+     "titulo": "Date enquiries",
+     "texto": "Coming soon: clients requesting your date from a link."
+    },
+    {
+     "titulo": "Your styling work",
+     "texto": "Soon, a page with photos of your setups."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I send the florist's receipt photo?",
+     "r": "Yes, Zymplo takes it and you check before the cost is recorded."
+    },
+    {
+     "p": "Can it track my vases?",
+     "r": "No stock tracking yet. Today it organises dates, purchases, costs and payments."
+    },
+    {
+     "p": "How do I start with this weekend's event?",
+     "r": "Send the setup date on WhatsApp."
+    }
+   ],
+   "cta": "Organise my setups"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Flores, globos y telas salen de tu bolsillo y no sabés si el trabajo dejó ganancia."
+   },
+   {
+    "texto": "Entregás un salón en la mañana y retirás otro la misma noche."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá los dos momentos de cada evento para no chocar horarios.",
+    "ejemplo": {
+     "persona": "Agendá montaje de la boda de Paula el sábado a las 7 y desarme el domingo a las 10."
+    }
+   },
+   {
+    "texto": "Registrá flores, velas o cintas apenas pagás."
+   },
+   {},
+   {
+    "texto": "Emití tu factura o nota según tu país para quien te la pida.",
+    "ejemplo": {
+     "zymplo": "Preparamos el comprobante según tu país. Revisá cliente y detalle antes."
+    }
+   },
+   {
+    "texto": "Sabé quién falta pagar antes de salir con la camioneta."
+   },
+   {
+    "ejemplo": {
+     "persona": "Cotizá diez centros de mesa y un arco para Julia."
+    }
+   },
+   {
+    "titulo": "Lo que tenés en depósito"
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Sí, Zymplo la recibe y antes de anotar el gasto lo revisás."
+   },
+   {},
+   {
+    "r": "Escribí por WhatsApp la fecha de montaje y listo."
+   }
+  ]
+ }
+}

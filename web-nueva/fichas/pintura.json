@@ -1,0 +1,434 @@
+{
+ "id": "pintura",
+ "textos": {
+  "es": {
+   "persona": "pintor",
+   "titulo": "Manos de pintura sobran. Que no falte la memoria.",
+   "bajada": "Visitas, colores elegidos, materiales y cobros de cada casa, anotados por WhatsApp con un audio.",
+   "dolores": [
+    {
+     "titulo": "¿Qué color era?",
+     "texto": "El cliente pide retocar y nadie anotó el tono ni la terminación."
+    },
+    {
+     "titulo": "La pintura que se quedó corta",
+     "texto": "Vuelves a la pinturería, pagas de tu bolsillo y después no se suma."
+    },
+    {
+     "titulo": "Visitas para pasar precio que se enfrían",
+     "texto": "Fuiste a mirar, quedaste en contestar y se te pasó."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Color y terminación guardados",
+     "texto": "Guarda en los datos del cliente el tono, la marca de la lata o lo que necesites.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Elena, living blanco hueso mate",
+      "zymplo": "Elena quedó guardada con esa nota."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto de pintura en PDF",
+     "texto": "En camino: presupuesto por ambiente para enviar al cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el presupuesto del frente de Elena",
+      "zymplo": "El PDF está en camino. Por ahora anoto la visita y te recuerdo pasarlo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Aprobación con firma",
+     "texto": "Estamos preparando la firma del acuerdo antes de abrir la primera lata.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que Elena firme antes de empezar",
+      "zymplo": "La firma está en camino. Puedo anotarlo como pendiente."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Manos, secado y entrega",
+     "texto": "Anota qué día vas a cada casa y recibe aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segunda mano en lo de Elena el jueves",
+      "zymplo": "Anotado el jueves. ¿A qué hora vas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Latas, rodillos y cinta",
+     "texto": "Registra cada compra, o manda foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré látex y cinta para Elena",
+      "zymplo": "¿Lo registro como compra de hoy?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Seña y saldo con QR o enlace",
+     "texto": "De la deuda anotada sale el cobro y lo envías tú. Según país y cuenta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el cobro del saldo de Elena",
+      "zymplo": "Si tu cuenta lo permite, te paso el enlace para mandarle."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Las visitas por contestar",
+     "texto": "Deja como tarea cada precio que debes pasar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: pasarle el precio a Raúl el viernes",
+      "zymplo": "Anotada para el viernes. Te aviso."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Metros por pintar",
+     "texto": "En camino: medidas de paredes y techos para calcular material."
+    },
+    {
+     "titulo": "Opiniones al entregar",
+     "texto": "Estamos preparando cómo pedir la opinión del cliente."
+    },
+    {
+     "titulo": "Primeras respuestas",
+     "texto": "En camino: ayuda para atender consultas mientras estás en la escalera."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula cuánta pintura necesito?",
+     "r": "Todavía no. Eso está en camino."
+    },
+    {
+     "p": "¿Le recuerda al cliente que me pague?",
+     "r": "No. Te avisa a ti de lo vencido y tú decides."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y guardas el color de tu trabajo actual."
+    }
+   ],
+   "cta": "Guarda tu próximo trabajo de pintura"
+  },
+  "pt": {
+   "persona": "pintor",
+   "titulo": "Demão sobra. O que não pode faltar é memória.",
+   "bajada": "Visitas, cores escolhidas, material e recebimentos de cada casa, anotados no WhatsApp por áudio.",
+   "dolores": [
+    {
+     "titulo": "Que cor era mesmo?",
+     "texto": "O cliente pede um retoque e ninguém anotou o tom nem o acabamento."
+    },
+    {
+     "titulo": "A tinta que não deu",
+     "texto": "Volta na loja, paga do bolso e depois não soma."
+    },
+    {
+     "titulo": "Visita de orçamento que esfria",
+     "texto": "Foi olhar, ficou de responder e passou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cor e acabamento guardados",
+     "texto": "Anote nos dados do cliente o tom, a lata ou o que precisar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Elena, sala branco gelo fosco",
+      "zymplo": "Elena salva com essa observação."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento de pintura em PDF",
+     "texto": "A caminho: orçamento por ambiente para mandar ao cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o orçamento da fachada da Elena",
+      "zymplo": "O PDF está a caminho. Por enquanto anoto a visita e te lembro de passar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Aprovação com assinatura",
+     "texto": "Estamos preparando a assinatura do acordo antes de abrir a primeira lata.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que a Elena assine antes de começar",
+      "zymplo": "A assinatura está a caminho. Posso anotar como pendência."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Demãos, secagem e entrega",
+     "texto": "Anote o dia em cada casa e receba o aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segunda demão na Elena quinta",
+      "zymplo": "Anotado quinta. Que horas você vai?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Latas, rolos e fita",
+     "texto": "Registre cada compra ou mande foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei látex e fita para a Elena",
+      "zymplo": "Registro como compra de hoje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Entrada e saldo com QR Pix ou link",
+     "texto": "Da dívida anotada sai a cobrança e você envia. Conforme país e conta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera a cobrança do saldo da Elena",
+      "zymplo": "Se a sua conta permitir, te passo o link para mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Orçamentos por responder",
+     "texto": "Deixe como tarefa cada preço que precisa passar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: passar o preço ao Raul sexta",
+      "zymplo": "Anotada para sexta. Te aviso."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Metragem a pintar",
+     "texto": "A caminho: medidas de parede e teto para calcular material."
+    },
+    {
+     "titulo": "Avaliação na entrega",
+     "texto": "Estamos preparando como pedir a opinião do cliente."
+    },
+    {
+     "titulo": "Primeiro atendimento",
+     "texto": "A caminho: ajuda para responder consultas enquanto você está na escada."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula quanta tinta preciso?",
+     "r": "Ainda não. Isso está a caminho."
+    },
+    {
+     "p": "Cobra o cliente por mim?",
+     "r": "Não. Ele te avisa do vencido e você decide."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande mensagem no WhatsApp e guarde a cor do serviço atual."
+    }
+   ],
+   "cta": "Guarde seu próximo serviço de pintura"
+  },
+  "en": {
+   "persona": "painter",
+   "titulo": "Coats of paint are easy. Remembering it all is not.",
+   "bajada": "Visits, chosen colors, materials and payments for every home, noted on WhatsApp by voice.",
+   "dolores": [
+    {
+     "titulo": "Which shade was it?",
+     "texto": "The client wants a touch-up and nobody wrote down the tone or finish."
+    },
+    {
+     "titulo": "Paint ran short",
+     "texto": "Back to the store, paid from your pocket, never added up."
+    },
+    {
+     "titulo": "Estimate visits go cold",
+     "texto": "You went to look, promised an answer and it slipped."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Color and finish kept",
+     "texto": "Save the shade, the tin or whatever you need in the client's details.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Elena, living room bone white matte",
+      "zymplo": "Elena is saved with that note."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Painting quote as PDF",
+     "texto": "On the way: a quote per room to send your client.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build the quote for Elena's front wall",
+      "zymplo": "PDF is on the way. For now I note the visit and remind you to send a price."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Approval with signature",
+     "texto": "We are preparing agreement signing before the first tin opens.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Have Elena sign before we start",
+      "zymplo": "Signing is on the way. I can note it as pending."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Coats, drying and handover",
+     "texto": "Note the day for each home and get an alert before.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Second coat at Elena's on Thursday",
+      "zymplo": "Noted for Thursday. What time?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Tins, rollers and tape",
+     "texto": "Log each purchase or send a photo of the slip.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought latex paint and tape for Elena",
+      "zymplo": "Log it as today's purchase?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposit and balance by QR or link",
+     "texto": "The charge comes from a recorded debt and you send it. Depends on country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create the charge for Elena's balance",
+      "zymplo": "If your account allows it, I give you the link to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Prices you still owe",
+     "texto": "Keep every pending estimate as a task.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: send Raul the price Friday",
+      "zymplo": "Noted for Friday. I will alert you."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Area to paint",
+     "texto": "On the way: wall and ceiling sizes to work out material."
+    },
+    {
+     "titulo": "Reviews at handover",
+     "texto": "We are preparing a way to ask clients for feedback."
+    },
+    {
+     "titulo": "First replies",
+     "texto": "On the way: help with enquiries while you are up the ladder."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work out how much paint I need?",
+     "r": "Not yet. That is on the way."
+    },
+    {
+     "p": "Does it chase my client for payment?",
+     "r": "No. It tells you what is overdue and you decide."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message and save the color of your current job."
+    }
+   ],
+   "cta": "Save your next painting job"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Volvés a la pinturería, pagás de tu bolsillo y después no se suma."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Guardá en los datos del cliente el tono, la marca de la lata o lo que necesites.",
+    "ejemplo": {
+     "persona": "Guardá a Elena, living blanco hueso mate"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá el presupuesto del frente de Elena"
+    }
+   },
+   {},
+   {
+    "texto": "Anotá qué día vas a cada casa y recibí aviso antes."
+   },
+   {
+    "texto": "Registrá cada compra, o mandá foto del comprobante."
+   },
+   {
+    "texto": "De la deuda anotada sale el cobro y lo enviás vos. Según país y cuenta conectada.",
+    "ejemplo": {
+     "persona": "Generá el cobro del saldo de Elena"
+    }
+   },
+   {
+    "texto": "Dejá como tarea cada precio que debés pasar."
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te avisa a vos de lo vencido y vos decidís."
+   },
+   {
+    "r": "Escribís por WhatsApp y guardás el color de tu trabajo actual."
+   }
+  ],
+  "cta": "Guardá tu próximo trabajo de pintura"
+ }
+}

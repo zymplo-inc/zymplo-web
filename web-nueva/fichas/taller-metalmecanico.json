@@ -1,0 +1,427 @@
+{
+ "id": "taller-metalmecanico",
+ "textos": {
+  "es": {
+   "persona": "metalúrgico",
+   "titulo": "Cada pieza prometida, con fecha y con cuenta",
+   "bajada": "Anota por WhatsApp entregas, compras de chapa y perfiles y lo que te falta cobrar, sin salir del taller.",
+   "dolores": [
+    {
+     "titulo": "Varios trabajos a la vez",
+     "texto": "El portón, los ejes y la estructura avanzan juntos y una fecha se escapa."
+    },
+    {
+     "titulo": "El material se come la ganancia",
+     "texto": "Chapa, caño y barra se compran de apuro y esos tickets quedan en el bolsillo."
+    },
+    {
+     "titulo": "Entregado y sin cobrar",
+     "texto": "La pieza ya está instalada y el saldo sigue pendiente porque nadie lo anotó."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas con día y hora",
+     "texto": "Di por audio cuándo prometiste cada trabajo y te avisa antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El lunes entrego las bridas de Héctor",
+      "zymplo": "Anotado para el lunes. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendientes del taller",
+     "texto": "Lista con fecha y aviso: comprar discos, rectificar, pasar a buscar el gas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega: pedir electrodos mañana",
+      "zymplo": "Listo, queda en tus pendientes de mañana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Material y consumibles",
+     "texto": "Registra chapa, perfiles, discos y gas apenas los compras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré chapa y dos caños para la escalera",
+      "zymplo": "¿Cuánto pagaste? Lo registro como compra."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos por cobrar",
+     "texto": "Pregunta quién debe, qué venció y marca lo que entró.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me falta cobrar?",
+      "zymplo": "Te paso los saldos pendientes y vencidos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo del adelanto",
+     "texto": "Cuando te dejan una seña, pide el recibo y mándaselo al cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazle un recibo a Sergio por la seña",
+      "zymplo": "Lo preparo. ¿Te confirmo los datos y se lo envío por WhatsApp?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotizar la pieza",
+     "texto": "Estamos preparando el presupuesto en PDF con material y mano de obra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el presupuesto del portón para Ana",
+      "zymplo": "Eso está en camino. Puedo dejarte la tarea de cotizarle."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Material y retazos",
+     "texto": "Estamos preparando el control de existencias del depósito.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Me queda barra redonda?",
+      "zymplo": "El stock está en camino. Por ahora puedo registrar tus compras."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "De qué material salió",
+     "texto": "En camino: relacionar cada trabajo con la partida de material usada."
+    },
+    {
+     "titulo": "Órdenes de fabricación",
+     "texto": "En camino: seguir cada pedido por corte, soldadura y terminación."
+    },
+    {
+     "titulo": "Hoja de trabajo",
+     "texto": "En camino: medidas y detalles del encargo en una sola orden."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula el costo de cada pieza?",
+     "r": "Todavía no. Hoy registras compras y ves ingresos y gastos."
+    },
+    {
+     "p": "¿Sirve para dibujar o mandar al corte?",
+     "r": "No. Es para anotar entregas, compras y cobros."
+    },
+    {
+     "p": "¿Tengo que sentarme en una computadora?",
+     "r": "No. Escribes o mandas audio por WhatsApp; también hay app en el teléfono."
+    }
+   ],
+   "cta": "Anota la próxima entrega del taller"
+  },
+  "pt": {
+   "persona": "metalúrgico",
+   "titulo": "Cada peça prometida, com data e com conta",
+   "bajada": "Anote pelo WhatsApp entregas, compras de chapa e perfil e o que falta receber, sem sair da oficina.",
+   "dolores": [
+    {
+     "titulo": "Vários serviços juntos",
+     "texto": "O portão, os eixos e a estrutura andam ao mesmo tempo e uma data escapa."
+    },
+    {
+     "titulo": "O material come o lucro",
+     "texto": "Chapa, tubo e barra são comprados na correria e o cupom fica no bolso."
+    },
+    {
+     "titulo": "Entregue e sem receber",
+     "texto": "A peça já está instalada e o saldo segue aberto porque ninguém anotou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas com dia e hora",
+     "texto": "Fale por áudio quando prometeu cada serviço e receba o aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segunda entrego os flanges do Héctor",
+      "zymplo": "Anotado pra segunda. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendências da oficina",
+     "texto": "Lista com data e aviso: comprar disco, retificar, buscar o gás.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloca aí: pedir eletrodo amanhã",
+      "zymplo": "Pronto, ficou nas pendências de amanhã."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Material e consumíveis",
+     "texto": "Registre chapa, perfil, disco e gás assim que comprar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei chapa e dois tubos pra escada",
+      "zymplo": "Quanto pagou? Registro como compra."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos a receber",
+     "texto": "Pergunte quem deve, o que venceu e marque o que entrou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto ainda falta receber?",
+      "zymplo": "Te passo os saldos pendentes e vencidos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo do sinal",
+     "texto": "Quando deixarem um sinal, peça o recibo e mande ao cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz um recibo do sinal pro Sergio",
+      "zymplo": "Vou preparar. Confirmo os dados e envio pelo WhatsApp?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçar a peça",
+     "texto": "Estamos preparando o orçamento em PDF com material e mão de obra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento do portão pra Ana",
+      "zymplo": "Isso está a caminho. Posso deixar a tarefa de orçar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Material e retalhos",
+     "texto": "Estamos preparando o controle de estoque da oficina.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ainda tenho barra redonda?",
+      "zymplo": "O estoque está a caminho. Por enquanto registro suas compras."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "De qual material saiu",
+     "texto": "A caminho: ligar cada serviço ao lote de material usado."
+    },
+    {
+     "titulo": "Ordens de fabricação",
+     "texto": "A caminho: acompanhar cada pedido no corte, na solda e no acabamento."
+    },
+    {
+     "titulo": "Ficha do serviço",
+     "texto": "A caminho: medidas e detalhes da encomenda numa ordem só."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula o custo de cada peça?",
+     "r": "Ainda não. Hoje você registra compras e vê receitas e despesas."
+    },
+    {
+     "p": "Serve pra desenhar ou mandar pro corte?",
+     "r": "Não. Serve pra anotar entregas, compras e cobranças."
+    },
+    {
+     "p": "Preciso sentar num computador?",
+     "r": "Não. Você escreve ou manda áudio no WhatsApp; também tem app no celular."
+    }
+   ],
+   "cta": "Anote a próxima entrega da oficina"
+  },
+  "en": {
+   "persona": "metalworker",
+   "titulo": "Every promised part, with a date and an account",
+   "bajada": "Log deliveries, sheet and profile purchases and unpaid balances on WhatsApp without leaving the shop.",
+   "dolores": [
+    {
+     "titulo": "Several jobs at once",
+     "texto": "The gate, the shafts and the frame move along together and a date slips."
+    },
+    {
+     "titulo": "Material eats the margin",
+     "texto": "Sheet, tube and bar get bought in a rush and the slips stay in your pocket."
+    },
+    {
+     "titulo": "Delivered, not paid",
+     "texto": "The part is already installed and the balance is open because nobody noted it."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries with day and time",
+     "texto": "Say by voice when you promised each job and get an alert beforehand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monday I deliver Héctor's flanges",
+      "zymplo": "Noted for Monday. I will alert you beforehand."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Shop to-dos",
+     "texto": "A list with date and alert: buy discs, grind, pick up the gas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add: order electrodes tomorrow",
+      "zymplo": "Done, it is on tomorrow's list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Material and consumables",
+     "texto": "Record sheet, profiles, discs and gas as soon as you buy them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought sheet and two tubes for the stair",
+      "zymplo": "How much did you pay? I will record the purchase."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balances to collect",
+     "texto": "Ask who owes, what is overdue and mark what came in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much is still unpaid?",
+      "zymplo": "Here are the pending and overdue balances."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Deposit receipt",
+     "texto": "When a client leaves a deposit, ask for the receipt and send it to them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Sergio a receipt for the deposit",
+      "zymplo": "I will prepare it. Shall I confirm the details and send it on WhatsApp?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Quoting the part",
+     "texto": "We are preparing PDF quotes with material and labour.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Do the gate quote for Ana",
+      "zymplo": "That is on the way. I can leave you a task to quote her."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock and offcuts",
+     "texto": "We are preparing stock control for the shop.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Do I still have round bar?",
+      "zymplo": "Stock is on the way. For now I can record your purchases."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Which material it came from",
+     "texto": "On the way: link each job to the material batch used."
+    },
+    {
+     "titulo": "Production orders",
+     "texto": "On the way: follow each order through cutting, welding and finishing."
+    },
+    {
+     "titulo": "Job sheet",
+     "texto": "On the way: measurements and details of the order in one place."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it cost out each part?",
+     "r": "Not yet. Today you record purchases and see income and expenses."
+    },
+    {
+     "p": "Can it draw or send to cutting?",
+     "r": "No. It is for noting deliveries, purchases and collections."
+    },
+    {
+     "p": "Do I need to sit at a computer?",
+     "r": "No. You type or send audio on WhatsApp; there is also a phone app."
+    }
+   ],
+   "cta": "Note your next shop delivery"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá por WhatsApp entregas, compras de chapa y perfiles y lo que te falta cobrar, sin salir del taller.",
+  "resuelve": [
+   {
+    "texto": "Decí por audio cuándo prometiste cada trabajo y te avisa antes."
+   },
+   {
+    "ejemplo": {
+     "persona": "Agregá: pedir electrodos mañana"
+    }
+   },
+   {
+    "texto": "Registrá chapa, perfiles, discos y gas apenas los comprás."
+   },
+   {
+    "texto": "Preguntá quién debe, qué venció y marcá lo que entró."
+   },
+   {
+    "texto": "Cuando te dejan una seña, pedí el recibo y mandáselo al cliente.",
+    "ejemplo": {
+     "persona": "Hacele un recibo a Sergio por la seña"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé el presupuesto del portón para Ana"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Hoy registrás compras y ves ingresos y gastos."
+   },
+   {},
+   {
+    "r": "No. Escribís o mandás audio por WhatsApp; también hay app en el teléfono."
+   }
+  ],
+  "cta": "Anotá la próxima entrega del taller"
+ }
+}

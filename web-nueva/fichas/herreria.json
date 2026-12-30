@@ -1,0 +1,469 @@
+{
+ "id": "herreria",
+ "textos": {
+  "es": {
+   "persona": "herrero",
+   "titulo": "Rejas, portones y saldos: todo anotado antes de soldar",
+   "bajada": "Hierro comprado, portones por entregar y pagos pendientes, anotados por WhatsApp desde el taller.",
+   "dolores": [
+    {
+     "titulo": "El hierro cambia de precio",
+     "texto": "Cotizaste de cabeza, compraste caro y el portón dejó casi nada."
+    },
+    {
+     "titulo": "Trabajos amontonados",
+     "texto": "Una reja, un portón y una escalera en el taller, y cada cliente cree ser el primero."
+    },
+    {
+     "titulo": "Entregado y sin cobrar",
+     "texto": "Lo colocaste, quedaron en transferir y pasaron semanas."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra de hierro",
+     "texto": "Registra caños, chapas, electrodos y pintura apenas pagas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré caño estructural y electrodos para el portón de Víctor",
+      "zymplo": "¿Lo registro como compra de hoy?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto del portón en PDF",
+     "texto": "En camino: presupuesto con material y colocación para enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el presupuesto de una reja para Sofía",
+      "zymplo": "El PDF está en camino. Por ahora anoto el pedido y sus datos."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura del trabajo",
+     "texto": "Prepara y emite tu factura electrónica donde ya está habilitada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura el portón de Víctor",
+      "zymplo": "Si tu país está habilitado, la preparo y la revisas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar al colocar",
+     "texto": "Con la deuda anotada, genera QR o enlace y envíalo tú. Según país y cuenta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el cobro del saldo de Víctor",
+      "zymplo": "Si tu cuenta lo permite, aquí tienes el enlace para mandarle."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Orden de taller",
+     "texto": "Estamos preparando órdenes por pieza, con detalle y estado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre la orden de la escalera",
+      "zymplo": "Las órdenes están en camino. Por ahora la guardo como tarea."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "La cola del taller",
+     "texto": "Anota lo que sigue: cortar, soldar, pintar, colocar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: pintar la reja de Sofía el miércoles",
+      "zymplo": "Anotada para el miércoles. Te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Colocaciones con fecha",
+     "texto": "Agenda la toma de medidas y el montaje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Martes a las ocho, colocar el portón de Víctor",
+      "zymplo": "Agendado el martes a las ocho. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Lo que quedó sin pagar",
+     "texto": "Pregunta quién te debe y marca lo que entra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué está vencido?",
+      "zymplo": "Te listo los cobros vencidos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Material en el taller",
+     "texto": "En camino: saber cuántas barras y chapas quedan."
+    },
+    {
+     "titulo": "Ficha de cada pieza",
+     "texto": "Estamos preparando dónde guardar medidas y despiece."
+    },
+    {
+     "titulo": "Tus modelos a la vista",
+     "texto": "En camino: mostrar rejas y portones hechos en una página."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula el peso del hierro?",
+     "r": "No. Esas cuentas todavía las haces tú."
+    },
+    {
+     "p": "¿Sirve con ayudantes en el taller?",
+     "r": "Hoy anota quien usa la cuenta. Turnos del equipo no hay todavía."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y registras la última compra de hierro."
+    }
+   ],
+   "cta": "Registra tu última compra de hierro"
+  },
+  "pt": {
+   "persona": "serralheiro",
+   "titulo": "Grades, portões e saldos anotados antes da solda",
+   "bajada": "Ferro comprado, portões a entregar e pagamentos pendentes, anotados no WhatsApp direto da oficina.",
+   "dolores": [
+    {
+     "titulo": "O ferro muda de preço",
+     "texto": "Passou o valor de cabeça, comprou caro e o portão quase não deu nada."
+    },
+    {
+     "titulo": "Serviço empilhado",
+     "texto": "Uma grade, um portão e uma escada na oficina, e cada cliente acha que é o primeiro."
+    },
+    {
+     "titulo": "Instalado e não recebido",
+     "texto": "Colocou, combinaram de transferir e passaram semanas."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra de ferro",
+     "texto": "Registre tubo, chapa, eletrodo e tinta assim que pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei metalon e eletrodo para o portão do Victor",
+      "zymplo": "Registro como compra de hoje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento do portão em PDF",
+     "texto": "A caminho: orçamento com material e instalação para enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o orçamento de uma grade para a Sofia",
+      "zymplo": "O PDF está a caminho. Por enquanto anoto o pedido e os dados."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota do serviço",
+     "texto": "Prepare e emita sua nota eletrônica onde já está liberada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Emite a nota do portão do Victor",
+      "zymplo": "Se o seu país está liberado, preparo e você confere."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar na instalação",
+     "texto": "Com a dívida anotada, gere QR Pix ou link e envie você. Conforme país e conta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera a cobrança do saldo do Victor",
+      "zymplo": "Se a sua conta permitir, aqui está o link para mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordem da oficina",
+     "texto": "Estamos preparando ordens por peça, com detalhe e andamento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre a ordem da escada",
+      "zymplo": "As ordens estão a caminho. Por enquanto guardo como tarefa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "A fila da oficina",
+     "texto": "Anote o que vem: cortar, soldar, pintar, instalar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: pintar a grade da Sofia quarta",
+      "zymplo": "Anotada para quarta. Te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Instalações com data",
+     "texto": "Marque a medição e a montagem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Terça às oito, instalar o portão do Victor",
+      "zymplo": "Marcado terça às oito. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "O que ficou sem pagar",
+     "texto": "Pergunte quem te deve e marque o que entra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que está vencido?",
+      "zymplo": "Listo as cobranças vencidas."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Material na oficina",
+     "texto": "A caminho: saber quantas barras e chapas restam."
+    },
+    {
+     "titulo": "Ficha de cada peça",
+     "texto": "Estamos preparando onde guardar medidas e lista de corte."
+    },
+    {
+     "titulo": "Seus modelos à mostra",
+     "texto": "A caminho: mostrar grades e portões feitos em uma página."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula o peso do ferro?",
+     "r": "Não. Essa conta ainda é sua."
+    },
+    {
+     "p": "Serve com ajudantes na oficina?",
+     "r": "Hoje anota quem usa a conta. Escala de equipe ainda não tem."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande mensagem no WhatsApp e registre a última compra de ferro."
+    }
+   ],
+   "cta": "Registre sua última compra de ferro"
+  },
+  "en": {
+   "persona": "metalworker",
+   "titulo": "Gates, grilles and balances noted before you weld",
+   "bajada": "Steel bought, gates to deliver and unpaid amounts, noted on WhatsApp right from the workshop.",
+   "dolores": [
+    {
+     "titulo": "Steel prices move",
+     "texto": "You quoted off the top of your head, bought dear and the gate barely paid."
+    },
+    {
+     "titulo": "Jobs piling up",
+     "texto": "A grille, a gate and a stair in the shop, and every client thinks they are first."
+    },
+    {
+     "titulo": "Fitted and unpaid",
+     "texto": "You installed it, they said they would transfer, and weeks went by."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Every steel purchase",
+     "texto": "Log tube, plate, rods and paint as soon as you pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought square tube and welding rods for Victor's gate",
+      "zymplo": "Log it as today's purchase?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Gate quote as PDF",
+     "texto": "On the way: a quote with materials and fitting to send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote a window grille for Sofia",
+      "zymplo": "PDF is on the way. For now I note the request and her details."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice for the job",
+     "texto": "Prepare and issue your electronic invoice where already enabled.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Victor's gate",
+      "zymplo": "If your country is enabled, I prepare it for you to check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Charge on installation",
+     "texto": "With the debt recorded, create a QR or link and send it yourself. Depends on country and account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create the charge for Victor's balance",
+      "zymplo": "If your account allows it, here is the link to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Workshop order",
+     "texto": "We are preparing orders per piece, with details and status.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open the order for the stair",
+      "zymplo": "Work orders are on the way. For now I keep it as a task."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "The workshop queue",
+     "texto": "Note what comes next: cut, weld, paint, fit.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: paint Sofia's grille Wednesday",
+      "zymplo": "Noted for Wednesday. I will alert you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Installations with dates",
+     "texto": "Book the measuring and the fitting.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tuesday at eight, fit Victor's gate",
+      "zymplo": "Booked Tuesday at eight. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "What went unpaid",
+     "texto": "Ask who owes you and mark what comes in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is overdue?",
+      "zymplo": "Here are the overdue charges."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Workshop material",
+     "texto": "On the way: know how many bars and sheets are left."
+    },
+    {
+     "titulo": "A sheet per piece",
+     "texto": "We are preparing a place for sizes and cut lists."
+    },
+    {
+     "titulo": "Your designs on show",
+     "texto": "On the way: show finished gates and grilles on a page."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it calculate steel weight?",
+     "r": "No. That math is still yours."
+    },
+    {
+     "p": "Does it work with helpers in the shop?",
+     "r": "Today the account holder notes things. There are no team shifts yet."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message and log your last steel purchase."
+    }
+   ],
+   "cta": "Log your last steel purchase"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Registrá caños, chapas, electrodos y pintura apenas pagás."
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá el presupuesto de una reja para Sofía"
+    }
+   },
+   {
+    "texto": "Prepará y emití tu factura electrónica donde ya está habilitada.",
+    "ejemplo": {
+     "persona": "Facturá el portón de Víctor",
+     "zymplo": "Si tu país está habilitado, la preparo y la revisás."
+    }
+   },
+   {
+    "texto": "Con la deuda anotada, generá QR o enlace y envialo vos. Según país y cuenta.",
+    "ejemplo": {
+     "persona": "Generá el cobro del saldo de Víctor",
+     "zymplo": "Si tu cuenta lo permite, aquí tenés el enlace para mandarle."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí la orden de la escalera"
+    }
+   },
+   {
+    "texto": "Anotá lo que sigue: cortar, soldar, pintar, colocar."
+   },
+   {
+    "texto": "Agendá la toma de medidas y el montaje."
+   },
+   {
+    "texto": "Preguntá quién te debe y marcá lo que entra."
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Esas cuentas todavía las hacés vos."
+   },
+   {},
+   {
+    "r": "Escribís por WhatsApp y registrás la última compra de hierro."
+   }
+  ],
+  "cta": "Registrá tu última compra de hierro"
+ }
+}

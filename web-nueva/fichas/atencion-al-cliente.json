@@ -1,0 +1,420 @@
+{
+ "id": "atencion-al-cliente",
+ "textos": {
+  "es": {
+   "persona": "encargado o encargada de atención al cliente",
+   "titulo": "Cada mensaje de cliente a la vista, hasta que quede resuelto",
+   "bajada": "Para negocios que responden por WhatsApp: ves qué está pendiente, retomas con el historial y no dejas a nadie esperando.",
+   "dolores": [
+    {
+     "titulo": "Mensajes leídos y olvidados",
+     "texto": "Alguien abre el chat, piensa en responder luego y el cliente queda sin noticias."
+    },
+    {
+     "titulo": "Repetir toda la historia",
+     "texto": "El cliente cuenta de nuevo su problema porque quien contesta ahora no vio lo anterior."
+    },
+    {
+     "titulo": "Promesas sin dueño",
+     "texto": "Se dijo que mañana se revisaba y mañana nadie se acordó de revisarlo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Los mensajes en una bandeja",
+     "texto": "Lo que escriben tus clientes llega a un solo lugar para que veas qué falta contestar.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Qué está sin responder?",
+      "zymplo": "Hay mensajes pendientes de Susana y de Gabriel. ¿Abrimos el más antiguo?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "El historial al derivar",
+     "texto": "Quien toma la conversación lee lo anterior antes de escribir.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Pasa este caso de Susana a Javier.",
+      "zymplo": "Derivado a Javier con lo ya conversado para que siga desde ahí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Tareas de cada caso",
+     "texto": "Lo que hay que averiguar o enviar queda anotado como pendiente.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Crea la tarea de revisar el envío de Gabriel.",
+      "zymplo": "Tarea creada para revisar el envío de Gabriel."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Recordatorios para volver",
+     "texto": "El aviso te llega a ti para cumplir lo que prometiste.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Recuérdame escribirle a Susana mañana temprano.",
+      "zymplo": "Te aviso mañana temprano para que le escribas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Etapa de cada cliente",
+     "texto": "Sabes si alguien consulta, espera respuesta o ya quedó conforme.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Marca a Gabriel como esperando repuesto.",
+      "zymplo": "Gabriel quedó en la etapa esperando repuesto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Primera respuesta automática",
+     "texto": "En camino: un asistente que saluda, toma los datos y avisa a una persona.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿El asistente puede recibir a los clientes de noche?",
+      "zymplo": "El asistente para atender a tus clientes está en camino. Hoy los mensajes te esperan en la bandeja."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "colaboracion",
+     "titulo": "Reparto entre el equipo",
+     "texto": "En camino: cada conversación con responsable claro y menos respuestas duplicadas.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Reparte los mensajes nuevos entre los tres.",
+      "zymplo": "El reparto entre varias personas está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Casos con número de seguimiento",
+     "texto": "En camino: cada reclamo como un caso que se abre y se cierra."
+    },
+    {
+     "titulo": "Plazos de respuesta",
+     "texto": "En camino: aviso cuando un caso se está pasando del tiempo acordado."
+    },
+    {
+     "titulo": "Opinión después de atender",
+     "texto": "En camino: una pregunta corta para saber cómo quedó el cliente."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve si hoy atiendo desde un solo teléfono?",
+     "r": "Sí. La idea es que los mensajes queden organizados aunque responda una persona."
+    },
+    {
+     "p": "¿El cliente tiene que bajar algo?",
+     "r": "No. Sigue escribiendo por WhatsApp como siempre."
+    },
+    {
+     "p": "¿Un asistente contestará por mí?",
+     "r": "Todavía no; viene en camino. Hoy responden las personas."
+    }
+   ],
+   "cta": "Ordenar la atención a mis clientes"
+  },
+  "pt": {
+   "persona": "responsável pelo atendimento ao cliente",
+   "titulo": "Cada mensagem de cliente à vista até ficar resolvida",
+   "bajada": "Pra negócio que responde no WhatsApp: você vê o que está pendente, retoma com o histórico e não deixa ninguém esperando.",
+   "dolores": [
+    {
+     "titulo": "Lida e esquecida",
+     "texto": "Alguém abre a conversa, pensa em responder depois e o cliente fica sem notícia."
+    },
+    {
+     "titulo": "Contar tudo de novo",
+     "texto": "O cliente repete o problema porque quem responde agora não viu o que veio antes."
+    },
+    {
+     "titulo": "Promessa sem dono",
+     "texto": "Disseram que amanhã veriam e amanhã ninguém lembrou de ver."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Mensagens numa caixa",
+     "texto": "O que os clientes escrevem chega num lugar só pra você ver o que falta responder.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "O que tá sem resposta?",
+      "zymplo": "Tem mensagens da Susana e do Gabriel. Abro a mais antiga?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Histórico ao passar adiante",
+     "texto": "Quem assume lê o que já foi dito antes de escrever.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Passa esse caso da Susana pro Javier.",
+      "zymplo": "Passei pro Javier com a conversa toda, pra ele seguir dali."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Tarefas de cada caso",
+     "texto": "O que precisa conferir ou mandar fica anotado como pendência.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Cria a tarefa de conferir a entrega do Gabriel.",
+      "zymplo": "Tarefa criada pra conferir a entrega do Gabriel."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembrete pra retornar",
+     "texto": "O aviso chega pra você cumprir o que prometeu.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Me lembra de falar com a Susana amanhã cedo.",
+      "zymplo": "Te aviso amanhã cedo pra você chamar ela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Etapa de cada cliente",
+     "texto": "Você sabe se a pessoa está perguntando, esperando ou já ficou satisfeita.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Marca o Gabriel como esperando peça.",
+      "zymplo": "Gabriel ficou na etapa esperando peça."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Primeira resposta automática",
+     "texto": "Em breve: um assistente que cumprimenta, pega os dados e chama uma pessoa.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "O assistente pode receber os clientes à noite?",
+      "zymplo": "O assistente pra atender seus clientes está a caminho. Hoje as mensagens esperam na caixa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "colaboracion",
+     "titulo": "Divisão entre a equipe",
+     "texto": "Em breve: cada conversa com responsável claro e menos resposta dobrada.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Divide as mensagens novas entre nós três.",
+      "zymplo": "Dividir entre várias pessoas está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chamado com número",
+     "texto": "Em breve: cada reclamação como um chamado que abre e fecha."
+    },
+    {
+     "titulo": "Prazo de resposta",
+     "texto": "Em breve: aviso quando um caso está passando do combinado."
+    },
+    {
+     "titulo": "Nota depois do atendimento",
+     "texto": "Em breve: uma pergunta curta pra saber se o cliente saiu bem."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve se hoje atendo num celular só?",
+     "r": "Serve. A ideia é manter as mensagens organizadas mesmo com uma pessoa respondendo."
+    },
+    {
+     "p": "O cliente precisa baixar algo?",
+     "r": "Não. Ele continua escrevendo no WhatsApp."
+    },
+    {
+     "p": "Um assistente vai responder por mim?",
+     "r": "Ainda não; está a caminho. Hoje quem responde são pessoas."
+    }
+   ],
+   "cta": "Organizar meu atendimento"
+  },
+  "en": {
+   "persona": "customer service lead",
+   "titulo": "Every customer message in view until it is sorted",
+   "bajada": "For businesses that answer on WhatsApp: see what is pending, pick up with the history and leave nobody waiting.",
+   "dolores": [
+    {
+     "titulo": "Read and forgotten",
+     "texto": "Someone opens the chat, plans to reply later and the customer hears nothing."
+    },
+    {
+     "titulo": "Telling it all again",
+     "texto": "Customers repeat their problem because whoever answers now never saw the earlier part."
+    },
+    {
+     "titulo": "Promises with no owner",
+     "texto": "Someone said it would be checked tomorrow, and tomorrow nobody remembered."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Messages in a shared inbox",
+     "texto": "What customers write lands in one place so you see what still needs a reply.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "What is still unanswered?",
+      "zymplo": "Messages from Susana and Gabriel are pending. Open the oldest?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "History on handover",
+     "texto": "Whoever takes over reads what was said before writing.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Hand Susana's case to Javier.",
+      "zymplo": "Passed to Javier with the conversation, so he continues from there."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Tasks per case",
+     "texto": "Anything to check or send is noted as a to do.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Create a task to check Gabriel's delivery.",
+      "zymplo": "Task created to check Gabriel's delivery."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Follow up reminders",
+     "texto": "The alert comes to you so you keep your promise.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Remind me to message Susana early tomorrow.",
+      "zymplo": "I'll remind you early tomorrow to write to her."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Each customer's stage",
+     "texto": "Know if someone is asking, waiting or now happy.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Mark Gabriel as waiting for a part.",
+      "zymplo": "Gabriel moved to the waiting for part stage."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Automatic first reply",
+     "texto": "Coming: an assistant that greets, takes details and calls in a person.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Can the assistant greet customers at night?",
+      "zymplo": "The assistant for your customers is coming. Today messages wait in the inbox."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "colaboracion",
+     "titulo": "Sharing across the team",
+     "texto": "Coming: a clear owner per chat and fewer double replies.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Split new messages between the three of us.",
+      "zymplo": "Splitting across several people is coming."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cases with a reference",
+     "texto": "Coming: each complaint as a case that opens and closes."
+    },
+    {
+     "titulo": "Reply time limits",
+     "texto": "Coming: an alert when a case is running past the agreed time."
+    },
+    {
+     "titulo": "Rating after service",
+     "texto": "Coming: a short question on how the customer ended up."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it help if I answer from one phone today?",
+     "r": "Yes. The point is keeping messages organized even with one person replying."
+    },
+    {
+     "p": "Must customers download anything?",
+     "r": "No. They keep writing on WhatsApp as usual."
+    },
+    {
+     "p": "Will an assistant reply for me?",
+     "r": "Not yet; it is coming. Today people reply."
+    }
+   ],
+   "cta": "Organize my customer service"
+  }
+ },
+ "voseo": {
+  "bajada": "Para negocios que responden por WhatsApp: ves qué está pendiente, retomás con el historial y no dejás a nadie esperando.",
+  "resuelve": [
+   {},
+   {
+    "ejemplo": {
+     "persona": "Pasá este caso de Susana a Javier."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Creá la tarea de revisar el envío de Gabriel."
+    }
+   },
+   {
+    "texto": "El aviso te llega a vos para cumplir lo que prometiste.",
+    "ejemplo": {
+     "persona": "Recordame escribirle a Susana mañana temprano."
+    }
+   },
+   {
+    "texto": "Sabés si alguien consulta, espera respuesta o ya quedó conforme.",
+    "ejemplo": {
+     "persona": "Marcá a Gabriel como esperando repuesto."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Repartí los mensajes nuevos entre los tres."
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,478 @@
+{
+ "id": "alquiler-para-fiestas",
+ "textos": {
+  "es": {
+   "persona": "quien alquila sillas, mesas e inflables",
+   "titulo": "Saber qué sale, qué vuelve y quién debe",
+   "bajada": "Para quien alquila mobiliario, vajilla o juegos para fiestas: entregas, retiros y saldos anotados mientras cargas la camioneta.",
+   "dolores": [
+    {
+     "titulo": "Retiros que se olvidan",
+     "texto": "Las sillas quedaron en una casa desde el domingo y mañana las necesitas."
+    },
+    {
+     "titulo": "El saldo contra entrega",
+     "texto": "Descargas apurado, dicen que pagan luego y nadie lo apunta."
+    },
+    {
+     "titulo": "Pedidos en audios largos",
+     "texto": "Mesas, manteles y dirección llegan mezclados en un mensaje de tres minutos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas y retiros",
+     "texto": "Cada alquiler con su hora de ida y de vuelta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda entrega de cincuenta sillas el sábado a las 10 a Norma, retiro domingo 18.",
+      "zymplo": "Anotado: entrega sábado 10 h y retiro domingo 18 h, Norma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que nada quede afuera",
+     "texto": "Te avisa a ti a la hora de buscar el inflable.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el domingo a las 17 retirar el castillo de lo de Raúl.",
+      "zymplo": "Listo, domingo 17 h: retirar castillo, Raúl."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo que quedaron debiendo",
+     "texto": "Anota el saldo de cada cliente y pregúntalo cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Norma quedó debiendo el resto de las sillas.",
+      "zymplo": "¿Anoto el saldo pendiente de Norma? Responde sí para guardarlo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Reposición de vajilla",
+     "texto": "Registra las copas rotas que repones o los manteles nuevos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré dos docenas de copas para reponer.",
+      "zymplo": "Compra registrada: copas de reposición."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo de la seña",
+     "texto": "En la app, armas el recibo de un cobro anotado y lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito el recibo de la seña de Raúl.",
+      "zymplo": "Abre el cobro de Raúl en la app y compártelo desde ahí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Lista de clientes",
+     "texto": "Casas, clubes y colegios que alquilan seguido, a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda al colegio San José como cliente.",
+      "zymplo": "Colegio San José guardado en tus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Disponibilidad de piezas",
+     "texto": "En camino: saber cuántas sillas quedan libres en cada fecha.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántas sillas tengo para el sábado?",
+      "zymplo": "Pronto vas a poder consultarlo antes de decir que sí."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato con daños",
+     "texto": "Próximamente vas a poder firmar garantía y roturas al entregar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda el contrato a Raúl.",
+      "zymplo": "Así se verá: condiciones y firma antes de la entrega."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cotización por cantidad",
+     "texto": "Pronto vas a armar la propuesta con piezas, flete y días."
+    },
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "Más adelante podrán elegir fecha desde un enlace."
+    },
+    {
+     "titulo": "Tus piezas con fotos",
+     "texto": "En camino: un catálogo para mandar a quien pregunta."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Controla cuántas sillas me quedan?",
+     "r": "Todavía no. Hoy lleva fechas, saldos y compras; el stock está en camino."
+    },
+    {
+     "p": "¿Sirve para quien reparte solo?",
+     "r": "Sí. Dicta la entrega y el retiro antes de arrancar."
+    },
+    {
+     "p": "¿Se le avisa al cliente que vamos a retirar?",
+     "r": "No, el aviso es para ti; el mensaje lo mandas tú."
+    }
+   ],
+   "cta": "Ordenar entregas y retiros"
+  },
+  "pt": {
+   "persona": "quem aluga mesas, cadeiras e brinquedos",
+   "titulo": "Saber o que sai, o que volta e quem deve",
+   "bajada": "Pra quem aluga mobiliário, louça ou brinquedo pra festa: entregas, retiradas e restantes anotados enquanto você carrega o carro.",
+   "dolores": [
+    {
+     "titulo": "Retirada esquecida",
+     "texto": "As cadeiras estão numa casa desde domingo e amanhã você precisa delas."
+    },
+    {
+     "titulo": "Acerto na entrega",
+     "texto": "Você descarrega correndo, falam que pagam depois e ninguém anota."
+    },
+    {
+     "titulo": "Pedido em áudio gigante",
+     "texto": "Mesa, toalha e endereço chegam embolados em três minutos de áudio."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entrega e retirada",
+     "texto": "Cada aluguel com a hora de ir e de buscar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca entrega de cinquenta cadeiras sábado às 10h pra Norma, retirada domingo 18h.",
+      "zymplo": "Anotado: entrega sábado 10h e retirada domingo 18h, Norma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Nada fica pra trás",
+     "texto": "Ele te avisa na hora de buscar o pula-pula.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra domingo às 17h de buscar o castelo inflável na casa do Raul.",
+      "zymplo": "Fechado, domingo 17h: buscar o castelo do Raul."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Quem ficou devendo",
+     "texto": "Anote o saldo de cada cliente e pergunte quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Norma ficou devendo o resto das cadeiras.",
+      "zymplo": "Anoto o saldo pendente da Norma? Responde sim pra guardar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Reposição de louça",
+     "texto": "Registre as taças quebradas que repõe ou as toalhas novas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei duas dúzias de taças pra repor.",
+      "zymplo": "Compra registrada: taças de reposição."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo do sinal",
+     "texto": "No app você monta o recibo de um valor anotado e compartilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso do recibo do sinal do Raul.",
+      "zymplo": "Abre o lançamento do Raul no app e compartilha por lá."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Lista de clientes",
+     "texto": "Casas, clubes e escolas que alugam sempre, à mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o colégio São José como cliente.",
+      "zymplo": "Colégio São José salvo nos seus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Peças disponíveis",
+     "texto": "Vem aí: saber quantas cadeiras estão livres em cada data.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantas cadeiras tenho pra sábado?",
+      "zymplo": "Em breve dá pra consultar antes de dizer sim."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato com avarias",
+     "texto": "Em breve você vai colher a assinatura sobre caução e quebras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o contrato pro Raul.",
+      "zymplo": "Vai ficar assim: condições e assinatura antes da entrega."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Orçamento por quantidade",
+     "texto": "Em breve você monta a proposta com peças, frete e dias."
+    },
+    {
+     "titulo": "Pedido pela internet",
+     "texto": "Mais pra frente vão poder escolher a data num link."
+    },
+    {
+     "titulo": "Suas peças com foto",
+     "texto": "Vem aí: um catálogo pra mandar a quem pergunta."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele controla quantas cadeiras sobram?",
+     "r": "Ainda não. Hoje cuida de datas, saldos e compras; o estoque vem aí."
+    },
+    {
+     "p": "Serve pra quem entrega sozinho?",
+     "r": "Sim. Fale a entrega e a retirada antes de sair."
+    },
+    {
+     "p": "O cliente recebe aviso da retirada?",
+     "r": "Não, o aviso é pra você; a mensagem quem manda é você."
+    }
+   ],
+   "cta": "Organizar entregas e retiradas"
+  },
+  "en": {
+   "persona": "party hire operator",
+   "titulo": "Know what goes out, what comes back, who owes",
+   "bajada": "For people renting chairs, tableware or bouncy castles: drop-offs, pickups and balances noted while you load the truck.",
+   "dolores": [
+    {
+     "titulo": "Forgotten pickups",
+     "texto": "Chairs have sat at a house since Sunday and you need them tomorrow."
+    },
+    {
+     "titulo": "Cash on delivery",
+     "texto": "You unload in a rush, they say they'll pay later and nobody writes it down."
+    },
+    {
+     "titulo": "Long voice-note orders",
+     "texto": "Tables, linen and address arrive tangled in a three-minute message."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Drop-offs and pickups",
+     "texto": "Every hire with its out and back times.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book fifty chairs to Norma Saturday 10 am, pickup Sunday 6 pm.",
+      "zymplo": "Noted: delivery Saturday 10 am, pickup Sunday 6 pm, Norma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Nothing left behind",
+     "texto": "A nudge for you when it's time to collect the inflatable.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Sunday 5 pm to collect the castle from Ralph's.",
+      "zymplo": "Done, Sunday 5 pm: collect Ralph's castle."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "What's still owed",
+     "texto": "Note each client's balance and ask any time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Norma still owes the rest for the chairs.",
+      "zymplo": "Record Norma's outstanding balance? Reply yes to save it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Restocking tableware",
+     "texto": "Log replacement glasses or new tablecloths.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought two dozen glasses to replace breakages.",
+      "zymplo": "Purchase logged: replacement glasses."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Deposit receipts",
+     "texto": "In the app, build a receipt from a recorded payment and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need the receipt for Ralph's deposit.",
+      "zymplo": "Open Ralph's entry in the app and share it from there."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Client list",
+     "texto": "Homes, clubs and schools that hire often, at hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save St Joseph school as a client.",
+      "zymplo": "St Joseph school added to your clients."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Item availability",
+     "texto": "Coming soon: know how many chairs are free on each date.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many chairs do I have for Saturday?",
+      "zymplo": "Soon you'll check before saying yes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Damage terms signed",
+     "texto": "Soon you'll be able to get bond and breakage terms signed at delivery.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send Ralph the contract.",
+      "zymplo": "This is how it will look: terms and signature before drop-off."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Quantity quotes",
+     "texto": "Soon you'll build quotes with items, delivery and days."
+    },
+    {
+     "titulo": "Online requests",
+     "texto": "Later, people will be able to pick a date from a link."
+    },
+    {
+     "titulo": "Items with photos",
+     "texto": "Coming soon: a catalogue to send enquirers."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track how many chairs are left?",
+     "r": "Not yet. Today it handles dates, balances and purchases; stock is coming soon."
+    },
+    {
+     "p": "Is it useful if I deliver alone?",
+     "r": "Yes. Say the drop-off and pickup before you set off."
+    },
+    {
+     "p": "Is the client told about the pickup?",
+     "r": "No, the reminder is yours; you send the message."
+    }
+   ],
+   "cta": "Sort drop-offs and pickups"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Las sillas quedaron en una casa desde el domingo y mañana las necesitás."
+   },
+   {
+    "texto": "Descargás apurado, dicen que pagan luego y nadie lo apunta."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Agendá entrega de cincuenta sillas el sábado a las 10 a Norma, retiro domingo 18."
+    }
+   },
+   {
+    "texto": "Te avisa a vos a la hora de buscar el inflable.",
+    "ejemplo": {
+     "persona": "Recordame el domingo a las 17 retirar el castillo de lo de Raúl."
+    }
+   },
+   {
+    "texto": "Anotá el saldo de cada cliente y pregúntalo cuando quieras.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el saldo pendiente de Norma? Respondé sí para guardarlo."
+    }
+   },
+   {
+    "texto": "Registrá las copas rotas que reponés o los manteles nuevos."
+   },
+   {
+    "texto": "En la app, armás el recibo de un cobro anotado y lo compartís.",
+    "ejemplo": {
+     "zymplo": "Abrí el cobro de Raúl en la app y compartilo desde ahí."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá al colegio San José como cliente."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Mandá el contrato a Raúl."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Sí. Dictá la entrega y el retiro antes de arrancar."
+   },
+   {
+    "r": "No, el aviso es para vos; el mensaje lo mandás vos."
+   }
+  ]
+ }
+}

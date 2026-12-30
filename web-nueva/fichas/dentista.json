@@ -1,0 +1,476 @@
+{
+ "id": "dentista",
+ "textos": {
+  "es": {
+   "persona": "dentista",
+   "titulo": "Sal del sillón sabiendo quién viene y quién te debe",
+   "bajada": "Para dentistas con las manos ocupadas: un audio entre pacientes y quedan el turno, el cobro y el pendiente del laboratorio.",
+   "dolores": [
+    {
+     "titulo": "Manos ocupadas, turno sin anotar",
+     "texto": "Acuerdas la próxima cita con los guantes puestos y después no recuerdas el día."
+    },
+    {
+     "titulo": "Tratamientos pagados de a poco",
+     "texto": "Cada persona dejó algo y cuesta saber cuánto falta de cada una."
+    },
+    {
+     "titulo": "El pedido que no llegó",
+     "texto": "La corona o la placa debía estar el viernes y nadie avisó."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Citas dictadas entre pacientes",
+     "texto": "Manda un audio y queda la cita, con repetición si es control periódico.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda a Carlos el martes a las 10 para control",
+      "zymplo": "Hecho: martes a las 10, control de Carlos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "El saldo de cada tratamiento",
+     "texto": "Anota lo que cada persona quedó debiendo y pregunta cuánto falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me queda debiendo Lucía?",
+      "zymplo": "Te muestro el saldo pendiente anotado de Lucía."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que el laboratorio no se olvide",
+     "texto": "Zymplo te avisa a ti para retirar el trabajo o llamar al laboratorio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el viernes a las 8 pedir la corona de Pedro",
+      "zymplo": "Te aviso el viernes a las 8 para pedir la corona de Pedro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tu lista de pacientes",
+     "texto": "Nombres y contactos en una lista que armas por chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Sofía, la mamá de Tomás",
+      "zymplo": "Sofía quedó en tu lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "La factura sin demoras",
+     "texto": "Pide tu factura o nota desde el chat, según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura para Sofía por la limpieza",
+      "zymplo": "Si en tu país está disponible, la preparo. Confirma los datos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lo que compras para el consultorio",
+     "texto": "Registra la compra de resinas y guantes en el momento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré resina y anestesia en la distribuidora",
+      "zymplo": "Compra registrada. ¿Quieres agregar el monto?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Ficha dental, en camino",
+     "texto": "Pronto vas a poder ver la ficha de cada paciente antes de que se siente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ficha de Carlos antes de la cita",
+      "zymplo": "Ficha de Carlos: tus notas y lo que quedó planeado para hoy."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuestos de tratamiento, en camino",
+     "texto": "Pronto vas a poder armar el presupuesto por chat y compartirlo con quien lo pidió.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma un presupuesto para Lucía con mis precios",
+      "zymplo": "Presupuesto armado. Revísalo antes de compartirlo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Fichas de trabajo a mano",
+     "texto": "En camino: tus indicaciones para el laboratorio guardadas y listas para reutilizar."
+    },
+    {
+     "titulo": "Reservas en línea",
+     "texto": "Pronto quien atiendes va a poder pedir un horario sin llamarte."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo le recuerda la cita al paciente?",
+     "r": "Hoy no. Te avisa a ti, y tú decides si escribes."
+    },
+    {
+     "p": "¿Cobra los tratamientos por mí?",
+     "r": "No. Lleva la cuenta de lo pendiente y antes de anotar un cobro te pregunta."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribe a Zymplo por WhatsApp y anota la primera cita con un audio."
+    }
+   ],
+   "cta": "Ordena la agenda del sillón"
+  },
+  "pt": {
+   "persona": "dentista",
+   "titulo": "Saia da cadeira sabendo quem vem e quem está devendo",
+   "bajada": "Pra dentista de mãos ocupadas: um áudio entre pacientes e ficam o horário, o pagamento e a pendência do laboratório.",
+   "dolores": [
+    {
+     "titulo": "Mãos ocupadas, horário perdido",
+     "texto": "Você combina a próxima consulta de luva e depois não lembra o dia."
+    },
+    {
+     "titulo": "Tratamento pago aos poucos",
+     "texto": "Cada pessoa deixou um pouco e é difícil saber quanto falta de cada uma."
+    },
+    {
+     "titulo": "O trabalho que não chegou",
+     "texto": "A coroa ou a placa era pra sexta e ninguém avisou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Horários ditados entre pacientes",
+     "texto": "Mande um áudio e o horário fica salvo, com repetição se for retorno periódico.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca o Carlos terça às 10 pra revisão",
+      "zymplo": "Feito: terça às 10, revisão do Carlos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O saldo de cada tratamento",
+     "texto": "Anote o que cada pessoa ficou devendo e pergunte quanto falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto a Luciana ainda me deve?",
+      "zymplo": "Te mostro o saldo pendente anotado da Luciana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "O laboratório fora do esquecimento",
+     "texto": "O Zymplo avisa você pra buscar o trabalho ou ligar pro laboratório.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra sexta às 8 de pedir a coroa do Pedro",
+      "zymplo": "Sexta às 8 te aviso pra pedir a coroa do Pedro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Sua lista de pacientes",
+     "texto": "Nomes e contatos numa lista que você monta pela conversa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Adiciona a Sofia, mãe do Tomás",
+      "zymplo": "Sofia entrou na sua lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "A nota sem enrolação",
+     "texto": "Peça sua nota pela conversa, dependendo do seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota da Sofia pela limpeza",
+      "zymplo": "Se estiver disponível no seu país, eu preparo. Confirma os dados?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O que você compra pro consultório",
+     "texto": "Registre a compra de resina e luva na hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei resina e anestésico na distribuidora",
+      "zymplo": "Compra registrada. Quer colocar o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Ficha odontológica, em breve",
+     "texto": "Em breve você vai poder ver a ficha de cada paciente antes dele sentar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ficha do Carlos antes da consulta",
+      "zymplo": "Ficha do Carlos: suas anotações e o que ficou planejado pra hoje."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento de tratamento, em breve",
+     "texto": "Em breve você vai poder montar o orçamento pela conversa e compartilhar com quem pediu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta um orçamento pra Luciana com meus preços",
+      "zymplo": "Orçamento montado. Confere antes de compartilhar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Fichas de trabalho à mão",
+     "texto": "Em breve: suas instruções pro laboratório salvas e prontas pra reaproveitar."
+    },
+    {
+     "titulo": "Agendamento pela internet",
+     "texto": "Em breve quem você atende vai poder pedir um horário sem precisar ligar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo lembra o paciente da consulta?",
+     "r": "Hoje não. Ele avisa você, e você decide se manda mensagem."
+    },
+    {
+     "p": "Ele cobra o tratamento por mim?",
+     "r": "Não. Ele mostra o que está pendente e pergunta antes de anotar um pagamento."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande mensagem pro Zymplo no WhatsApp e anote o primeiro horário num áudio."
+    }
+   ],
+   "cta": "Organizar minha agenda no WhatsApp"
+  },
+  "en": {
+   "persona": "dentist",
+   "titulo": "Leave the chair knowing who is next and who still owes you",
+   "bajada": "For dentists with busy hands: one voice note between patients and the slot, the balance and the lab follow-up are saved.",
+   "dolores": [
+    {
+     "titulo": "Gloved hands, lost slot",
+     "texto": "You agree on the next visit with gloves on and later cannot recall the day."
+    },
+    {
+     "titulo": "Treatments paid bit by bit",
+     "texto": "Everyone paid a part, and it is hard to tell what is still open for each one."
+    },
+    {
+     "titulo": "The work that did not arrive",
+     "texto": "The crown or the night guard was due Friday and nobody said a word."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Visits dictated between patients",
+     "texto": "Send a voice note and the visit is saved, repeating if it is a regular check.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book Carlos on Tuesday at 10 for a check",
+      "zymplo": "Done: Tuesday at 10, Carlos's check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "The balance on each treatment",
+     "texto": "Note what each person still owes and ask what is left.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much does Lucy still owe me?",
+      "zymplo": "Here is the open balance noted for Lucy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "The lab stays on your mind",
+     "texto": "Zymplo pings you to collect the work or call the lab.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Friday at 8 to chase Pete's crown",
+      "zymplo": "I will ping you Friday at 8 to chase Pete's crown."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your patient list",
+     "texto": "Names and contacts in a list you build by chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Sofia, Tommy's mom",
+      "zymplo": "Sofia is on your list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "The invoice without the delay",
+     "texto": "Ask for your invoice from the chat, where available in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice for Sofia's cleaning",
+      "zymplo": "If it is available in your country, I will prepare it. Can you confirm the details?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "What you buy for the practice",
+     "texto": "Log the resin and glove purchase on the spot.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought resin and anesthetic at the supplier",
+      "zymplo": "Purchase logged. Want to add the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Dental charts, coming soon",
+     "texto": "You'll be able to see each patient's chart before they sit down.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Carlos's chart before the visit",
+      "zymplo": "Carlos's chart: your notes and what was planned for today."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Treatment estimates, coming soon",
+     "texto": "You'll be able to build an estimate by chat and share it with the person who asked.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Draft an estimate for Lucy with my prices",
+      "zymplo": "Estimate drafted. Check it before you share it."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Work sheets on hand",
+     "texto": "Coming soon: your lab instructions saved and ready to reuse."
+    },
+    {
+     "titulo": "Online booking",
+     "texto": "Coming soon, people you treat will be able to request a time without calling."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo remind the patient about the visit?",
+     "r": "Not today. It pings you, and you decide whether to message them."
+    },
+    {
+     "p": "Does it collect payments for me?",
+     "r": "No. It keeps track of what is open and asks before noting a payment."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Message Zymplo on WhatsApp and save your first visit with a voice note."
+    }
+   ],
+   "cta": "Sort my chair schedule on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Salí del sillón sabiendo quién viene y quién te debe",
+  "dolores": [
+   {
+    "texto": "Acordás la próxima cita con los guantes puestos y después no recordás el día."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Mandá un audio y queda la cita, con repetición si es control periódico.",
+    "ejemplo": {
+     "persona": "Agendá a Carlos el martes a las 10 para control"
+    }
+   },
+   {
+    "texto": "Anotá lo que cada persona quedó debiendo y preguntá cuánto falta."
+   },
+   {
+    "texto": "Zymplo te avisa a vos para retirar el trabajo o llamar al laboratorio.",
+    "ejemplo": {
+     "persona": "Recordame el viernes a las 8 pedir la corona de Pedro"
+    }
+   },
+   {
+    "texto": "Nombres y contactos en una lista que armás por chat.",
+    "ejemplo": {
+     "persona": "Agregá a Sofía, la mamá de Tomás"
+    }
+   },
+   {
+    "texto": "Pedí tu factura o nota desde el chat, según tu país.",
+    "ejemplo": {
+     "zymplo": "Si en tu país está disponible, la preparo. Confirmá los datos."
+    }
+   },
+   {
+    "titulo": "Lo que comprás para el consultorio",
+    "texto": "Registrá la compra de resinas y guantes en el momento.",
+    "ejemplo": {
+     "zymplo": "Compra registrada. ¿Querés agregar el monto?"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Armá un presupuesto para Lucía con mis precios",
+     "zymplo": "Presupuesto armado. Revisalo antes de compartirlo."
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "Pronto quien atendés va a poder pedir un horario sin llamarte."
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Hoy no. Te avisa a vos, y vos decidís si escribís."
+   },
+   {},
+   {
+    "r": "Escribí a Zymplo por WhatsApp y anotá la primera cita con un audio."
+   }
+  ],
+  "cta": "Ordená la agenda del sillón"
+ }
+}

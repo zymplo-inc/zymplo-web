@@ -1,0 +1,476 @@
+{
+ "id": "artes-plasticas",
+ "textos": {
+  "es": {
+   "persona": "artista o ilustradora",
+   "titulo": "Comisiones, obras vendidas y pagos sin desorden",
+   "bajada": "Para quien pinta, ilustra o esculpe: lo que te encargaron, quién compró cada obra y lo que falta cobrar.",
+   "dolores": [
+    {
+     "titulo": "Comisiones que se alargan",
+     "texto": "Bocetos, cambios y plazos quedan en mensajes sueltos."
+    },
+    {
+     "titulo": "Obras prestadas o vendidas",
+     "texto": "Meses después no recuerdas quién se llevó el cuadro azul ni si pagó."
+    },
+    {
+     "titulo": "Papeles por todos lados",
+     "texto": "El acuerdo de uso, la foto de la obra y el comprobante de envío terminan perdidos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Coleccionistas y encargos",
+     "texto": "Cada persona que te compra queda en tu lista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Elena, compró el retrato.",
+      "zymplo": "Elena quedó en tu lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué pasó con cada comprador",
+     "texto": "Consulta cobros y compromisos anotados de una persona.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo de Elena?",
+      "zymplo": "Un cobro pendiente del retrato y la entrega anotada el viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Acuerdos y certificados",
+     "texto": "Manda el permiso de uso o el certificado y queda guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el permiso de reproducción de la ilustración.",
+      "zymplo": "Guardado en tus documentos: permiso de reproducción."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas, muestras y talleres",
+     "texto": "Anota vernissages, ferias y clases que se repiten.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda muestra en la galería del barrio el jueves a las 19.",
+      "zymplo": "Anotado: jueves 19 h, muestra en la galería."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Pagos de comisiones",
+     "texto": "Mira qué obra entregada sigue sin pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe?",
+      "zymplo": "Pendiente: Elena por el retrato. Marco por el mural."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo de la obra",
+     "texto": "En la app armas el recibo de un cobro anotado y lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito el recibo del mural de Marco.",
+      "zymplo": "Abre el cobro de Marco en la app y compártelo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tienda_online",
+     "titulo": "Venta de originales y láminas",
+     "texto": "Pronto vas a poder ofrecer tus obras en línea.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero vender mis láminas.",
+      "zymplo": "Así se verá: cada obra con foto y pedido."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Tu portafolio",
+     "texto": "En camino: un enlace para enseñar tu trabajo a galerías.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mándales mi portafolio.",
+      "zymplo": "Pronto vas a poder compartirlo como un enlace."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Obras en taller",
+     "texto": "Vas a saber qué pieza está disponible, prestada o vendida."
+    },
+    {
+     "titulo": "Más miradas",
+     "texto": "En camino: un espacio donde quienes compran arte te encuentren."
+    },
+    {
+     "titulo": "Invitación a muestras",
+     "texto": "Más adelante podrás avisar a tus compradores de una inauguración."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Guarda fotos de cada obra con su comprador?",
+     "r": "No. Puedes guardar documentos que mandes, pero no hay fichas con fotos por cliente."
+    },
+    {
+     "p": "¿Sirve para comisiones largas?",
+     "r": "Sí: agenda las entregas y anota el saldo de cada encargo."
+    },
+    {
+     "p": "¿Puedo sacar mis datos cuando quiera?",
+     "r": "Sí, desde la app puedes exportarlos."
+    }
+   ],
+   "cta": "Ordenar mis encargos"
+  },
+  "pt": {
+   "persona": "artista ou ilustradora",
+   "titulo": "Encomendas, obras vendidas e pagamentos em ordem",
+   "bajada": "Pra quem pinta, ilustra ou esculpe: o que foi encomendado, quem levou cada obra e o que falta receber.",
+   "dolores": [
+    {
+     "titulo": "Encomenda que se arrasta",
+     "texto": "Esboço, ajuste e prazo ficam em mensagens soltas."
+    },
+    {
+     "titulo": "Obra que saiu do ateliê",
+     "texto": "Meses depois você não lembra quem levou o quadro azul nem se pagou."
+    },
+    {
+     "titulo": "Papel pra todo lado",
+     "texto": "A autorização de uso, a foto da obra e o comprovante de envio somem."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Colecionadores e encomendas",
+     "texto": "Quem compra de você fica na sua lista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Helena, comprou o retrato.",
+      "zymplo": "Helena entrou na sua lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que rolou com cada comprador",
+     "texto": "Consulte recebimentos e compromissos anotados de uma pessoa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho da Helena?",
+      "zymplo": "O restante do retrato pendente e a entrega marcada na sexta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Autorizações e certificados",
+     "texto": "Mande a licença de uso ou o certificado e fica guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a autorização de reprodução da ilustração.",
+      "zymplo": "Guardado nos seus documentos: autorização de reprodução."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas, exposições e aulas",
+     "texto": "Anote vernissage, feira e aula que se repete.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca a exposição na galeria do bairro quinta às 19h.",
+      "zymplo": "Anotado: quinta 19h, exposição na galeria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Pagamento de encomenda",
+     "texto": "Veja qual obra entregue ainda não foi paga.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá me devendo?",
+      "zymplo": "Pendente: Helena pelo retrato. Marcos pelo mural."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo da obra",
+     "texto": "No app você monta o recibo de um valor anotado e compartilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso do recibo do mural do Marcos.",
+      "zymplo": "Abre o lançamento do Marcos no app e compartilha."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tienda_online",
+     "titulo": "Venda de originais e prints",
+     "texto": "Em breve vai dar pra oferecer suas obras na internet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero vender meus prints.",
+      "zymplo": "Vai ficar assim: cada obra com foto e pedido."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Seu portfólio",
+     "texto": "Vem aí: um link pra mostrar seu trabalho a galerias.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda meu portfólio pra eles.",
+      "zymplo": "Em breve você compartilha num link."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Obras no ateliê",
+     "texto": "Vai dar pra ver qual peça está livre, emprestada ou vendida."
+    },
+    {
+     "titulo": "Mais olhares",
+     "texto": "Vem aí: um espaço onde quem compra arte te encontra."
+    },
+    {
+     "titulo": "Convite de exposição",
+     "texto": "Mais pra frente você avisa seus compradores de uma abertura."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele guarda foto de cada obra com o comprador?",
+     "r": "Não. Dá pra guardar documentos que você manda, mas não tem ficha com fotos por cliente."
+    },
+    {
+     "p": "Serve pra encomenda longa?",
+     "r": "Sim: marque as entregas e anote o restante de cada uma."
+    },
+    {
+     "p": "Posso tirar meus dados quando quiser?",
+     "r": "Sim, pelo app você exporta."
+    }
+   ],
+   "cta": "Organizar minhas encomendas"
+  },
+  "en": {
+   "persona": "artist or illustrator",
+   "titulo": "Commissions, sold works and payments, tidy",
+   "bajada": "For painters, illustrators and sculptors: what was commissioned, who took each work and what's still owed.",
+   "dolores": [
+    {
+     "titulo": "Commissions that stretch on",
+     "texto": "Sketches, changes and deadlines scatter across messages."
+    },
+    {
+     "titulo": "Works that left the studio",
+     "texto": "Months later you can't recall who took the blue canvas or whether they paid."
+    },
+    {
+     "titulo": "Paperwork everywhere",
+     "texto": "Licence, artwork photo and shipping slip go missing."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Collectors and commissioners",
+     "texto": "Everyone who buys from you stays on your list.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Elena, she bought the portrait.",
+      "zymplo": "Elena is on your client list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each buyer's record",
+     "texto": "Check payments and commitments noted for one person.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Elena?",
+      "zymplo": "A pending portrait balance and a delivery noted for Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Licences and certificates",
+     "texto": "Send the usage licence or certificate and it is kept.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the reproduction licence for the illustration.",
+      "zymplo": "Saved to your documents: reproduction licence."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries, shows and classes",
+     "texto": "Note openings, fairs and recurring lessons.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book the show at the local gallery Thursday 7 pm.",
+      "zymplo": "Noted: Thursday 7 pm, gallery show."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Commission payments",
+     "texto": "See which delivered work is still unpaid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me?",
+      "zymplo": "Pending: Elena for the portrait. Mark for the mural."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "A receipt for the work",
+     "texto": "In the app, build a receipt from a recorded payment and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need the receipt for Mark's mural.",
+      "zymplo": "Open Mark's entry in the app and share it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tienda_online",
+     "titulo": "Originals and prints for sale",
+     "texto": "Soon you'll be able to offer your work online.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want to sell my prints.",
+      "zymplo": "This is how it will look: each work with photo and order."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Your portfolio",
+     "texto": "Coming soon: a link to show galleries your work.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send them my portfolio.",
+      "zymplo": "Soon you'll be able to share it as a link."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Works in the studio",
+     "texto": "You'll see which piece is available, on loan or sold."
+    },
+    {
+     "titulo": "More eyes",
+     "texto": "Coming soon: a space where art buyers can find you."
+    },
+    {
+     "titulo": "Show invitations",
+     "texto": "Later you'll be able to tell buyers about an opening."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it keep photos of each work with its buyer?",
+     "r": "No. You can store documents you send, but there are no photo records per client."
+    },
+    {
+     "p": "Is it useful for long commissions?",
+     "r": "Yes: schedule deliveries and note each balance."
+    },
+    {
+     "p": "Can I take my data whenever I like?",
+     "r": "Yes, you can export it from the app."
+    }
+   ],
+   "cta": "Sort my commissions"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Meses después no recordás quién se llevó el cuadro azul ni si pagó."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Guardá a Elena, compró el retrato."
+    }
+   },
+   {
+    "texto": "Consultá cobros y compromisos anotados de una persona."
+   },
+   {
+    "texto": "Mandá el permiso de uso o el certificado y queda guardado.",
+    "ejemplo": {
+     "persona": "Guardá el permiso de reproducción de la ilustración."
+    }
+   },
+   {
+    "texto": "Anotá vernissages, ferias y clases que se repiten.",
+    "ejemplo": {
+     "persona": "Agendá muestra en la galería del barrio el jueves a las 19."
+    }
+   },
+   {
+    "texto": "Mirá qué obra entregada sigue sin pagar."
+   },
+   {
+    "texto": "En la app armás el recibo de un cobro anotado y lo compartís.",
+    "ejemplo": {
+     "zymplo": "Abrí el cobro de Marco en la app y compartilo."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Mandales mi portafolio."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Podés guardar documentos que mandes, pero no hay fichas con fotos por cliente."
+   },
+   {
+    "r": "Sí: agendá las entregas y anotá el saldo de cada encargo."
+   },
+   {
+    "r": "Sí, desde la app podés exportarlos."
+   }
+  ]
+ }
+}

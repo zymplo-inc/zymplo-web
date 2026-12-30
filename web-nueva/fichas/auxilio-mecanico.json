@@ -1,0 +1,398 @@
+{
+ "id": "auxilio-mecanico",
+ "textos": {
+  "es": {
+   "persona": "gruero",
+   "titulo": "Remolques de día o de noche, anotados sin parar la grúa",
+   "bajada": "Para grueros y auxilio en ruta: registra cada servicio, lo que te deben empresas y particulares y el gasto de combustible.",
+   "dolores": [
+    {
+     "titulo": "Llamadas desde la banquina",
+     "texto": "Sales corriendo y el viaje queda sin anotar."
+    },
+    {
+     "titulo": "Empresas que pagan tarde",
+     "texto": "Aseguradoras y flotas acumulan servicios y cuesta saber cuáles faltan."
+    },
+    {
+     "titulo": "El combustible se come el mes",
+     "texto": "Cargas sin comprobante a mano y no sabes cuánto quedó."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Traslados programados",
+     "texto": "Anota los retiros pactados con hora y punto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda mañana a las 7 traer el auto de Mario desde la ruta al taller.",
+      "zymplo": "Mañana a las 7, traslado del auto de Mario."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Servicios sin pagar",
+     "texto": "Anota el pendiente de cada cliente o empresa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La flota de Ramos me debe el remolque de anoche.",
+      "zymplo": "¿Anoto el cobro pendiente a Ramos por el remolque? Responde sí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Combustible y peajes",
+     "texto": "Manda foto del ticket y queda el gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del ticket de combustible.",
+      "zymplo": "Gasto guardado en combustible."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué registraste con cada cliente",
+     "texto": "Revisa servicios cobrados y compromisos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo de la flota de Ramos?",
+      "zymplo": "Remolques cobrados y uno pendiente de anoche."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papeles de la grúa a mano",
+     "texto": "Guarda seguro, habilitación y licencias mandándolos por WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando la póliza nueva de la grúa.",
+      "zymplo": "Guardada en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Ubicar la grúa, en camino",
+     "texto": "Pronto vas a poder ver dónde anda cada unidad.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "¿Dónde está la grúa dos?",
+      "zymplo": "Todavía no sigo ubicaciones: está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Rutas",
+     "texto": "En camino: ordenar los retiros en el mapa."
+    },
+    {
+     "titulo": "Cuentas para el contador",
+     "texto": "En camino: tu mes ordenado."
+    },
+    {
+     "titulo": "Comisiones de choferes",
+     "texto": "En camino: lo que le toca a cada chofer."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Recibe solo los pedidos de auxilio?",
+     "r": "No. Tú atiendes las llamadas y anotas el servicio en un audio."
+    },
+    {
+     "p": "¿Avisa al cliente cuánto tardo?",
+     "r": "No, Zymplo no escribe a tus clientes."
+    },
+    {
+     "p": "¿Puedo usarlo manejando?",
+     "r": "Espera a estar detenido; después un audio corto alcanza."
+    }
+   ],
+   "cta": "Anotar mis remolques"
+  },
+  "pt": {
+   "persona": "guincheiro",
+   "titulo": "Reboque de dia ou de noite anotado sem parar o guincho",
+   "bajada": "Para guincheiro e socorro na estrada: registre cada chamado, o que empresas e particulares devem e o gasto de combustível.",
+   "dolores": [
+    {
+     "titulo": "Chamado do acostamento",
+     "texto": "Você sai correndo e a corrida fica sem anotar."
+    },
+    {
+     "titulo": "Empresa que paga tarde",
+     "texto": "Seguradora e frota acumulam serviços e é difícil saber o que falta."
+    },
+    {
+     "titulo": "Diesel come o mês",
+     "texto": "Abastece sem guardar cupom e não sabe quanto sobrou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Remoções marcadas",
+     "texto": "Anote as retiradas combinadas com hora e local.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca amanhã às 7 buscar o carro do Mário na estrada e levar pra oficina.",
+      "zymplo": "Amanhã às 7, remoção do carro do Mário."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Serviços sem pagar",
+     "texto": "Anote o pendente de cada cliente ou empresa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A frota da Ramos deve o reboque de ontem à noite.",
+      "zymplo": "Anoto a cobrança em aberto da Ramos pelo reboque? Responde sim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Diesel e pedágio",
+     "texto": "Mande a foto do cupom e o gasto fica salvo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto do cupom do diesel.",
+      "zymplo": "Gasto guardado em combustível."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que você registrou com cada cliente",
+     "texto": "Veja serviços pagos e compromissos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tem da frota da Ramos?",
+      "zymplo": "Reboques pagos e um pendente de ontem à noite."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papéis do guincho à mão",
+     "texto": "Guarde seguro, licença e habilitação mandando pelo WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segue a apólice nova do guincho.",
+      "zymplo": "Guardada nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Ver onde está o guincho, em breve",
+     "texto": "Em breve você vai ver onde anda cada veículo.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Onde está o guincho dois?",
+      "zymplo": "Ainda não acompanho localização: está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Rotas",
+     "texto": "Em breve: organizar as retiradas no mapa."
+    },
+    {
+     "titulo": "Contas pro contador",
+     "texto": "Em breve: seu mês em ordem."
+    },
+    {
+     "titulo": "Comissão do motorista",
+     "texto": "Em breve: a parte de cada motorista."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele recebe o chamado do cliente sozinho?",
+     "r": "Não. Você atende e registra o serviço num áudio."
+    },
+    {
+     "p": "Ele avisa o cliente quanto vou demorar?",
+     "r": "Não, o Zymplo não escreve pros seus clientes."
+    },
+    {
+     "p": "Posso usar dirigindo?",
+     "r": "Espera parar; depois um áudio curto resolve."
+    }
+   ],
+   "cta": "Anotar meus reboques"
+  },
+  "en": {
+   "persona": "tow truck driver",
+   "titulo": "Day or night tows logged without stopping the truck",
+   "bajada": "For tow and roadside drivers: record each call, what companies and private clients owe, and fuel spending.",
+   "dolores": [
+    {
+     "titulo": "Calls from the shoulder",
+     "texto": "You rush out and the run never gets written down."
+    },
+    {
+     "titulo": "Late-paying accounts",
+     "texto": "Insurers and fleets pile up jobs and it's hard to see what's missing."
+    },
+    {
+     "titulo": "Fuel eats the month",
+     "texto": "Receipts get lost and you can't tell what was left."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Scheduled pickups",
+     "texto": "Note agreed tows with time and spot.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book tomorrow at 7 to bring Mario's car from the highway to the shop.",
+      "zymplo": "Tomorrow at 7, Mario's car tow."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Unpaid jobs",
+     "texto": "Log what each client or company still owes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ramos fleet owes me for last night's tow.",
+      "zymplo": "Log Ramos's tow as pending? Reply yes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Fuel and tolls",
+     "texto": "Snap the receipt and the expense is saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the diesel receipt.",
+      "zymplo": "Expense saved under fuel."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What you logged per client",
+     "texto": "Review paid jobs and appointments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What's on the Ramos fleet?",
+      "zymplo": "Paid tows, plus one pending from last night."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Truck papers at hand",
+     "texto": "Keep insurance, permits and licenses by sending them on WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Here's the truck's new policy.",
+      "zymplo": "Saved with your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Truck tracking, coming soon",
+     "texto": "Soon you'll see where each unit is.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Where's truck two?",
+      "zymplo": "I don't track locations yet: it's on the way."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Routes",
+     "texto": "Coming soon: arrange pickups on a map."
+    },
+    {
+     "titulo": "Books for your accountant",
+     "texto": "Coming soon: your month in order."
+    },
+    {
+     "titulo": "Driver commissions",
+     "texto": "Coming soon: each driver's share."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it take roadside requests on its own?",
+     "r": "No. You answer the call and record the job with a voice note."
+    },
+    {
+     "p": "Does it tell the client my ETA?",
+     "r": "No, Zymplo doesn't message your clients."
+    },
+    {
+     "p": "Can I use it while driving?",
+     "r": "Wait until you're stopped; then a short voice note is enough."
+    }
+   ],
+   "cta": "Log my tows"
+  }
+ },
+ "voseo": {
+  "bajada": "Para grueros y auxilio en ruta: registrá cada servicio, lo que te deben empresas y particulares y el gasto de combustible.",
+  "dolores": [
+   {
+    "texto": "Salís corriendo y el viaje queda sin anotar."
+   },
+   {},
+   {
+    "texto": "Cargas sin comprobante a mano y no sabés cuánto quedó."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá los retiros pactados con hora y punto.",
+    "ejemplo": {
+     "persona": "Agendá mañana a las 7 traer el auto de Mario desde la ruta al taller."
+    }
+   },
+   {
+    "texto": "Anotá el pendiente de cada cliente o empresa.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el cobro pendiente a Ramos por el remolque? Respondé sí."
+    }
+   },
+   {
+    "texto": "Mandá foto del ticket y queda el gasto."
+   },
+   {
+    "texto": "Revisá servicios cobrados y compromisos."
+   },
+   {
+    "texto": "Guardá seguro, habilitación y licencias mandándolos por WhatsApp."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Vos atendés las llamadas y anotás el servicio en un audio."
+   },
+   {},
+   {
+    "r": "Esperá a estar detenido; después un audio corto alcanza."
+   }
+  ]
+ }
+}

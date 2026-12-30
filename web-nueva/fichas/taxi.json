@@ -1,0 +1,397 @@
+{
+ "id": "taxi",
+ "textos": {
+  "es": {
+   "persona": "Taxista",
+   "titulo": "Al final del turno, sabes cuánto quedó de verdad",
+   "bajada": "Para taxistas: combustible, alquiler del auto y gastos anotados al momento, y los viajes programados con aviso.",
+   "dolores": [
+    {
+     "titulo": "La caja del turno engaña",
+     "texto": "Se junta efectivo, pero después salen gasoil, lavado y alquiler y no sabes qué quedó."
+    },
+    {
+     "titulo": "Se te pasa un viaje temprano",
+     "texto": "Quedaste en buscar a alguien al aeropuerto y el papelito quedó en otro pantalón."
+    },
+    {
+     "titulo": "Papeles que vencen sin aviso",
+     "texto": "Licencia, seguro o revisión vencen y el auto queda parado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entró contra lo que salió",
+     "texto": "Con audios y fotos de tickets, el mes queda claro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hoy entró lo de la mañana y pagué el alquiler del auto.",
+      "zymplo": "Anoto la entrada y el alquiler como gasto. Antes de guardar el cobro, ¿me confirmas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimientos avisados",
+     "texto": "Seguro, licencia y revisión con recordatorio para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame la revisión del auto el día que vence el mes que viene.",
+      "zymplo": "Listo, te aviso una semana antes y el mismo día."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro con enlace cuando no hay efectivo",
+     "texto": "Según tu país y cuenta, generas un enlace para el pasajero.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera un enlace de cobro para el viaje al aeropuerto.",
+      "zymplo": "Listo. Muéstraselo al pasajero; te pregunto antes de darlo por cobrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Pasajeros de siempre",
+     "texto": "Quién es, dónde se lo busca y qué prefiere.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a la doctora Paz, se la busca en la clínica los martes.",
+      "zymplo": "Guardada la doctora Paz con ese dato."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Viajes pedidos de antemano",
+     "texto": "El traslado queda en tu agenda con hora y lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mañana a las cinco, aeropuerto, señor Gómez desde su casa.",
+      "zymplo": "Anotado mañana a las cinco: señor Gómez, de su casa al aeropuerto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos del auto registrados",
+     "texto": "Repuestos, aceite o cubiertas con fecha y proveedor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré una batería en la casa de repuestos de siempre.",
+      "zymplo": "Anotada la batería como compra de hoy."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva del pasajero en línea",
+     "texto": "En camino: el pasajero pide el traslado solo."
+    },
+    {
+     "titulo": "Auto en el mapa",
+     "texto": "En camino: ver la posición del vehículo."
+    },
+    {
+     "titulo": "Llamadas de pasajeros en un lugar",
+     "texto": "En camino: atender y registrar quién pidió el viaje."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Me consigue pasajeros?",
+     "r": "No. No despacha viajes; te ayuda a ordenar los tuyos y tu plata."
+    },
+    {
+     "p": "¿Lo uso mientras manejo?",
+     "r": "Conviene mandar audios sólo parado. El registro toma segundos."
+    },
+    {
+     "p": "¿Sirve si el auto no es mío?",
+     "r": "Sí. Anota el alquiler como gasto y verás lo que te queda."
+    }
+   ],
+   "cta": "Ordenar mi turno"
+  },
+  "pt": {
+   "persona": "Taxista",
+   "titulo": "No fim do turno, saiba quanto sobrou de verdade",
+   "bajada": "Pra taxista: combustível, diária do carro e gastos anotados na hora, e corridas marcadas com aviso.",
+   "dolores": [
+    {
+     "titulo": "O caixa do turno engana",
+     "texto": "Junta dinheiro, mas depois sai combustível, lavagem e diária e não dá pra saber o que ficou."
+    },
+    {
+     "titulo": "Passa uma corrida cedinho",
+     "texto": "Combinou de buscar alguém no aeroporto e o papel ficou na outra calça."
+    },
+    {
+     "titulo": "Documento vence sem aviso",
+     "texto": "Alvará, seguro ou vistoria vencem e o carro fica parado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "O que entrou contra o que saiu",
+     "texto": "Com áudio e foto do cupom, o mês fica claro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hoje entrou o da manhã e paguei a diária do carro.",
+      "zymplo": "Anoto a entrada e a diária como gasto. Antes de guardar o recebimento, confirma?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimento avisado",
+     "texto": "Seguro, alvará e vistoria com lembrete pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra da vistoria do carro no mês que vem.",
+      "zymplo": "Feito, aviso uma semana antes e no dia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Link quando não tem dinheiro",
+     "texto": "Conforme o país e a conta, você gera um link pro passageiro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera um link pra corrida do aeroporto.",
+      "zymplo": "Pronto. Mostra pro passageiro; pergunto antes de dar como recebido."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Passageiros de sempre",
+     "texto": "Quem é, onde busca e o que prefere.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a doutora Paz, pego ela na clínica às terças.",
+      "zymplo": "Doutora Paz guardada com essa informação."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Corridas agendadas",
+     "texto": "O traslado fica na sua agenda com hora e lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Amanhã às cinco, aeroporto, seu Gomes saindo de casa.",
+      "zymplo": "Anotado amanhã às cinco: seu Gomes, de casa pro aeroporto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos do carro registrados",
+     "texto": "Peça, óleo ou pneu com data e fornecedor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei bateria na loja de sempre.",
+      "zymplo": "Bateria anotada como compra de hoje."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva online do passageiro",
+     "texto": "Em breve: o passageiro pede a corrida sozinho."
+    },
+    {
+     "titulo": "Carro no mapa",
+     "texto": "Em breve: ver a posição do veículo."
+    },
+    {
+     "titulo": "Ligações de passageiros num só lugar",
+     "texto": "Em breve: atender e registrar quem pediu a corrida."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele arruma passageiro?",
+     "r": "Não. Não despacha corrida; organiza as suas e o seu dinheiro."
+    },
+    {
+     "p": "Dá pra usar dirigindo?",
+     "r": "Melhor mandar áudio só parado. Anotar leva segundos."
+    },
+    {
+     "p": "Serve se o carro não é meu?",
+     "r": "Serve. Anote a diária como gasto e veja o que sobra."
+    }
+   ],
+   "cta": "Organizar meu turno"
+  },
+  "en": {
+   "persona": "Taxi driver",
+   "titulo": "At the end of the shift, know what you really kept",
+   "bajada": "For taxi drivers: fuel, car rental and costs noted on the spot, plus pre-booked rides with reminders.",
+   "dolores": [
+    {
+     "titulo": "The shift takings mislead",
+     "texto": "Cash piles up, then fuel, washing and car rental go out and you lose track."
+    },
+    {
+     "titulo": "An early ride slips away",
+     "texto": "You promised an airport pick-up and the note stayed in other trousers."
+    },
+    {
+     "titulo": "Papers expire unannounced",
+     "texto": "Licence, insurance or inspection lapse and the car sits still."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "In against out",
+     "texto": "Voice notes and receipt photos make the month clear.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Morning takings came in and I paid the car rental.",
+      "zymplo": "I will log the takings and the rental cost. Confirm the payment first?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Expiry dates flagged",
+     "texto": "Insurance, licence and inspection with reminders to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me of the car inspection next month.",
+      "zymplo": "Done, I will remind you a week before and on the day."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "A link when there is no cash",
+     "texto": "Depending on country and account, create a link for the rider.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a payment link for the airport ride.",
+      "zymplo": "Ready. Show it to the rider; I will ask before marking it received."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your regulars",
+     "texto": "Who they are, where to fetch them and what they like.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Dr. Paz, I collect her at the clinic on Tuesdays.",
+      "zymplo": "Dr. Paz saved with that note."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Pre-booked rides",
+     "texto": "The transfer sits in your calendar with time and place.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tomorrow at five, airport, Mr. Gomez from home.",
+      "zymplo": "Saved for tomorrow at five: Mr. Gomez, home to airport."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Car purchases logged",
+     "texto": "Parts, oil or tyres with date and supplier.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought a battery at my usual parts shop.",
+      "zymplo": "Battery logged as today’s purchase."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Rider online booking",
+     "texto": "Coming: riders request a transfer themselves."
+    },
+    {
+     "titulo": "Car on a map",
+     "texto": "Coming: see the vehicle’s position."
+    },
+    {
+     "titulo": "Rider calls in one place",
+     "texto": "Coming: answer and record who asked for a ride."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Will it get me passengers?",
+     "r": "No. It does not dispatch rides; it organises yours and your money."
+    },
+    {
+     "p": "Can I use it while driving?",
+     "r": "Send voice notes only when stopped. Logging takes seconds."
+    },
+    {
+     "p": "Does it help if the car is not mine?",
+     "r": "Yes. Note the rental as a cost and see what is left."
+    }
+   ],
+   "cta": "Sort out my shift"
+  }
+ },
+ "voseo": {
+  "titulo": "Al final del turno, sabés cuánto quedó de verdad",
+  "dolores": [
+   {
+    "texto": "Se junta efectivo, pero después salen gasoil, lavado y alquiler y no sabés qué quedó."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "zymplo": "Anoto la entrada y el alquiler como gasto. Antes de guardar el cobro, ¿me confirmás?"
+    }
+   },
+   {
+    "texto": "Seguro, licencia y revisión con recordatorio para vos.",
+    "ejemplo": {
+     "persona": "Recordame la revisión del auto el día que vence el mes que viene."
+    }
+   },
+   {
+    "texto": "Según tu país y cuenta, generás un enlace para el pasajero.",
+    "ejemplo": {
+     "persona": "Generá un enlace de cobro para el viaje al aeropuerto.",
+     "zymplo": "Listo. Mostráselo al pasajero; te pregunto antes de darlo por cobrado."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá a la doctora Paz, se la busca en la clínica los martes."
+    }
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Sí. Anotá el alquiler como gasto y verás lo que te queda."
+   }
+  ]
+ }
+}

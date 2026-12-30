@@ -1,0 +1,456 @@
+{
+ "id": "ferreteria",
+ "textos": {
+  "es": {
+   "persona": "ferretero",
+   "titulo": "El fiado del mostrador, por fin ordenado",
+   "bajada": "Lo que te deben albañiles y vecinos, lo que compraste y tus proveedores, a mano desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "La libreta del fiado",
+     "texto": "El albañil retira clavos y cemento toda la semana y al final nadie coincide en la cuenta."
+    },
+    {
+     "titulo": "Se acabó justo eso",
+     "texto": "Piden un tornillo o un codo que ya no hay, y se van a la otra ferretería."
+    },
+    {
+     "titulo": "Proveedores por todas partes",
+     "texto": "Cada distribuidor manda su lista y cuesta saber a quién le compraste y cuánto pagaste."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado anotado al momento",
+     "texto": "Dices quién llevó y cuánto quedó debiendo, y queda registrado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Mario quedó debiendo el cemento",
+      "zymplo": "¿Cuánto es? Lo dejo en la cuenta de Mario."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cuentas que se cobran",
+     "texto": "Ves lo pendiente y vencido por cliente y marcas cuando pagan.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe más de la cuenta corriente?",
+      "zymplo": "Te muestro los saldos pendientes por cliente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus distribuidores juntos",
+     "texto": "La lista de proveedores queda en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo mis proveedores?",
+      "zymplo": "En la app, en la sección de proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock de góndola, en camino",
+     "texto": "Saber cuánto queda de cada artículo todavía no está disponible.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántos codos me quedan?",
+      "zymplo": "El stock está en camino. Puedo recordarte reponerlos."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Mercadería comprada",
+     "texto": "Registras cada compra o mandas la foto del comprobante y queda el gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré pintura y tornillos al distribuidor",
+      "zymplo": "¿Cuánto pagaste? Lo anoto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Lo vendido, a la vista",
+     "texto": "Consultas las ventas que tienes registradas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué ventas tengo registradas?",
+      "zymplo": "Te muestro lo registrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Caja de mostrador, en camino",
+     "texto": "Cobrar y armar el ticket desde el mostrador aún no está listo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Arma el ticket de estas cosas",
+      "zymplo": "El punto de venta está en camino. Por ahora puedo anotar lo que quede debiendo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "El mes en claro",
+     "texto": "Cuánto entró y salió según lo anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerré el mes?",
+      "zymplo": "Te muestro ingresos y gastos registrados."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Varios locales",
+     "texto": "En camino: ver juntas las cuentas de cada sucursal."
+    },
+    {
+     "titulo": "Cliente de siempre",
+     "texto": "En camino: premiar al albañil que compra seguido."
+    },
+    {
+     "titulo": "Etiquetas de góndola",
+     "texto": "En camino: rotular cajones y estantes con sus códigos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva el stock de mis artículos?",
+     "r": "Todavía no, está en camino. Hoy registra compras, fiado, ventas y gastos."
+    },
+    {
+     "p": "¿Puedo cobrar el fiado en cuotas?",
+     "r": "No hay plan de cuotas. Anotas lo que se debe y marcas lo que va pagando."
+    },
+    {
+     "p": "¿Le manda la cuenta al cliente solo?",
+     "r": "No. Tú decides cuándo escribirle o generar el cobro."
+    }
+   ],
+   "cta": "Pasa tu libreta de fiado a WhatsApp"
+  },
+  "pt": {
+   "persona": "ferrageiro",
+   "titulo": "O fiado do balcão, enfim em ordem",
+   "bajada": "O que pedreiros e vizinhos devem, o que você comprou e seus fornecedores, à mão pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A caderneta do fiado",
+     "texto": "O pedreiro leva prego e cimento a semana toda e no fim a conta não bate."
+    },
+    {
+     "titulo": "Acabou bem isso",
+     "texto": "Pedem um parafuso ou um joelho que não há mais e vão à outra ferragem."
+    },
+    {
+     "titulo": "Fornecedor por todo lado",
+     "texto": "Cada distribuidor manda sua lista e fica difícil saber de quem comprou e quanto pagou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado anotado na hora",
+     "texto": "Diga quem levou e quanto ficou devendo, e fica registrado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que o Mario ficou devendo o cimento",
+      "zymplo": "Quanto é? Deixo na conta do Mario."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Contas que se recebem",
+     "texto": "Veja o pendente e vencido por cliente e marque quando pagarem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem me deve mais no fiado?",
+      "zymplo": "Te mostro os saldos pendentes por cliente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Distribuidores juntos",
+     "texto": "A lista de fornecedores fica no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo meus fornecedores?",
+      "zymplo": "No app, na parte de fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque da prateleira, a caminho",
+     "texto": "Saber quanto resta de cada item ainda não está disponível.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantos joelhos ainda tenho?",
+      "zymplo": "O estoque está a caminho. Posso te lembrar de repor."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Mercadoria comprada",
+     "texto": "Registre cada compra ou mande a foto do comprovante e fica a despesa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei tinta e parafuso do distribuidor",
+      "zymplo": "Quanto você pagou? Anoto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "O vendido à vista",
+     "texto": "Consulte as vendas que estão registradas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que vendas tenho registradas?",
+      "zymplo": "Te mostro o que está registrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Caixa do balcão, a caminho",
+     "texto": "Cobrar e montar o cupom no balcão ainda não está pronto.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Monta o cupom dessas coisas",
+      "zymplo": "O ponto de venda está a caminho. Por ora anoto o que ficar devendo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O mês às claras",
+     "texto": "Quanto entrou e saiu pelo que foi anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como fechei o mês?",
+      "zymplo": "Te mostro entradas e despesas registradas."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Várias lojas",
+     "texto": "A caminho: ver juntas as contas de cada filial."
+    },
+    {
+     "titulo": "Freguês de sempre",
+     "texto": "A caminho: premiar o pedreiro que compra muito."
+    },
+    {
+     "titulo": "Etiquetas de prateleira",
+     "texto": "A caminho: identificar gavetas e prateleiras com códigos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla o estoque dos meus itens?",
+     "r": "Ainda não, está a caminho. Hoje registra compras, fiado, vendas e despesas."
+    },
+    {
+     "p": "Posso parcelar o fiado?",
+     "r": "Não há parcelamento. Você anota o que se deve e marca o que for sendo pago."
+    },
+    {
+     "p": "Manda a conta ao cliente sozinho?",
+     "r": "Não. Você decide quando escrever ou gerar a cobrança."
+    }
+   ],
+   "cta": "Leve sua caderneta para o WhatsApp"
+  },
+  "en": {
+   "persona": "hardware store keeper",
+   "titulo": "Counter credit, finally in order",
+   "bajada": "What builders and neighbours owe, what you bought and who supplies you, at hand on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The credit notebook",
+     "texto": "The builder takes nails and cement all week and in the end the totals never match."
+    },
+    {
+     "titulo": "Out of just that",
+     "texto": "Someone needs one screw or elbow you ran out of and walks to the other store."
+    },
+    {
+     "titulo": "Suppliers everywhere",
+     "texto": "Each distributor sends its list and it is hard to know who you bought from and at what cost."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Credit noted on the spot",
+     "texto": "Say who took what and how much they still owe, and it is recorded.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Mario still owes for the cement",
+      "zymplo": "How much? I will put it on Mario's account."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Accounts that get collected",
+     "texto": "See pending and overdue by client and mark when they pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me the most on credit?",
+      "zymplo": "Here are pending balances by client."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Distributors together",
+     "texto": "Your supplier list lives in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see my suppliers?",
+      "zymplo": "In the app, under suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Shelf stock, on the way",
+     "texto": "Knowing how much of each item is left is not available yet.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many elbows do I have left?",
+      "zymplo": "Stock is on the way. I can remind you to restock."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Goods bought",
+     "texto": "Record each purchase or send the receipt photo and the expense is logged.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought paint and screws from the distributor",
+      "zymplo": "How much did you pay? I will log it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Sales in view",
+     "texto": "Look up the sales you have recorded.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which sales have I recorded?",
+      "zymplo": "Here is what is on record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Counter till, on the way",
+     "texto": "Charging and building a ticket at the counter is not ready yet.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ring up these items",
+      "zymplo": "Point of sale is on the way. For now I can note what is left owing."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "The month made clear",
+     "texto": "Money in and out from what was noted.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did the month close?",
+      "zymplo": "Here are recorded income and expenses."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Several shops",
+     "texto": "On the way: seeing every branch's accounts together."
+    },
+    {
+     "titulo": "Regular customers",
+     "texto": "On the way: rewarding the builder who buys often."
+    },
+    {
+     "titulo": "Shelf labels",
+     "texto": "On the way: labelling drawers and shelves with codes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track stock of my items?",
+     "r": "Not yet, it is on the way. Today it records purchases, credit, sales and expenses."
+    },
+    {
+     "p": "Can I split credit into installments?",
+     "r": "There are no installment plans. You note what is owed and mark what gets paid."
+    },
+    {
+     "p": "Does it send the bill to the customer?",
+     "r": "No. You decide when to message them or create the request."
+    }
+   ],
+   "cta": "Move your credit notebook to WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Decís quién llevó y cuánto quedó debiendo, y queda registrado.",
+    "ejemplo": {
+     "persona": "Anotá que Mario quedó debiendo el cemento"
+    }
+   },
+   {
+    "texto": "Ves lo pendiente y vencido por cliente y marcás cuando pagan."
+   },
+   {},
+   {},
+   {
+    "texto": "Registrás cada compra o mandás la foto del comprobante y queda el gasto."
+   },
+   {
+    "texto": "Consultás las ventas que tenés registradas."
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá el ticket de estas cosas"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No hay plan de cuotas. Anotás lo que se debe y marcás lo que va pagando."
+   },
+   {
+    "r": "No. Vos decidís cuándo escribirle o generar el cobro."
+   }
+  ],
+  "cta": "Pasá tu libreta de fiado a WhatsApp"
+ }
+}

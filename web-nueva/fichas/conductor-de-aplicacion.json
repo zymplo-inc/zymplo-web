@@ -1,0 +1,353 @@
+{
+ "id": "conductor-de-aplicacion",
+ "textos": {
+  "es": {
+   "persona": "Conductor o conductora de aplicación",
+   "titulo": "Lo que muestra la app no es lo que te queda",
+   "bajada": "Para quien maneja por aplicación: suma ingresos de varias apps, resta nafta y alquiler y mira tu ganancia real del mes.",
+   "dolores": [
+    {
+     "titulo": "La ganancia es un espejismo",
+     "texto": "La pantalla dice mucho, pero falta restar combustible, lavado, cuota del auto y teléfono."
+    },
+    {
+     "titulo": "Varias apps, nada junto",
+     "texto": "Cada una paga distinto y en días distintos, y sumarlas es trabajo de domingo."
+    },
+    {
+     "titulo": "Comprobantes que se pierden",
+     "texto": "Para el contador o para reclamar un pago, el ticket ya no está."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Ingresos y gastos en un solo lugar",
+     "texto": "Cuenta por audio lo que te depositaron y manda la foto del ticket.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me depositó una de las apps lo de la semana.",
+      "zymplo": "Lo anoto como ingreso de esta semana. ¿Confirmas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Tu mes, limpio de gastos",
+     "texto": "En la app ves cuánto quedó y en qué se fue.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me quedó este mes?",
+      "zymplo": "Te muestro entradas menos gastos; el detalle está en reportes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos del auto registrados",
+     "texto": "Nafta, alquiler y taller con fecha y lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pagué el alquiler semanal del auto.",
+      "zymplo": "Anotado como gasto de esta semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimientos y cuotas avisados",
+     "texto": "Seguro, licencia y cuota del auto, con recordatorio para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame la cuota del auto el día cinco.",
+      "zymplo": "Te aviso el día cuatro y el cinco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Comprobantes guardados",
+     "texto": "Fotos ordenadas para tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda este comprobante del taller.",
+      "zymplo": "Guardado en tus documentos como comprobante del taller."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Zonas y recorridos",
+     "texto": "En camino: mirar por dónde anduviste."
+    },
+    {
+     "titulo": "Recorridos en el mapa",
+     "texto": "En camino: ver por dónde conviene moverse."
+    },
+    {
+     "titulo": "Viajes particulares en línea",
+     "texto": "En camino: recibir pedidos directos de pasajeros."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Se conecta con las apps de viajes?",
+     "r": "No. Tú le dices lo que te pagaron; no entra a tu cuenta de la app."
+    },
+    {
+     "p": "¿Me dice qué viaje aceptar?",
+     "r": "No. Te ordena la plata para que decidas con datos propios."
+    },
+    {
+     "p": "¿Sirve para declarar impuestos?",
+     "r": "Guarda comprobantes y totales para tu contador; no hace la declaración por ti."
+    }
+   ],
+   "cta": "Ver mi ganancia real"
+  },
+  "pt": {
+   "persona": "Motorista de aplicativo",
+   "titulo": "O que o app mostra não é o que sobra pra você",
+   "bajada": "Pra quem dirige por aplicativo: junte os ganhos de vários apps, tire combustível e aluguel e veja o lucro real do mês.",
+   "dolores": [
+    {
+     "titulo": "O lucro é ilusão",
+     "texto": "A tela mostra muito, mas falta tirar combustível, lavagem, parcela do carro e celular."
+    },
+    {
+     "titulo": "Vários apps, nada junto",
+     "texto": "Cada um paga de um jeito e em dia diferente, e somar vira tarefa de domingo."
+    },
+    {
+     "titulo": "Comprovante que some",
+     "texto": "Na hora do contador ou de reclamar um repasse, o cupom já não existe."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Ganhos e gastos num lugar só",
+     "texto": "Fale por áudio o que caiu e mande a foto do cupom.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Caiu o repasse da semana de um dos apps.",
+      "zymplo": "Anoto como entrada desta semana. Confirma?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Seu mês sem os gastos",
+     "texto": "No app você vê quanto sobrou e no que foi.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto sobrou esse mês?",
+      "zymplo": "Mostro entradas menos gastos; o detalhe fica nos relatórios."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos do carro registrados",
+     "texto": "Combustível, aluguel e oficina com data e lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paguei o aluguel semanal do carro.",
+      "zymplo": "Anotado como gasto desta semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Parcela e vencimento avisados",
+     "texto": "Seguro, CNH e parcela do carro, com lembrete pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra da parcela do carro dia cinco.",
+      "zymplo": "Aviso no dia quatro e no dia cinco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Comprovantes guardados",
+     "texto": "Fotos organizadas pro seu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda esse comprovante da oficina.",
+      "zymplo": "Guardado nos seus documentos como comprovante da oficina."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Áreas e trajetos",
+     "texto": "Em breve: ver por onde você rodou."
+    },
+    {
+     "titulo": "Trajetos no mapa",
+     "texto": "Em breve: ver por onde vale a pena rodar."
+    },
+    {
+     "titulo": "Corridas particulares online",
+     "texto": "Em breve: receber pedidos direto do passageiro."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele se conecta aos apps de corrida?",
+     "r": "Não. Você conta quanto recebeu; ele não entra na sua conta do app."
+    },
+    {
+     "p": "Diz qual corrida aceitar?",
+     "r": "Não. Organiza o dinheiro pra você decidir com seus números."
+    },
+    {
+     "p": "Serve pro imposto?",
+     "r": "Guarda comprovantes e totais pro contador; não faz a declaração por você."
+    }
+   ],
+   "cta": "Ver meu lucro real"
+  },
+  "en": {
+   "persona": "Rideshare driver",
+   "titulo": "What the app shows is not what you keep",
+   "bajada": "For app drivers: add up pay from several apps, take out fuel and rent, and see your real profit for the month.",
+   "dolores": [
+    {
+     "titulo": "Profit is a mirage",
+     "texto": "The screen shows plenty, but fuel, washing, car payments and phone still come out."
+    },
+    {
+     "titulo": "Several apps, nothing together",
+     "texto": "Each pays differently and on different days, so adding up eats your Sunday."
+    },
+    {
+     "titulo": "Receipts that vanish",
+     "texto": "For the accountant or a payout dispute, the slip is already gone."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Earnings and costs together",
+     "texto": "Say what was deposited and send a photo of the receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "One app just paid out this week.",
+      "zymplo": "I will log it as this week’s income. Confirm?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Your month minus costs",
+     "texto": "The app shows what is left and where it went.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I keep this month?",
+      "zymplo": "Here is income minus costs; details are in reports."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Car costs recorded",
+     "texto": "Fuel, rental and workshop with date and place.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I paid the weekly car rental.",
+      "zymplo": "Logged as this week’s cost."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Payments and dates flagged",
+     "texto": "Insurance, licence and car instalment with reminders to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me of the car instalment on the fifth.",
+      "zymplo": "I will remind you on the fourth and the fifth."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Receipts kept",
+     "texto": "Photos tidy for your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save this workshop receipt.",
+      "zymplo": "Saved in your documents as the workshop receipt."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Areas and routes",
+     "texto": "Coming: see where you drove."
+    },
+    {
+     "titulo": "Routes on a map",
+     "texto": "Coming: see where it pays to drive."
+    },
+    {
+     "titulo": "Direct ride requests",
+     "texto": "Coming: get requests straight from riders."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it connect to ride apps?",
+     "r": "No. You tell it what you were paid; it does not access your app account."
+    },
+    {
+     "p": "Will it say which ride to take?",
+     "r": "No. It organises the money so you decide from your own numbers."
+    },
+    {
+     "p": "Is it useful for tax?",
+     "r": "It keeps receipts and totals for your accountant; it does not file for you."
+    }
+   ],
+   "cta": "See my real profit"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien maneja por aplicación: sumá ingresos de varias apps, restá nafta y alquiler y mirá tu ganancia real del mes.",
+  "resuelve": [
+   {
+    "texto": "Contá por audio lo que te depositaron y mandá la foto del ticket.",
+    "ejemplo": {
+     "zymplo": "Lo anoto como ingreso de esta semana. ¿Confirmás?"
+    }
+   },
+   {},
+   {},
+   {
+    "texto": "Seguro, licencia y cuota del auto, con recordatorio para vos.",
+    "ejemplo": {
+     "persona": "Recordame la cuota del auto el día cinco."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá este comprobante del taller."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Vos le decís lo que te pagaron; no entra a tu cuenta de la app."
+   },
+   {},
+   {
+    "r": "Guardá comprobantes y totales para tu contador; no hace la declaración por vos."
+   }
+  ]
+ }
+}

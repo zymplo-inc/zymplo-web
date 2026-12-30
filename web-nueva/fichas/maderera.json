@@ -1,0 +1,402 @@
+{
+ "id": "maderera",
+ "textos": {
+  "es": {
+   "persona": "maderero",
+   "titulo": "Pedidos de madera, cuentas de obra y compras sin papelitos",
+   "bajada": "Para madererías: lo que lleva cada carpintero u obra, lo que falta cobrar y las entregas agendadas.",
+   "dolores": [
+    {
+     "titulo": "Cuentas por obra",
+     "texto": "El mismo arquitecto tiene tres obras abiertas y todo termina en una sola libreta."
+    },
+    {
+     "titulo": "Entregas que se pisan",
+     "texto": "El camión sale con una carga y el otro cliente jura que era para hoy."
+    },
+    {
+     "titulo": "Medidas anotadas en cartón",
+     "texto": "Tirantes, tablas, placas. El pedido se escribe en cualquier lado y se pierde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Cada venta con su detalle",
+     "texto": "Desde el navegador, con cliente, obra y lo que se llevó.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Venta a Ferreira, obra del barrio norte: tirantes y machimbre.",
+      "zymplo": "Venta registrada a Ferreira con la nota de la obra del barrio norte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos de carpinteros y obras",
+     "texto": "Ves lo abierto de cada uno y mandas el mensaje desde tu número.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto tiene pendiente Ferreira?",
+      "zymplo": "Te muestro lo pendiente de Ferreira. ¿Preparo el mensaje de cobro?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas agendadas",
+     "texto": "Día, dirección y carga, dictados en un audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El jueves entregamos placas en lo de Campos.",
+      "zymplo": "Agendado el jueves: entrega de placas en lo de Campos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Aserraderos y proveedores",
+     "texto": "Quién te provee pino, quién eucalipto y sus contactos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda al aserradero Ríos como proveedor de pino.",
+      "zymplo": "Guardado el aserradero Ríos como proveedor de pino."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cargas que entran",
+     "texto": "Cada camión recibido queda como compra.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Foto del remito del camión de eucalipto.",
+      "zymplo": "Compra de eucalipto registrada con la foto del remito."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Existencias por medida",
+     "texto": "En camino: saber cuántas piezas quedan de cada escuadría.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Quedan tirantes largos?",
+      "zymplo": "El control de existencias está en camino. Hoy ves las ventas y compras cargadas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotizar la lista de la obra",
+     "texto": "En camino: armar el presupuesto con medidas y mandarlo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Cotiza esta lista para Campos.",
+      "zymplo": "El presupuesto está en camino. Hoy puedo guardar la lista como documento."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Seguir el camión",
+     "texto": "En camino: saber qué cargas salieron y cuáles llegaron."
+    },
+    {
+     "titulo": "Pedidos por enlace",
+     "texto": "En camino: el carpintero arma su pedido desde el celular."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Convierte pies a metros?",
+     "r": "No. Se anota como tú lo dices."
+    },
+    {
+     "p": "¿El vendedor del mostrador puede usarlo?",
+     "r": "Las ventas se ven en el navegador. Los permisos para varias personas están en camino."
+    },
+    {
+     "p": "¿Sirve para factura o nota?",
+     "r": "Donde está disponible según el país, sí."
+    }
+   ],
+   "cta": "Ordenar mi maderería por WhatsApp"
+  },
+  "pt": {
+   "persona": "madeireiro",
+   "titulo": "Pedido de madeira, conta de obra e compra sem papelzinho",
+   "bajada": "Pra madeireiras: o que cada marceneiro ou obra levou, o que falta receber e as entregas marcadas.",
+   "dolores": [
+    {
+     "titulo": "Conta por obra",
+     "texto": "O mesmo arquiteto tem três obras abertas e tudo vai num caderno só."
+    },
+    {
+     "titulo": "Entrega que se atropela",
+     "texto": "O caminhão sai com uma carga e o outro cliente jura que era pra hoje."
+    },
+    {
+     "titulo": "Medida anotada em papelão",
+     "texto": "Viga, tábua, chapa. O pedido é escrito em qualquer canto e some."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Cada venda com detalhe",
+     "texto": "No navegador, com cliente, obra e o que saiu.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Venda pro Ferreira, obra do bairro norte: viga e forro.",
+      "zymplo": "Venda registrada pro Ferreira com a observação da obra do bairro norte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo de marceneiro e obra",
+     "texto": "Você vê o que está em aberto e manda a mensagem do seu número.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que o Ferreira tem em aberto?",
+      "zymplo": "Te mostro o que o Ferreira deve. Preparo a mensagem de cobrança?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas marcadas",
+     "texto": "Dia, endereço e carga, ditados num áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quinta a gente entrega as chapas no Campos.",
+      "zymplo": "Marcado quinta: entrega de chapas no Campos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Serrarias e fornecedores",
+     "texto": "Quem fornece pinus, quem fornece eucalipto e os contatos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda a serraria Rios como fornecedora de pinus.",
+      "zymplo": "Guardei a serraria Rios como fornecedora de pinus."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Carga que chega",
+     "texto": "Cada caminhão recebido vira compra.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Foto do romaneio do caminhão de eucalipto.",
+      "zymplo": "Compra de eucalipto registrada com a foto do romaneio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque por medida",
+     "texto": "Em breve: saber quantas peças restam de cada bitola.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ainda tem viga comprida?",
+      "zymplo": "O controle de estoque está a caminho. Hoje você vê vendas e compras lançadas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçar a lista da obra",
+     "texto": "Em breve: montar o orçamento com as medidas e enviar.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Orça essa lista pro Campos.",
+      "zymplo": "O orçamento está a caminho. Hoje posso guardar a lista como documento."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Acompanhar o caminhão",
+     "texto": "Em breve: saber o que saiu e o que chegou."
+    },
+    {
+     "titulo": "Pedidos por link",
+     "texto": "Em breve: o marceneiro monta o pedido no celular."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Converte metro cúbico?",
+     "r": "Não. Ele anota do jeito que você fala."
+    },
+    {
+     "p": "O vendedor do balcão pode usar?",
+     "r": "As vendas aparecem no navegador. Permissões pra várias pessoas estão a caminho."
+    },
+    {
+     "p": "Serve pra nota?",
+     "r": "Onde estiver disponível no país, sim."
+    }
+   ],
+   "cta": "Organizar minha madeireira pelo WhatsApp"
+  },
+  "en": {
+   "persona": "lumber yard owner",
+   "titulo": "Lumber orders, job accounts and purchases without scraps of paper",
+   "bajada": "For lumber yards: what each carpenter or site took, what is still owed and deliveries on the calendar.",
+   "dolores": [
+    {
+     "titulo": "Accounts per job",
+     "texto": "One builder has three open sites and it all ends up in one notebook."
+    },
+    {
+     "titulo": "Deliveries collide",
+     "texto": "The truck leaves with one load and another client swears theirs was today."
+    },
+    {
+     "titulo": "Sizes scrawled on cardboard",
+     "texto": "Beams, boards, sheets. Orders get written anywhere and vanish."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Every sale with detail",
+     "texto": "In the browser, with client, job site and items.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Sale to Ferreira, north side job: beams and paneling.",
+      "zymplo": "Sale to Ferreira recorded with the north side job note."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Carpenter and job balances",
+     "texto": "See what is open and send the message from your number.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What does Ferreira still owe?",
+      "zymplo": "Here is Ferreira open balance. Shall I draft the payment message?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries booked",
+     "texto": "Day, address and load, said in one voice note.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Thursday we deliver boards to Campos.",
+      "zymplo": "Booked Thursday: board delivery to Campos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Mills and suppliers",
+     "texto": "Who supplies pine, who eucalyptus, with contacts.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Save Rios sawmill as pine supplier.",
+      "zymplo": "Rios sawmill saved as a pine supplier."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Incoming loads",
+     "texto": "Each truck received is saved as a purchase.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Photo of the eucalyptus truck slip.",
+      "zymplo": "Eucalyptus purchase recorded with the slip photo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock by size",
+     "texto": "Coming: pieces left in each dimension.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Any long beams left?",
+      "zymplo": "Stock tracking is coming. Today you see the sales and purchases logged."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Quote a cut list",
+     "texto": "Coming: build a quote with sizes and send it.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quote this list for Campos.",
+      "zymplo": "Quoting is coming. Today I can save the list as a document."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Follow the truck",
+     "texto": "Coming: see which loads left and which arrived."
+    },
+    {
+     "titulo": "Orders by link",
+     "texto": "Coming: carpenters build their order on their phone."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it convert board feet?",
+     "r": "No. It notes things as you say them."
+    },
+    {
+     "p": "Can my counter staff use it?",
+     "r": "Sales show in the browser. Permissions for several people are coming."
+    },
+    {
+     "p": "Can it do invoices?",
+     "r": "Where available in your country, yes."
+    }
+   ],
+   "cta": "Organize my lumber yard on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {
+    "texto": "Ves lo abierto de cada uno y mandás el mensaje desde tu número."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá al aserradero Ríos como proveedor de pino."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cotizá esta lista para Campos."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Se anota como vos lo decís."
+   },
+   {},
+   {}
+  ]
+ }
+}

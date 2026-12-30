@@ -1,0 +1,475 @@
+{
+ "id": "relojeria",
+ "textos": {
+  "es": {
+   "persona": "relojero o relojera",
+   "titulo": "Cada reloj que entra, con su dueño, su falta y su saldo",
+   "bajada": "Para quien repara relojes: pilas, mallas, mecanismos, repuestos pedidos y cobros anotados desde la mesa de trabajo.",
+   "dolores": [
+    {
+     "titulo": "Piezas chicas, dudas grandes",
+     "texto": "Relojes parecidos en bandejas. Confundir dueño es lo último que quieres."
+    },
+    {
+     "titulo": "Repuestos con demora",
+     "texto": "El mecanismo se encarga afuera y pasan semanas hasta saber algo."
+    },
+    {
+     "titulo": "Herencias y valor sentimental",
+     "texto": "El cliente pregunta seguido por el reloj de su abuelo y necesitas responder con certeza."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo registrado de cada cliente",
+     "texto": "Pregunta qué compromisos y cobros hay de alguien.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo anotado de Octavio?",
+      "zymplo": "La entrega del sábado y el saldo por el cambio de mecanismo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fotos de ingreso",
+     "texto": "Manda una foto del reloj como llegó y queda guardada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la foto del reloj de Octavio con el vidrio rayado",
+      "zymplo": "Guardada en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Banco de trabajo",
+     "texto": "Anota limpieza, cambio de malla o pila y márcalo hecho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota cambiar la pila del reloj de Nora",
+      "zymplo": "Tarea anotada: pila del reloj de Nora."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pedidos al proveedor",
+     "texto": "Zymplo te avisa a ti para consultar el repuesto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el lunes preguntar por el mecanismo de Octavio",
+      "zymplo": "El lunes te aviso: mecanismo de Octavio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos pendientes",
+     "texto": "Anota lo que falta y pregunta quién te debe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nora paga la malla nueva la semana que viene",
+      "zymplo": "¿Anoto el cobro pendiente de Nora por la malla?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Consultas de vidriera",
+     "texto": "Guarda quién preguntó por un arreglo y cómo llegó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vino un señor por la vidriera preguntando por un reloj de péndulo, Álvaro",
+      "zymplo": "Anotado Álvaro como interesado; llegó por la vidriera."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Pronto, orden con la entrega",
+     "texto": "Vas a poder dar un comprobante con estado, accesorios y plazo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Orden para el reloj de Álvaro",
+      "zymplo": "Así se va a ver: orden con estado, accesorios y plazo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "etiquetas",
+     "titulo": "Pronto, etiqueta en cada bandeja",
+     "texto": "Vas a poder marcar cada pieza para no mezclar dueños.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Etiqueta para el reloj de Nora",
+      "zymplo": "Así se va a ver: etiqueta con dueño y trabajo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pilas, mallas y repuestos",
+     "texto": "Pronto vas a poder saber cuántos te quedan."
+    },
+    {
+     "titulo": "Venta de relojes y mallas",
+     "texto": "En camino: cobrar en el mostrador lo que vendes."
+    },
+    {
+     "titulo": "Turnos de tasación",
+     "texto": "Pronto vas a poder ofrecer un horario para mostrar el reloj."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Puedo guardar la foto de cada reloj?",
+     "r": "Sí, como documento. Todavía no hay ficha por reloj."
+    },
+    {
+     "p": "¿Le informa el plazo al cliente?",
+     "r": "No. Zymplo te recuerda a ti y tú le cuentas."
+    },
+    {
+     "p": "¿Puedo exportar mis datos?",
+     "r": "Sí, desde la app."
+    }
+   ],
+   "cta": "Ordenar mi relojería por WhatsApp"
+  },
+  "pt": {
+   "persona": "relojoeiro ou relojoeira",
+   "titulo": "Cada relógio que entra, com dono, pendência e saldo",
+   "bajada": "Pra quem conserta relógio: pilha, pulseira, maquinismo, peça pedida e recebimento anotados direto da bancada.",
+   "dolores": [
+    {
+     "titulo": "Peça pequena, dúvida grande",
+     "texto": "Relógios parecidos nas bandejas. Trocar o dono é o último que você quer."
+    },
+    {
+     "titulo": "Peça que demora",
+     "texto": "O maquinismo é encomendado fora e passam semanas sem notícia."
+    },
+    {
+     "titulo": "Valor de família",
+     "texto": "O cliente pergunta sempre pelo relógio do avô e você precisa responder com certeza."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O registrado de cada cliente",
+     "texto": "Pergunte os compromissos e recebimentos de alguém.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que eu tenho anotado do Otávio?",
+      "zymplo": "A entrega de sábado e o saldo da troca do maquinismo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Foto de entrada",
+     "texto": "Mande a foto do relógio como chegou e fica guardada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a foto do relógio do Otávio com o vidro riscado",
+      "zymplo": "Guardada nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "A bancada",
+     "texto": "Anote limpeza, pulseira ou pilha e marque quando feito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota trocar a pilha do relógio da Nora",
+      "zymplo": "Tarefa anotada: pilha do relógio da Nora."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pedido no fornecedor",
+     "texto": "O Zymplo avisa você pra consultar a peça.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra segunda de perguntar do maquinismo do Otávio",
+      "zymplo": "Segunda eu te aviso: maquinismo do Otávio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo pendente",
+     "texto": "Anote o que falta e pergunte quem deve.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Nora paga a pulseira nova semana que vem",
+      "zymplo": "Anoto o pagamento pendente da Nora pela pulseira?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem parou na vitrine",
+     "texto": "Guarde quem perguntou por conserto e como chegou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Veio um senhor pela vitrine perguntando de relógio de pêndulo, Álvaro",
+      "zymplo": "Álvaro anotado como interessado; chegou pela vitrine."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Em breve, ordem na entrada",
+     "texto": "Você vai poder dar comprovante com estado, acessórios e prazo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ordem do relógio do Álvaro",
+      "zymplo": "Vai aparecer assim: ordem com estado, acessórios e prazo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "etiquetas",
+     "titulo": "Em breve, etiqueta em cada bandeja",
+     "texto": "Você vai poder marcar cada peça pra não misturar donos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Etiqueta do relógio da Nora",
+      "zymplo": "Vai aparecer assim: etiqueta com dono e serviço."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pilha, pulseira e peça",
+     "texto": "Em breve você vai poder saber quantas restam."
+    },
+    {
+     "titulo": "Venda de relógio e pulseira",
+     "texto": "Em breve: receber no balcão o que você vende."
+    },
+    {
+     "titulo": "Horário de avaliação",
+     "texto": "Em breve você vai poder oferecer um horário pra mostrar o relógio."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Posso guardar foto de cada relógio?",
+     "r": "Pode, como documento. Ficha por relógio ainda não tem."
+    },
+    {
+     "p": "Avisa o prazo pro cliente?",
+     "r": "Não. O Zymplo lembra você, e você conta."
+    },
+    {
+     "p": "Dá pra exportar os dados?",
+     "r": "Dá, pelo app."
+    }
+   ],
+   "cta": "Organizar minha relojoaria no zap"
+  },
+  "en": {
+   "persona": "watchmaker",
+   "titulo": "Every watch that comes in, with owner, pending work and balance",
+   "bajada": "For watch repair: batteries, straps, movements, parts on order and payments noted right from the bench.",
+   "dolores": [
+    {
+     "titulo": "Tiny parts, big doubts",
+     "texto": "Look-alike watches in trays. Mixing up owners is the last thing you want."
+    },
+    {
+     "titulo": "Slow parts",
+     "texto": "A movement is ordered from elsewhere and weeks go by with no news."
+    },
+    {
+     "titulo": "Family heirlooms",
+     "texto": "A customer keeps asking about grandpa's watch and you need to answer with certainty."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What's on record per customer",
+     "texto": "Ask about someone's appointments and payments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Octavio?",
+      "zymplo": "Saturday's handover and the balance for the movement swap."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Intake photos",
+     "texto": "Send a photo of the watch as it arrived and it's saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the photo of Octavio's watch with the scratched glass",
+      "zymplo": "Saved in your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "The bench",
+     "texto": "Note cleaning, strap or battery jobs and tick them off.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note to replace the battery in Nora's watch",
+      "zymplo": "Task saved: battery for Nora's watch."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Supplier orders",
+     "texto": "Zymplo reminds you to check on the part.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Monday to ask about Octavio's movement",
+      "zymplo": "On Monday I'll remind you: Octavio's movement."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balances due",
+     "texto": "Log what's left and ask who owes you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nora pays for the new strap next week",
+      "zymplo": "Shall I record Nora's pending payment for the strap?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Window shoppers who asked",
+     "texto": "Save who asked about a repair and how they found you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A man came in from the window asking about a pendulum clock, Alvaro",
+      "zymplo": "Alvaro saved as a lead; he came from the window."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Coming soon, an intake order",
+     "texto": "You'll be able to hand out a slip with condition, accessories and timing.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Order for Alvaro's clock",
+      "zymplo": "Here's how it will look: an order with condition, accessories and timing."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "etiquetas",
+     "titulo": "Coming soon, tray labels",
+     "texto": "You'll be able to tag each piece so owners don't mix.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Label for Nora's watch",
+      "zymplo": "Here's how it will look: a label with owner and job."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Batteries, straps and parts",
+     "texto": "Soon you'll be able to know how many are left."
+    },
+    {
+     "titulo": "Watch and strap sales",
+     "texto": "Coming soon: take payment at the counter for what you sell."
+    },
+    {
+     "titulo": "Appraisal slots",
+     "texto": "Soon you'll be able to offer a time to show the watch."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I keep a photo of each watch?",
+     "r": "Yes, as a document. There's no per-watch card yet."
+    },
+    {
+     "p": "Does it tell customers the timing?",
+     "r": "No. Zymplo reminds you and you tell them."
+    },
+    {
+     "p": "Can I export my data?",
+     "r": "Yes, from the app."
+    }
+   ],
+   "cta": "Organize my watch shop on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Relojes parecidos en bandejas. Confundir dueño es lo último que querés."
+   },
+   {},
+   {
+    "texto": "El cliente pregunta seguido por el reloj de su abuelo y necesitás responder con certeza."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Preguntá qué compromisos y cobros hay de alguien."
+   },
+   {
+    "texto": "Mandá una foto del reloj como llegó y queda guardada.",
+    "ejemplo": {
+     "persona": "Guardá la foto del reloj de Octavio con el vidrio rayado"
+    }
+   },
+   {
+    "texto": "Anotá limpieza, cambio de malla o pila y marcalo hecho.",
+    "ejemplo": {
+     "persona": "Anotá cambiar la pila del reloj de Nora"
+    }
+   },
+   {
+    "texto": "Zymplo te avisa a vos para consultar el repuesto.",
+    "ejemplo": {
+     "persona": "Recordame el lunes preguntar por el mecanismo de Octavio"
+    }
+   },
+   {
+    "texto": "Anotá lo que falta y preguntá quién te debe."
+   },
+   {
+    "texto": "Guardá quién preguntó por un arreglo y cómo llegó."
+   },
+   {},
+   {}
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "En camino: cobrar en el mostrador lo que vendés."
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Zymplo te recuerda a vos y vos le contás."
+   },
+   {}
+  ]
+ }
+}

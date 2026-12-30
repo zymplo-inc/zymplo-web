@@ -1,0 +1,427 @@
+{
+ "id": "logistica",
+ "textos": {
+  "es": {
+   "persona": "Responsable de una operación logística",
+   "titulo": "Que cada despacho tenga dueño, papel y cobro",
+   "bajada": "Para operadores logísticos chicos: tareas repartidas, comprobantes a mano y números del mes sin armar planillas a la noche.",
+   "dolores": [
+    {
+     "titulo": "La operación vive en la cabeza de uno",
+     "texto": "Si esa persona falta, nadie sabe qué salió ni qué quedó en el depósito."
+    },
+    {
+     "titulo": "Reclamos sin respaldo",
+     "texto": "El cliente dice que no recibió y el comprobante firmado está en el bolsillo de alguien."
+    },
+    {
+     "titulo": "Planillas que nunca coinciden",
+     "texto": "Despacho anota una cosa, cobranzas otra y el cierre de mes se vuelve una investigación."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Cada despacho con responsable",
+     "texto": "Crea la tarea de preparar, retirar o entregar y sigue qué falta.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Crea tarea: preparar el pedido de la ferretería para Mateo.",
+      "zymplo": "Tarea creada para Mateo. La ves pendiente hasta que la cierre."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes en un vistazo",
+     "texto": "Ingresos, gastos y movimiento del mes, en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame el mes.",
+      "zymplo": "Aquí van las entradas y salidas del mes. El detalle está en reportes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Servicios vendidos con su cliente",
+     "texto": "Registra lo que se facturó a cada cuenta en ZyBiz.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Registra el servicio de almacenaje de la distribuidora.",
+      "zymplo": "Registrado en la cuenta de la distribuidora. ¿Anoto también el cobro?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Comprobantes de entrega guardados",
+     "texto": "La foto del remito firmado queda archivada para responder reclamos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la foto del remito firmado de la ferretería.",
+      "zymplo": "Guardado con el nombre de la ferretería y la fecha de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Clientes y choferes en la misma bandeja",
+     "texto": "El equipo responde desde un lugar, con notas y el historial al pasar el caso.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Qué pasó con el reclamo de la farmacia?",
+      "zymplo": "Hay una nota de Ana: se revisa el remito y se responde hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Mercadería en depósito, en camino",
+     "texto": "En camino: saber qué entró y salió de cada cliente.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántas cajas quedan de la farmacia?",
+      "zymplo": "El control de existencias está en camino. Hoy puedo guardar el remito como respaldo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Recorridos sobre el mapa, en camino",
+     "texto": "En camino: ordenar la última milla en ZyMAP.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Arma la ruta de la tarde.",
+      "zymplo": "El armado de rutas está en camino. Te dejo las entregas pendientes en lista."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Unidades en el mapa",
+     "texto": "En camino: ver dónde va cada vehículo."
+    },
+    {
+     "titulo": "Seguimiento de entregas",
+     "texto": "En camino: estado de cada envío y prueba de entrega."
+    },
+    {
+     "titulo": "Pedidos de clientes en línea",
+     "texto": "En camino: que cada cliente cargue su envío."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para un equipo chico?",
+     "r": "Sí. Las tareas y la bandeja de ZyChat reparten el trabajo; el dueño ve los números."
+    },
+    {
+     "p": "¿Se conecta con lo que ya usamos?",
+     "r": "Hay algunas integraciones de pagos; una conexión abierta para tus herramientas todavía no."
+    },
+    {
+     "p": "¿Manejan stock?",
+     "r": "Aún no como control de depósito. Viene en camino."
+    }
+   ],
+   "cta": "Ordenar mi operación"
+  },
+  "pt": {
+   "persona": "Responsável por uma operação de logística",
+   "titulo": "Cada despacho com responsável, comprovante e cobrança",
+   "bajada": "Pra operadores de logística pequenos: tarefas divididas, comprovante na mão e números do mês sem planilha de madrugada.",
+   "dolores": [
+    {
+     "titulo": "A operação mora na cabeça de um só",
+     "texto": "Se essa pessoa falta, ninguém sabe o que saiu nem o que ficou no galpão."
+    },
+    {
+     "titulo": "Reclamação sem prova",
+     "texto": "O cliente diz que não recebeu e o canhoto assinado tá no bolso de alguém."
+    },
+    {
+     "titulo": "Planilha que nunca bate",
+     "texto": "A expedição anota uma coisa, o financeiro outra, e fechar o mês vira investigação."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Cada despacho com dono",
+     "texto": "Crie a tarefa de separar, retirar ou entregar e acompanhe o que falta.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Cria tarefa: separar o pedido da ferragem pro Mateus.",
+      "zymplo": "Tarefa criada pro Mateus. Fica pendente até ele fechar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês num olhar",
+     "texto": "Entradas, saídas e movimento do mês, no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra o mês.",
+      "zymplo": "Aqui estão as entradas e saídas do mês. O detalhe fica nos relatórios."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Serviço vendido com cliente",
+     "texto": "Registre o que foi cobrado de cada conta no ZyBiz.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Registra a armazenagem da distribuidora.",
+      "zymplo": "Registrado na conta da distribuidora. Anoto o recebimento também?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Comprovante de entrega guardado",
+     "texto": "A foto do canhoto assinado fica arquivada pra responder reclamação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a foto do canhoto assinado da ferragem.",
+      "zymplo": "Guardado com o nome da ferragem e a data de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Cliente e motorista na mesma caixa",
+     "texto": "A equipe responde de um lugar, com notas e histórico quando passa o caso.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "O que aconteceu com a reclamação da farmácia?",
+      "zymplo": "Tem uma nota da Ana: conferir o canhoto e responder hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Mercadoria no galpão, em breve",
+     "texto": "Em breve: saber o que entrou e saiu de cada cliente.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantas caixas sobraram da farmácia?",
+      "zymplo": "O controle de estoque está a caminho. Hoje posso guardar o canhoto como apoio."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Rota no mapa, a caminho",
+     "texto": "Em breve: organizar a última milha no ZyMAP.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Monta a rota da tarde.",
+      "zymplo": "A montagem de rota está a caminho. Te deixo a lista de entregas pendentes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Veículos no mapa",
+     "texto": "Em breve: ver onde cada carro está."
+    },
+    {
+     "titulo": "Acompanhar entregas",
+     "texto": "Em breve: status de cada envio e comprovante de entrega."
+    },
+    {
+     "titulo": "Pedidos dos clientes online",
+     "texto": "Em breve: cada cliente registra o próprio envio."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra equipe pequena?",
+     "r": "Serve. Tarefas e caixa do ZyChat dividem o trabalho; o dono vê os números."
+    },
+    {
+     "p": "Conecta com o que a gente já usa?",
+     "r": "Tem algumas integrações de pagamento; conexão aberta pras suas ferramentas ainda não."
+    },
+    {
+     "p": "Controla estoque?",
+     "r": "Ainda não como controle de galpão. Está a caminho."
+    }
+   ],
+   "cta": "Organizar minha operação"
+  },
+  "en": {
+   "persona": "Logistics operation lead",
+   "titulo": "Every dispatch with an owner, a slip and a payment",
+   "bajada": "For small logistics operators: shared tasks, proof at hand and monthly numbers without late-night spreadsheets.",
+   "dolores": [
+    {
+     "titulo": "The operation lives in one head",
+     "texto": "If that person is out, nobody knows what left or what stayed in the warehouse."
+    },
+    {
+     "titulo": "Complaints with no proof",
+     "texto": "The client says it never arrived and the signed slip is in someone’s pocket."
+    },
+    {
+     "titulo": "Sheets that never match",
+     "texto": "Dispatch writes one thing, billing another, and month end turns into detective work."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Every dispatch has an owner",
+     "texto": "Create a task to pack, collect or deliver and follow what is left.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Create a task: pack the hardware store order for Matt.",
+      "zymplo": "Task created for Matt. It stays open until he closes it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The month at a glance",
+     "texto": "Money in, money out and activity, in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me the month.",
+      "zymplo": "Here are this month’s ins and outs. Details are in reports."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Services sold per client",
+     "texto": "Record what was charged to each account in ZyBiz.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Record the storage service for the distributor.",
+      "zymplo": "Recorded on the distributor’s account. Log the payment too?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Proof of delivery kept",
+     "texto": "A photo of the signed slip is filed to answer complaints.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the signed slip from the hardware store.",
+      "zymplo": "Saved under the hardware store with today’s date."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Clients and drivers in a shared inbox",
+     "texto": "The team replies from one place, with notes and history when handing over.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "What happened with the pharmacy complaint?",
+      "zymplo": "Ana’s note: check the slip and reply today."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Goods in storage, coming",
+     "texto": "Coming: know what came in and left for each client.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many pharmacy boxes are left?",
+      "zymplo": "Stock control is coming. Today I can keep the slip as proof."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Routes on a map, coming",
+     "texto": "Coming: sequence the last mile in ZyMAP.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Build the afternoon route.",
+      "zymplo": "Route building is coming. Here is the list of pending drops instead."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Vehicles on a map",
+     "texto": "Coming: see where each vehicle is."
+    },
+    {
+     "titulo": "Delivery tracking",
+     "texto": "Coming: status per shipment and proof of delivery."
+    },
+    {
+     "titulo": "Online client orders",
+     "texto": "Coming: each client submits a shipment."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it fit a small team?",
+     "r": "Yes. Tasks and the ZyChat inbox split the work; the owner sees the numbers."
+    },
+    {
+     "p": "Does it connect with our tools?",
+     "r": "There are some payment integrations; an open connection for your tools is not there yet."
+    },
+    {
+     "p": "Does it track stock?",
+     "r": "Not yet as warehouse control. That is coming."
+    }
+   ],
+   "cta": "Organise my operation"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Creá la tarea de preparar, retirar o entregar y seguí qué falta.",
+    "ejemplo": {
+     "persona": "Creá tarea: preparar el pedido de la ferretería para Mateo."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame el mes."
+    }
+   },
+   {
+    "texto": "Registrá lo que se facturó a cada cuenta en ZyBiz.",
+    "ejemplo": {
+     "persona": "Registrá el servicio de almacenaje de la distribuidora."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá la foto del remito firmado de la ferretería."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Armá la ruta de la tarde."
+    }
+   }
+  ]
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "lo que se facturó a cada cuenta",
+    "lo que se vendió a cada cuenta"
+   ]
+  ]
+ }
+}

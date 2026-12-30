@@ -1,0 +1,430 @@
+{
+ "id": "excavaciones-pozos-y-demoliciones",
+ "textos": {
+  "es": {
+   "persona": "excavador",
+   "titulo": "Del pozo a la demolición, sin perder horas ni gastos",
+   "bajada": "Anota por WhatsApp obras, combustible y pendientes desde la máquina, y sigue lo que te falta cobrar.",
+   "dolores": [
+    {
+     "titulo": "Las horas se discuten",
+     "texto": "La máquina trabajó toda la tarde y al cobrar nadie coincide en cuánto fue."
+    },
+    {
+     "titulo": "Trabajo extra de palabra",
+     "texto": "Aparece roca, hay más escombro o un caño escondido, y nada queda escrito."
+    },
+    {
+     "titulo": "Gasoil y fletes sueltos",
+     "texto": "Combustible, viajes de camión y arreglos se pagan en obra y se olvidan."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Gasoil, fletes y arreglos",
+     "texto": "Registra cada gasto en el momento; la foto del comprobante también sirve.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cargué la retro y pagué un viaje de escombro",
+      "zymplo": "Dime los montos y registro los dos gastos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Dónde va la máquina",
+     "texto": "Anota cada obra con fecha y hora, y pregunta qué tienes mañana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Miércoles temprano, demolición en lo de Rosa",
+      "zymplo": "Anotado para el miércoles. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Antes de arrancar",
+     "texto": "Pendientes con aviso: pedir el volquete, revisar mangueras, confirmar el camión.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recordarme pedir el volquete el lunes",
+      "zymplo": "Queda como tarea del lunes, con aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar el adelanto",
+     "texto": "Con la deuda anotada, genera QR Pix o enlace para que lo envíes tú. Depende del país y tu cuenta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el enlace del adelanto de Rosa",
+      "zymplo": "Si tu país y cuenta lo permiten, te lo dejo listo para enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que dejó el mes",
+     "texto": "Pide el resumen de lo que entró y salió.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerró el mes?",
+      "zymplo": "Te paso ingresos y gastos registrados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización de la obra",
+     "texto": "Estamos preparando el presupuesto en PDF para mandar antes de mover la máquina.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el presupuesto del pozo para Luis",
+      "zymplo": "Está en camino. Por ahora puedo anotar la visita a Luis."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Parte de obra",
+     "texto": "Estamos preparando la orden con horas, imprevistos y extras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota en la orden que salió piedra",
+      "zymplo": "Las órdenes están en camino. Puedo dejarte una tarea para hablar el extra."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Horas de la cuadrilla",
+     "texto": "En camino: saber quién estuvo en cada obra y cuánto."
+    },
+    {
+     "titulo": "Cuidado de la máquina",
+     "texto": "En camino: seguir servicios según el horómetro."
+    },
+    {
+     "titulo": "Volumen movido",
+     "texto": "En camino: registrar las medidas de cada excavación."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva el horómetro?",
+     "r": "Todavía no. Puedes anotar el trabajo y los gastos de la máquina."
+    },
+    {
+     "p": "¿Calcula el movimiento de suelo?",
+     "r": "No. Sirve para agenda, gastos y cobros."
+    },
+    {
+     "p": "¿Puedo usarlo arriba de la máquina?",
+     "r": "Para y manda un audio por WhatsApp cuando sea seguro hacerlo."
+    }
+   ],
+   "cta": "Anota la próxima obra por audio"
+  },
+  "pt": {
+   "persona": "maquinista de escavação",
+   "titulo": "Do poço à demolição, sem perder horas nem despesas",
+   "bajada": "Anote pelo WhatsApp obras, combustível e pendências direto do canteiro, e acompanhe o que falta receber.",
+   "dolores": [
+    {
+     "titulo": "As horas viram discussão",
+     "texto": "A máquina trabalhou a tarde toda e na hora de cobrar ninguém concorda."
+    },
+    {
+     "titulo": "Extra só de boca",
+     "texto": "Aparece rocha, tem mais entulho ou um cano escondido, e nada fica escrito."
+    },
+    {
+     "titulo": "Diesel e frete soltos",
+     "texto": "Combustível, viagem de caminhão e conserto são pagos na obra e esquecidos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Diesel, fretes e consertos",
+     "texto": "Registre cada gasto na hora; a foto do comprovante também serve.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abasteci a retro e paguei uma viagem de entulho",
+      "zymplo": "Me diz os valores e registro as duas despesas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Pra onde vai a máquina",
+     "texto": "Anote cada obra com data e hora e pergunte o que tem amanhã.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quarta cedo, demolição na casa da Rosa",
+      "zymplo": "Anotado pra quarta. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Antes de ligar a máquina",
+     "texto": "Pendências com aviso: pedir a caçamba, olhar mangueiras, confirmar o caminhão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de pedir a caçamba segunda",
+      "zymplo": "Ficou como tarefa de segunda, com aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar a entrada",
+     "texto": "Com a dívida anotada, gere QR Pix ou link pra você enviar. Depende do país e da sua conta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera o link da entrada da Rosa",
+      "zymplo": "Se seu país e conta permitirem, deixo pronto pra você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que sobrou no mês",
+     "texto": "Peça o resumo do que entrou e saiu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como fechou o mês?",
+      "zymplo": "Te passo receitas e despesas registradas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento da obra",
+     "texto": "Estamos preparando o orçamento em PDF pra mandar antes de levar a máquina.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento do poço pro Luis",
+      "zymplo": "Está a caminho. Por enquanto anoto a visita ao Luis."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Diário do serviço",
+     "texto": "Estamos preparando a ordem com horas, imprevistos e extras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloca na ordem que apareceu pedra",
+      "zymplo": "As ordens estão a caminho. Posso deixar uma tarefa pra acertar o extra."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Horas da equipe",
+     "texto": "A caminho: saber quem esteve em cada obra e por quanto tempo."
+    },
+    {
+     "titulo": "Cuidado da máquina",
+     "texto": "A caminho: acompanhar revisões pelo horímetro."
+    },
+    {
+     "titulo": "Volume movido",
+     "texto": "A caminho: registrar as medidas de cada escavação."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla o horímetro?",
+     "r": "Ainda não. Você anota o serviço e os gastos da máquina."
+    },
+    {
+     "p": "Calcula movimento de terra?",
+     "r": "Não. Serve pra agenda, despesas e cobranças."
+    },
+    {
+     "p": "Dá pra usar em cima da máquina?",
+     "r": "Pare e mande um áudio no WhatsApp quando for seguro."
+    }
+   ],
+   "cta": "Anote a próxima obra por áudio"
+  },
+  "en": {
+   "persona": "excavation contractor",
+   "titulo": "From pit to demolition, without losing hours or costs",
+   "bajada": "Note jobs, fuel and to-dos on WhatsApp straight from the site, and follow what you still have to collect.",
+   "dolores": [
+    {
+     "titulo": "Hours get disputed",
+     "texto": "The machine worked all afternoon and at billing time nobody agrees on how long."
+    },
+    {
+     "titulo": "Extra work by word of mouth",
+     "texto": "Rock turns up, there is more rubble or a hidden pipe, and nothing is written."
+    },
+    {
+     "titulo": "Loose diesel and hauls",
+     "texto": "Fuel, truck trips and repairs get paid on site and forgotten."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Diesel, hauls and repairs",
+     "texto": "Record each cost on the spot; a photo of the receipt works too.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Fuelled the backhoe and paid one rubble haul",
+      "zymplo": "Tell me the amounts and I will record both costs."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Where the machine goes",
+     "texto": "Note each job with date and time, and ask what is on tomorrow.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Wednesday early, demolition at Rosa's",
+      "zymplo": "Noted for Wednesday. I will alert you beforehand."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Before you start",
+     "texto": "To-dos with alerts: order the skip, check hoses, confirm the truck.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to order the skip on Monday",
+      "zymplo": "It is a Monday task, with an alert."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Collect the advance",
+     "texto": "With the debt noted, create a Pix QR or link for you to send. Depends on country and account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create Rosa's advance link",
+      "zymplo": "If your country and account allow it, I will have it ready for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the month left",
+     "texto": "Ask for a summary of money in and out.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did the month close?",
+      "zymplo": "Here are your recorded income and expenses."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Job quote",
+     "texto": "We are preparing PDF quotes to send before moving the machine.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Do the well quote for Luis",
+      "zymplo": "That is on the way. For now I can note the visit to Luis."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Site report",
+     "texto": "We are preparing orders with hours, surprises and extras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put on the order that we hit rock",
+      "zymplo": "Work orders are on the way. I can leave a task to agree the extra."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Crew hours",
+     "texto": "On the way: know who was on each job and for how long."
+    },
+    {
+     "titulo": "Machine care",
+     "texto": "On the way: follow services by hour meter."
+    },
+    {
+     "titulo": "Volume moved",
+     "texto": "On the way: record the measurements of each dig."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track the hour meter?",
+     "r": "Not yet. You can note the job and the machine's costs."
+    },
+    {
+     "p": "Does it calculate earthworks?",
+     "r": "No. It is for scheduling, costs and collections."
+    },
+    {
+     "p": "Can I use it from the cab?",
+     "r": "Stop and send a WhatsApp audio when it is safe to do so."
+    }
+   ],
+   "cta": "Note your next job by audio"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá por WhatsApp obras, combustible y pendientes desde la máquina, y seguí lo que te falta cobrar.",
+  "resuelve": [
+   {
+    "texto": "Registrá cada gasto en el momento; la foto del comprobante también sirve.",
+    "ejemplo": {
+     "zymplo": "Decime los montos y registro los dos gastos."
+    }
+   },
+   {
+    "texto": "Anotá cada obra con fecha y hora, y preguntá qué tenés mañana."
+   },
+   {},
+   {
+    "texto": "Con la deuda anotada, generá QR Pix o enlace para que lo envíes vos. Depende del país y tu cuenta.",
+    "ejemplo": {
+     "persona": "Generá el enlace del adelanto de Rosa"
+    }
+   },
+   {
+    "texto": "Pedí el resumen de lo que entró y salió."
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé el presupuesto del pozo para Luis"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá en la orden que salió piedra"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Podés anotar el trabajo y los gastos de la máquina."
+   },
+   {},
+   {
+    "r": "Pará y mandá un audio por WhatsApp cuando sea seguro hacerlo."
+   }
+  ],
+  "cta": "Anotá la próxima obra por audio"
+ }
+}

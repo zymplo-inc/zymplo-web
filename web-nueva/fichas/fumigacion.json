@@ -1,0 +1,393 @@
+{
+ "id": "fumigacion",
+ "textos": {
+  "es": {
+   "persona": "fumigador o fumigadora",
+   "titulo": "Recuerda qué local toca volver a fumigar y ten tus papeles juntos",
+   "bajada": "Para quien controla plagas: visitas, refuerzos, productos y cobros anotados por WhatsApp, entre una aplicación y otra.",
+   "dolores": [
+    {
+     "titulo": "El refuerzo que se pasa",
+     "texto": "Quedaste en volver al restaurante el mes siguiente. Si no hay aviso, la fecha se escapa."
+    },
+    {
+     "titulo": "Certificados desparramados",
+     "texto": "Constancias, fichas de producto y fotos del chat: cuando las piden, toca buscar."
+    },
+    {
+     "titulo": "Cobros de empresas y de casas",
+     "texto": "La casa paga al terminar; el comercio paga días después. Mezclarlo confunde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "El aviso para el próximo refuerzo",
+     "texto": "Pide un aviso para la fecha de revisión y Zymplo te lo recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el 15 volver a la panadería de Rosa por las cucarachas",
+      "zymplo": "El 15 te aviso: revisión en la panadería de Rosa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Aplicaciones con hora",
+     "texto": "Anota cada visita con dirección y plaga; las que se repiten quedan solas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota el sábado a las 7 desratización del depósito de Héctor",
+      "zymplo": "Anotado: sábado a las 7, desratización del depósito de Héctor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué quedó con cada local",
+     "texto": "Pregunta qué compromisos y cobros hay de un cliente antes de llegar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo registrado de la panadería de Rosa?",
+      "zymplo": "La revisión del 15 y el cobro de la última aplicación."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papeles guardados al mandarlos",
+     "texto": "Manda constancias y fichas de producto por WhatsApp y quedan en tus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la ficha del gel para cucarachas",
+      "zymplo": "Guardada en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién falta pagar",
+     "texto": "Anota el cobro, márcalo pagado y pregunta quién te debe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe?",
+      "zymplo": "El depósito de Héctor tiene un cobro pendiente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu nota para el comercio",
+     "texto": "Según tu país, puedes emitir tu factura o nota desde Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la nota de la panadería de Rosa",
+      "zymplo": "Según tu país, preparo la nota de la panadería de Rosa para que la revises."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Pronto, la orden de cada aplicación",
+     "texto": "Vas a poder registrar zona tratada, producto usado y observaciones por trabajo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Orden para el depósito de Héctor: cebaderos en la entrada",
+      "zymplo": "Así se va a ver: orden con cliente, zona, producto y notas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "¿Zymplo guarda la constancia y avisa cuando vence?",
+     "r": "Guarda el archivo que mandes, pero no controla vencimientos solo. Para eso, pide un recordatorio."
+    },
+    {
+     "p": "¿Puedo anotar trabajos que se repiten?",
+     "r": "Sí, la agenda permite repetirlos."
+    },
+    {
+     "p": "¿Se lo manda al cliente?",
+     "r": "No. Todo aviso es para ti."
+    }
+   ],
+   "cta": "Ordenar mis fumigaciones por WhatsApp"
+  },
+  "pt": {
+   "persona": "dedetizador ou dedetizadora",
+   "titulo": "Lembre qual local precisa de reforço e tenha os papéis juntos",
+   "bajada": "Pra quem faz controle de pragas: visitas, reforços, produtos e recebimentos anotados pelo WhatsApp, entre uma aplicação e outra.",
+   "dolores": [
+    {
+     "titulo": "Reforço que passa da data",
+     "texto": "Você combinou voltar no restaurante no mês seguinte. Sem aviso, a data escapa."
+    },
+    {
+     "titulo": "Certificado espalhado",
+     "texto": "Comprovante, ficha de produto e foto no chat: quando pedem, é hora de caçar."
+    },
+    {
+     "titulo": "Empresa e casa pagam diferente",
+     "texto": "A casa paga na hora; o comércio paga dias depois. Misturado, confunde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso pro próximo reforço",
+     "texto": "Peça um aviso na data da revisão e o Zymplo lembra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra dia 15 de voltar na padaria da Rosa por causa das baratas",
+      "zymplo": "Dia 15 eu te aviso: revisão na padaria da Rosa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Aplicação com horário",
+     "texto": "Anote cada visita com endereço e praga; as que se repetem ficam sozinhas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca sábado às 7 desratização no depósito do Heitor",
+      "zymplo": "Marcado: sábado às 7, desratização no depósito do Heitor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que ficou com cada local",
+     "texto": "Antes de chegar, pergunte o que tem de compromisso e pagamento daquele cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que eu tenho da padaria da Rosa?",
+      "zymplo": "A revisão do dia 15 e o recebimento da última aplicação."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papel guardado na hora",
+     "texto": "Mande certificado e ficha de produto pelo WhatsApp e ficam nos seus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a ficha do gel de barata",
+      "zymplo": "Guardada nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem falta pagar",
+     "texto": "Anote o recebimento, marque como pago e pergunte quem deve.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá me devendo?",
+      "zymplo": "O depósito do Heitor tem um pagamento pendente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota pro comércio",
+     "texto": "Dependendo do seu país, você emite sua nota pelo Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota da padaria da Rosa",
+      "zymplo": "Dependendo do seu país, preparo a nota da padaria da Rosa pra você conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Em breve, a ordem de cada aplicação",
+     "texto": "Você vai poder registrar área tratada, produto usado e observações de cada serviço.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ordem do depósito do Heitor: porta-isca na entrada",
+      "zymplo": "Vai aparecer assim: ordem com cliente, área, produto e observações."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "O Zymplo guarda o certificado e avisa quando vence?",
+     "r": "Guarda o arquivo que você mandar, mas não controla vencimento sozinho. Pra isso, peça um lembrete."
+    },
+    {
+     "p": "Posso anotar serviço que se repete?",
+     "r": "Pode, a agenda deixa repetir."
+    },
+    {
+     "p": "O aviso vai pro cliente?",
+     "r": "Não. Todo aviso é pra você."
+    }
+   ],
+   "cta": "Organizar minhas dedetizações no zap"
+  },
+  "en": {
+   "persona": "pest control technician",
+   "titulo": "Know which site is due for follow-up and keep your paperwork close",
+   "bajada": "For pest control work: visits, follow-ups, products and payments noted on WhatsApp between one treatment and the next.",
+   "dolores": [
+    {
+     "titulo": "The follow-up that slips",
+     "texto": "You promised to return to the restaurant next month. With no nudge, the date passes."
+    },
+    {
+     "titulo": "Certificates everywhere",
+     "texto": "Proofs, product sheets and chat photos: when someone asks, you go hunting."
+    },
+    {
+     "titulo": "Homes and businesses pay differently",
+     "texto": "A home pays on the spot; a shop pays days later. Mixed up, it's confusing."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "A nudge for the next follow-up",
+     "texto": "Ask to be reminded on the check date and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me on the 15th to go back to Rose's bakery for the roaches",
+      "zymplo": "On the 15th I'll remind you: follow-up at Rose's bakery."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Treatments with a time",
+     "texto": "Add each visit with address and pest; repeating ones stay on their own.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Saturday at 7, rodent treatment at Hector's warehouse",
+      "zymplo": "Added: Saturday at 7, rodent treatment at Hector's warehouse."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What's on record for each site",
+     "texto": "Before you arrive, ask which visits and payments you have for a client.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Rose's bakery?",
+      "zymplo": "The follow-up on the 15th and the payment for the last treatment."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Paperwork saved as you send it",
+     "texto": "Send certificates and product sheets on WhatsApp and they go into your documents.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the roach gel product sheet",
+      "zymplo": "Saved in your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who still has to pay",
+     "texto": "Log a payment due, mark it paid and ask who owes you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me?",
+      "zymplo": "Hector's warehouse has a pending payment."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your invoice for the business",
+     "texto": "Where available in your country, issue your invoice from Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the invoice for Rose's bakery",
+      "zymplo": "Where available in your country, I'll prepare the invoice for Rose's bakery for you to check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Coming soon, a work order per treatment",
+     "texto": "You'll be able to record the treated area, product used and notes for each job.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Work order for Hector's warehouse: bait stations at the entrance",
+      "zymplo": "Here's how it will look: an order with client, area, product and notes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Does Zymplo warn me when a certificate expires?",
+     "r": "It saves the file you send but doesn't track expiry itself. Ask for a reminder for that."
+    },
+    {
+     "p": "Can I add repeating jobs?",
+     "r": "Yes, the calendar lets you repeat them."
+    },
+    {
+     "p": "Do reminders go to the client?",
+     "r": "No. Every nudge is for you."
+    }
+   ],
+   "cta": "Organize my pest jobs on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Recordá qué local toca volver a fumigar y tené tus papeles juntos",
+  "resuelve": [
+   {
+    "texto": "Pedí un aviso para la fecha de revisión y Zymplo te lo recuerda a vos.",
+    "ejemplo": {
+     "persona": "Recordame el 15 volver a la panadería de Rosa por las cucarachas"
+    }
+   },
+   {
+    "texto": "Anotá cada visita con dirección y plaga; las que se repiten quedan solas.",
+    "ejemplo": {
+     "persona": "Anotá el sábado a las 7 desratización del depósito de Héctor"
+    }
+   },
+   {
+    "texto": "Preguntá qué compromisos y cobros hay de un cliente antes de llegar."
+   },
+   {
+    "texto": "Mandá constancias y fichas de producto por WhatsApp y quedan en tus documentos.",
+    "ejemplo": {
+     "persona": "Guardá la ficha del gel para cucarachas"
+    }
+   },
+   {
+    "texto": "Anotá el cobro, marcalo pagado y preguntá quién te debe."
+   },
+   {
+    "texto": "Según tu país, podés emitir tu factura o nota desde Zymplo.",
+    "ejemplo": {
+     "persona": "Hacé la nota de la panadería de Rosa",
+     "zymplo": "Según tu país, preparo la nota de la panadería de Rosa para que la revisés."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Guarda el archivo que mandes, pero no controla vencimientos solo. Para eso, pedí un recordatorio."
+   },
+   {},
+   {
+    "r": "No. Todo aviso es para vos."
+   }
+  ]
+ }
+}

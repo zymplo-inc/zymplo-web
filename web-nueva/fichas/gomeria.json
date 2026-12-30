@@ -1,0 +1,397 @@
+{
+ "id": "gomeria",
+ "textos": {
+  "es": {
+   "persona": "gomero",
+   "titulo": "Pinchazos, cubiertas y fiados anotados mientras trabajas",
+   "bajada": "Para gomeros que atienden al paso, venden cubiertas y necesitan saber qué entró y quién quedó debiendo sin dejar la llave cruz.",
+   "dolores": [
+    {
+     "titulo": "El día pasa volando",
+     "texto": "Parches, inflados y balanceos que se cobran en efectivo y nunca se suman."
+    },
+    {
+     "titulo": "Fiado al camionero",
+     "texto": "Cambias la cubierta del camión, \"a fin de semana\", y después no aparece en ningún lado."
+    },
+    {
+     "titulo": "Se acaba la medida",
+     "texto": "Te das cuenta de que no quedan cubiertas del tamaño justo cuando el auto ya está arriba."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Cada trabajo cobrado, sumado",
+     "texto": "Di lo que vendiste y queda como ingreso del día.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobré un parche y el balanceo de una moto.",
+      "zymplo": "Anotado como ingreso: parche y balanceo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiados de la gomería",
+     "texto": "Anota lo que quedó pendiente y pregunta el saldo cuando lo necesites.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué me debe el fletero Julián?",
+      "zymplo": "Julián tiene pendiente dos cubiertas y una alineación."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cubiertas y parches comprados",
+     "texto": "Registra la compra apenas llega el pedido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Llegaron cubiertas rodado quince del distribuidor.",
+      "zymplo": "Compra registrada: cubiertas rodado quince."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para ti",
+     "texto": "Pide que te avise cuándo llamar o retirar algo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el lunes a las 9 pedir válvulas.",
+      "zymplo": "Listo, el lunes a las 9 te aviso del pedido de válvulas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus clientes fijos",
+     "texto": "Guarda a remiseros, fleteros y vecinos que vuelven.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Norma, remisera, a mis clientes.",
+      "zymplo": "Norma ya está en tu lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock de cubiertas, en camino",
+     "texto": "Pronto vas a poder preguntar qué medidas te quedan antes de subir el auto.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Me quedan cubiertas rodado catorce?",
+      "zymplo": "Todavía no llevo stock: pronto vas a poder consultarlo acá."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Presupuesto de cubiertas",
+     "texto": "En camino: cotizar el juego y la alineación desde el chat."
+    },
+    {
+     "titulo": "Cuentas claras",
+     "texto": "En camino: tu mes ordenado para el contador."
+    },
+    {
+     "titulo": "Mostrador",
+     "texto": "En camino: registrar la venta en el mostrador con sus detalles."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Puedo anotar con las manos sucias?",
+     "r": "Sí, manda un audio y listo. No hace falta escribir."
+    },
+    {
+     "p": "¿Zymplo cobra por transferencia o tarjeta?",
+     "r": "No procesa pagos. Solo anota lo que cobraste y lo que te deben."
+    },
+    {
+     "p": "¿Y si quiero ver todo el mes?",
+     "r": "En la app tienes el resumen de lo que entró y salió."
+    }
+   ],
+   "cta": "Anotar mi gomería por WhatsApp"
+  },
+  "pt": {
+   "persona": "borracheiro",
+   "titulo": "Remendo, pneu e fiado anotados enquanto você trabalha",
+   "bajada": "Para o borracheiro que atende quem passa, vende pneu e quer saber o que entrou e quem ficou devendo sem largar a chave de roda.",
+   "dolores": [
+    {
+     "titulo": "O dia voa",
+     "texto": "Remendo, calibragem e balanceamento no dinheiro que nunca são somados."
+    },
+    {
+     "titulo": "Fiado do caminhoneiro",
+     "texto": "Troca o pneu do caminhão, \"no fim de semana acerto\", e depois não está em lugar nenhum."
+    },
+    {
+     "titulo": "Acabou a medida",
+     "texto": "Você percebe que não tem o pneu certo quando o carro já está no macaco."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Cada serviço pago, somado",
+     "texto": "Fale o que vendeu e entra como receita do dia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recebi um remendo e o balanceamento de uma moto.",
+      "zymplo": "Anotado como entrada: remendo e balanceamento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado da borracharia",
+     "texto": "Anote o que ficou em aberto e pergunte o saldo quando precisar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que o Julião do frete me deve?",
+      "zymplo": "O Julião tem em aberto dois pneus e um alinhamento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Pneus e remendos comprados",
+     "texto": "Registre a compra assim que o pedido chega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Chegou pneu aro quinze do distribuidor.",
+      "zymplo": "Compra registrada: pneus aro quinze."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos pra você",
+     "texto": "Peça pra ele te lembrar de ligar ou retirar alguma coisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra segunda às 9 de pedir bico de pneu.",
+      "zymplo": "Pronto, segunda às 9 eu te aviso do pedido de bicos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Seus clientes fixos",
+     "texto": "Guarde taxistas, freteiros e vizinhos que sempre voltam.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloca a Norma, motorista de aplicativo, nos meus clientes.",
+      "zymplo": "A Norma já está na sua lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque de pneus, em breve",
+     "texto": "Em breve você vai perguntar que medidas sobraram antes de levantar o carro.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Tenho pneu aro catorze ainda?",
+      "zymplo": "Ainda não controlo estoque: em breve você vai consultar por aqui."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Orçamento de pneus",
+     "texto": "Em breve: orçar o jogo e o alinhamento pelo chat."
+    },
+    {
+     "titulo": "Contas em ordem",
+     "texto": "Em breve: o mês pronto pro contador."
+    },
+    {
+     "titulo": "Balcão",
+     "texto": "Em breve: registrar a venda no balcão com os detalhes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Dá pra anotar com a mão suja?",
+     "r": "Dá, manda um áudio e pronto."
+    },
+    {
+     "p": "O Zymplo recebe pagamento por mim?",
+     "r": "Não processa pagamento. Só anota o que você recebeu e o que te devem."
+    },
+    {
+     "p": "E pra ver o mês inteiro?",
+     "r": "No app tem o resumo do que entrou e saiu."
+    }
+   ],
+   "cta": "Anotar minha borracharia no WhatsApp"
+  },
+  "en": {
+   "persona": "tire tech",
+   "titulo": "Patches, tires and tabs logged while you work",
+   "bajada": "For tire shop folks who serve walk-ins, sell tires and need to know what came in and who owes without putting down the lug wrench.",
+   "dolores": [
+    {
+     "titulo": "The day flies",
+     "texto": "Plugs, air and balancing paid in cash that never get added up."
+    },
+    {
+     "titulo": "The trucker's tab",
+     "texto": "You swap a truck tire, \"I'll settle at the weekend\", and it's written nowhere."
+    },
+    {
+     "titulo": "Out of that size",
+     "texto": "You find out the right tire is gone when the car is already on the jack."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Every paid job counted",
+     "texto": "Say what you sold and it goes in as the day's income.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Got paid for a patch and a bike wheel balance.",
+      "zymplo": "Logged as income: patch and balance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Tabs at the shop",
+     "texto": "Note what's unpaid and ask for the balance whenever you need it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What does Julian with the delivery van owe me?",
+      "zymplo": "Julian still owes for two tires and an alignment."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Tires and patches you buy",
+     "texto": "Log the purchase as soon as the delivery arrives.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The fifteen-inch tires from the distributor are here.",
+      "zymplo": "Purchase logged: fifteen-inch tires."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Reminders for you",
+     "texto": "Ask it to nudge you to call or pick something up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Monday at 9 to order valve stems.",
+      "zymplo": "Done, Monday at 9 I'll remind you about the valve order."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your regulars",
+     "texto": "Keep cabbies, couriers and neighbors who keep coming back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Norma, rideshare driver, to my customers.",
+      "zymplo": "Norma is on your list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Tire stock, coming soon",
+     "texto": "Soon you'll be able to ask which sizes you have before lifting the car.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Do I still have fourteen-inch tires?",
+      "zymplo": "I don't track stock yet: soon you'll check it here."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Tire quotes",
+     "texto": "Coming soon: price a set plus alignment from chat."
+    },
+    {
+     "titulo": "Tidy books",
+     "texto": "Coming soon: your month ready for the accountant."
+    },
+    {
+     "titulo": "Counter sales",
+     "texto": "Coming soon: ring up counter sales with their details."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I log things with dirty hands?",
+     "r": "Yes, just send a voice note."
+    },
+    {
+     "p": "Does Zymplo take card payments?",
+     "r": "It doesn't process payments. It only records what you got and what you're owed."
+    },
+    {
+     "p": "What about the whole month?",
+     "r": "The app shows a summary of what came in and went out."
+    }
+   ],
+   "cta": "Log my tire shop on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Pinchazos, cubiertas y fiados anotados mientras trabajás",
+  "dolores": [
+   {},
+   {
+    "texto": "Cambiás la cubierta del camión, \"a fin de semana\", y después no aparece en ningún lado."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Decí lo que vendiste y queda como ingreso del día."
+   },
+   {
+    "texto": "Anotá lo que quedó pendiente y preguntá el saldo cuando lo necesites."
+   },
+   {
+    "texto": "Registrá la compra apenas llega el pedido."
+   },
+   {
+    "titulo": "Avisos para vos",
+    "texto": "Pedí que te avise cuándo llamar o retirar algo.",
+    "ejemplo": {
+     "persona": "Recordame el lunes a las 9 pedir válvulas."
+    }
+   },
+   {
+    "texto": "Guardá a remiseros, fleteros y vecinos que vuelven.",
+    "ejemplo": {
+     "persona": "Agregá a Norma, remisera, a mis clientes."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Sí, mandá un audio y listo. No hace falta escribir."
+   },
+   {},
+   {
+    "r": "En la app tenés el resumen de lo que entró y salió."
+   }
+  ]
+ }
+}

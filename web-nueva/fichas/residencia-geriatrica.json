@@ -1,0 +1,450 @@
+{
+ "id": "residencia-geriatrica",
+ "textos": {
+  "es": {
+   "persona": "administradora o dueño de residencia geriátrica",
+   "titulo": "Papeles, compras y cobros de tu residencia, a la mano",
+   "bajada": "Para residencias pequeñas: la parte administrativa ordenada para que el equipo dedique la energía a los residentes.",
+   "dolores": [
+    {
+     "titulo": "Pañales y medicamentos que se acaban",
+     "texto": "Se compra a las corridas porque nadie anotó cuándo y cuánto se pidió la última vez."
+    },
+    {
+     "titulo": "Documentos al momento de la visita",
+     "texto": "Cuando piden un papel del residente, hay que buscarlo en varias carpetas."
+    },
+    {
+     "titulo": "Cobros a las familias",
+     "texto": "Cada familia paga distinto, con extras, y el saldo se discute de memoria."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Legajo por residente",
+     "texto": "Contratos, recetas y autorizaciones guardados juntos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el contrato de ingreso de la señora Ofelia.",
+      "zymplo": "Guardado en sus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimientos y controles",
+     "texto": "Habilitaciones, visitas médicas o pedidos llegan como aviso a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame renovar el seguro del edificio antes de fin de mes.",
+      "zymplo": "Hecho. Te aviso con margen."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores de confianza",
+     "texto": "Farmacia, lavandería, alimentos y lo que les debes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega la farmacia del barrio como proveedor.",
+      "zymplo": "Agregada a tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras con comprobante",
+     "texto": "Cada compra queda registrada para revisar cuánto se gasta en insumos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Registra los pañales que llegaron hoy.",
+      "zymplo": "Compra registrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gastos y cobros del mes",
+     "texto": "Lo que entró de las familias y lo que se pagó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo viene este mes?",
+      "zymplo": "Te muestro lo cobrado y los gastos anotados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Datos de cada familia",
+     "texto": "Contactos y acuerdos, con extras pendientes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién es el contacto de Ofelia?",
+      "zymplo": "Su hijo Ramiro, según tu registro. Tiene un extra pendiente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock de insumos",
+     "texto": "En camino: saber cuánto queda antes de que falte.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántos guantes quedan?",
+      "zymplo": "El control de existencias está en camino. Puedo mostrarte la última compra."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Turnos del personal",
+     "texto": "En camino: armado de guardias y relevos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma las guardias del fin de semana.",
+      "zymplo": "El armado de turnos está en camino. Hoy te guardo un recordatorio."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha de salud del residente",
+     "texto": "En camino: un registro ordenado de medicación y observaciones."
+    },
+    {
+     "titulo": "Acceso para las familias",
+     "texto": "En camino: consultar novedades y saldos desde un enlace propio."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve como historia clínica?",
+     "r": "No. Guarda documentos y notas administrativas; no reemplaza el registro médico."
+    },
+    {
+     "p": "¿Controla la medicación?",
+     "r": "No. Puedes ponerte recordatorios, pero la medicación se controla en tus registros sanitarios."
+    },
+    {
+     "p": "¿Las familias pueden entrar a ver?",
+     "r": "No. Ves todo tú y envías lo que corresponda."
+    }
+   ],
+   "cta": "Ordenar mi residencia"
+  },
+  "pt": {
+   "persona": "administradora ou dono de residência geriátrica",
+   "titulo": "Papéis, compras e cobranças da residência sempre à mão",
+   "bajada": "Pra residências pequenas: a parte administrativa organizada pra equipe gastar energia com quem mora ali.",
+   "dolores": [
+    {
+     "titulo": "Fralda e remédio que acabam",
+     "texto": "Compra na correria porque ninguém anotou quando e quanto foi o último pedido."
+    },
+    {
+     "titulo": "Documento na hora da visita",
+     "texto": "Quando pedem um papel do morador, é preciso caçar em várias pastas."
+    },
+    {
+     "titulo": "Cobrança das famílias",
+     "texto": "Cada uma paga de um jeito, com extras, e o saldo se discute de memória."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Pasta por morador",
+     "texto": "Contratos, receitas e autorizações juntos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o contrato de entrada da dona Ofélia.",
+      "zymplo": "Guardado nos documentos dela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Prazos e vistorias",
+     "texto": "Licença, visita médica ou pedido chegam como aviso pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de renovar o seguro do prédio antes do fim do mês.",
+      "zymplo": "Combinado. Aviso com folga."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores de confiança",
+     "texto": "Farmácia, lavanderia, alimentos e o que você deve a eles.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloca a farmácia do bairro como fornecedor.",
+      "zymplo": "Adicionada aos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras com comprovante",
+     "texto": "Cada compra registrada pra ver quanto vai em insumo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Registra as fraldas que chegaram hoje.",
+      "zymplo": "Compra registrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gastos e recebimentos",
+     "texto": "O que veio das famílias e o que foi pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como está o mês?",
+      "zymplo": "Te mostro o recebido e as despesas anotadas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Dados de cada família",
+     "texto": "Contatos e combinados, com extras em aberto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem é o contato da Ofélia?",
+      "zymplo": "O filho Ramiro, pelo seu registro. Tem um extra em aberto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque de insumos",
+     "texto": "Em breve: saber quanto resta antes de faltar.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantas luvas sobraram?",
+      "zymplo": "O controle de estoque está a caminho. Posso mostrar a última compra."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Escala da equipe",
+     "texto": "Em breve: plantões e revezamentos montados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta os plantões do fim de semana.",
+      "zymplo": "A escala está a caminho. Hoje guardo um lembrete pra você."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha de saúde do morador",
+     "texto": "Em breve: registro organizado de medicação e observações."
+    },
+    {
+     "titulo": "Acesso das famílias",
+     "texto": "Em breve: ver novidades e saldo por um link próprio."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve como prontuário?",
+     "r": "Não. Guarda documentos e notas administrativas; não substitui o registro de saúde."
+    },
+    {
+     "p": "Controla a medicação?",
+     "r": "Não. Dá pra criar lembretes, mas a medicação se controla nos registros de saúde."
+    },
+    {
+     "p": "A família consegue entrar?",
+     "r": "Não. Você vê tudo e envia o que for o caso."
+    }
+   ],
+   "cta": "Organizar minha residência"
+  },
+  "en": {
+   "persona": "small care home owner or administrator",
+   "titulo": "Your care home's paperwork, purchases and fees at hand",
+   "bajada": "For small care homes: admin in order so the team can give its energy to residents.",
+   "dolores": [
+    {
+     "titulo": "Supplies running out",
+     "texto": "Pads and medicines get bought in a rush because nobody noted the last order."
+    },
+    {
+     "titulo": "Papers during a visit",
+     "texto": "When someone asks for a resident's document, you hunt through several folders."
+    },
+    {
+     "titulo": "Billing families",
+     "texto": "Each pays differently, with extras, and balances get argued from memory."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "A file per resident",
+     "texto": "Agreements, prescriptions and consents together.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Mrs. Ofelia's admission agreement.",
+      "zymplo": "Saved in her documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Renewals and checks",
+     "texto": "Licences, doctor visits or orders reach you as alerts.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to renew the building insurance before month end.",
+      "zymplo": "Done. I'll alert you with time to spare."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Trusted suppliers",
+     "texto": "Pharmacy, laundry, food and what you owe them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add the local pharmacy as a supplier.",
+      "zymplo": "Added to your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Purchases with slips",
+     "texto": "Each purchase recorded to see what supplies cost.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Record the pads delivered today.",
+      "zymplo": "Purchase recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and out",
+     "texto": "What families paid and what you paid out.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How is this month looking?",
+      "zymplo": "Here are the receipts and costs noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Family details",
+     "texto": "Contacts and agreements, with pending extras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who is Ofelia's contact?",
+      "zymplo": "Her son Ramiro, per your record. One extra is pending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Supply stock",
+     "texto": "Coming: know what is left before it runs out.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many gloves remain?",
+      "zymplo": "Stock tracking is coming. I can show the last purchase."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Staff rota",
+     "texto": "Coming: shifts and relief cover planned.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build the weekend rota.",
+      "zymplo": "Rota planning is coming. Today I keep a reminder for you."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Resident health file",
+     "texto": "Coming: a tidy record of medication and observations."
+    },
+    {
+     "titulo": "Family access",
+     "texto": "Coming: news and balances through their own link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Is it a medical record?",
+     "r": "No. It keeps documents and admin notes; it does not replace health records."
+    },
+    {
+     "p": "Does it manage medication?",
+     "r": "No. You can set reminders, but medication is controlled in your health records."
+    },
+    {
+     "p": "Can families log in?",
+     "r": "No. You see everything and send what is appropriate."
+    }
+   ],
+   "cta": "Organize my care home"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Guardá el contrato de ingreso de la señora Ofelia."
+    }
+   },
+   {
+    "texto": "Habilitaciones, visitas médicas o pedidos llegan como aviso a vos.",
+    "ejemplo": {
+     "persona": "Recordame renovar el seguro del edificio antes de fin de mes."
+    }
+   },
+   {
+    "texto": "Farmacia, lavandería, alimentos y lo que les debés.",
+    "ejemplo": {
+     "persona": "Agregá la farmacia del barrio como proveedor."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Registrá los pañales que llegaron hoy."
+    }
+   },
+   {},
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Armá las guardias del fin de semana."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Podés ponerte recordatorios, pero la medicación se controla en tus registros sanitarios."
+   },
+   {
+    "r": "No. Ves todo vos y enviás lo que corresponda."
+   }
+  ]
+ }
+}

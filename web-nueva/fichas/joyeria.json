@@ -1,0 +1,426 @@
+{
+ "id": "joyeria",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una joyería",
+   "titulo": "Que cada anillo y arreglo tenga fecha y dueño",
+   "bajada": "Para joyerías: clientas, arreglos con fecha, pagos en partes y recibos, anotado por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El anillo que se prometió para el sábado",
+     "texto": "La alianza del casamiento quedó en el taller y la fecha se te cruza."
+    },
+    {
+     "titulo": "Pagos en partes sin claridad",
+     "texto": "La clienta deja una seña y va pagando, y la cuenta se vuelve confusa."
+    },
+    {
+     "titulo": "Piezas que salen a consignación",
+     "texto": "Un conocido se lleva aros para vender y después cuesta recordar cuáles."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cada clienta con ficha",
+     "texto": "Sus cobros y trabajos a mano cuando vuelve.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame la ficha de la señora Ofelia",
+      "zymplo": "Esta es la ficha de la señora Ofelia, con sus cobros y trabajos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Fechas de entrega en la agenda",
+     "texto": "Agendas el arreglo y Zymplo te lo recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame para el viernes entregar las alianzas de Nico y Caro",
+      "zymplo": "Agendado. El viernes te recuerdo las alianzas de Nico y Caro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Pagos en partes a la vista",
+     "texto": "Anotas lo que debe y lo que va pagando, sin plan de cuotas automático.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Liliana dejó una seña del collar, el importe que me dijiste",
+      "zymplo": "Anotado en la cuenta de Liliana con ese importe."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo del cobro",
+     "texto": "Para compartir por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme el recibo de la seña de Liliana",
+      "zymplo": "Aquí está el recibo, listo para compartir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura cuando la piden",
+     "texto": "En los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El señor Valdez pide factura de los aros",
+      "zymplo": "Vamos. Primero compruebo la disponibilidad en tu país."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "En camino: órdenes de arreglo",
+     "texto": "Vas a poder seguir cada pieza desde que entra hasta que se entrega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿En qué está el reloj del señor Paz?",
+      "zymplo": "Cuando llegue esta función, verás en qué paso está cada arreglo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "consignacion",
+     "titulo": "En camino: consignación",
+     "texto": "Vas a poder llevar qué pieza tiene cada revendedora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué aros se llevó Nati para vender?",
+      "zymplo": "Cuando llegue esta función, te mostraré las piezas que tiene Nati."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: stock de piezas",
+     "texto": "Vas a poder saber qué está en vitrina."
+    },
+    {
+     "titulo": "En camino: apartados",
+     "texto": "Vas a poder registrar la pieza reservada con seña."
+    },
+    {
+     "titulo": "En camino: cobro en mostrador",
+     "texto": "Vas a poder cerrar la venta desde el mostrador."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Controla el stock de piezas?",
+     "r": "Todavía no. Está en camino."
+    },
+    {
+     "p": "¿Le avisa al cliente que su anillo está listo?",
+     "r": "No. Te lo recuerda a ti y tú le avisas."
+    },
+    {
+     "p": "¿Divide el pago en cuotas fijas?",
+     "r": "No. Queda registrado lo que debe y lo que va pagando."
+    }
+   ],
+   "cta": "Ordenar mi joyería"
+  },
+  "pt": {
+   "persona": "quem tem uma joalheria",
+   "titulo": "Cada anel e conserto com data e dono",
+   "bajada": "Pra joalheria: clientes, consertos com data, pagamentos em partes e recibos, anotado no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A aliança prometida pro sábado",
+     "texto": "O anel do casamento ficou na bancada e a data se embola."
+    },
+    {
+     "titulo": "Pagamento em partes confuso",
+     "texto": "A cliente deixa um sinal e vai pagando, e a conta fica difícil."
+    },
+    {
+     "titulo": "Peça que sai em consignado",
+     "texto": "Uma conhecida leva brincos pra vender e depois ninguém lembra quais."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente com ficha",
+     "texto": "Recebimentos e trabalhos à mão quando ela volta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mostra a ficha da Dona Ofélia",
+      "zymplo": "Essa é a ficha da Dona Ofélia, com recebimentos e trabalhos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Data de entrega na agenda",
+     "texto": "Você agenda o conserto e o Zymplo te lembra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda sexta a entrega das alianças do Nico e da Carol",
+      "zymplo": "Agendado. Na sexta eu te lembro das alianças do Nico e da Carol."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Pagamento em partes à vista",
+     "texto": "Anota o que deve e o que vai pagando, sem parcelamento automático.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Liliana deu um sinal do colar, o valor que te falei",
+      "zymplo": "Anotado na conta da Liliana com esse valor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo do recebimento",
+     "texto": "Pra mandar por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo do sinal da Liliana",
+      "zymplo": "Aqui está o recibo, pronto pra mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota quando pedem",
+     "texto": "Nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Seu Valdir pediu nota dos brincos",
+      "zymplo": "Vamos. Primeiro vejo se está disponível no seu país."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Chegando: ordem de conserto",
+     "texto": "Você vai poder acompanhar cada peça da entrada até a entrega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como está o relógio do Seu Paz?",
+      "zymplo": "Quando essa função chegar, você vê em que etapa está cada conserto."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "consignacion",
+     "titulo": "Chegando: consignado",
+     "texto": "Você vai poder controlar qual peça está com cada revendedora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que brincos a Nati levou pra vender?",
+      "zymplo": "Quando essa função chegar, mostro as peças que estão com a Nati."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: estoque de peças",
+     "texto": "Você vai poder saber o que está na vitrine."
+    },
+    {
+     "titulo": "Chegando: peça reservada",
+     "texto": "Você vai poder registrar a peça separada com sinal."
+    },
+    {
+     "titulo": "Chegando: venda no balcão",
+     "texto": "Você vai poder fechar a venda no balcão."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele controla o estoque das peças?",
+     "r": "Ainda não. Está chegando."
+    },
+    {
+     "p": "Ele avisa o cliente que o anel está pronto?",
+     "r": "Não. Ele lembra você, e você avisa."
+    },
+    {
+     "p": "Ele monta parcelamento?",
+     "r": "Não. Anota o que deve e o que vai pagando."
+    }
+   ],
+   "cta": "Organizar minha joalheria"
+  },
+  "en": {
+   "persona": "jeweler",
+   "titulo": "Every ring and repair with a date and an owner",
+   "bajada": "For jewelry stores: customers, dated repairs, part payments and receipts, noted on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The ring promised for Saturday",
+     "texto": "The wedding band is on the bench and the date gets crossed."
+    },
+    {
+     "titulo": "Part payments that blur",
+     "texto": "A customer leaves a deposit and pays over time, and the account gets hazy."
+    },
+    {
+     "titulo": "Pieces out on consignment",
+     "texto": "A friend takes earrings to sell and later nobody recalls which."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "A card per customer",
+     "texto": "Payments and jobs at hand when they return.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me Mrs Ofelia's card",
+      "zymplo": "Here is Mrs Ofelia's card with payments and jobs."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Due dates in the calendar",
+     "texto": "Schedule the repair and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Nico and Caro's wedding bands for Friday",
+      "zymplo": "Scheduled. On Friday I will remind you about Nico and Caro's bands."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Part payments in view",
+     "texto": "Note what they owe and what they pay, with no automatic installment schedule.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Liliana left a deposit on the necklace, the amount I told you",
+      "zymplo": "Saved on Liliana's account with that amount."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Payment receipts",
+     "texto": "To share by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the receipt for Liliana's deposit",
+      "zymplo": "Here is the receipt, ready to share."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices on request",
+     "texto": "In countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mr Valdez wants an invoice for the earrings",
+      "zymplo": "Sure. First I check availability in your country."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Coming: repair orders",
+     "texto": "You will be able to follow each piece from intake to pickup.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where is Mr Paz's watch?",
+      "zymplo": "When this arrives, you will see the stage of each repair."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "consignacion",
+     "titulo": "Coming: consignment",
+     "texto": "You will be able to track which piece each reseller holds.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which earrings did Nati take to sell?",
+      "zymplo": "When this arrives, I will show the pieces Nati holds."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: piece stock",
+     "texto": "You will be able to know what is in the display."
+    },
+    {
+     "titulo": "Coming: layaway",
+     "texto": "You will be able to record pieces held with a deposit."
+    },
+    {
+     "titulo": "Coming: counter checkout",
+     "texto": "You will be able to close sales at the counter."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track stock of pieces?",
+     "r": "Not yet. It is on the way."
+    },
+    {
+     "p": "Does it tell the customer the ring is ready?",
+     "r": "No. It reminds you, and you tell them."
+    },
+    {
+     "p": "Does it set up installments?",
+     "r": "No. It notes what is owed and what is paid."
+    }
+   ],
+   "cta": "Organize my jewelry store"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Mostrame la ficha de la señora Ofelia"
+    }
+   },
+   {
+    "texto": "Agendás el arreglo y Zymplo te lo recuerda a vos.",
+    "ejemplo": {
+     "persona": "Agendame para el viernes entregar las alianzas de Nico y Caro"
+    }
+   },
+   {
+    "texto": "Anotás lo que debe y lo que va pagando, sin plan de cuotas automático.",
+    "ejemplo": {
+     "persona": "Anotá que Liliana dejó una seña del collar, el importe que me dijiste"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Haceme el recibo de la seña de Liliana"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "Cuando llegue esta función, vas a ver en qué paso está cada arreglo."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te lo recuerda a vos y vos le avisás."
+   },
+   {}
+  ]
+ }
+}

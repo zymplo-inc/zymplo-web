@@ -1,0 +1,347 @@
+{
+ "id": "granja",
+ "textos": {
+  "es": {
+   "persona": "granjero",
+   "titulo": "El galpón al día y las ventas de huevo y pollo bien cobradas",
+   "bajada": "Para quien cría aves o cerdos: avisos de manejo, ventas fiadas anotadas y el gasto de alimento claro cada mes.",
+   "dolores": [
+    {
+     "titulo": "El alimento se come la ganancia",
+     "texto": "La ración entra seguido y, si no se apunta, recién al final del lote se ve que no quedó nada."
+    },
+    {
+     "titulo": "Huevos fiados en el pueblo",
+     "texto": "El almacén paga la semana que viene, la vecina cuando cobra. La cuenta se enreda."
+    },
+    {
+     "titulo": "Manejo que no admite olvido",
+     "texto": "Vacuna, cambio de ración, retiro antes de la venta. Un día de más y se complica."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado de huevos y pollos",
+     "texto": "Cada entrega sin pago queda a nombre de quien la recibió.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El almacén de Lucía se llevó las bandejas y paga el viernes.",
+      "zymplo": "¿Lo anoto como fiado de Lucía para el viernes? Confírmame."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Ración y camas anotadas",
+     "texto": "Foto del comprobante al recibir el camión y queda como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del comprobante de ración de terminación.",
+      "zymplo": "Anotada la compra de ración de terminación como gasto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Retiros y visitas agendados",
+     "texto": "Cuándo cargan el lote, cuándo pasa el veterinario. Tu agenda por audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El lunes a la mañana pasa el veterinario por el galpón dos.",
+      "zymplo": "Agendado: lunes a la mañana, veterinario en el galpón dos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de cada manejo",
+     "texto": "Vacunas y cambios de dieta que se repiten en cada lote.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cambiar la ración del lote nuevo el día quince.",
+      "zymplo": "Listo. Te aviso el día quince para cambiar la ración."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Saber si el mes dejó",
+     "texto": "Ventas contra alimento, luz y remedios, con lo que anotaste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "Te paso lo que entró, lo gastado y los fiados que faltan."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Aves y sacos en existencia",
+     "texto": "En camino: cuántas aves quedan y cuánta ración hay en el depósito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuántos sacos me quedan?",
+      "zymplo": "El control de existencias está en camino. Hoy te muestro las compras de ración anotadas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha de cada lote",
+     "texto": "En camino: desde que entra el pollito hasta que sale."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Soy integrado, ¿me sirve?",
+     "r": "Sí para tus gastos, avisos y agenda. No se conecta con la integradora."
+    },
+    {
+     "p": "¿Puedo anotar con las manos ocupadas?",
+     "r": "Con un audio corto alcanza. Si es un cobro, antes de guardarlo te pregunta."
+    },
+    {
+     "p": "¿Calcula la conversión de alimento?",
+     "r": "No todavía. Hoy ordena gastos, ventas y fechas."
+    }
+   ],
+   "cta": "Ordenar mi granja por WhatsApp"
+  },
+  "pt": {
+   "persona": "granjeiro",
+   "titulo": "Galpão em dia e venda de ovo e frango bem cobrada",
+   "bajada": "Pra quem cria aves ou suínos: aviso de manejo, fiado anotado e gasto com ração claro todo mês.",
+   "dolores": [
+    {
+     "titulo": "A ração come o lucro",
+     "texto": "A ração entra toda hora e, se não anota, só no fim do lote você vê que não sobrou nada."
+    },
+    {
+     "titulo": "Ovo fiado na vizinhança",
+     "texto": "A venda paga semana que vem, a vizinha quando receber. A conta embola."
+    },
+    {
+     "titulo": "Manejo que não pode falhar",
+     "texto": "Vacina, troca de ração, carência antes da venda. Um dia a mais e complica."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado de ovos e frangos",
+     "texto": "Cada entrega sem pagamento fica no nome de quem levou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O mercadinho da Lúcia levou as cartelas e paga sexta.",
+      "zymplo": "Anoto como fiado da Lúcia pra sexta? Me confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Ração e cama anotadas",
+     "texto": "Foto da nota quando o caminhão chega e já vira gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota da ração final.",
+      "zymplo": "Anotei a compra de ração final como gasto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Carregamento e visitas na agenda",
+     "texto": "Quando carregam o lote, quando passa o veterinário. Sua agenda por áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segunda de manhã o veterinário passa no galpão dois.",
+      "zymplo": "Agendado: segunda de manhã, veterinário no galpão dois."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de cada manejo",
+     "texto": "Vacina e troca de ração que se repetem a cada lote.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de trocar a ração do lote novo no dia quinze.",
+      "zymplo": "Pode deixar. No dia quinze te aviso da troca de ração."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Saber se o mês deu lucro",
+     "texto": "Vendas contra ração, luz e remédio, com o que você anotou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou esse mês?",
+      "zymplo": "Te passo o que entrou, o que saiu e os fiados que faltam."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Aves e sacas em estoque",
+     "texto": "Em breve: quantas aves restam e quanta ração tem no depósito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quantas sacas ainda tenho?",
+      "zymplo": "O controle de estoque está a caminho. Hoje te mostro as compras de ração anotadas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha de cada lote",
+     "texto": "Em breve: do pintinho na chegada até a saída."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Sou integrado, serve pra mim?",
+     "r": "Serve pros seus gastos, lembretes e agenda. Não se conecta com a integradora."
+    },
+    {
+     "p": "Dá pra anotar com as mãos ocupadas?",
+     "r": "Um áudio curto resolve. Se for recebimento, ele pergunta antes de gravar."
+    },
+    {
+     "p": "Calcula conversão alimentar?",
+     "r": "Ainda não. Hoje organiza gastos, vendas e datas."
+    }
+   ],
+   "cta": "Organizar minha granja pelo WhatsApp"
+  },
+  "en": {
+   "persona": "poultry farmer",
+   "titulo": "Keep the sheds on schedule and get paid for eggs and birds",
+   "bajada": "For poultry and pig farmers: care reminders, credit sales noted and feed spending clear every month.",
+   "dolores": [
+    {
+     "titulo": "Feed eats the margin",
+     "texto": "Feed keeps arriving and if it is not noted, only at the end of the batch you see nothing was left."
+    },
+    {
+     "titulo": "Eggs sold on credit",
+     "texto": "The corner store pays next week, the neighbor on payday. The tab gets tangled."
+    },
+    {
+     "titulo": "Care dates you cannot miss",
+     "texto": "Vaccines, feed changes, withdrawal before sale. One day off and it gets messy."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Eggs and birds on credit",
+     "texto": "Every unpaid delivery is noted under who took it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lucia store took the egg trays and pays Friday.",
+      "zymplo": "Should I note it as credit for Lucia, due Friday? Please confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Feed and bedding saved",
+     "texto": "Photograph the slip when the truck arrives and it becomes an expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the finisher feed receipt.",
+      "zymplo": "Finisher feed purchase saved as an expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Pickups and visits on the calendar",
+     "texto": "When the batch ships, when the vet comes. Your calendar by voice.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monday morning the vet visits shed two.",
+      "zymplo": "Booked: Monday morning, vet at shed two."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "A nudge for every care step",
+     "texto": "Vaccines and diet changes that come back with each batch.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to switch feed for the new batch on the fifteenth.",
+      "zymplo": "Done. On the fifteenth I will remind you to switch feed."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "See if the month paid off",
+     "texto": "Sales against feed, power and meds, based on your notes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in this month?",
+      "zymplo": "Here is what came in, what was spent and the credit still open."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Birds and feed on hand",
+     "texto": "Coming: how many birds remain and how much feed is in storage.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How many bags do I have left?",
+      "zymplo": "Stock tracking is coming. Today I can show the feed purchases you noted."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "A record per batch",
+     "texto": "Coming: from chick arrival to shipment."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "I grow under contract, is it useful?",
+     "r": "Yes for your own expenses, reminders and calendar. It does not connect to the integrator."
+    },
+    {
+     "p": "Can I log with my hands full?",
+     "r": "A short voice note is enough. If it is a payment, it asks before saving."
+    },
+    {
+     "p": "Does it work out feed conversion?",
+     "r": "Not yet. Today it organizes spending, sales and dates."
+    }
+   ],
+   "cta": "Organize my farm on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "zymplo": "¿Lo anoto como fiado de Lucía para el viernes? Confirmame."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Recordame cambiar la ración del lote nuevo el día quince."
+    }
+   },
+   {},
+   {}
+  ]
+ }
+}

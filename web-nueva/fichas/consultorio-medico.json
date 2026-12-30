@@ -1,0 +1,441 @@
+{
+ "id": "consultorio-medico",
+ "textos": {
+  "es": {
+   "persona": "médica o médico de consultorio",
+   "titulo": "Tu consultorio en orden, sin quedarte hasta tarde anotando",
+   "bajada": "Para quien atiende y además lleva la agenda, los cobros y los papeles: anota por audio y llega a la noche con todo al día.",
+   "dolores": [
+    {
+     "titulo": "La agenda en tres lados",
+     "texto": "Un papel, el teléfono y la memoria. Cuando un horario cambia, ya no sabes cuál vale."
+    },
+    {
+     "titulo": "Consultas sin cobrar",
+     "texto": "Alguien quedó en pagar después y, entre una consulta y otra, se te fue de la cabeza."
+    },
+    {
+     "titulo": "Cierre de mes a ciegas",
+     "texto": "Trabajas mucho, pero no sabes cuánto entró ni cuánto se fue en insumos y alquiler."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Tu agenda, por audio",
+     "texto": "Dicta el turno al salir de una consulta y queda anotado, también si se repite.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota control con Marta el jueves a las 9",
+      "zymplo": "Anotado: jueves a las 9, control con Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no se te pase una llamada",
+     "texto": "Zymplo te avisa a ti a la hora que pidas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame llamar a Rubén mañana a las 17",
+      "zymplo": "Listo, te aviso mañana a las 17 para llamar a Rubén."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién quedó debiendo",
+     "texto": "Anota el cobro pendiente y pregunta cuando quieras quién falta pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marta quedó debiendo la consulta de hoy",
+      "zymplo": "¿Anoto un cobro pendiente de Marta por la consulta de hoy? Dime el monto y confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Ingresos y gastos sin planilla",
+     "texto": "Manda la foto del comprobante de insumos y mira cuánto entró y salió en el mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(foto de la compra de guantes)",
+      "zymplo": "Leí el comprobante. ¿Lo guardo como gasto en insumos del consultorio?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papeles del consultorio a mano",
+     "texto": "Manda habilitaciones, contratos y comprobantes de proveedores por WhatsApp y quedan guardados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda este contrato de alquiler",
+      "zymplo": "Guardado en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu factura, desde el chat",
+     "texto": "Pide tu factura o nota por WhatsApp, según tu país, sin abrir otra pantalla.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la factura de la consulta de Julián",
+      "zymplo": "Si en tu país está disponible, la preparo. Confirma los datos de Julián."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Historia clínica, en camino",
+     "texto": "Pronto vas a poder abrir la ficha de cada persona que atiendes sin buscar carpetas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre la ficha de Ana",
+      "zymplo": "Aquí tienes la ficha de Ana, con tus notas y el próximo control."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Respuestas a tus consultas de siempre",
+     "texto": "Pronto Zymplo va a poder contestar horarios y dirección a quien escribe al consultorio."
+    },
+    {
+     "titulo": "Tus formatos a mano",
+     "texto": "En camino: hojas con tus indicaciones habituales para reutilizar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Las personas que atiendo reservan solas?",
+     "r": "Hoy no. La agenda es la tuya: tú anotas, cambias y borras por WhatsApp."
+    },
+    {
+     "p": "¿Tengo que instalar algo para empezar?",
+     "r": "No para la primera consulta: escribe por WhatsApp. Algunas funciones, como el recibo, están en la app."
+    },
+    {
+     "p": "¿Puedo sacar mis datos?",
+     "r": "Sí, puedes exportar tus datos cuando quieras."
+    }
+   ],
+   "cta": "Ordena tu consultorio por WhatsApp"
+  },
+  "pt": {
+   "persona": "médica ou médico de consultório",
+   "titulo": "Seu consultório em dia, sem ficar até tarde anotando",
+   "bajada": "Pra quem atende e ainda cuida da agenda, dos recebimentos e dos papéis: anote por áudio e feche o dia sem pendência solta.",
+   "dolores": [
+    {
+     "titulo": "Agenda em três lugares",
+     "texto": "Um papel, o celular e a memória. Quando um horário muda, você já não sabe qual vale."
+    },
+    {
+     "titulo": "Consulta sem receber",
+     "texto": "Alguém ficou de pagar depois e, entre um atendimento e outro, sumiu da sua cabeça."
+    },
+    {
+     "titulo": "Fim do mês no escuro",
+     "texto": "Você trabalha muito, mas não sabe quanto entrou nem quanto foi em material e aluguel."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Sua agenda, por áudio",
+     "texto": "Fale o horário na saída da consulta e ele fica anotado, até se repetir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota retorno da Marta quinta às 9",
+      "zymplo": "Anotado: quinta às 9, retorno da Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Nenhuma ligação esquecida",
+     "texto": "O Zymplo avisa você na hora que pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de ligar pro Rubens amanhã às 17",
+      "zymplo": "Fechado, amanhã às 17 te aviso pra ligar pro Rubens."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem ficou devendo",
+     "texto": "Anote o valor pendente e pergunte quando quiser quem ainda não pagou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Marta ficou devendo a consulta de hoje",
+      "zymplo": "Anoto um recebimento pendente da Marta pela consulta de hoje? Me fala o valor e confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Entradas e saídas sem planilha",
+     "texto": "Mande a foto do comprovante de material e veja quanto entrou e saiu no mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(foto da compra de luvas)",
+      "zymplo": "Li o comprovante. Guardo como gasto de material do consultório?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papelada do consultório à mão",
+     "texto": "Mande alvará, contrato e nota de fornecedor pelo WhatsApp e fica guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda esse contrato de aluguel",
+      "zymplo": "Guardado nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota, pela conversa",
+     "texto": "Peça sua nota pelo WhatsApp, dependendo do seu país, sem abrir outra tela.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota da consulta do Juliano",
+      "zymplo": "Se estiver disponível no seu país, eu preparo. Confirma os dados do Juliano?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Prontuário, em breve",
+     "texto": "Em breve você vai poder abrir a ficha de cada pessoa que atende sem procurar pasta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre a ficha da Ana",
+      "zymplo": "Aqui está a ficha da Ana, com suas anotações e o próximo retorno."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Respostas pras perguntas de sempre",
+     "texto": "Em breve o Zymplo vai poder responder horário e endereço pra quem escreve pro consultório."
+    },
+    {
+     "titulo": "Seus modelos à mão",
+     "texto": "Em breve: folhas com suas orientações mais usadas pra reaproveitar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Quem eu atendo marca sozinho?",
+     "r": "Hoje não. A agenda é sua: você anota, muda e apaga pelo WhatsApp."
+    },
+    {
+     "p": "Preciso instalar algo pra começar?",
+     "r": "Não na primeira conversa: é só mandar mensagem no WhatsApp. Algumas coisas, como o recibo, ficam no app."
+    },
+    {
+     "p": "Posso tirar meus dados de lá?",
+     "r": "Pode sim, você exporta seus dados quando quiser."
+    }
+   ],
+   "cta": "Organizar meu consultório no WhatsApp"
+  },
+  "en": {
+   "persona": "doctor in private practice",
+   "titulo": "Keep your practice in order without staying late to catch up",
+   "bajada": "For doctors who see people and also keep the calendar, the money and the paperwork: send a voice note and end the day caught up.",
+   "dolores": [
+    {
+     "titulo": "One calendar, three places",
+     "texto": "A sticky note, your phone and your memory. When a slot changes, you no longer know which one is right."
+    },
+    {
+     "titulo": "Visits left unpaid",
+     "texto": "Someone said they would pay later, and between two visits it slipped your mind."
+    },
+    {
+     "titulo": "Month end in the dark",
+     "texto": "You work a lot, yet you cannot tell what came in or what went to supplies and rent."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Your calendar, by voice",
+     "texto": "Say the slot as you finish a visit and it is saved, repeats included.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put Marta's follow-up on Thursday at 9",
+      "zymplo": "Saved: Thursday at 9, follow-up with Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "No call slips by",
+     "texto": "Zymplo pings you at the time you ask.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to call Ruben tomorrow at 5 pm",
+      "zymplo": "Done, I will ping you tomorrow at 5 pm to call Ruben."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who still owes you",
+     "texto": "Note the pending amount and ask any time who has not paid yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marta still owes today's visit",
+      "zymplo": "Should I note a pending payment from Marta for today's visit? Tell me the amount and confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and out, no spreadsheet",
+     "texto": "Send a photo of the supply receipt and see what came in and went out this month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(photo of a gloves purchase)",
+      "zymplo": "I read the receipt. Save it as a supplies expense for the practice?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Practice paperwork at hand",
+     "texto": "Send permits, contracts and supplier bills by WhatsApp and they are stored.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Keep this lease agreement",
+      "zymplo": "Saved with your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your invoice, from the chat",
+     "texto": "Ask for your invoice on WhatsApp, where available in your country, without switching screens.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the invoice for Julian's visit",
+      "zymplo": "If it is available in your country, I will prepare it. Can you confirm Julian's details?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Patient charts, coming soon",
+     "texto": "You'll be able to open each person's chart without digging through folders.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open Ana's chart",
+      "zymplo": "Here is Ana's chart, with your notes and the next follow-up."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Answers to the usual questions",
+     "texto": "Coming soon, Zymplo will reply about hours and address to people who message the practice."
+    },
+    {
+     "titulo": "Your templates on hand",
+     "texto": "Coming soon: sheets with your usual instructions to reuse."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can people book by themselves?",
+     "r": "Not today. The calendar is yours: you add, change and remove entries by WhatsApp."
+    },
+    {
+     "p": "Do I need to install anything to start?",
+     "r": "Not for the first chat: just message on WhatsApp. Some things, like receipts, live in the app."
+    },
+    {
+     "p": "Can I take my data out?",
+     "r": "Yes, you can export your data whenever you want."
+    }
+   ],
+   "cta": "Tidy up my practice on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien atiende y además lleva la agenda, los cobros y los papeles: anotá por audio y llegá a la noche con todo al día.",
+  "dolores": [
+   {
+    "texto": "Un papel, el teléfono y la memoria. Cuando un horario cambia, ya no sabés cuál vale."
+   },
+   {},
+   {
+    "texto": "Trabajás mucho, pero no sabés cuánto entró ni cuánto se fue en insumos y alquiler."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Dictá el turno al salir de una consulta y queda anotado, también si se repite.",
+    "ejemplo": {
+     "persona": "Anotá control con Marta el jueves a las 9"
+    }
+   },
+   {
+    "texto": "Zymplo te avisa a vos a la hora que pidas.",
+    "ejemplo": {
+     "persona": "Recordame llamar a Rubén mañana a las 17"
+    }
+   },
+   {
+    "texto": "Anotá el cobro pendiente y preguntá cuando quieras quién falta pagar.",
+    "ejemplo": {
+     "zymplo": "¿Anoto un cobro pendiente de Marta por la consulta de hoy? Decime el monto y confirmá."
+    }
+   },
+   {
+    "texto": "Mandá la foto del comprobante de insumos y mirá cuánto entró y salió en el mes."
+   },
+   {
+    "texto": "Mandá habilitaciones, contratos y comprobantes de proveedores por WhatsApp y quedan guardados.",
+    "ejemplo": {
+     "persona": "Guardá este contrato de alquiler"
+    }
+   },
+   {
+    "texto": "Pedí tu factura o nota por WhatsApp, según tu país, sin abrir otra pantalla.",
+    "ejemplo": {
+     "persona": "Hacé la factura de la consulta de Julián",
+     "zymplo": "Si en tu país está disponible, la preparo. Confirmá los datos de Julián."
+    }
+   },
+   {
+    "texto": "Pronto vas a poder abrir la ficha de cada persona que atendés sin buscar carpetas.",
+    "ejemplo": {
+     "persona": "Abrí la ficha de Ana",
+     "zymplo": "Aquí tenés la ficha de Ana, con tus notas y el próximo control."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Hoy no. La agenda es la tuya: vos anotás, cambiás y borrás por WhatsApp."
+   },
+   {
+    "r": "No para la primera consulta: escribí por WhatsApp. Algunas funciones, como el recibo, están en la app."
+   },
+   {
+    "r": "Sí, podés exportar tus datos cuando quieras."
+   }
+  ],
+  "cta": "Ordená tu consultorio por WhatsApp"
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "id": "mototaxi",
+ "textos": {
+  "es": {
+   "persona": "Mototaxista",
+   "titulo": "Cada carrera contada y la moto siempre en regla",
+   "bajada": "Para mototaxistas: apunta con un audio lo que ganas y gastas, quién quedó debiendo y cuándo toca aceite o papeles.",
+   "dolores": [
+    {
+     "titulo": "El día se va en monedas",
+     "texto": "Muchas carreras cortas, efectivo suelto y al final nadie sabe cuánto fue."
+    },
+    {
+     "titulo": "La moto para sin avisar",
+     "texto": "El aceite, la cadena o la cubierta se dejan para después hasta que se rompe."
+    },
+    {
+     "titulo": "Los vecinos deben \"después te pago\"",
+     "texto": "Fiados de carreras cortas que se pierden en la memoria."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entra y lo que gastas",
+     "texto": "Un audio al terminar la tarde y el mes queda armado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hoy entraron las carreras de la tarde y cargué nafta.",
+      "zymplo": "Anoto las entradas y la nafta como gasto. ¿Te confirmo el cobro antes de guardarlo?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aceite, cadena y papeles a tiempo",
+     "texto": "Recordatorios para ti en la fecha que elijas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cambiar el aceite a fin de mes.",
+      "zymplo": "Te aviso el último día del mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Quién quedó debiendo la carrera",
+     "texto": "Anotado con su nombre y sin discusiones.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Don Lucho quedó debiendo la carrera al mercado.",
+      "zymplo": "Anotado que don Lucho te debe la carrera al mercado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Carreras fijas de la mañana",
+     "texto": "Los clientes de siempre en tu agenda, con hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Todos los días a las seis llevo a Karina al trabajo.",
+      "zymplo": "Quedó como compromiso diario a las seis."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro con enlace si no hay sencillo",
+     "texto": "Según tu país y cuenta, mandas un enlace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genérame un enlace de cobro para Karina.",
+      "zymplo": "Listo. Envíaselo; antes de anotarlo como pagado te pregunto."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedir carrera desde un enlace",
+     "texto": "En camino: el pasajero pide sin llamar."
+    },
+    {
+     "titulo": "Moto en el mapa",
+     "texto": "En camino: saber la última posición de la moto."
+    },
+    {
+     "titulo": "Encargos y entregas en la moto",
+     "texto": "En camino: seguir cada mandado desde el pedido hasta la entrega."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Me manda pasajeros?",
+     "r": "No. No es una app de viajes; te ayuda a no perder plata y a ordenar tus fijos."
+    },
+    {
+     "p": "¿Lo uso sin escribir mucho?",
+     "r": "Sí, con audios. Habla cuando la moto esté detenida."
+    },
+    {
+     "p": "¿Sirve si trabajo con una app de viajes?",
+     "r": "Sí. Anotas lo que te depositan y lo que gastas, aparte de la app."
+    }
+   ],
+   "cta": "Anotar mis carreras"
+  },
+  "pt": {
+   "persona": "Mototaxista",
+   "titulo": "Toda corrida contada e a moto sempre em ordem",
+   "bajada": "Pra mototáxi: fale o que ganhou e gastou, quem ficou devendo e quando é hora do óleo ou do documento.",
+   "dolores": [
+    {
+     "titulo": "O dia vai em trocado",
+     "texto": "Muita corrida curta, dinheiro solto e no fim ninguém sabe o total."
+    },
+    {
+     "titulo": "A moto para do nada",
+     "texto": "Óleo, corrente ou pneu vão ficando pra depois até quebrar."
+    },
+    {
+     "titulo": "O vizinho \"paga depois\"",
+     "texto": "Fiado de corrida curta que se perde na memória."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "O que entra e o que você gasta",
+     "texto": "Um áudio no fim da tarde e o mês fica montado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hoje entrou o da tarde e botei gasolina.",
+      "zymplo": "Anoto as entradas e a gasolina como gasto. Confirma o recebimento antes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Óleo, corrente e documento na hora",
+     "texto": "Lembrete pra você na data que escolher.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de trocar o óleo no fim do mês.",
+      "zymplo": "Te aviso no último dia do mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Quem ficou devendo a corrida",
+     "texto": "Anotado com nome, sem discussão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O seu Lúcio ficou devendo a corrida do mercado.",
+      "zymplo": "Anotado que o seu Lúcio te deve a corrida do mercado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Corridas fixas da manhã",
+     "texto": "Os passageiros de sempre na agenda, com horário.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Todo dia às seis levo a Karina pro trabalho.",
+      "zymplo": "Ficou como compromisso diário às seis."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Link quando falta troco",
+     "texto": "Conforme o país e a conta, você manda um link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz um link de pagamento pra Karina.",
+      "zymplo": "Pronto. Manda pra ela; antes de anotar como pago eu pergunto."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedir corrida por um link",
+     "texto": "Em breve: o passageiro pede sem ligar."
+    },
+    {
+     "titulo": "Moto no mapa",
+     "texto": "Em breve: saber a última posição da moto."
+    },
+    {
+     "titulo": "Entregas na moto",
+     "texto": "Em breve: acompanhar cada encomenda até a entrega."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele me manda passageiro?",
+     "r": "Não. Não é app de corrida; ajuda você a não perder dinheiro e organizar os fixos."
+    },
+    {
+     "p": "Dá pra usar sem digitar muito?",
+     "r": "Dá, por áudio. Fale com a moto parada."
+    },
+    {
+     "p": "Serve se rodo num app de corrida?",
+     "r": "Serve. Você anota o que entra e o que gasta, à parte do app."
+    }
+   ],
+   "cta": "Anotar minhas corridas"
+  },
+  "en": {
+   "persona": "Motorcycle taxi rider",
+   "titulo": "Every ride counted and the bike always in order",
+   "bajada": "For motorcycle taxi riders: say what you earned and spent, who still owes and when oil or papers are due.",
+   "dolores": [
+    {
+     "titulo": "The day goes in small change",
+     "texto": "Lots of short rides, loose cash and no idea of the total by night."
+    },
+    {
+     "titulo": "The bike stops without warning",
+     "texto": "Oil, chain or tyre get put off until something breaks."
+    },
+    {
+     "titulo": "Neighbours who pay later",
+     "texto": "Short-ride credit that fades from memory."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "What comes in and what goes out",
+     "texto": "One voice note each evening and the month builds itself.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Afternoon rides came in and I bought petrol.",
+      "zymplo": "I will log the takings and the petrol cost. Confirm the payment first?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Oil, chain and papers on time",
+     "texto": "Reminders to you on the date you pick.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to change the oil at month end.",
+      "zymplo": "I will remind you on the last day."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Who still owes for a ride",
+     "texto": "Noted by name, no arguments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mr. Lucho still owes for the market ride.",
+      "zymplo": "Noted: Mr. Lucho owes you for the market ride."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Fixed morning rides",
+     "texto": "Regulars in your calendar with a time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Every day at six I take Karina to work.",
+      "zymplo": "Set as a daily six o’clock job."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "A link when there is no change",
+     "texto": "Depending on country and account, send a link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a payment link for Karina.",
+      "zymplo": "Ready. Send it to her; I ask before marking it paid."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ride requests by link",
+     "texto": "Coming: riders request without calling."
+    },
+    {
+     "titulo": "Bike on a map",
+     "texto": "Coming: see the bike’s last position."
+    },
+    {
+     "titulo": "Deliveries by bike",
+     "texto": "Coming: follow each errand from request to drop-off."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Will it send me passengers?",
+     "r": "No. It is not a ride app; it helps you keep money and regulars straight."
+    },
+    {
+     "p": "Can I use it without typing much?",
+     "r": "Yes, by voice. Speak when the bike is stopped."
+    },
+    {
+     "p": "Does it help if I ride with a ride app?",
+     "r": "Yes. Note what you receive and spend, apart from the app."
+    }
+   ],
+   "cta": "Note my rides"
+  }
+ },
+ "voseo": {
+  "bajada": "Para mototaxistas: apuntá con un audio lo que ganás y gastás, quién quedó debiendo y cuándo toca aceite o papeles.",
+  "resuelve": [
+   {
+    "titulo": "Lo que entra y lo que gastás"
+   },
+   {
+    "texto": "Recordatorios para vos en la fecha que elijas.",
+    "ejemplo": {
+     "persona": "Recordame cambiar el aceite a fin de mes."
+    }
+   },
+   {},
+   {},
+   {
+    "texto": "Según tu país y cuenta, mandás un enlace.",
+    "ejemplo": {
+     "persona": "Generame un enlace de cobro para Karina.",
+     "zymplo": "Listo. Enviáselo; antes de anotarlo como pagado te pregunto."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Sí, con audios. Hablá cuando la moto esté detenida."
+   },
+   {
+    "r": "Sí. Anotás lo que te depositan y lo que gastás, aparte de la app."
+   }
+  ]
+ }
+}

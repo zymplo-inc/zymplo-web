@@ -1,0 +1,452 @@
+{
+ "id": "diseno-grafico",
+ "textos": {
+  "es": {
+   "persona": "diseñador gráfico",
+   "titulo": "Logos, piezas y entregas: que ningún trabajo quede sin cobrar",
+   "bajada": "Anota el pedido que te llegó, la ronda de cambios y el saldo del cliente desde el mismo chat donde te escriben.",
+   "dolores": [
+    {
+     "titulo": "Los pedidos llegan sueltos",
+     "texto": "Un flyer por audio, un logo por mensaje y una portada que era para ayer."
+    },
+    {
+     "titulo": "Cambios sin fin",
+     "texto": "Va la tercera corrección y ya no sabes qué acordaste al principio."
+    },
+    {
+     "titulo": "Entregaste y no te pagó",
+     "texto": "El archivo final salió, el saldo quedó esperando."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Pedidos y correcciones",
+     "texto": "Cada pieza y cada ronda de cambios queda en tu lista con fecha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Flyer de Nico para el sábado",
+      "zymplo": "Anotado: flyer de Nico, para el sábado. Te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos a la vista",
+     "texto": "Preguntas quién te debe y ves lo vencido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién no me pagó todavía?",
+      "zymplo": "Tienes pendiente a Nico y a Flor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro listo para mandar",
+     "texto": "Con la deuda anotada generas QR Pix o enlace para enviar tú. Depende del país y de la cuenta que conectes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dame el cobro del logo de Flor",
+      "zymplo": "Si tu país y cuenta conectada lo permiten, lo genero para que se lo mandes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Contactos de tus anuncios",
+     "texto": "Los que escriben desde tus anuncios quedan anotados como interesados en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuáles consultaron por mi anuncio?",
+      "zymplo": "Los tienes en la app, anotados como interesados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo de la seña",
+     "texto": "Haces el recibo y se envía por WhatsApp o correo cuando lo pides.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo de la seña de Flor y envíaselo",
+      "zymplo": "Preparo el recibo. Confirma y sale."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para ti",
+     "texto": "Te recuerdas renovar una licencia o revisar un encargo mensual.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cada mes las piezas de la panadería",
+      "zymplo": "Listo, te aviso cada mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización en PDF",
+     "texto": "Estamos preparando presupuestos en PDF.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza en PDF una identidad para Nico",
+      "zymplo": "El PDF está en camino. Por ahora anoto que debes cotizarle."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Opiniones de clientes",
+     "texto": "En camino, para juntar lo que dicen de tu trabajo."
+    },
+    {
+     "titulo": "Respuestas a consultas",
+     "texto": "En camino, para quien pregunta qué haces."
+    },
+    {
+     "titulo": "Trabajar con otros",
+     "texto": "En camino, para coordinar con quien colaboras."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para diseñar?",
+     "r": "No. El diseño va en tu programa; aquí van pedidos, fechas y cobros."
+    },
+    {
+     "p": "¿Guarda los archivos finales?",
+     "r": "No los guarda ni los archiva. Sigue usando tu carpeta."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Le escribes por WhatsApp el primer pedido que tienes abierto."
+    }
+   ],
+   "cta": "Anota tu próximo pedido"
+  },
+  "pt": {
+   "persona": "designer gráfico",
+   "titulo": "Logo, post e arte: nenhum trabalho fica sem receber",
+   "bajada": "Anote o pedido que chegou, a rodada de ajustes e o saldo do cliente no mesmo chat onde falam com você.",
+   "dolores": [
+    {
+     "titulo": "Pedido chega solto",
+     "texto": "Um panfleto por áudio, um logo por mensagem e uma capa que era para ontem."
+    },
+    {
+     "titulo": "Ajuste sem fim",
+     "texto": "Já é a terceira correção e você nem lembra o que foi combinado."
+    },
+    {
+     "titulo": "Entregou e não recebeu",
+     "texto": "O arquivo final saiu, o saldo ficou esperando."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Pedidos e ajustes",
+     "texto": "Cada arte e cada rodada de correção vai para a lista com data.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Panfleto do Nico para sábado",
+      "zymplo": "Anotado: panfleto do Nico, para sábado. Aviso você."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos à vista",
+     "texto": "Pergunte quem deve e veja o que venceu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem ainda não me pagou?",
+      "zymplo": "Estão em aberto o Nico e a Flor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança pronta para enviar",
+     "texto": "Com a dívida anotada, gere QR Pix ou link para você enviar. Depende do país e da conta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me dá a cobrança do logo da Flor",
+      "zymplo": "Se o país e a conta conectada permitirem, gero para você mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Contatos dos anúncios",
+     "texto": "Quem escreve pelos seus anúncios fica anotado como interessado no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem perguntou pelo meu anúncio?",
+      "zymplo": "Estão no app, anotados como interessados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo do sinal",
+     "texto": "Faça o recibo e ele vai por WhatsApp ou e-mail quando você pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo do sinal da Flor e manda pra ela",
+      "zymplo": "Preparo o recibo. Confirme e ele segue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para você",
+     "texto": "Lembre de renovar uma licença ou de um pacote mensal.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra todo mês das artes da padaria",
+      "zymplo": "Pronto, aviso todo mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento em PDF",
+     "texto": "Estamos preparando orçamentos em PDF.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento em PDF de identidade para o Nico",
+      "zymplo": "O PDF está a caminho. Por enquanto anoto que você precisa orçar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Avaliações de clientes",
+     "texto": "A caminho, para reunir o que falam do seu trabalho."
+    },
+    {
+     "titulo": "Respostas a consultas",
+     "texto": "A caminho, para quem pergunta o que você faz."
+    },
+    {
+     "titulo": "Trabalho em parceria",
+     "texto": "A caminho, para combinar com quem colabora com você."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Dá para criar arte nele?",
+     "r": "Não. A arte fica no seu programa; aqui ficam pedidos, datas e cobranças."
+    },
+    {
+     "p": "Ele guarda os arquivos finais?",
+     "r": "Não guarda nem arquiva. Continue usando sua pasta."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande no WhatsApp o primeiro pedido que está aberto."
+    }
+   ],
+   "cta": "Anote seu próximo pedido"
+  },
+  "en": {
+   "persona": "graphic designer",
+   "titulo": "Logos, posts and artwork: no job left unpaid",
+   "bajada": "Note the incoming request, the round of changes and the client's balance from the same chat where they message you.",
+   "dolores": [
+    {
+     "titulo": "Requests arrive scattered",
+     "texto": "A flyer by voice note, a logo by text and a cover that was due yesterday."
+    },
+    {
+     "titulo": "Endless changes",
+     "texto": "Third round of edits and you no longer recall what was agreed."
+    },
+    {
+     "titulo": "Delivered, not paid",
+     "texto": "The final file went out and the balance is still waiting."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Requests and edits",
+     "texto": "Each piece and round of changes goes on your list with a date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nico's flyer for Saturday",
+      "zymplo": "Noted: Nico's flyer, for Saturday. I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balances in view",
+     "texto": "Ask who owes you and see what is overdue.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who has not paid me yet?",
+      "zymplo": "Nico and Flor are still pending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Payment request ready",
+     "texto": "From a recorded debt, create a Pix QR or link for you to send. It depends on your country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Give me the payment request for Flor's logo",
+      "zymplo": "If your country and connected account allow it, I will create it for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Contacts from your ads",
+     "texto": "People who write from your ads are listed as interested in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who asked through my ad?",
+      "zymplo": "They are in the app, listed as interested."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Deposit receipt",
+     "texto": "Make the receipt and it goes by WhatsApp or email when you ask.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Receipt for Flor's deposit and send it",
+      "zymplo": "Preparing the receipt. Confirm and it goes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Reminders for you",
+     "texto": "Remind yourself about a licence renewal or a monthly package.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me monthly about the bakery artwork",
+      "zymplo": "Done, I will remind you every month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF quotes",
+     "texto": "We are preparing PDF quotes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a PDF quote for Nico's brand identity",
+      "zymplo": "The PDF is on the way. For now I will note that you need to quote him."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Client reviews",
+     "texto": "On the way, to gather what people say about your work."
+    },
+    {
+     "titulo": "Replies to enquiries",
+     "texto": "On the way, for people asking what you do."
+    },
+    {
+     "titulo": "Working with others",
+     "texto": "On the way, to coordinate with your collaborators."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I design with it?",
+     "r": "No. Design stays in your design app; here go requests, dates and collections."
+    },
+    {
+     "p": "Does it keep final files?",
+     "r": "It does not store or archive them. Keep using your folder."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send your first open request on WhatsApp."
+    }
+   ],
+   "cta": "Note your next request"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá el pedido que te llegó, la ronda de cambios y el saldo del cliente desde el mismo chat donde te escriben.",
+  "dolores": [
+   {},
+   {
+    "texto": "Va la tercera corrección y ya no sabés qué acordaste al principio."
+   },
+   {}
+  ],
+  "resuelve": [
+   {},
+   {
+    "texto": "Preguntás quién te debe y ves lo vencido.",
+    "ejemplo": {
+     "zymplo": "Tenés pendiente a Nico y a Flor."
+    }
+   },
+   {
+    "texto": "Con la deuda anotada generás QR Pix o enlace para enviar vos. Depende del país y de la cuenta que conectes."
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Los tenés en la app, anotados como interesados."
+    }
+   },
+   {
+    "texto": "Hacés el recibo y se envía por WhatsApp o correo cuando lo pedís.",
+    "ejemplo": {
+     "persona": "Recibo de la seña de Flor y enviáselo",
+     "zymplo": "Preparo el recibo. Confirmá y sale."
+    }
+   },
+   {
+    "titulo": "Avisos para vos",
+    "texto": "Te recordás renovar una licencia o revisar un encargo mensual.",
+    "ejemplo": {
+     "persona": "Recordame cada mes las piezas de la panadería"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cotizá en PDF una identidad para Nico",
+     "zymplo": "El PDF está en camino. Por ahora anoto que tenés que cotizarle."
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "En camino, para quien pregunta qué hacés."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. El diseño va en tu programa; acá van pedidos, fechas y cobros."
+   },
+   {
+    "r": "No los guarda ni los archiva. Seguí usando tu carpeta."
+   },
+   {
+    "r": "Le escribís por WhatsApp el primer pedido que tenés abierto."
+   }
+  ],
+  "cta": "Anotá tu próximo pedido"
+ }
+}

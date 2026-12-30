@@ -1,0 +1,410 @@
+{
+ "id": "barberia",
+ "textos": {
+  "es": {
+   "persona": "barbero",
+   "titulo": "El sillón lleno sin soltar la máquina para anotar turnos",
+   "bajada": "Para barberos: turnos por audio, clientes que vuelven cada pocas semanas y el dinero del día claro.",
+   "dolores": [
+    {
+     "titulo": "Turnos a los gritos",
+     "texto": "Entre el corte y la barba suena el teléfono. Dos terminan citados a la misma hora."
+    },
+    {
+     "titulo": "El habitual que desaparece",
+     "texto": "Venía cada tres semanas y ya van dos meses. Nadie se dio cuenta."
+    },
+    {
+     "titulo": "La caja del día al ojo",
+     "texto": "Efectivo, transferencia y alguno que paga después. Al cerrar no cuadra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Turnos sin soltar la tijera",
+     "texto": "Un audio corto y queda en tu agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bruno, corte y barba, hoy a las seis.",
+      "zymplo": "Agendado hoy a las seis: corte y barba de Bruno."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus clientes con su estilo",
+     "texto": "Degradado, número de máquina, cómo le gusta la barba.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Bruno le gusta el degradado bajo y la barba cuadrada.",
+      "zymplo": "Anotado en la ficha de Bruno."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Volver a llamar al habitual",
+     "texto": "Un aviso para escribirle cuando ya debería volver.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame en tres semanas escribirle a Bruno.",
+      "zymplo": "Hecho. En tres semanas te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entró",
+     "texto": "Con lo anotado, ves el mes sin abrir cuadernos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerré el mes?",
+      "zymplo": "Te muestro ingresos, gastos y lo que falta cobrar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "El que paga después",
+     "texto": "Se ve quién debe y el mensaje sale de tu WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me quedó debiendo?",
+      "zymplo": "Quedó pendiente Nico. ¿Preparo el mensaje para que se lo mandes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cuchillas y productos",
+     "texto": "Foto del comprobante y queda el gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de cuchillas y cera.",
+      "zymplo": "Anotada la compra de cuchillas y cera."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "comisiones_personal",
+     "titulo": "Comisión por barbero",
+     "texto": "En camino: separar lo de cada silla.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto hizo Iván esta semana?",
+      "zymplo": "Las comisiones están en camino. Hoy ves lo anotado en general."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Que el cliente elija su hora",
+     "texto": "En camino: un enlace para reservar sin llamarte."
+    },
+    {
+     "titulo": "Club del habitual",
+     "texto": "En camino: beneficios para quien vuelve seguido."
+    },
+    {
+     "titulo": "Lo que opinan después del corte",
+     "texto": "En camino: pedir una opinión a cada cliente."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Atiendo sin turno, ¿me sirve?",
+     "r": "Sí, para anotar cobros, gastos y clientes, aunque la agenda casi no la uses."
+    },
+    {
+     "p": "¿El cliente puede reservar solo?",
+     "r": "No todavía. La agenda la cargas tú."
+    },
+    {
+     "p": "¿Sirve con varios barberos?",
+     "r": "La agenda de equipo y las comisiones están en camino. Hoy es para ti."
+    }
+   ],
+   "cta": "Ordenar mi barbería por WhatsApp"
+  },
+  "pt": {
+   "persona": "barbeiro",
+   "titulo": "Cadeira cheia sem largar a máquina pra anotar horário",
+   "bajada": "Pra barbeiros: horário por áudio, cliente que volta a cada poucas semanas e o dinheiro do dia claro.",
+   "dolores": [
+    {
+     "titulo": "Horário no grito",
+     "texto": "Entre o corte e a barba o celular toca. Dois acabam no mesmo horário."
+    },
+    {
+     "titulo": "O fiel que sumiu",
+     "texto": "Vinha a cada três semanas e já faz dois meses. Ninguém percebeu."
+    },
+    {
+     "titulo": "Caixa do dia no olho",
+     "texto": "Dinheiro, transferência e um que paga depois. No fim não bate."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Horário sem largar a tesoura",
+     "texto": "Um áudio curto e fica na agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bruno, corte e barba, hoje às seis.",
+      "zymplo": "Marcado hoje às seis: corte e barba do Bruno."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes e seus estilos",
+     "texto": "Degradê, número da máquina, como gosta da barba.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Bruno gosta de degradê baixo e barba quadrada.",
+      "zymplo": "Anotado na ficha do Bruno."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Chamar o fiel de volta",
+     "texto": "Um aviso pra chamar quando já está na hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra em três semanas de chamar o Bruno.",
+      "zymplo": "Feito. Em três semanas te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que entrou",
+     "texto": "Com o anotado, você vê o mês sem abrir caderno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como fechei o mês?",
+      "zymplo": "Te mostro entradas, gastos e o que falta receber."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem paga depois",
+     "texto": "Você vê quem deve e a mensagem sai do seu WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem ficou me devendo?",
+      "zymplo": "Ficou o Nico. Preparo a mensagem pra você mandar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lâminas e produtos",
+     "texto": "Foto do comprovante e fica o gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de lâmina e pomada.",
+      "zymplo": "Anotada a compra de lâmina e pomada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "comisiones_personal",
+     "titulo": "Comissão por barbeiro",
+     "texto": "Em breve: separar o de cada cadeira.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto o Ivan fez na semana?",
+      "zymplo": "As comissões estão a caminho. Hoje você vê o anotado no geral."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "O cliente escolhe o horário",
+     "texto": "Em breve: um link pra marcar sem te ligar."
+    },
+    {
+     "titulo": "Clube do fiel",
+     "texto": "Em breve: vantagens pra quem volta sempre."
+    },
+    {
+     "titulo": "Opinião depois do corte",
+     "texto": "Em breve: pedir avaliação a cada cliente."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Atendo por ordem de chegada, serve?",
+     "r": "Serve pra anotar recebimento, gasto e cliente, mesmo usando pouco a agenda."
+    },
+    {
+     "p": "O cliente reserva sozinho?",
+     "r": "Ainda não. Quem preenche a agenda é você."
+    },
+    {
+     "p": "Serve com vários barbeiros?",
+     "r": "Agenda de equipe e comissões estão a caminho. Hoje é pra você."
+    }
+   ],
+   "cta": "Organizar minha barbearia pelo WhatsApp"
+  },
+  "en": {
+   "persona": "barber",
+   "titulo": "A full chair without putting down the clippers",
+   "bajada": "For barbers: bookings by voice, clients who return every few weeks and clear daily takings.",
+   "dolores": [
+    {
+     "titulo": "Bookings shouted across",
+     "texto": "Between the cut and the beard the phone rings. Two end up in the same slot."
+    },
+    {
+     "titulo": "The regular who vanished",
+     "texto": "He came every three weeks and it has been two months. Nobody noticed."
+    },
+    {
+     "titulo": "Takings by guesswork",
+     "texto": "Cash, transfers and one who pays later. At closing it does not add up."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Book without stopping",
+     "texto": "A short voice note and it is on your calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bruno, cut and beard, today at six.",
+      "zymplo": "Booked today at six: cut and beard for Bruno."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clients and their style",
+     "texto": "Fade, guard number, how they like the beard.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bruno likes a low fade and a square beard.",
+      "zymplo": "Noted on Bruno record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Bring regulars back",
+     "texto": "An alert to message them when they are due.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me in three weeks to message Bruno.",
+      "zymplo": "Done. In three weeks I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What came in",
+     "texto": "From your notes, see the month without flipping pages.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did I close the month?",
+      "zymplo": "Here is income, expenses and what is left to collect."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who pays later",
+     "texto": "See who owes and send it from your own WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who still owes me?",
+      "zymplo": "Nico is pending. Shall I draft a message for you to send?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Blades and product",
+     "texto": "Snap the receipt and the expense is saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of blades and pomade purchase.",
+      "zymplo": "Blades and pomade purchase saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "comisiones_personal",
+     "titulo": "Commission per barber",
+     "texto": "Coming: split out each chair.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much did Ivan make this week?",
+      "zymplo": "Commissions are coming. Today you see what was noted overall."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Clients pick the time",
+     "texto": "Coming: a link to book without calling."
+    },
+    {
+     "titulo": "Regulars club",
+     "texto": "Coming: perks for frequent visitors."
+    },
+    {
+     "titulo": "Feedback after the cut",
+     "texto": "Coming: ask each client for a review."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "I take walk-ins, is it useful?",
+     "r": "Yes, for payments, expenses and clients, even if you rarely use the calendar."
+    },
+    {
+     "p": "Can a client self-book?",
+     "r": "Not yet. You fill the calendar."
+    },
+    {
+     "p": "Does it work with several barbers?",
+     "r": "Team calendars and commissions are coming. Today it is for you."
+    }
+   ],
+   "cta": "Organize my barbershop on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Recordame en tres semanas escribirle a Bruno."
+    }
+   },
+   {},
+   {},
+   {},
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No todavía. La agenda la cargás vos."
+   },
+   {
+    "r": "La agenda de equipo y las comisiones están en camino. Hoy es para vos."
+   }
+  ]
+ }
+}

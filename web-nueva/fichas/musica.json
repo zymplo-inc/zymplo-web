@@ -1,0 +1,383 @@
+{
+ "id": "musica",
+ "textos": {
+  "es": {
+   "persona": "profesor o profesora de música",
+   "titulo": "Tus alumnos de música, sus horarios y sus pagos, afinados",
+   "bajada": "Para quien enseña un instrumento o canto: menos planillas entre una clase y otra, y más claridad a fin de mes.",
+   "dolores": [
+    {
+     "titulo": "Reposiciones sin control",
+     "texto": "Se suspende por un resfrío, prometes reponer y a las semanas ya no sabes cuántas debes."
+    },
+    {
+     "titulo": "Perseguir el pago",
+     "texto": "Las familias pagan en distintos días y terminas revisando chats para saber quién falta."
+    },
+    {
+     "titulo": "Dónde quedó cada uno",
+     "texto": "Qué pieza estudia, qué escala le cuesta y qué le dejaste de tarea se mezcla entre tantos alumnos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "La semana en una agenda",
+     "texto": "Clases fijas y reposiciones anotadas con un audio al terminar la anterior.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Reposición de piano con Emilia el sábado a las diez.",
+      "zymplo": "Anotada. Sábado a las diez, reposición de Emilia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que trabaja cada alumno",
+     "texto": "Anotas la pieza y la tarea, y la lees antes de la próxima clase.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota de Emilia: seguir con la sonatina y practicar la mano izquierda.",
+      "zymplo": "Guardado en la ficha de Emilia, con la fecha de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para ti",
+     "texto": "Recitales, cuerdas para comprar o la reposición prometida no se escapan.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame reservar la sala para la muestra de fin de año.",
+      "zymplo": "Hecho. Te aviso con tiempo para reservar la sala."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cobros vencidos a la vista",
+     "texto": "Zymplo te avisa a ti de lo atrasado y deja el mensaje listo para que lo envíes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Hay alguna cuota atrasada?",
+      "zymplo": "Falta la de Joaquín. ¿Te preparo un mensaje amable para su mamá?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibos y archivos guardados",
+     "texto": "Haces el recibo en la app y guardas partituras o condiciones donde las encuentres.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda este archivo con las condiciones del estudio.",
+      "zymplo": "Guardado con tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cuota que se repite",
+     "texto": "En camino: la mensualidad generada cada mes, sin armarla a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que la cuota de Joaquín salga sola cada mes.",
+      "zymplo": "La cuota automática está en camino. Te puedo recordar la fecha mientras tanto."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reposiciones elegidas por la familia",
+     "texto": "En camino: un enlace con tus huecos para que elijan sin diez mensajes."
+    },
+    {
+     "titulo": "Horas de tus profesores",
+     "texto": "En camino: cuánto corresponde a cada docente del estudio según las clases dadas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Soy yo solo, ¿no es mucho para mí?",
+     "r": "No. Se usa hablándole por WhatsApp; anotar una clase lleva lo que dura un audio corto."
+    },
+    {
+     "p": "¿Las familias ven las notas de sus hijos?",
+     "r": "No entran a tus registros. Si quieres contarles algo, se lo mandas tú."
+    },
+    {
+     "p": "¿Puedo saber cuántas reposiciones debo?",
+     "r": "Puedes anotarlas en la ficha de cada alumno y en la agenda, y consultarlas cuando haga falta."
+    }
+   ],
+   "cta": "Afinar mi semana de clases"
+  },
+  "pt": {
+   "persona": "professor ou professora de música",
+   "titulo": "Alunos de música, horários e mensalidades no tom certo",
+   "bajada": "Pra quem ensina instrumento ou canto: menos planilha entre uma aula e outra e mais clareza no fim do mês.",
+   "dolores": [
+    {
+     "titulo": "Reposição sem controle",
+     "texto": "A aula cai por uma gripe, você promete repor e semanas depois não sabe quantas deve."
+    },
+    {
+     "titulo": "Correr atrás de pagamento",
+     "texto": "Cada família paga num dia e você acaba fuçando conversa pra ver quem falta."
+    },
+    {
+     "titulo": "Onde cada um parou",
+     "texto": "Qual música estuda, qual escala trava e o que ficou de dever se misturam com tanto aluno."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "A semana numa agenda só",
+     "texto": "Aulas fixas e reposições anotadas com um áudio assim que a anterior termina.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Reposição de piano da Emília sábado às dez.",
+      "zymplo": "Anotada. Sábado às dez, reposição da Emília."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que cada aluno está estudando",
+     "texto": "Você anota a música e o dever, e lê antes da próxima aula.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota da Emília: seguir na sonatina e treinar a mão esquerda.",
+      "zymplo": "Guardei na ficha da Emília com a data de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembretes pra você",
+     "texto": "Recital, corda pra comprar ou reposição prometida não escapam.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de reservar a sala pra apresentação de fim de ano.",
+      "zymplo": "Pode deixar. Te aviso com folga pra reservar a sala."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Atrasados à vista",
+     "texto": "O Zymplo te avisa do que venceu e deixa a mensagem pronta pra você enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tem mensalidade atrasada?",
+      "zymplo": "Falta a do Joaquim. Preparo uma mensagem simpática pra mãe dele?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibos e arquivos guardados",
+     "texto": "Você faz o recibo no app e guarda partituras ou combinados num lugar fácil de achar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda este arquivo com as regras do estúdio.",
+      "zymplo": "Guardado nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade que repete",
+     "texto": "Em breve: a cobrança gerada todo mês sem montar na mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que a do Joaquim saia sozinha todo mês.",
+      "zymplo": "A cobrança automática está a caminho. Enquanto isso eu te lembro da data."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Família escolhendo a reposição",
+     "texto": "Em breve: um link com seus horários livres, sem dez mensagens."
+    },
+    {
+     "titulo": "Horas dos seus professores",
+     "texto": "Em breve: quanto cabe a cada professor do estúdio pelas aulas dadas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Sou só eu, não é coisa demais?",
+     "r": "Não. É só falar no WhatsApp; anotar uma aula leva o tempo de um áudio curto."
+    },
+    {
+     "p": "A família vê as notas do filho?",
+     "r": "Ela não entra nos seus registros. Se quiser contar algo, é você que envia."
+    },
+    {
+     "p": "Dá pra saber quantas reposições devo?",
+     "r": "Dá pra anotar na ficha de cada aluno e na agenda, e consultar quando precisar."
+    }
+   ],
+   "cta": "Afinar minha semana"
+  },
+  "en": {
+   "persona": "music teacher",
+   "titulo": "Your music students, their slots and their fees, in tune",
+   "bajada": "For instrument and voice teachers: less spreadsheet between lessons and a clearer picture at month end.",
+   "dolores": [
+    {
+     "titulo": "Make up lessons pile up",
+     "texto": "A cold cancels a class, you promise another, and weeks later you have lost count."
+    },
+    {
+     "titulo": "Chasing fees",
+     "texto": "Families pay on different days and you end up scrolling chats to find who is missing."
+    },
+    {
+     "titulo": "Where each one is",
+     "texto": "The piece, the tricky scale and the homework blur together across so many students."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "One calendar for the week",
+     "texto": "Fixed lessons and make ups noted with a voice note as the last class ends.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make up piano for Emily on Saturday at ten.",
+      "zymplo": "Noted. Saturday at ten, Emily's make up."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What each student is working on",
+     "texto": "Jot the piece and homework, then read it before the next lesson.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note for Emily: keep on the sonatina and practise left hand.",
+      "zymplo": "Saved on Emily's record with today's date."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Reminders for you",
+     "texto": "Recitals, strings to buy or a promised make up do not slip away.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to book the hall for the end of year show.",
+      "zymplo": "Done. I'll tell you in good time to book the hall."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Overdue fees in sight",
+     "texto": "Zymplo alerts you to what is late and leaves the message ready for you to send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Any fee overdue?",
+      "zymplo": "Jack's is missing. Shall I draft a friendly note to his mum?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Receipts and files kept",
+     "texto": "Make the receipt in the app and keep scores or studio rules where you can find them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save this file with the studio rules.",
+      "zymplo": "Saved with your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Repeating monthly fee",
+     "texto": "Coming: the charge created each month without doing it by hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Jack's fee go out by itself monthly.",
+      "zymplo": "Automatic fees are coming. Meanwhile I can remind you of the date."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Families choose the make up",
+     "texto": "Coming: a link with your gaps, so no ten messages back and forth."
+    },
+    {
+     "titulo": "Your teachers' hours",
+     "texto": "Coming: what each studio teacher is due based on lessons taught."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "It's just me, is this too much?",
+     "r": "No. You talk to it on WhatsApp; noting a lesson takes as long as a short voice note."
+    },
+    {
+     "p": "Do families see their child's notes?",
+     "r": "They do not enter your records. If you want to share something, you send it."
+    },
+    {
+     "p": "Can I tell how many make ups I owe?",
+     "r": "You can note them on each student and in the calendar, and check whenever needed."
+    }
+   ],
+   "cta": "Tune up my teaching week"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Se suspende por un resfrío, prometés reponer y a las semanas ya no sabés cuántas debés."
+   },
+   {
+    "texto": "Las familias pagan en distintos días y terminás revisando chats para saber quién falta."
+   },
+   {}
+  ],
+  "resuelve": [
+   {},
+   {
+    "texto": "Anotás la pieza y la tarea, y la leés antes de la próxima clase."
+   },
+   {
+    "titulo": "Avisos para vos",
+    "ejemplo": {
+     "persona": "Recordame reservar la sala para la muestra de fin de año."
+    }
+   },
+   {
+    "texto": "Zymplo te avisa a vos de lo atrasado y deja el mensaje listo para que lo envíes."
+   },
+   {
+    "texto": "Hacés el recibo en la app y guardás partituras o condiciones donde las encuentres.",
+    "ejemplo": {
+     "persona": "Guardá este archivo con las condiciones del estudio."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No entran a tus registros. Si querés contarles algo, se lo mandás vos."
+   },
+   {
+    "r": "Podés anotarlas en la ficha de cada alumno y en la agenda, y consultarlas cuando haga falta."
+   }
+  ]
+ }
+}

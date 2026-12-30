@@ -24,6 +24,10 @@
  *   9. los comercios (`rubrosDeComercio.ts`) están en su grupo en el directorio de las portadas y de las cargas `.txt`, y la
  *      página de cada uno nombra ese grupo, también en las variantes por país.
  *
+ *  10. las fichas (`web-nueva/fichas/`) no dan como «hoy» nada sin respaldo, traen los tres idiomas, no pasan de 70 letras de
+ *      título ni 160 de bajada y no dicen palabras prohibidas; y la página de cada rubro con ficha es la de su ficha.
+ *
+ * Prueba de rotura de las fichas: `FICHAS_DIR=<copia rota> tsx scripts/check-rubros.ts` tiene que salir 1.
  * Prueba de rotura: `RUBROS_QUITAR=<id> tsx scripts/check-rubros.ts` borra ese rubro de lo que se mide y tiene que salir 1;
  * `RUBROS_SOBRAN=<id>` suma uno que no está en el CSV y también tiene que salir 1; `RUBROS_ROMPER=<id>` hace que su enlace
  * vaya a la portada, y también tiene que salir 1.
@@ -32,6 +36,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { PORTALES, RAICES, carpetaDeRubro } from './portales-rubros';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
+import { leerFichas, revisarFichas } from './fichas-de-rubro';
 import { GRUPO_DE_COMERCIO, RUBRO_DE_REFERENCIA, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
 
 const DIST = join(process.cwd(), 'dist');
@@ -321,6 +326,23 @@ for (const p of PORTALES) {
 }
 if (!revisadas) problemas.push('no se revisó ninguna página de rubro');
 for (const [que, donde] of fallas) problemas.push(`${donde.length} páginas: ${que} (${donde.slice(0, 3).join(', ')})`);
+
+// 10 · Las fichas y sus páginas.
+const fichas = leerFichas();
+problemas.push(...revisarFichas(fichas, new Set(idsEsperados)));
+let conFicha = 0;
+const sinSuFicha: string[] = [];
+for (const p of PORTALES) {
+  for (const id of idsEsperados) {
+    const archivo = join(DIST, carpetaDeRubro(p, id), 'index.html');
+    if (!existsSync(archivo)) continue;
+    const tiene = readFileSync(archivo, 'utf8').includes(`data-rubro="${id}" data-ficha=""`);
+    if (tiene !== fichas.has(id)) sinSuFicha.push(carpetaDeRubro(p, id));
+    else if (tiene) conFicha++;
+  }
+}
+if (sinSuFicha.length) problemas.push(`${sinSuFicha.length} páginas no coinciden con las fichas (${sinSuFicha.slice(0, 3).join(', ')})`);
+resumen.push(`rubros con ficha: ${fichas.size} de ${idsEsperados.length} (${conFicha} páginas) · sin ficha: ${idsEsperados.length - fichas.size}`);
 
 if (problemas.length) {
   console.error('❌ check-rubros: los rubros publicados no son los del CSV, no llegan a su página o la cifra no es la suya');

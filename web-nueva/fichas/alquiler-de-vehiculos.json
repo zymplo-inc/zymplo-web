@@ -1,0 +1,432 @@
+{
+ "id": "alquiler-de-vehiculos",
+ "textos": {
+  "es": {
+   "persona": "encargado de alquiler de vehículos",
+   "titulo": "Devoluciones, señas y papeles de tus alquileres al día",
+   "bajada": "Para quienes alquilan autos, camionetas o motos: acuérdate de cada devolución, guarda los documentos y controla lo pendiente.",
+   "dolores": [
+    {
+     "titulo": "¿Cuándo vuelve el auto?",
+     "texto": "Prometiste el mismo auto a otro y el primero no apareció."
+    },
+    {
+     "titulo": "Documentos del conductor",
+     "texto": "Licencia y contrato quedan perdidos entre fotos del teléfono."
+    },
+    {
+     "titulo": "Depósitos y saldos",
+     "texto": "No está claro quién dejó garantía y quién todavía debe días extra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de cada devolución",
+     "texto": "Zymplo te avisa a ti antes de que venza.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el domingo a las 6 de la tarde que vuelve el auto de Sergio.",
+      "zymplo": "El domingo a las 6 te aviso de la devolución de Sergio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contrato y licencia guardados",
+     "texto": "Manda las copias por WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando la licencia y el contrato firmado de Sergio.",
+      "zymplo": "Documentos guardados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Consultas de fechas",
+     "texto": "Anota quién preguntó y cómo llegó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Miriam, quiere una camioneta en enero, vino por recomendación.",
+      "zymplo": "Miriam quedó como interesada, origen recomendación."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos y días extra",
+     "texto": "Registra lo que falta cobrar de cada alquiler.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sergio debe un día extra, paga el martes.",
+      "zymplo": "¿Anoto el cobro pendiente de Sergio para el martes? Responde sí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que deja cada mes",
+     "texto": "Anota seguros, lavado y taller de tu flota.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gasté en el lavado y el service de la camioneta.",
+      "zymplo": "Gastos anotados en mantenimiento de flota."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Firma del contrato, en camino",
+     "texto": "Pronto vas a poder mandar el contrato para firmar a distancia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Envía el contrato a Miriam para firmar.",
+      "zymplo": "Todavía no puedo enviarlo a firmar: está en camino."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reservas de fechas, en camino",
+     "texto": "Pronto tus clientes van a elegir fechas sin llamarte.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Pueden reservar en línea?",
+      "zymplo": "Aún no; cuando llegue, las reservas van a entrar a tu agenda."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Mantenimiento de la flota",
+     "texto": "En camino: controlar cada service de tus unidades."
+    },
+    {
+     "titulo": "Ubicación",
+     "texto": "En camino: saber dónde está cada vehículo."
+    },
+    {
+     "titulo": "Catálogo de flota",
+     "texto": "En camino: mostrar tus vehículos en la web."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Bloquea fechas para que no se crucen?",
+     "r": "No hay control de disponibilidad. Anotas tus compromisos en tu agenda y los revisas."
+    },
+    {
+     "p": "¿Le avisa al cliente la devolución?",
+     "r": "No. El recordatorio te llega a ti."
+    },
+    {
+     "p": "¿Puedo sacar mis registros?",
+     "r": "Sí, desde la app puedes exportarlos."
+    }
+   ],
+   "cta": "Ordenar mis alquileres"
+  },
+  "pt": {
+   "persona": "responsável pela locação de veículos",
+   "titulo": "Devoluções, caução e papéis das locações em dia",
+   "bajada": "Para quem aluga carro, caminhonete ou moto: lembre cada devolução, guarde os documentos e acompanhe o que falta receber.",
+   "dolores": [
+    {
+     "titulo": "Que dia o carro volta?",
+     "texto": "Você prometeu o mesmo carro pra outro e o primeiro não apareceu."
+    },
+    {
+     "titulo": "Documento do motorista",
+     "texto": "Habilitação e contrato se perdem no meio das fotos do celular."
+    },
+    {
+     "titulo": "Caução e saldo",
+     "texto": "Não fica claro quem deixou garantia e quem ainda deve diária extra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de cada devolução",
+     "texto": "O Zymplo te avisa antes de vencer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra domingo às 6 da tarde que o carro do Sérgio volta.",
+      "zymplo": "Domingo às 6 eu te aviso da devolução do Sérgio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contrato e habilitação guardados",
+     "texto": "Mande as cópias pelo WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segue a habilitação e o contrato assinado do Sérgio.",
+      "zymplo": "Documentos guardados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Pedidos de datas",
+     "texto": "Anote quem perguntou e como chegou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Míriam, quer uma caminhonete em janeiro, veio por indicação.",
+      "zymplo": "Míriam salva como interessada, origem indicação."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos e diárias extras",
+     "texto": "Registre o que falta de cada locação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Sérgio deve uma diária extra, paga terça.",
+      "zymplo": "Anoto a cobrança do Sérgio pra terça? Responde sim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que o mês deixa",
+     "texto": "Anote seguro, lavagem e oficina da sua frota.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gastei com lavagem e revisão da caminhonete.",
+      "zymplo": "Gastos anotados em manutenção da frota."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Assinatura do contrato, em breve",
+     "texto": "Em breve você vai mandar o contrato pra assinar de longe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Envia o contrato pra Míriam assinar.",
+      "zymplo": "Ainda não consigo mandar pra assinatura: está a caminho."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reserva de datas, em breve",
+     "texto": "Em breve seus clientes vão escolher datas sem te ligar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dá pra reservar pela internet?",
+      "zymplo": "Ainda não; quando chegar, as reservas entram na sua agenda."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Manutenção da frota",
+     "texto": "Em breve: controlar cada revisão dos veículos."
+    },
+    {
+     "titulo": "Localização",
+     "texto": "Em breve: saber onde está cada veículo."
+    },
+    {
+     "titulo": "Catálogo da frota",
+     "texto": "Em breve: mostrar seus veículos na web."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele bloqueia datas pra não bater?",
+     "r": "Não tem controle de disponibilidade. Você anota os compromissos na agenda e confere."
+    },
+    {
+     "p": "Ele avisa o cliente da devolução?",
+     "r": "Não. O lembrete chega pra você."
+    },
+    {
+     "p": "Posso tirar meus registros?",
+     "r": "Pode, pelo app você exporta."
+    }
+   ],
+   "cta": "Organizar minhas locações"
+  },
+  "en": {
+   "persona": "vehicle rental manager",
+   "titulo": "Returns, deposits and rental papers kept current",
+   "bajada": "For people renting cars, vans or bikes: remember each return, keep documents and track what's still owed.",
+   "dolores": [
+    {
+     "titulo": "When is it due back?",
+     "texto": "You promised the same car to someone else and the first renter hasn't shown."
+    },
+    {
+     "titulo": "Driver documents",
+     "texto": "License and contract get lost among phone photos."
+    },
+    {
+     "titulo": "Deposits and balances",
+     "texto": "It's unclear who left a deposit and who owes extra days."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "A reminder per return",
+     "texto": "Zymplo reminds you before it's due.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Sunday at 6 pm that Sergio's car is due back.",
+      "zymplo": "I'll remind you Sunday at 6 about Sergio's return."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contract and license stored",
+     "texto": "Send the copies on WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Here's Sergio's license and signed contract.",
+      "zymplo": "Documents saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Date inquiries",
+     "texto": "Note who asked and how they found you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Miriam, wants a pickup in January, referral.",
+      "zymplo": "Miriam saved as a lead, source referral."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balances and extra days",
+     "texto": "Log what's left to collect on each rental.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sergio owes an extra day, pays Tuesday.",
+      "zymplo": "Log Sergio's payment for Tuesday? Reply yes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What each month leaves",
+     "texto": "Log insurance, washing and repairs for your fleet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paid for the pickup's wash and service.",
+      "zymplo": "Expenses logged under fleet upkeep."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contract signing, coming soon",
+     "texto": "Soon you'll send a contract to be signed remotely.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send Miriam the contract to sign.",
+      "zymplo": "I can't send it for signature yet: it's coming."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Date booking, coming soon",
+     "texto": "Soon renters will pick dates without calling.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Can they book online?",
+      "zymplo": "Not yet; once live, bookings will land in your calendar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Fleet maintenance",
+     "texto": "Coming soon: track every service on your units."
+    },
+    {
+     "titulo": "Location",
+     "texto": "Coming soon: know where each vehicle is."
+    },
+    {
+     "titulo": "Fleet catalog",
+     "texto": "Coming soon: show your vehicles online."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it block dates to avoid double booking?",
+     "r": "There's no availability control. You log commitments in your calendar and check them."
+    },
+    {
+     "p": "Does it remind the renter?",
+     "r": "No. The reminder goes to you."
+    },
+    {
+     "p": "Can I take my records out?",
+     "r": "Yes, you can export them from the app."
+    }
+   ],
+   "cta": "Organize my rentals"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quienes alquilan autos, camionetas o motos: acordate de cada devolución, guardá los documentos y controlá lo pendiente.",
+  "resuelve": [
+   {
+    "texto": "Zymplo te avisa a vos antes de que venza.",
+    "ejemplo": {
+     "persona": "Recordame el domingo a las 6 de la tarde que vuelve el auto de Sergio."
+    }
+   },
+   {
+    "texto": "Mandá las copias por WhatsApp."
+   },
+   {
+    "texto": "Anotá quién preguntó y cómo llegó.",
+    "ejemplo": {
+     "persona": "Anotá a Miriam, quiere una camioneta en enero, vino por recomendación."
+    }
+   },
+   {
+    "texto": "Registrá lo que falta cobrar de cada alquiler.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el cobro pendiente de Sergio para el martes? Respondé sí."
+    }
+   },
+   {
+    "texto": "Anotá seguros, lavado y taller de tu flota."
+   },
+   {
+    "ejemplo": {
+     "persona": "Enviá el contrato a Miriam para firmar."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No hay control de disponibilidad. Anotás tus compromisos en tu agenda y los revisás."
+   },
+   {
+    "r": "No. El recordatorio te llega a vos."
+   },
+   {
+    "r": "Sí, desde la app podés exportarlos."
+   }
+  ]
+ }
+}

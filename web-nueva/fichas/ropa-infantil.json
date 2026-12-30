@@ -1,0 +1,413 @@
+{
+ "id": "ropa-infantil",
+ "textos": {
+  "es": {
+   "persona": "quien vende ropa infantil",
+   "titulo": "Que las mamás paguen fácil y nada quede sin anotar",
+   "bajada": "Para tiendas de ropa infantil: cobros por enlace, cuentas de cada familia y facturas, desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El pago que \"hago esta noche\"",
+     "texto": "La mamá se lleva el conjunto, promete transferir y se te va entre pedidos."
+    },
+    {
+     "titulo": "Cuentas de varias familias",
+     "texto": "Un hermano, un primo, un regalo de bautismo: la cuenta se mezcla."
+    },
+    {
+     "titulo": "Fotos de talles a cualquier hora",
+     "texto": "Respondes de noche con prendas que ya no recuerdas si quedan."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro por Pix o enlace",
+     "texto": "Según tu país y la cuenta que tengas conectada. Lo creas y lo compartes tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Crea un cobro para la mamá de Luca, el importe que me dijiste",
+      "zymplo": "Creo el cobro. Después lo compartes tú con ella."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "La cuenta de cada familia",
+     "texto": "Anotas lo que se llevan y lo que pagan.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Sandra lleva dos enteritos, el importe que me dijiste",
+      "zymplo": "Anotado en la cuenta de Sandra. Cuando pague, me dices."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué le cobraste antes",
+     "texto": "La historia de cobros de cada clienta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué le cobré a la mamá de Sofía?",
+      "zymplo": "Te muestro su historial de cobros."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para el regalo",
+     "texto": "En los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Una abuela quiere factura del ajuar",
+      "zymplo": "Vamos. Primero compruebo la disponibilidad en tu país."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "Tus cuentas en la app",
+     "texto": "Para mirar con calma cuando cierra el local.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Puedo verlo en el celular?",
+      "zymplo": "Sí. Además del chat tienes la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "En camino: catálogo de prendas",
+     "texto": "Vas a poder compartir los modelos en un enlace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pásame un enlace con los conjuntos de verano",
+      "zymplo": "Cuando llegue esta función, te dejaré el enlace para que lo compartas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: talles que quedan",
+     "texto": "Vas a poder saber qué talle de bebé queda."
+    },
+    {
+     "titulo": "En camino: tienda en internet",
+     "texto": "Las mamás van a poder mirar y elegir a cualquier hora."
+    },
+    {
+     "titulo": "En camino: apartados",
+     "texto": "Vas a poder registrar lo que queda separado con seña."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva stock de talles?",
+     "r": "Todavía no. Está en camino."
+    },
+    {
+     "p": "¿La mamá recibe el cobro sin que yo lo comparta?",
+     "r": "No. Lo crea contigo y tú se lo compartes."
+    },
+    {
+     "p": "¿Puede contestar mensajes de clientas?",
+     "r": "No. Te ayuda a ti con lo que anotas y cobras."
+    }
+   ],
+   "cta": "Ordenar mi tienda infantil"
+  },
+  "pt": {
+   "persona": "quem vende moda infantil",
+   "titulo": "Que as mães paguem fácil e nada fique sem anotar",
+   "bajada": "Pra loja de roupa infantil: cobrança por link, a conta de cada família e notas, pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O \"pago hoje à noite\"",
+     "texto": "A mãe leva o conjunto, promete transferir e some no meio dos pedidos."
+    },
+    {
+     "titulo": "Contas de várias famílias",
+     "texto": "Um irmão, um primo, presente de batizado: a conta se embola."
+    },
+    {
+     "titulo": "Foto de tamanho a qualquer hora",
+     "texto": "Responde de noite sem lembrar se a peça ainda tem."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por Pix ou link",
+     "texto": "Conforme seu país e a conta conectada. Você cria e compartilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cria uma cobrança pra mãe do Luca, o valor que te falei",
+      "zymplo": "Crio a cobrança. Depois você manda pra ela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "A conta de cada família",
+     "texto": "Anota o que levam e o que pagam.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Sandra levou dois macacões, o valor que te falei",
+      "zymplo": "Anotado na conta da Sandra. Quando pagar, me avisa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que já recebeu dela",
+     "texto": "A história de recebimentos de cada cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que já recebi da mãe da Sofia?",
+      "zymplo": "Mostro o histórico de recebimentos dela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota do presente",
+     "texto": "Nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Uma avó quer nota do enxoval",
+      "zymplo": "Vamos. Primeiro vejo se está disponível no seu país."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "Suas contas no app",
+     "texto": "Pra olhar com calma quando a loja fecha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dá pra ver no celular?",
+      "zymplo": "Dá. Além do chat tem o app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Chegando: catálogo de peças",
+     "texto": "Você vai poder compartilhar os modelos num link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me passa um link com os conjuntos de verão",
+      "zymplo": "Quando essa função chegar, deixo o link pra você mandar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: tamanhos que sobram",
+     "texto": "Você vai poder saber que tamanho de bebê tem."
+    },
+    {
+     "titulo": "Chegando: loja na internet",
+     "texto": "As mães vão poder olhar e escolher a qualquer hora."
+    },
+    {
+     "titulo": "Chegando: reservas com sinal",
+     "texto": "Você vai poder registrar o que ficou separado."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele controla estoque de tamanho?",
+     "r": "Ainda não. Está chegando."
+    },
+    {
+     "p": "Ele manda a cobrança sozinho pra mãe?",
+     "r": "Não. Ele cria com você, e você compartilha."
+    },
+    {
+     "p": "Ele responde as clientes?",
+     "r": "Não. Ele ajuda você com o que anota e recebe."
+    }
+   ],
+   "cta": "Organizar minha loja infantil"
+  },
+  "en": {
+   "persona": "kids clothing seller",
+   "titulo": "Let parents pay easily and keep everything noted",
+   "bajada": "For kids clothing shops: payment links, each family's tab and invoices, on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The \"I will pay tonight\"",
+     "texto": "A mum takes the outfit, promises a transfer and it slips away among orders."
+    },
+    {
+     "titulo": "Several families' accounts",
+     "texto": "A sibling, a cousin, a christening gift: the tab gets tangled."
+    },
+    {
+     "titulo": "Size photos at any hour",
+     "texto": "You answer at night without recalling if the piece is left."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pix or payment link",
+     "texto": "Depending on your country and connected account. You create it and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create a charge for Luca's mum, the amount I told you",
+      "zymplo": "Charge created. Then you send it to her."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "A tab per family",
+     "texto": "Note what they take and what they pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Sandra took two rompers, the amount I told you",
+      "zymplo": "Saved on Sandra's tab. Tell me when she pays."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What you collected before",
+     "texto": "Each customer's payment history.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What have I collected from Sofia's mum?",
+      "zymplo": "Here is her payment history."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice for the gift",
+     "texto": "In countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A grandmother wants an invoice for the layette",
+      "zymplo": "Sure. First I check availability in your country."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "Your accounts in the app",
+     "texto": "To look through calmly after closing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Can I see it on my phone?",
+      "zymplo": "Yes. Besides the chat there is an app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Coming: item catalog",
+     "texto": "You will be able to share your models with a link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send me a link with the summer outfits",
+      "zymplo": "When this arrives, I will leave the link for you to share."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: sizes left",
+     "texto": "You will be able to know which baby size remains."
+    },
+    {
+     "titulo": "Coming: online shop",
+     "texto": "Parents will be able to browse and pick at any hour."
+    },
+    {
+     "titulo": "Coming: layaway",
+     "texto": "You will be able to record items held with a deposit."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track size stock?",
+     "r": "Not yet. It is on the way."
+    },
+    {
+     "p": "Does it send the charge to parents by itself?",
+     "r": "No. You create it and you share it."
+    },
+    {
+     "p": "Can it answer customers?",
+     "r": "No. It helps you with what you note and collect."
+    }
+   ],
+   "cta": "Organize my kids shop"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Respondés de noche con prendas que ya no recordás si quedan."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Según tu país y la cuenta que tengas conectada. Lo creás y lo compartís vos.",
+    "ejemplo": {
+     "persona": "Creá un cobro para la mamá de Luca, el importe que me dijiste",
+     "zymplo": "Creo el cobro. Después lo compartís vos con ella."
+    }
+   },
+   {
+    "texto": "Anotás lo que se llevan y lo que pagan.",
+    "ejemplo": {
+     "persona": "Anotá que Sandra lleva dos enteritos, el importe que me dijiste",
+     "zymplo": "Anotado en la cuenta de Sandra. Cuando pague, me decís."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "Sí. Además del chat tenés la app."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Pasame un enlace con los conjuntos de verano"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Lo crea con vos y vos se lo compartís."
+   },
+   {
+    "r": "No. Te ayuda a vos con lo que anotás y cobrás."
+   }
+  ]
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "enlace, cuentas de cada familia y facturas",
+    "enlace y cuentas de cada familia"
+   ]
+  ],
+  "en": [
+   [
+    "payment links, each family's tab and invoices",
+    "payment links and each family's tab"
+   ]
+  ]
+ }
+}

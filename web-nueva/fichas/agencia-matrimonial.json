@@ -1,0 +1,445 @@
+{
+ "id": "agencia-matrimonial",
+ "textos": {
+  "es": {
+   "persona": "casamentero",
+   "titulo": "Tus socios, sus citas y tus cobros en un chat",
+   "bajada": "Guarda a cada persona, anota entrevistas y presentaciones y ten claro quién pagó su membresía, todo por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Fichas desordenadas",
+     "texto": "Datos, preferencias y notas de cada socio quedan en papeles, chats y la memoria."
+    },
+    {
+     "titulo": "Citas que se olvidan",
+     "texto": "Una primera presentación mal agendada deja mal a las dos personas y a tu agencia."
+    },
+    {
+     "titulo": "Cuotas sin seguimiento",
+     "texto": "No sabes a quién le venció el pago hasta que ya siguió recibiendo atención."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cada socio a mano",
+     "texto": "Guarda sus datos y búscalos cuando pienses en una posible pareja.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Valeria como nueva socia",
+      "zymplo": "Guardada. ¿Qué datos quieres anotar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entrevistas y primeras citas",
+     "texto": "Anota día y hora, recibe el aviso antes y pregunta qué tienes hoy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entrevista con Martín el miércoles a las cinco",
+      "zymplo": "Anotada para el miércoles a las cinco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Seguimiento después de cada cita",
+     "texto": "Ponte un aviso para llamar a tus socios. El aviso te llega a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame preguntarle a Valeria cómo le fue, el lunes",
+      "zymplo": "Te aviso el lunes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo registrado de cada socio",
+     "texto": "Revisa lo que le cobraste y lo que tienes anotado antes de la próxima llamada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo de Martín?",
+      "zymplo": "Te muestro lo registrado y lo cobrado a Martín."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro de la membresía",
+     "texto": "Sobre una deuda anotada se genera QR o enlace para que tú lo envíes. Depende del país y la cuenta que conectes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el enlace del plan de Valeria",
+      "zymplo": "Si tu cuenta está conectada, te lo paso para que se lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Atención de interesados",
+     "texto": "Que un asistente conteste a quien pregunta por tu agencia está en camino.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Contesta a los que preguntan por el plan",
+      "zymplo": "Eso está en camino. Por ahora puedo recordarte que les respondas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Membresía que se cobra sola",
+     "texto": "El cobro mensual repetido está en camino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra el plan de Martín cada mes",
+      "zymplo": "El cobro repetido está en camino. Por ahora puedo avisarte cada mes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Vidriera de perfiles",
+     "texto": "En camino. Con los datos de personas, se hará con cuidado."
+    },
+    {
+     "titulo": "Opinión tras la cita",
+     "texto": "En camino: recoger cómo le fue a cada uno."
+    },
+    {
+     "titulo": "Invitaciones a eventos",
+     "texto": "En camino: avisar de un encuentro a tus socios."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Busca parejas compatibles sola?",
+     "r": "No. Tú decides quién presentar; Zymplo guarda datos, citas y cobros."
+    },
+    {
+     "p": "¿Avisa a mis socios de la cita?",
+     "r": "No. El aviso te llega a ti y tú les escribes."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp el nombre del primer socio que quieras guardar."
+    }
+   ],
+   "cta": "Guarda tu primer socio por WhatsApp"
+  },
+  "pt": {
+   "persona": "casamenteiro",
+   "titulo": "Seus associados, encontros e recebimentos no chat",
+   "bajada": "Guarde cada pessoa, anote entrevistas e apresentações e saiba quem pagou o plano, tudo pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Fichas bagunçadas",
+     "texto": "Dados, preferências e anotações de cada pessoa ficam em papel, conversa e memória."
+    },
+    {
+     "titulo": "Encontro esquecido",
+     "texto": "Uma primeira apresentação mal marcada deixa mal as duas pessoas e a agência."
+    },
+    {
+     "titulo": "Mensalidade sem acompanhamento",
+     "texto": "Você só percebe que venceu quando a pessoa já seguiu sendo atendida."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cada associado à mão",
+     "texto": "Guarde os dados e busque quando pensar num possível par.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cadastra a Valéria como nova associada",
+      "zymplo": "Salva. Que dados você quer anotar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entrevistas e primeiros encontros",
+     "texto": "Anote dia e hora, receba o aviso antes e pergunte o que tem hoje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entrevista com o Martim quarta às cinco",
+      "zymplo": "Anotada para quarta às cinco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Retorno depois do encontro",
+     "texto": "Crie um aviso para ligar para a pessoa. O aviso chega para você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra segunda de perguntar para a Valéria como foi",
+      "zymplo": "Te aviso na segunda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que há de cada um",
+     "texto": "Veja o que cobrou e o que anotou antes da próxima ligação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho do Martim?",
+      "zymplo": "Te mostro o registrado e o cobrado do Martim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança do plano",
+     "texto": "Sobre uma dívida anotada sai QR Pix ou link para você enviar. Depende do país e da conta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera o link do plano da Valéria",
+      "zymplo": "Se a conta estiver conectada, te passo para você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Atendimento a interessados",
+     "texto": "Um assistente para responder quem pergunta pela agência está a caminho.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Responde quem pergunta pelo plano",
+      "zymplo": "Isso está a caminho. Por enquanto posso te lembrar de responder."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Plano cobrado todo mês",
+     "texto": "A cobrança mensal recorrente está a caminho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra o plano do Martim todo mês",
+      "zymplo": "A cobrança recorrente está a caminho. Por enquanto posso te avisar todo mês."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Vitrine de perfis",
+     "texto": "A caminho. Como envolve dados de pessoas, será feita com cuidado."
+    },
+    {
+     "titulo": "Opinião pós-encontro",
+     "texto": "A caminho: registrar como foi para cada um."
+    },
+    {
+     "titulo": "Convites para eventos",
+     "texto": "A caminho: avisar seus associados de um encontro."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele escolhe os pares sozinho?",
+     "r": "Não. Você decide quem apresentar; o Zymplo guarda dados, encontros e cobranças."
+    },
+    {
+     "p": "Avisa meus associados do encontro?",
+     "r": "Não. O aviso chega para você e você escreve para eles."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Mande no WhatsApp o nome da primeira pessoa que quer cadastrar."
+    }
+   ],
+   "cta": "Cadastre o primeiro associado pelo WhatsApp"
+  },
+  "en": {
+   "persona": "matchmaker",
+   "titulo": "Members, dates and fees, all in one chat",
+   "bajada": "Save each person, note interviews and introductions and know who paid their membership, over WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Scattered profiles",
+     "texto": "Details, preferences and notes about each member live on paper, chats and memory."
+    },
+    {
+     "titulo": "Forgotten dates",
+     "texto": "A badly booked first meeting lets down both people and your agency."
+    },
+    {
+     "titulo": "Fees without follow-up",
+     "texto": "You only notice a payment lapsed after the person kept getting your time."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Every member at hand",
+     "texto": "Save their details and search them when a possible match comes to mind.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Valerie as a new member",
+      "zymplo": "Saved. What details would you like to add?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Interviews and first meetings",
+     "texto": "Note day and time, get a reminder and ask what is on today.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Interview with Martin on Wednesday at five",
+      "zymplo": "Booked for Wednesday at five."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Follow up after each date",
+     "texto": "Set a reminder to call your member. The reminder comes to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me on Monday to ask Valerie how it went",
+      "zymplo": "I will remind you on Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What is on record",
+     "texto": "Check what you charged and noted before the next call.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Martin?",
+      "zymplo": "Here is what is recorded and charged for Martin."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Membership payment",
+     "texto": "A QR or link is made from a recorded debt for you to send. It depends on country and the connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the link for Valerie's plan",
+      "zymplo": "If your account is connected, I will give it to you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Answering enquirers",
+     "texto": "An assistant that replies to people asking about your agency is on the way.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Reply to people asking about the plan",
+      "zymplo": "That is on the way. For now I can remind you to answer them."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Monthly membership charge",
+     "texto": "Recurring monthly charges are on the way.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Charge Martin's plan every month",
+      "zymplo": "Recurring charges are on the way. For now I can remind you each month."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Profile showcase",
+     "texto": "On the way. Since it involves personal data, it will be built with care."
+    },
+    {
+     "titulo": "Feedback after a date",
+     "texto": "On the way: recording how it went for each person."
+    },
+    {
+     "titulo": "Event invitations",
+     "texto": "On the way: telling members about a gathering."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it pick matches by itself?",
+     "r": "No. You decide who to introduce; Zymplo keeps details, meetings and payments."
+    },
+    {
+     "p": "Does it notify my members of a date?",
+     "r": "No. The reminder comes to you and you message them."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send us on WhatsApp the name of the first member to save."
+    }
+   ],
+   "cta": "Save your first member on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Guardá a cada persona, anotá entrevistas y presentaciones y tené claro quién pagó su membresía, todo por WhatsApp.",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "No sabés a quién le venció el pago hasta que ya siguió recibiendo atención."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Guardá sus datos y buscalos cuando pienses en una posible pareja.",
+    "ejemplo": {
+     "persona": "Guardá a Valeria como nueva socia",
+     "zymplo": "Guardada. ¿Qué datos querés anotar?"
+    }
+   },
+   {
+    "texto": "Anotá día y hora, recibí el aviso antes y preguntá qué tenés hoy."
+   },
+   {
+    "texto": "Ponete un aviso para llamar a tus socios. El aviso te llega a vos.",
+    "ejemplo": {
+     "persona": "Recordame preguntarle a Valeria cómo le fue, el lunes"
+    }
+   },
+   {
+    "texto": "Revisá lo que le cobraste y lo que tenés anotado antes de la próxima llamada."
+   },
+   {
+    "texto": "Sobre una deuda anotada se genera QR o enlace para que vos lo envíes. Depende del país y la cuenta que conectes.",
+    "ejemplo": {
+     "persona": "Generá el enlace del plan de Valeria"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Contestá a los que preguntan por el plan"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cobrá el plan de Martín cada mes"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Vos decidís a quién presentar; Zymplo guarda datos, citas y cobros."
+   },
+   {
+    "r": "No. El aviso te llega a vos y vos les escribís."
+   },
+   {
+    "r": "Escribís por WhatsApp el nombre del primer socio que quieras guardar."
+   }
+  ],
+  "cta": "Guardá tu primer socio por WhatsApp"
+ }
+}

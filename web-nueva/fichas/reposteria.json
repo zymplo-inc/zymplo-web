@@ -1,0 +1,400 @@
+{
+ "id": "reposteria",
+ "textos": {
+  "es": {
+   "persona": "quien hace tortas y dulces en casa",
+   "titulo": "Que tus tortas caseras te dejen plata, no solo trabajo",
+   "bajada": "Para quien hace dulces desde casa: encargos, señas y gastos anotados con un audio, entre horno y familia.",
+   "dolores": [
+    {
+     "titulo": "Cobrar \"lo que te parezca\"",
+     "texto": "Pones el precio a ojo y al final la harina, los huevos y las horas no se pagaron."
+    },
+    {
+     "titulo": "Contestar con las manos en la masa",
+     "texto": "Los pedidos llegan mientras bates y el detalle se escapa."
+    },
+    {
+     "titulo": "La plata mezclada con la casa",
+     "texto": "El gasto del mercado familiar y el de las tortas van en la misma bolsa."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuestos en camino",
+     "texto": "En camino: vas a poder armar un presupuesto y enviarlo como archivo cuando te pregunten cuánto sale.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Me armas el presupuesto de cien cupcakes para Ana?",
+      "zymplo": "En camino: tomaría los productos y los importes que me digas y prepararía el archivo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Fechas sin choques",
+     "texto": "Anota cada encargo y Zymplo te lo recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota torta unicornio para la nena de Paola, domingo",
+      "zymplo": "Agendado para el domingo. Te aviso el viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Seña antes de empezar",
+     "texto": "Según tu país y cuenta conectada, creas el cobro y lo compartes tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito pedirle seña a Paola",
+      "zymplo": "Creado con el importe que me dijiste. Aquí está el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Quién te encarga siempre",
+     "texto": "Revisa los trabajos y cobros anteriores de cada persona.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué me pidió Paola la otra vez?",
+      "zymplo": "Te muestro sus encargos y cobros anteriores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Todo por audio",
+     "texto": "Sin abrir nada más: hablas y queda ordenado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que gasté en crema y frutillas",
+      "zymplo": "Anotado como gasto de hoy. Dime el importe si falta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Plata de las tortas aparte",
+     "texto": "Lo que entra y sale de tu trabajo, separado. Antes de anotar un cobro, Zymplo te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me dejaron las tortas este mes?",
+      "zymplo": "Aquí tienes lo que entró y lo que salió."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Costo por receta",
+     "texto": "En camino: saber cuánto cuesta cada torta para poner el precio sin miedo."
+    },
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "En camino: que te encarguen desde un enlace."
+    },
+    {
+     "titulo": "Stock de insumos",
+     "texto": "En camino: ver qué queda en la alacena antes de comprar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo me calcula el precio de una torta?",
+     "r": "Todavía no calcula el costo por receta; está en camino."
+    },
+    {
+     "p": "¿Necesito tener un local?",
+     "r": "No. Sirve para quien cocina en su casa."
+    },
+    {
+     "p": "¿Zymplo contacta a mis clientes?",
+     "r": "No. Los mensajes a tus clientes los envías tú."
+    }
+   ],
+   "cta": "Ordenar mis tortas"
+  },
+  "pt": {
+   "persona": "quem faz bolos e doces em casa",
+   "titulo": "Que seus bolos deixem dinheiro, não só trabalho",
+   "bajada": "Pra quem faz doce em casa: encomendas, sinais e gastos anotados num áudio, entre o forno e a família.",
+   "dolores": [
+    {
+     "titulo": "Cobrar \"o que você achar\"",
+     "texto": "O preço sai no olho e no fim a farinha, os ovos e as horas não se pagaram."
+    },
+    {
+     "titulo": "Responder com a mão na massa",
+     "texto": "Os pedidos chegam enquanto você bate e o detalhe escapa."
+    },
+    {
+     "titulo": "Dinheiro misturado com o da casa",
+     "texto": "O mercado da família e o dos bolos vão no mesmo saco."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento em breve",
+     "texto": "Em breve: montar um orçamento e mandar em arquivo quando perguntarem quanto fica.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o orçamento de cem cupcakes pra Ana?",
+      "zymplo": "Em breve: eu pegaria os itens e os valores que você disser e prepararia o arquivo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Datas sem choque",
+     "texto": "Anote cada encomenda e o Zymplo lembra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota bolo de unicórnio pra filha da Paola, domingo",
+      "zymplo": "Agendado pra domingo. Te aviso na sexta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal antes de começar",
+     "texto": "Conforme seu país e a conta conectada, crie a cobrança e você mesma manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso pedir o sinal pra Paola",
+      "zymplo": "Criei com o valor que você me disse. Segue o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Quem sempre encomenda",
+     "texto": "Veja os pedidos e recebimentos antigos de cada pessoa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que a Paola pediu da outra vez?",
+      "zymplo": "Te mostro os pedidos e recebimentos anteriores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Tudo por áudio",
+     "texto": "Sem abrir outra coisa: você fala e fica organizado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que gastei com creme e morango",
+      "zymplo": "Anotado como gasto de hoje. Me diz o valor se faltar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Dinheiro do bolo separado",
+     "texto": "O que entra e sai do seu trabalho, à parte. Antes de anotar um recebimento, o Zymplo pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto os bolos me deram esse mês?",
+      "zymplo": "Aqui está o que entrou e o que saiu."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Custo por receita",
+     "texto": "Em breve: saber quanto custa cada bolo pra dar preço sem medo."
+    },
+    {
+     "titulo": "Pedidos online",
+     "texto": "Em breve: encomendarem por um link."
+    },
+    {
+     "titulo": "Estoque de insumos",
+     "texto": "Em breve: ver o que tem no armário antes de comprar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo calcula o preço do bolo?",
+     "r": "Ainda não calcula o custo por receita; está a caminho."
+    },
+    {
+     "p": "Preciso ter loja?",
+     "r": "Não. Serve pra quem cozinha em casa."
+    },
+    {
+     "p": "Ele escreve pros meus clientes?",
+     "r": "Não. As mensagens pros clientes é você que manda."
+    }
+   ],
+   "cta": "Organizar meus bolos"
+  },
+  "en": {
+   "persona": "home baker",
+   "titulo": "Let your home cakes earn money, not just work",
+   "bajada": "For home bakers: orders, deposits and expenses noted with a voice note, between the oven and family life.",
+   "dolores": [
+    {
+     "titulo": "Charging \"whatever you think\"",
+     "texto": "You price by eye, and in the end flour, eggs and hours did not get paid."
+    },
+    {
+     "titulo": "Replying with dough on your hands",
+     "texto": "Orders arrive while you are whisking and details slip away."
+    },
+    {
+     "titulo": "Cake money mixed with house money",
+     "texto": "Family groceries and baking supplies come out of the same pocket."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Quotes on the way",
+     "texto": "Coming soon: build a quote and send it as a file when someone asks how much.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Can you build a quote for a hundred cupcakes for Ann?",
+      "zymplo": "Coming soon: I would take the items and amounts you give me and prepare the file."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Dates that do not clash",
+     "texto": "Note each order and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note a unicorn cake for Paola's daughter, Sunday",
+      "zymplo": "Scheduled for Sunday. I will remind you Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposit before you start",
+     "texto": "Depending on your country and connected account, create the request and share it yourself.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need to ask Paola for a deposit",
+      "zymplo": "Created with the amount you told me. Here is the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Who orders again and again",
+     "texto": "Look back at each person's past orders and payments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did Paola order last time?",
+      "zymplo": "Here are her past orders and payments."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "All by voice",
+     "texto": "No extra apps to open: you talk and it gets organized.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that I spent on cream and strawberries",
+      "zymplo": "Saved as today's expense. Tell me the amount if it is missing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cake money on its own",
+     "texto": "What comes in and goes out from your work, apart. Zymplo asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did the cakes leave me this month?",
+      "zymplo": "Here is what came in and went out."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cost per recipe",
+     "texto": "Coming soon: know what each cake costs so you can price with confidence."
+    },
+    {
+     "titulo": "Online orders",
+     "texto": "Coming soon: people ordering from a link."
+    },
+    {
+     "titulo": "Supply stock",
+     "texto": "Coming soon: see what is in the cupboard before you buy."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo work out a cake price?",
+     "r": "It does not calculate recipe cost yet; that is coming."
+    },
+    {
+     "p": "Do I need a storefront?",
+     "r": "No. It works for people who bake at home."
+    },
+    {
+     "p": "Does it message my clients?",
+     "r": "No. You send the messages to your clients."
+    }
+   ],
+   "cta": "Get my cake orders sorted"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Los pedidos llegan mientras batís y el detalle se escapa."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "¿Me armás el presupuesto de cien cupcakes para Ana?"
+    }
+   },
+   {
+    "texto": "Anotá cada encargo y Zymplo te lo recuerda a vos.",
+    "ejemplo": {
+     "persona": "Anotá torta unicornio para la nena de Paola, domingo"
+    }
+   },
+   {
+    "texto": "Según tu país y cuenta conectada, creás el cobro y lo compartís vos."
+   },
+   {
+    "texto": "Revisá los trabajos y cobros anteriores de cada persona."
+   },
+   {
+    "texto": "Sin abrir nada más: hablás y queda ordenado.",
+    "ejemplo": {
+     "persona": "Anotá que gasté en crema y frutillas",
+     "zymplo": "Anotado como gasto de hoy. Decime el importe si falta."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Aquí tenés lo que entró y lo que salió."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "No. Los mensajes a tus clientes los enviás vos."
+   }
+  ]
+ }
+}

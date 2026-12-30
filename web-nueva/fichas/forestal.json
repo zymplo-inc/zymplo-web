@@ -1,0 +1,375 @@
+{
+ "id": "forestal",
+ "textos": {
+  "es": {
+   "persona": "productor forestal",
+   "titulo": "Cargas de madera, gastos del monte y pagos en un mismo lugar",
+   "bajada": "Para forestales y aserraderos chicos: cada viaje anotado, quién debe, vencimientos y papeles a mano.",
+   "dolores": [
+    {
+     "titulo": "Viajes que nadie anotó",
+     "texto": "El camión salió cargado y la cuenta quedó en la memoria del chofer."
+    },
+    {
+     "titulo": "Gasoil y cadenas a montones",
+     "texto": "La motosierra y el tractor comen repuestos; a fin de mes no se sabe cuánto."
+    },
+    {
+     "titulo": "Guías y permisos que vencen",
+     "texto": "Un papel vencido frena la carga en el camino."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Cada carga vendida",
+     "texto": "Dictas comprador, tipo de madera y lo que acordaste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salió una carga de rollizos de pino para la carpintería Luz.",
+      "zymplo": "¿Anoto la venta a carpintería Luz como pendiente de cobro?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Guías y permisos guardados",
+     "texto": "Fotos ordenadas para mostrar cuando las pidan.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la guía de la carga de hoy.",
+      "zymplo": "Guardada como guía de la carga de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimientos con aviso",
+     "texto": "Permisos, seguro, mantenimiento del tractor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame antes de que venza la habilitación del camión.",
+      "zymplo": "Dime la fecha y te aviso dos semanas antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos del monte",
+     "texto": "Foto del comprobante de gasoil o repuesto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de cadenas y aceite.",
+      "zymplo": "Anotada la compra de cadenas y aceite."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién debe madera",
+     "texto": "Lo pendiente a la vista y el mensaje listo para que lo envíes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe cargas?",
+      "zymplo": "Falta carpintería Luz. ¿Preparo el mensaje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Rodales y caminos",
+     "texto": "En camino: ubicar cada rodal y la salida del camión.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Muéstrame cómo llegar al rodal del arroyo.",
+      "zymplo": "El mapa está en camino. Hoy guardo la indicación como nota."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cubicar en el monte",
+     "texto": "En camino: anotar diámetros y largos y ver el volumen."
+    },
+    {
+     "titulo": "Del rodal al comprador",
+     "texto": "En camino: saber de qué rodal salió cada carga."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula el volumen de las trozas?",
+     "r": "No todavía. Las mediciones están en camino."
+    },
+    {
+     "p": "¿Sirve sin señal en el monte?",
+     "r": "Guarda cuando hay conexión. Manda el audio al salir."
+    },
+    {
+     "p": "¿Sirve para certificaciones?",
+     "r": "No emite certificados. Puedes guardar tus papeles como documentos."
+    }
+   ],
+   "cta": "Ordenar mi aserradero por WhatsApp"
+  },
+  "pt": {
+   "persona": "produtor florestal",
+   "titulo": "Cargas de madeira, gastos do mato e pagamentos num só lugar",
+   "bajada": "Pra florestais e serrarias pequenas: cada viagem anotada, quem deve, vencimentos e papéis à mão.",
+   "dolores": [
+    {
+     "titulo": "Viagem que ninguém anotou",
+     "texto": "O caminhão saiu carregado e a conta ficou na cabeça do motorista."
+    },
+    {
+     "titulo": "Diesel e corrente aos montes",
+     "texto": "Motosserra e trator comem peça; no fim do mês não se sabe quanto."
+    },
+    {
+     "titulo": "Guia e licença que vencem",
+     "texto": "Um papel vencido para a carga na estrada."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Cada carga vendida",
+     "texto": "Você fala comprador, tipo de madeira e o que combinou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Saiu uma carga de tora de pinus pra marcenaria Luz.",
+      "zymplo": "Anoto a venda pra marcenaria Luz como a receber?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Guias e licenças guardadas",
+     "texto": "Fotos organizadas pra mostrar quando pedirem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a guia da carga de hoje.",
+      "zymplo": "Guardada como guia da carga de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimento com aviso",
+     "texto": "Licença, seguro, revisão do trator.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa antes de vencer a licença do caminhão.",
+      "zymplo": "Me fala a data que te aviso duas semanas antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos do mato",
+     "texto": "Foto do comprovante de diesel ou peça.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de corrente e óleo.",
+      "zymplo": "Anotada a compra de corrente e óleo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem deve madeira",
+     "texto": "O pendente à vista e a mensagem pronta pra você enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá devendo carga?",
+      "zymplo": "Falta a marcenaria Luz. Preparo a mensagem?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Talhões e estradas",
+     "texto": "Em breve: localizar cada talhão e a saída do caminhão.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Mostra como chegar no talhão do córrego.",
+      "zymplo": "O mapa está a caminho. Hoje guardo a indicação como nota."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cubagem no mato",
+     "texto": "Em breve: anotar diâmetro e comprimento e ver o volume."
+    },
+    {
+     "titulo": "Do talhão ao comprador",
+     "texto": "Em breve: saber de qual talhão saiu cada carga."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula o volume das toras?",
+     "r": "Ainda não. As medições estão a caminho."
+    },
+    {
+     "p": "Funciona sem sinal no mato?",
+     "r": "Salva quando tem conexão. Manda o áudio na saída."
+    },
+    {
+     "p": "Ajuda em certificação?",
+     "r": "Não emite certificado. Dá pra guardar seus papéis como documentos."
+    }
+   ],
+   "cta": "Organizar minha serraria pelo WhatsApp"
+  },
+  "en": {
+   "persona": "timber producer",
+   "titulo": "Timber loads, woodland costs and payments in one place",
+   "bajada": "For small forestry and sawmills: every load noted, who owes, due dates and papers at hand.",
+   "dolores": [
+    {
+     "titulo": "Loads nobody wrote down",
+     "texto": "The truck left full and the count stayed in the driver head."
+    },
+    {
+     "titulo": "Fuel and chains pile up",
+     "texto": "Saws and tractors eat parts; at month end the total is a mystery."
+    },
+    {
+     "titulo": "Permits that expire",
+     "texto": "One outdated paper stops the load on the road."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Every load sold",
+     "texto": "Say buyer, wood type and what you agreed.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A load of pine logs left for Luz joinery.",
+      "zymplo": "Should I note the sale to Luz joinery as pending payment?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Permits on file",
+     "texto": "Photos kept in order to show on request.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save today load permit.",
+      "zymplo": "Saved as today load permit."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Due date alerts",
+     "texto": "Permits, insurance, tractor service.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Warn me before the truck permit expires.",
+      "zymplo": "Tell me the date and I will alert you two weeks ahead."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Woodland expenses",
+     "texto": "Photograph the fuel or parts receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the chains and oil purchase.",
+      "zymplo": "Chains and oil purchase saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who owes for timber",
+     "texto": "Pending amounts in view, message ready for you to send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me for loads?",
+      "zymplo": "Luz joinery is pending. Shall I draft the message?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Stands and tracks",
+     "texto": "Coming: locate each stand and the truck way out.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Show me how to reach the creek stand.",
+      "zymplo": "Maps are coming. Today I can save the directions as a note."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Volume in the woods",
+     "texto": "Coming: log diameters and lengths and see volume."
+    },
+    {
+     "titulo": "Stand to buyer",
+     "texto": "Coming: know which stand each load came from."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it compute log volume?",
+     "r": "Not yet. Measurements are coming."
+    },
+    {
+     "p": "Does it work with no signal in the woods?",
+     "r": "It saves once connected. Send the note on your way out."
+    },
+    {
+     "p": "Does it help with certification?",
+     "r": "It does not issue certificates. You can keep your papers as documents."
+    }
+   ],
+   "cta": "Organize my sawmill on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Dictás comprador, tipo de madera y lo que acordaste."
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá la guía de la carga de hoy."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Avisame antes de que venza la habilitación del camión.",
+     "zymplo": "Decime la fecha y te aviso dos semanas antes."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Mostrame cómo llegar al rodal del arroyo."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Guarda cuando hay conexión. Mandá el audio al salir."
+   },
+   {
+    "r": "No emite certificados. Podés guardar tus papeles como documentos."
+   }
+  ]
+ }
+}

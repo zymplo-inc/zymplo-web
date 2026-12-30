@@ -1,0 +1,465 @@
+{
+ "id": "electronica-y-tv",
+ "textos": {
+  "es": {
+   "persona": "técnico de electrónica",
+   "titulo": "El televisor que dejaron, el que espera placa y el que ya se cobró",
+   "bajada": "Para talleres de televisores y equipos de audio: ingresos, visitas, pedidos de placas y cobros por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Aparatos que quedan meses",
+     "texto": "Alguien deja un televisor y no vuelve. Saber cuándo llegó es un misterio."
+    },
+    {
+     "titulo": "Placas difíciles de conseguir",
+     "texto": "Consultas a varios vendedores y pierdes el hilo de quién contestó."
+    },
+    {
+     "titulo": "Retiro a domicilio",
+     "texto": "Las pantallas grandes se buscan en la casa y hay que coordinar hora."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Consultas que llegan por el televisor",
+     "texto": "Guarda a quien preguntó el precio aunque todavía no lo trajo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preguntó una señora, Norma, por un televisor sin imagen, vio el cartel",
+      "zymplo": "Anotada Norma como interesada; llegó por el cartel."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Lo que hay sobre el banco",
+     "texto": "Anota el diagnóstico pendiente y márcalo hecho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: medir la fuente del televisor de Raúl",
+      "zymplo": "Tarea anotada: fuente del televisor de Raúl."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Retiros y entregas",
+     "texto": "Coordina tu hora y cámbiala si el cliente no puede.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota el viernes a las 6 retirar el televisor de Norma en su casa",
+      "zymplo": "Anotado: viernes a las 6, retiro del televisor de Norma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Los que no vinieron",
+     "texto": "Pide un aviso para llamar a quien dejó el equipo hace semanas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el lunes llamar a Raúl por su equipo",
+      "zymplo": "El lunes te aviso: llamar a Raúl."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Placas compradas y arreglos cobrados",
+     "texto": "Manda la foto del comprobante de la placa y anota lo que cobres.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del comprobante de una placa de fuente",
+      "zymplo": "Gasto guardado en repuestos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Cuánto dejó el taller",
+     "texto": "En la app el resumen del mes, para mirar con calma.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué veo en la app?",
+      "zymplo": "El resumen de lo que entró y salió este mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Pronto, placas y controles guardados",
+     "texto": "Vas a poder saber qué tienes en el cajón de repuestos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Tengo una fuente para Raúl?",
+      "zymplo": "Así se va a ver: la pieza disponible y en qué cajón está."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "tickets",
+     "titulo": "Pronto, un número por aparato",
+     "texto": "Vas a poder dar un comprobante de ingreso a cada equipo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprobante para el televisor de Norma",
+      "zymplo": "Así se va a ver: comprobante de ingreso con el equipo y la falla."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha del aparato",
+     "texto": "Pronto vas a poder guardar modelo y falla de cada equipo."
+    },
+    {
+     "titulo": "Venta de accesorios",
+     "texto": "En camino: cobrar controles y cables en el mostrador."
+    },
+    {
+     "titulo": "Opiniones",
+     "texto": "Pronto vas a poder juntar lo que dicen de tu taller."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para aparatos abandonados?",
+     "r": "Puedes pedir un recordatorio para llamar al dueño. No decide plazos legales."
+    },
+    {
+     "p": "¿Puedo anotar un interesado sin número?",
+     "r": "Sí, con su nombre y de dónde llegó."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Manda un mensaje por WhatsApp. No hace falta instalar para la primera consulta."
+    }
+   ],
+   "cta": "Ordenar mi taller por WhatsApp"
+  },
+  "pt": {
+   "persona": "técnico em eletrônica",
+   "titulo": "A TV que ficou, a que espera placa e a que já foi paga",
+   "bajada": "Pra oficina de TV e som: entradas, visitas, pedidos de placa e recebimentos anotados pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Aparelho encostado há meses",
+     "texto": "Alguém deixa a TV e some. Quando chegou? Mistério."
+    },
+    {
+     "titulo": "Placa difícil de achar",
+     "texto": "Você consulta vários vendedores e perde quem respondeu."
+    },
+    {
+     "titulo": "Buscar em casa",
+     "texto": "Tela grande se busca na casa e precisa combinar horário."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem perguntou pela TV",
+     "texto": "Guarde quem perguntou o valor mesmo sem ter trazido o aparelho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Uma senhora, Norma, perguntou de TV sem imagem, viu a placa",
+      "zymplo": "Norma anotada como interessada; chegou pela placa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "O que está na bancada",
+     "texto": "Anote o diagnóstico pendente e marque como feito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: medir a fonte da TV do Raul",
+      "zymplo": "Tarefa anotada: fonte da TV do Raul."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Coleta e entrega",
+     "texto": "Combine seu horário e mude se o cliente não puder.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca sexta às 6 buscar a TV da Norma em casa",
+      "zymplo": "Marcado: sexta às 6, buscar a TV da Norma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Quem não veio buscar",
+     "texto": "Peça um aviso pra ligar pra quem deixou o aparelho há semanas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra segunda de ligar pro Raul sobre o aparelho",
+      "zymplo": "Segunda eu te aviso: ligar pro Raul."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Placa comprada e conserto recebido",
+     "texto": "Mande a foto do comprovante da placa e anote o que receber.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto do comprovante de uma placa de fonte",
+      "zymplo": "Gasto guardado em peças."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O que a oficina deu",
+     "texto": "No app, o resumo do mês pra olhar com calma.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que vejo no app?",
+      "zymplo": "O resumo do que entrou e saiu no mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Em breve, placa e controle guardados",
+     "texto": "Você vai poder saber o que tem na gaveta de peças.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Tenho uma fonte pro Raul?",
+      "zymplo": "Vai aparecer assim: a peça disponível e em qual gaveta."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "tickets",
+     "titulo": "Em breve, um número por aparelho",
+     "texto": "Você vai poder dar comprovante de entrada pra cada um.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprovante da TV da Norma",
+      "zymplo": "Vai aparecer assim: comprovante com o aparelho e o defeito."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha do aparelho",
+     "texto": "Em breve você vai poder guardar modelo e defeito."
+    },
+    {
+     "titulo": "Venda de acessório",
+     "texto": "Em breve: receber controles e cabos no balcão."
+    },
+    {
+     "titulo": "Avaliações",
+     "texto": "Em breve você vai poder juntar o que falam da sua oficina."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra aparelho abandonado?",
+     "r": "Você pede um lembrete pra ligar pro dono. Prazo legal ele não decide."
+    },
+    {
+     "p": "Posso anotar interessado sem número?",
+     "r": "Pode, com o nome e de onde veio."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Manda mensagem no WhatsApp. Não precisa instalar nada pra primeira consulta."
+    }
+   ],
+   "cta": "Organizar minha oficina no zap"
+  },
+  "en": {
+   "persona": "electronics repair technician",
+   "titulo": "The TV left behind, the one awaiting a board, the one already paid",
+   "bajada": "For TV and audio repair shops: intake, pickups, board orders and payments noted on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Sets sitting for months",
+     "texto": "Someone drops off a TV and vanishes. When did it arrive? A mystery."
+    },
+    {
+     "titulo": "Boards that are hard to find",
+     "texto": "You ask several sellers and lose track of who replied."
+    },
+    {
+     "titulo": "Home pickups",
+     "texto": "Big screens get collected at home and need a set time."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Who asked about their TV",
+     "texto": "Save who asked a price even before bringing the set in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A lady, Norma, asked about a TV with no picture, saw the sign",
+      "zymplo": "Norma saved as a lead; she came from the sign."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "What's on the bench",
+     "texto": "Note the pending diagnosis and mark it done.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: test the power board on Raul's TV",
+      "zymplo": "Task saved: power board on Raul's TV."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Pickups and drop-offs",
+     "texto": "Set your time and change it if the customer can't.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Friday at 6 to pick up Norma's TV at home",
+      "zymplo": "Added: Friday at 6, pick up Norma's TV."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "The ones who never came",
+     "texto": "Ask to be reminded to call whoever left a set weeks ago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Monday to call Raul about his set",
+      "zymplo": "On Monday I'll remind you: call Raul."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Boards bought, repairs paid",
+     "texto": "Send a photo of the board receipt and note what you take in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the receipt for a power board",
+      "zymplo": "Expense saved under parts."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "What the shop made",
+     "texto": "The month's summary in the app, to read at your pace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I see in the app?",
+      "zymplo": "The summary of what came in and went out this month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Coming soon, boards and remotes on hand",
+     "texto": "You'll be able to know what's in your parts drawer.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Do I have a power board for Raul?",
+      "zymplo": "Here's how it will look: the part available and which drawer."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "tickets",
+     "titulo": "Coming soon, a number per set",
+     "texto": "You'll be able to hand out an intake slip for every device.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Slip for Norma's TV",
+      "zymplo": "Here's how it will look: an intake slip with device and fault."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Device record",
+     "texto": "Soon you'll be able to save model and fault for each set."
+    },
+    {
+     "titulo": "Accessory sales",
+     "texto": "Coming soon: take payment for remotes and cables at the counter."
+    },
+    {
+     "titulo": "Reviews",
+     "texto": "Soon you'll be able to collect what people say about your shop."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it help with abandoned sets?",
+     "r": "You can ask for a reminder to call the owner. It doesn't decide legal deadlines."
+    },
+    {
+     "p": "Can I save a lead without a number?",
+     "r": "Yes, with their name and where they came from."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message. Nothing to install for your first question."
+    }
+   ],
+   "cta": "Organize my repair shop on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Consultás a varios vendedores y perdés el hilo de quién contestó."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Guardá a quien preguntó el precio aunque todavía no lo trajo."
+   },
+   {
+    "texto": "Anotá el diagnóstico pendiente y marcalo hecho."
+   },
+   {
+    "texto": "Coordiná tu hora y cambiala si el cliente no puede.",
+    "ejemplo": {
+     "persona": "Anotá el viernes a las 6 retirar el televisor de Norma en su casa"
+    }
+   },
+   {
+    "texto": "Pedí un aviso para llamar a quien dejó el equipo hace semanas.",
+    "ejemplo": {
+     "persona": "Recordame el lunes llamar a Raúl por su equipo"
+    }
+   },
+   {
+    "texto": "Mandá la foto del comprobante de la placa y anotá lo que cobres."
+   },
+   {},
+   {
+    "texto": "Vas a poder saber qué tenés en el cajón de repuestos."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Podés pedir un recordatorio para llamar al dueño. No decide plazos legales."
+   },
+   {},
+   {
+    "r": "Mandá un mensaje por WhatsApp. No hace falta instalar para la primera consulta."
+   }
+  ]
+ }
+}

@@ -1,0 +1,441 @@
+{
+ "id": "servicios-nauticos",
+ "textos": {
+  "es": {
+   "persona": "mecánico náutico",
+   "titulo": "Lanchas, motores fuera de borda y temporada en orden",
+   "bajada": "Para quienes reparan y cuidan embarcaciones: agenda las botadas, guarda papeles y registra lo pendiente de cada dueño.",
+   "dolores": [
+    {
+     "titulo": "Todos quieren antes del feriado",
+     "texto": "Los dueños piden la lancha lista el mismo fin de semana largo."
+    },
+    {
+     "titulo": "Papeles de la embarcación",
+     "texto": "Matrícula y seguro llegan por chat y no los encuentras cuando hacen falta."
+    },
+    {
+     "titulo": "Cobros después de la temporada",
+     "texto": "El dueño viene poco y el saldo queda colgado meses."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Botadas y revisiones",
+     "texto": "Anota cuándo sacas, revisas o devuelves cada embarcación.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda el viernes a las 9 botar la lancha de Ernesto.",
+      "zymplo": "Viernes a las 9, botada de la lancha de Ernesto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papeles guardados",
+     "texto": "Manda por WhatsApp matrícula, seguro o autorización.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando la matrícula de la lancha de Ernesto.",
+      "zymplo": "Documento guardado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Invernada y service",
+     "texto": "Zymplo te avisa a ti a tiempo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame en mayo llamar a Ernesto para la invernada.",
+      "zymplo": "Te aviso en mayo para llamar a Ernesto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué registraste con cada dueño",
+     "texto": "Consulta cobros y compromisos anotados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo de Patricia?",
+      "zymplo": "Patricia: service del motor fuera de borda cobrado y una prueba en el agua agendada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos pendientes",
+     "texto": "Anota lo que queda y marca lo pagado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Patricia paga el cambio de hélice a fin de mes.",
+      "zymplo": "¿Anoto el pendiente de Patricia a fin de mes? Responde sí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto de motor, en camino",
+     "texto": "Pronto vas a poder detallar repuestos y horas de trabajo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma presupuesto del fuera de borda.",
+      "zymplo": "Aún no está disponible; cuando llegue lo vas a revisar acá."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Orden por embarcación, en camino",
+     "texto": "Pronto vas a poder seguir cada trabajo desde que entra.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Abre orden para la lancha de Patricia.",
+      "zymplo": "Todavía no: está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Repuestos marinos",
+     "texto": "En camino: saber qué impulsores y filtros quedan."
+    },
+    {
+     "titulo": "Reservas de servicio",
+     "texto": "En camino: que el dueño pida fecha solo."
+    },
+    {
+     "titulo": "Venta de accesorios",
+     "texto": "En camino: cobrar chalecos o cabos en mostrador."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para guarderías y talleres de lanchas?",
+     "r": "Sí, para anotar trabajos, papeles y cobros de cada dueño."
+    },
+    {
+     "p": "¿Avisa al dueño de la invernada?",
+     "r": "No. Te lo recuerda a ti y tú le escribes."
+    },
+    {
+     "p": "¿Controla el vencimiento del seguro?",
+     "r": "Puedes ponerte un recordatorio; no controla vencimientos solo."
+    }
+   ],
+   "cta": "Ordenar mi temporada náutica"
+  },
+  "pt": {
+   "persona": "mecânico náutico",
+   "titulo": "Lanchas, motores de popa e temporada tudo em ordem",
+   "bajada": "Para quem conserta e cuida de embarcação: marque as descidas na água, guarde documentos e anote o que cada dono deve.",
+   "dolores": [
+    {
+     "titulo": "Todo mundo quer antes do feriado",
+     "texto": "Os donos pedem a lancha pronta no mesmo feriadão."
+    },
+    {
+     "titulo": "Documento da embarcação",
+     "texto": "Registro e seguro chegam no chat e somem quando precisa."
+    },
+    {
+     "titulo": "Pagamento depois da temporada",
+     "texto": "O dono aparece pouco e o saldo fica meses pendurado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Descidas e revisões",
+     "texto": "Anote quando tira, revisa ou devolve cada embarcação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca sexta às 9 colocar a lancha do Ernesto na água.",
+      "zymplo": "Sexta às 9, lancha do Ernesto na água."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Documentos guardados",
+     "texto": "Mande pelo WhatsApp registro, seguro ou autorização.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segue o registro da lancha do Ernesto.",
+      "zymplo": "Documento guardado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Invernagem e revisão",
+     "texto": "O Zymplo te avisa na hora certa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra em maio de ligar pro Ernesto sobre a invernagem.",
+      "zymplo": "Em maio eu te aviso pra ligar pro Ernesto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que foi registrado com cada dono",
+     "texto": "Veja cobranças e compromissos anotados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho da Patrícia?",
+      "zymplo": "Patrícia: revisão do motor de popa paga e um teste na água marcado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos em aberto",
+     "texto": "Anote o que falta e marque o que foi pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Patrícia paga a troca da hélice no fim do mês.",
+      "zymplo": "Anoto o pendente da Patrícia pro fim do mês? Responde sim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento de motor, em breve",
+     "texto": "Em breve você vai detalhar peças e horas de trabalho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta orçamento do motor de popa.",
+      "zymplo": "Ainda não está disponível; quando chegar você revisa aqui."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordem por embarcação, em breve",
+     "texto": "Em breve você vai acompanhar cada serviço desde a entrada.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Abre ordem pra lancha da Patrícia.",
+      "zymplo": "Ainda não: está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Peças náuticas",
+     "texto": "Em breve: saber quantos rotores e filtros restam."
+    },
+    {
+     "titulo": "Reserva de serviço",
+     "texto": "Em breve: o dono pede a data sozinho."
+    },
+    {
+     "titulo": "Venda de acessório",
+     "texto": "Em breve: cobrar colete ou cabo no balcão."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra marina e oficina de barco?",
+     "r": "Serve pra anotar serviços, papéis e cobranças de cada dono."
+    },
+    {
+     "p": "Ele avisa o dono da invernagem?",
+     "r": "Não. Ele te lembra e você manda a mensagem."
+    },
+    {
+     "p": "Ele controla vencimento do seguro?",
+     "r": "Você pode criar um lembrete; ele não controla vencimento sozinho."
+    }
+   ],
+   "cta": "Organizar minha temporada náutica"
+  },
+  "en": {
+   "persona": "marine mechanic",
+   "titulo": "Boats, outboards and the whole season in order",
+   "bajada": "For people who repair and care for boats: schedule launches, keep papers and log what each owner still owes.",
+   "dolores": [
+    {
+     "titulo": "Everyone wants it before the holiday",
+     "texto": "Owners all want their boat ready the same long weekend."
+    },
+    {
+     "titulo": "Boat paperwork",
+     "texto": "Registration and insurance arrive by chat and vanish when needed."
+    },
+    {
+     "titulo": "Off-season balances",
+     "texto": "Owners rarely drop by and balances hang for months."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Launches and checkups",
+     "texto": "Note when you haul, check or return each boat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book Friday at 9 to launch Ernest's boat.",
+      "zymplo": "Friday at 9, launching Ernest's boat."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papers kept safe",
+     "texto": "Send registration, insurance or permits on WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Here's Ernest's boat registration.",
+      "zymplo": "Document saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Winterizing and service",
+     "texto": "Zymplo reminds you in time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me in May to call Ernest about winter storage.",
+      "zymplo": "I'll remind you in May to call Ernest."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What you logged per owner",
+     "texto": "Check charges and appointments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Patricia?",
+      "zymplo": "Patricia: outboard service paid and a water test on the calendar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Open balances",
+     "texto": "Log what's left and mark what's paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Patricia pays for the propeller swap at month end.",
+      "zymplo": "Log Patricia's balance for month end? Reply yes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Engine quotes, coming soon",
+     "texto": "Soon you'll itemize parts and labor hours.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote the outboard job.",
+      "zymplo": "Not available yet; once it is you'll review it here."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Per-boat orders, coming soon",
+     "texto": "Soon you'll follow each job from intake.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Open an order for Patricia's boat.",
+      "zymplo": "Not yet: it's on the way."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Marine parts",
+     "texto": "Coming soon: know how many impellers and filters remain."
+    },
+    {
+     "titulo": "Service booking",
+     "texto": "Coming soon: owners request a date on their own."
+    },
+    {
+     "titulo": "Accessory sales",
+     "texto": "Coming soon: ring up life vests or lines at the counter."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Is it useful for marinas and boat shops?",
+     "r": "Yes, to log jobs, papers and charges for each owner."
+    },
+    {
+     "p": "Does it tell the owner about winterizing?",
+     "r": "No. It reminds you and you message them."
+    },
+    {
+     "p": "Does it track insurance expiry?",
+     "r": "You can set a reminder; it doesn't track expiry on its own."
+    }
+   ],
+   "cta": "Get my boating season in order"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quienes reparan y cuidan embarcaciones: agendá las botadas, guardá papeles y registrá lo pendiente de cada dueño.",
+  "dolores": [
+   {},
+   {
+    "texto": "Matrícula y seguro llegan por chat y no los encontrás cuando hacen falta."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá cuándo sacás, revisás o devolvés cada embarcación.",
+    "ejemplo": {
+     "persona": "Agendá el viernes a las 9 botar la lancha de Ernesto."
+    }
+   },
+   {
+    "texto": "Mandá por WhatsApp matrícula, seguro o autorización."
+   },
+   {
+    "texto": "Zymplo te avisa a vos a tiempo.",
+    "ejemplo": {
+     "persona": "Recordame en mayo llamar a Ernesto para la invernada."
+    }
+   },
+   {
+    "texto": "Consultá cobros y compromisos anotados."
+   },
+   {
+    "texto": "Anotá lo que queda y marcá lo pagado.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el pendiente de Patricia a fin de mes? Respondé sí."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá presupuesto del fuera de borda."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí orden para la lancha de Patricia."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te lo recuerda a vos y vos le escribís."
+   },
+   {
+    "r": "Podés ponerte un recordatorio; no controla vencimientos solo."
+   }
+  ]
+ }
+}

@@ -1,0 +1,484 @@
+{
+ "id": "carpinteria",
+ "textos": {
+  "es": {
+   "persona": "carpintero",
+   "titulo": "Del taller a la entrega, sin perder señas ni encargos",
+   "bajada": "Anota encargos, compras de madera y saldos por WhatsApp mientras el taller sigue andando.",
+   "dolores": [
+    {
+     "titulo": "Señas y saldos mezclados",
+     "texto": "Tres encargos abiertos y ya no sabes quién dejó cuánto pendiente."
+    },
+    {
+     "titulo": "La madera sube y no la sumas",
+     "texto": "Tablas, herrajes y barniz se compran en tandas y el trabajo deja menos de lo pensado."
+    },
+    {
+     "titulo": "Fechas prometidas de memoria",
+     "texto": "La puerta era para el viernes, o quizá para el otro."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "El saldo de cada encargo",
+     "texto": "Mira qué está pendiente o vencido antes de entregar la pieza.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto debe Andrés de la mesa?",
+      "zymplo": "Te muestro el saldo pendiente de Andrés."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto del mueble en PDF",
+     "texto": "En camino: presupuesto con madera, herrajes y mano de obra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el presupuesto de una puerta para Mónica",
+      "zymplo": "El PDF está en camino. Por ahora anoto el encargo y su fecha."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "La maderera y los herrajes",
+     "texto": "Ten tu lista de proveedores en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde está la lista de proveedores?",
+      "zymplo": "En la app, con tus proveedores cargados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Medir, entregar, instalar",
+     "texto": "Anota cada fecha y pregunta qué toca esta semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Viernes a las cuatro, instalar la puerta de Mónica",
+      "zymplo": "Agendado el viernes a las cuatro. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Orden por encargo",
+     "texto": "Estamos preparando órdenes con medidas, detalle y avance.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre la orden del placar de Andrés",
+      "zymplo": "Las órdenes están en camino. Por ahora lo guardo como tarea."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Tablas y barniz registrados",
+     "texto": "Anota cada compra o manda foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré tablas de pino y bisagras",
+      "zymplo": "¿Lo registro como compra de hoy?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "El «te pago a fin de mes»",
+     "texto": "Deja anotado lo que quedaron debiendo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Andrés quedó debiendo la instalación",
+      "zymplo": "¿Confirmas que lo anote como pendiente de Andrés?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus clientes a mano",
+     "texto": "Busca a quien te encargó algo y sus datos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Busca a Mónica",
+      "zymplo": "Aquí están los datos de Mónica."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Madera en el taller",
+     "texto": "En camino: saber qué tablas y herrajes quedan."
+    },
+    {
+     "titulo": "Muestra de tus trabajos",
+     "texto": "Estamos preparando una vidriera en línea para mostrar lo que haces."
+    },
+    {
+     "titulo": "Atender consultas",
+     "texto": "En camino: ayuda para responder a quien pregunta mientras usas la sierra."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Hace plano de corte o diseño del mueble?",
+     "r": "No. Eso no está. Aquí van encargos, compras y cobros."
+    },
+    {
+     "p": "¿Puedo anotar con las manos llenas de aserrín?",
+     "r": "Manda un audio corto cuando pares la máquina."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y anotas el encargo que tienes en el banco."
+    }
+   ],
+   "cta": "Anota el encargo que está en el banco"
+  },
+  "pt": {
+   "persona": "marceneiro",
+   "titulo": "Da bancada à entrega, sem perder sinal nem encomenda",
+   "bajada": "Anote encomendas, compra de madeira e saldos no WhatsApp enquanto a marcenaria segue.",
+   "dolores": [
+    {
+     "titulo": "Sinal e saldo misturados",
+     "texto": "Três encomendas abertas e já não sabe quem deve o quê."
+    },
+    {
+     "titulo": "A madeira sobe e você não soma",
+     "texto": "Chapa, ferragem e verniz são comprados aos poucos e o serviço rende menos."
+    },
+    {
+     "titulo": "Prazo prometido de cabeça",
+     "texto": "A porta era para sexta, ou para a outra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "O saldo de cada encomenda",
+     "texto": "Veja o que está pendente ou vencido antes de entregar a peça.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto o André deve da mesa?",
+      "zymplo": "Mostro o saldo pendente do André."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento do móvel em PDF",
+     "texto": "A caminho: orçamento com madeira, ferragem e mão de obra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento de uma porta para a Mônica",
+      "zymplo": "O PDF está a caminho. Por enquanto anoto a encomenda e o prazo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Madeireira e ferragens",
+     "texto": "Tenha a lista de fornecedores no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde está a lista de fornecedores?",
+      "zymplo": "No app, com seus fornecedores cadastrados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Medir, entregar, instalar",
+     "texto": "Anote cada data e pergunte o que tem na semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sexta às quatro, instalar a porta da Mônica",
+      "zymplo": "Marcado sexta às quatro. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordem por encomenda",
+     "texto": "Estamos preparando ordens com medidas, detalhe e andamento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre a ordem do armário do André",
+      "zymplo": "As ordens estão a caminho. Por enquanto guardo como tarefa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Chapas e verniz registrados",
+     "texto": "Anote cada compra ou mande foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei chapas de pinus e dobradiças",
+      "zymplo": "Registro como compra de hoje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O «pago no fim do mês»",
+     "texto": "Deixe anotado o que ficaram devendo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O André ficou devendo a instalação",
+      "zymplo": "Confirma que anoto como pendência do André?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Seus clientes à mão",
+     "texto": "Busque quem fez a encomenda e os dados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Procura a Mônica",
+      "zymplo": "Aqui estão os dados da Mônica."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Madeira no estoque",
+     "texto": "A caminho: saber quais chapas e ferragens sobraram."
+    },
+    {
+     "titulo": "Vitrine dos seus trabalhos",
+     "texto": "Estamos preparando uma vitrine online para mostrar o que você faz."
+    },
+    {
+     "titulo": "Atendimento de consultas",
+     "texto": "A caminho: ajuda para responder quem pergunta enquanto você usa a serra."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Faz plano de corte ou projeto do móvel?",
+     "r": "Não. Isso não tem. Aqui ficam encomendas, compras e recebimentos."
+    },
+    {
+     "p": "Dá para anotar cheio de serragem?",
+     "r": "Mande um áudio curto quando desligar a máquina."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande mensagem no WhatsApp e anote a encomenda que está na bancada."
+    }
+   ],
+   "cta": "Anote a encomenda que está na bancada"
+  },
+  "en": {
+   "persona": "carpenter",
+   "titulo": "Bench to delivery, with no lost deposits or orders",
+   "bajada": "Note orders, timber purchases and balances on WhatsApp while the workshop keeps going.",
+   "dolores": [
+    {
+     "titulo": "Deposits and balances mixed up",
+     "texto": "Three open orders and you no longer know who owes what."
+    },
+    {
+     "titulo": "Timber adds up unnoticed",
+     "texto": "Boards, hardware and varnish bought in batches leave less than you expected."
+    },
+    {
+     "titulo": "Due dates from memory",
+     "texto": "The door was for Friday, or maybe the next one."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Balance per order",
+     "texto": "See what is pending or overdue before handing over the piece.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What does Andres owe on the table?",
+      "zymplo": "Here is Andres's open balance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Furniture quote as PDF",
+     "texto": "On the way: a quote with wood, hardware and labor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote a door for Monica",
+      "zymplo": "PDF is on the way. For now I note the order and its date."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Timber yard and hardware",
+     "texto": "Keep your supplier list in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where is my supplier list?",
+      "zymplo": "In the app, with your suppliers saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Measure, deliver, fit",
+     "texto": "Note each date and ask what the week holds.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Friday at four, fit Monica's door",
+      "zymplo": "Booked Friday at four. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "An order per commission",
+     "texto": "We are preparing orders with sizes, details and progress.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open the order for Andres's wardrobe",
+      "zymplo": "Work orders are on the way. For now I keep it as a task."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Boards and varnish logged",
+     "texto": "Note each purchase or send a photo of the slip.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought pine boards and hinges",
+      "zymplo": "Log it as today's purchase?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "I will pay at month end",
+     "texto": "Keep a note of what was left owing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Andres still owes the fitting",
+      "zymplo": "Confirm I add it as pending for Andres?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clients at hand",
+     "texto": "Find who ordered what and their details.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Find Monica",
+      "zymplo": "Here are Monica's details."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Workshop stock",
+     "texto": "On the way: know which boards and hardware are left."
+    },
+    {
+     "titulo": "A showcase of your work",
+     "texto": "We are preparing an online display for what you make."
+    },
+    {
+     "titulo": "Handling enquiries",
+     "texto": "On the way: help replying while you are on the saw."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it make cut lists or furniture designs?",
+     "r": "No. It does not. Here go orders, purchases and payments."
+    },
+    {
+     "p": "Can I note things covered in sawdust?",
+     "r": "Send a short voice message when the machine stops."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message and note the piece on your bench."
+    }
+   ],
+   "cta": "Note the order on your bench"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá encargos, compras de madera y saldos por WhatsApp mientras el taller sigue andando.",
+  "dolores": [
+   {
+    "texto": "Tres encargos abiertos y ya no sabés quién dejó cuánto pendiente."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Mirá qué está pendiente o vencido antes de entregar la pieza."
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé el presupuesto de una puerta para Mónica"
+    }
+   },
+   {
+    "texto": "Tené tu lista de proveedores en la app."
+   },
+   {
+    "texto": "Anotá cada fecha y preguntá qué toca esta semana."
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí la orden del placar de Andrés"
+    }
+   },
+   {
+    "texto": "Anotá cada compra o mandá foto del comprobante."
+   },
+   {
+    "texto": "Dejá anotado lo que quedaron debiendo.",
+    "ejemplo": {
+     "zymplo": "¿Confirmás que lo anote como pendiente de Andrés?"
+    }
+   },
+   {
+    "texto": "Buscá a quien te encargó algo y sus datos.",
+    "ejemplo": {
+     "persona": "Buscá a Mónica"
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "Estamos preparando una vidriera en línea para mostrar lo que hacés."
+   },
+   {
+    "texto": "En camino: ayuda para responder a quien pregunta mientras usás la sierra."
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Mandá un audio corto cuando pares la máquina."
+   },
+   {
+    "r": "Escribís por WhatsApp y anotás el encargo que tenés en el banco."
+   }
+  ],
+  "cta": "Anotá el encargo que está en el banco"
+ }
+}

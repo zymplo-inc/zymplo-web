@@ -1,0 +1,487 @@
+{
+ "id": "cotillon",
+ "textos": {
+  "es": {
+   "persona": "quien atiende la cotillonería",
+   "titulo": "Pedidos de fiesta, proveedores y fiados bajo control",
+   "bajada": "Para la tienda de globos y cotillón: lo que se fía, lo que se compra al mayorista y las facturas, desde el mostrador y por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Fiado de las mamás",
+     "texto": "Se llevan el combo de cumpleaños, pagan después y el cuaderno se moja."
+    },
+    {
+     "titulo": "Reposición a ojo",
+     "texto": "Se acaban las velas de números justo un viernes de mucha venta."
+    },
+    {
+     "titulo": "Clientes de temporada",
+     "texto": "En fin de año y carnaval llegan los colegios y no encuentras sus datos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiados del mostrador",
+     "texto": "Anota lo que cada cliente quedó debiendo y pregúntalo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Susana se llevó globos fiado.",
+      "zymplo": "¿Anoto la deuda de Susana? Responde sí y queda guardada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Mayoristas a mano",
+     "texto": "Guarda quién te trae globos, velas y descartables.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Globomanía como proveedor.",
+      "zymplo": "Globomanía quedó en tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Reposición anotada",
+     "texto": "Registra lo que compras al mayorista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré helio y globos metalizados.",
+      "zymplo": "Compra registrada: helio y globos metalizados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para colegios",
+     "texto": "Emite tu factura o nota según tu país para instituciones y eventos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El jardín Arcoíris pide factura.",
+      "zymplo": "Preparamos el comprobante según tu país. Confirma los datos primero."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Lo que vendiste hoy",
+     "texto": "Anota las ventas como ingreso al cerrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hoy vendí dos combos de superhéroes y velas.",
+      "zymplo": "Anoto el ingreso: combos de superhéroes y velas. ¿Confirmas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Colegios y animadores",
+     "texto": "Los que compran cada temporada, guardados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda al jardín Arcoíris como cliente.",
+      "zymplo": "Jardín Arcoíris guardado en tus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock de la tienda",
+     "texto": "En camino: saber qué queda de cada color y número.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántas velas del cinco hay?",
+      "zymplo": "Pronto vas a poder consultarlo acá."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Caja del mostrador",
+     "texto": "Próximamente vas a poder cobrar y descontar productos en el mismo paso.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quiero cobrar el combo en caja.",
+      "zymplo": "Así se verá: elegir productos, total y registro."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Varios locales",
+     "texto": "Vas a poder ver cada tienda por separado."
+    },
+    {
+     "titulo": "Venta por internet",
+     "texto": "En camino: tu catálogo de fiesta para comprar en línea."
+    },
+    {
+     "titulo": "Premio al que vuelve",
+     "texto": "Más adelante podrás reconocer a tus compradores frecuentes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Esto es una caja registradora?",
+     "r": "No. Hoy anota ventas como ingreso, fiados y compras; la caja de mostrador está en camino."
+    },
+    {
+     "p": "¿Le avisa a la clienta que debe?",
+     "r": "No. Te ayuda a ti a ver quién está pendiente."
+    },
+    {
+     "p": "¿Cómo empiezo con mi cuaderno de fiados?",
+     "r": "Manda por audio cada deuda y confirmas antes de guardar."
+    }
+   ],
+   "cta": "Ordenar mis fiados y compras"
+  },
+  "pt": {
+   "persona": "quem atende a loja de festas",
+   "titulo": "Fiado, fornecedores e compras da loja sob controle",
+   "bajada": "Pra loja de balões e artigos de festa: o que fica fiado, o que se compra no atacado e as notas, do balcão pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Fiado das mães",
+     "texto": "Levam o kit de aniversário, pagam depois e o caderno some."
+    },
+    {
+     "titulo": "Reposição no chute",
+     "texto": "Acabam as velas de número justo numa sexta de movimento."
+    },
+    {
+     "titulo": "Cliente de temporada",
+     "texto": "No fim de ano e no Carnaval chegam as escolas e você não acha os dados."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado do balcão",
+     "texto": "Anote o que cada cliente ficou devendo e pergunte.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Susana levou balões fiado.",
+      "zymplo": "Anoto a dívida da Susana? Responde sim e fica guardada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Atacadistas à mão",
+     "texto": "Guarde quem traz balão, vela e descartável.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Balão Mania como fornecedor.",
+      "zymplo": "Balão Mania está nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Reposição anotada",
+     "texto": "Registre o que compra no atacado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei gás hélio e balão metalizado.",
+      "zymplo": "Compra registrada: hélio e balão metalizado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pra escola",
+     "texto": "Emita sua nota pra instituição e evento, dependendo do seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A creche Arco-Íris pede nota.",
+      "zymplo": "Vamos preparar, dependendo do seu país. Confira os dados antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "O que vendeu hoje",
+     "texto": "Anote as vendas como entrada ao fechar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hoje vendi dois kits de super-herói e velas.",
+      "zymplo": "Anoto a entrada: kits de super-herói e velas. Confirma?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Escolas e recreadores",
+     "texto": "Quem compra toda temporada, guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a creche Arco-Íris como cliente.",
+      "zymplo": "Creche Arco-Íris salva nos seus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque da loja",
+     "texto": "Vem aí: saber o que sobra de cada cor e número.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantas velas do cinco tem?",
+      "zymplo": "Em breve você consulta por aqui."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Caixa do balcão",
+     "texto": "Em breve você vai cobrar e baixar produtos no mesmo passo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quero passar o kit no caixa.",
+      "zymplo": "Vai ficar assim: escolhe produtos, total e registro."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Mais de uma loja",
+     "texto": "Vai dar pra ver cada loja separada."
+    },
+    {
+     "titulo": "Venda na internet",
+     "texto": "Vem aí: seu catálogo de festa pra comprar online."
+    },
+    {
+     "titulo": "Mimo pra quem volta",
+     "texto": "Mais pra frente dá pra reconhecer quem compra sempre."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Isso é um caixa registrador?",
+     "r": "Não. Hoje anota venda como entrada, fiado e compra; o caixa de balcão vem aí."
+    },
+    {
+     "p": "Ele avisa a cliente que ela deve?",
+     "r": "Não. Ele ajuda você a ver quem está pendente."
+    },
+    {
+     "p": "Como começo com meu caderno de fiado?",
+     "r": "Mande por áudio cada dívida e confirme antes de guardar."
+    }
+   ],
+   "cta": "Organizar meu fiado e compras"
+  },
+  "en": {
+   "persona": "party shop attendant",
+   "titulo": "Shop tabs, suppliers and restocks under control",
+   "bajada": "For the balloon and party supply shop: customer tabs, wholesale buys and invoices, handled from the counter on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Parents running a tab",
+     "texto": "They take the birthday kit, pay later and the notebook goes missing."
+    },
+    {
+     "titulo": "Restocking by eye",
+     "texto": "Number candles run out on a busy Friday."
+    },
+    {
+     "titulo": "Seasonal customers",
+     "texto": "Schools come at year-end and you can't find their details."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Counter tabs",
+     "texto": "Note what each customer owes and ask any time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Susan took balloons on credit.",
+      "zymplo": "Record Susan's tab? Reply yes and it's saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Wholesalers at hand",
+     "texto": "Keep who supplies balloons, candles and disposables.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Balloon World as supplier.",
+      "zymplo": "Balloon World added to your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Restocks noted",
+     "texto": "Record what you buy wholesale.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought helium and foil balloons.",
+      "zymplo": "Purchase recorded: helium and foil balloons."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices for schools",
+     "texto": "Issue invoices for institutions and events, where available in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Rainbow Nursery wants an invoice.",
+      "zymplo": "Let's prepare it, where available in your country. Confirm the details first."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Today's sales",
+     "texto": "Log sales as income at closing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sold two superhero kits and candles today.",
+      "zymplo": "Logging income: superhero kits and candles. Confirm?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Schools and entertainers",
+     "texto": "Seasonal buyers, kept.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Rainbow Nursery as a client.",
+      "zymplo": "Rainbow Nursery saved to your clients."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Shop stock",
+     "texto": "Coming soon: know what's left of each colour and number.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many number five candles?",
+      "zymplo": "Soon you'll check it here."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Counter checkout",
+     "texto": "Soon you'll be able to charge and deduct stock in one step.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "I want to ring up the kit.",
+      "zymplo": "This is how it will look: pick items, total and record."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Several shops",
+     "texto": "You'll be able to view each store apart."
+    },
+    {
+     "titulo": "Online sales",
+     "texto": "Coming soon: your party catalogue to buy from online."
+    },
+    {
+     "titulo": "Rewards for regulars",
+     "texto": "Later you'll be able to recognise frequent buyers."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Is this a cash register?",
+     "r": "No. Today it records sales as income, tabs and purchases; counter checkout is coming soon."
+    },
+    {
+     "p": "Does it tell customers they owe?",
+     "r": "No. It helps you see who's pending."
+    },
+    {
+     "p": "How do I move my tab notebook over?",
+     "r": "Send each debt by voice note and confirm before saving."
+    }
+   ],
+   "cta": "Sort my tabs and restocks"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "En fin de año y carnaval llegan los colegios y no encontrás sus datos."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá lo que cada cliente quedó debiendo y pregúntalo.",
+    "ejemplo": {
+     "zymplo": "¿Anoto la deuda de Susana? Respondé sí y queda guardada."
+    }
+   },
+   {
+    "texto": "Guardá quién te trae globos, velas y descartables.",
+    "ejemplo": {
+     "persona": "Guardá a Globomanía como proveedor."
+    }
+   },
+   {
+    "texto": "Registrá lo que comprás al mayorista."
+   },
+   {
+    "texto": "Emití tu factura o nota según tu país para instituciones y eventos.",
+    "ejemplo": {
+     "zymplo": "Preparamos el comprobante según tu país. Confirmá los datos primero."
+    }
+   },
+   {
+    "texto": "Anotá las ventas como ingreso al cerrar.",
+    "ejemplo": {
+     "zymplo": "Anoto el ingreso: combos de superhéroes y velas. ¿Confirmás?"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá al jardín Arcoíris como cliente."
+    }
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te ayuda a vos a ver quién está pendiente."
+   },
+   {
+    "r": "Mandá por audio cada deuda y confirmás antes de guardar."
+   }
+  ]
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "lo que se fía, lo que se compra al mayorista y las facturas",
+    "lo que se fía y lo que se compra al mayorista"
+   ]
+  ],
+  "en": [
+   [
+    "customer tabs, wholesale buys and invoices",
+    "customer tabs and wholesale buys"
+   ]
+  ]
+ }
+}

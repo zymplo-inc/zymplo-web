@@ -1,0 +1,464 @@
+{
+ "id": "teatro-cine-y-espectaculos",
+ "textos": {
+  "es": {
+   "persona": "productora o productor de espectáculos",
+   "titulo": "Funciones, ensayos y cuentas de la obra a la vista",
+   "bajada": "Para compañías y productores chicos: funciones y ensayos agendados, gastos de producción y lo que cada sala debe.",
+   "dolores": [
+    {
+     "titulo": "Ensayos que cambian de hora",
+     "texto": "El elenco escribe a distintas horas y la fecha válida se pierde."
+    },
+    {
+     "titulo": "Gastos de vestuario y escenografía",
+     "texto": "Telas, utilería y traslados salen de varios bolsillos."
+    },
+    {
+     "titulo": "La liquidación de la sala",
+     "texto": "Pasó la función y no sabes si el teatro ya pagó tu parte."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Funciones y ensayos",
+     "texto": "Carga ensayos semanales y cada función con sala y hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda función en la sala Norte, viernes a las 21.",
+      "zymplo": "Agendado: viernes 21 h, función en sala Norte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Liquidaciones pendientes",
+     "texto": "Sabe qué sala o municipio todavía no pagó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién nos debe funciones?",
+      "zymplo": "Pendiente: sala Norte, función del viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Utilería y vestuario",
+     "texto": "Registra cada compra de la producción.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré telas para el vestuario de la obra.",
+      "zymplo": "Compra registrada: telas para vestuario."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Permisos y ensayo general",
+     "texto": "Te avisa a ti para pedir luces o confirmar sala.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el miércoles pedir el permiso de la plaza.",
+      "zymplo": "Anotado, miércoles: permiso de la plaza."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Libretos y contratos",
+     "texto": "Guarda el libreto, el rider y el acuerdo de la sala.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el acuerdo con la sala Norte.",
+      "zymplo": "Guardado en tus documentos: acuerdo sala Norte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuentas de la temporada",
+     "texto": "Ingresos y gastos por categoría, con foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes por funciones?",
+      "zymplo": "Te muestro los ingresos del mes por categoría."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Entradas y butacas",
+     "texto": "Pronto el público va a poder reservar su lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero que reserven para el estreno.",
+      "zymplo": "Así se verá: un enlace por función con los lugares pedidos."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Boletería en puerta",
+     "texto": "En camino: registrar lo vendido en la entrada de la función.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quiero cobrar en la puerta.",
+      "zymplo": "Pronto vas a poder registrarlo en caja."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Abonos de temporada",
+     "texto": "Vas a poder llevar cuotas de talleres o socios."
+    },
+    {
+     "titulo": "Aviso de estreno",
+     "texto": "En camino: contar a tu público cuándo se estrena."
+    },
+    {
+     "titulo": "Público que vuelve",
+     "texto": "Más adelante podrás reconocer a los habituales."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Vende entradas?",
+     "r": "Todavía no. Hoy organiza fechas, gastos y liquidaciones."
+    },
+    {
+     "p": "¿El elenco ve la agenda?",
+     "r": "La agenda es tuya; no hay calendario de equipo."
+    },
+    {
+     "p": "¿Sirve para una obra independiente?",
+     "r": "Sí: anota ensayos y gastos desde el primer día."
+    }
+   ],
+   "cta": "Ordenar la temporada"
+  },
+  "pt": {
+   "persona": "produtora ou produtor de espetáculos",
+   "titulo": "Sessões, ensaios e contas da peça à vista",
+   "bajada": "Pra companhia e produção pequena: sessões e ensaios agendados, gastos da montagem e o que cada casa deve.",
+   "dolores": [
+    {
+     "titulo": "Ensaio que muda de hora",
+     "texto": "O elenco escreve em horários diferentes e a data certa se perde."
+    },
+    {
+     "titulo": "Figurino e cenário sem conta",
+     "texto": "Tecido, adereço e frete saem de vários bolsos."
+    },
+    {
+     "titulo": "Repasse do teatro",
+     "texto": "A sessão passou e você não sabe se a casa já pagou sua parte."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Sessões e ensaios",
+     "texto": "Coloque ensaios semanais e cada apresentação com teatro e hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca apresentação no teatro Norte, sexta às 21h.",
+      "zymplo": "Marcado: sexta 21h, apresentação no teatro Norte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Repasses pendentes",
+     "texto": "Saiba qual casa ou prefeitura ainda não pagou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá devendo sessão pra gente?",
+      "zymplo": "Pendente: teatro Norte, sessão de sexta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Adereço e figurino",
+     "texto": "Registre cada compra da montagem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei tecido pro figurino da peça.",
+      "zymplo": "Compra registrada: tecido pra figurino."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Alvará e ensaio geral",
+     "texto": "Ele avisa você pra pedir luz ou confirmar a sala.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra quarta de pedir a autorização da praça.",
+      "zymplo": "Anotado, quarta: autorização da praça."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Texto e contratos",
+     "texto": "Guarde o roteiro, o rider e o contrato do teatro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o acordo com o teatro Norte.",
+      "zymplo": "Guardado nos seus documentos: acordo teatro Norte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Contas da temporada",
+     "texto": "Entradas e gastos por categoria, com foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou de apresentações este mês?",
+      "zymplo": "Te mostro as entradas do mês por categoria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Lugares pro público",
+     "texto": "Em breve o público vai poder reservar o lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que reservem pra estreia.",
+      "zymplo": "Vai ficar assim: um link por sessão com os lugares pedidos."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Bilheteria na porta",
+     "texto": "Vem aí: registrar o que vendeu na entrada.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quero cobrar na porta.",
+      "zymplo": "Em breve dá pra registrar no caixa."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Mensalidades",
+     "texto": "Vai dar pra cuidar de mensalidade de oficina ou sócio."
+    },
+    {
+     "titulo": "Convite de estreia",
+     "texto": "Vem aí: contar pro público quando estreia."
+    },
+    {
+     "titulo": "Plateia que volta",
+     "texto": "Mais pra frente dá pra reconhecer os frequentes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele vende ingresso?",
+     "r": "Ainda não. Hoje organiza datas, gastos e repasses."
+    },
+    {
+     "p": "O elenco vê a agenda?",
+     "r": "A agenda é sua; não tem calendário de equipe."
+    },
+    {
+     "p": "Serve pra peça independente?",
+     "r": "Sim: anote ensaios e gastos desde o primeiro dia."
+    }
+   ],
+   "cta": "Organizar a temporada"
+  },
+  "en": {
+   "persona": "show producer",
+   "titulo": "Performances, rehearsals and show accounts",
+   "bajada": "For small companies and producers: performances and rehearsals on the calendar, production costs and what each venue owes.",
+   "dolores": [
+    {
+     "titulo": "Rehearsal times that move",
+     "texto": "The cast messages at all hours and the right date gets lost."
+    },
+    {
+     "titulo": "Costume and set spending",
+     "texto": "Fabric, props and transport come out of several pockets."
+    },
+    {
+     "titulo": "The venue's cut",
+     "texto": "The show is over and you don't know if the theatre paid your share."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Shows and rehearsals",
+     "texto": "Add weekly rehearsals and each performance with venue and time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book the performance at North Hall, Friday 9 pm.",
+      "zymplo": "Booked: Friday 9 pm, North Hall performance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Settlements pending",
+     "texto": "Know which venue or council hasn't paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes us for shows?",
+      "zymplo": "Pending: North Hall, Friday's performance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Props and costumes",
+     "texto": "Record each production purchase.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought fabric for the costumes.",
+      "zymplo": "Purchase recorded: costume fabric."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Permits and dress run",
+     "texto": "A nudge for you to book lights or confirm the hall.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Wednesday to request the square permit.",
+      "zymplo": "Noted, Wednesday: square permit."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Scripts and agreements",
+     "texto": "Keep the script, tech rider and venue agreement.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the agreement with North Hall.",
+      "zymplo": "Saved to your documents: North Hall agreement."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Season accounts",
+     "texto": "Income and costs by category, with receipt photos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in from shows this month?",
+      "zymplo": "Here's this month's income by category."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Seats for the audience",
+     "texto": "Soon your audience will be able to reserve places.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want people to reserve for opening night.",
+      "zymplo": "This is how it will look: a link per show with requested seats."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Door sales",
+     "texto": "Coming soon: record what's sold at the entrance.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "I want to charge at the door.",
+      "zymplo": "Soon you'll record it at a till."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Season passes",
+     "texto": "You'll be able to handle workshop fees or memberships."
+    },
+    {
+     "titulo": "Opening night notice",
+     "texto": "Coming soon: tell your audience when you open."
+    },
+    {
+     "titulo": "Returning audience",
+     "texto": "Later you'll be able to recognise regulars."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it sell tickets?",
+     "r": "Not yet. Today it organises dates, costs and settlements."
+    },
+    {
+     "p": "Can the cast see the calendar?",
+     "r": "The calendar is yours; there's no team view."
+    },
+    {
+     "p": "Is it useful for an independent production?",
+     "r": "Yes: log rehearsals and costs from day one."
+    }
+   ],
+   "cta": "Organise the season"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Pasó la función y no sabés si el teatro ya pagó tu parte."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Cargá ensayos semanales y cada función con sala y hora.",
+    "ejemplo": {
+     "persona": "Agendá función en la sala Norte, viernes a las 21."
+    }
+   },
+   {
+    "texto": "Sabé qué sala o municipio todavía no pagó."
+   },
+   {
+    "texto": "Registrá cada compra de la producción."
+   },
+   {
+    "texto": "Te avisa a vos para pedir luces o confirmar sala.",
+    "ejemplo": {
+     "persona": "Recordame el miércoles pedir el permiso de la plaza."
+    }
+   },
+   {
+    "texto": "Guardá el libreto, el rider y el acuerdo de la sala.",
+    "ejemplo": {
+     "persona": "Guardá el acuerdo con la sala Norte."
+    }
+   },
+   {},
+   {},
+   {}
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Sí: anotá ensayos y gastos desde el primer día."
+   }
+  ]
+ }
+}

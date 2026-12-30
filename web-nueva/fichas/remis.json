@@ -1,0 +1,392 @@
+{
+ "id": "remis",
+ "textos": {
+  "es": {
+   "persona": "Chofer de remis o dueño de remisería",
+   "titulo": "Reservas sin pisarse y cuentas de viajes claras",
+   "bajada": "Para choferes y remiserías: cada traslado con hora y pasajero, las cuentas corrientes anotadas y el equipo contestando desde un solo lugar.",
+   "dolores": [
+    {
+     "titulo": "Dos reservas a la misma hora",
+     "texto": "Se toma un pedido por teléfono y otro por mensaje, y uno queda sin auto."
+    },
+    {
+     "titulo": "Las cuentas corrientes se desarman",
+     "texto": "Empresas y pasajeros fijos viajan y pagan después; a fin de mes falta algún viaje."
+    },
+    {
+     "titulo": "El pasajero espera y nadie avisa",
+     "texto": "El chofer no vio el pedido y el cliente llama molesto."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Cada traslado en tu agenda",
+     "texto": "Dicta hora, origen y destino y queda anotado con aviso para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Viernes a las siete, el ingeniero Vera, de su casa a la terminal.",
+      "zymplo": "Anotado viernes a las siete: ingeniero Vera, casa a terminal."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "La base contesta desde un lugar",
+     "texto": "Pedidos en una bandeja compartida, con quién lo atiende.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Ya confirmaron a la clínica?",
+      "zymplo": "Sí, la tomó Sofía y dejó nota: sale Omar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Pasajeros y empresas con su ficha",
+     "texto": "Direcciones habituales y preferencias a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda que la clínica pide siempre el auto con aire.",
+      "zymplo": "Guardado en la ficha de la clínica."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu factura o nota a la empresa",
+     "texto": "Donde esté disponible, emites por las cuentas del mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme la nota de los viajes de la clínica.",
+      "zymplo": "La preparo con sus datos. Revísala y confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cuentas pendientes a la vista",
+     "texto": "Ves quién debe y tú mandas el cobro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién nos debe viajes?",
+      "zymplo": "La clínica y el estudio Ortiz. ¿Preparo los mensajes para que los envíes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "telefonia",
+     "titulo": "Atender llamadas en equipo, en camino",
+     "texto": "En camino: ZyCall para repartir las llamadas de la base.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Pasa la llamada a quien esté libre.",
+      "zymplo": "Las llamadas en equipo vienen en camino. Por ahora anoto el pedido y aviso."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva sin llamar",
+     "texto": "En camino: el pasajero pide su traslado desde un enlace."
+    },
+    {
+     "titulo": "Autos en el mapa",
+     "texto": "En camino: saber qué unidad está más cerca."
+    },
+    {
+     "titulo": "Recorrido de cada viaje en el mapa",
+     "texto": "En camino: ver paradas y camino antes de salir."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Despacha los autos solo?",
+     "r": "No. Organiza reservas y cuentas; quién sale lo decides tú."
+    },
+    {
+     "p": "¿Los pasajeros reciben confirmación automática?",
+     "r": "No. La confirmación la mandas tú o tu base."
+    },
+    {
+     "p": "¿Sirve para un solo auto?",
+     "r": "Sí. Con un auto usas la agenda y los cobros."
+    }
+   ],
+   "cta": "Ordenar mis reservas"
+  },
+  "pt": {
+   "persona": "Motorista particular ou dono de frota com motorista",
+   "titulo": "Reservas sem choque e conta das corridas em dia",
+   "bajada": "Pra motoristas e frotas: cada traslado com hora e passageiro, contas mensais anotadas e a equipe respondendo de um lugar.",
+   "dolores": [
+    {
+     "titulo": "Duas reservas no mesmo horário",
+     "texto": "Um pedido chega por telefone e outro por mensagem, e um fica sem carro."
+    },
+    {
+     "titulo": "Conta mensal que se perde",
+     "texto": "Firmas e passageiros fixos pagam depois; no fim do mês falta corrida."
+    },
+    {
+     "titulo": "Passageiro esperando sem aviso",
+     "texto": "O motorista não viu o pedido e o cliente liga irritado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Cada traslado na agenda",
+     "texto": "Fale hora, saída e destino e fica anotado com aviso pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sexta às sete, o engenheiro Vera, de casa pra rodoviária.",
+      "zymplo": "Anotado sexta às sete: engenheiro Vera, casa pra rodoviária."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "A base responde de um lugar",
+     "texto": "Pedidos numa caixa compartilhada, com quem pegou.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Já confirmaram a clínica?",
+      "zymplo": "Sim, a Sofia pegou e anotou: sai o Omar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Passageiros e firmas com ficha",
+     "texto": "Endereços de sempre e preferências na mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda que a clínica sempre pede carro com ar.",
+      "zymplo": "Guardado na ficha da clínica."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota pra firma",
+     "texto": "Onde estiver disponível, você emite pelas corridas do mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota das corridas da clínica.",
+      "zymplo": "Preparo com os dados dela. Confere e confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Contas em aberto à vista",
+     "texto": "Você vê quem deve e manda a cobrança.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá devendo corrida?",
+      "zymplo": "A clínica e o escritório Ortiz. Preparo as mensagens pra você enviar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "telefonia",
+     "titulo": "Ligação em equipe, a caminho",
+     "texto": "Em breve: ZyCall pra dividir as chamadas da base.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Passa a ligação pra quem estiver livre.",
+      "zymplo": "Ligações em equipe estão a caminho. Por enquanto anoto o pedido e aviso."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva sem ligar",
+     "texto": "Em breve: o passageiro pede o carro por um link."
+    },
+    {
+     "titulo": "Carros no mapa",
+     "texto": "Em breve: saber qual carro está mais perto."
+    },
+    {
+     "titulo": "Trajeto de cada corrida no mapa",
+     "texto": "Em breve: ver paradas e caminho antes de sair."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele despacha os carros sozinho?",
+     "r": "Não. Organiza reservas e contas; quem sai é você quem decide."
+    },
+    {
+     "p": "O passageiro recebe confirmação automática?",
+     "r": "Não. A confirmação quem manda é você ou a base."
+    },
+    {
+     "p": "Serve pra um carro só?",
+     "r": "Serve. Com um carro você usa agenda e cobranças."
+    }
+   ],
+   "cta": "Organizar minhas reservas"
+  },
+  "en": {
+   "persona": "Private hire driver or car service owner",
+   "titulo": "No clashing bookings and clear ride accounts",
+   "bajada": "For drivers and car services: every transfer with time and passenger, account rides noted and the team replying from one place.",
+   "dolores": [
+    {
+     "titulo": "Two bookings, one hour",
+     "texto": "One request comes by phone, another by message, and someone is left without a car."
+    },
+    {
+     "titulo": "Accounts that fall apart",
+     "texto": "Companies and regulars pay later; at month end a ride is missing."
+    },
+    {
+     "titulo": "A passenger left waiting",
+     "texto": "The driver missed the request and the client calls upset."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Every transfer in your calendar",
+     "texto": "Say time, pick-up and destination and it is saved with a reminder to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Friday at seven, Mr. Vera, from home to the station.",
+      "zymplo": "Saved for Friday at seven: Mr. Vera, home to station."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "The office replies from one place",
+     "texto": "Requests in a shared inbox showing who has them.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Has the clinic been confirmed?",
+      "zymplo": "Yes, Sofia took it and noted: Omar is driving."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Passengers and firms on file",
+     "texto": "Usual addresses and preferences at hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that the clinic always wants a car with air conditioning.",
+      "zymplo": "Saved on the clinic’s record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your invoice or note to the firm",
+     "texto": "Where available, issue it for the month’s rides.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the note for the clinic’s rides.",
+      "zymplo": "I will prepare it with their details. Check and confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Open accounts in sight",
+     "texto": "See who owes and send the request yourself.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes us for rides?",
+      "zymplo": "The clinic and Ortiz office. Shall I draft the messages for you?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "telefonia",
+     "titulo": "Team calls, coming",
+     "texto": "Coming: ZyCall to share the office calls.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Pass the call to whoever is free.",
+      "zymplo": "Team calling is coming. For now I note the request and tell you."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Booking without calling",
+     "texto": "Coming: passengers request a car through a link."
+    },
+    {
+     "titulo": "Cars on a map",
+     "texto": "Coming: see which car is nearest."
+    },
+    {
+     "titulo": "Each trip on a map",
+     "texto": "Coming: see stops and route before leaving."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it dispatch cars on its own?",
+     "r": "No. It organises bookings and accounts; you decide who goes."
+    },
+    {
+     "p": "Do passengers get automatic confirmation?",
+     "r": "No. You or your office send it."
+    },
+    {
+     "p": "Does it suit one car?",
+     "r": "Yes. With one car you use the calendar and payments."
+    }
+   ],
+   "cta": "Organise my bookings"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Dictá hora, origen y destino y queda anotado con aviso para vos."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá que la clínica pide siempre el auto con aire."
+    }
+   },
+   {
+    "texto": "Donde esté disponible, emitís por las cuentas del mes.",
+    "ejemplo": {
+     "persona": "Haceme la nota de los viajes de la clínica.",
+     "zymplo": "La preparo con sus datos. Revisala y confirmá."
+    }
+   },
+   {
+    "texto": "Ves quién debe y vos mandás el cobro."
+   },
+   {
+    "ejemplo": {
+     "persona": "Pasá la llamada a quien esté libre."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Organiza reservas y cuentas; quién sale lo decidís vos."
+   },
+   {
+    "r": "No. La confirmación la mandás vos o tu base."
+   },
+   {
+    "r": "Sí. Con un auto usás la agenda y los cobros."
+   }
+  ]
+ }
+}

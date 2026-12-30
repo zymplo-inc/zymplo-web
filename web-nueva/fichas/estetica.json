@@ -1,0 +1,425 @@
+{
+ "id": "estetica",
+ "textos": {
+  "es": {
+   "persona": "esteticista",
+   "titulo": "Cada tratamiento seguido de cerca, con sus sesiones y pagos",
+   "bajada": "Para esteticistas de rostro y cuerpo: evolución anotada, citas al día, cuidados en casa y cuentas claras.",
+   "dolores": [
+    {
+     "titulo": "La evolución se pierde",
+     "texto": "Sesión a sesión cambian productos y resultados, y la memoria no alcanza."
+    },
+    {
+     "titulo": "La clienta abandona a la mitad",
+     "texto": "Deja de venir en la tercera sesión y nadie la contacta."
+    },
+    {
+     "titulo": "Cobrar tratamientos largos",
+     "texto": "Planes pagados de a poco que se mezclan entre clientas."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Evolución sesión a sesión",
+     "texto": "Qué se aplicó y cómo respondió la piel.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sesión de Valeria: peeling suave, leve enrojecimiento.",
+      "zymplo": "Guardado en el historial de Valeria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Seguimiento a tiempo",
+     "texto": "Aviso para ti de escribirle antes de que abandone.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame en dos días preguntarle a Valeria cómo quedó la piel.",
+      "zymplo": "Listo. En dos días te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "La serie de sesiones",
+     "texto": "Anotas las fechas y las que se repiten.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Valeria, limpieza facial cada quince días los lunes a las once.",
+      "zymplo": "Agendado cada quince días, lunes a las once."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Lo que falta del plan",
+     "texto": "Ves el saldo y mandas un mensaje cordial.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto falta cobrar de Valeria?",
+      "zymplo": "Te muestro lo pendiente de Valeria. ¿Preparo el mensaje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fichas y fotos de antes",
+     "texto": "Consentimientos y fotos guardados con el nombre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la foto de antes de Valeria.",
+      "zymplo": "Guardada como foto inicial de Valeria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura o nota del tratamiento",
+     "texto": "Donde está disponible según el país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura la sesión de hoy de Valeria.",
+      "zymplo": "Si en tu país está disponible, la preparo para que la revises."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Laboratorios y distribuidoras",
+     "texto": "Quién trae cada ampolla o crema.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Dermasur como proveedora de ácidos.",
+      "zymplo": "Guardada Dermasur como proveedora."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Anamnesis completa",
+     "texto": "En camino: ficha de salud y evolución ordenada."
+    },
+    {
+     "titulo": "Cita por enlace",
+     "texto": "En camino: la clienta elige horario sin llamarte."
+    },
+    {
+     "titulo": "Beneficios por constancia",
+     "texto": "En camino: premiar a quien completa el plan."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve como ficha clínica?",
+     "r": "No. Guarda notas y documentos; la ficha clínica completa está en camino."
+    },
+    {
+     "p": "¿Manda cuidados a la clienta?",
+     "r": "El mensaje lo mandas tú. Zymplo te avisa cuándo."
+    },
+    {
+     "p": "¿Hay control de productos en uso?",
+     "r": "El control de existencias está en camino. Hoy quedan las compras."
+    }
+   ],
+   "cta": "Ordenar mis tratamientos por WhatsApp"
+  },
+  "pt": {
+   "persona": "esteticista",
+   "titulo": "Cada tratamento acompanhado, com sessões e pagamentos",
+   "bajada": "Pra esteticistas de rosto e corpo: evolução anotada, horários em dia, cuidado em casa e contas claras.",
+   "dolores": [
+    {
+     "titulo": "A evolução se perde",
+     "texto": "A cada sessão muda produto e resultado, e a memória não dá conta."
+    },
+    {
+     "titulo": "A cliente larga no meio",
+     "texto": "Para na terceira sessão e ninguém chama."
+    },
+    {
+     "titulo": "Cobrar tratamento longo",
+     "texto": "Planos pagos aos poucos que se misturam entre clientes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Evolução sessão a sessão",
+     "texto": "O que foi aplicado e como a pele respondeu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sessão da Valéria: peeling leve, ficou um pouco vermelha.",
+      "zymplo": "Guardado no histórico da Valéria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Acompanhamento na hora",
+     "texto": "Aviso pra você chamar antes que ela desista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra em dois dias de perguntar pra Valéria como ficou a pele.",
+      "zymplo": "Feito. Em dois dias te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "A série de sessões",
+     "texto": "Você anota as datas e as que se repetem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Valéria, limpeza de pele a cada quinze dias, segunda às onze.",
+      "zymplo": "Marcado a cada quinze dias, segunda às onze."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "O que falta do plano",
+     "texto": "Você vê o saldo e manda uma mensagem cordial.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto falta receber da Valéria?",
+      "zymplo": "Te mostro o pendente da Valéria. Preparo a mensagem?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fichas e fotos de antes",
+     "texto": "Termos e fotos guardados com o nome.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a foto de antes da Valéria.",
+      "zymplo": "Guardada como foto inicial da Valéria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota do tratamento",
+     "texto": "Onde estiver disponível no país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota da sessão de hoje da Valéria.",
+      "zymplo": "Se estiver disponível no seu país, preparo pra você conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Laboratórios e distribuidoras",
+     "texto": "Quem traz cada ampola ou creme.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Dermasul como fornecedora de ácidos.",
+      "zymplo": "Guardei a Dermasul como fornecedora."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Anamnese completa",
+     "texto": "Em breve: ficha de saúde e evolução organizada."
+    },
+    {
+     "titulo": "Horário por link",
+     "texto": "Em breve: a cliente escolhe sem te ligar."
+    },
+    {
+     "titulo": "Vantagem pela constância",
+     "texto": "Em breve: premiar quem completa o plano."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve como ficha clínica?",
+     "r": "Não. Guarda notas e documentos; a ficha completa está a caminho."
+    },
+    {
+     "p": "Manda os cuidados pra cliente?",
+     "r": "A mensagem quem manda é você. O Zymplo avisa quando."
+    },
+    {
+     "p": "Controla o estoque dos produtos?",
+     "r": "O controle de estoque está a caminho. Hoje ficam as compras."
+    }
+   ],
+   "cta": "Organizar meus tratamentos pelo WhatsApp"
+  },
+  "en": {
+   "persona": "esthetician",
+   "titulo": "Every treatment followed through, sessions and payments",
+   "bajada": "For face and body estheticians: progress noted, bookings on track, home care and clear accounts.",
+   "dolores": [
+    {
+     "titulo": "Progress gets lost",
+     "texto": "Products and results change each session and memory cannot keep up."
+    },
+    {
+     "titulo": "Clients quit halfway",
+     "texto": "She stops at the third session and nobody follows up."
+    },
+    {
+     "titulo": "Billing long treatments",
+     "texto": "Plans paid bit by bit blur across clients."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Session by session",
+     "texto": "What was applied and how skin responded.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Valeria session: light peel, slight redness.",
+      "zymplo": "Saved to Valeria history."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Timely follow-up",
+     "texto": "An alert so you reach out before she drops off.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me in two days to ask Valeria about her skin.",
+      "zymplo": "Done. In two days I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "The session series",
+     "texto": "Note the dates, including repeating ones.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Valeria, facial every two weeks, Mondays at eleven.",
+      "zymplo": "Booked every two weeks, Mondays at eleven."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "What the plan still owes",
+     "texto": "See the balance and send a friendly message.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is left to collect from Valeria?",
+      "zymplo": "Here is Valeria pending balance. Shall I draft a message?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Forms and before photos",
+     "texto": "Consent and photos saved by name.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Valeria before photo.",
+      "zymplo": "Saved as Valeria initial photo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Treatment invoice",
+     "texto": "Where available in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Valeria session today.",
+      "zymplo": "If available in your country, I will prepare it for review."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Labs and distributors",
+     "texto": "Who supplies each ampoule or cream.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Dermasur as acid supplier.",
+      "zymplo": "Dermasur saved as a supplier."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Full intake record",
+     "texto": "Coming: health form and progress in order."
+    },
+    {
+     "titulo": "Booking by link",
+     "texto": "Coming: clients choose without calling."
+    },
+    {
+     "titulo": "Perks for consistency",
+     "texto": "Coming: reward clients who finish the plan."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Is it a clinical record?",
+     "r": "No. It keeps notes and documents; a full intake record is coming."
+    },
+    {
+     "p": "Does it send aftercare to clients?",
+     "r": "You send the message. Zymplo tells you when."
+    },
+    {
+     "p": "Does it track product stock?",
+     "r": "Stock tracking is coming. Today purchases are recorded."
+    }
+   ],
+   "cta": "Organize my treatments on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {
+    "texto": "Aviso para vos de escribirle antes de que abandone.",
+    "ejemplo": {
+     "persona": "Recordame en dos días preguntarle a Valeria cómo quedó la piel."
+    }
+   },
+   {
+    "texto": "Anotás las fechas y las que se repiten."
+   },
+   {
+    "texto": "Ves el saldo y mandás un mensaje cordial."
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá la foto de antes de Valeria."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Facturá la sesión de hoy de Valeria."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá a Dermasur como proveedora de ácidos."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "El mensaje lo mandás vos. Zymplo te avisa cuándo."
+   },
+   {}
+  ]
+ }
+}

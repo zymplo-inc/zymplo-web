@@ -1,0 +1,421 @@
+{
+ "id": "estudio-juridico",
+ "textos": {
+  "es": {
+   "persona": "abogado",
+   "titulo": "Audiencias, plazos y honorarios sin depender de la memoria",
+   "bajada": "Saliendo del juzgado, manda un audio y queda anotada la próxima audiencia, el escrito pendiente o el honorario por cobrar.",
+   "dolores": [
+    {
+     "titulo": "Un plazo no espera",
+     "texto": "Entre audiencias, consultas y escritos, una fecha anotada en un papel suelto se puede perder."
+    },
+    {
+     "titulo": "El cliente paga en partes",
+     "texto": "Te dio un adelanto, quedó un saldo y meses después nadie recuerda cuánto."
+    },
+    {
+     "titulo": "Consultas a cualquier hora",
+     "texto": "Te llaman en la calle y lo que prometiste revisar no queda en ningún lado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Audiencias y consultas",
+     "texto": "Anotas cada audiencia o reunión con fecha y hora, te avisa antes y preguntas qué tienes en la semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Audiencia de Ramiro el martes a las 9",
+      "zymplo": "Anotada la audiencia de Ramiro, martes a las 9. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Escritos pendientes",
+     "texto": "Cada escrito o trámite queda en tu lista con fecha y aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tengo que presentar el escrito de Sofía antes del jueves",
+      "zymplo": "Quedó en tu lista: escrito de Sofía, con aviso antes del jueves."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Saldos de honorarios",
+     "texto": "Anotas lo que cada cliente quedó debiendo por su caso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Raúl quedó debiendo el saldo de la demanda",
+      "zymplo": "¿Quieres que lo anote como deuda de Raúl? Dime el saldo y lo registro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué se le cobró",
+     "texto": "Antes de la consulta ves lo cobrado y lo registrado de ese cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo registrado de Elena?",
+      "zymplo": "Aquí va lo que se le cobró a Elena y lo que quedó anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo al momento",
+     "texto": "Haces el recibo de un adelanto y, cuando lo pides, se manda por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazle un recibo a Andrés por el adelanto y mándaselo",
+      "zymplo": "Preparo el recibo de Andrés. Revísalo y confirma el envío."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Firma de poderes y contratos",
+     "texto": "Estamos preparando la firma de documentos desde el celular del cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda el contrato de honorarios a firmar",
+      "zymplo": "La firma está en camino. Por ahora puedo recordarte que lo hagas firmar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Atención de consultas nuevas",
+     "texto": "Estará para responder las primeras preguntas de quien escribe al estudio.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Responde tú a los que preguntan por divorcios",
+      "zymplo": "Atender a tus clientes está en camino. Por ahora puedo anotar la consulta."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Espacio para tu cliente",
+     "texto": "En camino, para que vea cómo va su asunto sin llamarte."
+    },
+    {
+     "titulo": "Cuentas del estudio",
+     "texto": "En camino, libros y plan de cuentas más completos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Consulta los expedientes en el juzgado?",
+     "r": "No. Las fechas las anotas tú y Zymplo te avisa."
+    },
+    {
+     "p": "¿Guarda mis escritos y pruebas?",
+     "r": "No se usa como archivo de documentos. Sirve para fechas, pendientes, clientes y cobros."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Le escribes por WhatsApp tu próxima audiencia."
+    }
+   ],
+   "cta": "Anota tu próxima audiencia"
+  },
+  "pt": {
+   "persona": "advogado",
+   "titulo": "Audiências, prazos e honorários sem depender da memória",
+   "bajada": "Saiu do fórum? Mande um áudio e fica anotada a próxima audiência, a petição pendente ou o honorário a receber.",
+   "dolores": [
+    {
+     "titulo": "Prazo não espera",
+     "texto": "Entre audiência, consulta e petição, uma data num papel solto pode sumir."
+    },
+    {
+     "titulo": "O cliente paga aos pedaços",
+     "texto": "Deu uma entrada, ficou um saldo e meses depois ninguém lembra quanto."
+    },
+    {
+     "titulo": "Consulta a qualquer hora",
+     "texto": "Ligam quando você está na rua e o que prometeu ver não fica em lugar nenhum."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Audiências e consultas",
+     "texto": "Anote cada audiência ou reunião com data e hora, receba o aviso antes e pergunte o que tem na semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Audiência do Ramiro terça às 9",
+      "zymplo": "Anotada a audiência do Ramiro, terça às 9. Aviso você antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Petições pendentes",
+     "texto": "Cada petição ou diligência vai para a sua lista com data e aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso protocolar a petição da Sofia antes de quinta",
+      "zymplo": "Está na lista: petição da Sofia, com aviso antes de quinta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Saldo de honorários",
+     "texto": "Anote o que cada cliente ficou devendo no caso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Raul ficou devendo o saldo da ação",
+      "zymplo": "Quer que eu anote como dívida do Raul? Me diga o saldo e eu registro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que já foi cobrado",
+     "texto": "Antes do atendimento, veja o que foi cobrado e registrado daquele cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho registrado da Elena?",
+      "zymplo": "Aqui vai o que foi cobrado da Elena e o que ficou anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo na hora",
+     "texto": "Faça o recibo de uma entrada e, quando você pedir, ele vai por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz um recibo da entrada do André e manda pra ele",
+      "zymplo": "Preparo o recibo do André. Confira e confirme o envio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Assinatura de procurações e contratos",
+     "texto": "Estamos preparando a assinatura de documentos pelo celular do cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o contrato de honorários para assinar",
+      "zymplo": "A assinatura está a caminho. Por enquanto posso lembrar você de colher."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Atendimento de novos contatos",
+     "texto": "Vai responder as primeiras dúvidas de quem procura o escritório.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Responde você quem pergunta sobre divórcio",
+      "zymplo": "Atender seus clientes está a caminho. Por enquanto posso anotar a consulta."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Um espaço para o cliente",
+     "texto": "A caminho, para ele ver como está o caso sem ligar."
+    },
+    {
+     "titulo": "Contas do escritório",
+     "texto": "A caminho, livros e plano de contas mais completos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele consulta os processos no tribunal?",
+     "r": "Não. Você anota as datas e o Zymplo avisa."
+    },
+    {
+     "p": "Ele guarda minhas petições e provas?",
+     "r": "Não serve como arquivo de documentos. Serve para datas, pendências, clientes e cobranças."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande no WhatsApp a sua próxima audiência."
+    }
+   ],
+   "cta": "Anote sua próxima audiência"
+  },
+  "en": {
+   "persona": "lawyer",
+   "titulo": "Hearings, deadlines and fees without relying on memory",
+   "bajada": "Leaving court? Send a voice note and your next hearing, pending filing or unpaid fee is written down.",
+   "dolores": [
+    {
+     "titulo": "Deadlines do not wait",
+     "texto": "Between hearings, consultations and filings, a date on a loose scrap can vanish."
+    },
+    {
+     "titulo": "Clients pay in parts",
+     "texto": "There was a retainer, a balance left over, and months later nobody remembers how much."
+    },
+    {
+     "titulo": "Questions at any hour",
+     "texto": "Someone calls while you are out and what you promised to check is written nowhere."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Hearings and consultations",
+     "texto": "Note each hearing or meeting with date and time, get a heads-up and ask what the week holds.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ramiro's hearing on Tuesday at 9",
+      "zymplo": "Ramiro's hearing is noted for Tuesday at 9. I will remind you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pending filings",
+     "texto": "Every filing or errand goes on your list with a date and an alert.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need to file Sofia's brief before Thursday",
+      "zymplo": "On your list: Sofia's brief, with a reminder before Thursday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fee balances",
+     "texto": "Write down what each client still owes on their case.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Raul still owes the balance on the lawsuit",
+      "zymplo": "Shall I record it as Raul's debt? Tell me the balance and I will."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What was charged",
+     "texto": "Before a consultation, see what that client was charged and what is on record.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on record for Elena?",
+      "zymplo": "Here is what Elena was charged and what was noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Receipt right away",
+     "texto": "Make a receipt for a retainer and, when you ask, it goes by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Andres a receipt for the retainer and send it",
+      "zymplo": "Preparing Andres's receipt. Check it and confirm the sending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Signing powers and contracts",
+     "texto": "We are preparing document signing from the client's phone.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send the fee agreement to be signed",
+      "zymplo": "Signing is on the way. For now I can remind you to get it signed."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Handling new enquiries",
+     "texto": "It will answer the first questions from people who contact your office.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "You answer the ones asking about divorce",
+      "zymplo": "Answering your clients is on the way. For now I can note the enquiry."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "A space for your client",
+     "texto": "On the way, so they can see how the matter stands without calling."
+    },
+    {
+     "titulo": "Office accounts",
+     "texto": "On the way, fuller ledgers and a chart of accounts."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it check court files?",
+     "r": "No. You note the dates and Zymplo reminds you."
+    },
+    {
+     "p": "Does it store my briefs and evidence?",
+     "r": "It is not a document archive. It handles dates, to-dos, clients and collections."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send your next hearing on WhatsApp."
+    }
+   ],
+   "cta": "Note your next hearing"
+  }
+ },
+ "voseo": {
+  "bajada": "Saliendo del juzgado, mandá un audio y queda anotada la próxima audiencia, el escrito pendiente o el honorario por cobrar.",
+  "resuelve": [
+   {
+    "texto": "Anotás cada audiencia o reunión con fecha y hora, te avisa antes y preguntás qué tenés en la semana."
+   },
+   {},
+   {
+    "texto": "Anotás lo que cada cliente quedó debiendo por su caso.",
+    "ejemplo": {
+     "zymplo": "¿Querés que lo anote como deuda de Raúl? Decime el saldo y lo registro."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Acá va lo que se le cobró a Elena y lo que quedó anotado."
+    }
+   },
+   {
+    "texto": "Hacés el recibo de un adelanto y, cuando lo pedís, se manda por WhatsApp o correo.",
+    "ejemplo": {
+     "persona": "Hacele un recibo a Andrés por el adelanto y mandáselo",
+     "zymplo": "Preparo el recibo de Andrés. Revisalo y confirmá el envío."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mandá el contrato de honorarios a firmar"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Respondé vos a los que preguntan por divorcios"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Las fechas las anotás vos y Zymplo te avisa."
+   },
+   {},
+   {
+    "r": "Le escribís por WhatsApp tu próxima audiencia."
+   }
+  ],
+  "cta": "Anotá tu próxima audiencia"
+ }
+}

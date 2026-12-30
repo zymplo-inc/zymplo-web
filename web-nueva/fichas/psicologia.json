@@ -1,0 +1,426 @@
+{
+ "id": "psicologia",
+ "textos": {
+  "es": {
+   "persona": "psicóloga o psicólogo",
+   "titulo": "Sesiones semanales en orden y honorarios a la vista",
+   "bajada": "Para quien atiende en consultorio o en línea: horarios que se repiten, pagos pendientes e ingresos del mes, anotados sin salir de WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El horario fijo que se corre",
+     "texto": "Alguien pide cambiar de día y la semana entera queda desordenada en tu cabeza."
+    },
+    {
+     "titulo": "Sesiones sin pagar",
+     "texto": "Hablar de dinero después de una sesión incomoda, y la deuda se va acumulando."
+    },
+    {
+     "titulo": "Ingresos que suben y bajan",
+     "texto": "Entre feriados y cancelaciones, cierras el mes sin saber dónde quedaste."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Horarios que se repiten solos",
+     "texto": "Anota la sesión semanal una vez; cambia o borra cuando haga falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Julia todos los lunes a las 18",
+      "zymplo": "Anotado: Julia, lunes a las 18, se repite cada semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Honorarios pendientes, sin incomodidad",
+     "texto": "Pregunta quién debe y marca como pagado cuando llegue.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe este mes?",
+      "zymplo": "Te listo los cobros pendientes que anotaste, con nombre y fecha."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Tu mes, con meta",
+     "texto": "Registra ingresos y el alquiler del consultorio y compara con la meta del mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "Te muestro lo que entró, lo que salió y cómo vas contra tu meta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lo que no puede esperar",
+     "texto": "Avísate de devolver un mensaje o renovar tu matrícula.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el 3 renovar el colegio profesional",
+      "zymplo": "Te aviso el día 3."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Facturas de cada mes",
+     "texto": "Pide tu factura o nota por chat, según tu país, cuando alguien la necesite para el seguro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota para Andrés por las sesiones del mes",
+      "zymplo": "Si en tu país está disponible, la preparo. Confirma los datos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "telemedicina",
+     "titulo": "Sesiones en línea, en camino",
+     "texto": "Pronto vas a poder dejar el enlace de la videollamada junto a la sesión.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda el enlace de la sesión de las 18",
+      "zymplo": "Aquí está el enlace de la sesión de las 18."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Registro de sesiones, en camino",
+     "texto": "Vas a poder llevar notas privadas de cada proceso, ordenadas por persona.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre las notas de Julia",
+      "zymplo": "Notas de Julia: tus registros, en orden de fecha."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Primer contacto contestado",
+     "texto": "Pronto Zymplo va a poder responder dudas de horarios a quien escribe por primera vez."
+    },
+    {
+     "titulo": "Encuadre firmado",
+     "texto": "En camino: enviar el acuerdo de trabajo para que lo firmen desde el teléfono."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo guarda lo que se habla en sesión?",
+     "r": "No. Organiza turnos, cobros y papeles; no atiende ni analiza a nadie. No le mandes contenido de sesión."
+    },
+    {
+     "p": "¿Le reclama el pago a mis pacientes?",
+     "r": "No. Nunca les escribe: te muestra lo pendiente para que tú decidas."
+    },
+    {
+     "p": "¿Puedo cambiar un horario fijo?",
+     "r": "Sí, dilo por WhatsApp y queda actualizado."
+    }
+   ],
+   "cta": "Ordena tus sesiones por WhatsApp"
+  },
+  "pt": {
+   "persona": "psicóloga ou psicólogo",
+   "titulo": "Sessões da semana em ordem e honorários à vista",
+   "bajada": "Pra quem atende no consultório ou on-line: horários que se repetem, pagamentos pendentes e o que entrou no mês, tudo no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O horário fixo que anda",
+     "texto": "Alguém pede pra trocar de dia e a semana inteira se embaralha na sua cabeça."
+    },
+    {
+     "titulo": "Sessão sem pagar",
+     "texto": "Falar de dinheiro depois da sessão é chato, e a pendência vai juntando."
+    },
+    {
+     "titulo": "Renda que sobe e desce",
+     "texto": "Com feriado e desmarcação, você fecha o mês sem saber como ficou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Horários que se repetem sozinhos",
+     "texto": "Anote a sessão semanal uma vez; mude ou apague quando precisar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Julia toda segunda às 18",
+      "zymplo": "Anotado: Julia, segunda às 18, repete toda semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Honorários pendentes, sem climão",
+     "texto": "Pergunte quem está devendo e marque como pago quando cair.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá me devendo esse mês?",
+      "zymplo": "Te listo os recebimentos pendentes que você anotou, com nome e data."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Seu mês, com meta",
+     "texto": "Registre entradas e o aluguel da sala e compare com a meta do mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou esse mês?",
+      "zymplo": "Te mostro o que entrou, o que saiu e como você está perto da meta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "O que não pode esperar",
+     "texto": "Peça um aviso pra responder alguém ou renovar seu registro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra dia 3 de renovar o conselho",
+      "zymplo": "Aviso você no dia 3."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Notas de cada mês",
+     "texto": "Peça sua nota pela conversa, dependendo do seu país, quando alguém precisar pro reembolso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota do André pelas sessões do mês",
+      "zymplo": "Se estiver disponível no seu país, eu preparo. Confirma os dados?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "telemedicina",
+     "titulo": "Sessão on-line, em breve",
+     "texto": "Em breve você vai poder deixar o link da chamada junto da sessão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o link da sessão das 18",
+      "zymplo": "Aqui está o link da sessão das 18."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Registro das sessões, em breve",
+     "texto": "Você vai poder guardar anotações privadas de cada processo, organizadas por pessoa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre as anotações da Julia",
+      "zymplo": "Anotações da Julia: seus registros, por data."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Primeiro contato respondido",
+     "texto": "Em breve o Zymplo vai poder responder dúvidas de horário pra quem escreve pela primeira vez."
+    },
+    {
+     "titulo": "Contrato de atendimento assinado",
+     "texto": "Em breve: enviar o combinado pra assinarem pelo celular."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo guarda o que se fala na sessão?",
+     "r": "Não. Ele organiza horários, pagamentos e papéis; não atende nem analisa ninguém. Não mande conteúdo de sessão."
+    },
+    {
+     "p": "Ele cobra meus pacientes?",
+     "r": "Não. Ele nunca escreve pra eles: só mostra o que está pendente, e você decide."
+    },
+    {
+     "p": "Dá pra mudar um horário fixo?",
+     "r": "Dá, é só falar no WhatsApp que ele atualiza."
+    }
+   ],
+   "cta": "Organizar minhas sessões no WhatsApp"
+  },
+  "en": {
+   "persona": "therapist or counselor",
+   "titulo": "Weekly sessions in order and fees in plain sight",
+   "bajada": "For therapists in an office or online: repeating slots, open fees and the month's income, all noted right inside WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The fixed slot that moves",
+     "texto": "Someone asks to switch days and the whole week gets tangled in your head."
+    },
+    {
+     "titulo": "Unpaid sessions",
+     "texto": "Talking money after a session feels awkward, and the balance keeps growing."
+    },
+    {
+     "titulo": "Income that swings",
+     "texto": "With holidays and cancellations, you close the month unsure where you stand."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Slots that repeat on their own",
+     "texto": "Save the weekly session once; change or remove it when needed.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Julia every Monday at 6 pm",
+      "zymplo": "Saved: Julia, Mondays at 6 pm, repeats weekly."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Open fees, minus the awkwardness",
+     "texto": "Ask who owes you and mark it paid when the money arrives.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me this month?",
+      "zymplo": "Here are the pending payments you noted, with names and dates."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Your month, with a goal",
+     "texto": "Log income and office rent, then compare against your monthly goal.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in this month?",
+      "zymplo": "Here is what came in, what went out and how close you are to your goal."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "The things that cannot wait",
+     "texto": "Set a ping to return a message or renew your license.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me on the 3rd to renew my license",
+      "zymplo": "I will ping you on the 3rd."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Monthly invoices",
+     "texto": "Ask for your invoice by chat, where available in your country, when someone needs it for insurance.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Andrew for this month's sessions",
+      "zymplo": "If it is available in your country, I will prepare it. Can you confirm the details?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "telemedicina",
+     "titulo": "Online sessions, coming soon",
+     "texto": "You'll be able to keep the video link next to each session.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send the link for the 6 pm session",
+      "zymplo": "Here is the link for the 6 pm session."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Session records, coming soon",
+     "texto": "You'll be able to keep private notes for each process, sorted by person.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open Julia's notes",
+      "zymplo": "Julia's notes: your records, in date order."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "First contact answered",
+     "texto": "Coming soon, Zymplo will answer scheduling questions from people writing for the first time."
+    },
+    {
+     "titulo": "Signed therapy agreement",
+     "texto": "Coming soon: send your terms so people can sign from their phone."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo keep what is said in session?",
+     "r": "No. It organizes slots, fees and paperwork; it does not treat or analyze anyone. Do not send it session content."
+    },
+    {
+     "p": "Does it chase my clients for payment?",
+     "r": "No. It never writes to them: it shows you what is open and you decide."
+    },
+    {
+     "p": "Can I move a fixed slot?",
+     "r": "Yes, just say it on WhatsApp and it is updated."
+    }
+   ],
+   "cta": "Organize my sessions on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Entre feriados y cancelaciones, cerrás el mes sin saber dónde quedaste."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá la sesión semanal una vez; cambiá o borrá cuando haga falta."
+   },
+   {
+    "texto": "Preguntá quién debe y marcá como pagado cuando llegue."
+   },
+   {
+    "texto": "Registrá ingresos y el alquiler del consultorio y compará con la meta del mes."
+   },
+   {
+    "texto": "Avisate de devolver un mensaje o renovar tu matrícula.",
+    "ejemplo": {
+     "persona": "Recordame el 3 renovar el colegio profesional"
+    }
+   },
+   {
+    "texto": "Pedí tu factura o nota por chat, según tu país, cuando alguien la necesite para el seguro.",
+    "ejemplo": {
+     "zymplo": "Si en tu país está disponible, la preparo. Confirmá los datos."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mandá el enlace de la sesión de las 18"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí las notas de Julia"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Nunca les escribe: te muestra lo pendiente para que vos decidas."
+   },
+   {
+    "r": "Sí, decilo por WhatsApp y queda actualizado."
+   }
+  ],
+  "cta": "Ordená tus sesiones por WhatsApp"
+ }
+}

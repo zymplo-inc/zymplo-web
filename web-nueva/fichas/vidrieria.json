@@ -1,0 +1,440 @@
+{
+ "id": "vidrieria",
+ "textos": {
+  "es": {
+   "persona": "vidriero",
+   "titulo": "Del pedido de templado al vidrio colocado",
+   "bajada": "Mamparas, espejos y ventanas: anota visitas, pedidos al proveedor y cobros por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El templado no espera",
+     "texto": "Si no pides a tiempo, el cliente sigue con la ducha sin mampara y te llama todos los días."
+    },
+    {
+     "titulo": "Una medida, un recordatorio",
+     "texto": "Volver a medir, buscar el herraje, confirmar el color del perfil: todo vive en la memoria."
+    },
+    {
+     "titulo": "Seña cobrada, saldo perdido",
+     "texto": "Colocaste el espejo y nadie recuerda cuánto faltaba cobrar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Lo que falta pedir",
+     "texto": "Lista con fecha y aviso para pedir templado, herrajes o volver a medir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recordar pedir el templado de Ramón mañana",
+      "zymplo": "Anotado para mañana. Te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus proveedores reunidos",
+     "texto": "En la app tienes la lista de quienes te venden vidrio, perfiles y herrajes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero ver mis proveedores de vidrio",
+      "zymplo": "La lista la encuentras en la app, en proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF de la cotización, en camino",
+     "texto": "Estamos preparando el presupuesto en PDF para mamparas y aberturas vidriadas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el presupuesto de la mampara de Inés",
+      "zymplo": "Todavía no puedo armar el PDF, está en camino. Puedo anotar la visita."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Medir y colocar, cada día",
+     "texto": "Anotas la visita para medir y la instalación; preguntas qué hay hoy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Medir en lo de Inés el martes a las 10",
+      "zymplo": "Listo, martes a las 10. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "El saldo de cada vidrio",
+     "texto": "Sabes quién debe, qué está vencido y marcas lo cobrado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me falta cobrar?",
+      "zymplo": "Te muestro lo pendiente por cliente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu factura electrónica",
+     "texto": "Prepara y emite tu factura o nota donde ya está habilitada, según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura el espejo de Pablo",
+      "zymplo": "Si tu país está habilitado, reviso los datos contigo antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Hojas y retazos, en camino",
+     "texto": "El control de stock de vidrio y perfiles todavía no está disponible.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántas hojas de vidrio me quedan?",
+      "zymplo": "El stock está en camino. Por ahora puedo anotar la compra que hagas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Orden de cada trabajo",
+     "texto": "En camino: seguir un pedido desde la medida hasta la colocación."
+    },
+    {
+     "titulo": "Tu muestrario",
+     "texto": "En camino: una página con los trabajos y tipos de vidrio que ofreces."
+    },
+    {
+     "titulo": "Recorrido de instalaciones",
+     "texto": "En camino: ordenar las paradas del día para no ir y volver."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula cortes y holguras?",
+     "r": "No. Eso lo sigues haciendo como hoy; Zymplo lleva agenda, tareas y cobros."
+    },
+    {
+     "p": "¿Le avisa al cliente que llegó el vidrio?",
+     "r": "No. Te avisa a ti según la fecha que anotaste, y tú le escribes."
+    },
+    {
+     "p": "¿Puedo emitir factura?",
+     "r": "Sí, en los países donde ya está habilitada. Si no es el tuyo, todavía no."
+    }
+   ],
+   "cta": "Anota tu próximo vidrio por WhatsApp"
+  },
+  "pt": {
+   "persona": "vidraceiro",
+   "titulo": "Do pedido do temperado ao vidro instalado",
+   "bajada": "Box, espelho e janela: anote visitas, pedidos ao fornecedor e cobranças pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Temperado não espera",
+     "texto": "Se não pedir a tempo, o cliente fica sem o box e liga todo dia."
+    },
+    {
+     "titulo": "Tudo de cabeça",
+     "texto": "Tirar a medida de novo, achar a ferragem, confirmar a cor do perfil: tudo fica na memória."
+    },
+    {
+     "titulo": "Sinal recebido, saldo esquecido",
+     "texto": "O espelho está na parede e ninguém lembra quanto faltava."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "O que falta pedir",
+     "texto": "Lista com data e aviso para pedir temperado, ferragem ou medir de novo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lembrar de pedir o temperado do Ramon amanhã",
+      "zymplo": "Anotado para amanhã. Te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores reunidos",
+     "texto": "No app você tem a lista de quem vende vidro, perfil e ferragem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero ver meus fornecedores de vidro",
+      "zymplo": "A lista está no app, em fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF do orçamento, a caminho",
+     "texto": "Estamos preparando o orçamento em PDF para box e esquadrias com vidro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento do box da Inês",
+      "zymplo": "Ainda não monto o PDF, está a caminho. Posso anotar a visita."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Medir e instalar, cada dia",
+     "texto": "Anote a visita de medição e a instalação; pergunte o que tem hoje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Medir na Inês terça às 10",
+      "zymplo": "Pronto, terça às 10. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "O saldo de cada vidro",
+     "texto": "Saiba quem deve, o que venceu e marque o que entrou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto falta receber?",
+      "zymplo": "Te mostro o pendente por cliente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota eletrônica",
+     "texto": "Prepare e emita sua nota onde já está habilitada, conforme o país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Emite a nota do espelho do Pablo",
+      "zymplo": "Se seu país estiver habilitado, confiro os dados com você antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Chapas e sobras, a caminho",
+     "texto": "O controle de estoque de vidro e perfil ainda não está disponível.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantas chapas de vidro ainda tenho?",
+      "zymplo": "O estoque está a caminho. Por ora posso anotar a compra que fizer."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ordem de cada serviço",
+     "texto": "A caminho: acompanhar o pedido da medida à instalação."
+    },
+    {
+     "titulo": "Seu mostruário",
+     "texto": "A caminho: uma página com seus trabalhos e tipos de vidro."
+    },
+    {
+     "titulo": "Rota das instalações",
+     "texto": "A caminho: ordenar as paradas do dia para não ir e voltar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula corte e folga?",
+     "r": "Não. Isso você continua fazendo como hoje; o Zymplo cuida de agenda, tarefas e cobranças."
+    },
+    {
+     "p": "Avisa o cliente que o vidro chegou?",
+     "r": "Não. O aviso é para você, na data anotada, e você escreve ao cliente."
+    },
+    {
+     "p": "Posso emitir nota?",
+     "r": "Sim, nos países onde já está habilitada. Se não for o seu, ainda não."
+    }
+   ],
+   "cta": "Anote o próximo vidro no WhatsApp"
+  },
+  "en": {
+   "persona": "glazier",
+   "titulo": "From tempered order to installed glass",
+   "bajada": "Shower screens, mirrors and windows: log visits, supplier orders and payments on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Tempered glass takes time",
+     "texto": "Order late and the client has no shower screen and calls every day."
+    },
+    {
+     "titulo": "All in your head",
+     "texto": "Re-measure, find the hardware, confirm the profile colour: it all lives in memory."
+    },
+    {
+     "titulo": "Deposit in, balance lost",
+     "texto": "The mirror is on the wall and nobody remembers what was left to pay."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "What still needs ordering",
+     "texto": "A dated list with reminders to order tempered glass, hardware or re-measure.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remember to order Ramon's tempered glass tomorrow",
+      "zymplo": "Added for tomorrow. I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Suppliers in one place",
+     "texto": "The app keeps the list of who sells you glass, profiles and hardware.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want to see my glass suppliers",
+      "zymplo": "The list is in the app, under suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF quotes, on the way",
+     "texto": "We are preparing PDF quotes for screens and glazed frames.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote Ines's shower screen",
+      "zymplo": "I cannot build the PDF yet, it is on the way. I can log the visit."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Measure and fit, day by day",
+     "texto": "Log the measuring visit and the install; ask what is on today.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Measure at Ines's Tuesday at 10",
+      "zymplo": "Done, Tuesday at 10. I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balance on every pane",
+     "texto": "Know who owes, what is overdue and mark what came in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much is left to collect?",
+      "zymplo": "Here is what is pending by client."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your electronic invoice",
+     "texto": "Prepare and issue your invoice where it is already enabled, depending on your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Pablo's mirror",
+      "zymplo": "If your country is enabled, I will check the details with you before issuing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Sheets and offcuts, on the way",
+     "texto": "Stock control for glass and profiles is not available yet.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many glass sheets do I have left?",
+      "zymplo": "Stock is on the way. For now I can record what you buy."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Work order per job",
+     "texto": "On the way: follow an order from measuring to fitting."
+    },
+    {
+     "titulo": "Your showcase",
+     "texto": "On the way: a page with your work and the glass types you offer."
+    },
+    {
+     "titulo": "Install route",
+     "texto": "On the way: ordering the day's stops so you do not backtrack."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work out cuts and clearances?",
+     "r": "No. You keep doing that as today; Zymplo handles calendar, tasks and payments."
+    },
+    {
+     "p": "Does it tell the client the glass arrived?",
+     "r": "No. It reminds you on the date you logged, and you message them."
+    },
+    {
+     "p": "Can I issue invoices?",
+     "r": "Yes, in countries where it is already enabled. If yours is not one, not yet."
+    }
+   ],
+   "cta": "Log your next pane on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Mamparas, espejos y ventanas: anotá visitas, pedidos al proveedor y cobros por WhatsApp.",
+  "dolores": [
+   {
+    "texto": "Si no pedís a tiempo, el cliente sigue con la ducha sin mampara y te llama todos los días."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {},
+   {
+    "texto": "En la app tenés la lista de quienes te venden vidrio, perfiles y herrajes.",
+    "ejemplo": {
+     "zymplo": "La lista la encontrás en la app, en proveedores."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé el presupuesto de la mampara de Inés"
+    }
+   },
+   {
+    "texto": "Anotás la visita para medir y la instalación; preguntás qué hay hoy."
+   },
+   {
+    "texto": "Sabés quién debe, qué está vencido y marcás lo cobrado."
+   },
+   {
+    "ejemplo": {
+     "persona": "Facturá el espejo de Pablo",
+     "zymplo": "Si tu país está habilitado, reviso los datos con vos antes de emitir."
+    }
+   },
+   {}
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "En camino: una página con los trabajos y tipos de vidrio que ofrecés."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Eso lo seguís haciendo como hoy; Zymplo lleva agenda, tareas y cobros."
+   },
+   {
+    "r": "No. Te avisa a vos según la fecha que anotaste, y vos le escribís."
+   },
+   {}
+  ],
+  "cta": "Anotá tu próximo vidrio por WhatsApp"
+ }
+}

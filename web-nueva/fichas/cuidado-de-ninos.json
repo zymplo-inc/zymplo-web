@@ -1,0 +1,386 @@
+{
+ "id": "cuidado-de-ninos",
+ "textos": {
+  "es": {
+   "persona": "niñera o niñero",
+   "titulo": "Tus turnos de cuidado y tus horas cobradas, sin dudas",
+   "bajada": "Para quien cuida chicos en casas de familia: cada turno anotado, cada pago claro y lo importante de cada niño a mano.",
+   "dolores": [
+    {
+     "titulo": "Pedidos de último momento",
+     "texto": "Una familia escribe de noche, dices que sí y después descubres que ya tenías otra casa."
+    },
+    {
+     "titulo": "Horas que no coinciden",
+     "texto": "Llegaste antes, se quedaron más tarde, y al pagar cada uno recuerda otra cosa."
+    },
+    {
+     "titulo": "Alergias y rutinas sueltas",
+     "texto": "El dato de la siesta o de lo que no puede comer queda perdido en un chat largo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Cada turno en tu agenda",
+     "texto": "Un audio al confirmar y ves si ya tienes ocupado ese momento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Con la familia Ferreira el viernes desde las siete de la noche.",
+      "zymplo": "Anotado el viernes a las siete con los Ferreira. No tenías nada ahí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso antes de salir",
+     "texto": "El recordatorio te llega a ti para no olvidar el turno ni lo que prometiste llevar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame llevar los juegos de mesa el viernes.",
+      "zymplo": "Hecho. Te aviso el viernes para que no los olvides."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Lo que falta cobrar",
+     "texto": "Cada familia con su saldo y el mensaje listo para que lo mandes tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué familia me debe?",
+      "zymplo": "La familia Ríos tiene el turno del sábado pendiente. ¿Armo el mensaje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto ganaste cuidando",
+     "texto": "Sumas lo que entró en el mes y lo que gastaste en traslados o materiales.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "Te muestro lo que confirmaste como cobrado y lo gastado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo importante de cada niño",
+     "texto": "Alergias, horarios de sueño y contactos en la historia de la familia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Olivia no come frutos secos y duerme a las nueve.",
+      "zymplo": "Guardado en la ficha de la familia de Olivia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Autorizaciones y contactos",
+     "texto": "La nota de retiro o el permiso médico guardados donde se encuentran rápido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la foto del permiso de Olivia.",
+      "zymplo": "Guardada con los documentos de la familia."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Recomendaciones de familias",
+     "texto": "En camino: que las familias dejen su opinión y otras la vean."
+    },
+    {
+     "titulo": "Pedidos desde un enlace",
+     "texto": "En camino: la familia elige entre tus horarios libres."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Las familias tienen que registrarse en algo?",
+     "r": "No. Tú anotas todo y ellas solo reciben lo que les mandes."
+    },
+    {
+     "p": "¿Me ayuda a conseguir familias nuevas?",
+     "r": "No es un directorio. Sí guarda quién te preguntó y de dónde vino."
+    },
+    {
+     "p": "¿Es seguro anotar datos de los chicos?",
+     "r": "Quedan en tu cuenta. Anota solo lo necesario para cuidarlos y pide permiso a la familia."
+    }
+   ],
+   "cta": "Ordenar mis turnos"
+  },
+  "pt": {
+   "persona": "babá",
+   "titulo": "Seus horários de cuidado e suas horas pagas sem dúvida",
+   "bajada": "Pra quem cuida de criança na casa das famílias: cada turno anotado, pagamento claro e o essencial de cada criança à mão.",
+   "dolores": [
+    {
+     "titulo": "Pedido de última hora",
+     "texto": "A família chama à noite, você aceita e depois descobre que já tinha outra casa."
+    },
+    {
+     "titulo": "Hora que não bate",
+     "texto": "Você chegou antes, eles atrasaram, e na hora de pagar cada um lembra diferente."
+    },
+    {
+     "titulo": "Alergia e rotina soltas",
+     "texto": "A hora da soneca ou o que não pode comer some no meio de uma conversa enorme."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Cada turno na agenda",
+     "texto": "Um áudio na hora de confirmar e você vê se aquele horário já está ocupado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Com a família Ferreira sexta a partir das sete da noite.",
+      "zymplo": "Anotado sexta às sete com os Ferreira. Estava livre."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso antes de sair",
+     "texto": "O lembrete chega pra você, pra não esquecer o turno nem o que prometeu levar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de levar os jogos na sexta.",
+      "zymplo": "Combinado. Te aviso sexta pra não esquecer."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "O que falta receber",
+     "texto": "Cada família com o saldo e a mensagem pronta pra você mandar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que família tá me devendo?",
+      "zymplo": "Os Ríos têm o turno de sábado em aberto. Monto a mensagem?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto você ganhou cuidando",
+     "texto": "Você soma o que entrou no mês e o que gastou com transporte ou material.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou este mês?",
+      "zymplo": "Te mostro o que você confirmou como recebido e o que gastou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O essencial de cada criança",
+     "texto": "Alergia, sono e contatos na história da família.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Olívia não come castanha e dorme às nove.",
+      "zymplo": "Guardei na ficha da família da Olívia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Autorizações e contatos",
+     "texto": "Bilhete de retirada ou orientação médica guardados pra achar rápido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a foto da autorização da Olívia.",
+      "zymplo": "Guardada nos documentos da família."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Recomendação das famílias",
+     "texto": "Em breve: as famílias deixando opinião e outras vendo."
+    },
+    {
+     "titulo": "Pedido por link",
+     "texto": "Em breve: a família escolhe entre seus horários livres."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "A família precisa se cadastrar?",
+     "r": "Não. Você anota tudo e ela só recebe o que você mandar."
+    },
+    {
+     "p": "Ele arruma família nova pra mim?",
+     "r": "Não é um catálogo de babás. Ele guarda quem perguntou e de onde veio."
+    },
+    {
+     "p": "É tranquilo anotar dado de criança?",
+     "r": "Fica na sua conta. Anote só o necessário pra cuidar e peça permissão à família."
+    }
+   ],
+   "cta": "Organizar meus turnos"
+  },
+  "en": {
+   "persona": "babysitter or nanny",
+   "titulo": "Your babysitting shifts and paid hours, with no doubts",
+   "bajada": "For people caring for children in family homes: every shift noted, pay clear and each child's essentials at hand.",
+   "dolores": [
+    {
+     "titulo": "Last minute requests",
+     "texto": "A family writes at night, you say yes and then find you had another home booked."
+    },
+    {
+     "titulo": "Hours that do not match",
+     "texto": "You arrived early, they came home late, and at pay time each remembers differently."
+    },
+    {
+     "titulo": "Allergies and routines lost",
+     "texto": "Nap time or what they cannot eat sinks somewhere in a long chat."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Each shift in your calendar",
+     "texto": "One voice note as you confirm and you see if that time is taken.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "With the Ferreira family Friday from seven in the evening.",
+      "zymplo": "Noted Friday at seven with the Ferreiras. That was free."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Heads up before you go",
+     "texto": "The reminder comes to you, so the shift and what you promised to bring stay in mind.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to bring the board games on Friday.",
+      "zymplo": "Sure. I'll remind you Friday so you don't forget."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "What is still unpaid",
+     "texto": "Each family's balance and a message ready for you to send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which family owes me?",
+      "zymplo": "The Rios family has Saturday's shift pending. Shall I draft the message?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What you earned",
+     "texto": "Add up what came in this month and what you spent on travel or supplies.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in this month?",
+      "zymplo": "Here is what you confirmed as paid and what you spent."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each child's essentials",
+     "texto": "Allergies, sleep times and contacts in the family history.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Olivia can't have nuts and sleeps at nine.",
+      "zymplo": "Saved on Olivia's family record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Permissions and contacts",
+     "texto": "Pick up notes or medical consent kept where you find them fast.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the photo of Olivia's permission slip.",
+      "zymplo": "Saved with the family documents."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reviews from families",
+     "texto": "Coming: families leave feedback that others can see."
+    },
+    {
+     "titulo": "Requests from a link",
+     "texto": "Coming: families choose from your free times."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Do families need to sign up?",
+     "r": "No. You note everything and they only get what you send."
+    },
+    {
+     "p": "Will it find me new families?",
+     "r": "It is not a sitter directory. It keeps who asked and where they came from."
+    },
+    {
+     "p": "Is it safe to note children's details?",
+     "r": "They stay in your account. Note only what care requires and ask the family first."
+    }
+   ],
+   "cta": "Organize my shifts"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Una familia escribe de noche, decís que sí y después descubrís que ya tenías otra casa."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Un audio al confirmar y ves si ya tenés ocupado ese momento."
+   },
+   {
+    "texto": "El recordatorio te llega a vos para no olvidar el turno ni lo que prometiste llevar.",
+    "ejemplo": {
+     "persona": "Recordame llevar los juegos de mesa el viernes."
+    }
+   },
+   {
+    "texto": "Cada familia con su saldo y el mensaje listo para que lo mandes vos."
+   },
+   {
+    "texto": "Sumás lo que entró en el mes y lo que gastaste en traslados o materiales."
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que Olivia no come frutos secos y duerme a las nueve."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá la foto del permiso de Olivia."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Vos anotás todo y ellas solo reciben lo que les mandes."
+   },
+   {},
+   {
+    "r": "Quedan en tu cuenta. Anotá solo lo necesario para cuidarlos y pedí permiso a la familia."
+   }
+  ]
+ }
+}

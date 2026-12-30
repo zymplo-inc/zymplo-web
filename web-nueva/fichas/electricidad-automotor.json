@@ -1,0 +1,440 @@
+{
+ "id": "electricidad-automotor",
+ "textos": {
+  "es": {
+   "persona": "electricista automotor",
+   "titulo": "Baterías, alternadores y arranques sin perder la cuenta",
+   "bajada": "Para electricistas automotores que van de un diagnóstico a otro y necesitan anotar lo fiado, lo comprado y lo hecho sin soltar el tester.",
+   "dolores": [
+    {
+     "titulo": "Baterías fiadas",
+     "texto": "Entregas la batería con la promesa de pago y a las semanas no sabes quién falta."
+    },
+    {
+     "titulo": "Compras de último momento",
+     "texto": "Fusibles, fichas, cables y relés que salen de tu bolsillo sin quedar anotados."
+    },
+    {
+     "titulo": "Autos que vuelven",
+     "texto": "\"Me dejó otra vez\" y no recuerdas si revisaste el alternador o solo cambiaste el borne."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Revisiones y autos que entran",
+     "texto": "Anota por audio quién viene, a qué hora y con qué falla.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota mañana a las 10 el Corsa de Diego, no arranca en frío.",
+      "zymplo": "Quedó: mañana a las 10, Corsa de Diego, no arranca en frío."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo que cada uno quedó debiendo",
+     "texto": "Registra el saldo pendiente y pregúntalo cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me debe el taxista Omar?",
+      "zymplo": "Omar tiene pendiente la batería y la mano de obra del arranque."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Repuestos eléctricos comprados",
+     "texto": "Cada compra queda registrada apenas sales del negocio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré relés, fusibles y cable para el Corsa.",
+      "zymplo": "Compra registrada: relés, fusibles y cable."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que ya le hiciste al auto de cada uno",
+     "texto": "Pregunta por el cliente y mira lo registrado con él.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué hay de Silvia y su camioneta?",
+      "zymplo": "Silvia: cambio de alternador cobrado y un compromiso para revisar luces."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu factura desde el chat",
+     "texto": "Emite tu factura o nota según tu país, cuando el cliente la pida.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la factura de la instalación de Diego.",
+      "zymplo": "Tengo los datos de Diego. ¿Confirmas que la emita?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Órdenes de trabajo, en camino",
+     "texto": "Pronto vas a poder abrir una orden por auto con la falla y lo que se hizo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Abre orden para el Corsa: luces del tablero.",
+      "zymplo": "Cuando esté disponible, la orden va a juntar falla, repuestos y estado del trabajo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuestos, en camino",
+     "texto": "Pronto vas a poder armar el costo de un arranque o un alternador y mandarlo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma presupuesto del motor de arranque para Omar.",
+      "zymplo": "Todavía no está: pronto vas a poder revisarlo y enviarlo desde acá."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de fusibles y relés",
+     "texto": "En camino: saber qué te queda en los cajones antes de salir a comprar."
+    },
+    {
+     "titulo": "Cuentas del mes",
+     "texto": "En camino: tus movimientos ordenados para tu contador."
+    },
+    {
+     "titulo": "Comisiones de tu ayudante",
+     "texto": "En camino: calcular lo que le toca por trabajo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve si trabajo solo, sin oficina?",
+     "r": "Sí, alcanza con tu WhatsApp. Mandas audios desde el taller o el auto del cliente."
+    },
+    {
+     "p": "¿Anota un cobro sin que yo lo confirme?",
+     "r": "No. Antes de anotarlo te pregunta, y así no se cuela un error."
+    },
+    {
+     "p": "¿Puedo sacar mis datos después?",
+     "r": "Sí, puedes exportarlos desde la app."
+    }
+   ],
+   "cta": "Anotar mi taller eléctrico por WhatsApp"
+  },
+  "pt": {
+   "persona": "eletricista automotivo",
+   "titulo": "Bateria, alternador e motor de arranque sem perder a conta",
+   "bajada": "Para o eletricista automotivo que pula de um diagnóstico pro outro e precisa anotar fiado, compra e serviço sem largar o multímetro.",
+   "dolores": [
+    {
+     "titulo": "Bateria no fiado",
+     "texto": "Você entrega a bateria na promessa e semanas depois não sabe quem falta."
+    },
+    {
+     "titulo": "Compra de última hora",
+     "texto": "Fusível, terminal, fio e relé saindo do bolso sem ficar anotado."
+    },
+    {
+     "titulo": "Carro que volta",
+     "texto": "\"Me deixou na mão de novo\" e você não lembra se viu o alternador ou só trocou o terminal."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Carros que vão chegar",
+     "texto": "Anote por áudio quem vem, a que horas e com qual defeito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota amanhã às 10 o Corsa do Diego, não pega frio.",
+      "zymplo": "Ficou: amanhã às 10, Corsa do Diego, não pega frio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Quanto cada um ficou devendo",
+     "texto": "Registre o saldo em aberto e pergunte quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto o Omar do táxi me deve?",
+      "zymplo": "O Omar tem em aberto a bateria e a mão de obra do motor de arranque."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Peças elétricas compradas",
+     "texto": "Cada compra fica registrada assim que você sai da loja.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei relé, fusível e fio pro Corsa.",
+      "zymplo": "Compra registrada: relé, fusível e fio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que você já fez no carro de cada um",
+     "texto": "Pergunte pelo cliente e veja o que foi registrado com ele.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tem da Silvia e a picape dela?",
+      "zymplo": "Silvia: troca do alternador paga e um compromisso pra revisar as luzes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota pelo chat",
+     "texto": "Emita sua nota dependendo do seu país, quando o cliente pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota da instalação do Diego.",
+      "zymplo": "Já tenho os dados do Diego. Posso emitir?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordem de serviço, em breve",
+     "texto": "Em breve você vai abrir uma ordem por carro com o defeito e o que foi feito.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Abre ordem pro Corsa: luz do painel.",
+      "zymplo": "Quando estiver disponível, a ordem vai juntar defeito, peças e andamento."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento, em breve",
+     "texto": "Em breve você vai montar o valor de um motor de arranque ou alternador e mandar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta orçamento do motor de arranque pro Omar.",
+      "zymplo": "Ainda não dá: em breve você vai revisar e enviar por aqui."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque de fusível e relé",
+     "texto": "Em breve: saber o que sobrou na gaveta antes de sair pra comprar."
+    },
+    {
+     "titulo": "Contas do mês",
+     "texto": "Em breve: seus lançamentos organizados pro contador."
+    },
+    {
+     "titulo": "Comissão do ajudante",
+     "texto": "Em breve: calcular a parte dele por serviço."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra quem trabalha sozinho?",
+     "r": "Serve, só precisa do seu WhatsApp. Dá pra mandar áudio de qualquer canto da oficina."
+    },
+    {
+     "p": "Ele anota cobrança sem eu confirmar?",
+     "r": "Não. Antes de anotar ele pergunta, assim não entra nada errado."
+    },
+    {
+     "p": "Posso tirar meus dados depois?",
+     "r": "Pode, dá pra exportar pelo app."
+    }
+   ],
+   "cta": "Anotar minha elétrica no WhatsApp"
+  },
+  "en": {
+   "persona": "auto electrician",
+   "titulo": "Batteries, alternators and starters without losing track",
+   "bajada": "For auto electricians jumping between diagnoses who need to log what's on credit, what they bought and what they fixed without dropping the meter.",
+   "dolores": [
+    {
+     "titulo": "Batteries on credit",
+     "texto": "You fit the battery on a promise and weeks later can't tell who still owes."
+    },
+    {
+     "titulo": "Last-minute parts",
+     "texto": "Fuses, connectors, wire and relays come out of your pocket and never get written down."
+    },
+    {
+     "titulo": "Cars that come back",
+     "texto": "\"It left me stranded again\" and you can't recall if you checked the alternator or just swapped a terminal."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Cars coming in",
+     "texto": "Voice-note who is coming, when and with what fault.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put Diego's sedan tomorrow at 10, won't start cold.",
+      "zymplo": "Saved: tomorrow at 10, Diego's sedan, cold start issue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "What each customer still owes",
+     "texto": "Keep the open balance and ask about it any time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What does Omar the cabbie owe me?",
+      "zymplo": "Omar still owes for the battery and the starter labor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Electrical parts you bought",
+     "texto": "Each purchase gets logged as soon as you leave the counter.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought relays, fuses and wire for Diego's car.",
+      "zymplo": "Purchase logged: relays, fuses and wire."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What you've done on each owner's car",
+     "texto": "Ask about the customer and see what's logged with them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What's on file for Sylvia and her truck?",
+      "zymplo": "Sylvia: alternator swap paid, plus an appointment to check the lights."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your invoice from chat",
+     "texto": "Issue your invoice, where available in your country, when the customer asks.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the invoice for Diego's install.",
+      "zymplo": "I have Diego's details. Want me to issue it?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Work orders, coming soon",
+     "texto": "Soon you'll be able to open one order per car with the fault and the work done.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Open an order for Diego's sedan: dash lights.",
+      "zymplo": "Once available, the order will hold the fault, parts and job status."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Quotes, coming soon",
+     "texto": "Soon you'll be able to price a starter or alternator job and send it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put together a starter quote for Omar.",
+      "zymplo": "Not ready yet: soon you'll review and send it from here."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Fuse and relay stock",
+     "texto": "Coming soon: know what's left in the drawers before a parts run."
+    },
+    {
+     "titulo": "Monthly books",
+     "texto": "Coming soon: your entries tidied up for your accountant."
+    },
+    {
+     "titulo": "Helper's commission",
+     "texto": "Coming soon: work out their share per job."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work if I work alone?",
+     "r": "Yes, your WhatsApp is enough. Send voice notes from anywhere in the shop."
+    },
+    {
+     "p": "Will it log a charge without asking?",
+     "r": "No. It asks before saving, so mistakes don't slip in."
+    },
+    {
+     "p": "Can I take my data with me?",
+     "r": "Yes, you can export it from the app."
+    }
+   ],
+   "cta": "Log my electrical jobs on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Entregás la batería con la promesa de pago y a las semanas no sabés quién falta."
+   },
+   {},
+   {
+    "texto": "\"Me dejó otra vez\" y no recordás si revisaste el alternador o solo cambiaste el borne."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá por audio quién viene, a qué hora y con qué falla.",
+    "ejemplo": {
+     "persona": "Anotá mañana a las 10 el Corsa de Diego, no arranca en frío."
+    }
+   },
+   {
+    "texto": "Registrá el saldo pendiente y preguntalo cuando quieras."
+   },
+   {
+    "texto": "Cada compra queda registrada apenas salís del negocio."
+   },
+   {
+    "texto": "Preguntá por el cliente y mirá lo registrado con él."
+   },
+   {
+    "texto": "Emití tu factura o nota según tu país, cuando el cliente la pida.",
+    "ejemplo": {
+     "persona": "Hacé la factura de la instalación de Diego.",
+     "zymplo": "Tengo los datos de Diego. ¿Confirmás que la emita?"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí orden para el Corsa: luces del tablero."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá presupuesto del motor de arranque para Omar."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Sí, alcanza con tu WhatsApp. Mandás audios desde el taller o el auto del cliente."
+   },
+   {},
+   {
+    "r": "Sí, podés exportarlos desde la app."
+   }
+  ]
+ }
+}

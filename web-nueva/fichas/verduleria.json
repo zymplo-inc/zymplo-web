@@ -1,0 +1,396 @@
+{
+ "id": "verduleria",
+ "textos": {
+  "es": {
+   "persona": "verdulero",
+   "titulo": "Que la fruta madure en el puesto y no en las cuentas",
+   "bajada": "Para verdulerías: lo que compraste en el mercado, lo que vendiste y el fiado, dicho por audio entre cajón y cajón.",
+   "dolores": [
+    {
+     "titulo": "Cajones que se pasan",
+     "texto": "Tomates y bananas que no salen a tiempo y se tiran sin que sepas cuánto costaron."
+    },
+    {
+     "titulo": "Madrugada en el mercado",
+     "texto": "Compras con efectivo, sin papel claro, y después no sabes si ganaste."
+    },
+    {
+     "titulo": "Fiado chiquito",
+     "texto": "Unas verduras para la sopa que se pagan mañana, y mañana son muchas."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que dejó el día",
+     "texto": "Entradas y salidas en un resumen, con la merma que quieras anotar como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo me fue hoy?",
+      "zymplo": "Te muestro lo que entró y lo que gastaste hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "La compra del mercado",
+     "texto": "Un audio o la foto del comprobante al volver.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré un cajón de tomates y uno de papas",
+      "zymplo": "Anoto las compras con los importes que me dijiste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Lo vendido",
+     "texto": "Dictas lo que cobraste y lo consultas después. No descuenta stock.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí las verduras para el comedor, pagaron",
+      "zymplo": "¿Lo anoto como cobro del comedor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado claro",
+     "texto": "Quién debe y lo que va pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que doña Carmen lleva verduras fiadas",
+      "zymplo": "Anotado en la cuenta de doña Carmen."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Con las manos sucias",
+     "texto": "Basta un audio por WhatsApp para anotar todo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Julián me pagó lo de la semana",
+      "zymplo": "¿Confirmo el pago de Julián antes de anotarlo?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no se te pase el mercado",
+     "texto": "Recordatorios para ti, también repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame ir al mercado los lunes y jueves",
+      "zymplo": "Hecho. Te aviso esos días."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: balanza",
+     "texto": "Vas a poder vender por peso y que quede anotado."
+    },
+    {
+     "titulo": "En camino: stock",
+     "texto": "Vas a saber qué te queda en el puesto."
+    },
+    {
+     "titulo": "En camino: vencimientos",
+     "texto": "Vas a saber qué conviene sacar primero."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para vender por kilo?",
+     "r": "La balanza todavía no está. Hoy anotas lo cobrado."
+    },
+    {
+     "p": "¿Me dice qué está por pasarse?",
+     "r": "Aún no. El aviso de vencimientos está en camino. Puedes crear un recordatorio."
+    },
+    {
+     "p": "¿Puedo usarlo sin escribir?",
+     "r": "Sí. Mandas audios por WhatsApp."
+    }
+   ],
+   "cta": "Anotar mi venta"
+  },
+  "pt": {
+   "persona": "verdureiro",
+   "titulo": "A fruta madura na banca, não nas suas contas",
+   "bajada": "Pra hortifrutis: o que comprou na feira, o que vendeu e o fiado, falado por áudio entre uma caixa e outra.",
+   "dolores": [
+    {
+     "titulo": "Caixa passando do ponto",
+     "texto": "Tomate e banana que não saem a tempo vão fora sem você saber quanto custaram."
+    },
+    {
+     "titulo": "Madrugada no atacado",
+     "texto": "Compra em dinheiro, sem papel claro, e depois não se sabe se deu lucro."
+    },
+    {
+     "titulo": "Fiado miúdo",
+     "texto": "Um punhado de verdura pra sopa que se paga amanhã, e amanhã viram muitos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "O que o dia deixou",
+     "texto": "Entradas e saídas num resumo, com a perda que quiser anotar como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como foi hoje?",
+      "zymplo": "Mostro o que entrou e o que você gastou hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "A compra do atacado",
+     "texto": "Um áudio ou a foto do comprovante na volta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei uma caixa de tomate e uma de batata",
+      "zymplo": "Anoto as compras com os valores que você disse."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "O que vendeu",
+     "texto": "Você fala o que recebeu e consulta depois. Não baixa estoque.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi as verduras pro refeitório, pagaram",
+      "zymplo": "Anoto como recebimento do refeitório?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado claro",
+     "texto": "Quem deve e o que vai pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a dona Carmen levou verdura fiado",
+      "zymplo": "Anotado na conta da dona Carmen."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Com a mão suja",
+     "texto": "Um áudio no WhatsApp anota tudo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que o Julio pagou a semana",
+      "zymplo": "Confirmo o pagamento do Julio antes de anotar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "A feira não escapa",
+     "texto": "Lembretes pra você, inclusive repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de ir ao atacado segunda e quinta",
+      "zymplo": "Feito. Aviso nesses dias."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: balança",
+     "texto": "Você vai poder vender por quilo e ficar anotado."
+    },
+    {
+     "titulo": "Chegando: estoque",
+     "texto": "Você vai saber o que sobrou na banca."
+    },
+    {
+     "titulo": "Chegando: validade",
+     "texto": "Você vai saber o que tirar primeiro."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra vender por quilo?",
+     "r": "A balança ainda não está. Hoje você anota o que recebeu."
+    },
+    {
+     "p": "Me diz o que está passando?",
+     "r": "Ainda não. O aviso de validade está a caminho. Dá pra criar um lembrete."
+    },
+    {
+     "p": "Dá pra usar sem escrever?",
+     "r": "Sim. Você manda áudio no WhatsApp."
+    }
+   ],
+   "cta": "Anotar minha venda"
+  },
+  "en": {
+   "persona": "greengrocer",
+   "titulo": "Let the fruit ripen at your stall, not in your books",
+   "bajada": "For produce shops: what you bought at market, what you sold and tabs, spoken by voice note between crates.",
+   "dolores": [
+    {
+     "titulo": "Crates going soft",
+     "texto": "Tomatoes and bananas that miss their moment go in the bin and you never see the cost."
+    },
+    {
+     "titulo": "Dawn at the wholesale market",
+     "texto": "Cash purchases with no clear paper, and later you cannot tell if you earned."
+    },
+    {
+     "titulo": "Tiny tabs",
+     "texto": "A few greens for soup, to be paid tomorrow, and tomorrow they add up."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "What the day left",
+     "texto": "Money in and out in one summary, with any waste you want to log as cost.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did today go?",
+      "zymplo": "Here is what came in and what you spent today."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "The market run",
+     "texto": "A voice note or receipt photo when you get back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought a crate of tomatoes and one of potatoes",
+      "zymplo": "Logging the purchases with the amounts you told me."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "What you sold",
+     "texto": "Say what you were paid and look it up later. It does not deduct stock.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sold the canteen their greens, they paid",
+      "zymplo": "Shall I log it as a payment from the canteen?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Clear tabs",
+     "texto": "Who owes and what they keep paying.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Carmen took greens on tab",
+      "zymplo": "Added to Carmen's account."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Dirty hands",
+     "texto": "One WhatsApp voice note logs it all.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Julian paid for the week",
+      "zymplo": "Shall I confirm Julian's payment before logging it?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Market day not missed",
+     "texto": "Reminders for you, repeating too.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to go to market Mondays and Thursdays",
+      "zymplo": "Done. I will alert you those days."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: scales",
+     "texto": "You will be able to sell by weight and have it logged."
+    },
+    {
+     "titulo": "Coming: stock",
+     "texto": "You will know what is left at the stall."
+    },
+    {
+     "titulo": "Coming: expiry",
+     "texto": "You will know what to move first."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I sell by the kilo?",
+     "r": "Scales are not there yet. Today you log what you were paid."
+    },
+    {
+     "p": "Does it say what is going off?",
+     "r": "Not yet. Expiry alerts are coming. You can set a reminder."
+    },
+    {
+     "p": "Can I use it without typing?",
+     "r": "Yes. Send voice notes on WhatsApp."
+    }
+   ],
+   "cta": "Log my sale"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Comprás con efectivo, sin papel claro, y después no sabés si ganaste."
+   },
+   {}
+  ],
+  "resuelve": [
+   {},
+   {},
+   {
+    "texto": "Dictás lo que cobraste y lo consultás después. No descuenta stock."
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que doña Carmen lleva verduras fiadas"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que Julián me pagó lo de la semana"
+    }
+   },
+   {
+    "texto": "Recordatorios para vos, también repetidos.",
+    "ejemplo": {
+     "persona": "Recordame ir al mercado los lunes y jueves"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "La balanza todavía no está. Hoy anotás lo cobrado."
+   },
+   {
+    "r": "Aún no. El aviso de vencimientos está en camino. Podés crear un recordatorio."
+   },
+   {
+    "r": "Sí. Mandás audios por WhatsApp."
+   }
+  ]
+ }
+}

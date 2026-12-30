@@ -1,0 +1,440 @@
+{
+ "id": "alarmas-y-camaras",
+ "textos": {
+  "es": {
+   "persona": "instalador de alarmas y cámaras",
+   "titulo": "Cámaras instaladas, abonos bajo control",
+   "bajada": "Instalaciones, visitas técnicas y cobros mensuales anotados por WhatsApp, para saber a quién te falta atender.",
+   "dolores": [
+    {
+     "titulo": "El abono que nadie revisa",
+     "texto": "Cobras el servicio cada mes y algún cliente lleva varios sin pagar sin que lo notes."
+    },
+    {
+     "titulo": "La cámara que se apagó",
+     "texto": "Te llaman de noche, prometes pasar y la visita queda solo en tu cabeza."
+    },
+    {
+     "titulo": "El equipo que instalaste",
+     "texto": "Meses después preguntan qué les pusiste y cuánto costó."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Abonos al día",
+     "texto": "Sabes quién está atrasado y cuánto, y marcas lo que ya entró.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién está atrasado con el abono?",
+      "zymplo": "Te muestro los vencidos por cliente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso mensual para ti",
+     "texto": "Un aviso que se repite cada mes para revisar cobros o hacer un control.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cada mes revisar los abonos",
+      "zymplo": "Listo, te aviso cada mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Instalaciones y visitas",
+     "texto": "Anotas cada trabajo con hora y te avisa antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Revisar cámaras de la tienda de Rosa mañana a las 8",
+      "zymplo": "Anotado para mañana a las 8."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada cliente",
+     "texto": "Guarda sus datos y los encuentras en el momento de la llamada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Busca a Rosa",
+      "zymplo": "Aquí están los datos de Rosa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Acta de instalación, en camino",
+     "texto": "La orden con equipos, pruebas y cierre todavía no está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el acta de lo de Rosa",
+      "zymplo": "Las órdenes están en camino. Puedo anotar la tarea."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interesados de tus anuncios",
+     "texto": "En la app, los contactos que llegan de tus anuncios quedan anotados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo los que escribieron por el anuncio?",
+      "zymplo": "Están en la app, anotados como interesados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo del abono",
+     "texto": "Le envías el recibo por WhatsApp o correo cuando lo pidas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo para Rosa por el mes",
+      "zymplo": "¿Me confirmas el monto? Lo preparo y se lo envío."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cobro de abonos repetido",
+     "texto": "En camino: armar el cobro mensual de cada cliente sin rehacerlo."
+    },
+    {
+     "titulo": "Ubicación del técnico",
+     "texto": "En camino: saber dónde está quien sale a la visita."
+    },
+    {
+     "titulo": "Cámaras y sensores",
+     "texto": "En camino: controlar el stock de tus equipos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Monitorea las alarmas?",
+     "r": "No. Zymplo te ayuda con clientes, agenda y cobros; no vigila equipos."
+    },
+    {
+     "p": "¿Cobra el abono automáticamente?",
+     "r": "No todavía. Ves quién debe y preparas el cobro; tú lo envías."
+    },
+    {
+     "p": "¿Puedo anotar los equipos que puse?",
+     "r": "Puedes dejarlo como tarea o nota del trabajo; la orden de instalación está en camino."
+    }
+   ],
+   "cta": "Controla tus abonos desde WhatsApp"
+  },
+  "pt": {
+   "persona": "instalador de alarmes e câmeras",
+   "titulo": "Câmeras instaladas, mensalidades em dia",
+   "bajada": "Instalações, visitas técnicas e mensalidades anotadas pelo WhatsApp, para saber quem falta atender.",
+   "dolores": [
+    {
+     "titulo": "Mensalidade que ninguém olha",
+     "texto": "Você cobra o serviço todo mês e algum cliente acumula atrasos sem você notar."
+    },
+    {
+     "titulo": "A câmera que apagou",
+     "texto": "Ligam à noite, você promete passar e a visita fica só na cabeça."
+    },
+    {
+     "titulo": "O que você instalou",
+     "texto": "Meses depois perguntam o que foi colocado e quanto custou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Mensalidades em dia",
+     "texto": "Saiba quem está atrasado e quanto, e marque o que já entrou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem está atrasado na mensalidade?",
+      "zymplo": "Te mostro os vencidos por cliente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembrete mensal para você",
+     "texto": "Um aviso que se repete todo mês para revisar cobranças ou fazer uma checagem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra todo mês de revisar as mensalidades",
+      "zymplo": "Pronto, te aviso todo mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Instalações e visitas",
+     "texto": "Anote cada serviço com hora e receba o aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Revisar as câmeras da loja da Rosa amanhã às 8",
+      "zymplo": "Anotado para amanhã às 8."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cadastro de cada cliente",
+     "texto": "Guarde os dados e ache na hora da ligação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Procura a Rosa",
+      "zymplo": "Aqui estão os dados da Rosa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Termo de instalação, a caminho",
+     "texto": "A ordem com equipamentos, testes e fechamento ainda não está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o termo da Rosa",
+      "zymplo": "As ordens estão a caminho. Posso anotar a tarefa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interessados dos anúncios",
+     "texto": "No app, os contatos vindos dos seus anúncios ficam anotados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo quem escreveu pelo anúncio?",
+      "zymplo": "Estão no app, anotados como interessados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo da mensalidade",
+     "texto": "Envie o recibo por WhatsApp ou e-mail quando pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo do mês para a Rosa",
+      "zymplo": "Me confirma o valor? Preparo e envio."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cobrança mensal repetida",
+     "texto": "A caminho: montar a mensalidade de cada cliente sem refazer."
+    },
+    {
+     "titulo": "Posição do técnico",
+     "texto": "A caminho: saber onde está quem saiu para a visita."
+    },
+    {
+     "titulo": "Câmeras e sensores",
+     "texto": "A caminho: controlar o estoque de equipamentos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Monitora os alarmes?",
+     "r": "Não. O Zymplo ajuda com clientes, agenda e cobranças; não vigia equipamentos."
+    },
+    {
+     "p": "Cobra a mensalidade automaticamente?",
+     "r": "Ainda não. Você vê quem deve e prepara a cobrança; quem envia é você."
+    },
+    {
+     "p": "Posso anotar o que instalei?",
+     "r": "Dá para deixar como tarefa ou nota do serviço; a ordem de instalação está a caminho."
+    }
+   ],
+   "cta": "Controle as mensalidades pelo WhatsApp"
+  },
+  "en": {
+   "persona": "alarm and camera installer",
+   "titulo": "Cameras fitted, monthly fees under control",
+   "bajada": "Installs, tech visits and monthly fees logged on WhatsApp, so you know who is still waiting.",
+   "dolores": [
+    {
+     "titulo": "Fees nobody checks",
+     "texto": "You bill monthly and some client is months behind before you notice."
+    },
+    {
+     "titulo": "The camera went dark",
+     "texto": "They call at night, you promise to drop by and the visit lives only in your head."
+    },
+    {
+     "titulo": "What you installed",
+     "texto": "Months later they ask what you fitted and what it cost."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Monthly fees up to date",
+     "texto": "Know who is behind and by how much, and mark what came in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who is behind on the monthly fee?",
+      "zymplo": "Here are the overdue ones by client."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Monthly nudge for you",
+     "texto": "A reminder that repeats every month to review fees or run a check.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me every month to review the fees",
+      "zymplo": "Done, I will remind you monthly."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Installs and visits",
+     "texto": "Log each job with a time and get a heads up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Check Rosa's shop cameras tomorrow at 8",
+      "zymplo": "Logged for tomorrow at 8."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A card per client",
+     "texto": "Save their details and find them the moment they call.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Find Rosa",
+      "zymplo": "Here are Rosa's details."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Install record, on the way",
+     "texto": "Orders with gear, tests and sign-off are not available yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the record for Rosa's job",
+      "zymplo": "Orders are on the way. I can add it as a task."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Enquiries from your ads",
+     "texto": "In the app, contacts coming from your ads are logged.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see people from the ad?",
+      "zymplo": "They are in the app, logged as prospects."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Monthly receipt",
+     "texto": "Send the receipt by WhatsApp or email when you ask.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "This month's receipt for Rosa",
+      "zymplo": "Can you confirm the amount? I will prepare and send it."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Repeating fee billing",
+     "texto": "On the way: set up each client's monthly charge without redoing it."
+    },
+    {
+     "titulo": "Technician location",
+     "texto": "On the way: knowing where the person on a visit is."
+    },
+    {
+     "titulo": "Cameras and sensors",
+     "texto": "On the way: keeping stock of your gear."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it monitor the alarms?",
+     "r": "No. Zymplo helps with clients, calendar and payments; it does not watch equipment."
+    },
+    {
+     "p": "Does it charge the monthly fee on its own?",
+     "r": "Not yet. You see who owes and prepare the request; you send it."
+    },
+    {
+     "p": "Can I note what I installed?",
+     "r": "You can keep it as a task or job note; install orders are on the way."
+    }
+   ],
+   "cta": "Keep your monthly fees on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Cobrás el servicio cada mes y algún cliente lleva varios sin pagar sin que lo notes."
+   },
+   {
+    "texto": "Te llaman de noche, prometés pasar y la visita queda solo en tu cabeza."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Sabés quién está atrasado y cuánto, y marcás lo que ya entró."
+   },
+   {
+    "titulo": "Aviso mensual para vos",
+    "ejemplo": {
+     "persona": "Recordame cada mes revisar los abonos"
+    }
+   },
+   {
+    "texto": "Anotás cada trabajo con hora y te avisa antes."
+   },
+   {
+    "texto": "Guarda sus datos y los encontrás en el momento de la llamada.",
+    "ejemplo": {
+     "persona": "Buscá a Rosa",
+     "zymplo": "Acá están los datos de Rosa."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé el acta de lo de Rosa"
+    }
+   },
+   {},
+   {
+    "texto": "Le enviás el recibo por WhatsApp o correo cuando lo pidas.",
+    "ejemplo": {
+     "zymplo": "¿Me confirmás el monto? Lo preparo y se lo envío."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No todavía. Ves quién debe y preparás el cobro; vos lo enviás."
+   },
+   {
+    "r": "Podés dejarlo como tarea o nota del trabajo; la orden de instalación está en camino."
+   }
+  ],
+  "cta": "Controlá tus abonos desde WhatsApp"
+ }
+}

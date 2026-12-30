@@ -1,0 +1,438 @@
+{
+ "id": "dietetica",
+ "textos": {
+  "es": {
+   "persona": "quien atiende la dietética o el local naturista",
+   "titulo": "Fiado, compras y caja del local, sin libreta que se pierda",
+   "bajada": "Para la dietética de barrio: lo que debe cada vecino, lo que compraste a granel y cuánto entró en el mes, anotado desde el mostrador.",
+   "dolores": [
+    {
+     "titulo": "Fiado de confianza",
+     "texto": "Vecinas que se llevan yerba, frutos secos y \"te paso el viernes\"."
+    },
+    {
+     "titulo": "Compras a granel",
+     "texto": "Bolsas grandes a distintos proveedores, y no sabes en qué se fue la plata."
+    },
+    {
+     "titulo": "Un mes que no cierra",
+     "texto": "Se vende bien, pero al pagar el alquiler queda menos de lo que creías."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Cada vecina con su saldo",
+     "texto": "Anota lo que quedó debiendo y consulta cuánto es al volver.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La señora Alicia llevó nueces y paga el viernes",
+      "zymplo": "¿Anoto el saldo de Alicia? Dime el monto y confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus distribuidores",
+     "texto": "Harinas, semillas y cosmética natural, cada quien con su contacto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Granja Verde, me trae miel",
+      "zymplo": "Guardado Granja Verde."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lo que entra al local",
+     "texto": "Registra el pedido al recibirlo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Llegó miel y almendras de Granja Verde",
+      "zymplo": "Compra registrada. ¿Agregas el monto?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gasto contra ingreso",
+     "texto": "Anota alquiler y servicios y compara con las ventas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(foto de la boleta de luz)",
+      "zymplo": "¿La guardo como gasto de servicios?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "El total del día",
+     "texto": "Antes de bajar la persiana, di cuánto vendiste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota lo vendido de hoy",
+      "zymplo": "Dime el total y confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Venta en mostrador, en camino",
+     "texto": "Vas a poder cobrar y registrar cada producto en el momento.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Dos bolsas de avena y un frasco de miel",
+      "zymplo": "Venta armada. ¿Confirmas?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Lo que queda en estantes, en camino",
+     "texto": "Pronto vas a poder saber qué falta antes de abrir.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Qué está por acabarse?",
+      "zymplo": "Quedan pocas semillas de chía."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Premiar al fiel",
+     "texto": "En camino: reconocer a quien compra siempre."
+    },
+    {
+     "titulo": "Vender por internet",
+     "texto": "Pronto vas a poder mostrar tus productos en una vidriera en línea."
+    },
+    {
+     "titulo": "Peso y precio",
+     "texto": "En camino: que la balanza sume al registro."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo cobra el fiado solo?",
+     "r": "No. Lo anota y te muestra el saldo; el pago lo recibes tú."
+    },
+    {
+     "p": "¿Sirve si vendo suelto y por peso?",
+     "r": "Sí para anotar ventas y compras; la conexión con balanza está en camino."
+    },
+    {
+     "p": "¿Qué necesito para empezar?",
+     "r": "Un teléfono con WhatsApp."
+    }
+   ],
+   "cta": "Empieza tu cuaderno en WhatsApp"
+  },
+  "pt": {
+   "persona": "quem toca a loja de produtos naturais",
+   "titulo": "Fiado, compras e caixa da loja, sem caderno que some",
+   "bajada": "Pra loja de bairro: o que cada vizinha deve, o que você comprou a granel e quanto entrou no mês, anotado direto do balcão.",
+   "dolores": [
+    {
+     "titulo": "Fiado na confiança",
+     "texto": "Cliente leva castanha e chá e fala que acerta sexta."
+    },
+    {
+     "titulo": "Compra a granel",
+     "texto": "Saco grande de vários fornecedores, e você não sabe pra onde foi o dinheiro."
+    },
+    {
+     "titulo": "Mês que não fecha",
+     "texto": "Vende bem, mas depois do aluguel sobra menos do que achava."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Cada vizinha com seu saldo",
+     "texto": "Anote o que ficou devendo e consulte quando ela voltar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A dona Alice levou nozes e paga sexta",
+      "zymplo": "Anoto o saldo da Alice? Me fala o valor e confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Seus distribuidores",
+     "texto": "Farinhas, sementes e cosmético natural, cada um com o contato.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Granja Verde, que me traz mel",
+      "zymplo": "Granja Verde salva."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O que chega na loja",
+     "texto": "Registre o pedido assim que receber.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Chegou mel e amêndoa da Granja Verde",
+      "zymplo": "Compra registrada. Quer colocar o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gasto contra entrada",
+     "texto": "Anote aluguel e contas e compare com as vendas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(foto da conta de luz)",
+      "zymplo": "Guardo como gasto de contas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "O total do dia",
+     "texto": "Antes de baixar a porta, fale quanto vendeu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o que vendi hoje",
+      "zymplo": "Me fala o total e confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Venda no balcão, em breve",
+     "texto": "Você vai poder cobrar e registrar cada produto na hora.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Duas aveias e um pote de mel",
+      "zymplo": "Venda montada. Confirma?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "O que sobra na prateleira, em breve",
+     "texto": "Em breve você vai poder saber o que falta antes de abrir.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "O que está acabando?",
+      "zymplo": "Sobrou pouca chia."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Premiar o fiel",
+     "texto": "Em breve: reconhecer quem compra sempre."
+    },
+    {
+     "titulo": "Vender pela internet",
+     "texto": "Em breve você vai poder mostrar seus produtos numa vitrine on-line."
+    },
+    {
+     "titulo": "Peso e preço",
+     "texto": "Em breve: a balança entrando no registro."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo cobra o fiado sozinho?",
+     "r": "Não. Ele anota e mostra o saldo; quem recebe é você."
+    },
+    {
+     "p": "Serve se vendo a granel por peso?",
+     "r": "Sim pra anotar vendas e compras; a ligação com a balança está a caminho."
+    },
+    {
+     "p": "O que preciso pra começar?",
+     "r": "Um celular com WhatsApp."
+    }
+   ],
+   "cta": "Começar meu caderno no WhatsApp"
+  },
+  "en": {
+   "persona": "health food shop keeper",
+   "titulo": "Tabs, buys and shop money, with no notebook to lose",
+   "bajada": "For the local health food shop: what each neighbor owes, your bulk purchases and the month's income, noted from the counter.",
+   "dolores": [
+    {
+     "titulo": "Trust tabs",
+     "texto": "A regular takes nuts and tea and says she will settle on Friday."
+    },
+    {
+     "titulo": "Bulk buying",
+     "texto": "Big sacks from several suppliers, and you cannot tell where the money went."
+    },
+    {
+     "titulo": "A month that falls short",
+     "texto": "Sales look fine, but after rent there is less than you thought."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Each regular's balance",
+     "texto": "Note what is owed and check it when they come back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mrs. Alice took walnuts and pays Friday",
+      "zymplo": "Note Alice's balance? Tell me the amount and confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Your distributors",
+     "texto": "Flours, seeds and natural cosmetics, each with a contact.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Green Farm, they bring honey",
+      "zymplo": "Green Farm saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "What arrives at the shop",
+     "texto": "Record the order when it lands.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Honey and almonds came in from Green Farm",
+      "zymplo": "Purchase recorded. Add the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Costs against income",
+     "texto": "Log rent and utilities and compare with sales.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(photo of the power bill)",
+      "zymplo": "Save it as a utilities expense?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "The day's total",
+     "texto": "Before pulling the shutter, say what you sold.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Record today's sales",
+      "zymplo": "Tell me the total and confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Counter sales, coming soon",
+     "texto": "You'll be able to charge and record each item as you go.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Two bags of oats and a jar of honey",
+      "zymplo": "Sale built. Confirm?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "What is left on the shelves, coming soon",
+     "texto": "You'll be able to know what is missing before opening.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "What is running out?",
+      "zymplo": "Chia seeds are running low."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Rewarding regulars",
+     "texto": "Coming soon: recognize people who always buy."
+    },
+    {
+     "titulo": "Selling online",
+     "texto": "You'll be able to show your products in an online storefront."
+    },
+    {
+     "titulo": "Weight and price",
+     "texto": "Coming soon: the scale feeding the record."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo collect the tabs by itself?",
+     "r": "No. It notes them and shows balances; the money comes to you."
+    },
+    {
+     "p": "Does it work if I sell loose by weight?",
+     "r": "Yes for logging sales and buys; the scale link is on the way."
+    },
+    {
+     "p": "What do I need to start?",
+     "r": "A phone with WhatsApp."
+    }
+   ],
+   "cta": "Start my shop notes on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Bolsas grandes a distintos proveedores, y no sabés en qué se fue la plata."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá lo que quedó debiendo y consultá cuánto es al volver.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el saldo de Alicia? Decime el monto y confirmá."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá a Granja Verde, me trae miel"
+    }
+   },
+   {
+    "texto": "Registrá el pedido al recibirlo.",
+    "ejemplo": {
+     "zymplo": "Compra registrada. ¿Agregás el monto?"
+    }
+   },
+   {
+    "texto": "Anotá alquiler y servicios y compará con las ventas."
+   },
+   {
+    "texto": "Antes de bajar la persiana, decí cuánto vendiste.",
+    "ejemplo": {
+     "persona": "Anotá lo vendido de hoy",
+     "zymplo": "Decime el total y confirmá."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Venta armada. ¿Confirmás?"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Lo anota y te muestra el saldo; el pago lo recibís vos."
+   },
+   {},
+   {}
+  ],
+  "cta": "Empezá tu cuaderno en WhatsApp"
+ }
+}

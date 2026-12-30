@@ -1,0 +1,448 @@
+{
+ "id": "proteccion-contra-incendios",
+ "textos": {
+  "es": {
+   "persona": "técnico contra incendios",
+   "titulo": "Que ninguna recarga de extintor se te pase de fecha",
+   "bajada": "Anota por WhatsApp visitas y vencimientos, recibe tus avisos y revisa lo registrado de cada local.",
+   "dolores": [
+    {
+     "titulo": "Vencimientos repartidos",
+     "texto": "Cada local tiene sus extintores y fechas distintas. La planilla no te avisa sola."
+    },
+    {
+     "titulo": "¿Qué se le hizo?",
+     "texto": "El encargado pregunta por la última revisión y hay que buscar en papeles viejos."
+    },
+    {
+     "titulo": "Informe de noche",
+     "texto": "Tras un día de recorrido quedan cobros, comprobantes y propuestas sin hacer."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimientos con aviso",
+     "texto": "Pide avisos para ti, repetidos por mes o en la fecha de cada recarga.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame en marzo que vencen los extintores del hotel",
+      "zymplo": "Anotado. En marzo te aviso a ti."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Ronda de visitas",
+     "texto": "Carga inspecciones con día y hora y pregunta qué tienes esta semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué visitas tengo esta semana?",
+      "zymplo": "Estas son las inspecciones que anotaste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo registrado de cada local",
+     "texto": "Revisa lo que se le cobró y anotó a cada cliente antes de entrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo registrado del colegio de Sofía?",
+      "zymplo": "Te paso lo anotado y cobrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Locales y encargados",
+     "texto": "Guarda quién recibe, teléfono y datos de cada cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Jorge como encargado de la panadería",
+      "zymplo": "Listo, Jorge quedó guardado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura del servicio",
+     "texto": "Prepara y emite tu factura o nota electrónica en los países donde ya está habilitada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura la recarga de Jorge",
+      "zymplo": "Si tu país está habilitado, la preparo y la revisas antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Orden de cada inspección",
+     "texto": "Estamos preparando las órdenes de trabajo con lo revisado y lo pendiente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre una orden para la revisión del depósito",
+      "zymplo": "Las órdenes están en camino. Por ahora puedo anotar la visita."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Deficiencias cotizadas",
+     "texto": "Estamos preparando el presupuesto en PDF para lo que falte corregir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza el cambio de dos detectores",
+      "zymplo": "El presupuesto en PDF está en camino. Te dejo la tarea anotada si quieres."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Plan de cada equipo",
+     "texto": "En camino: ligar cada extintor o detector con su próximo servicio."
+    },
+    {
+     "titulo": "Conformidad del cliente",
+     "texto": "En camino: firmar contratos de mantenimiento desde el teléfono."
+    },
+    {
+     "titulo": "Recorrido del día",
+     "texto": "En camino: ordenar las visitas según la zona."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Emite certificados de extintor?",
+     "r": "Todavía no. Puedes anotar la recarga y ponerte el aviso de vencimiento."
+    },
+    {
+     "p": "¿Calcula solo cada vencimiento?",
+     "r": "No. Tú le dices la fecha o la repetición y te avisa."
+    },
+    {
+     "p": "¿Qué necesito para empezar?",
+     "r": "Escribe por WhatsApp y carga el primer vencimiento."
+    }
+   ],
+   "cta": "Carga tu primer vencimiento"
+  },
+  "pt": {
+   "persona": "técnico de proteção contra incêndio",
+   "titulo": "Nenhuma recarga de extintor passando do prazo",
+   "bajada": "Anote visitas e vencimentos pelo WhatsApp, receba seus avisos e veja o que está registrado de cada local.",
+   "dolores": [
+    {
+     "titulo": "Vencimentos espalhados",
+     "texto": "Cada local tem seus extintores e datas diferentes. A planilha não avisa sozinha."
+    },
+    {
+     "titulo": "O que foi feito ali?",
+     "texto": "O responsável pergunta pela última vistoria e você precisa caçar papel antigo."
+    },
+    {
+     "titulo": "Burocracia à noite",
+     "texto": "Depois de um dia de rota sobram cobranças, notas e propostas por fazer."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimentos com aviso",
+     "texto": "Peça avisos pra você, todo mês ou na data de cada recarga.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa em março que vencem os extintores do hotel",
+      "zymplo": "Anotado. Em março eu aviso você."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Rota de vistorias",
+     "texto": "Coloque as vistorias com dia e hora e pergunte o que tem na semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais visitas tenho nesta semana?",
+      "zymplo": "Essas são as vistorias que você anotou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O registrado de cada local",
+     "texto": "Veja o que foi cobrado e anotado de cada cliente antes de entrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho registrado da escola da Sofía?",
+      "zymplo": "Te passo o que foi anotado e cobrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Locais e responsáveis",
+     "texto": "Guarde quem recebe, o telefone e os dados de cada cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Jorge como responsável da padaria",
+      "zymplo": "Pronto, o Jorge ficou salvo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota do serviço",
+     "texto": "Prepare e emita sua nota eletrônica nos países onde já está liberada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Emite a nota da recarga do Jorge",
+      "zymplo": "Se seu país estiver liberado, preparo e você confere antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordem de cada vistoria",
+     "texto": "Estamos preparando as ordens de serviço com o que foi visto e o que ficou pendente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre uma ordem pra vistoria do galpão",
+      "zymplo": "As ordens estão a caminho. Por enquanto anoto a visita."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Pendências orçadas",
+     "texto": "Estamos preparando o orçamento em PDF do que precisa ser corrigido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orça a troca de dois detectores",
+      "zymplo": "O orçamento em PDF está a caminho. Posso deixar a tarefa anotada."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Plano de cada equipamento",
+     "texto": "A caminho: ligar cada extintor ou detector ao próximo serviço."
+    },
+    {
+     "titulo": "Aceite do cliente",
+     "texto": "A caminho: assinar contratos de manutenção pelo celular."
+    },
+    {
+     "titulo": "Trajeto do dia",
+     "texto": "A caminho: organizar as visitas por região."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Emite certificado de extintor?",
+     "r": "Ainda não. Você pode anotar a recarga e criar o aviso do vencimento."
+    },
+    {
+     "p": "Calcula cada vencimento sozinho?",
+     "r": "Não. Você informa a data ou a repetição e ele avisa você."
+    },
+    {
+     "p": "O que preciso pra começar?",
+     "r": "Mande mensagem no WhatsApp e cadastre o primeiro vencimento."
+    }
+   ],
+   "cta": "Cadastre seu primeiro vencimento"
+  },
+  "en": {
+   "persona": "fire protection technician",
+   "titulo": "No extinguisher recharge slips past its date",
+   "bajada": "Note visits and expiry dates on WhatsApp, get your own alerts and check what is on record for each site.",
+   "dolores": [
+    {
+     "titulo": "Expiry dates everywhere",
+     "texto": "Each site has its extinguishers and its own dates. A spreadsheet will not warn you."
+    },
+    {
+     "titulo": "What was done there?",
+     "texto": "The site manager asks about the last check and you dig through old paper."
+    },
+    {
+     "titulo": "Paperwork at night",
+     "texto": "After a day on the road, collections, invoices and proposals are still waiting."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Expiry alerts",
+     "texto": "Ask for alerts to yourself, monthly or on each recharge date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Alert me in March that the hotel extinguishers expire",
+      "zymplo": "Noted. In March I will alert you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Inspection round",
+     "texto": "Add inspections with day and time and ask what is on this week.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What visits do I have this week?",
+      "zymplo": "These are the inspections you noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each site's record",
+     "texto": "Check what you charged and noted for each customer before walking in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Sofía's school?",
+      "zymplo": "Here is what was noted and charged."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Sites and contacts",
+     "texto": "Save who receives you, their phone and each customer's details.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Jorge as the bakery contact",
+      "zymplo": "Done, Jorge is saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice for the job",
+     "texto": "Prepare and issue your electronic invoice in countries where it is already enabled.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Jorge's recharge",
+      "zymplo": "If your country is enabled, I will prepare it for you to check first."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Inspection work order",
+     "texto": "We are preparing work orders with what was checked and what is pending.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open an order for the warehouse check",
+      "zymplo": "Work orders are on the way. For now I can note the visit."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Quoting deficiencies",
+     "texto": "We are preparing PDF quotes for what needs fixing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote replacing two detectors",
+      "zymplo": "PDF quotes are on the way. I can leave a task noted if you like."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Plan per device",
+     "texto": "On the way: link each extinguisher or detector to its next service."
+    },
+    {
+     "titulo": "Customer sign-off",
+     "texto": "On the way: sign maintenance contracts from the phone."
+    },
+    {
+     "titulo": "Day's route",
+     "texto": "On the way: order visits by area."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it issue extinguisher certificates?",
+     "r": "Not yet. You can note the recharge and set the expiry alert."
+    },
+    {
+     "p": "Does it work out every expiry itself?",
+     "r": "No. You give the date or repetition and it alerts you."
+    },
+    {
+     "p": "What do I need to start?",
+     "r": "Message on WhatsApp and add your first expiry date."
+    }
+   ],
+   "cta": "Add your first expiry date"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá por WhatsApp visitas y vencimientos, recibí tus avisos y revisá lo registrado de cada local.",
+  "resuelve": [
+   {
+    "texto": "Pedí avisos para vos, repetidos por mes o en la fecha de cada recarga.",
+    "ejemplo": {
+     "persona": "Avisame en marzo que vencen los extintores del hotel",
+     "zymplo": "Anotado. En marzo te aviso a vos."
+    }
+   },
+   {
+    "texto": "Cargá inspecciones con día y hora y preguntá qué tenés esta semana."
+   },
+   {
+    "texto": "Revisá lo que se le cobró y anotó a cada cliente antes de entrar."
+   },
+   {
+    "texto": "Guardá quién recibe, teléfono y datos de cada cliente.",
+    "ejemplo": {
+     "persona": "Guardá a Jorge como encargado de la panadería"
+    }
+   },
+   {
+    "texto": "Prepará y emití tu factura o nota electrónica en los países donde ya está habilitada.",
+    "ejemplo": {
+     "persona": "Facturá la recarga de Jorge",
+     "zymplo": "Si tu país está habilitado, la preparo y la revisás antes."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí una orden para la revisión del depósito"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cotizá el cambio de dos detectores",
+     "zymplo": "El presupuesto en PDF está en camino. Te dejo la tarea anotada si querés."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Podés anotar la recarga y ponerte el aviso de vencimiento."
+   },
+   {
+    "r": "No. Vos le decís la fecha o la repetición y te avisa."
+   },
+   {
+    "r": "Escribí por WhatsApp y cargá el primer vencimiento."
+   }
+  ],
+  "cta": "Cargá tu primer vencimiento"
+ },
+ "sin_nota": {
+  "en": [
+   [
+    "collections, invoices and proposals",
+    "collections and proposals"
+   ]
+  ]
+ }
+}

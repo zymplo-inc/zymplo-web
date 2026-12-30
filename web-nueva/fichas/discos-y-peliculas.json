@@ -1,0 +1,407 @@
+{
+ "id": "discos-y-peliculas",
+ "textos": {
+  "es": {
+   "persona": "quien vende discos y películas",
+   "titulo": "Sabe qué entró, qué salió y quién busca ese vinilo raro",
+   "bajada": "Para tu disquería: ventas, lotes comprados y coleccionistas anotados por WhatsApp, sin planillas.",
+   "dolores": [
+    {
+     "titulo": "El coleccionista que esperaba ese disco",
+     "texto": "Te lo pidió hace meses, llegó una copia y se la vendiste a otro porque no lo recordaste."
+    },
+    {
+     "titulo": "Compras colecciones enteras",
+     "texto": "Pagas una caja de usados y no sabes si ya recuperaste lo que pusiste."
+    },
+    {
+     "titulo": "No sabes si todavía está",
+     "texto": "Preguntan por mensaje por una película y tienes que revolver las bateas."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Cada venta anotada",
+     "texto": "Di qué salió y mira después.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí un vinilo de rock a Martín",
+      "zymplo": "Anoto la venta a Martín. ¿Cuál es el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lotes y colecciones",
+     "texto": "Registra lo que compras, con foto si quieres.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota la caja de películas que compré",
+      "zymplo": "Queda como compra. ¿Qué importe fue?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Coleccionistas y sus búsquedas",
+     "texto": "Guarda en la ficha qué está buscando cada uno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Pilar busca bandas sonoras",
+      "zymplo": "Guardado en la ficha de Pilar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Qué hay en las bateas",
+     "texto": "En camino: vas a poder preguntar si un título está.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Tengo todavía ese disco de jazz",
+      "zymplo": "Así se vería: sí, queda una copia usada."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Todo por WhatsApp",
+     "texto": "Escribe o manda audio desde el mostrador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Julio pasa a buscar su pedido",
+      "zymplo": "Anotado. ¿Quieres que te lo recuerde?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "También en la app",
+     "texto": "Mira tus clientes y ventas fuera del chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame las ventas de hoy",
+      "zymplo": "Aquí van. También las ves en la app."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Compra de usados",
+     "texto": "Vas a poder registrar lo que te traen para vender, pieza por pieza."
+    },
+    {
+     "titulo": "Tienda en internet",
+     "texto": "Vas a poder mostrar tu catálogo en línea."
+    },
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "Vas a poder recibir reservas de títulos por internet."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Me dice si un disco está en el local?",
+     "r": "Todavía no. El stock está en camino."
+    },
+    {
+     "p": "¿Le avisa al coleccionista cuando llega?",
+     "r": "No. Guardas qué busca y tú le escribes."
+    },
+    {
+     "p": "¿Necesito cargar todo el catálogo para empezar?",
+     "r": "No. Puedes empezar anotando ventas y compras del día."
+    }
+   ],
+   "cta": "Ordenar mi disquería"
+  },
+  "pt": {
+   "persona": "quem vende discos e filmes",
+   "titulo": "Saiba o que entrou, o que saiu e quem procura aquele vinil",
+   "bajada": "Pra sua loja de discos: vendas, lotes comprados e colecionadores anotados pelo WhatsApp, sem planilha.",
+   "dolores": [
+    {
+     "titulo": "O colecionador que esperava o disco",
+     "texto": "Pediu há meses, chegou um exemplar e você vendeu pra outro porque não lembrou."
+    },
+    {
+     "titulo": "Compra coleções inteiras",
+     "texto": "Paga uma caixa de usados e não sabe se já recuperou o que pôs."
+    },
+    {
+     "titulo": "Não sabe se ainda tem",
+     "texto": "Perguntam por mensagem de um filme e você tem que revirar as caixas."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Cada venda anotada",
+     "texto": "Diga o que saiu e consulte depois.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi um vinil de rock pro Martim",
+      "zymplo": "Anoto a venda pro Martim. Qual é o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lotes e coleções",
+     "texto": "Registre o que compra, com foto se quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a caixa de filmes que comprei",
+      "zymplo": "Fica como compra. Qual foi o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Colecionadores e o que procuram",
+     "texto": "Guarde na ficha o que cada um quer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Pilar procura trilha sonora",
+      "zymplo": "Guardado na ficha da Pilar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "O que tem na loja",
+     "texto": "Chegando: você vai poder perguntar se um título está lá.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ainda tenho aquele disco de jazz",
+      "zymplo": "Seria assim: sim, resta um exemplar usado."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Tudo pelo WhatsApp",
+     "texto": "Escreva ou mande áudio do balcão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que o Júlio vem buscar o pedido dele",
+      "zymplo": "Anotado. Quer que eu te lembre?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "Também no app",
+     "texto": "Veja clientes e vendas fora do chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra as vendas de hoje",
+      "zymplo": "Aqui estão. Você também vê no app."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Compra de usados",
+     "texto": "Você vai poder registrar o que trazem pra vender, peça por peça."
+    },
+    {
+     "titulo": "Loja na internet",
+     "texto": "Você vai poder mostrar seu acervo on-line."
+    },
+    {
+     "titulo": "Pedidos on-line",
+     "texto": "Você vai poder receber reservas de títulos pela internet."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele diz se um disco está na loja?",
+     "r": "Ainda não. O estoque está chegando."
+    },
+    {
+     "p": "Avisa o colecionador quando chega?",
+     "r": "Não. Você guarda o que ele procura e manda a mensagem."
+    },
+    {
+     "p": "Preciso cadastrar o acervo todo pra começar?",
+     "r": "Não. Dá pra começar anotando vendas e compras do dia."
+    }
+   ],
+   "cta": "Organizar minha loja de discos"
+  },
+  "en": {
+   "persona": "someone who sells records and movies",
+   "titulo": "Know what came in, what sold and who wants that rare vinyl",
+   "bajada": "For your record shop: sales, lots you bought and collectors noted over WhatsApp, with no spreadsheets.",
+   "dolores": [
+    {
+     "titulo": "The collector who was waiting",
+     "texto": "They asked months ago, a copy arrived and you sold it to someone else because you forgot."
+    },
+    {
+     "titulo": "You buy whole collections",
+     "texto": "You pay for a box of used stock and can't tell if you've earned it back."
+    },
+    {
+     "titulo": "You're not sure it's still there",
+     "texto": "Someone messages about a movie and you have to dig through the bins."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Every sale noted",
+     "texto": "Say what left and check later.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I sold a rock vinyl to Martin",
+      "zymplo": "Noting the sale to Martin. What's the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lots and collections",
+     "texto": "Record what you buy, with a photo if you like.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note the box of movies I bought",
+      "zymplo": "Saved as a purchase. What was the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Collectors and their wants",
+     "texto": "Keep on their card what each one is after.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Pilar is looking for soundtracks",
+      "zymplo": "Saved on Pilar's card."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "What's in the bins",
+     "texto": "Coming soon: you'll be able to ask if a title is there.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Do I still have that jazz record",
+      "zymplo": "This is how it would look: yes, one used copy left."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "All on WhatsApp",
+     "texto": "Type or send audio from the counter.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Julio is coming to pick up his order",
+      "zymplo": "Noted. Want me to remind you?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "In the app too",
+     "texto": "Check customers and sales outside the chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me today's sales",
+      "zymplo": "Here they are. You can see them in the app too."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Buying used items",
+     "texto": "You'll be able to log what people bring in, piece by piece."
+    },
+    {
+     "titulo": "Online shop",
+     "texto": "You'll be able to show your catalog online."
+    },
+    {
+     "titulo": "Online orders",
+     "texto": "You'll be able to take title requests online."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it tell me if a record is in the shop?",
+     "r": "Not yet. Stock is on the way."
+    },
+    {
+     "p": "Does it tell the collector when it arrives?",
+     "r": "No. You keep what they want and send the message."
+    },
+    {
+     "p": "Do I need to load my whole catalog first?",
+     "r": "No. Start by noting the day's sales and purchases."
+    }
+   ],
+   "cta": "Organize my record shop"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé qué entró, qué salió y quién busca ese vinilo raro",
+  "dolores": [
+   {},
+   {
+    "titulo": "Comprás colecciones enteras",
+    "texto": "Pagás una caja de usados y no sabés si ya recuperaste lo que pusiste."
+   },
+   {
+    "titulo": "No sabés si todavía está",
+    "texto": "Preguntan por mensaje por una película y tenés que revolver las bateas."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Decí qué salió y mirá después."
+   },
+   {
+    "texto": "Registrá lo que comprás, con foto si querés.",
+    "ejemplo": {
+     "persona": "Anotá la caja de películas que compré"
+    }
+   },
+   {
+    "texto": "Guardá en la ficha qué está buscando cada uno.",
+    "ejemplo": {
+     "persona": "Anotá que Pilar busca bandas sonoras"
+    }
+   },
+   {},
+   {
+    "texto": "Escribí o mandá audio desde el mostrador.",
+    "ejemplo": {
+     "persona": "Anotá que Julio pasa a buscar su pedido",
+     "zymplo": "Anotado. ¿Querés que te lo recuerde?"
+    }
+   },
+   {
+    "texto": "Mirá tus clientes y ventas fuera del chat.",
+    "ejemplo": {
+     "persona": "Mostrame las ventas de hoy"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Guardás qué busca y vos le escribís."
+   },
+   {
+    "r": "No. Podés empezar anotando ventas y compras del día."
+   }
+  ]
+ }
+}

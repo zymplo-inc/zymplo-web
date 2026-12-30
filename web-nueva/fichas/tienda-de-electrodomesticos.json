@@ -1,0 +1,437 @@
+{
+ "id": "tienda-de-electrodomesticos",
+ "textos": {
+  "es": {
+   "persona": "quien vende electrodomésticos",
+   "titulo": "Que cada heladera a plazos se cobre sin olvidos",
+   "bajada": "Para casas de electrodomésticos: lo que te deben, entregas, facturas y el mes, todo por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Ventas a plazos que se enfrían",
+     "texto": "La lavadora ya está en la casa del cliente y los pagos empiezan a espaciarse."
+    },
+    {
+     "titulo": "La entrega que no entró en la camioneta",
+     "texto": "Dos entregas el mismo día, una se olvida y el cliente se queja."
+    },
+    {
+     "titulo": "\"¿Está en garantía?\"",
+     "texto": "Vuelven con el electrodoméstico y hay que buscar el papel y el número de serie."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién está atrasado",
+     "texto": "Zymplo te dice quién te debe y qué venció, con un aviso para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué clientes están atrasados?",
+      "zymplo": "Te listo los atrasados. No les escribo: tú decides el mensaje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Cuenta de cada cliente",
+     "texto": "Anotas lo que deben y lo que van pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que el señor Benítez pagó una parte de la heladera, el importe que me dijiste",
+      "zymplo": "Antes de anotarlo: ¿confirmo ese pago del señor Benítez?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas con día",
+     "texto": "Agendas la entrega y Zymplo te la recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame el sábado la cocina para la señora Acosta",
+      "zymplo": "Agendado. El sábado te recuerdo la cocina de la señora Acosta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura desde el chat",
+     "texto": "En los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la factura del microondas de Julia",
+      "zymplo": "Vamos. Primero compruebo la disponibilidad en tu país."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes en claro",
+     "texto": "Ingresos y gastos, con informe en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerró el mes?",
+      "zymplo": "Preparo el resumen. El informe queda en la app para tu contador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "serie_imei",
+     "titulo": "En camino: número de serie",
+     "texto": "Vas a poder guardar la serie de cada equipo vendido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuál es la serie de la heladera de Benítez?",
+      "zymplo": "Cuando llegue esta función, te mostraré la serie de ese equipo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "garantias",
+     "titulo": "En camino: garantías",
+     "texto": "Vas a poder saber hasta cuándo cubre cada compra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Sigue en garantía el televisor de Nora?",
+      "zymplo": "Cuando llegue esta función, te diré si sigue cubierto."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: stock de equipos",
+     "texto": "Vas a poder saber qué modelos quedan."
+    },
+    {
+     "titulo": "En camino: reparto a domicilio",
+     "texto": "Vas a poder seguir cada entrega desde el local."
+    },
+    {
+     "titulo": "En camino: órdenes de servicio",
+     "texto": "Vas a poder seguir lo que entra al taller."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Cobra solo las cuotas?",
+     "r": "No. Te dice quién debe y tú lo pides."
+    },
+    {
+     "p": "¿Hace plan de cuotas?",
+     "r": "No. Queda registrado lo que deben y lo que pagan."
+    },
+    {
+     "p": "¿Lleva garantías y series?",
+     "r": "Todavía no. Están en camino."
+    }
+   ],
+   "cta": "Ordenar mis ventas"
+  },
+  "pt": {
+   "persona": "quem vende eletrodomésticos",
+   "titulo": "Que nenhum parcelado de geladeira se perca",
+   "bajada": "Pra loja de eletro: quem te deve, entregas, notas e o mês, tudo pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Venda parcelada que esfria",
+     "texto": "A lavadora já está na casa do cliente e os pagamentos começam a espaçar."
+    },
+    {
+     "titulo": "A entrega que ficou pra trás",
+     "texto": "Duas entregas no mesmo dia, uma some e o cliente reclama."
+    },
+    {
+     "titulo": "\"Tá na garantia?\"",
+     "texto": "Voltam com o aparelho e você caça o papel e o número de série."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem está atrasado",
+     "texto": "O Zymplo diz quem te deve e o que venceu, com um aviso pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais clientes estão atrasados?",
+      "zymplo": "Listo os atrasados. Eu não escrevo pra eles: você decide a mensagem."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Conta de cada cliente",
+     "texto": "Anota o que devem e o que vão pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que o Seu Benício pagou uma parte da geladeira, o valor que te falei",
+      "zymplo": "Antes de anotar: confirmo esse pagamento do Seu Benício?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas com dia",
+     "texto": "Você agenda a entrega e o Zymplo te lembra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda sábado o fogão da Dona Acosta",
+      "zymplo": "Agendado. No sábado eu te lembro do fogão da Dona Acosta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pelo chat",
+     "texto": "Nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota do micro-ondas da Júlia",
+      "zymplo": "Vamos. Primeiro vejo se está disponível no seu país."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês às claras",
+     "texto": "Entradas e gastos, com relatório no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como fechou o mês?",
+      "zymplo": "Monto o resumo. O relatório fica no app pro contador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "serie_imei",
+     "titulo": "Chegando: número de série",
+     "texto": "Você vai poder guardar a série de cada aparelho vendido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Qual é a série da geladeira do Benício?",
+      "zymplo": "Quando essa função chegar, mostro a série desse aparelho."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "garantias",
+     "titulo": "Chegando: garantias",
+     "texto": "Você vai poder saber até quando cobre cada compra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A TV da Nora ainda está na garantia?",
+      "zymplo": "Quando essa função chegar, digo se ainda está coberta."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: estoque de aparelhos",
+     "texto": "Você vai poder saber quais modelos sobraram."
+    },
+    {
+     "titulo": "Chegando: entrega em casa",
+     "texto": "Você vai poder acompanhar cada entrega saindo da loja."
+    },
+    {
+     "titulo": "Chegando: ordem de serviço",
+     "texto": "Você vai poder acompanhar o que entra na assistência."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele cobra as parcelas sozinho?",
+     "r": "Não. Ele diz quem deve e você pede."
+    },
+    {
+     "p": "Ele faz parcelamento?",
+     "r": "Não. Anota o que devem e o que pagam."
+    },
+    {
+     "p": "Ele cuida de garantia e série?",
+     "r": "Ainda não. Está chegando."
+    }
+   ],
+   "cta": "Organizar minhas vendas"
+  },
+  "en": {
+   "persona": "appliance seller",
+   "titulo": "Collect every fridge sold on terms, none forgotten",
+   "bajada": "For appliance stores: who owes you, deliveries, invoices and the month, all on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Sales on terms going cold",
+     "texto": "The washer is at the customer's home and payments start to stretch."
+    },
+    {
+     "titulo": "The delivery left behind",
+     "texto": "Two deliveries on the same day, one slips and the customer complains."
+    },
+    {
+     "titulo": "\"Is it under warranty?\"",
+     "texto": "They come back with the appliance and you hunt for the paper and serial number."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Who is behind",
+     "texto": "Zymplo tells you who owes and what is overdue, with a heads-up to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which customers are behind?",
+      "zymplo": "Here are the overdue ones. I do not message them: you decide what to say."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "A tab per customer",
+     "texto": "Note what they owe and what they pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Mr Benitez paid part of the fridge, the amount I told you",
+      "zymplo": "Before saving: confirm that payment from Mr Benitez?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Dated deliveries",
+     "texto": "Schedule a delivery and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Mrs Acosta's stove for Saturday",
+      "zymplo": "Scheduled. On Saturday I will remind you about Mrs Acosta's stove."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices from chat",
+     "texto": "In countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the invoice for Julia's microwave",
+      "zymplo": "Sure. First I check availability in your country."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The month made clear",
+     "texto": "Income and expenses, with a report in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did the month close?",
+      "zymplo": "Preparing the summary. The report is in the app for your accountant."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "serie_imei",
+     "titulo": "Coming: serial numbers",
+     "texto": "You will be able to keep the serial of each unit sold.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is the serial of Benitez's fridge?",
+      "zymplo": "When this arrives, I will show that unit's serial."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "garantias",
+     "titulo": "Coming: warranties",
+     "texto": "You will be able to know how long each purchase is covered.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Is Nora's TV still under warranty?",
+      "zymplo": "When this arrives, I will tell you if it is still covered."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: appliance stock",
+     "texto": "You will be able to see which models are left."
+    },
+    {
+     "titulo": "Coming: home delivery",
+     "texto": "You will be able to follow each delivery from the store."
+    },
+    {
+     "titulo": "Coming: service orders",
+     "texto": "You will be able to follow what goes into repair."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it collect installments by itself?",
+     "r": "No. It tells you who owes and you ask."
+    },
+    {
+     "p": "Does it set up payment plans?",
+     "r": "No. It notes what is owed and paid."
+    },
+    {
+     "p": "Does it handle warranties and serials?",
+     "r": "Not yet. They are on the way."
+    }
+   ],
+   "cta": "Organize my sales"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Zymplo te dice quién te debe y qué venció, con un aviso para vos.",
+    "ejemplo": {
+     "zymplo": "Te listo los atrasados. No les escribo: vos decidís el mensaje."
+    }
+   },
+   {
+    "texto": "Anotás lo que deben y lo que van pagando.",
+    "ejemplo": {
+     "persona": "Anotá que el señor Benítez pagó una parte de la heladera, el importe que me dijiste"
+    }
+   },
+   {
+    "texto": "Agendás la entrega y Zymplo te la recuerda a vos.",
+    "ejemplo": {
+     "persona": "Agendame el sábado la cocina para la señora Acosta"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé la factura del microondas de Julia"
+    }
+   },
+   {},
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te dice quién debe y vos lo pedís."
+   },
+   {},
+   {}
+  ]
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "entregas, facturas y el mes",
+    "entregas y el mes"
+   ]
+  ],
+  "en": [
+   [
+    "deliveries, invoices and the month",
+    "deliveries and the month"
+   ]
+  ]
+ }
+}

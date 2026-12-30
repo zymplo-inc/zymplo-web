@@ -1,0 +1,439 @@
+{
+ "id": "rotiseria",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una rotisería",
+   "titulo": "Los pollos del domingo encargados y cobrados",
+   "bajada": "Para quien tiene una rotisería: encargos, compras y ventas ordenados para que el domingo no sea un caos.",
+   "dolores": [
+    {
+     "titulo": "Encargos al apuro",
+     "texto": "El domingo te llaman para apartar pollo y el papel se pierde entre las bandejas."
+    },
+    {
+     "titulo": "Sobra o falta",
+     "texto": "Cocinas de más o de menos porque no sabes qué había pedido cada uno."
+    },
+    {
+     "titulo": "La caja sin cerrar",
+     "texto": "Entre el vapor y la fila, nadie apunta lo cobrado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Encargos apartados",
+     "texto": "Cuéntale a Zymplo quién pidió qué y para cuándo, y te lo recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota dos pollos para Silvia, domingo al mediodía",
+      "zymplo": "Agendado para el domingo. Te aviso temprano."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Insumos de la cocina",
+     "texto": "Foto de la boleta del pollo o de las papas y queda como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de pollos",
+      "zymplo": "Anotada como compra de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro antes de retirar",
+     "texto": "Según tu país y la cuenta conectada, creas el Pix o el enlace y lo compartes tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el cobro del encargo de Silvia",
+      "zymplo": "Creado con el importe que me dijiste. Aquí está el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Sin soltar la pinza",
+     "texto": "Audios cortos en WhatsApp, incluso con las manos grasosas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que se acabaron las empanadas",
+      "zymplo": "Dejé la nota. Si quieres, te lo recuerdo mañana antes de cocinar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Ventas del domingo",
+     "texto": "Anota lo cobrado al cerrar y consulta las ventas cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota las ventas del domingo, te digo el importe",
+      "zymplo": "Registrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Qué deja cada semana",
+     "texto": "Informe de ingresos y gastos para mirar en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo quedó el fin de semana?",
+      "zymplo": "Aquí tienes entradas y gastos de esos días."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo del encargo",
+     "texto": "Recibo del cobro listo para compartir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme el recibo de Silvia",
+      "zymplo": "Aquí está para que se lo envíes."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Delivery",
+     "texto": "En camino: seguir cada bandeja hasta la puerta."
+    },
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "En camino: que encarguen desde un enlace con hora de retiro."
+    },
+    {
+     "titulo": "Stock",
+     "texto": "En camino: saber cuánto queda para no cocinar de más."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo recibe los encargos de la gente?",
+     "r": "Todavía no. Tú los anotas y él te los recuerda."
+    },
+    {
+     "p": "¿Me avisa cuánto pollo comprar?",
+     "r": "No. El stock y los pedidos en línea están en camino."
+    },
+    {
+     "p": "¿Puedo usarlo el domingo en plena fila?",
+     "r": "Sí, con un audio corto."
+    }
+   ],
+   "cta": "Ordenar mi rotisería"
+  },
+  "pt": {
+   "persona": "quem tem uma rotisseria",
+   "titulo": "O frango de domingo encomendado e pago",
+   "bajada": "Pra quem tem rotisseria: encomendas, compras e vendas em ordem pra o domingo não virar bagunça.",
+   "dolores": [
+    {
+     "titulo": "Encomenda na correria",
+     "texto": "No domingo ligam pra separar frango e o papel some entre as bandejas."
+    },
+    {
+     "titulo": "Sobra ou falta",
+     "texto": "Assa demais ou de menos porque não sabe o que cada um pediu."
+    },
+    {
+     "titulo": "Caixa sem fechar",
+     "texto": "Entre o vapor e a fila, ninguém anota o que entrou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Encomendas separadas",
+     "texto": "Conte pro Zymplo quem pediu o quê e pra quando, e ele lembra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota dois frangos pra Sílvia, domingo ao meio-dia",
+      "zymplo": "Agendado pra domingo. Te aviso cedo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Insumos da cozinha",
+     "texto": "Foto da nota do frango ou da batata e vira gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de frangos",
+      "zymplo": "Anotei como compra de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar antes de retirar",
+     "texto": "Conforme seu país e a conta conectada, crie o Pix ou o link e você mesmo manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a cobrança da encomenda da Sílvia",
+      "zymplo": "Criada com o valor que você me disse. Segue o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Sem largar a pinça",
+     "texto": "Áudio curto no WhatsApp, mesmo com a mão engordurada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que acabou a farofa",
+      "zymplo": "Deixei a nota. Se quiser, te lembro amanhã antes de cozinhar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Vendas do domingo",
+     "texto": "Anote o que entrou no fechamento e consulte as vendas quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota as vendas de domingo, te falo o valor",
+      "zymplo": "Registrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O que a semana deixa",
+     "texto": "Relatório de entradas e gastos pra ver no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como ficou o fim de semana?",
+      "zymplo": "Aqui estão entradas e gastos desses dias."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo da encomenda",
+     "texto": "Recibo do recebimento pronto pra compartilhar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo da Sílvia",
+      "zymplo": "Aqui está pra você mandar."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Delivery",
+     "texto": "Em breve: acompanhar cada bandeja até a porta."
+    },
+    {
+     "titulo": "Pedidos online",
+     "texto": "Em breve: encomendarem por link com horário de retirada."
+    },
+    {
+     "titulo": "Estoque",
+     "texto": "Em breve: saber quanto ainda tem pra não assar demais."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo recebe as encomendas do povo?",
+     "r": "Ainda não. Você anota e ele lembra você."
+    },
+    {
+     "p": "Ele diz quanto frango comprar?",
+     "r": "Não. Estoque e pedidos online estão a caminho."
+    },
+    {
+     "p": "Dá pra usar no meio da fila de domingo?",
+     "r": "Sim, com um áudio curto."
+    }
+   ],
+   "cta": "Organizar minha rotisseria"
+  },
+  "en": {
+   "persona": "takeout shop owner",
+   "titulo": "Sunday roast chickens, ordered and paid",
+   "bajada": "For takeout shop owners: orders, purchases and sales kept in order so Sunday does not turn into chaos.",
+   "dolores": [
+    {
+     "titulo": "Orders in a rush",
+     "texto": "On Sunday people call to set a chicken aside and the slip gets lost among the trays."
+    },
+    {
+     "titulo": "Too much or too little",
+     "texto": "You roast over or under because you are unsure what each person asked for."
+    },
+    {
+     "titulo": "Till never closed",
+     "texto": "Between steam and queue, nobody writes down takings."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Set-aside orders",
+     "texto": "Tell Zymplo who ordered what and when, and it reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note two chickens for Sylvia, Sunday noon",
+      "zymplo": "Scheduled for Sunday. I will remind you early."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Kitchen supplies",
+     "texto": "Photo of the chicken or potato receipt and it becomes an expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the chicken purchase",
+      "zymplo": "Saved as today's purchase."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Get paid before pickup",
+     "texto": "Depending on your country and connected account, create the Pix or link and share it yourself.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the payment request for Sylvia's order",
+      "zymplo": "Created with the amount you told me. Here is the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Without dropping the tongs",
+     "texto": "Short voice notes on WhatsApp, even with greasy hands.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that the empanadas ran out",
+      "zymplo": "Noted. I can remind you tomorrow before you start cooking."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Sunday sales",
+     "texto": "Note takings at closing and look them up anytime.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Sunday's sales, here is the amount",
+      "zymplo": "Recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "What the week leaves",
+     "texto": "Income and expense report to view in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did the weekend end up?",
+      "zymplo": "Here are income and expenses for those days."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Order receipt",
+     "texto": "Payment receipt ready to share.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Sylvia's receipt",
+      "zymplo": "Here it is for you to send."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Delivery",
+     "texto": "Coming soon: follow each tray to the door."
+    },
+    {
+     "titulo": "Online orders",
+     "texto": "Coming soon: customers order from a link with a pickup time."
+    },
+    {
+     "titulo": "Stock",
+     "texto": "Coming soon: know what is left so you do not roast too much."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo take people's orders?",
+     "r": "Not yet. You note them and it reminds you."
+    },
+    {
+     "p": "Does it tell me how much chicken to buy?",
+     "r": "No. Stock and online orders are coming."
+    },
+    {
+     "p": "Can I use it mid Sunday queue?",
+     "r": "Yes, with a short voice note."
+    }
+   ],
+   "cta": "Get my takeout shop in order"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Cocinás de más o de menos porque no sabés qué había pedido cada uno."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Contale a Zymplo quién pidió qué y para cuándo, y te lo recuerda a vos.",
+    "ejemplo": {
+     "persona": "Anotá dos pollos para Silvia, domingo al mediodía"
+    }
+   },
+   {},
+   {
+    "texto": "Según tu país y la cuenta conectada, creás el Pix o el enlace y lo compartís vos.",
+    "ejemplo": {
+     "persona": "Hacé el cobro del encargo de Silvia"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que se acabaron las empanadas",
+     "zymplo": "Dejé la nota. Si querés, te lo recuerdo mañana antes de cocinar."
+    }
+   },
+   {
+    "texto": "Anotá lo cobrado al cerrar y consultá las ventas cuando quieras.",
+    "ejemplo": {
+     "persona": "Anotá las ventas del domingo, te digo el importe"
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Aquí tenés entradas y gastos de esos días."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Haceme el recibo de Silvia"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Vos los anotás y él te los recuerda."
+   },
+   {},
+   {}
+  ]
+ }
+}

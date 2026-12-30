@@ -1,0 +1,473 @@
+{
+ "id": "kinesiologia",
+ "textos": {
+  "es": {
+   "persona": "kinesióloga o kinesiólogo",
+   "titulo": "Sesiones encadenadas, ingresos claros y nada en el aire",
+   "bajada": "Para quien atiende en consultorio o a domicilio: series de sesiones en la agenda y lo que falta cobrar de cada paciente, por audio.",
+   "dolores": [
+    {
+     "titulo": "Diez sesiones y la cuenta perdida",
+     "texto": "Hay tratamientos en serie y tienes que contar en un cuaderno por dónde van."
+    },
+    {
+     "titulo": "Cancelación de último momento",
+     "texto": "Se libera un hueco y no sabes a quién ofrecérselo."
+    },
+    {
+     "titulo": "Cobro al final del ciclo",
+     "texto": "Se atiende hoy y se paga después; el después se olvida."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Series de sesiones en un audio",
+     "texto": "Anota los días que se repiten y mueve solo el que cambie.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Raúl lunes y miércoles a las 8",
+      "zymplo": "Anotado: lunes y miércoles a las 8, sesiones de Raúl."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué quedó con cada persona",
+     "texto": "Pregunta por chat qué hay anotado: cobros y citas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo registrado de Raúl?",
+      "zymplo": "De Raúl: sus citas próximas y los cobros que anotaste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Saldo al cerrar el ciclo",
+     "texto": "Anota lo que queda pendiente y pregunta el total de cada persona.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me debe Elena?",
+      "zymplo": "Te muestro el saldo pendiente que anotaste de Elena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso para rellenar huecos",
+     "texto": "Pide que Zymplo te recuerde llamar a alguien de tu lista de espera.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame a las 12 llamar a Nora por el hueco de la tarde",
+      "zymplo": "Te aviso a las 12."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Alquiler de box y materiales",
+     "texto": "Anota bandas, gel o alquiler y mira cuánto queda del mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gasto en bandas elásticas, adjunto el ticket",
+      "zymplo": "Lo leí. ¿Lo guardo como gasto de materiales?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para el reintegro",
+     "texto": "Pide tu factura o nota por chat, según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura de Elena por sus sesiones",
+      "zymplo": "Si en tu país está disponible, la preparo. Confirma los datos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ejercicios_domiciliarios",
+     "titulo": "Rutinas para casa, en camino",
+     "texto": "Pronto vas a poder armar la rutina y compartirla con quien la tiene que hacer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma la rutina de rodilla de Raúl",
+      "zymplo": "Rutina lista con tus ejercicios. Revísala y compártela."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Turnos en línea, en camino",
+     "texto": "Vas a poder dejar que cada persona pida su horario libre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(una paciente) ¿Hay lugar el jueves?",
+      "zymplo": "El jueves queda libre a las 15. ¿Te lo reservo?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Evolución de cada paciente",
+     "texto": "En camino: tus notas de sesión ordenadas por persona."
+    },
+    {
+     "titulo": "Dudas frecuentes contestadas",
+     "texto": "Pronto Zymplo va a poder decir dirección, horarios y qué traer a quien escribe."
+    },
+    {
+     "titulo": "Sesiones por video",
+     "texto": "En camino: el enlace de la videollamada junto a cada sesión."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve si atiendo a domicilio?",
+     "r": "Sí. Anota en el turno la zona o la dirección y consúltalo desde el teléfono."
+    },
+    {
+     "p": "¿Arma la serie de sesiones sola?",
+     "r": "Repite los compromisos que tú pides; no confirma nada con el paciente."
+    },
+    {
+     "p": "¿Qué pasa al anotar un cobro?",
+     "r": "Antes de guardarlo, te pregunta. Anotarlo no cobra dinero."
+    }
+   ],
+   "cta": "Ordena tus sesiones por WhatsApp"
+  },
+  "pt": {
+   "persona": "fisioterapeuta",
+   "titulo": "Sessões em série, dinheiro claro e nada solto",
+   "bajada": "Pra quem atende na clínica ou em casa: sequência de sessões na agenda e o que falta receber de cada paciente, tudo por áudio.",
+   "dolores": [
+    {
+     "titulo": "Dez sessões e a conta perdida",
+     "texto": "Tem tratamento em sequência e você conta no caderno onde cada um está."
+    },
+    {
+     "titulo": "Desmarcou em cima da hora",
+     "texto": "Abre um buraco e você não sabe pra quem oferecer."
+    },
+    {
+     "titulo": "Paga no fim do ciclo",
+     "texto": "Atende hoje, paga depois; o depois se perde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Sequência de sessões num áudio",
+     "texto": "Anote os dias que se repetem e mude só o que precisar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Raul segunda e quarta às 8",
+      "zymplo": "Anotado: segunda e quarta às 8, sessões do Raul."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que ficou com cada pessoa",
+     "texto": "Pergunte pela conversa o que está anotado: pagamentos e horários.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que eu tenho registrado do Raul?",
+      "zymplo": "Do Raul: os próximos horários e os pagamentos que você anotou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Saldo no fim do ciclo",
+     "texto": "Anote o que ficou pendente e pergunte o total de cada pessoa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto a Elena me deve?",
+      "zymplo": "Te mostro o saldo pendente que você anotou da Elena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso pra tampar o buraco",
+     "texto": "Peça pro Zymplo lembrar você de ligar pra alguém da sua fila.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra ao meio-dia de ligar pra Nora por causa da vaga da tarde",
+      "zymplo": "Combinado, te aviso ao meio-dia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Aluguel da sala e material",
+     "texto": "Anote elástico, gel ou aluguel e veja quanto sobrou no mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gastei com faixas elásticas, segue o cupom",
+      "zymplo": "Li o cupom. Guardo como gasto de material?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pro reembolso",
+     "texto": "Peça sua nota pela conversa, dependendo do seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota da Elena pelas sessões",
+      "zymplo": "Se estiver disponível no seu país, eu preparo. Confirma os dados?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ejercicios_domiciliarios",
+     "titulo": "Exercícios pra casa, em breve",
+     "texto": "Em breve você vai poder montar a série e compartilhar com quem vai fazer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a série de joelho do Raul",
+      "zymplo": "Série pronta com seus exercícios. Confere e compartilha."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Agendamento on-line, em breve",
+     "texto": "Você vai poder deixar cada pessoa pedir um horário livre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(uma paciente) Tem vaga quinta?",
+      "zymplo": "Quinta está livre às 15. Posso reservar pra você?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Evolução de cada paciente",
+     "texto": "Em breve: suas anotações de sessão organizadas por pessoa."
+    },
+    {
+     "titulo": "Dúvidas comuns respondidas",
+     "texto": "Em breve o Zymplo vai poder passar endereço, horários e o que levar pra quem escreve."
+    },
+    {
+     "titulo": "Sessão por vídeo",
+     "texto": "Em breve: o link da chamada junto de cada sessão."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra quem atende em domicílio?",
+     "r": "Serve. Anote o bairro ou o endereço no horário e veja pelo celular."
+    },
+    {
+     "p": "Ele monta a sequência sozinho?",
+     "r": "Ele repete os compromissos que você pedir; não confirma nada com o paciente."
+    },
+    {
+     "p": "O que acontece quando anoto um pagamento?",
+     "r": "Antes de salvar, ele pergunta. Anotar não é receber o dinheiro."
+    }
+   ],
+   "cta": "Organizar minhas sessões no WhatsApp"
+  },
+  "en": {
+   "persona": "physical therapist",
+   "titulo": "Session series on track, money clear, nothing left hanging",
+   "bajada": "For clinic or home visits: series of sessions on your calendar and what each patient still owes, all by voice note.",
+   "dolores": [
+    {
+     "titulo": "Ten sessions, count lost",
+     "texto": "Treatments run in series and you tally on paper where each one stands."
+    },
+    {
+     "titulo": "Last-minute cancellation",
+     "texto": "A gap opens up and you do not know whom to offer it to."
+    },
+    {
+     "titulo": "Paid at the end",
+     "texto": "You treat today, payment comes later, and later gets forgotten."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "A whole series in one note",
+     "texto": "Save the repeating days and move only the one that changes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Raul Mondays and Wednesdays at 8",
+      "zymplo": "Saved: Mondays and Wednesdays at 8, Raul's sessions."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What happened with each person",
+     "texto": "Ask by chat what is on record: payments and visits.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Raul?",
+      "zymplo": "For Raul: upcoming visits and the payments you noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Balance at the end of a cycle",
+     "texto": "Note what is still pending and ask for each person's total.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much does Elena owe me?",
+      "zymplo": "Here is the open balance you noted for Elena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "A nudge to fill the gap",
+     "texto": "Ask Zymplo to remind you to call someone on your waiting list.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me at noon to call Nora about the afternoon gap",
+      "zymplo": "I will ping you at noon."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Room rent and supplies",
+     "texto": "Log bands, gel or rent and see what is left this month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Spent on resistance bands, here is the receipt",
+      "zymplo": "Read it. Save it as a supplies expense?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice for reimbursement",
+     "texto": "Ask for your invoice by chat, where available in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Elena's invoice for her sessions",
+      "zymplo": "If it is available in your country, I will prepare it. Can you confirm the details?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ejercicios_domiciliarios",
+     "titulo": "Home routines, coming soon",
+     "texto": "You'll be able to build a routine and share it with the person doing it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build Raul's knee routine",
+      "zymplo": "Routine ready with your exercises. Check it and share it."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Online booking, coming soon",
+     "texto": "You'll be able to let each person request an open slot.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(a patient) Any room on Thursday?",
+      "zymplo": "Thursday is free at 3 pm. Shall I hold it for you?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Each patient's progress",
+     "texto": "Coming soon: your session notes sorted by person."
+    },
+    {
+     "titulo": "Common questions answered",
+     "texto": "Coming soon, Zymplo will share address, hours and what to bring with people who write."
+    },
+    {
+     "titulo": "Video sessions",
+     "texto": "Coming soon: the call link next to each session."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work for home visits?",
+     "r": "Yes. Note the area or address on the slot and check it from your phone."
+    },
+    {
+     "p": "Does it build the series by itself?",
+     "r": "It repeats the appointments you ask for; it confirms nothing with the patient."
+    },
+    {
+     "p": "What happens when I note a payment?",
+     "r": "It asks before saving. Noting it does not move any money."
+    }
+   ],
+   "cta": "Organize my sessions on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Hay tratamientos en serie y tenés que contar en un cuaderno por dónde van."
+   },
+   {
+    "texto": "Se libera un hueco y no sabés a quién ofrecérselo."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá los días que se repiten y mové solo el que cambie."
+   },
+   {
+    "texto": "Preguntá por chat qué hay anotado: cobros y citas."
+   },
+   {
+    "texto": "Anotá lo que queda pendiente y preguntá el total de cada persona."
+   },
+   {
+    "texto": "Pedí que Zymplo te recuerde llamar a alguien de tu lista de espera.",
+    "ejemplo": {
+     "persona": "Recordame a las 12 llamar a Nora por el hueco de la tarde"
+    }
+   },
+   {
+    "texto": "Anotá bandas, gel o alquiler y mirá cuánto queda del mes."
+   },
+   {
+    "texto": "Pedí tu factura o nota por chat, según tu país.",
+    "ejemplo": {
+     "zymplo": "Si en tu país está disponible, la preparo. Confirmá los datos."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá la rutina de rodilla de Raúl",
+     "zymplo": "Rutina lista con tus ejercicios. Revisala y compartila."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Sí. Anotá en el turno la zona o la dirección y consultalo desde el teléfono."
+   },
+   {
+    "r": "Repite los compromisos que vos pedís; no confirma nada con el paciente."
+   },
+   {}
+  ],
+  "cta": "Ordená tus sesiones por WhatsApp"
+ }
+}

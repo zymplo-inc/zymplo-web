@@ -1,0 +1,477 @@
+{
+ "id": "agencia-de-empleo",
+ "textos": {
+  "es": {
+   "persona": "reclutador",
+   "titulo": "Entrevistas y clientes en orden mientras buscas gente",
+   "bajada": "Anota entrevistas, pedidos de personal y colocaciones por cobrar hablando por WhatsApp, sin abrir planillas.",
+   "dolores": [
+    {
+     "titulo": "Agenda de entrevistas cruzada",
+     "texto": "Candidatos y clientes piden horarios por todos lados y alguien queda plantado."
+    },
+    {
+     "titulo": "Seguimientos que caen",
+     "texto": "Prometiste enviar la terna y el lunes ya no recuerdas para quién era."
+    },
+    {
+     "titulo": "Colocaciones sin cobrar",
+     "texto": "La persona ya empezó a trabajar y tu honorario sigue en el aire."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Tus empresas clientes a mano",
+     "texto": "Guarda contactos y datos de quien te pide personal y búscalos al instante de la llamada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Julián, de la distribuidora",
+      "zymplo": "Guardado. ¿Qué dato más agrego?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entrevistas sin choques",
+     "texto": "Carga fecha y hora con texto o audio, y pregunta qué tienes hoy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entrevisto a Paola el martes a las tres",
+      "zymplo": "Anotado para el martes a las tres."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interesados desde tus anuncios",
+     "texto": "En la app, quienes llegan por tus anuncios quedan anotados como interesados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo quién respondió a mi aviso?",
+      "zymplo": "En la app, en tus interesados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Ternas y devoluciones pendientes",
+     "texto": "Anota lo prometido con fecha y recibe el aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Enviar la terna a Julián el jueves",
+      "zymplo": "Quedó como pendiente para el jueves."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Honorarios por cobrar",
+     "texto": "Sabe qué colocaciones faltan cobrar y marca las pagadas. Antes de anotar te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué honorarios me deben?",
+      "zymplo": "Tienes pendiente el de la distribuidora de Julián."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura de la colocación",
+     "texto": "Prepara y emite tu factura o nota electrónica donde ya está habilitada, según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura para Julián",
+      "zymplo": "Si en tu país ya está habilitada, te armo el borrador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Primer filtro de candidatos",
+     "texto": "Un asistente que converse con postulantes está en camino.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Pregunta disponibilidad a los postulantes",
+      "zymplo": "Atender postulantes está en camino. Por ahora puedo recordarte que les escribas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Acuerdos firmados",
+     "texto": "La firma de contratos con empresas y candidatos está en camino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que Julián firme el acuerdo",
+      "zymplo": "La firma está en camino. Por ahora puedo anotarte que se lo mandes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Turnos de temporales",
+     "texto": "En camino: saber quién cubre cada turno."
+    },
+    {
+     "titulo": "Pago de temporales",
+     "texto": "En camino. Hoy puedes registrar cada pago como gasto."
+    },
+    {
+     "titulo": "Opinión de los clientes",
+     "texto": "En camino: saber cómo le fue con la persona colocada."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lee currículums y arma la terna?",
+     "r": "No. No analiza currículums; anotas candidatos, fechas y pendientes."
+    },
+    {
+     "p": "¿Publica ofertas en portales de empleo?",
+     "r": "No publica en portales. En la app se anotan los interesados que llegan de tus anuncios."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp la próxima entrevista o el cliente que quieras guardar."
+    }
+   ],
+   "cta": "Anota tu próxima entrevista por WhatsApp"
+  },
+  "pt": {
+   "persona": "recrutador",
+   "titulo": "Entrevistas e clientes em ordem enquanto você contrata",
+   "bajada": "Anote entrevistas, vagas pedidas e taxas a receber falando pelo WhatsApp, sem abrir planilha.",
+   "dolores": [
+    {
+     "titulo": "Agenda de entrevistas cruzada",
+     "texto": "Candidatos e clientes pedem horário por todo lado e alguém fica esperando."
+    },
+    {
+     "titulo": "Retorno que cai",
+     "texto": "Você prometeu enviar os finalistas e na segunda não lembra para quem era."
+    },
+    {
+     "titulo": "Vaga fechada sem receber",
+     "texto": "A pessoa já começou a trabalhar e sua taxa segue no ar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Seus clientes contratantes",
+     "texto": "Guarde contatos e dados de quem pede gente e ache na hora da ligação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Julião, da distribuidora",
+      "zymplo": "Salvo. Acrescento mais algum dado?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entrevistas sem choque",
+     "texto": "Coloque data e hora por texto ou áudio e pergunte o que tem hoje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entrevisto a Paula terça às três",
+      "zymplo": "Anotado para terça às três."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interessados dos anúncios",
+     "texto": "No app, quem chega pelos seus anúncios fica anotado como interessado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo quem respondeu meu anúncio?",
+      "zymplo": "No app, nos seus interessados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Finalistas e retornos pendentes",
+     "texto": "Anote o prometido com data e receba o aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mandar os finalistas para o Julião na quinta",
+      "zymplo": "Ficou como pendência para quinta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Taxas a receber",
+     "texto": "Veja quais contratações faltam receber e marque as pagas. Antes de anotar, ele pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que taxas estão em aberto?",
+      "zymplo": "Está pendente a da distribuidora do Julião."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota da contratação",
+     "texto": "Prepare e emita sua nota eletrônica onde já está habilitada, conforme o seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota para o Julião",
+      "zymplo": "Se já estiver habilitada para você, monto o rascunho."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Primeira triagem",
+     "texto": "Um assistente que converse com candidatos está a caminho.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Pergunta a disponibilidade aos candidatos",
+      "zymplo": "Atender candidatos está a caminho. Por enquanto posso te lembrar de escrever."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Acordos assinados",
+     "texto": "A assinatura de contratos com clientes e candidatos está a caminho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que o Julião assine o acordo",
+      "zymplo": "A assinatura está a caminho. Por enquanto posso te lembrar de enviar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Turnos de temporários",
+     "texto": "A caminho: saber quem cobre cada turno."
+    },
+    {
+     "titulo": "Pagamento de temporários",
+     "texto": "A caminho. Hoje você registra cada pagamento como despesa."
+    },
+    {
+     "titulo": "Opinião dos clientes",
+     "texto": "A caminho: saber como está indo quem você colocou."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele lê currículos e escolhe finalistas?",
+     "r": "Não. Não analisa currículos; você anota candidatos, datas e pendências."
+    },
+    {
+     "p": "Publica vagas em sites de emprego?",
+     "r": "Não publica em sites. No app ficam os interessados que chegam dos seus anúncios."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Mande no WhatsApp a próxima entrevista ou o cliente que quer guardar."
+    }
+   ],
+   "cta": "Anote a próxima entrevista pelo WhatsApp"
+  },
+  "en": {
+   "persona": "recruiter",
+   "titulo": "Interviews and clients sorted while you hire",
+   "bajada": "Note interviews, open roles and placement fees by talking on WhatsApp, with no spreadsheet to open.",
+   "dolores": [
+    {
+     "titulo": "Crossed interview slots",
+     "texto": "Candidates and clients ask for times everywhere and someone is left waiting."
+    },
+    {
+     "titulo": "Follow-ups that drop",
+     "texto": "You promised a shortlist and by Monday you forget who it was for."
+    },
+    {
+     "titulo": "Placed but unpaid",
+     "texto": "The person has started work and your fee is still up in the air."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Your hiring clients at hand",
+     "texto": "Save contacts of those who ask for staff and find them when they call.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Julian from the distributor",
+      "zymplo": "Saved. Anything else to add?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Interviews without clashes",
+     "texto": "Add date and time by text or voice and ask what is on today.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I interview Paula on Tuesday at three",
+      "zymplo": "Booked for Tuesday at three."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Responses to your ads",
+     "texto": "In the app, people arriving from your ads are saved as interested contacts.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see who answered my ad?",
+      "zymplo": "In the app, under interested contacts."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Shortlists and feedback due",
+     "texto": "Note what you promised with a date and get a reminder.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send Julian the shortlist on Thursday",
+      "zymplo": "Added to your list for Thursday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Fees to collect",
+     "texto": "See which placements are unpaid and mark the paid ones. It asks before recording.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which fees are outstanding?",
+      "zymplo": "Julian's distributor is still pending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Placement invoice",
+     "texto": "Prepare and issue your electronic invoice where it is already enabled, depending on your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice for Julian",
+      "zymplo": "If it is enabled for your country, I will draft it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "First candidate screening",
+     "texto": "An assistant that chats with applicants is on the way.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Ask applicants when they can start",
+      "zymplo": "Talking to applicants is on the way. For now I can remind you to message them."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Signed agreements",
+     "texto": "Signing agreements with clients and candidates is on the way.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Get Julian to sign the agreement",
+      "zymplo": "Signing is on the way. For now I can remind you to send it."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Temp shifts",
+     "texto": "On the way: knowing who covers each shift."
+    },
+    {
+     "titulo": "Temp payroll",
+     "texto": "On the way. Today you record each payment as an expense."
+    },
+    {
+     "titulo": "Client feedback",
+     "texto": "On the way: hearing how your placement is doing."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it read CVs and shortlist?",
+     "r": "No. It does not analyse CVs; you note candidates, dates and tasks."
+    },
+    {
+     "p": "Does it post jobs to job boards?",
+     "r": "It does not post to boards. The app keeps the contacts arriving from your ads."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send us on WhatsApp your next interview or a client to save."
+    }
+   ],
+   "cta": "Book your next interview on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Entrevistas y clientes en orden mientras buscás gente",
+  "bajada": "Anotá entrevistas, pedidos de personal y colocaciones por cobrar hablando por WhatsApp, sin abrir planillas.",
+  "dolores": [
+   {},
+   {
+    "texto": "Prometiste enviar la terna y el lunes ya no recordás para quién era."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Guardá contactos y datos de quien te pide personal y buscalos al instante de la llamada.",
+    "ejemplo": {
+     "persona": "Guardá a Julián, de la distribuidora"
+    }
+   },
+   {
+    "texto": "Cargá fecha y hora con texto o audio, y preguntá qué tenés hoy."
+   },
+   {},
+   {
+    "texto": "Anotá lo prometido con fecha y recibí el aviso."
+   },
+   {
+    "texto": "Sabé qué colocaciones faltan cobrar y marcá las pagadas. Antes de anotar te pregunta.",
+    "ejemplo": {
+     "zymplo": "Tenés pendiente el de la distribuidora de Julián."
+    }
+   },
+   {
+    "texto": "Prepará y emití tu factura o nota electrónica donde ya está habilitada, según tu país."
+   },
+   {
+    "ejemplo": {
+     "persona": "Preguntá disponibilidad a los postulantes"
+    }
+   },
+   {}
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "En camino. Hoy podés registrar cada pago como gasto."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. No analiza currículums; anotás candidatos, fechas y pendientes."
+   },
+   {},
+   {
+    "r": "Escribís por WhatsApp la próxima entrevista o el cliente que quieras guardar."
+   }
+  ],
+  "cta": "Anotá tu próxima entrevista por WhatsApp"
+ }
+}

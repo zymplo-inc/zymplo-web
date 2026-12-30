@@ -1,0 +1,421 @@
+{
+ "id": "zapateria",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una zapatería",
+   "titulo": "Que sepas cómo cierra cada temporada de calzado",
+   "bajada": "Para zapaterías: facturas, pagos pendientes, encargos de números y el mes en claro, por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El número que se pidió y nunca llegó el aviso",
+     "texto": "El cliente quería un cuarenta y dos en marrón, llegó la caja y nadie lo llamó."
+    },
+    {
+     "titulo": "Temporada de colegio en una semana",
+     "texto": "Zapatos negros para todos, factura para unos y pago a plazos para otros."
+    },
+    {
+     "titulo": "Las cajas se venden, el resultado no se ve",
+     "texto": "Pagas al fabricante y no sabes si ya recuperaste la colección de invierno."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura sin salir del local",
+     "texto": "La pides por WhatsApp, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz factura al señor Ibáñez por los botines",
+      "zymplo": "Voy con la factura del señor Ibáñez. Primero compruebo la disponibilidad en tu país."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "La temporada en números",
+     "texto": "Resumen de ingresos y gastos, con informe en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerró el invierno hasta ahora?",
+      "zymplo": "Preparo el resumen de ingresos y gastos. El informe queda en la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo que se llevaron a cuenta",
+     "texto": "Anotas lo que deben y lo que van pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que la mamá de Tomás lleva las zapatillas y paga después, el importe que me dijiste",
+      "zymplo": "Anotado a su nombre. Cuando pague una parte, me dices."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Recordar llamar al del pedido",
+     "texto": "Recordatorios para ti, con el número y el color que anotes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el lunes llamar a Sergio por sus botas marrones",
+      "zymplo": "Listo. El lunes te recuerdo llamar a Sergio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha del cliente",
+     "texto": "Sus cobros a mano cuando vuelve.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame la ficha de Carla",
+      "zymplo": "Esta es la ficha de Carla, con lo que le cobraste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "En camino: números disponibles",
+     "texto": "Vas a poder saber qué número queda de cada modelo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Queda el mocasín en número cuarenta?",
+      "zymplo": "Cuando llegue esta función, te diré qué números quedan."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: cobro en mostrador",
+     "texto": "Vas a poder cerrar la venta desde la caja."
+    },
+    {
+     "titulo": "En camino: varios locales",
+     "texto": "Vas a poder mirar cada sucursal por separado."
+    },
+    {
+     "titulo": "En camino: cambios de número",
+     "texto": "Vas a poder registrar cambios y devoluciones."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sabe qué números tengo?",
+     "r": "Todavía no. El stock está en camino."
+    },
+    {
+     "p": "¿Llama al cliente por su pedido?",
+     "r": "No. Te lo recuerda a ti y tú lo llamas."
+    },
+    {
+     "p": "¿Puedo anotar entre dos clientes?",
+     "r": "Sí. Un audio corto y sigues atendiendo."
+    }
+   ],
+   "cta": "Ordenar mi zapatería"
+  },
+  "pt": {
+   "persona": "quem tem uma loja de calçados",
+   "titulo": "Saiba como fecha cada temporada de calçado",
+   "bajada": "Pra loja de calçados: notas, pagamentos pendentes, encomenda de numeração e o mês claro, pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O número pedido que ninguém avisou",
+     "texto": "O cliente queria um quarenta e dois marrom, a caixa chegou e ninguém ligou."
+    },
+    {
+     "titulo": "Volta às aulas numa semana",
+     "texto": "Sapato preto pra todo mundo, nota pra uns e pagamento depois pra outros."
+    },
+    {
+     "titulo": "As caixas saem, o resultado não aparece",
+     "texto": "Paga o fabricante e não sabe se já recuperou a coleção de inverno."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota sem sair da loja",
+     "texto": "Você pede pelo WhatsApp, nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz nota pro Seu Ivan das botinas",
+      "zymplo": "Vou fazer a nota do Seu Ivan. Primeiro vejo se está disponível no seu país."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "A temporada em números",
+     "texto": "Resumo de entradas e gastos, com relatório no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como está o inverno até agora?",
+      "zymplo": "Monto o resumo de entradas e gastos. O relatório fica no app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O que levaram na conta",
+     "texto": "Anota o que devem e o que vão pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a mãe do Tomás levou o tênis e paga depois, o valor que te falei",
+      "zymplo": "Anotado no nome dela. Quando pagar uma parte, me avisa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembrar de ligar pro cliente",
+     "texto": "Lembretes pra você, com o número e a cor que anotar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra segunda de ligar pro Sérgio sobre a bota marrom",
+      "zymplo": "Fechado. Segunda eu te lembro de ligar pro Sérgio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha do cliente",
+     "texto": "Os recebimentos à mão quando ele volta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mostra a ficha da Carla",
+      "zymplo": "Essa é a ficha da Carla, com o que você recebeu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Chegando: numeração disponível",
+     "texto": "Você vai poder saber que número sobrou de cada modelo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Tem o mocassim no quarenta?",
+      "zymplo": "Quando essa função chegar, digo que números sobraram."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: venda no balcão",
+     "texto": "Você vai poder fechar a venda no caixa."
+    },
+    {
+     "titulo": "Chegando: várias lojas",
+     "texto": "Você vai poder olhar cada filial separada."
+    },
+    {
+     "titulo": "Chegando: trocas de número",
+     "texto": "Você vai poder registrar trocas e devoluções."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele sabe quais números eu tenho?",
+     "r": "Ainda não. Estoque está chegando."
+    },
+    {
+     "p": "Ele liga pro cliente sobre a encomenda?",
+     "r": "Não. Ele lembra você, e você liga."
+    },
+    {
+     "p": "Dá pra anotar entre um cliente e outro?",
+     "r": "Dá. Um áudio curto e você continua atendendo."
+    }
+   ],
+   "cta": "Organizar minha loja de calçados"
+  },
+  "en": {
+   "persona": "shoe store owner",
+   "titulo": "Know how each shoe season really closes",
+   "bajada": "For shoe stores: invoices, pending payments, size requests and a clear month, on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The size nobody called about",
+     "texto": "The customer wanted a forty-two in brown, the box arrived and nobody called."
+    },
+    {
+     "titulo": "School season in one week",
+     "texto": "Black shoes for everyone, invoices for some, pay-later for others."
+    },
+    {
+     "titulo": "Boxes sell, the result stays hidden",
+     "texto": "You pay the maker and do not know if winter stock has paid off."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices without leaving the store",
+     "texto": "Ask on WhatsApp, in countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make an invoice for Mr Ivan's boots",
+      "zymplo": "On it. First I check availability in your country."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The season in numbers",
+     "texto": "Income and expense summary, with a report in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How is winter looking so far?",
+      "zymplo": "Preparing income and expenses. The report stays in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "What went on account",
+     "texto": "Note what they owe and what they pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Tomas's mum took the sneakers and pays later, the amount I told you",
+      "zymplo": "Saved under her name. Tell me when she pays part of it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Remember to call them",
+     "texto": "Reminders for you, with the size and color you note.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Monday to call Sergio about his brown boots",
+      "zymplo": "Done. On Monday I will remind you to call Sergio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Customer card",
+     "texto": "Payments at hand when they come back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me Carla's card",
+      "zymplo": "Here is Carla's card with what you collected."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Coming: sizes available",
+     "texto": "You will be able to know which size is left in each model.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Is the loafer left in forty?",
+      "zymplo": "When this arrives, I will tell you which sizes are left."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: counter checkout",
+     "texto": "You will be able to close sales at the register."
+    },
+    {
+     "titulo": "Coming: several stores",
+     "texto": "You will be able to view each branch separately."
+    },
+    {
+     "titulo": "Coming: size exchanges",
+     "texto": "You will be able to record exchanges and returns."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it know which sizes I have?",
+     "r": "Not yet. Stock is on the way."
+    },
+    {
+     "p": "Does it call the customer about the order?",
+     "r": "No. It reminds you, and you call."
+    },
+    {
+     "p": "Can I note things between customers?",
+     "r": "Yes. A short voice note and you keep serving."
+    }
+   ],
+   "cta": "Organize my shoe store"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Pagás al fabricante y no sabés si ya recuperaste la colección de invierno."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "La pedís por WhatsApp, en los países donde está disponible.",
+    "ejemplo": {
+     "persona": "Hacé factura al señor Ibáñez por los botines"
+    }
+   },
+   {},
+   {
+    "texto": "Anotás lo que deben y lo que van pagando.",
+    "ejemplo": {
+     "persona": "Anotá que la mamá de Tomás lleva las zapatillas y paga después, el importe que me dijiste",
+     "zymplo": "Anotado a su nombre. Cuando pague una parte, me decís."
+    }
+   },
+   {
+    "texto": "Recordatorios para vos, con el número y el color que anotes.",
+    "ejemplo": {
+     "persona": "Recordame el lunes llamar a Sergio por sus botas marrones"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame la ficha de Carla"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te lo recuerda a vos y vos lo llamás."
+   },
+   {
+    "r": "Sí. Un audio corto y seguís atendiendo."
+   }
+  ]
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "zapaterías: facturas, pagos",
+    "zapaterías: pagos"
+   ],
+   [
+    "factura para unos y",
+    "recibo para unos y"
+   ]
+  ],
+  "en": [
+   [
+    "invoices, pending payments",
+    "pending payments"
+   ],
+   [
+    "invoices for some",
+    "receipts for some"
+   ]
+  ]
+ }
+}

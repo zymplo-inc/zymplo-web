@@ -1,0 +1,375 @@
+{
+ "id": "equipo-de-atencion",
+ "textos": {
+  "es": {
+   "persona": "coordinador o coordinadora de un equipo de atención",
+   "titulo": "Tu equipo de atención con los pendientes claros en cada turno",
+   "bajada": "Para equipos que se pasan la posta: el que entra sabe qué quedó abierto, qué se prometió y por qué.",
+   "dolores": [
+    {
+     "titulo": "El cambio de turno borra contexto",
+     "texto": "Lo que sabía quien salió no llega a quien entra y el cliente empieza de cero."
+    },
+    {
+     "titulo": "Dos contestan lo mismo",
+     "texto": "Sin claridad sobre quién atiende, llegan respuestas dobles o ninguna."
+    },
+    {
+     "titulo": "La respuesta que cada uno inventa",
+     "texto": "Preguntas frecuentes contestadas distinto según quién atienda ese día."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Bandeja con lo pendiente",
+     "texto": "Los mensajes entran a un lugar donde se ve cuáles esperan respuesta.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Acabo de entrar, ¿qué quedó?",
+      "zymplo": "Quedan conversaciones de Liliana y de Fabián sin respuesta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Tareas para el siguiente turno",
+     "texto": "Lo que falta se deja escrito como tarea, no como comentario de pasillo.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Deja tarea al turno de la tarde: confirmar el reemplazo de Liliana.",
+      "zymplo": "Tarea creada para el turno de la tarde."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Contexto al derivar",
+     "texto": "El historial acompaña la conversación cuando cambia de manos.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Pasa a Fabián a Nadia.",
+      "zymplo": "Derivado a Nadia junto con lo que Fabián explicó."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos de seguimiento",
+     "texto": "Las fechas prometidas te llegan como recordatorio.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Recuérdame revisar el reintegro de Fabián el viernes.",
+      "zymplo": "Te aviso el viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Asistente para lo repetido",
+     "texto": "En camino: que conteste consultas frecuentes con la información que cargues y derive lo demás.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Que responda los horarios solo.",
+      "zymplo": "El asistente para clientes está en camino. Hoy responde tu equipo desde la bandeja."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "colaboracion",
+     "titulo": "Varios atendiendo a la vez",
+     "texto": "En camino: responsable visible por conversación y permisos por persona.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Quién está atendiendo a Liliana?",
+      "zymplo": "La vista de equipo con responsables está en camino. Puedo mostrarte la historia."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Respuestas compartidas",
+     "texto": "En camino: una guía común para que todos contesten igual."
+    },
+    {
+     "titulo": "Casos numerados",
+     "texto": "En camino: seguir cada reclamo de principio a fin."
+    },
+    {
+     "titulo": "Tiempos máximos",
+     "texto": "En camino: aviso antes de que se venza el plazo prometido."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Cada agente necesita un número distinto?",
+     "r": "La idea es reunir los canales conectados en una bandeja; no hace falta que cada quien use su teléfono personal."
+    },
+    {
+     "p": "¿Tiene respuestas guardadas para todos?",
+     "r": "La guía compartida está en camino."
+    },
+    {
+     "p": "¿Se ve quién contestó?",
+     "r": "Las vistas de equipo detalladas van en camino. Hoy se conserva el historial al derivar."
+    }
+   ],
+   "cta": "Ordenar mi equipo de atención"
+  },
+  "pt": {
+   "persona": "coordenador ou coordenadora de equipe de atendimento",
+   "titulo": "Sua equipe de atendimento sabendo o que ficou pendente",
+   "bajada": "Pra equipe que passa o bastão: quem entra sabe o que ficou aberto, o que foi prometido e por quê.",
+   "dolores": [
+    {
+     "titulo": "Troca de turno apaga o contexto",
+     "texto": "O que quem saiu sabia não chega a quem entra, e o cliente recomeça do zero."
+    },
+    {
+     "titulo": "Dois respondem a mesma coisa",
+     "texto": "Sem clareza de quem atende, vem resposta dobrada ou nenhuma."
+    },
+    {
+     "titulo": "Cada um inventa a resposta",
+     "texto": "Pergunta frequente respondida de um jeito conforme quem está no dia."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Caixa com o que falta",
+     "texto": "As mensagens caem num lugar onde se vê quais esperam retorno.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Acabei de entrar, o que ficou?",
+      "zymplo": "Ficaram conversas da Liliana e do Fabiano sem resposta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Tarefa pro próximo turno",
+     "texto": "O que falta fica escrito como tarefa, não como recado de corredor.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Deixa tarefa pro turno da tarde: confirmar a troca da Liliana.",
+      "zymplo": "Tarefa criada pro turno da tarde."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Contexto ao repassar",
+     "texto": "O histórico acompanha a conversa quando muda de mão.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Passa o Fabiano pra Nádia.",
+      "zymplo": "Passado pra Nádia junto com o que o Fabiano explicou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembrete de retorno",
+     "texto": "As datas prometidas chegam como aviso.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Me lembra de ver o reembolso do Fabiano sexta.",
+      "zymplo": "Te aviso na sexta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Assistente pro repetido",
+     "texto": "Em breve: responder o que é frequente com a informação que você carregar e repassar o resto.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Quero que responda os horários sozinho.",
+      "zymplo": "O assistente pros clientes está a caminho. Hoje quem responde é sua equipe pela caixa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "colaboracion",
+     "titulo": "Várias pessoas juntas",
+     "texto": "Em breve: responsável visível por conversa e permissão por pessoa.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Quem tá atendendo a Liliana?",
+      "zymplo": "A visão de equipe com responsáveis está a caminho. Posso te mostrar a história."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Respostas compartilhadas",
+     "texto": "Em breve: um guia comum pra todo mundo responder igual."
+    },
+    {
+     "titulo": "Chamados numerados",
+     "texto": "Em breve: acompanhar cada reclamação do começo ao fim."
+    },
+    {
+     "titulo": "Tempo máximo",
+     "texto": "Em breve: aviso antes de estourar o prazo prometido."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Cada atendente precisa de um número?",
+     "r": "A ideia é juntar os canais conectados numa caixa; ninguém precisa usar o celular pessoal."
+    },
+    {
+     "p": "Tem resposta pronta pra todos?",
+     "r": "O guia compartilhado está a caminho."
+    },
+    {
+     "p": "Dá pra ver quem respondeu?",
+     "r": "Visão detalhada de equipe está a caminho. Hoje o histórico segue no repasse."
+    }
+   ],
+   "cta": "Organizar minha equipe"
+  },
+  "en": {
+   "persona": "support team coordinator",
+   "titulo": "Your support team knows what is still open at every shift",
+   "bajada": "For teams that hand over: whoever starts knows what is open, what was promised and why.",
+   "dolores": [
+    {
+     "titulo": "Shift change wipes context",
+     "texto": "What the outgoing person knew never reaches the next one, and the customer starts again."
+    },
+    {
+     "titulo": "Two answer the same thing",
+     "texto": "With no clear owner, customers get double replies or none."
+    },
+    {
+     "titulo": "Answers made up on the spot",
+     "texto": "Common questions get different replies depending on who is on."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Inbox of what is waiting",
+     "texto": "Messages arrive where you can see which ones await a reply.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Just started, what is left?",
+      "zymplo": "Conversations from Liliana and Fabian are unanswered."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Tasks for the next shift",
+     "texto": "Leftovers are written as tasks, not passed along in the corridor.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Leave a task for the afternoon: confirm Liliana's replacement.",
+      "zymplo": "Task created for the afternoon shift."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Context on handover",
+     "texto": "History travels with the chat when it changes hands.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Pass Fabian to Nadia.",
+      "zymplo": "Passed to Nadia with what Fabian explained."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Follow up alerts",
+     "texto": "Promised dates reach you as reminders.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Remind me to check Fabian's refund on Friday.",
+      "zymplo": "I'll alert you Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Assistant for repeats",
+     "texto": "Coming: answer common questions from info you load and hand over the rest.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Let it answer opening hours.",
+      "zymplo": "The customer assistant is coming. Today your team replies from the inbox."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "colaboracion",
+     "titulo": "Several people at once",
+     "texto": "Coming: a visible owner per chat and permissions per person.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Who is handling Liliana?",
+      "zymplo": "The team view with owners is coming. I can show the history."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Shared answers",
+     "texto": "Coming: a common guide so everyone replies alike."
+    },
+    {
+     "titulo": "Numbered cases",
+     "texto": "Coming: follow each complaint start to finish."
+    },
+    {
+     "titulo": "Time limits",
+     "texto": "Coming: an alert before a promised deadline lapses."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does each agent need a number?",
+     "r": "The idea is to gather connected channels in a shared inbox, so nobody relies on a personal phone."
+    },
+    {
+     "p": "Are there saved replies for everyone?",
+     "r": "The shared guide is coming."
+    },
+    {
+     "p": "Can I see who replied?",
+     "r": "Detailed team views are coming. Today history follows on handover."
+    }
+   ],
+   "cta": "Organize my support team"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {
+    "ejemplo": {
+     "persona": "Dejá tarea al turno de la tarde: confirmar el reemplazo de Liliana."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Pasá a Fabián a Nadia."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Recordame revisar el reintegro de Fabián el viernes."
+    }
+   },
+   {},
+   {}
+  ]
+ }
+}

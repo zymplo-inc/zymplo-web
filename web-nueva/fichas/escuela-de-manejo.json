@@ -1,0 +1,390 @@
+{
+ "id": "escuela-de-manejo",
+ "textos": {
+  "es": {
+   "persona": "instructor de manejo o dueño de una escuela chica",
+   "titulo": "Clases de manejo, saldos y papeles del alumno sin enredos",
+   "bajada": "Para el instructor que pasa el día en el auto: anota hablando y al bajar ya sabe qué viene y quién debe.",
+   "dolores": [
+    {
+     "titulo": "El volante no deja anotar",
+     "texto": "Entre una práctica y otra llegan mensajes para cambiar horario y no hay manos libres."
+    },
+    {
+     "titulo": "Paquetes a medio pagar",
+     "texto": "El alumno paga una parte, toma varias clases y el saldo queda en la cabeza de alguien."
+    },
+    {
+     "titulo": "Papeles y fechas de examen",
+     "texto": "Un documento que falta o una fecha olvidada atrasa al alumno y deja mal a la escuela."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Prácticas dictadas por audio",
+     "texto": "Con el auto detenido, un mensaje de voz y la clase queda agendada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Práctica de estacionamiento con Matías mañana a las ocho.",
+      "zymplo": "Agendada para mañana a las ocho con Matías."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo de cada alumno",
+     "texto": "Lo que falta pagar de su paquete, anotado a su nombre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto le falta a Valentina?",
+      "zymplo": "Valentina tiene un saldo pendiente. ¿Te preparo el mensaje para que se lo mandes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "La ficha del aspirante",
+     "texto": "Contacto, cómo llegó, qué categoría busca y en qué parte le cuesta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nuevo alumno Matías, quiere carné de auto y le cuesta el embrague.",
+      "zymplo": "Guardado. Matías, auto, reforzar embrague."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Fechas que no se pasan",
+     "texto": "El examen, el mantenimiento del auto o un papel que vence te llegan como aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame pedirle a Valentina su certificado antes del examen.",
+      "zymplo": "Listo. Te aviso antes para que se lo pidas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gastos del auto",
+     "texto": "Foto del comprobante de combustible o taller y queda anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando la foto del combustible de hoy.",
+      "zymplo": "Anotado como gasto de hoy. Lo ves en el mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Documentos del alumno guardados",
+     "texto": "Fotos y archivos juntos para no buscarlos en la galería.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la foto del documento de Matías.",
+      "zymplo": "Guardada con sus papeles."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Turnos de instructores",
+     "texto": "En camino: quién sale en qué auto y a qué hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién puede tomar la clase de la tarde?",
+      "zymplo": "El reparto de turnos entre instructores está en camino. Hoy veo tu propia agenda."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reservas hechas por el alumno",
+     "texto": "En camino: que elija su práctica desde un enlace con tus horarios libres."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Puedo usarlo mientras manejo?",
+     "r": "Úsalo con el auto detenido. Un audio corto al terminar la práctica alcanza."
+    },
+    {
+     "p": "¿Lleva el control de varios autos con su posición?",
+     "r": "No. Zymplo no sigue vehículos; ordena clases, alumnos, cobros y gastos."
+    },
+    {
+     "p": "¿Reserva el examen ante la autoridad?",
+     "r": "No. Te recuerda las fechas y guarda los papeles; el trámite lo haces tú."
+    }
+   ],
+   "cta": "Ordenar mis clases de manejo"
+  },
+  "pt": {
+   "persona": "instrutor de trânsito ou dono de autoescola pequena",
+   "titulo": "Aulas de direção, saldo e papéis do aluno sem rolo",
+   "bajada": "Pro instrutor que passa o dia no carro: anota falando e, ao descer, já sabe o que vem e quem deve.",
+   "dolores": [
+    {
+     "titulo": "Volante não deixa anotar",
+     "texto": "Entre uma aula e outra chegam mensagens pra mudar horário e não sobra mão."
+    },
+    {
+     "titulo": "Pacote pago pela metade",
+     "texto": "O aluno paga uma parte, faz várias aulas e o saldo fica na cabeça de alguém."
+    },
+    {
+     "titulo": "Papelada e data de prova",
+     "texto": "Um documento faltando ou uma data esquecida atrasa o aluno e queima a autoescola."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Aula marcada por áudio",
+     "texto": "Com o carro parado, um áudio e a aula entra na agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Aula de baliza com o Matias amanhã às oito.",
+      "zymplo": "Marcada pra amanhã às oito com o Matias."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo de cada aluno",
+     "texto": "O que falta pagar do pacote, anotado no nome dele.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto falta a Valentina?",
+      "zymplo": "A Valentina tem saldo em aberto. Preparo a mensagem pra você mandar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A ficha do candidato",
+     "texto": "Contato, como chegou, qual categoria quer e onde se enrola.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Aluno novo, Matias, quer carteira de carro e sofre com a embreagem.",
+      "zymplo": "Salvo. Matias, carro, reforçar embreagem."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Datas que não passam",
+     "texto": "Prova, revisão do carro ou documento vencendo chegam como lembrete.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de pedir o atestado da Valentina antes da prova.",
+      "zymplo": "Fechado. Te aviso antes pra você pedir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gasto do carro",
+     "texto": "Foto do comprovante de combustível ou oficina e fica anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tô mandando a foto do abastecimento de hoje.",
+      "zymplo": "Anotado como gasto de hoje. Aparece no seu mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Documentos do aluno guardados",
+     "texto": "Fotos e arquivos juntos, sem caçar na galeria.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a foto do documento do Matias.",
+      "zymplo": "Guardada junto com os papéis dele."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Escala de instrutores",
+     "texto": "Em breve: quem sai em qual carro e que horas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem pode pegar a aula da tarde?",
+      "zymplo": "A escala entre instrutores está a caminho. Hoje eu vejo a sua agenda."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva feita pelo aluno",
+     "texto": "Em breve: ele escolhe a aula por um link com seus horários livres."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Dá pra usar dirigindo?",
+     "r": "Use com o carro parado. Um áudio curto no fim da aula resolve."
+    },
+    {
+     "p": "Ele acompanha onde os carros estão?",
+     "r": "Não. O Zymplo não rastreia veículo; organiza aulas, alunos, cobranças e gastos."
+    },
+    {
+     "p": "Ele agenda a prova no órgão de trânsito?",
+     "r": "Não. Ele te lembra das datas e guarda os papéis; o trâmite é com você."
+    }
+   ],
+   "cta": "Organizar minhas aulas de direção"
+  },
+  "en": {
+   "persona": "driving instructor or small school owner",
+   "titulo": "Driving lessons, balances and learner papers without the muddle",
+   "bajada": "For instructors who live in the car: note it by voice and step out knowing what is next and who owes.",
+   "dolores": [
+    {
+     "titulo": "Hands on the wheel",
+     "texto": "Between lessons the reschedule messages arrive and there is no free moment to write."
+    },
+    {
+     "titulo": "Half paid packages",
+     "texto": "A learner pays part, takes several lessons and the balance lives in someone's head."
+    },
+    {
+     "titulo": "Papers and test dates",
+     "texto": "A missing document or a forgotten date delays the learner and reflects on your school."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Lessons booked by voice",
+     "texto": "With the car parked, one voice note puts the lesson in your calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Parking practice with Matt tomorrow at eight.",
+      "zymplo": "Booked for tomorrow at eight with Matt."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Each learner's balance",
+     "texto": "What is left to pay on the package, noted under their name.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much does Val still owe?",
+      "zymplo": "Val has a pending balance. Shall I draft the message for you to send?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Learner record",
+     "texto": "Contact, how they found you, licence wanted and what they struggle with.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "New learner Matt, car licence, struggles with the clutch.",
+      "zymplo": "Saved. Matt, car, work on clutch."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Dates that do not slip",
+     "texto": "Test day, car service or an expiring paper reach you as reminders.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to ask Val for her medical note before the test.",
+      "zymplo": "Done. I'll remind you beforehand to ask."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Car costs",
+     "texto": "Snap the fuel or garage slip and it is noted.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Here is a photo of today's fuel.",
+      "zymplo": "Logged as today's expense. It shows in your month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Learner documents kept",
+     "texto": "Photos and files together, no digging through your gallery.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the photo of Matt's ID.",
+      "zymplo": "Saved with his papers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Instructor rota",
+     "texto": "Coming: who takes which car and when.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who can cover the afternoon lesson?",
+      "zymplo": "Sharing shifts between instructors is coming. Today I see your own calendar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Learners book themselves",
+     "texto": "Coming: they pick a lesson from a link with your open times."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I use it while driving?",
+     "r": "Use it with the car stopped. A short voice note after the lesson is enough."
+    },
+    {
+     "p": "Does it track where the cars are?",
+     "r": "No. Zymplo does not track vehicles; it organizes lessons, learners, payments and costs."
+    },
+    {
+     "p": "Does it book the official test?",
+     "r": "No. It reminds you of dates and keeps the papers; you handle the application."
+    }
+   ],
+   "cta": "Organize my driving lessons"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Recordame pedirle a Valentina su certificado antes del examen."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá la foto del documento de Matías."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Usalo con el auto detenido. Un audio corto al terminar la práctica alcanza."
+   },
+   {},
+   {
+    "r": "No. Te recuerda las fechas y guarda los papeles; el trámite lo hacés vos."
+   }
+  ]
+ }
+}

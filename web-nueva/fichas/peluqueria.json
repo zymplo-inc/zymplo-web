@@ -1,0 +1,424 @@
+{
+ "id": "peluqueria",
+ "textos": {
+  "es": {
+   "persona": "peluquero o peluquera",
+   "titulo": "La agenda, el color de cada clienta y lo que te deben",
+   "bajada": "Para peluqueras y peluqueros: citas por audio con las manos en el cabello, fórmulas anotadas y el mes claro.",
+   "dolores": [
+    {
+     "titulo": "Manos con tintura, teléfono sonando",
+     "texto": "Piden turno mientras aplicas color. Si no lo anotas ahí, se te pisa con otro."
+    },
+    {
+     "titulo": "La fórmula que no recuerdas",
+     "texto": "La clienta quiere el mismo tono de la otra vez y no está anotado en ningún lado."
+    },
+    {
+     "titulo": "El paso la semana que viene",
+     "texto": "Un corte fiado, una mecha a medias. Se va sumando y nadie lo lleva."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Turno con un audio",
+     "texto": "Queda en tu agenda con servicio y nombre, sin soltar el pincel.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Carolina quiere mechas el sábado a las once.",
+      "zymplo": "Agendado el sábado a las once: mechas para Carolina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Fórmulas y gustos",
+     "texto": "Lo que anotes queda con la clienta para la próxima.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota la fórmula de Carolina: castaño claro con reflejos fríos.",
+      "zymplo": "Guardado en el historial de Carolina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado sin cuaderno",
+     "texto": "Se anota quién quedó debiendo y te pregunta antes de darlo por pagado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marina se hizo el corte y paga el viernes.",
+      "zymplo": "¿La anoto como pendiente de Marina para el viernes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Enlace para cobrar",
+     "texto": "Según el país y la cuenta conectada, envías un enlace para el saldo o la seña.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme un enlace para la seña de Carolina.",
+      "zymplo": "Si tu cuenta lo permite, lo preparo para que se lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Tinturas y productos",
+     "texto": "Foto del comprobante del proveedor y queda como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de tinturas y oxidante.",
+      "zymplo": "Anotada la compra de tinturas y oxidante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "El mes en una pregunta",
+     "texto": "Lo que entró y lo que se fue en insumos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "Te muestro lo cobrado, lo pendiente y los gastos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "comisiones_personal",
+     "titulo": "Parte de cada sillón",
+     "texto": "En camino: calcular lo de cada persona del local.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto le toca a Belén?",
+      "zymplo": "Las comisiones están en camino. Hoy ves las ventas que anotaste."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Turnos que se piden solos",
+     "texto": "En camino: la clienta elige hora desde un enlace."
+    },
+    {
+     "titulo": "Premiar a quien vuelve",
+     "texto": "En camino: sumar visitas y dar un beneficio."
+    },
+    {
+     "titulo": "Opiniones de tus clientas",
+     "texto": "En camino: pedir una opinión después de la visita."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Mis clientas pueden reservar solas?",
+     "r": "No todavía. Te escriben como siempre y tú dictas el turno."
+    },
+    {
+     "p": "Alquilo un sillón, ¿me sirve?",
+     "r": "Sí. Es tu agenda y tus cuentas, separadas de las del salón."
+    },
+    {
+     "p": "¿Le manda recordatorio a la clienta?",
+     "r": "El aviso es para ti. El mensaje lo mandas tú."
+    }
+   ],
+   "cta": "Ordenar mi agenda por WhatsApp"
+  },
+  "pt": {
+   "persona": "cabeleireiro ou cabeleireira",
+   "titulo": "A agenda, a cor de cada cliente e o que te devem",
+   "bajada": "Pra cabeleireiras e cabeleireiros: horário por áudio com a mão no cabelo, fórmula anotada e o mês claro.",
+   "dolores": [
+    {
+     "titulo": "Mão com tinta, celular tocando",
+     "texto": "Pedem horário no meio da coloração. Se não anota na hora, encavala."
+    },
+    {
+     "titulo": "A fórmula que sumiu",
+     "texto": "A cliente quer o mesmo tom da outra vez e não está anotado."
+    },
+    {
+     "titulo": "Passo semana que vem",
+     "texto": "Um corte fiado, uma mecha pela metade. Vai somando e ninguém controla."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Horário por áudio",
+     "texto": "Fica na agenda com serviço e nome, sem largar o pincel.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Carolina quer mechas sábado às onze.",
+      "zymplo": "Marcado sábado às onze: mechas da Carolina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Fórmulas e gostos",
+     "texto": "O que você anota fica com a cliente pra próxima.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a fórmula da Carolina: castanho claro com reflexo frio.",
+      "zymplo": "Guardado no histórico da Carolina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado sem caderno",
+     "texto": "Anota quem ficou devendo e pergunta antes de dar como pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Marina cortou e paga sexta.",
+      "zymplo": "Anoto como pendente da Marina pra sexta?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Link pra receber",
+     "texto": "Conforme o país e a conta conectada, você manda link do sinal ou saldo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz um link pro sinal da Carolina.",
+      "zymplo": "Se sua conta permitir, preparo pra você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Tintas e produtos",
+     "texto": "Foto do comprovante e já vira gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de tintura e oxidante.",
+      "zymplo": "Anotada a compra de tintura e oxidante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O mês numa pergunta",
+     "texto": "O que entrou e o que foi em material.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou esse mês?",
+      "zymplo": "Te mostro o recebido, o pendente e os gastos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "comisiones_personal",
+     "titulo": "Parte de cada cadeira",
+     "texto": "Em breve: calcular o que cabe a cada um do salão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto a Belém tem pra receber?",
+      "zymplo": "As comissões estão a caminho. Hoje você vê as vendas anotadas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Horário marcado sozinho",
+     "texto": "Em breve: a cliente escolhe o horário por um link."
+    },
+    {
+     "titulo": "Mimo pra quem volta",
+     "texto": "Em breve: somar visitas e dar um benefício."
+    },
+    {
+     "titulo": "Avaliações das clientes",
+     "texto": "Em breve: pedir uma avaliação depois da visita."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "A cliente marca sozinha?",
+     "r": "Ainda não. Ela te chama como sempre e você dita o horário."
+    },
+    {
+     "p": "Alugo uma cadeira, serve?",
+     "r": "Serve. É a sua agenda e suas contas, separadas do salão."
+    },
+    {
+     "p": "Manda lembrete pra cliente?",
+     "r": "O aviso é pra você. A mensagem você manda."
+    }
+   ],
+   "cta": "Organizar minha agenda pelo WhatsApp"
+  },
+  "en": {
+   "persona": "hairstylist",
+   "titulo": "Your bookings, each client color and what you are owed",
+   "bajada": "For hairstylists: bookings by voice with your hands in hair, color formulas noted and a clear month.",
+   "dolores": [
+    {
+     "titulo": "Dye on your hands, phone buzzing",
+     "texto": "Someone asks for a slot mid-color. Note it late and it double-books."
+    },
+    {
+     "titulo": "The formula you forgot",
+     "texto": "She wants the same shade as last time and it is written nowhere."
+    },
+    {
+     "titulo": "Pay you next week",
+     "texto": "A cut on credit, half paid highlights. It adds up with nobody tracking."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Book by voice",
+     "texto": "It lands on your calendar with service and name, brush in hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Carolina wants highlights Saturday at eleven.",
+      "zymplo": "Booked Saturday at eleven: highlights for Carolina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Formulas and tastes",
+     "texto": "Your notes stay with the client for next time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Carolina formula: light brown with cool tones.",
+      "zymplo": "Saved to Carolina history."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Tabs without a notebook",
+     "texto": "It notes who owes and asks before marking paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marina got a cut and pays Friday.",
+      "zymplo": "Should I note it as Marina pending for Friday?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "A link to get paid",
+     "texto": "By country and connected account, send a link for deposit or balance.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a link for Carolina deposit.",
+      "zymplo": "If your account allows it, I will prepare it for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Color and supplies",
+     "texto": "Photograph the supplier receipt and it is saved as an expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of color and developer purchase.",
+      "zymplo": "Color and developer purchase saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Your month in one question",
+     "texto": "What came in and what went on supplies.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in this month?",
+      "zymplo": "Here is what was collected, what is pending and costs."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "comisiones_personal",
+     "titulo": "Share per chair",
+     "texto": "Coming: work out what each person earns.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What does Belen get?",
+      "zymplo": "Commissions are coming. Today you can see the sales you noted."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Self-serve booking",
+     "texto": "Coming: clients pick a time from a link."
+    },
+    {
+     "titulo": "Reward return visits",
+     "texto": "Coming: count visits and give a perk."
+    },
+    {
+     "titulo": "Client reviews",
+     "texto": "Coming: ask for a review after the visit."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can clients book themselves?",
+     "r": "Not yet. They message you as usual and you say the booking."
+    },
+    {
+     "p": "I rent a chair, does it work?",
+     "r": "Yes. It is your calendar and your money, apart from the salon."
+    },
+    {
+     "p": "Does it remind the client?",
+     "r": "The alert is for you. You send the message."
+    }
+   ],
+   "cta": "Organize my bookings on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Piden turno mientras aplicás color. Si no lo anotás ahí, se te pisa con otro."
+   },
+   {
+    "titulo": "La fórmula que no recordás"
+   },
+   {}
+  ],
+  "resuelve": [
+   {},
+   {
+    "ejemplo": {
+     "persona": "Anotá la fórmula de Carolina: castaño claro con reflejos fríos."
+    }
+   },
+   {},
+   {
+    "texto": "Según el país y la cuenta conectada, enviás un enlace para el saldo o la seña.",
+    "ejemplo": {
+     "persona": "Haceme un enlace para la seña de Carolina."
+    }
+   },
+   {},
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No todavía. Te escriben como siempre y vos dictás el turno."
+   },
+   {},
+   {
+    "r": "El aviso es para vos. El mensaje lo mandás vos."
+   }
+  ]
+ }
+}

@@ -1,0 +1,439 @@
+{
+ "id": "albanileria",
+ "textos": {
+  "es": {
+   "persona": "albañil",
+   "titulo": "La pared sube y las cuentas de la obra no se pierden",
+   "bajada": "Anota materiales, adelantos y lo que te deben desde la obra, con un audio por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El material sale de tu bolsillo",
+     "texto": "Una bolsa de cemento hoy, arena mañana. Al final no sabes cuánto pusiste tú."
+    },
+    {
+     "titulo": "Cobrar por avance y perder la cuenta",
+     "texto": "Te pagan una parte por semana y después nadie recuerda cuánto falta."
+    },
+    {
+     "titulo": "Dos obras a la vez",
+     "texto": "Prometiste el revoque en una casa y el contrapiso en otra, el mismo día."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Lo que falta cobrar de cada obra",
+     "texto": "Ve quién te debe y marca cada pago que llega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me falta cobrar de Ramón?",
+      "zymplo": "Ramón tiene un saldo pendiente. ¿Quieres marcar un pago?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "El material anotado en el corralón",
+     "texto": "Di qué compraste apenas salís de pagar, o manda foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré cemento y arena para lo de Ramón",
+      "zymplo": "¿Lo anoto como compra de hoy para esa obra?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Qué obra toca hoy",
+     "texto": "Anota cada jornada con fecha y hora y recibe aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo esta semana?",
+      "zymplo": "El lunes revoque en lo de Ana y el miércoles contrapiso en lo de Ramón."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo que quedaron debiendo",
+     "texto": "Cuando te dicen que pagan después, queda anotado con nombre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ana quedó debiendo la mano de obra del baño",
+      "zymplo": "¿Confirmas que lo anote como pendiente de Ana?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto de obra en PDF",
+     "texto": "En camino: armar el presupuesto de mano de obra y material para enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el presupuesto de un muro para Luis",
+      "zymplo": "El presupuesto en PDF está en camino. Por ahora anoto el trabajo y te lo recuerdo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "El mes en limpio",
+     "texto": "Pregunta cuánto entró y cuánto salió, sin juntar papelitos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerré el mes?",
+      "zymplo": "Te muestro lo que entró y lo que salió según lo anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo cuando te pagan",
+     "texto": "Pide el recibo de la entrega y mándaselo al dueño de casa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz un recibo para Ramón por el adelanto",
+      "zymplo": "Recibo listo. ¿Va por WhatsApp o por correo?"
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cuentas de metros",
+     "texto": "En camino: medidas y metros de cada trabajo para calcular mejor."
+    },
+    {
+     "titulo": "Control del material",
+     "texto": "Estamos preparando el control de lo que queda en obra."
+    },
+    {
+     "titulo": "Orden de cada obra",
+     "texto": "En camino: una orden por trabajo, con lo pactado y su estado."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "No soy de escribir mucho, ¿sirve igual?",
+     "r": "Sí. Puedes mandar audio y contarlo como le hablas a un compañero."
+    },
+    {
+     "p": "¿Calcula cuántos ladrillos necesito?",
+     "r": "Todavía no. Las mediciones están en camino."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y anotas la obra de esta semana."
+    }
+   ],
+   "cta": "Manda un audio y anota tu obra"
+  },
+  "pt": {
+   "persona": "pedreiro",
+   "titulo": "A parede sobe e as contas da obra não se perdem",
+   "bajada": "Anote material, adiantamento e o que te devem direto da obra, com um áudio no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O material sai do seu bolso",
+     "texto": "Um saco de cimento hoje, areia amanhã. No fim não sabe quanto pôs do seu."
+    },
+    {
+     "titulo": "Receber por etapa e perder a conta",
+     "texto": "Pagam um pouco por semana e depois ninguém lembra quanto falta."
+    },
+    {
+     "titulo": "Duas obras ao mesmo tempo",
+     "texto": "Prometeu o reboco numa casa e o contrapiso na outra, no mesmo dia."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "O que falta receber de cada obra",
+     "texto": "Veja quem te deve e marque cada pagamento que chega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto falta receber do Ramon?",
+      "zymplo": "Ramon tem valor pendente. Quer marcar um pagamento?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Material anotado na loja",
+     "texto": "Fale o que comprou assim que pagar, ou mande foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei cimento e areia para o Ramon",
+      "zymplo": "Anoto como compra de hoje para essa obra?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Qual obra é hoje",
+     "texto": "Anote cada diária com data e hora e receba o aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho esta semana?",
+      "zymplo": "Segunda reboco na Ana e quarta contrapiso no Ramon."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O que ficaram devendo",
+     "texto": "Quando dizem que pagam depois, fica anotado com o nome.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Ana ficou devendo a mão de obra do banheiro",
+      "zymplo": "Confirma que anoto como pendência da Ana?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento de obra em PDF",
+     "texto": "A caminho: montar o orçamento de mão de obra e material para enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento de um muro para o Luís",
+      "zymplo": "O orçamento em PDF está a caminho. Por enquanto anoto o serviço e te lembro."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O mês passado a limpo",
+     "texto": "Pergunte quanto entrou e quanto saiu, sem juntar papelzinho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como fechei o mês?",
+      "zymplo": "Mostro o que entrou e o que saiu pelo que foi anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo quando pagam",
+     "texto": "Peça o recibo da parcela e mande para o dono da casa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz um recibo para o Ramon do adiantamento",
+      "zymplo": "Recibo pronto. Vai por WhatsApp ou e-mail?"
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Contas de metragem",
+     "texto": "A caminho: medidas e metragem de cada serviço para calcular melhor."
+    },
+    {
+     "titulo": "Controle do material",
+     "texto": "Estamos preparando o controle do que sobra na obra."
+    },
+    {
+     "titulo": "Ordem de cada obra",
+     "texto": "A caminho: uma ordem por serviço, com o combinado e o andamento."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Não sou de escrever muito, serve?",
+     "r": "Serve. Pode mandar áudio e contar como fala com um colega."
+    },
+    {
+     "p": "Ele calcula quantos tijolos preciso?",
+     "r": "Ainda não. As medições estão a caminho."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande mensagem no WhatsApp e anote a obra desta semana."
+    }
+   ],
+   "cta": "Mande um áudio e anote sua obra"
+  },
+  "en": {
+   "persona": "mason",
+   "titulo": "The wall goes up and the job money stays straight",
+   "bajada": "Note materials, advances and what people owe you from the site, with a WhatsApp voice message.",
+   "dolores": [
+    {
+     "titulo": "Materials come out of your pocket",
+     "texto": "A bag of cement today, sand tomorrow. In the end you do not know what you put in."
+    },
+    {
+     "titulo": "Paid in stages, count lost",
+     "texto": "They pay a bit each week and then nobody recalls what is left."
+    },
+    {
+     "titulo": "Two jobs at once",
+     "texto": "You promised plaster at one house and a floor base at another, same day."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "What each job still owes",
+     "texto": "See who owes you and mark every payment as it arrives.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much is Ramon still owing?",
+      "zymplo": "Ramon has an open balance. Mark a payment?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Materials noted at the yard",
+     "texto": "Say what you bought right after paying, or send a photo of the slip.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought cement and sand for Ramon",
+      "zymplo": "Shall I log it as today's purchase for that job?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Which site is today",
+     "texto": "Note each work day with date and time and get an alert before.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have this week?",
+      "zymplo": "Monday plaster at Ana's and Wednesday floor base at Ramon's."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "What was left unpaid",
+     "texto": "When they say they will pay later, it stays noted by name.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ana still owes the bathroom labor",
+      "zymplo": "Confirm I add it as pending for Ana?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Job quote as PDF",
+     "texto": "On the way: build a labor and materials quote to send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a quote for a wall for Luis",
+      "zymplo": "PDF quotes are on the way. For now I note the job and remind you."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Your month, cleaned up",
+     "texto": "Ask what came in and what went out, no more loose paper.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did my month close?",
+      "zymplo": "Here is what came in and went out from what you noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Receipt when they pay",
+     "texto": "Ask for a receipt for that instalment and send it to the homeowner.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Ramon a receipt for the advance",
+      "zymplo": "Receipt ready. WhatsApp or email?"
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Measurement math",
+     "texto": "On the way: sizes and square metres for each job."
+    },
+    {
+     "titulo": "Material tracking",
+     "texto": "We are preparing a way to track what is left on site."
+    },
+    {
+     "titulo": "An order per job",
+     "texto": "On the way: one order per job, with what was agreed and its status."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "I am not much of a typer, does it work?",
+     "r": "Yes. Send a voice message and tell it like you would tell a workmate."
+    },
+    {
+     "p": "Does it work out how many bricks I need?",
+     "r": "Not yet. Measurements are on the way."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message and note this week's job."
+    }
+   ],
+   "cta": "Send a voice message and note your job"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá materiales, adelantos y lo que te deben desde la obra, con un audio por WhatsApp.",
+  "dolores": [
+   {
+    "texto": "Una bolsa de cemento hoy, arena mañana. Al final no sabés cuánto pusiste vos."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Mirá quién te debe y marcá cada pago que llega.",
+    "ejemplo": {
+     "zymplo": "Ramón tiene un saldo pendiente. ¿Querés marcar un pago?"
+    }
+   },
+   {
+    "texto": "Decí qué compraste apenas salís de pagar, o mandá foto del comprobante."
+   },
+   {
+    "texto": "Anotá cada jornada con fecha y hora y recibí aviso antes."
+   },
+   {
+    "ejemplo": {
+     "zymplo": "¿Confirmás que lo anote como pendiente de Ana?"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé el presupuesto de un muro para Luis"
+    }
+   },
+   {
+    "texto": "Preguntá cuánto entró y cuánto salió, sin juntar papelitos."
+   },
+   {
+    "texto": "Pedí el recibo de la entrega y mandáselo al dueño de casa.",
+    "ejemplo": {
+     "persona": "Hacé un recibo para Ramón por el adelanto"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Sí. Podés mandar audio y contarlo como le hablás a un compañero."
+   },
+   {},
+   {
+    "r": "Escribís por WhatsApp y anotás la obra de esta semana."
+   }
+  ],
+  "cta": "Mandá un audio y anotá tu obra"
+ }
+}

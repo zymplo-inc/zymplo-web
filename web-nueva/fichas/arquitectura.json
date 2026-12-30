@@ -1,0 +1,434 @@
+{
+ "id": "arquitectura",
+ "textos": {
+  "es": {
+   "persona": "arquitecto",
+   "titulo": "Visitas de obra, entregas y cobros por etapa, al día",
+   "bajada": "Desde la obra manda un audio: la visita del jueves, el cambio que pidió el cliente o la etapa que ya puedes cobrar.",
+   "dolores": [
+    {
+     "titulo": "Los cambios se hablan en la obra",
+     "texto": "El cliente pide mover una pared de pie, entre polvo, y después nadie lo anotó."
+    },
+    {
+     "titulo": "Cobrar por etapas",
+     "texto": "Anteproyecto, planos, dirección de obra: cuesta saber qué parte está paga."
+    },
+    {
+     "titulo": "El proyecto te absorbe",
+     "texto": "Estás dibujando y se te pasa la entrega prometida o la visita."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas de obra",
+     "texto": "Anotas visitas y reuniones con fecha y hora, te avisa antes y preguntas qué hay hoy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Visita a la obra de Laura el jueves a las 10",
+      "zymplo": "Anotada la visita a la obra de Laura, jueves a las 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Cambios y entregas",
+     "texto": "Cada cambio pedido y cada plano por entregar queda en tu lista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Laura quiere agrandar la ventana, revisar antes del lunes",
+      "zymplo": "Anotado como pendiente: ventana de Laura, antes del lunes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Etapas por cobrar",
+     "texto": "Sabes qué está pendiente o vencido de cada cliente y marcas lo pagado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me falta cobrar de la casa de Martín?",
+      "zymplo": "Te muestro lo pendiente y lo vencido de Martín."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura de cada etapa",
+     "texto": "Preparas y emites tu factura desde el chat, donde ya está habilitada según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura a Martín por el anteproyecto",
+      "zymplo": "La preparo si tu país está habilitado. Mira los datos antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos del proyecto",
+     "texto": "Registras ploteos, viáticos o materiales que pagaste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pagué el ploteo de los planos de Laura",
+      "zymplo": "Registro el gasto. ¿Cuánto fue?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Qué dejó el mes",
+     "texto": "Un resumen de lo que entró y salió, y exportación desde la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumen de este mes",
+      "zymplo": "Aquí tienes ingresos y gastos registrados en el mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Honorarios en PDF",
+     "texto": "Estamos preparando presupuestos en PDF por etapa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma la propuesta en PDF para la reforma de Ana",
+      "zymplo": "El PDF está en camino. Por ahora anoto la propuesta como pendiente."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Opiniones de clientes",
+     "texto": "En camino, para juntar cómo quedaron contigo."
+    },
+    {
+     "titulo": "Respuestas a interesados",
+     "texto": "En camino, para contestar las primeras preguntas."
+    },
+    {
+     "titulo": "Conexión con otras herramientas",
+     "texto": "En camino, para no pasar datos a mano."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para dibujar planos o renders?",
+     "r": "No. Es para fechas, pendientes, gastos y cobros; el dibujo sigue en tus programas."
+    },
+    {
+     "p": "¿Lleva el avance de la obra por etapas?",
+     "r": "No como cronograma. Puedes anotar cada etapa como tarea con fecha."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Le escribes por WhatsApp tu próxima visita."
+    }
+   ],
+   "cta": "Anota tu próxima visita de obra"
+  },
+  "pt": {
+   "persona": "arquiteto",
+   "titulo": "Visitas de obra, entregas e parcelas por etapa em dia",
+   "bajada": "Da obra, mande um áudio: a visita de quinta, a mudança que o cliente pediu ou a etapa que já dá para cobrar.",
+   "dolores": [
+    {
+     "titulo": "Mudança se combina na obra",
+     "texto": "O cliente pede para mexer numa parede no meio da poeira e ninguém anota."
+    },
+    {
+     "titulo": "Cobrar por etapa",
+     "texto": "Estudo, projeto executivo, acompanhamento: fica difícil saber o que já foi pago."
+    },
+    {
+     "titulo": "O projeto engole o dia",
+     "texto": "Você está desenhando e passa a entrega prometida ou a visita."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas de obra",
+     "texto": "Anote visitas e reuniões com data e hora, receba o aviso e pergunte o que tem hoje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Visita na obra da Laura quinta às 10",
+      "zymplo": "Anotada a visita na obra da Laura, quinta às 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Mudanças e entregas",
+     "texto": "Cada alteração pedida e cada prancha a entregar entra na sua lista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Laura quer aumentar a janela, ver antes de segunda",
+      "zymplo": "Anotado como pendência: janela da Laura, antes de segunda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Etapas a receber",
+     "texto": "Saiba o que está em aberto ou vencido de cada cliente e marque o que foi pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto falta receber da casa do Martim?",
+      "zymplo": "Mostro o que está em aberto e vencido do Martim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota de cada etapa",
+     "texto": "Prepare e emita sua nota pelo chat, onde já está habilitado conforme o país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota para o Martim pelo estudo preliminar",
+      "zymplo": "Preparo se o seu país estiver habilitado. Confira os dados antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos do projeto",
+     "texto": "Registre plotagem, deslocamento ou material que você pagou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paguei a plotagem das pranchas da Laura",
+      "zymplo": "Registro o gasto. Quanto foi?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O que o mês deixou",
+     "texto": "Um resumo do que entrou e saiu, com exportação pelo app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumo deste mês",
+      "zymplo": "Aqui estão as entradas e saídas registradas no mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Proposta em PDF",
+     "texto": "Estamos preparando propostas em PDF por etapa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a proposta em PDF da reforma da Ana",
+      "zymplo": "O PDF está a caminho. Por enquanto anoto a proposta como pendência."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Avaliações de clientes",
+     "texto": "A caminho, para reunir o que acharam do seu trabalho."
+    },
+    {
+     "titulo": "Respostas a interessados",
+     "texto": "A caminho, para responder as primeiras perguntas."
+    },
+    {
+     "titulo": "Conexão com outras ferramentas",
+     "texto": "A caminho, para não passar dado na mão."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve para desenhar planta ou render?",
+     "r": "Não. É para datas, pendências, gastos e cobranças; o desenho continua nos seus programas."
+    },
+    {
+     "p": "Ele acompanha o cronograma da obra?",
+     "r": "Não como cronograma. Dá para anotar cada etapa como tarefa com data."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande no WhatsApp sua próxima visita."
+    }
+   ],
+   "cta": "Anote sua próxima visita de obra"
+  },
+  "en": {
+   "persona": "architect",
+   "titulo": "Site visits, deliveries and stage payments on track",
+   "bajada": "From the site, send a voice note: Thursday's visit, the change your client asked for, or the stage you can now bill.",
+   "dolores": [
+    {
+     "titulo": "Changes get agreed on site",
+     "texto": "A client asks to move a wall amid the dust and nobody writes it down."
+    },
+    {
+     "titulo": "Billing in stages",
+     "texto": "Concept, drawings, site supervision: it is hard to know which part is paid."
+    },
+    {
+     "titulo": "Design work swallows the day",
+     "texto": "You are drawing and the promised delivery or visit slips past."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Site visits",
+     "texto": "Note visits and meetings with date and time, get a reminder and ask what is on today.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Visit Laura's site Thursday at 10",
+      "zymplo": "Noted: Laura's site visit, Thursday at 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Changes and deliveries",
+     "texto": "Each requested change and drawing due goes on your list.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Laura wants a bigger window, review before Monday",
+      "zymplo": "Added to your to-dos: Laura's window, before Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Stages to collect",
+     "texto": "Know what is pending or overdue per client and mark what was paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is still due on Martin's house?",
+      "zymplo": "Here is what is pending and overdue for Martin."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice each stage",
+     "texto": "Prepare and issue your invoice from the chat, where it is already enabled in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Martin for the concept design",
+      "zymplo": "I will prepare it if your country is enabled. Check the details first."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Project expenses",
+     "texto": "Record plotting, travel or materials you paid for.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I paid for plotting Laura's drawings",
+      "zymplo": "I will record the expense. How much was it?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "What the month left",
+     "texto": "A summary of money in and out, with export from the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Summary for this month",
+      "zymplo": "Here are the income and expenses recorded this month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF proposals",
+     "texto": "We are preparing PDF fee proposals by stage.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build a PDF proposal for Ana's renovation",
+      "zymplo": "The PDF is on the way. For now I will note the proposal as a to-do."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Client reviews",
+     "texto": "On the way, to gather what clients thought of your work."
+    },
+    {
+     "titulo": "Replies to prospects",
+     "texto": "On the way, to answer first questions."
+    },
+    {
+     "titulo": "Links with other tools",
+     "texto": "On the way, so you do not move data by hand."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I draw plans or renders with it?",
+     "r": "No. It is for dates, to-dos, expenses and collections; drawing stays in your design tools."
+    },
+    {
+     "p": "Does it track the construction schedule?",
+     "r": "Not as a schedule. You can note each stage as a dated task."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send your next site visit on WhatsApp."
+    }
+   ],
+   "cta": "Note your next site visit"
+  }
+ },
+ "voseo": {
+  "bajada": "Desde la obra mandá un audio: la visita del jueves, el cambio que pidió el cliente o la etapa que ya podés cobrar.",
+  "resuelve": [
+   {
+    "texto": "Anotás visitas y reuniones con fecha y hora, te avisa antes y preguntás qué hay hoy."
+   },
+   {},
+   {
+    "texto": "Sabés qué está pendiente o vencido de cada cliente y marcás lo pagado."
+   },
+   {
+    "texto": "Preparás y emitís tu factura desde el chat, donde ya está habilitada según tu país.",
+    "ejemplo": {
+     "zymplo": "La preparo si tu país está habilitado. Mirá los datos antes de emitir."
+    }
+   },
+   {
+    "texto": "Registrás ploteos, viáticos o materiales que pagaste."
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Acá tenés ingresos y gastos registrados en el mes."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá la propuesta en PDF para la reforma de Ana"
+    }
+   }
+  ],
+  "viene": [
+   {
+    "texto": "En camino, para juntar cómo quedaron con vos."
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No como cronograma. Podés anotar cada etapa como tarea con fecha."
+   },
+   {
+    "r": "Le escribís por WhatsApp tu próxima visita."
+   }
+  ],
+  "cta": "Anotá tu próxima visita de obra"
+ }
+}

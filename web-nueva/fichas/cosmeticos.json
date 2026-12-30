@@ -1,0 +1,417 @@
+{
+ "id": "cosmeticos",
+ "textos": {
+  "es": {
+   "persona": "Dueño o dueña de tienda de cosméticos",
+   "titulo": "Tu tienda de belleza con ventas y fiados en claro",
+   "bajada": "Para perfumerías y tiendas de cosmética: lo vendido, lo comprado al mayorista, las clientas que deben y las que preguntan por un tono.",
+   "dolores": [
+    {
+     "titulo": "El tono que pidió y no anotaste",
+     "texto": "Preguntan por un labial, llega la reposición y nadie recuerda a quién avisar."
+    },
+    {
+     "titulo": "Fiado entre amigas",
+     "texto": "Se presta \"hasta la quincena\" y la lista se vuelve larga."
+    },
+    {
+     "titulo": "Plata atada en la estantería",
+     "texto": "Se repone a ojo y algunos productos se vencen sin venderse."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Ventas del día registradas",
+     "texto": "Anota lo vendido en ZyBiz y ve el total.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Vendí dos bases y un delineador.",
+      "zymplo": "Registrada la venta. ¿Quedó todo cobrado?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiados a la vista",
+     "texto": "Quién debe, y el mensaje lo mandas tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe en la tienda?",
+      "zymplo": "Te deben Flor y Mica. ¿Preparo los mensajes para que los envíes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientas y sus tonos",
+     "texto": "Ficha con tono de base, marca preferida y contacto.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda que Flor usa base tono medio cálido.",
+      "zymplo": "Anotado en la ficha de Flor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Mayoristas en orden",
+     "texto": "Contacto y lo que les debes.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuánto le debo a la distribuidora?",
+      "zymplo": "Te muestro lo pendiente con la distribuidora."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras anotadas",
+     "texto": "Cada pedido que llega, con fecha.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Llegó el pedido de labiales y máscaras.",
+      "zymplo": "Anotada la compra con fecha de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quién preguntó y qué esperaba",
+     "texto": "Interesadas anotadas para avisar cuando llegue.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Juli pregunta por el protector solar con color, vino de redes.",
+      "zymplo": "Anotada Juli como interesada, origen: redes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock por producto, en camino",
+     "texto": "En camino: cuántas unidades quedan de cada uno.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántas máscaras quedan?",
+      "zymplo": "El control de stock está en camino. Hoy veo lo que compraste y vendiste registrado."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "caja",
+     "titulo": "Cierre de caja, en camino",
+     "texto": "En camino: apertura y cierre del mostrador.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Cierra la caja de hoy.",
+      "zymplo": "El cierre de caja viene en camino. Te muestro las ventas registradas hoy."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "¿Lleva el stock?",
+     "r": "Todavía no. Registra ventas y compras; el control por unidad viene en camino."
+    },
+    {
+     "p": "¿Tiene tienda en línea?",
+     "r": "No hay carrito ni cobro en línea. Puedes cobrar con enlace según tu país y cuenta."
+    },
+    {
+     "p": "¿Emite factura o nota?",
+     "r": "Sólo donde está disponible para tu país."
+    }
+   ],
+   "cta": "Ordenar mi tienda"
+  },
+  "pt": {
+   "persona": "Dono ou dona de loja de cosméticos",
+   "titulo": "Sua loja de beleza com venda e fiado às claras",
+   "bajada": "Pra perfumarias e lojas de cosméticos: o que vendeu, o que comprou do atacado, quem deve e quem perguntou por um tom.",
+   "dolores": [
+    {
+     "titulo": "O tom que pediram e ninguém anotou",
+     "texto": "Perguntam por um batom, chega a reposição e ninguém lembra a quem avisar."
+    },
+    {
+     "titulo": "Fiado entre amigas",
+     "texto": "Fica pra \"quando receber\" e a lista cresce."
+    },
+    {
+     "titulo": "Dinheiro parado na prateleira",
+     "texto": "Repõe no olho e produto vence sem vender."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Vendas do dia registradas",
+     "texto": "Anote o que vendeu no ZyBiz e veja o total.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Vendi duas bases e um delineador.",
+      "zymplo": "Venda registrada. Tudo pago?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado à vista",
+     "texto": "Quem deve, e a mensagem quem manda é você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem me deve na loja?",
+      "zymplo": "A Flor e a Mica. Preparo as mensagens pra você enviar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes e seus tons",
+     "texto": "Ficha com tom de base, marca preferida e contato.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda que a Flor usa base tom médio quente.",
+      "zymplo": "Anotado na ficha da Flor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Atacadistas em ordem",
+     "texto": "Contato e o que você deve.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quanto devo pra distribuidora?",
+      "zymplo": "Mostro o que está pendente com a distribuidora."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras anotadas",
+     "texto": "Cada pedido que chega, com data.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Chegou o pedido de batons e rímel.",
+      "zymplo": "Compra anotada com a data de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem perguntou e o que esperava",
+     "texto": "Interessadas anotadas pra avisar quando chegar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Juli quer protetor com cor, veio das redes.",
+      "zymplo": "Juli anotada como interessada, origem: redes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque por produto, em breve",
+     "texto": "Em breve: quantas unidades restam de cada um.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantos rímeis sobraram?",
+      "zymplo": "O controle de estoque está a caminho. Hoje vejo compras e vendas registradas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "caja",
+     "titulo": "Fechamento de caixa, em breve",
+     "texto": "Em breve: abrir e fechar o balcão.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Fecha o caixa de hoje.",
+      "zymplo": "O fechamento está a caminho. Mostro as vendas registradas hoje."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Controla estoque?",
+     "r": "Ainda não. Registra venda e compra; controle por unidade está a caminho."
+    },
+    {
+     "p": "Tem loja online?",
+     "r": "Não há carrinho nem pagamento na página. Dá pra cobrar por link conforme país e conta."
+    },
+    {
+     "p": "Emite nota?",
+     "r": "Só onde estiver disponível no seu país."
+    }
+   ],
+   "cta": "Organizar minha loja"
+  },
+  "en": {
+   "persona": "Cosmetics shop owner",
+   "titulo": "Your beauty shop with sales and credit made clear",
+   "bajada": "For perfume and cosmetics shops: what sold, what you bought wholesale, who owes you and who asked about a shade.",
+   "dolores": [
+    {
+     "titulo": "The shade nobody noted",
+     "texto": "Someone asks for a lipstick, stock arrives and nobody recalls whom to tell."
+    },
+    {
+     "titulo": "Credit among friends",
+     "texto": "Goods go out until payday and the list grows."
+    },
+    {
+     "titulo": "Cash stuck on the shelf",
+     "texto": "Restocking by eye leaves products expiring unsold."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Daily sales recorded",
+     "texto": "Note sales in ZyBiz and see the total.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Sold two foundations and an eyeliner.",
+      "zymplo": "Sale recorded. All paid?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Credit in view",
+     "texto": "Who owes, and you send the message.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me at the shop?",
+      "zymplo": "Flor and Mica. Shall I draft the messages for you?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Customers and their shades",
+     "texto": "A record with foundation shade, favourite brand and contact.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Note that Flor wears a warm medium foundation.",
+      "zymplo": "Saved on Flor’s record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Wholesalers in order",
+     "texto": "Contacts and what you owe.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "What do I owe the distributor?",
+      "zymplo": "Here is what is pending with them."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Purchases noted",
+     "texto": "Each delivery with its date.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "The lipstick and mascara order arrived.",
+      "zymplo": "Purchase logged with today’s date."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Who asked and for what",
+     "texto": "Enquirers noted so you can tell them when it lands.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Juli wants tinted sunscreen, came from social.",
+      "zymplo": "Juli saved as an enquiry, source: social."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock per product, coming",
+     "texto": "Coming: how many units remain of each.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many mascaras are left?",
+      "zymplo": "Stock control is coming. Today I see your recorded purchases and sales."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "caja",
+     "titulo": "Till close, coming",
+     "texto": "Coming: opening and closing the counter.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Close today’s till.",
+      "zymplo": "Till close is coming. Here are today’s recorded sales."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Does it track stock?",
+     "r": "Not yet. It records sales and purchases; unit tracking is coming."
+    },
+    {
+     "p": "Is there an online store?",
+     "r": "No cart or page checkout. You can collect by link depending on country and account."
+    },
+    {
+     "p": "Does it issue invoices?",
+     "r": "Only where available for your country."
+    }
+   ],
+   "cta": "Organise my shop"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Anotá lo vendido en ZyBiz y mirá el total."
+   },
+   {
+    "texto": "Quién debe, y el mensaje lo mandás vos."
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá que Flor usa base tono medio cálido."
+    }
+   },
+   {
+    "texto": "Contacto y lo que les debés."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Anotá que Juli pregunta por el protector solar con color, vino de redes."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cerrá la caja de hoy."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No hay carrito ni cobro en línea. Podés cobrar con enlace según tu país y cuenta."
+   },
+   {}
+  ]
+ }
+}

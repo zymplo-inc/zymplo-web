@@ -1,0 +1,394 @@
+{
+ "id": "merceria",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una mercería",
+   "titulo": "Que la modista te pague y el encargo no se cruce",
+   "bajada": "Para mercerías y tiendas de telas: el fiado de costureras, los encargos de cortes y lo que entró, por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "La modista paga cuando entrega",
+     "texto": "Lleva metros de tela y cierres, y queda en la cuenta hasta que cobra su vestido."
+    },
+    {
+     "titulo": "El corte que había que apartar",
+     "texto": "Alguien pide la tela para el sábado y el pedido queda perdido entre mensajes."
+    },
+    {
+     "titulo": "Mil cosas chicas, plata difícil de ver",
+     "texto": "Botones, hilos, elásticos: vendes mucho y no sabes cuánto queda al final."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "La cuenta de cada costurera",
+     "texto": "Anotas lo que lleva y lo que va pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Doña Rosa lleva tela de bautismo y puntilla, el importe que me dijiste",
+      "zymplo": "Anotado en la cuenta de Doña Rosa. Dime cuando pague algo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas y apartados agendados",
+     "texto": "Agendas el corte o el pedido y Zymplo te lo recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame para el sábado el corte de gasa para Camila",
+      "zymplo": "Agendado. El sábado te recuerdo el corte de Camila."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Entradas y gastos juntos",
+     "texto": "Un resumen para saber cómo vino el mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró y salió este mes?",
+      "zymplo": "Te armo el resumen del mes. El informe también queda en la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientas de siempre",
+     "texto": "Ficha de cada clienta con sus cobros.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame la ficha de Elena",
+      "zymplo": "Esta es la ficha de Elena, con lo que le cobraste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "La factura cuando la piden",
+     "texto": "Por WhatsApp, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Una academia de costura me pide factura",
+      "zymplo": "Vamos con ella. Compruebo que esté disponible en tu país y te pido los datos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "En camino: cuánto queda del rollo",
+     "texto": "Vas a poder saber qué telas e hilos se están terminando.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Queda bastante de la tela escocesa?",
+      "zymplo": "Cuando llegue esta función, te diré cuánto queda para que repongas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: cobro en mostrador",
+     "texto": "Vas a poder cerrar la venta en el mostrador."
+    },
+    {
+     "titulo": "En camino: tienda en internet",
+     "texto": "Vas a poder mostrar telas nuevas fuera del local."
+    },
+    {
+     "titulo": "En camino: etiquetas",
+     "texto": "Vas a poder etiquetar rollos y cajas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula los metros que quedan?",
+     "r": "Todavía no. El stock está en camino."
+    },
+    {
+     "p": "¿La modista recibe un aviso?",
+     "r": "No. Te dice quién te debe y tú le escribes."
+    },
+    {
+     "p": "¿Puedo anotar por audio?",
+     "r": "Sí. Mandas el audio mientras cortas la tela."
+    }
+   ],
+   "cta": "Ordenar mi mercería"
+  },
+  "pt": {
+   "persona": "quem tem um armarinho",
+   "titulo": "Que a costureira pague e a encomenda não se perca",
+   "bajada": "Pra armarinho e loja de tecidos: fiado das costureiras, cortes separados e o que entrou, pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A costureira paga quando entrega",
+     "texto": "Leva metros de tecido e zíper, e fica na conta até receber pelo vestido."
+    },
+    {
+     "titulo": "O corte que era pra separar",
+     "texto": "Pedem o tecido pra sábado e o pedido some entre as mensagens."
+    },
+    {
+     "titulo": "Mil coisinhas, dinheiro difícil de ver",
+     "texto": "Botão, linha, elástico: vende muito e não sabe o que sobra no fim."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "A conta de cada costureira",
+     "texto": "Anota o que ela leva e o que vai pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Dona Rosa levou tecido de batizado e renda, o valor que te falei",
+      "zymplo": "Anotado na conta da Dona Rosa. Me avisa quando ela pagar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Cortes e entregas na agenda",
+     "texto": "Você agenda o corte ou o pedido e o Zymplo te lembra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda pra sábado o corte de gaze da Camila",
+      "zymplo": "Agendado. No sábado eu te lembro do corte da Camila."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Entrada e gasto juntos",
+     "texto": "Um resumo pra saber como foi o mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou e saiu esse mês?",
+      "zymplo": "Monto o resumo do mês. O relatório também fica no app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes da casa",
+     "texto": "Ficha de cada cliente com os recebimentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mostra a ficha da Elena",
+      "zymplo": "Essa é a ficha da Elena, com o que você já recebeu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota quando pedem",
+     "texto": "Pelo WhatsApp, nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Uma escola de costura quer nota",
+      "zymplo": "Vamos lá. Vejo se está disponível no seu país e peço os dados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Chegando: o que resta no rolo",
+     "texto": "Você vai poder saber quais tecidos e linhas estão acabando.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ainda tem bastante do tecido xadrez?",
+      "zymplo": "Quando essa função chegar, digo quanto resta pra você repor."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: venda no balcão",
+     "texto": "Você vai poder fechar a venda no balcão."
+    },
+    {
+     "titulo": "Chegando: loja na internet",
+     "texto": "Você vai poder mostrar tecido novo fora da loja."
+    },
+    {
+     "titulo": "Chegando: etiquetas",
+     "texto": "Você vai poder etiquetar rolos e caixas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele calcula os metros que sobram?",
+     "r": "Ainda não. Estoque está chegando."
+    },
+    {
+     "p": "Ele manda aviso pra costureira?",
+     "r": "Não. Ele diz quem te deve e você escreve."
+    },
+    {
+     "p": "Posso anotar por áudio?",
+     "r": "Pode. Manda o áudio enquanto corta o tecido."
+    }
+   ],
+   "cta": "Organizar meu armarinho"
+  },
+  "en": {
+   "persona": "fabric shop owner",
+   "titulo": "Get the dressmaker to pay and keep orders straight",
+   "bajada": "For fabric and sewing shops: dressmaker tabs, reserved cuts and what came in, all on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Dressmakers pay on delivery",
+     "texto": "They take meters of fabric and zippers and stay on the tab until the dress is paid."
+    },
+    {
+     "titulo": "The cut you meant to set aside",
+     "texto": "Someone wants the fabric for Saturday and the request vanishes among messages."
+    },
+    {
+     "titulo": "A thousand small items, unclear money",
+     "texto": "Buttons, thread, elastic: you sell a lot and cannot tell what is left."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "A tab per dressmaker",
+     "texto": "Note what they take and what they pay back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Mrs Rosa took christening fabric and lace, the amount I told you",
+      "zymplo": "Saved on Mrs Rosa's tab. Tell me when she pays."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Cuts and pickups scheduled",
+     "texto": "Schedule a cut or order and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Camila's chiffon cut for Saturday",
+      "zymplo": "Scheduled. On Saturday I will remind you about Camila's cut."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Money in and out together",
+     "texto": "A summary so you know how the month went.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in and went out this month?",
+      "zymplo": "I will build the month summary. The report is in the app too."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your regulars",
+     "texto": "A card for each customer with their payments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me Elena's card",
+      "zymplo": "Here is Elena's card with what you have collected."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices on request",
+     "texto": "On WhatsApp, in countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A sewing school wants an invoice",
+      "zymplo": "Sure. I check it is available in your country and ask for details."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Coming: what is left on the bolt",
+     "texto": "You will be able to see which fabrics and threads run low.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Is there much plaid fabric left?",
+      "zymplo": "When this arrives, I will tell you how much remains so you can restock."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: counter checkout",
+     "texto": "You will be able to close sales at the counter."
+    },
+    {
+     "titulo": "Coming: online shop",
+     "texto": "You will be able to show new fabrics beyond your door."
+    },
+    {
+     "titulo": "Coming: labels",
+     "texto": "You will be able to label bolts and boxes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it calculate meters left?",
+     "r": "Not yet. Stock tracking is on the way."
+    },
+    {
+     "p": "Does it message the dressmaker?",
+     "r": "No. It tells you who owes and you write."
+    },
+    {
+     "p": "Can I record by voice?",
+     "r": "Yes. Send a voice note while you cut."
+    }
+   ],
+   "cta": "Organize my fabric shop"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Botones, hilos, elásticos: vendés mucho y no sabés cuánto queda al final."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotás lo que lleva y lo que va pagando.",
+    "ejemplo": {
+     "persona": "Anotá que Doña Rosa lleva tela de bautismo y puntilla, el importe que me dijiste",
+     "zymplo": "Anotado en la cuenta de Doña Rosa. Decime cuando pague algo."
+    }
+   },
+   {
+    "texto": "Agendás el corte o el pedido y Zymplo te lo recuerda a vos.",
+    "ejemplo": {
+     "persona": "Agendame para el sábado el corte de gasa para Camila"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Mostrame la ficha de Elena"
+    }
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te dice quién te debe y vos le escribís."
+   },
+   {
+    "r": "Sí. Mandás el audio mientras cortás la tela."
+   }
+  ]
+ }
+}

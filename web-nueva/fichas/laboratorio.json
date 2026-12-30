@@ -1,0 +1,473 @@
+{
+ "id": "laboratorio",
+ "textos": {
+  "es": {
+   "persona": "bioquímica o bioquímico de laboratorio",
+   "titulo": "Las cuentas y papeles del laboratorio, sin persecuciones",
+   "bajada": "Para laboratorios chicos: cobros de pacientes y consultorios, compras de reactivos, proveedores y gastos del mes, anotados por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Consultorios que pagan a fin de mes",
+     "texto": "Mandan pacientes todo el mes y tú armas la cuenta de memoria."
+    },
+    {
+     "titulo": "Reactivos que se acaban",
+     "texto": "Hay que pedirlos antes y la nota para acordarse quedó en un papel."
+    },
+    {
+     "titulo": "Papeles de controles",
+     "texto": "Habilitaciones, certificados y calibraciones que nadie encuentra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Cuentas de consultorios",
+     "texto": "Anota lo pendiente por consultorio y pregunta quién falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El consultorio de la doctora Vega quedó debiendo el mes",
+      "zymplo": "¿Anoto el cobro pendiente de la doctora Vega? Dime el monto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores de reactivos",
+     "texto": "Guarda quién te vende cada cosa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Biolab como proveedor de reactivos",
+      "zymplo": "Proveedor guardado: Biolab."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra registrada",
+     "texto": "Anota el pedido de tubos o reactivos al hacerlo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré tubos y reactivo de glucosa a Biolab",
+      "zymplo": "Compra registrada. ¿Agregas el monto?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pedidos y vencimientos a tiempo",
+     "texto": "Zymplo te avisa para reponer o calibrar, si se lo pides.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el 5 pedir reactivos",
+      "zymplo": "Te aviso el día 5."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Certificados guardados",
+     "texto": "Manda por WhatsApp certificados y calibraciones y quedan en tus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el certificado de calibración de la centrífuga",
+      "zymplo": "Guardado en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Resumen del mes",
+     "texto": "En la app ves entradas y salidas, y exportas tus datos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto salió en reactivos este mes?",
+      "zymplo": "Te dejo el resumen por categoría en la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Control de reactivos, en camino",
+     "texto": "Pronto vas a poder ver cuánto queda de cada reactivo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuánto reactivo de glucosa queda?",
+      "zymplo": "Quedan pocas cajas de glucosa. ¿Armo el pedido?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "interfaz_equipos",
+     "titulo": "Equipos conectados, en camino",
+     "texto": "Vas a poder recibir los datos de tus equipos sin volver a teclear.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Llegaron los datos del analizador?",
+      "zymplo": "Sí, los datos del analizador ya están cargados."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Varias sedes",
+     "texto": "En camino: ver cada punto de extracción por separado y todo junto."
+    },
+    {
+     "titulo": "Preguntas de preparación",
+     "texto": "Pronto Zymplo va a poder responder horarios y requisitos a quien escribe."
+    },
+    {
+     "titulo": "Convenios firmados",
+     "texto": "En camino: enviar convenios a consultorios para firmar desde el teléfono."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Entrega resultados a los pacientes?",
+     "r": "No. Zymplo organiza tu administración; no maneja resultados de análisis."
+    },
+    {
+     "p": "¿Se conecta con mis equipos?",
+     "r": "Todavía no; está en camino."
+    },
+    {
+     "p": "¿Puedo exportar lo registrado?",
+     "r": "Sí, puedes exportar tus datos."
+    }
+   ],
+   "cta": "Ordena el laboratorio por WhatsApp"
+  },
+  "pt": {
+   "persona": "biomédica ou biomédico de laboratório",
+   "titulo": "As contas e os papéis do laboratório, sem correria",
+   "bajada": "Pra laboratório pequeno: pagamentos de pacientes e consultórios, compra de reagente, fornecedores e gastos do mês, tudo no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Consultório que paga no fim do mês",
+     "texto": "Manda paciente o mês inteiro e você fecha a conta de cabeça."
+    },
+    {
+     "titulo": "Reagente que acaba",
+     "texto": "Precisa pedir antes, e o lembrete ficou num papel."
+    },
+    {
+     "titulo": "Papel de controle",
+     "texto": "Alvará, certificado e calibração que ninguém acha."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Contas dos consultórios",
+     "texto": "Anote o pendente por consultório e pergunte quem falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O consultório da doutora Vera ficou devendo o mês",
+      "zymplo": "Anoto o valor pendente da doutora Vera? Me fala quanto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores de reagente",
+     "texto": "Guarde quem vende cada coisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cadastra a Biolab como fornecedora de reagente",
+      "zymplo": "Fornecedor salvo: Biolab."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra registrada",
+     "texto": "Anote o pedido de tubo ou reagente na hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei tubo e reagente de glicose na Biolab",
+      "zymplo": "Compra registrada. Quer colocar o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pedido e calibração na hora certa",
+     "texto": "O Zymplo avisa você pra repor ou calibrar, se pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra dia 5 de pedir reagente",
+      "zymplo": "Dia 5 te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Certificados guardados",
+     "texto": "Mande pelo WhatsApp certificados e calibrações e ficam nos seus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o certificado de calibração da centrífuga",
+      "zymplo": "Guardado nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Resumo do mês",
+     "texto": "No app você vê entradas e saídas e exporta seus dados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto saiu em reagente esse mês?",
+      "zymplo": "O resumo por categoria está no app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Controle de reagente, em breve",
+     "texto": "Em breve você vai poder ver quanto sobra de cada reagente.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quanto tem de reagente de glicose?",
+      "zymplo": "Restam poucas caixas de glicose. Monto o pedido?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "interfaz_equipos",
+     "titulo": "Equipamentos conectados, em breve",
+     "texto": "Você vai poder receber os dados dos equipamentos sem redigitar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Os dados do analisador chegaram?",
+      "zymplo": "Chegaram, os dados do analisador já estão lançados."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Várias unidades",
+     "texto": "Em breve: ver cada posto de coleta separado e tudo junto."
+    },
+    {
+     "titulo": "Perguntas sobre preparo",
+     "texto": "Em breve o Zymplo vai poder responder horário e requisitos pra quem escreve."
+    },
+    {
+     "titulo": "Convênios assinados",
+     "texto": "Em breve: mandar o convênio pro consultório assinar pelo celular."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele entrega resultado pro paciente?",
+     "r": "Não. O Zymplo organiza sua administração; não lida com resultado de exame."
+    },
+    {
+     "p": "Ele se conecta aos meus equipamentos?",
+     "r": "Ainda não; está a caminho."
+    },
+    {
+     "p": "Posso exportar o que registrei?",
+     "r": "Pode, seus dados são exportáveis."
+    }
+   ],
+   "cta": "Organizar o laboratório no WhatsApp"
+  },
+  "en": {
+   "persona": "lab scientist running a medical lab",
+   "titulo": "Your lab's money and paperwork, without the chasing",
+   "bajada": "For small labs: patient and doctor-office payments, reagent buys, suppliers and monthly expenses, all noted on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Offices that pay monthly",
+     "texto": "They send patients all month and you rebuild the bill from memory."
+    },
+    {
+     "titulo": "Reagents running out",
+     "texto": "They must be ordered early, and the reminder is on a scrap of paper."
+    },
+    {
+     "titulo": "Compliance papers",
+     "texto": "Permits, certificates and calibrations nobody can find."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Doctor-office accounts",
+     "texto": "Note what each office owes and ask who is pending.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dr. Vega's office still owes the month",
+      "zymplo": "Should I note a pending payment from Dr. Vega? Tell me the amount."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Reagent suppliers",
+     "texto": "Keep track of who sells you what.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Biolab as a reagent supplier",
+      "zymplo": "Supplier saved: Biolab."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Every purchase on record",
+     "texto": "Log tube or reagent orders as you place them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought tubes and glucose reagent from Biolab",
+      "zymplo": "Purchase logged. Add the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Orders and calibrations on time",
+     "texto": "Zymplo pings you to restock or calibrate, if you ask.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me on the 5th to order reagents",
+      "zymplo": "I will ping you on the 5th."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Certificates stored",
+     "texto": "Send certificates and calibrations by WhatsApp and they stay with your documents.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Keep the centrifuge calibration certificate",
+      "zymplo": "Saved with your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Monthly summary",
+     "texto": "In the app you see money in and out and export your data.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much went on reagents this month?",
+      "zymplo": "The breakdown by category is in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Reagent stock, coming soon",
+     "texto": "You'll be able to see how much of each reagent is left.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How much glucose reagent is left?",
+      "zymplo": "Only a few glucose kits left. Shall I draft the order?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "interfaz_equipos",
+     "titulo": "Connected analyzers, coming soon",
+     "texto": "You'll be able to receive analyzer data without retyping it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Did the analyzer data come in?",
+      "zymplo": "Yes, the analyzer data is loaded."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Several sites",
+     "texto": "Coming soon: each collection point on its own and all together."
+    },
+    {
+     "titulo": "Preparation questions",
+     "texto": "Coming soon, Zymplo will answer hours and requirements for people who write."
+    },
+    {
+     "titulo": "Signed agreements",
+     "texto": "Coming soon: send agreements to offices to sign from their phone."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it deliver results to patients?",
+     "r": "No. Zymplo organizes your admin; it does not handle test results."
+    },
+    {
+     "p": "Does it connect to my analyzers?",
+     "r": "Not yet; it is on the way."
+    },
+    {
+     "p": "Can I export what I logged?",
+     "r": "Yes, you can export your data."
+    }
+   ],
+   "cta": "Organize my lab on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Mandan pacientes todo el mes y vos armás la cuenta de memoria."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá lo pendiente por consultorio y preguntá quién falta.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el cobro pendiente de la doctora Vega? Decime el monto."
+    }
+   },
+   {
+    "texto": "Guardá quién te vende cada cosa.",
+    "ejemplo": {
+     "persona": "Agregá a Biolab como proveedor de reactivos"
+    }
+   },
+   {
+    "texto": "Anotá el pedido de tubos o reactivos al hacerlo.",
+    "ejemplo": {
+     "zymplo": "Compra registrada. ¿Agregás el monto?"
+    }
+   },
+   {
+    "texto": "Zymplo te avisa para reponer o calibrar, si se lo pedís.",
+    "ejemplo": {
+     "persona": "Recordame el 5 pedir reactivos"
+    }
+   },
+   {
+    "texto": "Mandá por WhatsApp certificados y calibraciones y quedan en tus documentos.",
+    "ejemplo": {
+     "persona": "Guardá el certificado de calibración de la centrífuga"
+    }
+   },
+   {
+    "texto": "En la app ves entradas y salidas, y exportás tus datos."
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Sí, podés exportar tus datos."
+   }
+  ],
+  "cta": "Ordená el laboratorio por WhatsApp"
+ }
+}

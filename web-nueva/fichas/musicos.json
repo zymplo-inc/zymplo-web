@@ -1,0 +1,398 @@
+{
+ "id": "musicos",
+ "textos": {
+  "es": {
+   "persona": "músico, música o banda",
+   "titulo": "Toques, ensayos y cachés sin planillas perdidas",
+   "bajada": "Para bandas y solistas: fechas de show, ensayos que se repiten y pagos de cada local, anotados en el chat que ya usas.",
+   "dolores": [
+    {
+     "titulo": "El ensayo que nadie recordó",
+     "texto": "Uno anota en papel, otro en la memoria y el baterista llega tarde."
+    },
+    {
+     "titulo": "El bar que paga después",
+     "texto": "Tocaste hace dos viernes y todavía no sabes si el local saldó el caché."
+    },
+    {
+     "titulo": "Gastos de banda sin cuentas",
+     "texto": "Flete, sala y cuerdas salen de tu bolsillo y nadie lleva el registro."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Shows y ensayos repetidos",
+     "texto": "Carga el ensayo fijo de los martes y cada fecha nueva.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda ensayo todos los martes a las 20 en la sala de Beto.",
+      "zymplo": "Agendado y con repetición: martes a las 20, sala de Beto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Contrataciones que preguntan",
+     "texto": "Anota a quién le interesó contratarlos y cómo llegó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que la dueña del bar La Esquina preguntó por una fecha, nos vio en vivo.",
+      "zymplo": "Guardado el interés del bar La Esquina. Origen: los vio en vivo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cachés pendientes",
+     "texto": "Pregunta qué locales deben antes de aceptar otra fecha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué bares nos deben?",
+      "zymplo": "Pendiente: La Esquina, caché del viernes. Club Norte, saldo del festival."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gastos de la banda",
+     "texto": "Flete, sala o cuerdas con un audio o foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pagué el flete del show de Club Norte, anótalo.",
+      "zymplo": "¿Lo registro como gasto de flete del show de Club Norte?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Riders y repertorios",
+     "texto": "Manda el rider técnico o la lista de temas y queda guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda este rider para el festival.",
+      "zymplo": "Guardado con tus documentos: rider del festival."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propuesta de show",
+     "texto": "Pronto vas a poder armar la cotización según formato, duración y traslado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza el show acústico para el casamiento de Irene.",
+      "zymplo": "Así se verá: formato acústico, duración y traslado, listo para revisar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Tu banda en un enlace",
+     "texto": "Pronto vas a poder reunir repertorio y formatos en una página."
+    },
+    {
+     "titulo": "Que te encuentren",
+     "texto": "En camino: aparecer donde quienes organizan buscan música."
+    },
+    {
+     "titulo": "Pedido de fecha",
+     "texto": "Más adelante podrán proponerte un día desde un enlace."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para toda la banda?",
+     "r": "Cada anotación queda en tu cuenta. Todavía no hay agenda compartida del grupo."
+    },
+    {
+     "p": "¿Zymplo cobra el caché al local?",
+     "r": "No. Te ayuda a saber qué está pendiente; el pago lo arreglas tú."
+    },
+    {
+     "p": "¿Puedo dictar en medio de la prueba de sonido?",
+     "r": "Sí, un audio corto por WhatsApp alcanza."
+    }
+   ],
+   "cta": "Ordenar nuestros toques"
+  },
+  "pt": {
+   "persona": "músico, musicista ou banda",
+   "titulo": "Shows, ensaios e cachês sem caderninho perdido",
+   "bajada": "Pra banda e artista solo: datas de show, ensaios fixos e acerto de cada casa, anotados no chat que você já usa.",
+   "dolores": [
+    {
+     "titulo": "Ensaio que ninguém lembrou",
+     "texto": "Um anota no papel, outro confia na memória e o baterista chega atrasado."
+    },
+    {
+     "titulo": "Bar que paga depois",
+     "texto": "Vocês tocaram duas sextas atrás e ainda não sabem se a casa acertou o cachê."
+    },
+    {
+     "titulo": "Gasto da banda sem registro",
+     "texto": "Carreto, estúdio e corda saem do seu bolso e ninguém anota."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Shows e ensaios fixos",
+     "texto": "Coloque o ensaio de toda terça e cada data nova.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca ensaio toda terça às 20h no estúdio do Beto.",
+      "zymplo": "Marcado com repetição: terça às 20h, estúdio do Beto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem quer contratar",
+     "texto": "Anote quem demonstrou interesse e como chegou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a dona do bar da Esquina perguntou por uma data, viu a gente ao vivo.",
+      "zymplo": "Guardei o interesse do bar da Esquina. Origem: viu ao vivo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cachês em aberto",
+     "texto": "Pergunte quais casas devem antes de fechar outra data.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais bares tão devendo?",
+      "zymplo": "Pendente: bar da Esquina, cachê de sexta. Clube Norte, saldo do festival."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Despesas da banda",
+     "texto": "Carreto, estúdio ou corda por áudio ou foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paguei o carreto do show do Clube Norte, anota.",
+      "zymplo": "Lanço como gasto de carreto do show do Clube Norte?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Mapa de palco e repertório",
+     "texto": "Mande o rider ou a lista de músicas e fica guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda esse rider do festival.",
+      "zymplo": "Guardado nos seus documentos: rider do festival."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Proposta de show",
+     "texto": "Em breve você vai montar o orçamento por formação, duração e deslocamento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orça o show acústico pro casamento da Irene.",
+      "zymplo": "Vai ficar assim: acústico, duração e deslocamento, pra revisar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "A banda num link",
+     "texto": "Em breve dá pra juntar repertório e formações numa página."
+    },
+    {
+     "titulo": "Ser encontrado",
+     "texto": "Vem aí: aparecer pra quem organiza evento e procura música."
+    },
+    {
+     "titulo": "Pedido de data",
+     "texto": "Mais pra frente vão poder propor um dia por um link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra banda toda?",
+     "r": "Cada anotação fica na sua conta. Ainda não tem agenda compartilhada do grupo."
+    },
+    {
+     "p": "O Zymplo cobra o cachê da casa?",
+     "r": "Não. Ele te ajuda a ver o que está em aberto; o acerto é com você."
+    },
+    {
+     "p": "Posso mandar áudio no meio da passagem de som?",
+     "r": "Pode, um áudio curto no WhatsApp resolve."
+    }
+   ],
+   "cta": "Organizar nossos shows"
+  },
+  "en": {
+   "persona": "musician or band",
+   "titulo": "Gigs, rehearsals and fees without lost notebooks",
+   "bajada": "For bands and solo acts: show dates, weekly rehearsals and each venue's payment, noted in the chat you already use.",
+   "dolores": [
+    {
+     "titulo": "The forgotten rehearsal",
+     "texto": "One writes it on paper, one trusts memory and the drummer turns up late."
+    },
+    {
+     "titulo": "The bar that pays later",
+     "texto": "You played two Fridays ago and still don't know whether the venue settled."
+    },
+    {
+     "titulo": "Band costs untracked",
+     "texto": "Van, rehearsal room and strings come out of your pocket and nobody logs them."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Gigs and weekly rehearsals",
+     "texto": "Set the Tuesday rehearsal once and add each new date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book rehearsal every Tuesday at 8 pm at Ben's room.",
+      "zymplo": "Booked and repeating: Tuesdays 8 pm, Ben's room."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "People wanting to hire you",
+     "texto": "Note who showed interest and how they found you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that the owner of The Corner bar asked for a date, saw us live.",
+      "zymplo": "Saved The Corner's interest. Source: saw you live."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Unpaid fees",
+     "texto": "Ask which venues owe before taking another date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which bars owe us?",
+      "zymplo": "Pending: The Corner, Friday fee. North Club, festival balance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Band expenses",
+     "texto": "Van, studio or strings by voice note or receipt photo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paid the van for the North Club show, log it.",
+      "zymplo": "Record it as transport for the North Club show?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Riders and set lists",
+     "texto": "Send the tech rider or song list and it is kept.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save this rider for the festival.",
+      "zymplo": "Saved with your documents: festival rider."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Show quotes",
+     "texto": "Soon you'll be able to price by line-up, length and travel.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote the acoustic set for Irene's wedding.",
+      "zymplo": "This is how it will look: acoustic line-up, length and travel, ready to review."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Your act in one link",
+     "texto": "Soon you'll gather repertoire and line-ups on one page."
+    },
+    {
+     "titulo": "Get discovered",
+     "texto": "Coming soon: show up where organisers look for music."
+    },
+    {
+     "titulo": "Date requests",
+     "texto": "Later, people will be able to suggest a day from a link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work for the whole band?",
+     "r": "Each note goes into your account. There is no shared group calendar yet."
+    },
+    {
+     "p": "Does Zymplo collect the fee from the venue?",
+     "r": "No. It helps you see what's open; settling is up to you."
+    },
+    {
+     "p": "Can I send a voice note during soundcheck?",
+     "r": "Sure, a short one on WhatsApp is enough."
+    }
+   ],
+   "cta": "Get our gigs in order"
+  }
+ },
+ "voseo": {
+  "bajada": "Para bandas y solistas: fechas de show, ensayos que se repiten y pagos de cada local, anotados en el chat que ya usás.",
+  "dolores": [
+   {},
+   {
+    "texto": "Tocaste hace dos viernes y todavía no sabés si el local saldó el caché."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Agendá ensayo todos los martes a las 20 en la sala de Beto."
+    }
+   },
+   {
+    "texto": "Anotá a quién le interesó contratarlos y cómo llegó.",
+    "ejemplo": {
+     "persona": "Anotá que la dueña del bar La Esquina preguntó por una fecha, nos vio en vivo."
+    }
+   },
+   {
+    "texto": "Preguntá qué locales deben antes de aceptar otra fecha."
+   },
+   {},
+   {
+    "texto": "Mandá el rider técnico o la lista de temas y queda guardado.",
+    "ejemplo": {
+     "persona": "Guardá este rider para el festival."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cotizá el show acústico para el casamiento de Irene."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te ayuda a saber qué está pendiente; el pago lo arreglás vos."
+   },
+   {}
+  ]
+ }
+}

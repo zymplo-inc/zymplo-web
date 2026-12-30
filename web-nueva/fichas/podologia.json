@@ -1,0 +1,472 @@
+{
+ "id": "podologia",
+ "textos": {
+  "es": {
+   "persona": "podóloga o podólogo",
+   "titulo": "El que vuelve cada mes, anotado antes de que se vaya",
+   "bajada": "Para podología en consultorio o a domicilio: turnos de mantenimiento que se repiten, cobros del día y gastos de instrumental, por chat.",
+   "dolores": [
+    {
+     "titulo": "El mantenimiento que se pierde",
+     "texto": "Se va sin fecha y aparece meses después, cuando ya tienes la semana llena."
+    },
+    {
+     "titulo": "Cobros chicos que suman",
+     "texto": "Varias atenciones cortas por día, y al final no cuadra lo que hay en el bolsillo."
+    },
+    {
+     "titulo": "Instrumental y descartables",
+     "texto": "Fresas, hojas y guantes se compran a cada rato y nadie los anota."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "El próximo turno, ya puesto",
+     "texto": "Anota el regreso antes de que salga por la puerta, con repetición mensual.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Doña Marta cada mes, el segundo jueves a las 16",
+      "zymplo": "Anotado el mantenimiento mensual de Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Llamar a quien no volvió",
+     "texto": "Zymplo te avisa a ti para contactar a quien quedó sin fecha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el lunes llamar a don Jorge",
+      "zymplo": "Te aviso el lunes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Cada atención como ingreso",
+     "texto": "Di qué cobraste por servicio o por un producto que vendiste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí una crema a Marta después del turno",
+      "zymplo": "Lo anoto como ingreso. Dime el monto y confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Los gastos chicos, a la vista",
+     "texto": "Una foto del ticket y el gasto queda en su categoría.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(foto del ticket de fresas)",
+      "zymplo": "¿Lo guardo como gasto en instrumental?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "De dónde llegan",
+     "texto": "Anota si vino por una vecina, el médico o las redes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preguntó Susana, la mandó Marta",
+      "zymplo": "Susana quedó como interesada, por recomendación de Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Lo que quedó pendiente",
+     "texto": "Anota quién queda en pagar y márcalo cuando cumpla.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Jorge paga la próxima vez",
+      "zymplo": "¿Anoto un cobro pendiente de Jorge? Dime el monto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Turnos en línea, en camino",
+     "texto": "Vas a poder compartir tus horarios libres para que pidan turno solos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(un cliente) ¿Tienen hora el viernes?",
+      "zymplo": "El viernes a las 11 está libre. ¿Te la reservo?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "campanas_marketing",
+     "titulo": "Avisos a quien no vuelve, en camino",
+     "texto": "Pronto vas a poder preparar un mensaje para tus pacientes de siempre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara un mensaje para los que no vienen hace meses",
+      "zymplo": "Borrador listo. Revísalo antes de enviar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha de cada persona",
+     "texto": "En camino: tus notas por visita, ordenadas."
+    },
+    {
+     "titulo": "Seguimiento con medidas",
+     "texto": "Pronto vas a poder registrar medidas entre una visita y otra."
+    },
+    {
+     "titulo": "Consentimiento firmado",
+     "texto": "En camino: que firmen desde el teléfono antes de la atención."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Puedo anotar turnos a domicilio?",
+     "r": "Sí, pon la dirección o el barrio en el mismo mensaje."
+    },
+    {
+     "p": "¿Cada venta se cobra sola?",
+     "r": "No. Zymplo anota el ingreso después de preguntarte; no procesa pagos."
+    },
+    {
+     "p": "¿Mis pacientes reciben el recordatorio?",
+     "r": "Hoy no. El aviso llega a ti."
+    }
+   ],
+   "cta": "Agenda tus regresos por WhatsApp"
+  },
+  "pt": {
+   "persona": "podóloga ou podólogo",
+   "titulo": "Quem volta todo mês, marcado antes de ir embora",
+   "bajada": "Pra podologia no consultório ou em domicílio: retornos que se repetem, o que entrou no dia e o gasto com material, tudo pela conversa.",
+   "dolores": [
+    {
+     "titulo": "A manutenção que se perde",
+     "texto": "A pessoa sai sem data e reaparece meses depois, quando sua semana já está cheia."
+    },
+    {
+     "titulo": "Valorzinhos que somam",
+     "texto": "Vários atendimentos curtos por dia, e no fim o dinheiro não bate."
+    },
+    {
+     "titulo": "Material e descartáveis",
+     "texto": "Broca, lâmina e luva você compra toda hora e ninguém anota."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "O próximo horário já marcado",
+     "texto": "Anote a volta antes da pessoa sair, repetindo todo mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dona Marta todo mês, segunda quinta às 16",
+      "zymplo": "Anotado o retorno mensal da Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Ligar pra quem sumiu",
+     "texto": "O Zymplo avisa você pra chamar quem ficou sem data.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra segunda de ligar pro seu Jorge",
+      "zymplo": "Segunda eu te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Cada atendimento vira entrada",
+     "texto": "Fale o que recebeu por serviço ou por um produto vendido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi um creme pra Marta depois do atendimento",
+      "zymplo": "Anoto como entrada. Me fala o valor e confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gasto miúdo à vista",
+     "texto": "Uma foto do cupom e o gasto fica na categoria certa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(foto do cupom das brocas)",
+      "zymplo": "Guardo como gasto de instrumentos?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "De onde chegam",
+     "texto": "Anote se veio por uma vizinha, pelo médico ou pelas redes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Susana perguntou, foi a Marta que indicou",
+      "zymplo": "Susana anotada como interessada, indicação da Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "O que ficou pendente",
+     "texto": "Anote quem ficou de pagar e marque quando pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Jorge paga na próxima",
+      "zymplo": "Anoto um valor pendente do Jorge? Me diz quanto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Agendamento on-line, em breve",
+     "texto": "Você vai poder compartilhar seus horários livres pra pedirem sozinhos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(um cliente) Tem horário sexta?",
+      "zymplo": "Sexta às 11 está livre. Reservo pra você?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "campanas_marketing",
+     "titulo": "Recado pra quem sumiu, em breve",
+     "texto": "Em breve você vai poder preparar uma mensagem pras pacientes de sempre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara um recado pra quem não vem há meses",
+      "zymplo": "Rascunho pronto. Confere antes de enviar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha de cada pessoa",
+     "texto": "Em breve: suas anotações por visita, organizadas."
+    },
+    {
+     "titulo": "Acompanhamento com medidas",
+     "texto": "Em breve você vai poder registrar medidas entre uma visita e outra."
+    },
+    {
+     "titulo": "Termo de consentimento assinado",
+     "texto": "Em breve: assinatura pelo celular antes do atendimento."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Dá pra marcar atendimento em domicílio?",
+     "r": "Dá, é só colocar o endereço ou o bairro na mesma mensagem."
+    },
+    {
+     "p": "Toda venda é cobrada sozinha?",
+     "r": "Não. O Zymplo anota a entrada depois de perguntar; ele não processa pagamento."
+    },
+    {
+     "p": "Meus pacientes recebem o lembrete?",
+     "r": "Hoje não. O aviso chega pra você."
+    }
+   ],
+   "cta": "Marcar meus retornos no WhatsApp"
+  },
+  "en": {
+   "persona": "podiatrist",
+   "titulo": "The monthly regular, booked before they walk out",
+   "bajada": "For podiatry in the clinic or at home: repeating maintenance visits, the day's takings and supply costs, all by chat.",
+   "dolores": [
+    {
+     "titulo": "Maintenance visits that fade",
+     "texto": "They leave with no date and show up months later, when your week is already full."
+    },
+    {
+     "titulo": "Small fees that add up",
+     "texto": "Many short visits a day, and the cash never matches at night."
+    },
+    {
+     "titulo": "Tools and disposables",
+     "texto": "Burrs, blades and gloves get bought all the time and nobody writes it down."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "The next visit already set",
+     "texto": "Save the return before they leave, repeating monthly.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mrs. Marta every month, second Thursday at 4 pm",
+      "zymplo": "Marta's monthly visit is saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Call those who drifted",
+     "texto": "Zymplo pings you to reach whoever left without a date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Monday to call Mr. George",
+      "zymplo": "I will ping you Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Every visit counts as income",
+     "texto": "Say what you charged for a service or a product you sold.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sold Marta a cream after her visit",
+      "zymplo": "I will record it as income. Tell me the amount and confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Little expenses in view",
+     "texto": "Snap the receipt and the expense lands in its category.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(photo of the burr receipt)",
+      "zymplo": "Save it as a tools expense?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Where they come from",
+     "texto": "Note whether it was a neighbor, a doctor or social media.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Susan asked, Marta sent her",
+      "zymplo": "Susan noted as a prospect, referred by Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "What is still open",
+     "texto": "Note who will pay later and tick it off when they do.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "George will pay next time",
+      "zymplo": "Should I note a pending payment from George? Tell me how much."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Online booking, coming soon",
+     "texto": "You'll be able to share open slots so people request them on their own.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(a client) Any time on Friday?",
+      "zymplo": "Friday at 11 is open. Shall I hold it for you?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "campanas_marketing",
+     "titulo": "Notes to lapsed clients, coming soon",
+     "texto": "You'll be able to prepare a message for your regulars.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Draft a note for people who have not come in months",
+      "zymplo": "Draft ready. Check it before sending."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "A file per person",
+     "texto": "Coming soon: your visit notes, sorted."
+    },
+    {
+     "titulo": "Tracking with measurements",
+     "texto": "You'll be able to record measurements from one visit to the next."
+    },
+    {
+     "titulo": "Signed consent",
+     "texto": "Coming soon: signing from the phone before the visit."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I book home visits?",
+     "r": "Yes, just put the address or area in the same message."
+    },
+    {
+     "p": "Are sales collected automatically?",
+     "r": "No. Zymplo records income after asking you; it does not process payments."
+    },
+    {
+     "p": "Do my patients get the reminder?",
+     "r": "Not today. The ping comes to you."
+    }
+   ],
+   "cta": "Book my regulars on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Se va sin fecha y aparece meses después, cuando ya tenés la semana llena."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá el regreso antes de que salga por la puerta, con repetición mensual."
+   },
+   {
+    "texto": "Zymplo te avisa a vos para contactar a quien quedó sin fecha.",
+    "ejemplo": {
+     "persona": "Recordame el lunes llamar a don Jorge"
+    }
+   },
+   {
+    "texto": "Decí qué cobraste por servicio o por un producto que vendiste.",
+    "ejemplo": {
+     "zymplo": "Lo anoto como ingreso. Decime el monto y confirmá."
+    }
+   },
+   {},
+   {
+    "texto": "Anotá si vino por una vecina, el médico o las redes."
+   },
+   {
+    "texto": "Anotá quién queda en pagar y marcalo cuando cumpla.",
+    "ejemplo": {
+     "zymplo": "¿Anoto un cobro pendiente de Jorge? Decime el monto."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Prepará un mensaje para los que no vienen hace meses",
+     "zymplo": "Borrador listo. Revisalo antes de enviar."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Sí, poné la dirección o el barrio en el mismo mensaje."
+   },
+   {},
+   {
+    "r": "Hoy no. El aviso llega a vos."
+   }
+  ],
+  "cta": "Agendá tus regresos por WhatsApp"
+ }
+}

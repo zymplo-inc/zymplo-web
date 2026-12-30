@@ -1,0 +1,368 @@
+{
+ "id": "agencia-de-correo-y-encomiendas",
+ "textos": {
+  "es": {
+   "persona": "Encargado o encargada de agencia de encomiendas",
+   "titulo": "Menos clientes preguntando dónde está su paquete",
+   "bajada": "Para agencias de encomiendas: consultas en una bandeja, guías guardadas, cobros del mostrador y clientes frecuentes ordenados.",
+   "dolores": [
+    {
+     "titulo": "La misma pregunta todo el día",
+     "texto": "\"¿Ya llegó mi paquete?\" interrumpe el mostrador cada pocos minutos."
+    },
+    {
+     "titulo": "Guías y firmas sueltas",
+     "texto": "Si alguien reclama, buscar el comprobante es revolver cajas."
+    },
+    {
+     "titulo": "Caja que no cierra",
+     "texto": "Se cobra en efectivo y por transferencia y a la noche falta o sobra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Consultas en una bandeja",
+     "texto": "El equipo responde desde un lugar y deja nota de lo que prometió.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Qué le dijimos a la señora que espera la caja?",
+      "zymplo": "Hay una nota: se le avisa cuando llegue el camión de la tarde."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Guías y firmas archivadas",
+     "texto": "Foto de cada guía o entrega firmada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la foto de la guía firmada del señor Peralta.",
+      "zymplo": "Guardada a nombre del señor Peralta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Envíos cobrados en el mostrador",
+     "texto": "Registra cada venta del servicio en ZyBiz.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Vendí dos envíos al interior a la tienda de ropa.",
+      "zymplo": "Registrados dos envíos para la tienda de ropa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "La caja del día explicada",
+     "texto": "Entradas, gastos y lo que se pagó al transportista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pagué el flete al chofer de la tarde.",
+      "zymplo": "Lo anoto como gasto del día."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes que envían seguido",
+     "texto": "Ficha con datos y lo que suelen mandar.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda que la tienda de ropa envía los lunes.",
+      "zymplo": "Anotado en la ficha de la tienda de ropa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Ubicación del transporte, en camino",
+     "texto": "En camino: saber por dónde va el vehículo de reparto.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "¿Por dónde va la camioneta del norte?",
+      "zymplo": "Cuando el vehículo esté conectado te muestro su última posición."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ruta del reparto local",
+     "texto": "En camino: ordenar las entregas del barrio."
+    },
+    {
+     "titulo": "Estado de cada paquete",
+     "texto": "En camino: marcar recibido, en viaje y entregado."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Imprime las etiquetas de las transportistas?",
+     "r": "No. Las guías las hace tu transportista; aquí guardas la foto."
+    },
+    {
+     "p": "¿El cliente puede rastrear solo?",
+     "r": "Todavía no. Hoy tu equipo responde desde la bandeja con historial."
+    },
+    {
+     "p": "¿Sirve con dos personas en el mostrador?",
+     "r": "Sí, ambas pueden atender mensajes en ZyChat."
+    }
+   ],
+   "cta": "Ordenar mi agencia"
+  },
+  "pt": {
+   "persona": "Responsável por agência de encomendas",
+   "titulo": "Menos cliente perguntando onde está o pacote",
+   "bajada": "Pra agências de encomenda: dúvidas numa caixa só, comprovantes guardados, caixa do balcão e clientes frequentes em ordem.",
+   "dolores": [
+    {
+     "titulo": "A mesma pergunta o dia todo",
+     "texto": "\"Meu pacote já chegou?\" interrompe o balcão a cada pouco."
+    },
+    {
+     "titulo": "Comprovante e assinatura soltos",
+     "texto": "Se alguém reclama, achar o papel é revirar caixa."
+    },
+    {
+     "titulo": "Caixa que não fecha",
+     "texto": "Recebe em dinheiro e transferência e à noite falta ou sobra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Dúvidas numa caixa só",
+     "texto": "A equipe responde de um lugar e anota o que prometeu.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "O que falamos pra senhora que espera a caixa?",
+      "zymplo": "Tem uma nota: avisar quando o caminhão da tarde chegar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Comprovantes arquivados",
+     "texto": "Foto de cada guia ou entrega assinada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a foto da guia assinada do seu Peralta.",
+      "zymplo": "Guardada no nome do seu Peralta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Envio cobrado no balcão",
+     "texto": "Registre cada venda do serviço no ZyBiz.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Vendi dois envios pro interior pra loja de roupa.",
+      "zymplo": "Dois envios registrados pra loja de roupa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O caixa do dia explicado",
+     "texto": "Entradas, gastos e o que foi pago ao transportador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paguei o frete do motorista da tarde.",
+      "zymplo": "Anoto como gasto do dia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Quem envia sempre",
+     "texto": "Ficha com dados e o que costuma mandar.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda que a loja de roupa envia toda segunda.",
+      "zymplo": "Anotado na ficha da loja de roupa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Onde o transporte está, em breve",
+     "texto": "Em breve: saber por onde anda o carro de entrega.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Por onde vai a van do norte?",
+      "zymplo": "Com o veículo conectado, mostro a última posição."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Rota da entrega local",
+     "texto": "Em breve: ordenar as entregas do bairro."
+    },
+    {
+     "titulo": "Status de cada pacote",
+     "texto": "Em breve: marcar recebido, a caminho e entregue."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele imprime etiqueta das transportadoras?",
+     "r": "Não. A guia é da transportadora; aqui você guarda a foto."
+    },
+    {
+     "p": "O cliente consegue rastrear sozinho?",
+     "r": "Ainda não. Hoje sua equipe responde pela caixa, com histórico."
+    },
+    {
+     "p": "Serve com duas pessoas no balcão?",
+     "r": "Serve, as duas atendem pelo ZyChat."
+    }
+   ],
+   "cta": "Organizar minha agência"
+  },
+  "en": {
+   "persona": "Parcel agency manager",
+   "titulo": "Fewer customers asking where their parcel is",
+   "bajada": "For parcel agencies: questions in a shared inbox, slips kept, counter takings and regular senders in order.",
+   "dolores": [
+    {
+     "titulo": "The same question all day",
+     "texto": "“Has my parcel arrived?” interrupts the counter every few minutes."
+    },
+    {
+     "titulo": "Loose slips and signatures",
+     "texto": "When someone complains, finding proof means digging through boxes."
+    },
+    {
+     "titulo": "A till that will not balance",
+     "texto": "Cash and transfers come in and at night something is off."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Questions in a shared inbox",
+     "texto": "The team replies from one place and notes what was promised.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "What did we tell the lady waiting for the box?",
+      "zymplo": "A note says: tell her when the afternoon truck arrives."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Slips filed away",
+     "texto": "A photo of each waybill or signed delivery.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the photo of Mr. Peralta’s signed waybill.",
+      "zymplo": "Saved under Mr. Peralta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Shipments sold at the counter",
+     "texto": "Record each service sale in ZyBiz.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Sold two regional shipments to the clothing shop.",
+      "zymplo": "Two shipments recorded for the clothing shop."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "The day’s cash explained",
+     "texto": "Takings, costs and what went to the carrier.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I paid the afternoon driver’s freight.",
+      "zymplo": "Logged as today’s cost."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Frequent senders",
+     "texto": "A record with details and what they usually send.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Note that the clothing shop sends on Mondays.",
+      "zymplo": "Saved on the clothing shop’s record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Where the vehicle is, coming",
+     "texto": "Coming: see where the delivery vehicle is.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Where is the northern van?",
+      "zymplo": "Once the vehicle is connected I will show its last position."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Local delivery route",
+     "texto": "Coming: order neighbourhood drop-offs."
+    },
+    {
+     "titulo": "Status per parcel",
+     "texto": "Coming: mark received, in transit and delivered."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it print carrier labels?",
+     "r": "No. Waybills come from your carrier; you keep a photo here."
+    },
+    {
+     "p": "Can customers track themselves?",
+     "r": "Not yet. Today your team replies from the inbox with history."
+    },
+    {
+     "p": "Does it fit two counter staff?",
+     "r": "Yes, both can handle messages in ZyChat."
+    }
+   ],
+   "cta": "Organise my agency"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá la foto de la guía firmada del señor Peralta."
+    }
+   },
+   {
+    "texto": "Registrá cada venta del servicio en ZyBiz."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá que la tienda de ropa envía los lunes."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Las guías las hace tu transportista; aquí guardás la foto."
+   },
+   {},
+   {}
+  ]
+ }
+}

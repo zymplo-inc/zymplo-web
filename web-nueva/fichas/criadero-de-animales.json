@@ -1,0 +1,374 @@
+{
+ "id": "criadero-de-animales",
+ "textos": {
+  "es": {
+   "persona": "criador",
+   "titulo": "Camadas, reservas y entregas sin mezclar ninguna promesa",
+   "bajada": "Para criadores: quién reservó, cuánto falta de cada uno, fechas de cuidado y papeles de cada camada.",
+   "dolores": [
+    {
+     "titulo": "La lista de espera en la cabeza",
+     "texto": "Diez personas preguntan por la próxima camada y nadie sabe quién llegó primero."
+    },
+    {
+     "titulo": "Reservas con dinero de por medio",
+     "texto": "Uno dejó seña, otro promete pagar al retirar. Un error y hay pelea."
+    },
+    {
+     "titulo": "Fechas de salud que no perdonan",
+     "texto": "Celo, parto, vacunas y entrega. Cada animal va con su propio reloj."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interesados en orden de llegada",
+     "texto": "Quién preguntó, cuándo y de dónde vino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Sofía pregunta por una hembra de la próxima camada.",
+      "zymplo": "Anotada Sofía como interesada en una hembra."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Seña a distancia",
+     "texto": "Con la cuenta conectada y según el país, envías un enlace a quien está lejos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Enlace para la seña de Sofía.",
+      "zymplo": "Si tu cuenta lo permite, lo preparo para que se lo mandes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Cada familia y su cachorro",
+     "texto": "Qué reservó, qué pagó y qué falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo quedó la reserva de Sofía?",
+      "zymplo": "Sofía dejó la seña y falta el saldo al retirar, según lo anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Parto, vacunas y retiro",
+     "texto": "Fechas dictadas una vez, con aviso para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame la primera vacuna de la camada de Kira.",
+      "zymplo": "Dime la fecha y te aviso el día antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Pedigrí y carnets juntos",
+     "texto": "Fotos de papeles y libretas guardadas por animal.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el pedigrí de Kira.",
+      "zymplo": "Guardado como pedigrí de Kira."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "El costo de la camada",
+     "texto": "Alimento y veterinario anotados para saber si dio resultado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la consulta del veterinario por Kira.",
+      "zymplo": "Anotado el gasto veterinario con la nota de Kira."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva desde un enlace",
+     "texto": "En camino: que el interesado aparte su lugar solo."
+    },
+    {
+     "titulo": "Vidriera de camadas",
+     "texto": "En camino: mostrar disponibles a quien busca."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula consanguinidad?",
+     "r": "No. Guarda los pedigríes como documentos, sin análisis genético."
+    },
+    {
+     "p": "¿Hace contratos de venta?",
+     "r": "La firma de contratos está en camino. Hoy puedes guardar tu contrato como documento."
+    },
+    {
+     "p": "Crío pocas camadas al año, ¿vale?",
+     "r": "Sí. Con pocas camadas es cuando más importa no olvidar ninguna promesa."
+    }
+   ],
+   "cta": "Ordenar mi criadero por WhatsApp"
+  },
+  "pt": {
+   "persona": "criador",
+   "titulo": "Ninhadas, reservas e entregas sem misturar promessa",
+   "bajada": "Pra criadores: quem reservou, o que falta de cada um, datas de cuidado e papéis de cada ninhada.",
+   "dolores": [
+    {
+     "titulo": "Fila de espera na cabeça",
+     "texto": "Dez pessoas perguntam pela próxima ninhada e ninguém sabe quem chegou primeiro."
+    },
+    {
+     "titulo": "Reserva com dinheiro no meio",
+     "texto": "Um deu sinal, outro paga na retirada. Um erro e vira briga."
+    },
+    {
+     "titulo": "Data de saúde não perdoa",
+     "texto": "Cio, parto, vacina e entrega. Cada animal no seu relógio."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interessados em ordem",
+     "texto": "Quem perguntou, quando e de onde veio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Sofia quer uma fêmea da próxima ninhada.",
+      "zymplo": "Anotei a Sofia como interessada numa fêmea."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal à distância",
+     "texto": "Com conta conectada e conforme o país, você manda link pra quem mora longe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Link pro sinal da Sofia.",
+      "zymplo": "Se sua conta permitir, preparo pra você mandar pra ela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Cada família e seu filhote",
+     "texto": "O que reservou, pagou e o que falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como ficou a reserva da Sofia?",
+      "zymplo": "A Sofia deu o sinal e falta o saldo na retirada, pelo anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Parto, vacina e retirada",
+     "texto": "Datas ditadas uma vez, com aviso pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra da primeira vacina da ninhada da Kira.",
+      "zymplo": "Me fala a data que te aviso um dia antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Pedigree e carteirinhas",
+     "texto": "Foto dos papéis guardada por animal.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o pedigree da Kira.",
+      "zymplo": "Guardado como pedigree da Kira."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O custo da ninhada",
+     "texto": "Ração e veterinário anotados pra saber se compensou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da consulta veterinária da Kira.",
+      "zymplo": "Gasto veterinário anotado com a observação da Kira."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva por link",
+     "texto": "Em breve: o interessado garante a vaga sozinho."
+    },
+    {
+     "titulo": "Vitrine de ninhadas",
+     "texto": "Em breve: mostrar os disponíveis pra quem procura."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula consanguinidade?",
+     "r": "Não. Guarda os pedigrees como documentos, sem análise genética."
+    },
+    {
+     "p": "Faz contrato de venda?",
+     "r": "A assinatura de contrato está a caminho. Hoje dá pra guardar seu contrato como documento."
+    },
+    {
+     "p": "Crio poucas ninhadas por ano, vale?",
+     "r": "Vale. Com poucas é quando mais importa não esquecer promessa."
+    }
+   ],
+   "cta": "Organizar meu criadouro pelo WhatsApp"
+  },
+  "en": {
+   "persona": "breeder",
+   "titulo": "Litters, reservations and handovers with no mixed-up promises",
+   "bajada": "For breeders: who reserved, what each still owes, care dates and papers for every litter.",
+   "dolores": [
+    {
+     "titulo": "A waiting list in your head",
+     "texto": "Ten people ask about the next litter and nobody knows who was first."
+    },
+    {
+     "titulo": "Money on reservations",
+     "texto": "One left a deposit, another pays at pickup. One slip and there is trouble."
+    },
+    {
+     "titulo": "Health dates that do not forgive",
+     "texto": "Heat, whelping, shots and handover. Each animal on its own clock."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Inquiries in order",
+     "texto": "Who asked, when and how they found you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Sofia wants a female from the next litter.",
+      "zymplo": "Sofia saved as interested in a female."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Remote deposits",
+     "texto": "With a connected account and by country, send a link to buyers far away.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Link for Sofia deposit.",
+      "zymplo": "If your account allows it, I will prepare it for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each family and pup",
+     "texto": "What they reserved, paid and still owe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where does Sofia reservation stand?",
+      "zymplo": "Sofia paid the deposit and owes the balance at pickup, per your notes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Whelping, shots, pickup",
+     "texto": "Dates said once, with alerts for you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me about the first shot for Kira litter.",
+      "zymplo": "Tell me the date and I will remind you the day before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Pedigrees and vaccine cards",
+     "texto": "Photos of papers saved per animal.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Kira pedigree.",
+      "zymplo": "Saved as Kira pedigree."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "What a litter costs",
+     "texto": "Food and vet fees noted to see if it paid off.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of Kira vet visit.",
+      "zymplo": "Vet expense saved with a note for Kira."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserve from a link",
+     "texto": "Coming: buyers hold their spot on their own."
+    },
+    {
+     "titulo": "Litter showcase",
+     "texto": "Coming: show what is available to people looking."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work out inbreeding?",
+     "r": "No. It saves pedigrees as documents, with no genetic analysis."
+    },
+    {
+     "p": "Does it do sale contracts?",
+     "r": "Contract signing is coming. Today you can save your contract as a document."
+    },
+    {
+     "p": "I breed only a few litters, worth it?",
+     "r": "Yes. With few litters, keeping every promise matters most."
+    }
+   ],
+   "cta": "Organize my breeding on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Anotá que Sofía pregunta por una hembra de la próxima camada."
+    }
+   },
+   {
+    "texto": "Con la cuenta conectada y según el país, enviás un enlace a quien está lejos."
+   },
+   {},
+   {
+    "texto": "Fechas dictadas una vez, con aviso para vos.",
+    "ejemplo": {
+     "persona": "Recordame la primera vacuna de la camada de Kira.",
+     "zymplo": "Decime la fecha y te aviso el día antes."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá el pedigrí de Kira."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "La firma de contratos está en camino. Hoy podés guardar tu contrato como documento."
+   },
+   {}
+  ]
+ }
+}

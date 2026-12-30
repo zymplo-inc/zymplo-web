@@ -1,0 +1,433 @@
+{
+ "id": "escribania",
+ "textos": {
+  "es": {
+   "persona": "escribano",
+   "titulo": "Firmas, turnos y aranceles de la escribanía, en tu WhatsApp",
+   "bajada": "Anota quién viene a firmar, qué certificado falta pedir y quién tiene saldo pendiente. Con texto o con un audio.",
+   "dolores": [
+    {
+     "titulo": "Falta un papel y se cae la firma",
+     "texto": "Las partes ya están citadas y un certificado que nadie pidió a tiempo frena la escritura."
+    },
+    {
+     "titulo": "El saldo del arancel",
+     "texto": "Se entregó la escritura, quedó una parte sin pagar y nadie la sigue."
+    },
+    {
+     "titulo": "El mostrador no para",
+     "texto": "Certificaciones, llamadas y visitas se mezclan y el encargo de la mañana se olvida."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Certificados por pedir",
+     "texto": "Armas la lista de lo que falta para cada escritura, con fecha y aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pedir certificado de dominio para la escritura de Gómez el lunes",
+      "zymplo": "Anotado para el lunes: certificado de dominio, escritura de Gómez."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Citas de firma",
+     "texto": "Anotas la firma con fecha y hora, te avisa antes y ves la semana cuando preguntas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué firmas tengo esta semana?",
+      "zymplo": "Tienes la firma de Patricia el miércoles y la de Víctor el viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo del arancel",
+     "texto": "Preparas el recibo y, cuando lo pides, lo mandas al cliente por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo para Víctor por la certificación de firma",
+      "zymplo": "Listo el recibo de Víctor. ¿Se lo envío por WhatsApp o por correo?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro para enviar",
+     "texto": "De una deuda anotada generas un enlace de pago o QR Pix que tú envías. Depende del país y de la cuenta que conectes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el cobro del saldo de Patricia",
+      "zymplo": "Si tu país y tu cuenta conectada lo permiten, genero el enlace para que se lo mandes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura de tus honorarios",
+     "texto": "Preparas y emites tu factura desde el chat, donde ya está habilitada según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura para Gómez por la escritura",
+      "zymplo": "La preparo si tu país está habilitado. Confirma los datos antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Firma desde el celular",
+     "texto": "Estamos preparando la firma de documentos a distancia. No reemplaza tu fe pública.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda el boleto para que lo firmen",
+      "zymplo": "La firma está en camino. Por ahora puedo anotar la cita para firmar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto de escritura",
+     "texto": "Estamos preparando el presupuesto en PDF con aranceles y gastos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme el presupuesto en PDF de una compraventa",
+      "zymplo": "El PDF está en camino. Por ahora anoto la consulta y te la recuerdo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Conexión con otras herramientas",
+     "texto": "En camino, para llevar datos sin volver a escribirlos."
+    },
+    {
+     "titulo": "Opiniones de tus clientes",
+     "texto": "En camino, para saber cómo les fue en tu escribanía."
+    },
+    {
+     "titulo": "Consultas frecuentes",
+     "texto": "En camino, respuestas a quien pregunta requisitos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Certifica firmas en línea?",
+     "r": "No. Zymplo no da fe de nada; te ayuda con fechas, pendientes y cobros."
+    },
+    {
+     "p": "¿Lleva mi protocolo?",
+     "r": "No lleva protocolo ni índice. Sí la lista de lo que te falta hacer."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Le escribes por WhatsApp la próxima firma que tienes."
+    }
+   ],
+   "cta": "Anota tu próxima firma"
+  },
+  "pt": {
+   "persona": "tabelião",
+   "titulo": "Assinaturas, horários e emolumentos do cartório no WhatsApp",
+   "bajada": "Anote quem vem assinar, qual certidão falta pedir e quem ficou com saldo em aberto. Por texto ou áudio.",
+   "dolores": [
+    {
+     "titulo": "Falta um papel e a assinatura cai",
+     "texto": "As partes já estão marcadas e uma certidão que ninguém pediu trava a escritura."
+    },
+    {
+     "titulo": "O saldo esquecido",
+     "texto": "A escritura foi entregue, ficou uma parte sem pagar e ninguém acompanha."
+    },
+    {
+     "titulo": "O balcão não para",
+     "texto": "Reconhecimentos, ligações e visitas se misturam e o pedido da manhã some."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Certidões para pedir",
+     "texto": "Monte a lista do que falta em cada escritura, com data e aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pedir a certidão de matrícula da escritura do Gomes na segunda",
+      "zymplo": "Anotado para segunda: certidão de matrícula, escritura do Gomes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Horários de assinatura",
+     "texto": "Anote a assinatura com data e hora, receba o aviso e veja a semana quando perguntar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que assinaturas tenho nesta semana?",
+      "zymplo": "Você tem a da Patrícia na quarta e a do Vítor na sexta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo dos emolumentos",
+     "texto": "Prepare o recibo e, quando pedir, envie ao cliente por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo do Vítor pelo reconhecimento de firma",
+      "zymplo": "Recibo do Vítor pronto. Mando por WhatsApp ou por e-mail?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança para enviar",
+     "texto": "De uma dívida anotada, gere um link ou QR Pix que você envia. Depende do país e da conta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera a cobrança do saldo da Patrícia",
+      "zymplo": "Se o seu país e a conta conectada permitirem, gero o link para você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota dos seus serviços",
+     "texto": "Prepare e emita sua nota pelo chat, onde já está habilitado conforme o país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota para o Gomes pela escritura",
+      "zymplo": "Preparo se o seu país estiver habilitado. Confirme os dados antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Assinatura pelo celular",
+     "texto": "Estamos preparando a assinatura de documentos à distância. Ela não substitui a fé pública.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o compromisso para assinarem",
+      "zymplo": "A assinatura está a caminho. Por enquanto posso marcar o horário."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento de escritura",
+     "texto": "Estamos preparando o orçamento em PDF com emolumentos e despesas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento em PDF de uma compra e venda",
+      "zymplo": "O PDF está a caminho. Por enquanto anoto o pedido e lembro você."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Conexão com outras ferramentas",
+     "texto": "A caminho, para levar dados sem digitar de novo."
+    },
+    {
+     "titulo": "Avaliações dos clientes",
+     "texto": "A caminho, para saber como foi o atendimento."
+    },
+    {
+     "titulo": "Perguntas frequentes",
+     "texto": "A caminho, respostas para quem pergunta os requisitos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele reconhece firma online?",
+     "r": "Não. O Zymplo não dá fé a nada; ajuda com datas, pendências e cobranças."
+    },
+    {
+     "p": "Ele faz os livros do cartório?",
+     "r": "Não faz livros nem índices. Faz a lista do que falta."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande no WhatsApp a próxima assinatura marcada."
+    }
+   ],
+   "cta": "Anote sua próxima assinatura"
+  },
+  "en": {
+   "persona": "notary",
+   "titulo": "Signings, appointments and notary fees on WhatsApp",
+   "bajada": "Note who is coming to sign, which certificate is still missing and who has a balance due. By text or voice.",
+   "dolores": [
+    {
+     "titulo": "One paper missing, signing off",
+     "texto": "The parties are booked and a certificate nobody requested stalls the deed."
+    },
+    {
+     "titulo": "The unpaid balance",
+     "texto": "The deed was delivered, part was left unpaid and nobody follows it up."
+    },
+    {
+     "titulo": "The front desk never stops",
+     "texto": "Certifications, calls and visitors pile up and the morning request gets lost."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Certificates to request",
+     "texto": "Build the list of what each deed still needs, with date and alert.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Request the title certificate for the Gomez deed on Monday",
+      "zymplo": "Noted for Monday: title certificate, Gomez deed."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Signing appointments",
+     "texto": "Note the signing with date and time, get a reminder and ask to see your week.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which signings do I have this week?",
+      "zymplo": "You have Patricia on Wednesday and Victor on Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fee receipts",
+     "texto": "Prepare the receipt and, when you ask, send it to the client by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Receipt for Victor for the signature certification",
+      "zymplo": "Victor's receipt is ready. Should I send it by WhatsApp or email?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "A payment request to send",
+     "texto": "From a recorded debt, create a pay link or Pix QR that you send. It depends on your country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create the payment request for Patricia's balance",
+      "zymplo": "If your country and connected account allow it, I will make the link for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice for your fees",
+     "texto": "Prepare and issue your invoice from the chat, where it is already enabled in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Gomez for the deed",
+      "zymplo": "I will prepare it if your country is enabled. Confirm the details first."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Signing from the phone",
+     "texto": "We are preparing remote document signing. It does not replace your notarial authority.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send the preliminary contract for signature",
+      "zymplo": "Signing is on the way. For now I can book the signing appointment."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Deed quotes",
+     "texto": "We are preparing PDF quotes with fees and expenses.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a PDF quote for a property sale",
+      "zymplo": "The PDF is on the way. For now I will note the request and remind you."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Links with other tools",
+     "texto": "On the way, to move data without retyping it."
+    },
+    {
+     "titulo": "Client reviews",
+     "texto": "On the way, to learn how clients found your office."
+    },
+    {
+     "titulo": "Common questions",
+     "texto": "On the way, answers for people asking about requirements."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it certify signatures online?",
+     "r": "No. Zymplo certifies nothing; it helps with dates, to-dos and collections."
+    },
+    {
+     "p": "Does it keep my protocol books?",
+     "r": "It keeps no protocol or index. It does keep the list of what you still have to do."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send your next booked signing on WhatsApp."
+    }
+   ],
+   "cta": "Note your next signing"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá quién viene a firmar, qué certificado falta pedir y quién tiene saldo pendiente. Con texto o con un audio.",
+  "resuelve": [
+   {
+    "texto": "Armás la lista de lo que falta para cada escritura, con fecha y aviso."
+   },
+   {
+    "texto": "Anotás la firma con fecha y hora, te avisa antes y ves la semana cuando preguntás.",
+    "ejemplo": {
+     "zymplo": "Tenés la firma de Patricia el miércoles y la de Víctor el viernes."
+    }
+   },
+   {
+    "texto": "Preparás el recibo y, cuando lo pedís, lo mandás al cliente por WhatsApp o correo."
+   },
+   {
+    "texto": "De una deuda anotada generás un enlace de pago o QR Pix que vos enviás. Depende del país y de la cuenta que conectes.",
+    "ejemplo": {
+     "persona": "Generá el cobro del saldo de Patricia"
+    }
+   },
+   {
+    "texto": "Preparás y emitís tu factura desde el chat, donde ya está habilitada según tu país.",
+    "ejemplo": {
+     "zymplo": "La preparo si tu país está habilitado. Confirmá los datos antes."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mandá el boleto para que lo firmen"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Haceme el presupuesto en PDF de una compraventa"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Le escribís por WhatsApp la próxima firma que tenés."
+   }
+  ],
+  "cta": "Anotá tu próxima firma"
+ }
+}

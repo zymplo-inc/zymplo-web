@@ -1,0 +1,420 @@
+{
+ "id": "reparto-de-agua-y-gas",
+ "textos": {
+  "es": {
+   "persona": "Repartidor o repartidora de agua y gas",
+   "titulo": "Sabes a quién le toca, qué pidió y qué te debe",
+   "bajada": "Para repartos de bidones y garrafas: cada casa con su pedido habitual, los fiados anotados y las compras a la planta en orden.",
+   "dolores": [
+    {
+     "titulo": "El cliente llama cuando ya se quedó sin",
+     "texto": "Si nadie recuerda su ritmo, pide de urgencia y compra al primero que llega."
+    },
+    {
+     "titulo": "Fiado en un cuaderno mojado",
+     "texto": "Deudas de a poco, casa por casa, que se borran o se olvidan."
+    },
+    {
+     "titulo": "Envases que no vuelven",
+     "texto": "Bidones o garrafas quedan en una casa y nadie sabe dónde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Tu cartera de casas y comercios",
+     "texto": "Dirección, teléfono y referencias de cada cliente.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Agrega al kiosco Don Pepe, pide dos bidones, puerta verde.",
+      "zymplo": "Guardado: kiosco Don Pepe, dos bidones, puerta verde."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que pidió la última vez",
+     "texto": "Mira el historial antes de tocar timbre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué lleva la familia Ruiz?",
+      "zymplo": "La familia Ruiz suele llevar una garrafa y la última fue hace tres semanas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado sin discusiones",
+     "texto": "Cada deuda queda anotada y se pregunta antes de marcarla pagada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ruiz quedó debiendo la garrafa.",
+      "zymplo": "Anotado como deuda de Ruiz. Cuando pague, te confirmo antes de cerrarla."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para ofrecer la recarga",
+     "texto": "Un recordatorio para ti cuando suele tocarle a cada casa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame ofrecer agua a Don Pepe cada dos lunes.",
+      "zymplo": "Queda como aviso cada dos lunes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "La venta del día sumada",
+     "texto": "Registra lo vendido en la vuelta y ve el total.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Vendí cuatro bidones y una garrafa en la mañana.",
+      "zymplo": "Registrado. ¿Todo quedó cobrado o hay fiados?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lo que le compras a la planta",
+     "texto": "Cada carga anotada con su proveedor.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Cargué treinta bidones en la planta.",
+      "zymplo": "Anotada la compra de treinta bidones con la planta como proveedor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pedidos sin llamar, en camino",
+     "texto": "En camino: el cliente pide la recarga por su cuenta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que la señora Ruiz pueda pedir sola.",
+      "zymplo": "Los pedidos en línea vienen en camino. Hoy anoto lo que te mande por mensaje."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reparto sobre el mapa",
+     "texto": "En camino: ordenar la vuelta por zona."
+    },
+    {
+     "titulo": "Entregas marcadas",
+     "texto": "En camino: hoja de ruta con entregado y no estaba."
+    },
+    {
+     "titulo": "Llamadas de pedidos en un lugar",
+     "texto": "En camino: atender el teléfono y dejar anotado quién pidió."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Cuenta los envases vacíos?",
+     "r": "No hay control de stock ni de envases todavía. Puedes anotarlo en la ficha del cliente."
+    },
+    {
+     "p": "¿Los clientes pagan por ahí?",
+     "r": "Según tu país y cuenta, puedes mandar un enlace de cobro. El efectivo lo anotas tú."
+    },
+    {
+     "p": "¿Me arma la ruta?",
+     "r": "Aún no. El mapa viene en camino."
+    }
+   ],
+   "cta": "Anotar mis clientes"
+  },
+  "pt": {
+   "persona": "Entregador de água e gás",
+   "titulo": "Saiba quem pede, o que pediu e quanto ficou devendo",
+   "bajada": "Pra quem entrega galão e botijão: cada casa com o pedido de sempre, o fiado anotado e a compra na distribuidora em ordem.",
+   "dolores": [
+    {
+     "titulo": "O cliente liga quando já acabou",
+     "texto": "Se ninguém lembra o ritmo da casa, ele pede no aperto e compra de quem chegar primeiro."
+    },
+    {
+     "titulo": "Fiado em caderno molhado",
+     "texto": "Dívidas pequenas, casa por casa, que apagam ou são esquecidas."
+    },
+    {
+     "titulo": "Vasilhame que não volta",
+     "texto": "Galão ou botijão fica numa casa e ninguém sabe qual."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Sua lista de casas e comércios",
+     "texto": "Endereço, contato e referência de cada cliente.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Adiciona o mercadinho do seu Pedro, pede dois galões, portão verde.",
+      "zymplo": "Guardado: mercadinho do seu Pedro, dois galões, portão verde."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que pediu da última vez",
+     "texto": "Veja o histórico antes de tocar a campainha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que a família Souza leva?",
+      "zymplo": "A família Souza costuma levar um botijão e o último foi há três semanas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado sem bate-boca",
+     "texto": "Cada dívida anotada, com pergunta antes de dar como paga.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Souza ficou devendo o botijão.",
+      "zymplo": "Anotado como dívida do Souza. Quando pagar, confirmo com você antes de fechar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembrete de oferecer a recarga",
+     "texto": "Aviso pra você quando costuma ser a vez de cada casa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de oferecer água pro seu Pedro a cada duas segundas.",
+      "zymplo": "Ficou como aviso a cada duas segundas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Venda do dia somada",
+     "texto": "Registre o que vendeu na rota e veja o total.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Vendi quatro galões e um botijão de manhã.",
+      "zymplo": "Registrado. Tudo pago ou teve fiado?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O que você compra da distribuidora",
+     "texto": "Cada carga anotada com o fornecedor.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Carreguei trinta galões na distribuidora.",
+      "zymplo": "Compra de trinta galões anotada, com a distribuidora como fornecedor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pedido sem ligar, a caminho",
+     "texto": "Em breve: o cliente pede a recarga sozinho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Queria que a dona Souza pedisse sozinha.",
+      "zymplo": "O pedido online está a caminho. Hoje eu anoto o que ela mandar por mensagem."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Rota no mapa",
+     "texto": "Em breve: organizar a volta por bairro."
+    },
+    {
+     "titulo": "Entregas marcadas",
+     "texto": "Em breve: lista com entregue e não tinha ninguém."
+    },
+    {
+     "titulo": "Ligações de pedidos num só lugar",
+     "texto": "Em breve: atender e deixar registrado quem pediu."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele conta os vasilhames vazios?",
+     "r": "Ainda não tem controle de estoque nem de vasilhame. Dá pra anotar na ficha do cliente."
+    },
+    {
+     "p": "O cliente paga por ali?",
+     "r": "Conforme o país e a conta, você manda um link de pagamento. Dinheiro vivo você anota."
+    },
+    {
+     "p": "Monta a rota pra mim?",
+     "r": "Ainda não. O mapa está a caminho."
+    }
+   ],
+   "cta": "Anotar meus clientes"
+  },
+  "en": {
+   "persona": "Water and gas delivery worker",
+   "titulo": "Know who is due, what they order and what they owe",
+   "bajada": "For water jug and gas bottle rounds: each home with its usual order, credit noted and depot purchases in order.",
+   "dolores": [
+    {
+     "titulo": "They call once they have run out",
+     "texto": "If nobody remembers the rhythm, they order in a rush from whoever arrives first."
+    },
+    {
+     "titulo": "Credit on a soggy notebook",
+     "texto": "Small debts house by house that smudge or get forgotten."
+    },
+    {
+     "titulo": "Empties that never come back",
+     "texto": "Jugs or bottles stay at a home and nobody knows which."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Your list of homes and shops",
+     "texto": "Address, contact and landmarks for each customer.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Add Pepe’s kiosk, takes two jugs, green door.",
+      "zymplo": "Saved: Pepe’s kiosk, two jugs, green door."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What they ordered last time",
+     "texto": "Check the history before you ring the bell.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do the Ruiz family take?",
+      "zymplo": "The Ruiz family usually take one gas bottle, last one three weeks ago."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Credit without arguments",
+     "texto": "Each debt noted, and I ask before marking it paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The Ruiz family still owe for the bottle.",
+      "zymplo": "Noted as a debt. When they pay I will confirm with you before closing it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Prompts to offer a refill",
+     "texto": "A reminder to you when each home is usually due.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to offer water to Pepe every other Monday.",
+      "zymplo": "Set for every other Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Today’s sales added up",
+     "texto": "Record what you sold on the round and see the total.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Sold four jugs and one bottle this morning.",
+      "zymplo": "Recorded. All paid, or any on credit?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "What you buy from the depot",
+     "texto": "Each load noted with its supplier.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "I loaded thirty jugs at the depot.",
+      "zymplo": "Purchase of thirty jugs logged with the depot as supplier."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Orders without a call, coming",
+     "texto": "Coming: customers order refills on their own.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want Mrs. Ruiz to order by herself.",
+      "zymplo": "Online ordering is coming. Today I note what she sends you."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Round on a map",
+     "texto": "Coming: order the route by area."
+    },
+    {
+     "titulo": "Delivery check-off",
+     "texto": "Coming: a run sheet with delivered and nobody home."
+    },
+    {
+     "titulo": "Order calls in one place",
+     "texto": "Coming: answer and keep a note of who ordered."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it count empty containers?",
+     "r": "No stock or container tracking yet. You can note it on the customer record."
+    },
+    {
+     "p": "Can customers pay through it?",
+     "r": "Depending on your country and account, send a payment link. Cash you note yourself."
+    },
+    {
+     "p": "Does it plan my route?",
+     "r": "Not yet. The map is coming."
+    }
+   ],
+   "cta": "Note my customers"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabés a quién le toca, qué pidió y qué te debe",
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Agregá al kiosco Don Pepe, pide dos bidones, puerta verde."
+    }
+   },
+   {
+    "texto": "Mirá el historial antes de tocar timbre."
+   },
+   {},
+   {
+    "texto": "Un recordatorio para vos cuando suele tocarle a cada casa.",
+    "ejemplo": {
+     "persona": "Recordame ofrecer agua a Don Pepe cada dos lunes."
+    }
+   },
+   {
+    "texto": "Registrá lo vendido en la vuelta y mirá el total."
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No hay control de stock ni de envases todavía. Podés anotarlo en la ficha del cliente."
+   },
+   {
+    "r": "Según tu país y cuenta, podés mandar un enlace de cobro. El efectivo lo anotás vos."
+   },
+   {}
+  ]
+ }
+}

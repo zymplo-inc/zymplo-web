@@ -1,0 +1,482 @@
+{
+ "id": "construccion",
+ "textos": {
+  "es": {
+   "persona": "constructor",
+   "titulo": "Obra en marcha, gastos y pendientes a la vista",
+   "bajada": "Compras, proveedores, tareas y fechas de tus obras, anotados desde el WhatsApp que ya usas.",
+   "dolores": [
+    {
+     "titulo": "Compras que nadie registró",
+     "texto": "El capataz pidió hierro, tú pagaste áridos, y a fin de mes los números no cierran."
+    },
+    {
+     "titulo": "Pendientes que frenan la obra",
+     "texto": "Sin el pedido de aberturas a tiempo, la cuadrilla queda mirando."
+    },
+    {
+     "titulo": "No saber si la obra deja plata",
+     "texto": "Entran certificados, salen jornales y compras, y el resultado es una sensación."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra de obra registrada",
+     "texto": "Anota material, combustible o alquiler de equipos con un mensaje o foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota compra de hierro para la obra de la avenida",
+      "zymplo": "¿Lo registro como compra de hoy?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus proveedores a mano",
+     "texto": "Ten la lista de proveedores en la app, para no buscar en chats viejos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo mis proveedores?",
+      "zymplo": "En la app tienes la lista de proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendientes con fecha",
+     "texto": "Pedidos, inspecciones, entregas: cada uno con su aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: pedir las aberturas antes del viernes",
+      "zymplo": "Anotada para el viernes. Te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas y hormigonadas",
+     "texto": "Agenda la llegada del camión o la visita del cliente y pregunta qué hay en la semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda hormigonado el martes a las siete",
+      "zymplo": "Agendado el martes a las siete. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Cuadrillas y turnos",
+     "texto": "Estamos preparando la organización de turnos de tu gente por obra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma los turnos de la cuadrilla",
+      "zymplo": "Los turnos están en camino. Por ahora puedo anotar la tarea y recordártela."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Entradas y salidas del mes",
+     "texto": "Pide el resumen de lo registrado como ingreso y gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto salió este mes?",
+      "zymplo": "Te paso el resumen de gastos e ingresos anotados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu factura desde el chat",
+     "texto": "Prepara y emite tu factura electrónica donde ya está habilitada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara la factura del avance para Jorge",
+      "zymplo": "Si tu país ya está habilitado, la preparo y la revisas antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto de obra en PDF",
+     "texto": "En camino: presupuestos para enviar a tu cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el presupuesto de la ampliación",
+      "zymplo": "Eso está en camino. Por ahora anoto la tarea de prepararlo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de obrador",
+     "texto": "En camino: saber qué material queda antes de volver a comprar."
+    },
+    {
+     "titulo": "Órdenes de trabajo",
+     "texto": "Estamos preparando órdenes por frente de obra."
+    },
+    {
+     "titulo": "Mediciones",
+     "texto": "En camino: registrar medidas y avance de cada rubro."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Arma cómputos o cronogramas de obra?",
+     "r": "Todavía no hace cómputos. Puedes anotar tareas con fecha y aviso."
+    },
+    {
+     "p": "¿Mi capataz anota por mí?",
+     "r": "Hoy cuenta con lo que anota quien usa la cuenta. Pásale el dato y regístralo."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y registras la última compra de obra."
+    }
+   ],
+   "cta": "Registra tu próxima compra de obra por WhatsApp"
+  },
+  "pt": {
+   "persona": "construtor",
+   "titulo": "Obra andando, gastos e pendências na mão",
+   "bajada": "Compras, fornecedores, tarefas e datas das suas obras, anotados no WhatsApp que você já usa.",
+   "dolores": [
+    {
+     "titulo": "Compra que ninguém registrou",
+     "texto": "O mestre pediu ferro, você pagou a brita, e no fim do mês a conta não fecha."
+    },
+    {
+     "titulo": "Pendência que trava a obra",
+     "texto": "Sem pedir as esquadrias a tempo, a equipe fica parada."
+    },
+    {
+     "titulo": "Não saber se a obra dá lucro",
+     "texto": "Entra medição, sai diária e compra, e o resultado vira palpite."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra da obra registrada",
+     "texto": "Anote material, combustível ou aluguel de equipamento por mensagem ou foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota compra de ferro para a obra da avenida",
+      "zymplo": "Registro como compra de hoje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Seus fornecedores à mão",
+     "texto": "Tenha a lista de fornecedores no app, sem caçar em conversa antiga.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo meus fornecedores?",
+      "zymplo": "No app você tem a lista de fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendências com data",
+     "texto": "Pedido, vistoria, entrega: cada um com seu aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: pedir as esquadrias antes de sexta",
+      "zymplo": "Anotada para sexta. Te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas e concretagens",
+     "texto": "Marque a chegada do caminhão ou a visita do cliente e pergunte o que tem na semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca concretagem terça às sete",
+      "zymplo": "Marcado terça às sete. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Equipes e turnos",
+     "texto": "Estamos preparando a escala da sua turma por obra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta os turnos da equipe",
+      "zymplo": "Os turnos estão a caminho. Por enquanto posso anotar a tarefa e te lembrar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Entradas e saídas do mês",
+     "texto": "Peça o resumo do que foi registrado de receita e gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto saiu este mês?",
+      "zymplo": "Te passo o resumo de gastos e receitas anotados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota pela conversa",
+     "texto": "Prepare e emita sua nota eletrônica onde já está liberada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara a nota da etapa para o Jorge",
+      "zymplo": "Se o seu país já está liberado, preparo e você confere antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento de obra em PDF",
+     "texto": "A caminho: orçamentos para mandar ao cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento da ampliação",
+      "zymplo": "Isso está a caminho. Por enquanto anoto a tarefa de preparar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque do canteiro",
+     "texto": "A caminho: saber o que sobra antes de comprar de novo."
+    },
+    {
+     "titulo": "Ordens de serviço",
+     "texto": "Estamos preparando ordens por frente de obra."
+    },
+    {
+     "titulo": "Medições",
+     "texto": "A caminho: registrar medidas e avanço de cada etapa."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Faz quantitativo ou cronograma?",
+     "r": "Quantitativo ainda não. Você pode anotar tarefas com data e aviso."
+    },
+    {
+     "p": "Meu mestre de obras anota por mim?",
+     "r": "Hoje vale o que anota quem usa a conta. Peça o dado a ele e registre."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande mensagem no WhatsApp e registre a última compra da obra."
+    }
+   ],
+   "cta": "Registre a próxima compra da obra pelo WhatsApp"
+  },
+  "en": {
+   "persona": "builder",
+   "titulo": "Site moving, costs and to-dos in plain view",
+   "bajada": "Purchases, suppliers, tasks and dates for your builds, noted on the WhatsApp you already use.",
+   "dolores": [
+    {
+     "titulo": "Purchases nobody logged",
+     "texto": "The foreman ordered steel, you paid for gravel, and month end does not add up."
+    },
+    {
+     "titulo": "One pending item stalls the site",
+     "texto": "Order the windows late and the crew stands around."
+    },
+    {
+     "titulo": "Not knowing if the job pays",
+     "texto": "Stage payments come in, wages and materials go out, and the result is a guess."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Every site purchase logged",
+     "texto": "Note materials, fuel or equipment hire with a message or a photo of the slip.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note a steel purchase for the avenue job",
+      "zymplo": "Shall I log it as today's purchase?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Suppliers close by",
+     "texto": "Keep your supplier list in the app instead of digging through old chats.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see my suppliers?",
+      "zymplo": "Your supplier list is in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "To-dos with dates",
+     "texto": "Orders, inspections, deliveries, each with its own alert.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: order the windows before Friday",
+      "zymplo": "Noted for Friday. I will alert you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visits and concrete pours",
+     "texto": "Book the truck or the client visit and ask what the week holds.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book a concrete pour Tuesday at seven",
+      "zymplo": "Booked Tuesday at seven. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Crews and shifts",
+     "texto": "We are preparing shift planning for your people on each site.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up the crew shifts",
+      "zymplo": "Shifts are on the way. For now I can note the task and remind you."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and out",
+     "texto": "Ask for a summary of the income and expenses you recorded.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much went out this month?",
+      "zymplo": "Here is the summary of noted expenses and income."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your invoice from the chat",
+     "texto": "Prepare and issue your electronic invoice where it is already enabled.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepare the stage invoice for Jorge",
+      "zymplo": "If your country is enabled, I prepare it and you check before issuing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Building quote as PDF",
+     "texto": "On the way: quotes to send your client.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the extension quote",
+      "zymplo": "That is on the way. For now I note the task to prepare it."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Site stock",
+     "texto": "On the way: know what material is left before buying again."
+    },
+    {
+     "titulo": "Work orders",
+     "texto": "We are preparing orders for each work front."
+    },
+    {
+     "titulo": "Measurements",
+     "texto": "On the way: record sizes and progress for each trade."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it do quantity takeoffs or schedules?",
+     "r": "No takeoffs yet. You can note tasks with a date and alert."
+    },
+    {
+     "p": "Can my foreman log for me?",
+     "r": "Today it holds what the account holder notes. Get the detail from him and log it."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message and log your last site purchase."
+    }
+   ],
+   "cta": "Log your next site purchase on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Compras, proveedores, tareas y fechas de tus obras, anotados desde el WhatsApp que ya usás.",
+  "dolores": [
+   {
+    "texto": "El capataz pidió hierro, vos pagaste áridos, y a fin de mes los números no cierran."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá material, combustible o alquiler de equipos con un mensaje o foto del comprobante.",
+    "ejemplo": {
+     "persona": "Anotá compra de hierro para la obra de la avenida"
+    }
+   },
+   {
+    "texto": "Tené la lista de proveedores en la app, para no buscar en chats viejos.",
+    "ejemplo": {
+     "zymplo": "En la app tenés la lista de proveedores."
+    }
+   },
+   {},
+   {
+    "texto": "Agendá la llegada del camión o la visita del cliente y preguntá qué hay en la semana.",
+    "ejemplo": {
+     "persona": "Agendá hormigonado el martes a las siete"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá los turnos de la cuadrilla"
+    }
+   },
+   {
+    "texto": "Pedí el resumen de lo registrado como ingreso y gasto."
+   },
+   {
+    "texto": "Prepará y emití tu factura electrónica donde ya está habilitada.",
+    "ejemplo": {
+     "persona": "Prepará la factura del avance para Jorge",
+     "zymplo": "Si tu país ya está habilitado, la preparo y la revisás antes de emitir."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé el presupuesto de la ampliación"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no hace cómputos. Podés anotar tareas con fecha y aviso."
+   },
+   {
+    "r": "Hoy cuenta con lo que anota quien usa la cuenta. Pasale el dato y registralo."
+   },
+   {
+    "r": "Escribís por WhatsApp y registrás la última compra de obra."
+   }
+  ],
+  "cta": "Registrá tu próxima compra de obra por WhatsApp"
+ }
+}

@@ -1,0 +1,387 @@
+{
+ "id": "peluqueria-canina",
+ "textos": {
+  "es": {
+   "persona": "peluquero canino",
+   "titulo": "Baños agendados con un audio y clientes que vuelven a tiempo",
+   "bajada": "Para quien baña y corta: tu agenda sin soltar la tijera, notas de cada perro y los pagos claros.",
+   "dolores": [
+    {
+     "titulo": "Las manos están mojadas",
+     "texto": "Suena el mensaje pidiendo hora y el perro no espera. El turno se anota tarde o nunca."
+    },
+    {
+     "titulo": "Cada perro es un mundo",
+     "texto": "Uno muerde en las orejas, otro tiene piel sensible. Olvidarlo sale caro."
+    },
+    {
+     "titulo": "El cliente tarda en volver",
+     "texto": "Pasan dos meses, el pelo se enreda y nadie le escribió."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Turno anotado al instante",
+     "texto": "Un audio y el baño queda en tu agenda, con el nombre del perro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El viernes a las dos, baño y corte para Luna, de Paola.",
+      "zymplo": "Agendado el viernes a las dos: baño y corte de Luna, cliente Paola."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Las mañas de cada perro",
+     "texto": "Corte que piden, cuidados y lo que pasó la última vez.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Luna le molesta el secador.",
+      "zymplo": "Anotado en el historial de Paola: a Luna le molesta el secador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus clientes y sus precios",
+     "texto": "Servicios y precios guardados para responder sin pensarlo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué servicio le hago siempre a Paola?",
+      "zymplo": "Según lo anotado, baño y corte para Luna."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Volver a invitar",
+     "texto": "Te avisa cuándo conviene escribirle a cada tutor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame en seis semanas para escribirle a Paola.",
+      "zymplo": "Anotado. En seis semanas te aviso para escribirle a Paola."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro con enlace",
+     "texto": "Según el país y la cuenta conectada, mandas el enlace y listo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda enlace de cobro para Paola por el baño.",
+      "zymplo": "Si tu cuenta lo permite, preparo el enlace para que se lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "El mes del salón canino",
+     "texto": "Cuánto entró y cuánto se fue en champú y toallas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "Te paso los ingresos y gastos que anotaste este mes."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reservas sin llamarte",
+     "texto": "En camino: el tutor elige su hora en línea."
+    },
+    {
+     "titulo": "Ficha de salud del perro",
+     "texto": "En camino: vacunas, alergias y avisos por animal."
+    },
+    {
+     "titulo": "Baños que suman premio",
+     "texto": "En camino: contar visitas y dar un beneficio."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Mis clientes pueden reservar solos?",
+     "r": "No todavía. La agenda es tuya: tú anotas el turno cuando te escriben."
+    },
+    {
+     "p": "Trabajo a domicilio, ¿sirve?",
+     "r": "Sí, anotas la dirección en el turno. El recorrido en el mapa está en camino."
+    },
+    {
+     "p": "¿Manda recordatorio al tutor?",
+     "r": "El aviso es para ti. El mensaje al tutor lo mandas tú."
+    }
+   ],
+   "cta": "Ordenar mis baños por WhatsApp"
+  },
+  "pt": {
+   "persona": "banhista e tosador",
+   "titulo": "Banho marcado por áudio e cliente que volta na hora",
+   "bajada": "Pra quem dá banho e tosa: agenda sem largar a tesoura, anotação de cada pet e pagamento claro.",
+   "dolores": [
+    {
+     "titulo": "A mão tá molhada",
+     "texto": "Chega mensagem pedindo horário e o cachorro não espera. O horário é anotado tarde ou nunca."
+    },
+    {
+     "titulo": "Cada pet é um caso",
+     "texto": "Um morde na orelha, outro tem pele sensível. Esquecer custa caro."
+    },
+    {
+     "titulo": "O cliente demora pra voltar",
+     "texto": "Passam dois meses, o pelo embola e ninguém chamou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Horário marcado na hora",
+     "texto": "Um áudio e o banho fica na agenda, com o nome do pet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sexta às duas, banho e tosa da Luna, da Paola.",
+      "zymplo": "Marcado sexta às duas: banho e tosa da Luna, cliente Paola."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "As manias de cada pet",
+     "texto": "Corte pedido, cuidados e o que rolou da última vez.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Luna não gosta de secador.",
+      "zymplo": "Anotado no histórico da Paola: a Luna não gosta de secador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes e seus serviços",
+     "texto": "Serviços e valores guardados pra responder sem pensar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que serviço eu sempre faço pra Paola?",
+      "zymplo": "Pelo que está anotado, banho e tosa da Luna."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Chamar de novo",
+     "texto": "Ele te avisa quando vale chamar cada tutor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa em seis semanas pra chamar a Paola.",
+      "zymplo": "Anotado. Em seis semanas te aviso pra chamar a Paola."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por link",
+     "texto": "Conforme o país e a conta conectada, você manda o link e pronto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Link de pagamento do banho da Paola.",
+      "zymplo": "Se sua conta permitir, preparo o link pra você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O mês do banho e tosa",
+     "texto": "Quanto entrou e quanto foi em shampoo e toalha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou esse mês?",
+      "zymplo": "Te passo as entradas e os gastos que você anotou no mês."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva sem te ligar",
+     "texto": "Em breve: o tutor escolhe o horário online."
+    },
+    {
+     "titulo": "Ficha de saúde do pet",
+     "texto": "Em breve: vacinas, alergias e alertas por animal."
+    },
+    {
+     "titulo": "Banho que vira prêmio",
+     "texto": "Em breve: contar visitas e dar um benefício."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O cliente consegue marcar sozinho?",
+     "r": "Ainda não. A agenda é sua: você anota quando ele chama."
+    },
+    {
+     "p": "Atendo em casa, serve?",
+     "r": "Serve, você anota o endereço no horário. A rota no mapa está a caminho."
+    },
+    {
+     "p": "Manda lembrete pro tutor?",
+     "r": "O aviso é pra você. A mensagem pro tutor você manda."
+    }
+   ],
+   "cta": "Organizar meus banhos pelo WhatsApp"
+  },
+  "en": {
+   "persona": "dog groomer",
+   "titulo": "Grooms booked by voice and pets back on schedule",
+   "bajada": "For groomers: your calendar without putting down the scissors, notes on each dog and clear payments.",
+   "dolores": [
+    {
+     "titulo": "Your hands are wet",
+     "texto": "A message asks for a slot and the dog will not wait. It gets noted late or never."
+    },
+    {
+     "titulo": "Every dog is different",
+     "texto": "One snaps at ear touch, another has sensitive skin. Forgetting costs you."
+    },
+    {
+     "titulo": "Clients drift",
+     "texto": "Two months go by, the coat mats and nobody reached out."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Slot saved at once",
+     "texto": "One voice note puts the groom on your calendar with the dog name.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Friday at two, bath and cut for Luna, Paola dog.",
+      "zymplo": "Booked Friday at two: bath and cut for Luna, client Paola."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each dog quirks",
+     "texto": "Preferred cut, care notes and what happened last time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Luna hates the dryer.",
+      "zymplo": "Added to Paola history: Luna hates the dryer."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clients and services",
+     "texto": "Services and prices saved so you can answer fast.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I usually do for Paola?",
+      "zymplo": "From your notes, a bath and cut for Luna."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Invite them back",
+     "texto": "It tells you when to message each owner.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me in six weeks to message Paola.",
+      "zymplo": "Noted. In six weeks I will remind you to message Paola."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Payment links",
+     "texto": "Depending on country and connected account, send a link and done.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Payment link for Paola bath.",
+      "zymplo": "If your account allows it, I will prepare the link for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Your grooming month",
+     "texto": "What came in and what went on shampoo and towels.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in this month?",
+      "zymplo": "Here are the income and expenses you noted this month."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Booking without a call",
+     "texto": "Coming: owners pick their slot online."
+    },
+    {
+     "titulo": "Dog health record",
+     "texto": "Coming: vaccines, allergies and alerts per pet."
+    },
+    {
+     "titulo": "Visits that earn a perk",
+     "texto": "Coming: count visits and give a reward."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can clients book by themselves?",
+     "r": "Not yet. The calendar is yours: you note the slot when they message you."
+    },
+    {
+     "p": "I do mobile grooming, does it fit?",
+     "r": "Yes, add the address to the appointment. Map routing is coming."
+    },
+    {
+     "p": "Does it remind the owner?",
+     "r": "The alert is for you. You send the message to the owner."
+    }
+   ],
+   "cta": "Organize my grooms on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {
+    "ejemplo": {
+     "persona": "Anotá que a Luna le molesta el secador."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Avisame en seis semanas para escribirle a Paola."
+    }
+   },
+   {
+    "texto": "Según el país y la cuenta conectada, mandás el enlace y listo.",
+    "ejemplo": {
+     "persona": "Mandá enlace de cobro para Paola por el baño."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No todavía. La agenda es tuya: vos anotás el turno cuando te escriben."
+   },
+   {
+    "r": "Sí, anotás la dirección en el turno. El recorrido en el mapa está en camino."
+   },
+   {
+    "r": "El aviso es para vos. El mensaje al tutor lo mandás vos."
+   }
+  ]
+ }
+}

@@ -1,0 +1,446 @@
+{
+ "id": "piscinas",
+ "textos": {
+  "es": {
+   "persona": "piscinero",
+   "titulo": "Tu recorrido de piscinas, en el chat",
+   "bajada": "Visitas semanales, cloro comprado y cuotas del mes: anótalo por WhatsApp al salir de cada casa.",
+   "dolores": [
+    {
+     "titulo": "Quién toca hoy",
+     "texto": "Con muchas casas por semana, siempre hay una que se salta y la encuentran verde."
+    },
+    {
+     "titulo": "Los químicos se llevan la ganancia",
+     "texto": "Cloro, alguicida y pastillas se compran seguido y no sabes cuánto te queda limpio."
+    },
+    {
+     "titulo": "La cuota atrasada",
+     "texto": "Sigues yendo cada semana y el dueño todavía no pagó el mes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas de la semana",
+     "texto": "Anotas las casas con día y hora y preguntas qué toca hoy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué piscinas tengo hoy?",
+      "zymplo": "Te muestro las visitas anotadas para hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso que se repite",
+     "texto": "Te avisa a ti cada semana o cada mes: limpiar el filtro de un cliente o revisar pagos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cada semana lo de Silvia",
+      "zymplo": "Hecho, te aviso cada semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cuotas sin sorpresas",
+     "texto": "Ves quién debe el mes y marcas lo que ya pagó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Silvia pagó el mes",
+      "zymplo": "¿Marco como pagado el mes de Silvia?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Recorrido en el mapa, en camino",
+     "texto": "Ordenar las casas por zona todavía no está disponible.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Arma mi recorrido de hoy",
+      "zymplo": "Las rutas están en camino. Te muestro las visitas por horario."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cloro y pastillas anotados",
+     "texto": "Cada compra queda registrada, o mandas la foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré cloro y alguicida",
+      "zymplo": "¿Cuánto fue? Lo anoto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo registrado de cada casa",
+     "texto": "Consultas lo cobrado y anotado de ese cliente cuando pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo registrado de Andrés?",
+      "zymplo": "Te muestro sus cobros y notas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro listo para mandar",
+     "texto": "QR Pix o enlace de una deuda anotada, para que lo envíes tú. Según país y cuenta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el cobro de Andrés",
+      "zymplo": "Con la cuenta conectada lo preparo para que se lo envíes."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Mensualidad armada",
+     "texto": "En camino: dejar el cobro mensual de cada piscina sin rehacerlo."
+    },
+    {
+     "titulo": "Turnos que pide el cliente",
+     "texto": "En camino: que el dueño elija día para una limpieza extra."
+    },
+    {
+     "titulo": "Químicos en la camioneta",
+     "texto": "En camino: saber cuánto producto queda."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula la dosis de cloro?",
+     "r": "No. La medición y la dosis las decides tú; Zymplo anota visitas, compras y cobros."
+    },
+    {
+     "p": "¿Le manda el reporte al dueño de casa?",
+     "r": "No. Las visitas son notas tuyas; tú le escribes."
+    },
+    {
+     "p": "¿Puede repetir avisos?",
+     "r": "Sí, cada día, semana o mes, y los avisos te llegan a ti."
+    }
+   ],
+   "cta": "Ordena tu recorrido por WhatsApp"
+  },
+  "pt": {
+   "persona": "piscineiro",
+   "titulo": "Seu roteiro de piscinas no chat",
+   "bajada": "Visitas da semana, cloro comprado e mensalidades: anote pelo WhatsApp ao sair de cada casa.",
+   "dolores": [
+    {
+     "titulo": "Quem é hoje",
+     "texto": "Com muitas casas por semana, sempre uma fica para trás e a água esverdeia."
+    },
+    {
+     "titulo": "Produto come o lucro",
+     "texto": "Cloro, algicida e pastilha saem toda hora e você não sabe o que sobra limpo."
+    },
+    {
+     "titulo": "Mensalidade atrasada",
+     "texto": "Você segue indo toda semana e o dono ainda não pagou o mês."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas da semana",
+     "texto": "Anote as casas com dia e hora e pergunte o que é hoje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais piscinas tenho hoje?",
+      "zymplo": "Te mostro as visitas anotadas para hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembrete que se repete",
+     "texto": "Avisa você toda semana ou todo mês: limpar o filtro de um cliente ou ver pagamentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra toda semana da Silvia",
+      "zymplo": "Feito, te aviso toda semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Mensalidades sem susto",
+     "texto": "Veja quem deve o mês e marque o que já foi pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Silvia pagou o mês",
+      "zymplo": "Marco o mês da Silvia como pago?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Roteiro no mapa, a caminho",
+     "texto": "Ordenar as casas por bairro ainda não está disponível.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Monta meu roteiro de hoje",
+      "zymplo": "As rotas estão a caminho. Te mostro as visitas por horário."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cloro e pastilha anotados",
+     "texto": "Cada compra fica registrada, ou mande a foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei cloro e algicida",
+      "zymplo": "Quanto foi? Anoto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O registro de cada casa",
+     "texto": "Consulte o que cobrou e anotou desse cliente quando ele perguntar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho registrado do André?",
+      "zymplo": "Te mostro as cobranças e anotações."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança pronta para mandar",
+     "texto": "QR Pix ou link de uma dívida anotada, para você enviar. Conforme país e conta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera a cobrança do André",
+      "zymplo": "Com a conta conectada, preparo para você enviar."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Mensalidade pronta",
+     "texto": "A caminho: deixar a cobrança mensal de cada piscina sem refazer."
+    },
+    {
+     "titulo": "Cliente escolhe o dia",
+     "texto": "A caminho: o dono marcar uma limpeza extra."
+    },
+    {
+     "titulo": "Produto no carro",
+     "texto": "A caminho: saber quanto produto resta."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula a dosagem de cloro?",
+     "r": "Não. Medir e dosar é com você; o Zymplo anota visitas, compras e cobranças."
+    },
+    {
+     "p": "Manda relatório ao dono da casa?",
+     "r": "Não. As visitas são anotações suas; você escreve para ele."
+    },
+    {
+     "p": "Os lembretes repetem?",
+     "r": "Sim, todo dia, semana ou mês, e chegam para você."
+    }
+   ],
+   "cta": "Organize seu roteiro no WhatsApp"
+  },
+  "en": {
+   "persona": "pool cleaner",
+   "titulo": "Your pool round, right in the chat",
+   "bajada": "Weekly visits, chlorine bought and monthly fees: note them on WhatsApp as you leave each house.",
+   "dolores": [
+    {
+     "titulo": "Who is today",
+     "texto": "With many houses a week, one gets skipped and the water turns green."
+    },
+    {
+     "titulo": "Chemicals eat the margin",
+     "texto": "Chlorine, algaecide and tablets keep coming out and you cannot see what is left over."
+    },
+    {
+     "titulo": "Fee running late",
+     "texto": "You keep showing up weekly while the owner has not paid the month."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Visits of the week",
+     "texto": "Log houses with day and time and ask who is today.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which pools do I have today?",
+      "zymplo": "Here are today's logged visits."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Repeating reminders",
+     "texto": "It nudges you weekly or monthly: clean a client's filter or review payments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me about Silvia every week",
+      "zymplo": "Done, I will remind you weekly."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "No fee surprises",
+     "texto": "See who owes the month and mark who paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Silvia paid the month",
+      "zymplo": "Shall I mark Silvia's month as paid?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Map route, on the way",
+     "texto": "Ordering houses by area is not available yet.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Plan my route for today",
+      "zymplo": "Routes are on the way. Here are your visits by time."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Chlorine and tablets logged",
+     "texto": "Each purchase is recorded, or send a photo of the receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought chlorine and algaecide",
+      "zymplo": "How much was it? I will log it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Record for each house",
+     "texto": "Check what you charged and noted for a client when they ask.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Andres?",
+      "zymplo": "Here are his charges and notes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Request ready to send",
+     "texto": "Pix QR or link from a recorded debt, for you to send. Depends on country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create Andres's payment request",
+      "zymplo": "With the account connected, I will prepare it for you to send."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Monthly charge set up",
+     "texto": "On the way: keep each pool's monthly charge without redoing it."
+    },
+    {
+     "titulo": "Client picks the day",
+     "texto": "On the way: owners booking an extra cleaning."
+    },
+    {
+     "titulo": "Chemicals in the van",
+     "texto": "On the way: knowing how much product is left."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work out chlorine dosing?",
+     "r": "No. Testing and dosing are yours; Zymplo notes visits, purchases and payments."
+    },
+    {
+     "p": "Does it send the owner a report?",
+     "r": "No. Visits are your notes; you message them."
+    },
+    {
+     "p": "Can reminders repeat?",
+     "r": "Yes, daily, weekly or monthly, and they come to you."
+    }
+   ],
+   "cta": "Sort your pool round on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Tu recorrido de piletas, en el chat",
+  "bajada": "Visitas semanales, cloro comprado y cuotas del mes: anotalo por WhatsApp al salir de cada casa.",
+  "dolores": [
+   {},
+   {
+    "texto": "Cloro, alguicida y pastillas se compran seguido y no sabés cuánto te queda limpio."
+   },
+   {
+    "texto": "Seguís yendo cada semana y el dueño todavía no pagó el mes."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotás las casas con día y hora y preguntás qué toca hoy.",
+    "ejemplo": {
+     "persona": "¿Qué piletas tengo hoy?"
+    }
+   },
+   {
+    "texto": "Te avisa a vos cada semana o cada mes: limpiar el filtro de un cliente o revisar pagos.",
+    "ejemplo": {
+     "persona": "Recordame cada semana lo de Silvia"
+    }
+   },
+   {
+    "texto": "Ves quién debe el mes y marcás lo que ya pagó."
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá mi recorrido de hoy"
+    }
+   },
+   {
+    "texto": "Cada compra queda registrada, o mandás la foto del comprobante."
+   },
+   {
+    "texto": "Consultás lo cobrado y anotado de ese cliente cuando pregunta."
+   },
+   {
+    "texto": "QR Pix o enlace de una deuda anotada, para que lo enviés vos. Según país y cuenta conectada.",
+    "ejemplo": {
+     "persona": "Generá el cobro de Andrés",
+     "zymplo": "Con la cuenta conectada lo preparo para que se lo mandes."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. La medición y la dosis las decidís vos; Zymplo anota visitas, compras y cobros."
+   },
+   {
+    "r": "No. Las visitas son notas tuyas; vos le escribís."
+   },
+   {
+    "r": "Sí, cada día, semana o mes, y los avisos te llegan a vos."
+   }
+  ],
+  "cta": "Ordená tu recorrido por WhatsApp"
+ }
+}

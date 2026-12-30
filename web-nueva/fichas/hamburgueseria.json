@@ -1,0 +1,434 @@
+{
+ "id": "hamburgueseria",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una hamburguesería",
+   "titulo": "Cada combo cobrado y cada compra de carne a la vista",
+   "bajada": "Para quien tiene una hamburguesería: cobros, carne, pan y tareas del turno ordenados desde tu WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El pedido por chat sin pagar",
+     "texto": "Confirman, preparas y el pago no llega hasta que ya salió la moto."
+    },
+    {
+     "titulo": "Carne y pan sin control",
+     "texto": "Compras varias veces por semana y no sabes cuánto se fue."
+    },
+    {
+     "titulo": "El turno que olvida",
+     "texto": "Cortar cebolla, reponer salsas, encender la plancha: depende de que alguien se acuerde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar antes de cocinar",
+     "texto": "Según tu país y la cuenta conectada, creas un cobro por Pix o enlace y lo compartes tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el cobro del pedido de Bruno",
+      "zymplo": "Creado con el importe que me dijiste. Aquí está el enlace para que se lo pases."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pedidos sin chats cruzados",
+     "texto": "En camino: pedidos en línea con los agregados y sin errores.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dos dobles sin pepinillo para Flor",
+      "zymplo": "En camino: el pedido quedaría en tu lista con ese detalle."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que queda de cada semana",
+     "texto": "Ingresos y gastos anotados por audio. Antes de registrar un cobro, Zymplo te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo me fue esta semana?",
+      "zymplo": "Te muestro entradas y salidas, con las compras aparte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Carne, pan y papas",
+     "texto": "Foto del comprobante y queda como compra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la boleta del carnicero",
+      "zymplo": "Anotada como compra de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Lista de tareas del turno",
+     "texto": "Anota lo que hay que hacer antes de abrir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega preparar salsa y cortar cebolla",
+      "zymplo": "En tu lista. Pregúntame qué falta cuando quieras."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura al que la pide",
+     "texto": "En los países donde está disponible, desde el chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La empresa de Andrés quiere factura",
+      "zymplo": "Pásame los datos y uso el importe que me dijiste. Si tu país está habilitado, la preparo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Informe del mes",
+     "texto": "Ver o compartir con tu contador, desde la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame el mes",
+      "zymplo": "Aquí está el resumen de ingresos y gastos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Delivery",
+     "texto": "En camino: seguir cada entrega desde la plancha hasta la puerta."
+    },
+    {
+     "titulo": "Stock",
+     "texto": "En camino: saber cuántos panes y medallones quedan."
+    },
+    {
+     "titulo": "Caja del local",
+     "texto": "En camino: cobrar en el mostrador y registrar la venta."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo atiende los pedidos de mis clientes?",
+     "r": "Todavía no. Los pedidos en línea están en camino."
+    },
+    {
+     "p": "¿Sabe solo si el pago entró?",
+     "r": "El cobro lo creas y lo compartes tú; revisa el estado antes de preparar."
+    },
+    {
+     "p": "¿Me avisa si se acaba el pan?",
+     "r": "No, el stock está en camino. Puedes ponerte un recordatorio para pedirlo."
+    }
+   ],
+   "cta": "Ordenar mi hamburguesería"
+  },
+  "pt": {
+   "persona": "quem tem uma hamburgueria",
+   "titulo": "Cada combo pago e cada compra de carne à vista",
+   "bajada": "Pra quem tem hamburgueria: cobranças, carne, pão e tarefas do turno em ordem no seu WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Pedido no chat sem pagar",
+     "texto": "Confirmam, você prepara e o pagamento só chega depois que a moto saiu."
+    },
+    {
+     "titulo": "Carne e pão sem controle",
+     "texto": "Você compra várias vezes na semana e não sabe quanto foi."
+    },
+    {
+     "titulo": "O turno que esquece",
+     "texto": "Cortar cebola, repor molho, ligar a chapa: depende de alguém lembrar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar antes de fritar",
+     "texto": "Conforme seu país e a conta conectada, crie uma cobrança por Pix ou link e você mesmo envia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a cobrança do pedido do Bruno",
+      "zymplo": "Criada com o valor que você me disse. Segue o link pra mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pedido sem chat embolado",
+     "texto": "Em breve: pedidos online com os adicionais, sem erro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dois duplos sem picles pra Flor",
+      "zymplo": "Em breve: o pedido ficaria na sua lista com esse detalhe."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que sobra na semana",
+     "texto": "Entradas e gastos anotados por áudio. Antes de registrar um recebimento, o Zymplo confere com você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como foi minha semana?",
+      "zymplo": "Te mostro entradas e saídas, com as compras separadas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Carne, pão e batata",
+     "texto": "Foto do comprovante e vira compra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota do açougue",
+      "zymplo": "Anotei como compra de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Lista do turno",
+     "texto": "Anote o que precisa antes de abrir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloca preparar molho e cortar cebola",
+      "zymplo": "Está na sua lista. Me pergunta o que falta quando quiser."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pra quem pede",
+     "texto": "Nos países onde o recurso está disponível, pelo chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A firma do André quer nota",
+      "zymplo": "Me passa os dados e uso o valor que você me disse. Se o seu país estiver liberado, eu preparo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Relatório do mês",
+     "texto": "Veja ou mande pro contador, pelo app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra o mês",
+      "zymplo": "Aqui está o resumo de entradas e gastos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Delivery",
+     "texto": "Em breve: acompanhar cada entrega da chapa até a porta."
+    },
+    {
+     "titulo": "Estoque",
+     "texto": "Em breve: saber quantos pães e discos de carne restam."
+    },
+    {
+     "titulo": "Caixa da loja",
+     "texto": "Em breve: cobrar no balcão e registrar a venda."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo atende os pedidos dos meus clientes?",
+     "r": "Ainda não. Pedidos online estão a caminho."
+    },
+    {
+     "p": "Ele sabe sozinho se pagaram?",
+     "r": "A cobrança é você que cria e envia; confira antes de preparar."
+    },
+    {
+     "p": "Avisa se o pão acabou?",
+     "r": "Não, o estoque está a caminho. Você pode criar um lembrete pra pedir."
+    }
+   ],
+   "cta": "Organizar minha hamburgueria"
+  },
+  "en": {
+   "persona": "burger joint owner",
+   "titulo": "Every combo paid and every beef purchase in sight",
+   "bajada": "For burger joint owners: payments, beef, buns and shift tasks kept in order from your WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Unpaid chat orders",
+     "texto": "They confirm, you cook, and the money shows up after the bike has left."
+    },
+    {
+     "titulo": "Beef and buns out of control",
+     "texto": "You buy several times a week and cannot say how much went."
+    },
+    {
+     "titulo": "The shift that forgets",
+     "texto": "Chop onions, refill sauces, heat the grill: it depends on someone remembering."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobro_link",
+     "titulo": "Get paid before you flip",
+     "texto": "Depending on your country and connected account, create a Pix or pay link and share it yourself.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the payment request for Bruno's order",
+      "zymplo": "Created with the amount you told me. Here is the link to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Orders without tangled chats",
+     "texto": "Coming soon: online orders with add-ons, no mix-ups.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Two doubles no pickles for Flor",
+      "zymplo": "Coming soon: it would sit on your list with that detail."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What each week leaves",
+     "texto": "Income and expenses noted by voice. Zymplo asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did my week go?",
+      "zymplo": "Here are money in and out, with purchases shown apart."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Beef, buns and fries",
+     "texto": "Snap the receipt and it becomes a purchase.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the butcher receipt",
+      "zymplo": "Saved as today's purchase."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Shift task list",
+     "texto": "Note what must be done before opening.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add make sauce and chop onions",
+      "zymplo": "On your list. Ask me what is left anytime."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice on request",
+     "texto": "From the chat, in countries where this is available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Andrew's company wants an invoice",
+      "zymplo": "Send me the details and I will use the amount you told me. If your country is enabled, I will prepare it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Monthly report",
+     "texto": "View it or share it with your accountant from the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me the month",
+      "zymplo": "Here is the income and expense summary."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Delivery",
+     "texto": "Coming soon: follow each order from the grill to the door."
+    },
+    {
+     "titulo": "Stock",
+     "texto": "Coming soon: know how many buns and patties are left."
+    },
+    {
+     "titulo": "Shop checkout",
+     "texto": "Coming soon: charge at the counter and record the sale."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo take my customers' orders?",
+     "r": "Not yet. Online orders are coming."
+    },
+    {
+     "p": "Does it know by itself if they paid?",
+     "r": "You create and share the payment request; check it before cooking."
+    },
+    {
+     "p": "Will it warn me when buns run out?",
+     "r": "No, stock is coming. You can set a reminder to order them."
+    }
+   ],
+   "cta": "Get my burger joint in order"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Confirman, preparás y el pago no llega hasta que ya salió la moto."
+   },
+   {
+    "texto": "Comprás varias veces por semana y no sabés cuánto se fue."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Según tu país y la cuenta conectada, creás un cobro por Pix o enlace y lo compartís vos.",
+    "ejemplo": {
+     "persona": "Hacé el cobro del pedido de Bruno"
+    }
+   },
+   {},
+   {},
+   {},
+   {
+    "texto": "Anotá lo que hay que hacer antes de abrir.",
+    "ejemplo": {
+     "persona": "Agregá preparar salsa y cortar cebolla",
+     "zymplo": "En tu lista. Preguntame qué falta cuando quieras."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Pasame los datos y uso el importe que me dijiste. Si tu país está habilitado, la preparo."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame el mes"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "El cobro lo creás y lo compartís vos; revisá el estado antes de preparar."
+   },
+   {
+    "r": "No, el stock está en camino. Podés ponerte un recordatorio para pedirlo."
+   }
+  ]
+ }
+}

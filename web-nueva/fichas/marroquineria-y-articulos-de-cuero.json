@@ -1,0 +1,401 @@
+{
+ "id": "marroquineria-y-articulos-de-cuero",
+ "textos": {
+  "es": {
+   "persona": "quien trabaja el cuero",
+   "titulo": "Cada cartera encargada, entregada y cobrada sin enredos",
+   "bajada": "Para marroquineros: encargos con fecha, cuero comprado, señas y saldos anotados desde tu WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El cinto para regalo que llega tarde",
+     "texto": "Prometiste una fecha entre corte y costura y te acordaste cuando el cliente escribió."
+    },
+    {
+     "titulo": "El cuero cuesta y no sabes cuánto",
+     "texto": "Compras cueros, hebillas y tinturas sueltas y no puedes decir qué te dejó cada pieza."
+    },
+    {
+     "titulo": "El saldo de la entrega",
+     "texto": "Te dieron la seña, entregaste el bolso y el resto quedó para después."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Encargos con fecha",
+     "texto": "Zymplo te recuerda cada entrega que prometiste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame el bolso de Elisa para el sábado",
+      "zymplo": "Agendado. Te aviso antes del sábado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cuero y herrajes",
+     "texto": "Anota la compra por mensaje o foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que compré suela y hebillas",
+      "zymplo": "Lo anoto como compra. ¿Cuál es el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo de la seña",
+     "texto": "Un comprobante que puedes compartir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el recibo de lo que dejó Tomás",
+      "zymplo": "Recibo de Tomás listo para compartir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Saldos pendientes",
+     "texto": "Quién debe el resto y cuánto ya pagó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Elisa dejó seña y paga el saldo al retirar",
+      "zymplo": "Anoto el saldo de Elisa. ¿Cuál es el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para las tiendas",
+     "texto": "Factura o nota desde el chat, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme la factura de las billeteras para la tienda de Rosa",
+      "zymplo": "Te muestro los datos de Rosa antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Lo que deja el oficio",
+     "texto": "Resumen de lo que entró y lo que gastaste en material.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cuánto gasté en material este mes",
+      "zymplo": "Aquí va el resumen de gastos del mes."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Diseño de moldes",
+     "texto": "Vas a poder trabajar tus moldes desde Zymplo."
+    },
+    {
+     "titulo": "Stock de cueros",
+     "texto": "Vas a poder ver qué material te queda."
+    },
+    {
+     "titulo": "Fichas de modelo",
+     "texto": "Vas a poder guardar medidas y materiales de cada pieza."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula cuánto cuero lleva cada cartera?",
+     "r": "No todavía. Las fichas de modelo están en camino. Hoy anotas compras y ventas."
+    },
+    {
+     "p": "¿Sirve si trabajo solo en mi casa?",
+     "r": "Sí. Con un audio mientras coses alcanza."
+    },
+    {
+     "p": "¿Les escribe a mis clientes?",
+     "r": "No. Te recuerda a ti y tú les escribes."
+    }
+   ],
+   "cta": "Ordenar mis encargos"
+  },
+  "pt": {
+   "persona": "quem trabalha com couro",
+   "titulo": "Cada bolsa encomendada, entregue e paga sem confusão",
+   "bajada": "Pra quem faz artefatos de couro: encomendas com prazo, couro comprado, sinais e saldos no seu WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O cinto de presente que atrasa",
+     "texto": "Você prometeu um dia entre corte e costura e só lembrou quando o cliente chamou."
+    },
+    {
+     "titulo": "Couro é caro e a conta some",
+     "texto": "Compra couro, fivela e tinta aos poucos e não sabe o que cada peça deixou."
+    },
+    {
+     "titulo": "O saldo da entrega",
+     "texto": "Deram sinal, você entregou a bolsa e o resto ficou pra depois."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Encomendas com data",
+     "texto": "O Zymplo lembra você de cada entrega prometida.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda a bolsa da Elisa pra sábado",
+      "zymplo": "Agendado. Te aviso antes de sábado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Couro e ferragens",
+     "texto": "Anote a compra por mensagem ou foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que comprei sola e fivelas",
+      "zymplo": "Anoto como compra. Qual é o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo do sinal",
+     "texto": "Um comprovante que você pode compartilhar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo do que o Tomás deixou",
+      "zymplo": "Recibo do Tomás pronto pra compartilhar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Saldos em aberto",
+     "texto": "Quem deve o resto e quanto já pagou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Elisa deu sinal e paga o resto na retirada",
+      "zymplo": "Anoto o saldo da Elisa. Qual é o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pras lojas",
+     "texto": "Nota pelo chat, nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota das carteiras pra loja da Rosa",
+      "zymplo": "Te mostro os dados da Rosa antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O que o ofício deixa",
+     "texto": "Resumo do que entrou e do que foi em material.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto gastei com material esse mês",
+      "zymplo": "Aqui está o resumo de gastos do mês."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Desenho de moldes",
+     "texto": "Você vai poder trabalhar seus moldes no Zymplo."
+    },
+    {
+     "titulo": "Estoque de couro",
+     "texto": "Você vai poder ver o material que sobrou."
+    },
+    {
+     "titulo": "Fichas de modelo",
+     "texto": "Você vai poder guardar medidas e materiais de cada peça."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula quanto couro vai em cada bolsa?",
+     "r": "Ainda não. As fichas de modelo estão chegando. Hoje você anota compras e vendas."
+    },
+    {
+     "p": "Serve se trabalho sozinho em casa?",
+     "r": "Serve. Um áudio enquanto costura já resolve."
+    },
+    {
+     "p": "Ele escreve pros meus clientes?",
+     "r": "Não. Lembra você, e você escreve."
+    }
+   ],
+   "cta": "Organizar minhas encomendas"
+  },
+  "en": {
+   "persona": "a leather goods maker",
+   "titulo": "Every bag ordered, delivered and paid without the tangle",
+   "bajada": "For leather makers: orders with dates, hides you bought, deposits and balances from your WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The gift belt that runs late",
+     "texto": "You promised a date between cutting and stitching and remembered when the client wrote."
+    },
+    {
+     "titulo": "Leather is pricey and the math vanishes",
+     "texto": "You buy hides, buckles and dye bit by bit and can't say what each piece earned."
+    },
+    {
+     "titulo": "The balance at pickup",
+     "texto": "They left a deposit, you handed over the bag and the rest was left for later."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Orders with dates",
+     "texto": "Zymplo reminds you of every delivery you promised.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Elisa's bag for Saturday",
+      "zymplo": "Scheduled. I'll remind you before Saturday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Hides and hardware",
+     "texto": "Log the purchase by message or photo of the slip.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that I bought sole leather and buckles",
+      "zymplo": "I'll log it as a purchase. What's the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Deposit receipt",
+     "texto": "A proof of payment you can share.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a receipt for what Thomas left",
+      "zymplo": "Thomas's receipt is ready to share."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Open balances",
+     "texto": "Who owes the rest and what's been paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Elisa left a deposit and pays the rest at pickup",
+      "zymplo": "Noting Elisa's balance. What's the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices for shops",
+     "texto": "Invoices from the chat, in the countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the wallet invoice for Rose's shop",
+      "zymplo": "I'll show you Rose's details before issuing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "What the craft earns",
+     "texto": "Money in and what went into materials.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much did I spend on materials this month",
+      "zymplo": "Here's the month's expense summary."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pattern design",
+     "texto": "You'll be able to work on your patterns in Zymplo."
+    },
+    {
+     "titulo": "Leather stock",
+     "texto": "You'll be able to see what material is left."
+    },
+    {
+     "titulo": "Style sheets",
+     "texto": "You'll be able to keep measurements and materials for each piece."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work out how much leather each bag takes?",
+     "r": "Not yet. Style sheets are on the way. Today you log purchases and sales."
+    },
+    {
+     "p": "Does it work if I'm alone at home?",
+     "r": "Yes. A voice note while you stitch is enough."
+    },
+    {
+     "p": "Does it message my clients?",
+     "r": "No. It reminds you and you message them."
+    }
+   ],
+   "cta": "Organize my orders"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "titulo": "El cuero cuesta y no sabés cuánto",
+    "texto": "Comprás cueros, hebillas y tinturas sueltas y no podés decir qué te dejó cada pieza."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Agendame el bolso de Elisa para el sábado"
+    }
+   },
+   {
+    "texto": "Anotá la compra por mensaje o foto del comprobante.",
+    "ejemplo": {
+     "persona": "Anotá que compré suela y hebillas"
+    }
+   },
+   {
+    "texto": "Un comprobante que podés compartir.",
+    "ejemplo": {
+     "persona": "Hacé el recibo de lo que dejó Tomás"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Haceme la factura de las billeteras para la tienda de Rosa"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No todavía. Las fichas de modelo están en camino. Hoy anotás compras y ventas."
+   },
+   {
+    "r": "Sí. Con un audio mientras cosés alcanza."
+   },
+   {
+    "p": "¿Les escribí a mis clientes?",
+    "r": "No. Te recuerda a vos y vos les escribís."
+   }
+  ]
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "id": "agricultura",
+ "textos": {
+  "es": {
+   "persona": "agricultor",
+   "titulo": "Lo que gastas en el campo, anotado antes de que se te olvide",
+   "bajada": "Para quien siembra y cosecha: anotas por audio desde el lote y al cerrar el mes sabes en qué se fue la plata y quién te debe.",
+   "dolores": [
+    {
+     "titulo": "Los comprobantes se pierden",
+     "texto": "Semilla, gasoil, repuestos. El papel queda en la camioneta y después nadie sabe cuánto costó la campaña."
+    },
+    {
+     "titulo": "Fechas que no esperan",
+     "texto": "Una aplicación atrasada o un vencimiento olvidado cuesta caro. Y en plena faena la cabeza no alcanza."
+    },
+    {
+     "titulo": "Cobrar después de la cosecha",
+     "texto": "Se entrega la carga y el pago llega a plazos. Sin apuntarlo bien, algo queda sin cobrar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Foto del comprobante, gasto anotado",
+     "texto": "Saca la foto en la agropecuaria o en la estación y queda como gasto, sin pasar nada a planilla.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del comprobante de fertilizante. Es para el lote del bajo.",
+      "zymplo": "Anotado como compra de fertilizante, con la nota del lote del bajo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para ti a tiempo",
+     "texto": "Aplicaciones, vencimientos, turno de la máquina. Dilo una vez y te avisa ese día.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el jueves revisar la soja del fondo por chinches.",
+      "zymplo": "Listo. El jueves temprano te aviso para revisar la soja del fondo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus proveedores a mano",
+     "texto": "Quién te vende semilla, quién repara la sembradora y qué le compraste a cada uno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Ramón como el mecánico de la cosechadora.",
+      "zymplo": "Guardado Ramón como proveedor, mecánico de la cosechadora."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Sabes quién te debe la carga",
+     "texto": "Anotas la entrega y ves lo pendiente. El mensaje de cobro lo mandas tú desde tu WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe todavía de la cosecha?",
+      "zymplo": "Tienes pendientes el acopio del cruce y don Elías. ¿Preparo los mensajes para que los mandes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papeles de la campaña juntos",
+     "texto": "Contratos, análisis de suelo, remitos. Los mandas una vez y quedan guardados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda este análisis de suelo del lote norte.",
+      "zymplo": "Guardado como análisis de suelo, lote norte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto entró y cuánto salió",
+     "texto": "Una pregunta y tienes el mes claro, con lo que anotaste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo vengo este mes?",
+      "zymplo": "Te muestro lo que entró, lo que gastaste y lo que falta cobrar este mes."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Historia de cada lote",
+     "texto": "En camino: qué se sembró y qué se aplicó en cada parcela, ordenado."
+    },
+    {
+     "titulo": "Lluvias y medidas del campo",
+     "texto": "En camino: anotar milímetros, humedad y rinde para comparar campañas."
+    },
+    {
+     "titulo": "Tus lotes en el mapa",
+     "texto": "En camino: ver cada parcela y cómo llegar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve si estoy en el campo sin señal?",
+     "r": "Para que quede anotado necesitas conexión. Cuando vuelva la señal, mandas el audio o la foto y listo."
+    },
+    {
+     "p": "¿Reemplaza el cuaderno de campo oficial?",
+     "r": "No. Te ordena gastos, ventas, avisos y papeles. Los registros oficiales de cada lote siguen por tu cuenta."
+    },
+    {
+     "p": "¿Tengo que instalar algo?",
+     "r": "Puedes empezar por WhatsApp. La app sirve para ver reportes con más calma."
+    }
+   ],
+   "cta": "Ordenar mi campaña por WhatsApp"
+  },
+  "pt": {
+   "persona": "agricultor",
+   "titulo": "O que se gasta na roça, anotado antes de esquecer",
+   "bajada": "Pra quem planta e colhe: você anota por áudio na lavoura e no fim do mês sabe pra onde foi o dinheiro e quem te deve.",
+   "dolores": [
+    {
+     "titulo": "Os comprovantes somem",
+     "texto": "Semente, diesel, peça. O papel fica na caminhonete e depois ninguém sabe quanto custou a safra."
+    },
+    {
+     "titulo": "Data que não espera",
+     "texto": "Uma aplicação atrasada ou uma conta esquecida sai cara. E no meio da lida a cabeça não dá conta."
+    },
+    {
+     "titulo": "Receber depois da colheita",
+     "texto": "A carga sai e o pagamento vem parcelado no tempo. Sem anotar direito, alguma coisa fica sem receber."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Foto do comprovante, gasto anotado",
+     "texto": "Tira a foto na loja de insumos ou no posto e já fica como gasto, sem passar nada pra planilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota do adubo. É pro talhão da baixada.",
+      "zymplo": "Anotado como compra de adubo, com a observação do talhão da baixada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembretes pra você na hora certa",
+     "texto": "Aplicação, vencimento, dia da máquina. Fala uma vez e ele te avisa no dia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra quinta de olhar a soja do fundo, por causa de percevejo.",
+      "zymplo": "Fechado. Quinta cedinho eu te aviso pra olhar a soja do fundo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Seus fornecedores à mão",
+     "texto": "Quem vende semente, quem arruma a plantadeira e o que você comprou de cada um.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o Ramão como mecânico da colheitadeira.",
+      "zymplo": "Guardei o Ramão como fornecedor, mecânico da colheitadeira."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saiba quem te deve a carga",
+     "texto": "Você anota a entrega e vê o que falta. A mensagem de cobrança é você que manda, do seu WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem ainda me deve da colheita?",
+      "zymplo": "Estão em aberto o armazém do trevo e o seu Elias. Preparo as mensagens pra você mandar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papéis da safra num lugar só",
+     "texto": "Contrato, análise de solo, romaneio. Manda uma vez e fica guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda essa análise de solo do talhão norte.",
+      "zymplo": "Guardada como análise de solo, talhão norte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto entrou e quanto saiu",
+     "texto": "Uma pergunta e você tem o mês claro, com o que anotou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como tô esse mês?",
+      "zymplo": "Te mostro o que entrou, o que você gastou e o que falta receber no mês."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Histórico de cada talhão",
+     "texto": "Em breve: o que foi plantado e aplicado em cada área, em ordem."
+    },
+    {
+     "titulo": "Chuva e medições da roça",
+     "texto": "Em breve: anotar milímetros, umidade e produtividade pra comparar safras."
+    },
+    {
+     "titulo": "Seus talhões no mapa",
+     "texto": "Em breve: ver cada área e como chegar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Funciona se eu estiver sem sinal na roça?",
+     "r": "Pra ficar anotado precisa de conexão. Quando o sinal voltar, manda o áudio ou a foto e pronto."
+    },
+    {
+     "p": "Substitui o caderno de campo oficial?",
+     "r": "Não. Ele organiza gastos, vendas, lembretes e papéis. Os registros oficiais de cada área continuam com você."
+    },
+    {
+     "p": "Preciso instalar alguma coisa?",
+     "r": "Dá pra começar pelo WhatsApp. O app serve pra ver os relatórios com calma."
+    }
+   ],
+   "cta": "Organizar minha safra pelo WhatsApp"
+  },
+  "en": {
+   "persona": "farmer",
+   "titulo": "Every farm expense noted before it slips your mind",
+   "bajada": "For growers: send a voice note from the field and at month end you know where the money went and who still owes you.",
+   "dolores": [
+    {
+     "titulo": "Receipts disappear",
+     "texto": "Seed, diesel, spare parts. The paper stays in the truck and later nobody knows what the season cost."
+    },
+    {
+     "titulo": "Dates that will not wait",
+     "texto": "A late spray or a missed due date costs you. In the middle of the work you cannot hold it all."
+    },
+    {
+     "titulo": "Getting paid after harvest",
+     "texto": "The load leaves and payment comes later. Without clear notes, something never gets collected."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Snap the receipt, expense saved",
+     "texto": "Take a photo at the supply store or the gas station and it is saved as an expense, no spreadsheet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the fertilizer receipt. It is for the low field.",
+      "zymplo": "Saved as a fertilizer purchase, with a note for the low field."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Reminders to you, on time",
+     "texto": "Sprays, due dates, the day the machine comes. Say it once and you get the alert that day.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Thursday to check the back soybeans for stink bugs.",
+      "zymplo": "Done. Early Thursday I will remind you to check the back soybeans."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Your suppliers close at hand",
+     "texto": "Who sells you seed, who fixes the planter and what you bought from each one.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Ramon as the combine mechanic.",
+      "zymplo": "Saved Ramon as a supplier, combine mechanic."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Know who owes you for the load",
+     "texto": "Note the delivery and see what is pending. You send the payment message yourself from your WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who still owes me from the harvest?",
+      "zymplo": "The grain buyer at the crossroads and Elias are pending. Shall I draft the messages for you to send?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Season paperwork in one place",
+     "texto": "Contracts, soil tests, delivery slips. Send them once and they stay saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save this soil test for the north field.",
+      "zymplo": "Saved as soil test, north field."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in, money out",
+     "texto": "Ask once and see your month clearly, based on what you noted.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How am I doing this month?",
+      "zymplo": "Here is what came in, what you spent and what is still to be collected this month."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "A history for every field",
+     "texto": "Coming: what was planted and applied on each plot, in order."
+    },
+    {
+     "titulo": "Rain and field readings",
+     "texto": "Coming: log rainfall, moisture and yield to compare seasons."
+    },
+    {
+     "titulo": "Your fields on a map",
+     "texto": "Coming: see each plot and how to get there."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work with no signal in the field?",
+     "r": "You need a connection for things to be saved. When signal returns, send the voice note or photo and that is it."
+    },
+    {
+     "p": "Does it replace the official field log?",
+     "r": "No. It organizes expenses, sales, reminders and papers. Official field records stay with you."
+    },
+    {
+     "p": "Do I need to install anything?",
+     "r": "You can start on WhatsApp. The app is there to look at reports at your own pace."
+    }
+   ],
+   "cta": "Sort out my season on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien siembra y cosecha: anotás por audio desde el lote y al cerrar el mes sabés en qué se fue la plata y quién te debe.",
+  "resuelve": [
+   {
+    "texto": "Sacá la foto en la agropecuaria o en la estación y queda como gasto, sin pasar nada a planilla."
+   },
+   {
+    "titulo": "Avisos para vos a tiempo",
+    "texto": "Aplicaciones, vencimientos, turno de la máquina. Decilo una vez y te avisa ese día.",
+    "ejemplo": {
+     "persona": "Recordame el jueves revisar la soja del fondo por chinches."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá a Ramón como el mecánico de la cosechadora."
+    }
+   },
+   {
+    "titulo": "Sabés quién te debe la carga",
+    "texto": "Anotás la entrega y ves lo pendiente. El mensaje de cobro lo mandás vos desde tu WhatsApp.",
+    "ejemplo": {
+     "zymplo": "Tenés pendientes el acopio del cruce y don Elías. ¿Preparo los mensajes para que los mandes?"
+    }
+   },
+   {
+    "texto": "Contratos, análisis de suelo, remitos. Los mandás una vez y quedan guardados.",
+    "ejemplo": {
+     "persona": "Guardá este análisis de suelo del lote norte."
+    }
+   },
+   {
+    "texto": "Una pregunta y tenés el mes claro, con lo que anotaste."
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Para que quede anotado necesitás conexión. Cuando vuelva la señal, mandás el audio o la foto y listo."
+   },
+   {},
+   {
+    "r": "Podés empezar por WhatsApp. La app sirve para ver reportes con más calma."
+   }
+  ]
+ }
+}

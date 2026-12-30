@@ -1,0 +1,445 @@
+{
+ "id": "baile",
+ "textos": {
+  "es": {
+   "persona": "profesor de baile o quien dirige una academia chica",
+   "titulo": "Que la muestra de fin de año no te desordene la academia",
+   "bajada": "Para academias y profes de baile: alumnas, horarios, cuotas y vestuario en orden, también en temporada de funciones.",
+   "dolores": [
+    {
+     "titulo": "Vestuario y talles",
+     "texto": "Antes de la función hay que saber quién pagó el traje, qué talle usa y qué falta encargar."
+    },
+    {
+     "titulo": "Familias con mil preguntas",
+     "texto": "Horario del ensayo, cuota, lugar: se repite lo mismo y algún dato se pierde."
+    },
+    {
+     "titulo": "Cuotas que se estiran",
+     "texto": "Alguien paga la mitad, otra familia promete el viernes y el mes se cierra a ojo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cada alumna y su familia",
+     "texto": "Contacto, grupo, talle y quién la retira, en una ficha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Martina, grupo infantil, talle ocho, la busca su abuela.",
+      "zymplo": "Guardada Martina con su talle y quién la retira."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos de temporada",
+     "texto": "Pedir telas, confirmar el teatro o cobrar la entrada llegan como recordatorio a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame confirmar el teatro el lunes.",
+      "zymplo": "Hecho, te lo recuerdo el lunes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Ensayos en la agenda",
+     "texto": "Clases de cada grupo y ensayos extra sin superposiciones en la cabeza.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ensayo general del grupo juvenil el sábado a las tres.",
+      "zymplo": "Agendado el sábado a las tres."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién falta pagar",
+     "texto": "Cuotas y trajes pendientes por alumna, con el mensaje listo para que lo mandes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién debe el vestuario?",
+      "zymplo": "Faltan las familias de Martina y Julieta. ¿Preparo los mensajes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lo que encargaste",
+     "texto": "Telas y zapatos comprados quedan registrados con su comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré la tela para el vals, va la foto.",
+      "zymplo": "Compra anotada con el comprobante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Trajes y entradas vendidos",
+     "texto": "Cada venta queda a nombre de la familia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí dos entradas a la mamá de Julieta.",
+      "zymplo": "Venta anotada. ¿Ya las pagó o las dejo pendientes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Autorizaciones firmadas",
+     "texto": "En camino: permisos de imagen o de participación aceptados en línea.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que las familias firmen el permiso para la función.",
+      "zymplo": "La firma está en camino. Puedes guardar las hojas firmadas con tus documentos."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cuota mensual sola",
+     "texto": "En camino: que se genere sin armarla cada mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera las cuotas del grupo infantil cada mes.",
+      "zymplo": "Las cuotas automáticas están en camino. Te recuerdo la fecha."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Inscripción desde el teléfono",
+     "texto": "En camino: la familia elige grupo y horario desde un enlace."
+    },
+    {
+     "titulo": "Pago a profes ordenado",
+     "texto": "En camino: calcular lo que toca a cada profe."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para vestuario de la muestra?",
+     "r": "Sí para anotar compras, ventas y quién debe. El control de talles y stock no es automático."
+    },
+    {
+     "p": "¿Las familias reciben avisos solas?",
+     "r": "No. Zymplo te avisa a ti; los mensajes a las familias los envías tú."
+    },
+    {
+     "p": "Tengo varios grupos por edad, ¿se ordenan?",
+     "r": "Puedes anotar el grupo de cada alumna y su horario en la agenda."
+    }
+   ],
+   "cta": "Ordenar mi academia de baile"
+  },
+  "pt": {
+   "persona": "professor de dança ou quem toca uma escola pequena",
+   "titulo": "Que o espetáculo de fim de ano não bagunce a escola de dança",
+   "bajada": "Pra escolas e professores de dança: alunas, ensaios, mensalidade e figurino em ordem, mesmo na temporada.",
+   "dolores": [
+    {
+     "titulo": "Figurino e tamanho",
+     "texto": "Antes da apresentação é preciso saber quem pagou a roupa, o tamanho e o que falta encomendar."
+    },
+    {
+     "titulo": "Família com mil perguntas",
+     "texto": "Ensaio, valor, local: a mesma coisa se repete e algum recado se perde."
+    },
+    {
+     "titulo": "Mensalidade esticada",
+     "texto": "Uma paga metade, outra promete sexta e o mês fecha no olho."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cada aluna e a família",
+     "texto": "Contato, turma, tamanho e quem busca, numa ficha só.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Martina, turma infantil, tamanho oito, quem busca é a avó.",
+      "zymplo": "Martina salva com o tamanho e quem busca."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos de temporada",
+     "texto": "Pedir tecido, confirmar teatro ou cobrar ingresso chegam como lembrete pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de confirmar o teatro na segunda.",
+      "zymplo": "Feito, te lembro na segunda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Ensaios na agenda",
+     "texto": "Aulas de cada turma e ensaios extras sem sobreposição na cabeça.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ensaio geral da turma juvenil sábado às três.",
+      "zymplo": "Marcado sábado às três."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem falta pagar",
+     "texto": "Mensalidade e figurino em aberto por aluna, com mensagem pronta pra você mandar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem deve o figurino?",
+      "zymplo": "Faltam as famílias da Martina e da Julieta. Preparo as mensagens?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O que você encomendou",
+     "texto": "Tecido e sapatilha comprados ficam registrados com o comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei o tecido da valsa, segue a foto.",
+      "zymplo": "Compra anotada com o comprovante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Figurino e ingresso vendidos",
+     "texto": "Cada venda fica no nome da família.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi dois ingressos pra mãe da Julieta.",
+      "zymplo": "Venda anotada. Ela já pagou ou deixo em aberto?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Autorizações assinadas",
+     "texto": "Em breve: permissão de imagem ou participação aceita online.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que as famílias assinem a autorização da apresentação.",
+      "zymplo": "A assinatura está a caminho. Dá pra guardar as folhas assinadas nos documentos."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade automática",
+     "texto": "Em breve: gerada todo mês sem montar de novo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera a mensalidade da turma infantil todo mês.",
+      "zymplo": "A geração automática está a caminho. Eu te lembro da data."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Matrícula pelo celular",
+     "texto": "Em breve: a família escolhe turma e horário por um link."
+    },
+    {
+     "titulo": "Pagamento dos professores",
+     "texto": "Em breve: calcular quanto vai pra cada professor."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ajuda no figurino do espetáculo?",
+     "r": "Ajuda a anotar compras, vendas e quem deve. Controle de tamanho e estoque não é automático."
+    },
+    {
+     "p": "As famílias recebem aviso sozinhas?",
+     "r": "Não. O Zymplo avisa você; as mensagens pras famílias são suas."
+    },
+    {
+     "p": "Tenho turmas por idade, dá pra organizar?",
+     "r": "Dá pra anotar a turma de cada aluna e o horário na agenda."
+    }
+   ],
+   "cta": "Organizar minha escola de dança"
+  },
+  "en": {
+   "persona": "dance teacher or small studio owner",
+   "titulo": "Keep your dance school calm through recital season",
+   "bajada": "For dance teachers and studios: students, rehearsals, fees and costumes in order, even when the show is near.",
+   "dolores": [
+    {
+     "titulo": "Costumes and sizes",
+     "texto": "Before the show you need to know who paid, which size and what is still to order."
+    },
+    {
+     "titulo": "Families with endless questions",
+     "texto": "Rehearsal time, fee, venue: the same answers again, and one detail gets lost."
+    },
+    {
+     "titulo": "Fees that stretch",
+     "texto": "One pays half, another promises Friday and the month closes by guesswork."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Each dancer and family",
+     "texto": "Contact, group, size and who picks up, on one record.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Martina, kids group, size eight, her grandma collects her.",
+      "zymplo": "Martina saved with size and pick up person."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Season reminders",
+     "texto": "Fabric orders, theatre confirmation and ticket money reach you as reminders.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to confirm the theatre on Monday.",
+      "zymplo": "Done, I'll remind you Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Rehearsals on the calendar",
+     "texto": "Group classes and extra rehearsals without juggling them in your head.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Teen group dress rehearsal Saturday at three.",
+      "zymplo": "Booked Saturday at three."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who still has to pay",
+     "texto": "Pending fees and costumes per dancer, with a message ready for you to send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes for costumes?",
+      "zymplo": "Martina's and Julie's families. Shall I draft the messages?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "What you ordered",
+     "texto": "Fabric and shoes are logged with their slip.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought the waltz fabric, here is the photo.",
+      "zymplo": "Purchase noted with the slip."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Costumes and tickets sold",
+     "texto": "Each sale sits under the family's name.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sold two tickets to Julie's mum.",
+      "zymplo": "Sale noted. Paid already or pending?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Signed permissions",
+     "texto": "Coming: photo or performance consent accepted online.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Have families sign the show permission.",
+      "zymplo": "Signing is coming. You can keep the signed sheets with your documents."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Automatic monthly fee",
+     "texto": "Coming: created each month without setting it up again.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create the kids group fees every month.",
+      "zymplo": "Automatic fees are coming. I'll remind you of the date."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Enrol from the phone",
+     "texto": "Coming: families pick group and time from a link."
+    },
+    {
+     "titulo": "Teacher pay sorted",
+     "texto": "Coming: work out what each teacher is owed."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it help with recital costumes?",
+     "r": "It helps you note purchases, sales and who owes. Size and stock tracking is not automatic."
+    },
+    {
+     "p": "Do families get alerts by themselves?",
+     "r": "No. Zymplo alerts you; messages to families come from you."
+    },
+    {
+     "p": "I have age groups, can I sort them?",
+     "r": "You can note each dancer's group and its time in the calendar."
+    }
+   ],
+   "cta": "Organize my dance school"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Guardá a Martina, grupo infantil, talle ocho, la busca su abuela."
+    }
+   },
+   {
+    "texto": "Pedir telas, confirmar el teatro o cobrar la entrada llegan como recordatorio a vos.",
+    "ejemplo": {
+     "persona": "Recordame confirmar el teatro el lunes."
+    }
+   },
+   {},
+   {},
+   {},
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "La firma está en camino. Podés guardar las hojas firmadas con tus documentos."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Generá las cuotas del grupo infantil cada mes."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Zymplo te avisa a vos; los mensajes a las familias los enviás vos."
+   },
+   {
+    "r": "Podés anotar el grupo de cada alumna y su horario en la agenda."
+   }
+  ]
+ }
+}

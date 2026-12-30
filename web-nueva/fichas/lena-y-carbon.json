@@ -1,0 +1,401 @@
+{
+ "id": "lena-y-carbon",
+ "textos": {
+  "es": {
+   "persona": "quien vende leña y carbón",
+   "titulo": "Que cuando llegue el frío no se te cruce ninguna entrega",
+   "bajada": "Para leñeros y carboneros: entregas, quién te debe y clientes nuevos, desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El primer frío llena el teléfono",
+     "texto": "Todos piden a la vez, con audios cruzados, y una casa se queda esperando."
+    },
+    {
+     "titulo": "La parrillada del sábado",
+     "texto": "El de la parrilla pide carbón para el mediodía y la hora se te escapa."
+    },
+    {
+     "titulo": "Bolsas entregadas y no cobradas",
+     "texto": "Dejas la leña en la puerta, \"después te paso\" y no vuelves a mirar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Cada entrega con día",
+     "texto": "Agendas por audio y Zymplo te recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame mañana temprano la leña de la señora Pilar",
+      "zymplo": "Agendado. Mañana te recuerdo la leña de Pilar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Lo que quedó sin cobrar",
+     "texto": "Ves quién te debe y lo vencido, con un aviso para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe de las entregas?",
+      "zymplo": "Te listo quiénes deben y qué está vencido. Tú les pides el pago."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Contactos de anuncios",
+     "texto": "Los que escriben por tus anuncios quedan en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Llegó alguien nuevo por el anuncio?",
+      "zymplo": "En la app puedes ver los contactos que llegaron de tus anuncios."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "La historia de cada casa",
+     "texto": "Sabes qué le cobraste antes a cada cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuándo fue la última vez que le cobré a Rubén?",
+      "zymplo": "Te muestro el historial de cobros de Rubén."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo del cobro",
+     "texto": "Para compartir por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme el recibo de la parrilla El Fogón",
+      "zymplo": "Aquí está el recibo, listo para compartir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "En camino: pedidos directos",
+     "texto": "Vas a poder recibir pedidos sin atender entre audios.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Me llegó algún pedido hoy?",
+      "zymplo": "Cuando llegue esta función, verás los pedidos ordenados por día."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: rutas de reparto",
+     "texto": "Vas a poder ordenar las paradas del día."
+    },
+    {
+     "titulo": "En camino: seguimiento del reparto",
+     "texto": "Vas a poder ver cada entrega, de la salida a la puerta."
+    },
+    {
+     "titulo": "En camino: stock de bolsas",
+     "texto": "Vas a poder saber cuánto queda antes de la ola de frío."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Toma pedidos de mis clientes?",
+     "r": "Hoy no. Está en camino."
+    },
+    {
+     "p": "¿Le avisa al cliente que ya sale la entrega?",
+     "r": "No. Zymplo te recuerda a ti."
+    },
+    {
+     "p": "¿Cuenta las bolsas que me quedan?",
+     "r": "Todavía no. El stock está en camino."
+    }
+   ],
+   "cta": "Ordenar mis entregas"
+  },
+  "pt": {
+   "persona": "quem vende lenha e carvão",
+   "titulo": "Que no primeiro frio nenhuma entrega se perca",
+   "bajada": "Pra quem vende lenha e carvão: entregas, quem te deve e clientes novos, pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O frio lota o celular",
+     "texto": "Todo mundo pede junto, áudio em cima de áudio, e uma casa fica esperando."
+    },
+    {
+     "titulo": "O churrasco de sábado",
+     "texto": "O churrasqueiro pede carvão pro meio-dia e a hora escapa."
+    },
+    {
+     "titulo": "Saco entregue e não pago",
+     "texto": "Deixa a lenha no portão, \"depois te passo\" e você nem volta a olhar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Cada entrega com dia",
+     "texto": "Você agenda por áudio e o Zymplo te lembra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda amanhã cedo a lenha da Dona Pilar",
+      "zymplo": "Agendado. Amanhã eu te lembro da lenha da Pilar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "O que ficou sem receber",
+     "texto": "Veja quem te deve e o que venceu, com um aviso pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem me deve das entregas?",
+      "zymplo": "Mostro quem deve e o que venceu. Você pede o pagamento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Contatos de anúncio",
+     "texto": "Quem chega pelos seus anúncios fica no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Chegou alguém novo pelo anúncio?",
+      "zymplo": "No app dá pra ver os contatos que vieram dos anúncios."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "A história de cada casa",
+     "texto": "Você sabe o que já recebeu de cada cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quando foi a última vez que recebi do Rubens?",
+      "zymplo": "Mostro o histórico de recebimentos do Rubens."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo do recebimento",
+     "texto": "Pra mandar por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo da churrascaria O Fogão",
+      "zymplo": "Aqui está o recibo, pronto pra mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Chegando: pedido direto",
+     "texto": "Você vai poder receber pedido sem garimpar áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Chegou pedido hoje?",
+      "zymplo": "Quando essa função chegar, você vê os pedidos organizados por dia."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: rota de entrega",
+     "texto": "Você vai poder organizar as paradas do dia."
+    },
+    {
+     "titulo": "Chegando: acompanhar a entrega",
+     "texto": "Você vai poder ver cada entrega, da saída até o portão."
+    },
+    {
+     "titulo": "Chegando: estoque de sacos",
+     "texto": "Você vai poder saber o que sobra antes da frente fria."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele pega pedido dos meus clientes?",
+     "r": "Hoje não. Está chegando."
+    },
+    {
+     "p": "Ele avisa o cliente que a entrega saiu?",
+     "r": "Não. O Zymplo lembra você."
+    },
+    {
+     "p": "Ele conta os sacos que sobraram?",
+     "r": "Ainda não. Estoque está chegando."
+    }
+   ],
+   "cta": "Organizar minhas entregas"
+  },
+  "en": {
+   "persona": "firewood and charcoal seller",
+   "titulo": "Keep every delivery straight when the cold hits",
+   "bajada": "For firewood and charcoal sellers: deliveries, who owes you and new customers, on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "First cold snap floods your phone",
+     "texto": "Everyone orders at once, voice note on top of voice note, and one house waits."
+    },
+    {
+     "titulo": "Saturday barbecue",
+     "texto": "The grill master wants charcoal by noon and the hour slips away."
+    },
+    {
+     "titulo": "Bags delivered, not paid",
+     "texto": "You leave wood at the gate, \"I will pay later\", and never look again."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "A day for each delivery",
+     "texto": "Schedule by voice and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Mrs Pilar's firewood early tomorrow",
+      "zymplo": "Scheduled. Tomorrow I will remind you about Pilar's firewood."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "What is still unpaid",
+     "texto": "See who owes and what is overdue, with a heads-up to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me for deliveries?",
+      "zymplo": "Here is who owes and what is overdue. You ask for payment."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Contacts from ads",
+     "texto": "People coming from your ads are saved in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anyone new from the ad?",
+      "zymplo": "You can see the contacts that came from your ads in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each home's history",
+     "texto": "Know what you collected from each customer before.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "When did Ruben last pay me?",
+      "zymplo": "Here is Ruben's payment history."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Payment receipts",
+     "texto": "To share by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the receipt for El Fogon grill",
+      "zymplo": "Here is the receipt, ready to share."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Coming: direct orders",
+     "texto": "You will be able to get orders without digging through audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Did any order come in today?",
+      "zymplo": "When this arrives, you will see orders sorted by day."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: delivery routes",
+     "texto": "You will be able to order the day's stops."
+    },
+    {
+     "titulo": "Coming: delivery tracking",
+     "texto": "You will be able to follow each delivery from departure to the gate."
+    },
+    {
+     "titulo": "Coming: bag stock",
+     "texto": "You will be able to see what is left before the cold wave."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it take customer orders?",
+     "r": "Not today. It is on the way."
+    },
+    {
+     "p": "Does it tell the customer the delivery left?",
+     "r": "No. Zymplo reminds you."
+    },
+    {
+     "p": "Does it count remaining bags?",
+     "r": "Not yet. Stock is on the way."
+    }
+   ],
+   "cta": "Organize my deliveries"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Dejás la leña en la puerta, \"después te paso\" y no volvés a mirar."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Agendás por audio y Zymplo te recuerda a vos.",
+    "ejemplo": {
+     "persona": "Agendame mañana temprano la leña de la señora Pilar"
+    }
+   },
+   {
+    "texto": "Ves quién te debe y lo vencido, con un aviso para vos.",
+    "ejemplo": {
+     "zymplo": "Te listo quiénes deben y qué está vencido. Vos les pedís el pago."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "En la app podés ver los contactos que llegaron de tus anuncios."
+    }
+   },
+   {
+    "texto": "Sabés qué le cobraste antes a cada cliente."
+   },
+   {
+    "ejemplo": {
+     "persona": "Haceme el recibo de la parrilla El Fogón"
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Cuando llegue esta función, vas a ver los pedidos ordenados por día."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Zymplo te recuerda a vos."
+   },
+   {}
+  ]
+ }
+}

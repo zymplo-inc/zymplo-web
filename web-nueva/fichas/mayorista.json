@@ -1,0 +1,423 @@
+{
+ "id": "mayorista",
+ "textos": {
+  "es": {
+   "persona": "mayorista o distribuidor",
+   "titulo": "Cobra a tus almacenes sin perseguir cuentas de memoria",
+   "bajada": "Para mayoristas y distribuidoras: quién te debe, la historia de cada comercio y los cobros, desde WhatsApp y la app.",
+   "dolores": [
+    {
+     "titulo": "La cartera en la cabeza",
+     "texto": "Cada almacén tiene su plazo y te enteras de lo vencido cuando ya pasó mucho."
+    },
+    {
+     "titulo": "Pedidos en audios sueltos",
+     "texto": "El pedido del kiosco llega entre saludos, fotos y audios, y algo se queda afuera."
+    },
+    {
+     "titulo": "El cobro que nadie anotó",
+     "texto": "El repartidor trae efectivo, promete avisar y la cuenta no coincide."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Saber quién está vencido",
+     "texto": "Zymplo te dice quién te debe y qué se venció, con un aviso para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué almacenes tienen deuda vencida?",
+      "zymplo": "Te listo los que están vencidos. Yo no les escribo: tú decides cómo cobrar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "En camino: pedidos de tus comercios",
+     "texto": "Vas a poder recibir pedidos ordenados en vez de audios sueltos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Llegó algún pedido del almacén de Nilda?",
+      "zymplo": "Cuando llegue esta función, verás los pedidos de cada comercio en orden."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada comercio con ficha",
+     "texto": "La ficha de cada cliente, a mano cuando la necesites.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame la ficha del kiosco Don Pepe",
+      "zymplo": "Aquí está la ficha del kiosco Don Pepe con sus cobros."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "La historia de cada uno",
+     "texto": "Cobros y trabajos anteriores para negociar con datos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo viene pagando el minimarket de Sofi?",
+      "zymplo": "Te muestro su historial de cobros para que lo mires antes de darle más plazo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro por Pix o enlace",
+     "texto": "Según tu país y la cuenta que tengas conectada. Primero se crea y tú lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Crea un cobro para la rotisería Sabor, el importe que me dijiste",
+      "zymplo": "Creo el cobro con ese importe. Después lo compartes tú con ellos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura desde el chat",
+     "texto": "En los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito factura para la despensa Belén",
+      "zymplo": "Vamos. Primero compruebo la disponibilidad en tu país y te pido los datos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "También en la app",
+     "texto": "La mirada completa en el celular cuando estás en el depósito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo todo junto?",
+      "zymplo": "En la app tienes clientes, cobros e informes, además del chat."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: stock del depósito",
+     "texto": "Vas a poder saber qué queda antes de prometer."
+    },
+    {
+     "titulo": "En camino: rutas de reparto",
+     "texto": "Vas a poder ordenar las paradas del día."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Toma los pedidos de mis almacenes?",
+     "r": "Todavía no. Está en camino."
+    },
+    {
+     "p": "¿Lleva el stock del depósito?",
+     "r": "Aún no. Está en camino."
+    },
+    {
+     "p": "¿Le cobra a mis clientes solo?",
+     "r": "No. Te avisa a ti y tú decides el cobro."
+    }
+   ],
+   "cta": "Ordenar mi distribuidora"
+  },
+  "pt": {
+   "persona": "atacadista ou distribuidor",
+   "titulo": "Cobre os mercadinhos sem guardar conta de cabeça",
+   "bajada": "Pra atacado e distribuidora: quem te deve, a história de cada comércio e os recebimentos, no WhatsApp e no app.",
+   "dolores": [
+    {
+     "titulo": "A carteira na cabeça",
+     "texto": "Cada mercadinho tem um prazo e você descobre o vencido tarde demais."
+    },
+    {
+     "titulo": "Pedido perdido no áudio",
+     "texto": "O pedido da banca chega no meio de bom dia, foto e áudio, e algo fica de fora."
+    },
+    {
+     "titulo": "O dinheiro que ninguém anotou",
+     "texto": "O entregador traz dinheiro, promete avisar e a conta não fecha."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Saber quem venceu",
+     "texto": "O Zymplo diz quem te deve e o que venceu, com um aviso pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais mercadinhos estão vencidos?",
+      "zymplo": "Vou listar os vencidos. Eu não escrevo pra eles: você decide como cobrar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Chegando: pedidos dos clientes",
+     "texto": "Você vai poder receber pedido organizado em vez de áudio solto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Chegou pedido do mercado da Nilda?",
+      "zymplo": "Quando essa função chegar, você vê os pedidos de cada comércio em ordem."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada comércio com ficha",
+     "texto": "A ficha de cada cliente na mão quando precisar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mostra a ficha da banca do Seu Pepe",
+      "zymplo": "Aqui está a ficha da banca do Seu Pepe com os recebimentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "A história de cada um",
+     "texto": "Recebimentos e trabalhos anteriores pra negociar com base.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como o mercadinho da Sofia vem pagando?",
+      "zymplo": "Mostro o histórico pra você olhar antes de dar mais prazo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por Pix ou link",
+     "texto": "Conforme seu país e a conta conectada. Primeiro cria, depois você compartilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cria uma cobrança pra rotisseria Sabor, o valor que te falei",
+      "zymplo": "Crio a cobrança com esse valor. Depois você manda pra eles."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pelo chat",
+     "texto": "Nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso de nota pra mercearia Belém",
+      "zymplo": "Vamos. Primeiro vejo se está disponível no seu país e peço os dados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "Também no app",
+     "texto": "Visão completa no celular quando você está no depósito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo tudo junto?",
+      "zymplo": "No app você tem clientes, recebimentos e relatórios, além do chat."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: estoque do depósito",
+     "texto": "Você vai poder saber o que tem antes de prometer."
+    },
+    {
+     "titulo": "Chegando: rota de entrega",
+     "texto": "Você vai poder organizar as paradas do dia."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele pega pedido dos meus clientes?",
+     "r": "Ainda não. Está chegando."
+    },
+    {
+     "p": "Ele controla o estoque do depósito?",
+     "r": "Ainda não. Está chegando."
+    },
+    {
+     "p": "Ele cobra meus clientes sozinho?",
+     "r": "Não. Ele avisa você, e você decide a cobrança."
+    }
+   ],
+   "cta": "Organizar minha distribuidora"
+  },
+  "en": {
+   "persona": "wholesaler",
+   "titulo": "Collect from your shops without memorizing accounts",
+   "bajada": "For wholesalers and distributors: who owes you, each shop's history and collections, on WhatsApp and the app.",
+   "dolores": [
+    {
+     "titulo": "Receivables in your head",
+     "texto": "Every shop has its own terms and you learn about overdue ones too late."
+    },
+    {
+     "titulo": "Orders buried in voice notes",
+     "texto": "The kiosk order arrives between greetings, photos and audio, and something gets left out."
+    },
+    {
+     "titulo": "Cash nobody wrote down",
+     "texto": "The driver brings cash, promises to report it, and the account does not match."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Know who is overdue",
+     "texto": "Zymplo tells you who owes and what is overdue, with a heads-up to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which shops are past due?",
+      "zymplo": "Here are the overdue ones. I do not message them: you decide how to collect."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Coming: orders from your shops",
+     "texto": "You will be able to receive tidy orders instead of loose voice notes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Any order from Nilda's grocery?",
+      "zymplo": "When this arrives, you will see each shop's orders in order."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A card for every shop",
+     "texto": "Each customer card at hand when you need it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me Pepe's kiosk card",
+      "zymplo": "Here is Pepe's kiosk card with its payments."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each one's history",
+     "texto": "Past payments and jobs so you negotiate with facts.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How has Sofi's minimarket been paying?",
+      "zymplo": "Here is its payment history to check before giving more time."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pix or payment link",
+     "texto": "Depending on your country and connected account. It is created first, then you share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create a charge for Sabor rotisserie, the amount I told you",
+      "zymplo": "I create the charge with that amount. Then you share it with them."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices from chat",
+     "texto": "In countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need an invoice for Belen grocery",
+      "zymplo": "Sure. First I check availability in your country, then ask for details."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "Also in the app",
+     "texto": "The full view on your phone while you are at the warehouse.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see everything together?",
+      "zymplo": "The app has customers, payments and reports, along with the chat."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: warehouse stock",
+     "texto": "You will be able to check what you have before promising it."
+    },
+    {
+     "titulo": "Coming: delivery routes",
+     "texto": "You will be able to order the day's stops."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it take orders from my shops?",
+     "r": "Not yet. It is on the way."
+    },
+    {
+     "p": "Does it track warehouse stock?",
+     "r": "Not yet. It is on the way."
+    },
+    {
+     "p": "Does it collect from customers by itself?",
+     "r": "No. It tells you, and you decide."
+    }
+   ],
+   "cta": "Organize my distribution"
+  }
+ },
+ "voseo": {
+  "titulo": "Cobrá a tus almacenes sin perseguir cuentas de memoria",
+  "dolores": [
+   {
+    "texto": "Cada almacén tiene su plazo y te enterás de lo vencido cuando ya pasó mucho."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Zymplo te dice quién te debe y qué se venció, con un aviso para vos.",
+    "ejemplo": {
+     "zymplo": "Te listo los que están vencidos. Yo no les escribo: vos decidís cómo cobrar."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Cuando llegue esta función, vas a ver los pedidos de cada comercio en orden."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame la ficha del kiosco Don Pepe"
+    }
+   },
+   {},
+   {
+    "texto": "Según tu país y la cuenta que tengas conectada. Primero se crea y vos lo compartís.",
+    "ejemplo": {
+     "persona": "Creá un cobro para la rotisería Sabor, el importe que me dijiste",
+     "zymplo": "Creo el cobro con ese importe. Después lo compartís vos con ellos."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "En la app tenés clientes, cobros e informes, además del chat."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "No. Te avisa a vos y vos decidís el cobro."
+   }
+  ]
+ }
+}

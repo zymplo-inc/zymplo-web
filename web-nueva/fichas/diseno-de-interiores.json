@@ -1,0 +1,454 @@
+{
+ "id": "diseno-de-interiores",
+ "textos": {
+  "es": {
+   "persona": "diseñador de interiores",
+   "titulo": "Cada ambiente, compra y adelanto de tus clientes anotado",
+   "bajada": "Telas, muebles, pintores y visitas: cuéntaselo por audio mientras recorres la casa y no se te escapa nada.",
+   "dolores": [
+    {
+     "titulo": "Compras a nombre del cliente",
+     "texto": "Adelantas una lámpara o una tela y después hay que acordarse de sumarla."
+    },
+    {
+     "titulo": "Proveedores con plazos distintos",
+     "texto": "El carpintero, el tapicero y la tienda: cada uno promete una fecha."
+    },
+    {
+     "titulo": "El cliente cambia de idea",
+     "texto": "Otro color, otro sofá. Si no lo anotas, se compra lo anterior."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Compras del proyecto",
+     "texto": "Registras cada compra de materiales, textiles u objetos apenas la haces.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré la tela para las cortinas de Paula",
+      "zymplo": "Registro la compra. ¿Cuánto pagaste?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo que te debe devolver",
+     "texto": "Anotas lo que adelantaste y el cliente quedó debiendo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paula me debe la lámpara que adelanté",
+      "zymplo": "¿Anoto la deuda de Paula? Pásame el valor y confirmo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Cambios y encargos",
+     "texto": "Cada ajuste pedido y cada encargo al carpintero queda con fecha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pedir al carpintero el mueble de la sala antes del viernes",
+      "zymplo": "Quedó anotado: mueble de la sala, antes del viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus talleres de confianza",
+     "texto": "Guardas la lista de proveedores en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde está mi lista de proveedores?",
+      "zymplo": "La ves en la sección de proveedores de la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas y entregas",
+     "texto": "Anotas la medición o la entrega con hora y te avisa antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Medir el dormitorio de Julián el martes a las 16",
+      "zymplo": "Anotado: medición de Julián, martes a las 16."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interesados de tus anuncios",
+     "texto": "En la app quedan anotados los contactos que llegan de tus anuncios.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién llegó por mi anuncio?",
+      "zymplo": "En la app ves los contactos que llegaron de tus anuncios como interesados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propuesta por ambiente",
+     "texto": "Estamos preparando presupuestos en PDF.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el PDF del living de Julián",
+      "zymplo": "El PDF está en camino. Por ahora te lo anoto como pendiente."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "portal_cliente",
+     "titulo": "El cliente aprueba",
+     "texto": "Estará un espacio para que el cliente vea y apruebe las opciones.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero que Paula apruebe los colores en línea",
+      "zymplo": "Eso está en camino. Por ahora puedo recordarte mostrárselos."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Opiniones de tus clientes",
+     "texto": "En camino, para juntar lo que dicen de sus ambientes."
+    },
+    {
+     "titulo": "Conexión con otras herramientas",
+     "texto": "En camino, para no repetir la carga de datos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Hace planos o vistas en tres dimensiones?",
+     "r": "No. Es para compras, fechas, pendientes y cobros."
+    },
+    {
+     "p": "¿Guarda fotos e ideas del ambiente?",
+     "r": "No funciona como carpeta de fotos. Si mandas la foto de un comprobante, deja anotado el gasto."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Le escribes por WhatsApp la próxima compra o visita."
+    }
+   ],
+   "cta": "Anota la próxima compra del proyecto"
+  },
+  "pt": {
+   "persona": "designer de interiores",
+   "titulo": "Cada ambiente, compra e sinal dos seus clientes anotado",
+   "bajada": "Tecido, móvel, pintor e visita: conte por áudio enquanto percorre a casa e nada escapa.",
+   "dolores": [
+    {
+     "titulo": "Compra em nome do cliente",
+     "texto": "Você adianta uma luminária ou um tecido e depois tem que lembrar de somar."
+    },
+    {
+     "titulo": "Fornecedor com prazo diferente",
+     "texto": "Marceneiro, tapeceiro e loja: cada um promete uma data."
+    },
+    {
+     "titulo": "O cliente muda de ideia",
+     "texto": "Outra cor, outro sofá. Sem anotar, compra-se o antigo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Compras do projeto",
+     "texto": "Registre cada compra de material, tecido ou peça assim que fizer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei o tecido das cortinas da Paula",
+      "zymplo": "Registro a compra. Quanto você pagou?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O que o cliente deve",
+     "texto": "Anote o que você adiantou e o cliente ficou devendo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Paula me deve a luminária que adiantei",
+      "zymplo": "Anoto a dívida da Paula? Me passa o valor e confirmo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Ajustes e encomendas",
+     "texto": "Cada mudança pedida e cada encomenda ao marceneiro fica com data.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pedir ao marceneiro o móvel da sala antes de sexta",
+      "zymplo": "Anotado: móvel da sala, antes de sexta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Seus parceiros de confiança",
+     "texto": "Guarde a lista de fornecedores no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cadê minha lista de fornecedores?",
+      "zymplo": "Está na área de fornecedores do app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas e entregas",
+     "texto": "Anote a medição ou a entrega com horário e receba o aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Medir o quarto do Julião terça às 16",
+      "zymplo": "Anotado: medição do Julião, terça às 16."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interessados dos anúncios",
+     "texto": "No app ficam anotados os contatos que chegam dos seus anúncios.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem chegou pelo meu anúncio?",
+      "zymplo": "No app você vê como interessados os contatos que vieram dos anúncios."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Proposta por ambiente",
+     "texto": "Estamos preparando orçamentos em PDF.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o PDF da sala do Julião",
+      "zymplo": "O PDF está a caminho. Por enquanto anoto como pendência."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "portal_cliente",
+     "titulo": "O cliente aprova",
+     "texto": "Vai ter um espaço para o cliente ver e aprovar as opções.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que a Paula aprove as cores online",
+      "zymplo": "Isso está a caminho. Por enquanto lembro você de mostrar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Avaliações dos clientes",
+     "texto": "A caminho, para reunir o que falam dos ambientes."
+    },
+    {
+     "titulo": "Conexão com outras ferramentas",
+     "texto": "A caminho, para não digitar tudo de novo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele faz planta ou vista em três dimensões?",
+     "r": "Não. É para compras, datas, pendências e cobranças."
+    },
+    {
+     "p": "Ele guarda fotos e referências do ambiente?",
+     "r": "Não funciona como pasta de fotos. Se mandar a foto de um comprovante, o gasto fica anotado."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande no WhatsApp a próxima compra ou visita."
+    }
+   ],
+   "cta": "Anote a próxima compra do projeto"
+  },
+  "en": {
+   "persona": "interior designer",
+   "titulo": "Every room, purchase and client deposit written down",
+   "bajada": "Fabrics, furniture, painters and visits: say it in a voice note as you walk the house and nothing slips.",
+   "dolores": [
+    {
+     "titulo": "Buying on the client's behalf",
+     "texto": "You front a lamp or a fabric and later must remember to add it."
+    },
+    {
+     "titulo": "Suppliers, different dates",
+     "texto": "Carpenter, upholsterer and shop: each promises its own date."
+    },
+    {
+     "titulo": "Clients change their mind",
+     "texto": "Another colour, another sofa. Not noted, the old one gets bought."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Project purchases",
+     "texto": "Record each purchase of materials, textiles or pieces as you make it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought the fabric for Paula's curtains",
+      "zymplo": "I will record the purchase. How much did you pay?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "What the client owes back",
+     "texto": "Note what you fronted and the client still owes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paula owes me for the lamp I paid",
+      "zymplo": "Shall I record Paula's debt? Give me the amount and I will confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Tweaks and orders",
+     "texto": "Each requested change and carpenter order gets a date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Order the living room unit from the carpenter before Friday",
+      "zymplo": "Noted: living room unit, before Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Your trusted workshops",
+     "texto": "Keep your supplier list in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where is my supplier list?",
+      "zymplo": "It is in the suppliers section of the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visits and deliveries",
+     "texto": "Note a measuring visit or delivery with its time and get a reminder.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Measure Julian's bedroom Tuesday at 16",
+      "zymplo": "Noted: Julian's measuring, Tuesday at 16."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Leads from your ads",
+     "texto": "The app keeps the contacts that come in from your ads.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who came in from my ad?",
+      "zymplo": "In the app you can see contacts from your ads listed as interested."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Proposal by room",
+     "texto": "We are preparing PDF quotes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build the PDF for Julian's living room",
+      "zymplo": "The PDF is on the way. For now I will note it as a to-do."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "portal_cliente",
+     "titulo": "Client approval",
+     "texto": "A space is coming for clients to view and approve options.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want Paula to approve colours online",
+      "zymplo": "That is on the way. For now I can remind you to show her."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Client reviews",
+     "texto": "On the way, to gather what clients say about their rooms."
+    },
+    {
+     "titulo": "Links with other tools",
+     "texto": "On the way, so you do not retype data."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it make floor plans or 3D views?",
+     "r": "No. It is for purchases, dates, to-dos and collections."
+    },
+    {
+     "p": "Does it store room photos and ideas?",
+     "r": "It does not work as a photo folder. A photo of a receipt does record the expense."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send your next purchase or visit on WhatsApp."
+    }
+   ],
+   "cta": "Note the project's next purchase"
+  }
+ },
+ "voseo": {
+  "bajada": "Telas, muebles, pintores y visitas: contáselo por audio mientras recorrés la casa y no se te escapa nada.",
+  "dolores": [
+   {
+    "texto": "Adelantás una lámpara o una tela y después hay que acordarse de sumarla."
+   },
+   {},
+   {
+    "texto": "Otro color, otro sofá. Si no lo anotás, se compra lo anterior."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Registrás cada compra de materiales, textiles u objetos apenas la hacés."
+   },
+   {
+    "texto": "Anotás lo que adelantaste y el cliente quedó debiendo.",
+    "ejemplo": {
+     "zymplo": "¿Anoto la deuda de Paula? Pasame el valor y confirmo."
+    }
+   },
+   {},
+   {
+    "texto": "Guardás la lista de proveedores en la app."
+   },
+   {
+    "texto": "Anotás la medición o la entrega con hora y te avisa antes."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Armá el PDF del living de Julián"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No funciona como carpeta de fotos. Si mandás la foto de un comprobante, deja anotado el gasto."
+   },
+   {
+    "r": "Le escribís por WhatsApp la próxima compra o visita."
+   }
+  ],
+  "cta": "Anotá la próxima compra del proyecto"
+ }
+}

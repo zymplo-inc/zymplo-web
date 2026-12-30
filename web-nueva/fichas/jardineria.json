@@ -1,0 +1,393 @@
+{
+ "id": "jardineria",
+ "textos": {
+  "es": {
+   "persona": "jardinero o jardinera",
+   "titulo": "Lleva tus jardines al día aunque llueva y se mueva la semana",
+   "bajada": "Para quien corta césped y poda: rondas fijas, cambios por lluvia, nafta, plantas y cobros anotados por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "La lluvia desarma la semana",
+     "texto": "Se corre todo un día y hay que acordarse a quién pasar y a quién avisar."
+    },
+    {
+     "titulo": "Nafta, hilo y abono",
+     "texto": "Los gastos chicos se suman y al final no sabes cuánto dejó cada salida."
+    },
+    {
+     "titulo": "Cobrar lo del mes",
+     "texto": "Unos pagan cada corte, otros a fin de mes. Con las manos con tierra no hay quién anote."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Rondas que se repiten",
+     "texto": "Anota el corte quincenal y, si llueve, muévelo con un mensaje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Llovió, pasa el jardín de Don Víctor al viernes a las 8",
+      "zymplo": "Listo, el jardín de Don Víctor quedó para el viernes a las 8."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "La plata de cada salida",
+     "texto": "Manda la foto del ticket de nafta o dicta lo que entró.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del ticket de combustible para la motoguadaña",
+      "zymplo": "Gasto guardado en combustible."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus jardines en una lista",
+     "texto": "Cada casa y barrio queda con su cliente, lejos del scroll del chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Elena, del jardín con rosales",
+      "zymplo": "Elena quedó en tu lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cortes por cobrar",
+     "texto": "Anota lo pendiente y Zymplo te avisa a ti cuando vence.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Elena me paga a fin de mes los dos cortes",
+      "zymplo": "¿Anoto el cobro pendiente de Elena por dos cortes, para fin de mes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Cosas para llevar",
+     "texto": "Junta lo que falta: tierra, plantines, repuesto de la tijera.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota comprar abono y afilar la tijera de podar",
+      "zymplo": "Anotadas tus tareas: comprar abono y afilar la tijera."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Vecinos que preguntaron",
+     "texto": "Guarda quién pidió que lo pases a ver y de dónde llegó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Un señor me frenó en la calle por un cerco, se llama Andrés",
+      "zymplo": "Anotado Andrés como interesado; llegó por verte trabajando en la calle."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Pronto, presupuesto de poda",
+     "texto": "Vas a poder dictar el trabajo y mandar el presupuesto antes de irte.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Presupuesto para Andrés: podar el cerco y sacar ramas",
+      "zymplo": "Así se va a ver: poda del cerco y retiro de ramas, listo para revisar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "¿Puedo repetir un corte cada dos semanas?",
+     "r": "Sí, la agenda permite repetir y cambiar cuando quieras."
+    },
+    {
+     "p": "¿Se cancela solo si llueve?",
+     "r": "No. Tú dices qué se mueve y Zymplo lo cambia."
+    },
+    {
+     "p": "¿Necesito computadora?",
+     "r": "No. Se empieza con un mensaje de WhatsApp."
+    }
+   ],
+   "cta": "Ordenar mis jardines por WhatsApp"
+  },
+  "pt": {
+   "persona": "jardineiro ou jardineira",
+   "titulo": "Jardins em dia mesmo quando a chuva bagunça a semana",
+   "bajada": "Pra quem corta grama e poda: rondas fixas, mudanças por chuva, gasolina, mudas e recebimentos anotados pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Chuva desmonta a semana",
+     "texto": "Empurra tudo um dia e você precisa lembrar onde passar e quem avisar."
+    },
+    {
+     "titulo": "Gasolina, fio e adubo",
+     "texto": "Gasto pequeno vai somando e no fim não dá pra saber o que sobrou."
+    },
+    {
+     "titulo": "Receber no fim do mês",
+     "texto": "Uns pagam a cada corte, outros no fim do mês. Com a mão na terra, ninguém anota."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Rondas que se repetem",
+     "texto": "Anote o corte quinzenal e, se chover, mude com uma mensagem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Choveu, passa o jardim do seu Vitor pra sexta às 8",
+      "zymplo": "Pronto, o jardim do seu Vitor ficou pra sexta às 8."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O dinheiro de cada saída",
+     "texto": "Mande a foto da nota do posto ou dite o que entrou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota da gasolina da roçadeira",
+      "zymplo": "Gasto guardado em combustível."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Seus jardins numa lista",
+     "texto": "Cada casa fica com seu cliente, sem ter que rolar o chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Adiciona a Helena, do jardim com roseiras",
+      "zymplo": "Helena está na sua lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cortes a receber",
+     "texto": "Anote o que falta e o Zymplo avisa você quando vencer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Helena me paga os dois cortes no fim do mês",
+      "zymplo": "Anoto o recebimento pendente da Helena, dois cortes, pro fim do mês?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "O que precisa levar",
+     "texto": "Junte o que falta: terra, mudas, peça da tesoura.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota comprar adubo e amolar a tesoura de poda",
+      "zymplo": "Tarefas anotadas: comprar adubo e amolar a tesoura."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Vizinho que perguntou",
+     "texto": "Guarde quem pediu pra você dar uma olhada e de onde veio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Um senhor me parou na rua por causa de uma cerca viva, chama André",
+      "zymplo": "André anotado como interessado; chegou porque viu você trabalhando."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Em breve, orçamento de poda",
+     "texto": "Você vai poder ditar o serviço e mandar o orçamento antes de ir embora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orçamento pro André: podar a cerca viva e tirar os galhos",
+      "zymplo": "Vai aparecer assim: poda da cerca e retirada dos galhos, pra você conferir."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Posso repetir o corte a cada duas semanas?",
+     "r": "Pode, a agenda deixa repetir e mudar quando quiser."
+    },
+    {
+     "p": "Se chover, cancela sozinho?",
+     "r": "Não. Você fala o que muda e o Zymplo muda."
+    },
+    {
+     "p": "Precisa de computador?",
+     "r": "Não. Começa com uma mensagem no WhatsApp."
+    }
+   ],
+   "cta": "Organizar meus jardins no zap"
+  },
+  "en": {
+   "persona": "gardener",
+   "titulo": "Keep every garden on track even when rain reshuffles your week",
+   "bajada": "For mowing and pruning: regular rounds, rain changes, fuel, plants and payments noted on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Rain breaks the week",
+     "texto": "Everything slides a day and you must recall where to go and whom to tell."
+    },
+    {
+     "titulo": "Fuel, line and feed",
+     "texto": "Small costs pile up and you can't tell what each outing really left."
+    },
+    {
+     "titulo": "Collecting by month",
+     "texto": "Some pay per cut, others at month's end. With soil on your hands, nobody writes it down."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Rounds that repeat",
+     "texto": "Add the fortnightly cut and, if it rains, move it with one message.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "It rained, move Victor's garden to Friday at 8",
+      "zymplo": "Done, Victor's garden is now Friday at 8."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money for every outing",
+     "texto": "Send a photo of the fuel receipt or say what came in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the fuel receipt for the strimmer",
+      "zymplo": "Expense saved under fuel."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your gardens in one list",
+     "texto": "Each home stays with its client, no scrolling through chats.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Helen, the garden with the rose bushes",
+      "zymplo": "Helen is on your client list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cuts waiting to be paid",
+     "texto": "Log what's due and Zymplo reminds you when it's overdue.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Helen pays me for two cuts at month's end",
+      "zymplo": "Shall I record Helen's pending payment, two cuts, for month's end?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Things to bring",
+     "texto": "Gather what's missing: soil, seedlings, a part for the shears.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note to buy feed and sharpen the pruning shears",
+      "zymplo": "Tasks saved: buy feed and sharpen the shears."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Neighbors who asked",
+     "texto": "Save who asked you to take a look and where they came from.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A man stopped me in the street about a hedge, his name is Andrew",
+      "zymplo": "Andrew saved as a lead; he saw you working outside."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Coming soon, pruning quotes",
+     "texto": "You'll be able to dictate the job and send the quote before you leave.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote for Andrew: trim the hedge and haul the branches",
+      "zymplo": "Here's how it will look: hedge trim and branch removal, ready to check."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Can I repeat a cut every two weeks?",
+     "r": "Yes, the calendar repeats it and you can change it anytime."
+    },
+    {
+     "p": "Does it cancel by itself if it rains?",
+     "r": "No. You say what moves and Zymplo moves it."
+    },
+    {
+     "p": "Do I need a computer?",
+     "r": "No. You start with a WhatsApp message."
+    }
+   ],
+   "cta": "Organize my gardens on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Llevá tus jardines al día aunque llueva y se mueva la semana",
+  "dolores": [
+   {},
+   {
+    "texto": "Los gastos chicos se suman y al final no sabés cuánto dejó cada salida."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá el corte quincenal y, si llueve, movelo con un mensaje.",
+    "ejemplo": {
+     "persona": "Llovió, pasá el jardín de Don Víctor al viernes a las 8"
+    }
+   },
+   {
+    "texto": "Mandá la foto del ticket de nafta o dictá lo que entró."
+   },
+   {
+    "ejemplo": {
+     "persona": "Agregá a Elena, del jardín con rosales"
+    }
+   },
+   {
+    "texto": "Anotá lo pendiente y Zymplo te avisa a vos cuando vence."
+   },
+   {
+    "texto": "Juntá lo que falta: tierra, plantines, repuesto de la tijera.",
+    "ejemplo": {
+     "persona": "Anotá comprar abono y afilar la tijera de podar"
+    }
+   },
+   {
+    "texto": "Guardá quién pidió que lo pases a ver y de dónde llegó."
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Vos decís qué se mueve y Zymplo lo cambia."
+   },
+   {}
+  ]
+ }
+}

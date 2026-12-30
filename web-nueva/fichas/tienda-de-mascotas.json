@@ -1,0 +1,379 @@
+{
+ "id": "tienda-de-mascotas",
+ "textos": {
+  "es": {
+   "persona": "dueño de tienda de mascotas",
+   "titulo": "Ventas del mostrador, fiado y reposición de la tienda bajo control",
+   "bajada": "Para tiendas de mascotas: lo vendido, lo comprado y lo que te deben, más avisos para volver a ofrecer alimento.",
+   "dolores": [
+    {
+     "titulo": "El saco que se acaba en casa",
+     "texto": "El cliente compra alimento cada tanto. Si nadie le recuerda, lo consigue en otro lado."
+    },
+    {
+     "titulo": "Proveedores por todos lados",
+     "texto": "Alimento, accesorios, higiene. Cada uno con su día de pedido y su cuenta."
+    },
+    {
+     "titulo": "La cuenta del vecino",
+     "texto": "Lleva y paga a fin de mes. El cuaderno se llena y cuesta saber el total."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes y sus mascotas",
+     "texto": "Cada cliente con lo que suele llevar, anotado a tu manera.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Pedro lleva alimento para cachorro grande.",
+      "zymplo": "Anotado en la ficha de Pedro: alimento para cachorro grande."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Cada venta registrada",
+     "texto": "Desde el navegador, con el cliente cuando quieras.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Venta a Pedro: saco de alimento y un collar.",
+      "zymplo": "Registrada la venta a Pedro: alimento y collar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Volver a ofrecer a tiempo",
+     "texto": "Un aviso para ti cuando se le estaría acabando el alimento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame en un mes para escribirle a Pedro por el alimento.",
+      "zymplo": "Listo. En un mes te aviso para escribirle a Pedro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Reposición anotada",
+     "texto": "Lo que entra del distribuidor queda como compra, con su foto.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Foto del comprobante del distribuidor de alimento.",
+      "zymplo": "Registrada la compra al distribuidor de alimento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "El fiado con nombre",
+     "texto": "Antes de dar por cobrado, te pregunta. Nada se borra por error.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Doña Rosa se llevó arena y paga a fin de mes.",
+      "zymplo": "¿La anoto como fiado de Rosa para fin de mes? Confírmame."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Cobrar en el mostrador",
+     "texto": "En camino: armar el ticket y cerrar la venta en el momento.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Puedo cobrar en caja desde aquí?",
+      "zymplo": "El cobro de mostrador está en camino. Hoy queda registrada la venta."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Vacunas y cuidados por mascota",
+     "texto": "En camino: la historia de cada animal que atiendes en la tienda."
+    },
+    {
+     "titulo": "Turnos de baño en línea",
+     "texto": "En camino: que el cliente elija hora solo."
+    },
+    {
+     "titulo": "Premio al cliente fiel",
+     "texto": "En camino: sumar compras y dar un beneficio."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Descuenta el stock al vender?",
+     "r": "Todavía no. El control de existencias está en camino."
+    },
+    {
+     "p": "¿Necesito una computadora?",
+     "r": "Las ventas y compras se ven en el navegador. El fiado y los avisos van por WhatsApp."
+    },
+    {
+     "p": "¿También baño y peluquería?",
+     "r": "Sí, esos turnos van en tu agenda con un audio."
+    }
+   ],
+   "cta": "Ordenar mi tienda por WhatsApp"
+  },
+  "pt": {
+   "persona": "dono de pet shop",
+   "titulo": "Vendas do balcão, fiado e reposição do pet shop sob controle",
+   "bajada": "Pra pet shops: o que vendeu, comprou e tem a receber, mais aviso pra oferecer ração de novo.",
+   "dolores": [
+    {
+     "titulo": "A ração que acaba em casa",
+     "texto": "O cliente compra ração de tempos em tempos. Sem um toque, compra em outro lugar."
+    },
+    {
+     "titulo": "Fornecedor pra todo lado",
+     "texto": "Ração, acessório, higiene. Cada um com seu dia de pedido e sua conta."
+    },
+    {
+     "titulo": "A caderneta do vizinho",
+     "texto": "Leva e paga no fim do mês. O caderno enche e é difícil saber o total."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes e seus pets",
+     "texto": "Cada cliente com o que costuma levar, anotado do seu jeito.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "O Pedro leva ração de filhote grande.",
+      "zymplo": "Anotado na ficha do Pedro: ração de filhote de porte grande."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Cada venda registrada",
+     "texto": "No navegador, com o cliente quando quiser.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Venda pro Pedro: saco de ração e uma coleira.",
+      "zymplo": "Venda do Pedro registrada: ração e coleira."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Oferecer na hora certa",
+     "texto": "Um aviso pra você quando a ração dele deve estar no fim.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa em um mês pra chamar o Pedro sobre a ração.",
+      "zymplo": "Fechado. Em um mês te aviso pra chamar o Pedro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Reposição anotada",
+     "texto": "O que chega do distribuidor vira compra, com a foto.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Foto da nota do distribuidor de ração.",
+      "zymplo": "Compra do distribuidor de ração registrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado com nome",
+     "texto": "Antes de dar como pago, ele pergunta. Nada some por engano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A dona Rosa levou areia e paga no fim do mês.",
+      "zymplo": "Anoto como fiado da Rosa pro fim do mês? Me confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Cobrar no balcão",
+     "texto": "Em breve: montar o cupom e fechar a venda na hora.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Consigo cobrar no caixa por aqui?",
+      "zymplo": "O caixa de balcão está a caminho. Hoje a venda fica registrada."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Vacinas e cuidados por pet",
+     "texto": "Em breve: o histórico de cada animal que passa na loja."
+    },
+    {
+     "titulo": "Banho marcado online",
+     "texto": "Em breve: o cliente escolhe o horário sozinho."
+    },
+    {
+     "titulo": "Mimo pro cliente fiel",
+     "texto": "Em breve: somar compras e dar um benefício."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Baixa o estoque quando vendo?",
+     "r": "Ainda não. O controle de estoque está a caminho."
+    },
+    {
+     "p": "Preciso de computador?",
+     "r": "Vendas e compras aparecem no navegador. Fiado e lembretes vão pelo WhatsApp."
+    },
+    {
+     "p": "E o banho e tosa?",
+     "r": "Sim, esses horários entram na sua agenda com um áudio."
+    }
+   ],
+   "cta": "Organizar meu pet shop pelo WhatsApp"
+  },
+  "en": {
+   "persona": "pet store owner",
+   "titulo": "Counter sales, store tabs and restocking under control",
+   "bajada": "For pet stores: what you sold, bought and are owed, plus reminders to offer food again.",
+   "dolores": [
+    {
+     "titulo": "The bag runs out at home",
+     "texto": "Customers buy food every so often. Without a nudge they get it elsewhere."
+    },
+    {
+     "titulo": "Suppliers everywhere",
+     "texto": "Food, accessories, hygiene. Each with its order day and its tab."
+    },
+    {
+     "titulo": "The neighbor tab",
+     "texto": "They take now and pay at month end. The book fills and the total gets fuzzy."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Customers and their pets",
+     "texto": "Each customer with what they usually buy, noted your way.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Pedro buys large puppy food.",
+      "zymplo": "Noted on Pedro record: large puppy food."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Every sale recorded",
+     "texto": "In the browser, linked to a customer when you want.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Sale to Pedro: a bag of food and a collar.",
+      "zymplo": "Sale to Pedro recorded: food and collar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Offer again in time",
+     "texto": "An alert for you when their food is likely running low.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me in a month to message Pedro about food.",
+      "zymplo": "Done. In a month I will remind you to message Pedro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Restock on record",
+     "texto": "What arrives from the distributor is saved as a purchase, with photo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Photo of the food distributor receipt.",
+      "zymplo": "Purchase from the food distributor recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Tabs with a name",
+     "texto": "It asks before marking anything paid. Nothing vanishes by mistake.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Rosa took cat litter and pays at month end.",
+      "zymplo": "Should I note it as Rosa tab, due month end? Please confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Checkout at the counter",
+     "texto": "Coming: build the ticket and close the sale on the spot.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Can I ring up at the counter here?",
+      "zymplo": "Counter checkout is coming. Today the sale gets recorded."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Care history per pet",
+     "texto": "Coming: a record for each animal that visits the store."
+    },
+    {
+     "titulo": "Online grooming slots",
+     "texto": "Coming: customers pick a time on their own."
+    },
+    {
+     "titulo": "Reward loyal customers",
+     "texto": "Coming: count purchases and give a perk."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does selling lower the stock?",
+     "r": "Not yet. Stock tracking is coming."
+    },
+    {
+     "p": "Do I need a computer?",
+     "r": "Sales and purchases show in the browser. Tabs and reminders work on WhatsApp."
+    },
+    {
+     "p": "What about grooming?",
+     "r": "Yes, those appointments go on your calendar with a voice note."
+    }
+   ],
+   "cta": "Organize my pet store on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {},
+   {
+    "texto": "Un aviso para vos cuando se le estaría acabando el alimento.",
+    "ejemplo": {
+     "persona": "Avisame en un mes para escribirle a Pedro por el alimento."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "¿La anoto como fiado de Rosa para fin de mes? Confirmame."
+    }
+   },
+   {}
+  ],
+  "viene": [
+   {
+    "texto": "En camino: la historia de cada animal que atendés en la tienda."
+   },
+   {},
+   {}
+  ]
+ }
+}

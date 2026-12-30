@@ -1,0 +1,419 @@
+{
+ "id": "tienda-de-tecnologia",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una tienda de tecnología",
+   "titulo": "Sabe qué equipo dejó cada cliente y cuánto te deben",
+   "bajada": "Para tu tienda de tecnología: clientes, fiados, recibos y facturas desde WhatsApp, sin buscar en papelitos ni audios viejos.",
+   "dolores": [
+    {
+     "titulo": "El cliente vuelve y no sabes qué le vendiste",
+     "texto": "Llega con un cargador que no anda y tienes que adivinar cuándo lo llevó y cuánto pagó."
+    },
+    {
+     "titulo": "El fiado de accesorios se olvida",
+     "texto": "Un teclado hoy, unos auriculares mañana. A fin de mes nadie recuerda bien quién quedó debiendo."
+    },
+    {
+     "titulo": "Equipos en el mostrador sin historia",
+     "texto": "Una notebook que dejaron para revisar, otra que ya está lista, y la nota quedó en un papel que no aparece."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Equipos que dejan para arreglar",
+     "texto": "En camino: vas a poder abrir una orden por cada equipo y ver en qué está.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Hugo dejó una notebook que no enciende",
+      "zymplo": "Así se vería: orden abierta para Hugo, notebook que no enciende, en revisión. ¿La marco para mañana?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "La ficha de cada cliente",
+     "texto": "Sus datos, sus cobros y sus trabajos en un solo lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Marina como cliente nueva",
+      "zymplo": "Listo, abrí la ficha de Marina. Cuando me cuentes una venta, la dejo ahí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura desde el chat",
+     "texto": "Pides la factura o nota por WhatsApp, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme la factura del monitor para Sergio",
+      "zymplo": "Te muestro los datos de Sergio y el monitor. ¿La emito?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Quién te debe",
+     "texto": "Anotas lo que queda debiendo cada cliente y lo que va pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bruno se llevó el mouse y paga el viernes",
+      "zymplo": "Anoto la deuda de Bruno. ¿Cuál es el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué le vendiste y cuándo",
+     "texto": "La historia de cobros y trabajos de cada persona, a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Qué compró Carla la última vez",
+      "zymplo": "Carla: un teclado inalámbrico, pagado, y una revisión de su impresora."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo para compartir",
+     "texto": "Genera el recibo del cobro y envíaselo por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el recibo de lo que pagó Hugo",
+      "zymplo": "Aquí está el recibo de Hugo. Lo puedes compartir cuando quieras."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de equipos y accesorios",
+     "texto": "Vas a poder saber qué te queda sin contar cajas."
+    },
+    {
+     "titulo": "Número de serie",
+     "texto": "Vas a poder guardar qué serie salió con cada venta."
+    },
+    {
+     "titulo": "Garantías",
+     "texto": "Vas a poder ver si un equipo sigue en garantía."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva el stock de la tienda?",
+     "r": "Todavía no desde el chat. Está en camino. Hoy puedes anotar ventas, compras y fiados."
+    },
+    {
+     "p": "¿Avisa al cliente cuando su equipo está listo?",
+     "r": "No. Zymplo te recuerda a ti; el mensaje al cliente lo mandas tú."
+    },
+    {
+     "p": "¿Puedo usarlo con audios?",
+     "r": "Sí. Puedes escribir o mandar audio por WhatsApp."
+    }
+   ],
+   "cta": "Ordenar mi tienda"
+  },
+  "pt": {
+   "persona": "quem tem uma loja de eletrônicos",
+   "titulo": "Saiba qual aparelho cada cliente levou e quanto ficou devendo",
+   "bajada": "Pra sua loja de eletrônicos: clientes, fiado, recibos e notas pelo WhatsApp, sem caçar papelzinho nem áudio antigo.",
+   "dolores": [
+    {
+     "titulo": "O cliente volta e você não lembra a venda",
+     "texto": "Chega com um carregador que parou e você tem que adivinhar quando levou e quanto pagou."
+    },
+    {
+     "titulo": "O fiado de acessórios some da cabeça",
+     "texto": "Um teclado hoje, um fone amanhã. No fim do mês ninguém lembra direito quem ficou devendo."
+    },
+    {
+     "titulo": "Aparelho no balcão sem história",
+     "texto": "Um notebook deixado pra olhar, outro já pronto, e a anotação ficou num papel que sumiu."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Aparelhos deixados pra conserto",
+     "texto": "Chegando: você vai poder abrir uma ordem pra cada aparelho e ver em que pé está.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que o Hugo deixou um notebook que não liga",
+      "zymplo": "Seria assim: ordem aberta pro Hugo, notebook que não liga, em análise. Marco pra amanhã?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A ficha de cada cliente",
+     "texto": "Dados, cobranças e serviços num lugar só.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cadastra a Marina como cliente nova",
+      "zymplo": "Pronto, abri a ficha da Marina. Quando me contar uma venda, deixo lá."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pelo chat",
+     "texto": "Você pede a nota pelo WhatsApp, nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota do monitor pro Sérgio",
+      "zymplo": "Te mostro os dados do Sérgio e o monitor. Posso emitir?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Quem está te devendo",
+     "texto": "Você anota o que cada cliente ficou devendo e o que vai pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Bruno levou o mouse e paga sexta",
+      "zymplo": "Anoto a dívida do Bruno. Qual é o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que você vendeu e quando",
+     "texto": "O histórico de cobranças e serviços de cada pessoa, na mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que a Carla levou da última vez",
+      "zymplo": "Carla: um teclado sem fio, pago, e uma revisão da impressora."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo pra mandar",
+     "texto": "Gera o recibo do pagamento e você compartilha por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo do que o Hugo pagou",
+      "zymplo": "Tá aqui o recibo do Hugo. Pode compartilhar quando quiser."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque de aparelhos e acessórios",
+     "texto": "Você vai poder saber o que sobrou sem contar caixa."
+    },
+    {
+     "titulo": "Número de série",
+     "texto": "Você vai poder guardar qual série saiu em cada venda."
+    },
+    {
+     "titulo": "Garantias",
+     "texto": "Você vai poder ver se o aparelho ainda está na garantia."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele controla o estoque da loja?",
+     "r": "Pelo chat ainda não. Está chegando. Hoje dá pra anotar vendas, compras e fiado."
+    },
+    {
+     "p": "Ele avisa o cliente quando o aparelho fica pronto?",
+     "r": "Não. O Zymplo lembra você; a mensagem pro cliente é você quem manda."
+    },
+    {
+     "p": "Posso usar por áudio?",
+     "r": "Pode. É só escrever ou mandar áudio no WhatsApp."
+    }
+   ],
+   "cta": "Organizar minha loja"
+  },
+  "en": {
+   "persona": "someone who runs an electronics store",
+   "titulo": "Know which device each customer took and what they owe",
+   "bajada": "For your electronics store: customers, tabs, receipts and invoices over WhatsApp, with no digging through scraps of paper.",
+   "dolores": [
+    {
+     "titulo": "A customer comes back and you can't recall the sale",
+     "texto": "They bring back a dead charger and you have to guess when they bought it and what they paid."
+    },
+    {
+     "titulo": "Accessory tabs slip your mind",
+     "texto": "A keyboard today, headphones tomorrow. By month end nobody is sure who still owes."
+    },
+    {
+     "titulo": "Devices on the counter with no story",
+     "texto": "One laptop left for a check, another ready to go, and the note is on a paper you can't find."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Devices left for repair",
+     "texto": "Coming soon: you'll be able to open a job for each device and see where it stands.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Hugo left a laptop that won't turn on",
+      "zymplo": "This is how it would look: job opened for Hugo, laptop won't turn on, being checked. Flag it for tomorrow?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A card for every customer",
+     "texto": "Details, payments and jobs in one place.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Marina as a new customer",
+      "zymplo": "Done, I opened Marina's card. When you tell me about a sale, I'll keep it there."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices from the chat",
+     "texto": "Ask for the invoice on WhatsApp, in the countries where it's available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the monitor invoice for Sergio",
+      "zymplo": "Here are Sergio's details and the monitor. Should I issue it?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Who owes you",
+     "texto": "Note what each customer owes and what they pay back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bruno took the mouse and pays Friday",
+      "zymplo": "I'll add Bruno's debt. What's the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What you sold and when",
+     "texto": "Each person's payments and jobs, right at hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did Carla get last time",
+      "zymplo": "Carla: a wireless keyboard, paid, and a printer check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "A receipt to share",
+     "texto": "Get the payment receipt and share it by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a receipt for what Hugo paid",
+      "zymplo": "Here's Hugo's receipt. Share it whenever you like."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock of devices and accessories",
+     "texto": "You'll be able to see what's left without counting boxes."
+    },
+    {
+     "titulo": "Serial numbers",
+     "texto": "You'll be able to keep which serial went with each sale."
+    },
+    {
+     "titulo": "Warranties",
+     "texto": "You'll be able to check if a device is still covered."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it keep the store's stock?",
+     "r": "Not from the chat yet. It's on the way. Today you can note sales, purchases and tabs."
+    },
+    {
+     "p": "Does it tell the customer the device is ready?",
+     "r": "No. Zymplo reminds you; you send the message to the customer."
+    },
+    {
+     "p": "Can I use voice notes?",
+     "r": "Yes. Type or send audio on WhatsApp."
+    }
+   ],
+   "cta": "Organize my store"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé qué equipo dejó cada cliente y cuánto te deben",
+  "dolores": [
+   {
+    "titulo": "El cliente vuelve y no sabés qué le vendiste",
+    "texto": "Llega con un cargador que no anda y tenés que adivinar cuándo lo llevó y cuánto pagó."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Anotá que Hugo dejó una notebook que no enciende"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá a Marina como cliente nueva"
+    }
+   },
+   {
+    "texto": "Pedís la factura o nota por WhatsApp, en los países donde está disponible.",
+    "ejemplo": {
+     "persona": "Haceme la factura del monitor para Sergio"
+    }
+   },
+   {
+    "texto": "Anotás lo que queda debiendo cada cliente y lo que va pagando."
+   },
+   {},
+   {
+    "texto": "Generá el recibo del cobro y envialo por WhatsApp o correo.",
+    "ejemplo": {
+     "persona": "Hacé el recibo de lo que pagó Hugo",
+     "zymplo": "Aquí está el recibo de Hugo. Lo podés compartir cuando quieras."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "p": "¿Llevá el stock de la tienda?",
+    "r": "Todavía no desde el chat. Está en camino. Hoy podés anotar ventas, compras y fiados."
+   },
+   {
+    "r": "No. Zymplo te recuerda a vos; el mensaje al cliente lo mandás vos."
+   },
+   {
+    "r": "Sí. Podés escribir o mandar audio por WhatsApp."
+   }
+  ]
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "fiados, recibos y facturas",
+    "fiados y recibos"
+   ]
+  ],
+  "en": [
+   [
+    "tabs, receipts and invoices",
+    "tabs and receipts"
+   ]
+  ]
+ }
+}

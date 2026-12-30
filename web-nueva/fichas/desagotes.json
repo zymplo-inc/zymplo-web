@@ -1,0 +1,426 @@
+{
+ "id": "desagotes",
+ "textos": {
+  "es": {
+   "persona": "destapador",
+   "titulo": "Cañería destapada, trabajo anotado",
+   "bajada": "Destapes, pozos y cámaras: anota urgencias, gasoil y cobros por WhatsApp sin sacarte los guantes más de un minuto.",
+   "dolores": [
+    {
+     "titulo": "Todo es urgente",
+     "texto": "El caño rebalsa en una casa y el restaurante llama a la vez; alguno queda esperando sin saber."
+    },
+    {
+     "titulo": "El camión traga plata",
+     "texto": "Gasoil, descarga y repuestos de la máquina se van y el día parece mejor de lo que fue."
+    },
+    {
+     "titulo": "El pozo que se vuelve a llenar",
+     "texto": "Sabes que van a necesitar vaciar de nuevo, pero la fecha se olvida."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Cola de urgencias",
+     "texto": "Dictas cada llamado con hora y dirección y preguntas qué falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Destape en lo de César a las 3 de la tarde",
+      "zymplo": "Anotado a las 15. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "El próximo vaciado",
+     "texto": "Te recuerdas a ti mismo contactar al cliente cuando toque.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame en junio para llamar a César por el pozo",
+      "zymplo": "¿Qué día de junio te aviso?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que queda del día",
+     "texto": "Ingresos y gastos, incluido el combustible con foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando la foto del gasoil",
+      "zymplo": "Dejo anotado ese gasto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para comercios",
+     "texto": "Para el restaurante o el consorcio que la pide, donde ya está habilitada en tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Emite la factura del restaurante de Paola",
+      "zymplo": "Si tu país está habilitado, reviso los datos contigo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar antes de irte",
+     "texto": "Generas QR Pix o enlace de una deuda anotada y lo envías. Depende del país y de tu cuenta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara el cobro de César",
+      "zymplo": "Con tu cuenta conectada lo preparo para que se lo mandes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Dónde anda el camión, en camino",
+     "texto": "Ver la ubicación del vehículo todavía no está disponible.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "¿Dónde está el camión?",
+      "zymplo": "El seguimiento está en camino. Te muestro los trabajos anotados."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Parte de cada trabajo, en camino",
+     "texto": "La orden con detalle del destape y su cierre aún no está.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cierra el parte de César",
+      "zymplo": "Las órdenes están en camino. Puedo marcar la tarea."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Orden de paradas",
+     "texto": "En camino: armar el recorrido según la zona de cada llamado."
+    },
+    {
+     "titulo": "Pedido de visita",
+     "texto": "En camino: que el cliente solicite día para un mantenimiento."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Atiende al que llama de noche?",
+     "r": "No. Tú respondes; Zymplo te ayuda a anotar y no perder el trabajo."
+    },
+    {
+     "p": "¿Sirve para registrar litros vaciados?",
+     "r": "No como dato especial. Puedes dejarlo escrito en la tarea del trabajo."
+    },
+    {
+     "p": "¿Se puede usar con el camión en marcha parado?",
+     "r": "Sí, mandas un audio por WhatsApp cuando estés detenido."
+    }
+   ],
+   "cta": "Anota tu próximo destape por WhatsApp"
+  },
+  "pt": {
+   "persona": "desentupidor",
+   "titulo": "Cano desentupido, serviço anotado",
+   "bajada": "Desentupimento, fossa e caixa de gordura: anote urgências, diesel e cobranças pelo WhatsApp sem tirar a luva por muito tempo.",
+   "dolores": [
+    {
+     "titulo": "Tudo é urgente",
+     "texto": "Transborda numa casa e o restaurante liga junto; alguém fica esperando sem resposta."
+    },
+    {
+     "titulo": "O caminhão come dinheiro",
+     "texto": "Diesel, descarte e peça da máquina vão embora e o dia parece melhor do que foi."
+    },
+    {
+     "titulo": "A fossa enche de novo",
+     "texto": "Você sabe que vão precisar esvaziar outra vez, mas a data se perde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Fila de urgências",
+     "texto": "Dite cada chamado com hora e endereço e pergunte o que falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Desentupir no César às 3 da tarde",
+      "zymplo": "Anotado às 15. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "O próximo esvaziamento",
+     "texto": "Você se lembra de chamar o cliente quando for a hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa em junho para ligar ao César pela fossa",
+      "zymplo": "Em que dia de junho te aviso?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que sobra do dia",
+     "texto": "Entradas e despesas, inclusive o diesel com foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segue a foto do diesel",
+      "zymplo": "Deixo essa despesa anotada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota para comércios",
+     "texto": "Para o restaurante ou condomínio que pede, onde já está habilitada no seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Emite a nota do restaurante da Paola",
+      "zymplo": "Se seu país estiver habilitado, confiro os dados com você."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobre antes de sair",
+     "texto": "Gere QR Pix ou link de uma dívida anotada e envie. Depende do país e da conta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara a cobrança do César",
+      "zymplo": "Com a conta conectada, preparo para você mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Onde está o caminhão, a caminho",
+     "texto": "Ver a localização do veículo ainda não está disponível.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Cadê o caminhão?",
+      "zymplo": "O rastreamento está a caminho. Te mostro os serviços anotados."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ficha de cada serviço, a caminho",
+     "texto": "A ordem com detalhes do desentupimento e fechamento ainda não está pronta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Fecha a ficha do César",
+      "zymplo": "As ordens estão a caminho. Posso marcar a tarefa."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ordem das paradas",
+     "texto": "A caminho: montar o trajeto pela região de cada chamado."
+    },
+    {
+     "titulo": "Pedido de visita",
+     "texto": "A caminho: o cliente pedir um dia para manutenção."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Atende quem liga de madrugada?",
+     "r": "Não. Quem responde é você; o Zymplo ajuda a anotar e não perder o serviço."
+    },
+    {
+     "p": "Registra os litros retirados?",
+     "r": "Não como campo próprio. Dá para escrever na tarefa do serviço."
+    },
+    {
+     "p": "Posso usar com o caminhão parado?",
+     "r": "Pode, é só mandar um áudio no WhatsApp quando estiver parado."
+    }
+   ],
+   "cta": "Anote o próximo chamado no WhatsApp"
+  },
+  "en": {
+   "persona": "drain cleaner",
+   "titulo": "Pipe cleared, job written down",
+   "bajada": "Blocked drains and septic tanks: log emergencies, diesel and payments on WhatsApp without keeping your gloves off for long.",
+   "dolores": [
+    {
+     "titulo": "Everything is urgent",
+     "texto": "One house overflows while a restaurant calls; someone is left waiting with no word."
+    },
+    {
+     "titulo": "The truck burns money",
+     "texto": "Diesel, dumping fees and machine parts go out, and the day looks better than it was."
+    },
+    {
+     "titulo": "The tank fills again",
+     "texto": "You know they will need pumping again, but the date gets forgotten."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Emergency queue",
+     "texto": "Speak each call with time and address and ask what is left.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Unblock at Cesar's at 3 in the afternoon",
+      "zymplo": "Logged for 3 pm. I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "The next pump-out",
+     "texto": "Remind yourself to contact the client when it is time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "In June remind me to call Cesar about the tank",
+      "zymplo": "Which day in June?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the day leaves",
+     "texto": "Income and costs, fuel included via receipt photo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Here is the diesel receipt",
+      "zymplo": "I will log that expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices for businesses",
+     "texto": "For the restaurant or building that asks, where it is already enabled in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Paola's restaurant",
+      "zymplo": "If your country is enabled, I will check the details with you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Collect before leaving",
+     "texto": "Create a Pix QR or link from a recorded debt and send it. Depends on country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepare Cesar's payment request",
+      "zymplo": "With your account connected, I will set it up for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Truck location, on the way",
+     "texto": "Seeing where the vehicle is is not available yet.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Where is the truck?",
+      "zymplo": "Tracking is on the way. Here are the logged jobs."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Job sheet, on the way",
+     "texto": "Orders with job detail and sign-off are not ready yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Close Cesar's job sheet",
+      "zymplo": "Orders are on the way. I can tick off the task."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stop order",
+     "texto": "On the way: building the route by area of each call."
+    },
+    {
+     "titulo": "Visit requests",
+     "texto": "On the way: clients asking for a maintenance day."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it answer night calls?",
+     "r": "No. You reply; Zymplo helps you note it and not lose the job."
+    },
+    {
+     "p": "Can it record litres pumped?",
+     "r": "Not as its own field. You can write it in the job task."
+    },
+    {
+     "p": "Can I use it while parked in the truck?",
+     "r": "Yes, send a voice note on WhatsApp once you are stopped."
+    }
+   ],
+   "cta": "Log your next blockage on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Destapes, pozos y cámaras: anotá urgencias, gasoil y cobros por WhatsApp sin sacarte los guantes más de un minuto.",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Sabés que van a necesitar vaciar de nuevo, pero la fecha se olvida."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Dictás cada llamado con hora y dirección y preguntás qué falta."
+   },
+   {
+    "texto": "Te ponés un aviso para contactar al cliente cuando toque.",
+    "ejemplo": {
+     "persona": "Avisame en junio para llamar a César por el pozo"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Emití la factura del restaurante de Paola",
+     "zymplo": "Si tu país está habilitado, reviso los datos con vos."
+    }
+   },
+   {
+    "texto": "Generás QR Pix o enlace de una deuda anotada y lo enviás. Depende del país y de tu cuenta conectada.",
+    "ejemplo": {
+     "persona": "Prepará el cobro de César"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cerrá el parte de César"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Vos respondés; Zymplo te ayuda a anotar y no perder el trabajo."
+   },
+   {
+    "r": "No como dato especial. Podés dejarlo escrito en la tarea del trabajo."
+   },
+   {
+    "r": "Sí, mandás un audio por WhatsApp cuando estés detenido."
+   }
+  ],
+  "cta": "Anotá tu próximo destape por WhatsApp"
+ }
+}

@@ -1,0 +1,427 @@
+{
+ "id": "cursos",
+ "textos": {
+  "es": {
+   "persona": "instructor de cursos y talleres",
+   "titulo": "Llena tus talleres sin perder a quien preguntó",
+   "bajada": "Para quien dicta cursos presenciales o en línea: interesados, fechas, inscripciones pagas y costos de cada edición.",
+   "dolores": [
+    {
+     "titulo": "Muchos preguntan, pocos confirman",
+     "texto": "Llega el aviso del curso, escriben veinte personas y respondes a la mitad."
+    },
+    {
+     "titulo": "Inscriptos sin claridad",
+     "texto": "Quién reservó, quién pagó y quién prometió depositar se mezcla con los chats."
+    },
+    {
+     "titulo": "No saber si convino",
+     "texto": "Materiales, salón y publicidad se suman y al final no se sabe qué quedó."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Lista de interesados",
+     "texto": "Cada consulta con su origen, para avisar cuando abras la próxima fecha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Celeste preguntó por el taller de cerámica desde Instagram.",
+      "zymplo": "Sumada a tus interesados, origen Instagram."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Fechas del curso",
+     "texto": "Ediciones, encuentros y ensayos en tu agenda con un audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Taller de fotografía los próximos tres sábados a las diez.",
+      "zymplo": "Anotados los tres sábados a las diez."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Inscripción con enlace",
+     "texto": "Según el país y la cuenta que conectes, mandas el enlace de pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero un enlace para que Celeste pague la seña.",
+      "zymplo": "Con tu cuenta conectada lo preparo para que se lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Quién está inscripto",
+     "texto": "Contacto, curso y pago de cada persona.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Cristian como inscripto en el taller de foto.",
+      "zymplo": "Guardado Cristian, taller de fotografía."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Costos de cada edición",
+     "texto": "Foto de los materiales o del salón y queda anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando el recibo de la arcilla.",
+      "zymplo": "Gasto registrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Balance del mes",
+     "texto": "En la app ves lo cobrado y lo gastado para decidir si repetir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo quedó este mes?",
+      "zymplo": "Te muestro lo cobrado y los gastos; mira los reportes en la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tienda_online",
+     "titulo": "Página para vender tu curso",
+     "texto": "En camino: mostrar tus cursos y recibir inscripciones en línea.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Publica mi taller para que se anoten.",
+      "zymplo": "La venta en línea está en camino. Hoy compartes el enlace de cobro."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Condiciones aceptadas",
+     "texto": "En camino: que cada participante firme reglas y devoluciones.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que Cristian acepte la política de cancelación.",
+      "zymplo": "La firma está en camino. Puedes guardar el texto en tus documentos."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "¿Aloja mis videos del curso?",
+     "r": "No es un aula virtual. Ordena interesados, fechas, pagos y gastos."
+    },
+    {
+     "p": "¿Manda publicidad sola?",
+     "r": "No. Guarda a quienes preguntaron; tú les escribes."
+    },
+    {
+     "p": "¿Puedo cobrar la seña antes?",
+     "r": "Puedes enviar un enlace si tu país y cuenta lo permiten, o anotar el pago que recibas por otro medio."
+    }
+   ],
+   "cta": "Llenar mi próximo taller"
+  },
+  "pt": {
+   "persona": "quem dá cursos e oficinas",
+   "titulo": "Encha suas turmas sem perder quem perguntou",
+   "bajada": "Pra quem dá curso presencial ou online: interessados, datas, inscrições pagas e custo de cada turma.",
+   "dolores": [
+    {
+     "titulo": "Muito pergunta, pouco fecha",
+     "texto": "Sai o anúncio, vinte pessoas escrevem e você responde metade."
+    },
+    {
+     "titulo": "Inscrito sem clareza",
+     "texto": "Quem reservou, quem pagou e quem prometeu depositar se mistura nas conversas."
+    },
+    {
+     "titulo": "Sem saber se valeu",
+     "texto": "Material, sala e divulgação somam, e no fim não dá pra saber o que sobrou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Lista de interessados",
+     "texto": "Cada consulta com a origem, pra avisar quando abrir data nova.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Celeste perguntou sobre a oficina de cerâmica pelo Instagram.",
+      "zymplo": "Entrou nos interessados, origem Instagram."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Datas do curso",
+     "texto": "Turmas, encontros e ensaios na agenda com um áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Oficina de fotografia nos próximos três sábados às dez.",
+      "zymplo": "Anotei os três sábados às dez."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Inscrição por link",
+     "texto": "Conforme o país e a conta conectada, você manda o link de pagamento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero um link pra Celeste pagar o sinal.",
+      "zymplo": "Com sua conta conectada, preparo pra você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Quem está inscrito",
+     "texto": "Contato, curso e pagamento de cada pessoa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Cristian como inscrito na oficina de foto.",
+      "zymplo": "Cristian salvo, oficina de fotografia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Custo de cada turma",
+     "texto": "Foto do material ou da sala e fica anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segue o recibo da argila.",
+      "zymplo": "Despesa registrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Balanço do mês",
+     "texto": "No app você vê o recebido e o gasto pra decidir se repete.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como ficou este mês?",
+      "zymplo": "Te mostro recebimentos e gastos; veja os relatórios no app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tienda_online",
+     "titulo": "Página pra vender o curso",
+     "texto": "Em breve: mostrar seus cursos e receber inscrições online.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Publica minha oficina pra galera se inscrever.",
+      "zymplo": "A venda online está a caminho. Hoje você compartilha o link de cobrança."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Condições aceitas",
+     "texto": "Em breve: cada participante assina regras e reembolso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que o Cristian aceite a política de cancelamento.",
+      "zymplo": "A assinatura está a caminho. Dá pra guardar o texto nos seus documentos."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Ele hospeda os vídeos do curso?",
+     "r": "Não é uma sala de aula online. Organiza interessados, datas, pagamentos e gastos."
+    },
+    {
+     "p": "Manda divulgação sozinho?",
+     "r": "Não. Guarda quem perguntou; quem escreve é você."
+    },
+    {
+     "p": "Dá pra cobrar sinal antes?",
+     "r": "Dá pra mandar um link se seu país e conta permitirem, ou anotar o que receber por outro meio."
+    }
+   ],
+   "cta": "Encher minha próxima turma"
+  },
+  "en": {
+   "persona": "course or workshop instructor",
+   "titulo": "Fill your workshops without losing anyone who asked",
+   "bajada": "For people running in person or online courses: leads, dates, paid sign ups and the cost of each edition.",
+   "dolores": [
+    {
+     "titulo": "Lots ask, few confirm",
+     "texto": "The course is announced, twenty people write and you answer half."
+    },
+    {
+     "titulo": "Unclear sign ups",
+     "texto": "Who reserved, who paid and who promised a transfer gets tangled in chats."
+    },
+    {
+     "titulo": "Not knowing if it paid off",
+     "texto": "Materials, room and ads add up and you never see what was left."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interested list",
+     "texto": "Each enquiry with its source, so you can tell them when a new date opens.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Celeste asked about the pottery workshop via Instagram.",
+      "zymplo": "Added to your leads, source Instagram."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Course dates",
+     "texto": "Editions, sessions and run throughs booked with a voice note.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photography workshop the next three Saturdays at ten.",
+      "zymplo": "All three Saturdays noted at ten."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sign up by link",
+     "texto": "Depending on your country and connected account, send a payment link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want a link so Celeste pays her deposit.",
+      "zymplo": "With your account connected, I'll build it for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Who is enrolled",
+     "texto": "Contact, course and payment for each person.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Cristian as enrolled in the photo workshop.",
+      "zymplo": "Cristian saved, photography workshop."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cost of each run",
+     "texto": "Snap the materials or room slip and it is noted.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sending the clay receipt.",
+      "zymplo": "Expense recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Month's balance",
+     "texto": "In the app, see money in and out and decide whether to repeat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did this month turn out?",
+      "zymplo": "Here is what came in and went out; see the app reports."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tienda_online",
+     "titulo": "Page to sell your course",
+     "texto": "Coming: showcase courses and take sign ups online.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Publish my workshop so people enrol.",
+      "zymplo": "Online selling is coming. Today you share the payment link."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Accepted terms",
+     "texto": "Coming: each participant signs rules and refunds.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Have Cristian accept the cancellation policy.",
+      "zymplo": "Signing is coming. You can keep the text in your documents."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Does it host my course videos?",
+     "r": "It is not an online classroom. It organizes leads, dates, payments and costs."
+    },
+    {
+     "p": "Does it send promotions on its own?",
+     "r": "No. It keeps who asked; you write to them."
+    },
+    {
+     "p": "Can I take a deposit first?",
+     "r": "You can send a link if your country and account allow, or note money received another way."
+    }
+   ],
+   "cta": "Fill my next workshop"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Llega el aviso del curso, escriben veinte personas y respondés a la mitad."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {},
+   {},
+   {
+    "texto": "Según el país y la cuenta que conectes, mandás el enlace de pago."
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá a Cristian como inscripto en el taller de foto."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "Te muestro lo cobrado y los gastos; mirá los reportes en la app."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Publicá mi taller para que se anoten.",
+     "zymplo": "La venta en línea está en camino. Hoy compartís el enlace de cobro."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "La firma está en camino. Podés guardar el texto en tus documentos."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Guarda a quienes preguntaron; vos les escribís."
+   },
+   {
+    "r": "Podés enviar un enlace si tu país y cuenta lo permiten, o anotar el pago que recibas por otro medio."
+   }
+  ]
+ }
+}

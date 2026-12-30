@@ -1,0 +1,446 @@
+{
+ "id": "plomeria",
+ "textos": {
+  "es": {
+   "persona": "plomero",
+   "titulo": "Se rompe un caño, suena el teléfono y no se te pasa nada",
+   "bajada": "Anota visitas, arreglos y cobros por WhatsApp, aunque estés con las manos ocupadas: un audio alcanza.",
+   "dolores": [
+    {
+     "titulo": "Urgencias que desarman el día",
+     "texto": "Entra una pérdida de agua y la visita de la tarde se te olvida."
+    },
+    {
+     "titulo": "«¿Qué fue lo que me cambiaste?»",
+     "texto": "El cliente vuelve meses después y no recuerdas qué pieza pusiste."
+    },
+    {
+     "titulo": "El «después te paso»",
+     "texto": "Arreglaste, te fuiste apurado y ese cobro quedó en el aire."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas sin choques",
+     "texto": "Anota dirección, día y hora. Te avisa antes y preguntas qué hay hoy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mañana a las nueve, pérdida en lo de Carla",
+      "zymplo": "Anotado mañana a las nueve. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que ya le hiciste",
+     "texto": "Mira lo cobrado y lo registrado de ese cliente antes de volver.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué hay registrado de Carla?",
+      "zymplo": "Te muestro sus cobros y lo anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro con QR o enlace",
+     "texto": "De una deuda anotada generas el cobro y lo mandas tú. Según tu país y tu cuenta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el cobro de Pedro por la mochila del baño",
+      "zymplo": "Si tu cuenta lo permite, te paso el QR o enlace para que lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Orden de cada arreglo",
+     "texto": "En camino: orden de trabajo con falla, piezas y estado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre una orden para la cañería de Carla",
+      "zymplo": "Las órdenes están en camino. Por ahora lo anoto como tarea."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Pendientes de pago",
+     "texto": "Pregunta quién te debe y marca lo que cobraste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pedro me pagó",
+      "zymplo": "¿Confirmas que marque su deuda como pagada?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Repuestos y caños comprados",
+     "texto": "Anota lo que sale en la ferretería para saber qué te dejó el trabajo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré un flexible y teflón para Carla",
+      "zymplo": "¿Lo registro como compra de hoy?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto en PDF",
+     "texto": "Estamos preparando el presupuesto para mandar antes de picar la pared.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el presupuesto del cambio de cañería",
+      "zymplo": "Eso está en camino. Por ahora anoto el trabajo con su fecha."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Mantenimientos que vuelven",
+     "texto": "En camino: seguimiento de revisiones de tanques y termos."
+    },
+    {
+     "titulo": "Repuestos en la camioneta",
+     "texto": "Estamos preparando el control de lo que llevas."
+    },
+    {
+     "titulo": "Ruta del día",
+     "texto": "En camino: ordenar las visitas por zona."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Le avisa al cliente que voy en camino?",
+     "r": "No. Los avisos son para ti. Lo de avisar al cliente está en camino."
+    },
+    {
+     "p": "¿Puedo anotar mientras trabajo?",
+     "r": "Sí, con un audio corto cuando tengas un segundo."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y anotas la próxima visita."
+    }
+   ],
+   "cta": "Anota tu próxima visita por WhatsApp"
+  },
+  "pt": {
+   "persona": "encanador",
+   "titulo": "Estourou um cano, o telefone toca e nada passa batido",
+   "bajada": "Anote visitas, consertos e recebimentos no WhatsApp. Com as mãos ocupadas, um áudio resolve.",
+   "dolores": [
+    {
+     "titulo": "Emergência que bagunça o dia",
+     "texto": "Entra um vazamento e a visita da tarde some da cabeça."
+    },
+    {
+     "titulo": "«O que você trocou aqui?»",
+     "texto": "O cliente volta meses depois e você não lembra a peça que colocou."
+    },
+    {
+     "titulo": "O «depois eu te passo»",
+     "texto": "Consertou, saiu correndo e esse recebimento ficou no ar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas sem choque",
+     "texto": "Anote endereço, dia e hora. Receba o aviso antes e pergunte o que tem hoje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Amanhã às nove, vazamento na Carla",
+      "zymplo": "Anotado amanhã às nove. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que você já fez ali",
+     "texto": "Veja o que foi cobrado e registrado daquele cliente antes de voltar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tem registrado da Carla?",
+      "zymplo": "Mostro as cobranças e o que foi anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança com QR Pix ou link",
+     "texto": "De uma dívida anotada você gera a cobrança e envia. Conforme o país e a conta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera a cobrança do Pedro pela caixa acoplada",
+      "zymplo": "Se sua conta permitir, te passo o QR ou link para você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordem de cada conserto",
+     "texto": "A caminho: ordem de serviço com defeito, peças e andamento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre uma ordem para a tubulação da Carla",
+      "zymplo": "As ordens de serviço estão a caminho. Por enquanto anoto como tarefa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Pagamentos pendentes",
+     "texto": "Pergunte quem te deve e marque o que recebeu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Pedro me pagou",
+      "zymplo": "Confirma que marco a dívida dele como paga?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Peças e canos comprados",
+     "texto": "Anote o que sai na loja para saber o que sobrou do serviço.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei um flexível e fita veda rosca para a Carla",
+      "zymplo": "Registro como compra de hoje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento em PDF",
+     "texto": "Estamos preparando o orçamento para mandar antes de quebrar a parede.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o orçamento da troca da tubulação",
+      "zymplo": "Isso está a caminho. Por enquanto anoto o serviço com a data."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Manutenções que voltam",
+     "texto": "A caminho: acompanhamento de revisão de caixa d'água e aquecedor."
+    },
+    {
+     "titulo": "Peças no carro",
+     "texto": "Estamos preparando o controle do que você carrega."
+    },
+    {
+     "titulo": "Rota do dia",
+     "texto": "A caminho: ordenar as visitas por região."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Avisa o cliente que estou a caminho?",
+     "r": "Não. Os avisos são para você. Avisar o cliente está a caminho."
+    },
+    {
+     "p": "Dá para anotar no meio do serviço?",
+     "r": "Dá, com um áudio curto quando tiver um segundo."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande mensagem no WhatsApp e anote a próxima visita."
+    }
+   ],
+   "cta": "Anote sua próxima visita pelo WhatsApp"
+  },
+  "en": {
+   "persona": "plumber",
+   "titulo": "A pipe bursts, the phone rings, and nothing slips",
+   "bajada": "Note visits, repairs and payments on WhatsApp. Hands busy? A short voice message will do.",
+   "dolores": [
+    {
+     "titulo": "Emergencies wreck the day",
+     "texto": "A leak comes in and the afternoon visit drops out of your head."
+    },
+    {
+     "titulo": "What did you replace here?",
+     "texto": "The client calls months later and you cannot recall the part."
+    },
+    {
+     "titulo": "I will send it later",
+     "texto": "You fixed it, rushed off, and that payment was left hanging."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Visits without clashes",
+     "texto": "Note address, day and time. Get an alert and ask what is on today.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tomorrow at nine, leak at Carla's",
+      "zymplo": "Noted tomorrow at nine. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What you already did there",
+     "texto": "Check what was charged and recorded for that client before going back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is on record for Carla?",
+      "zymplo": "Here are her charges and notes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Charge by QR or link",
+     "texto": "From a recorded debt you create the charge and send it. Depends on country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create Pedro's charge for the toilet cistern",
+      "zymplo": "If your account allows it, I give you the QR or link to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "An order per repair",
+     "texto": "On the way: work order with fault, parts and status.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open an order for Carla's pipework",
+      "zymplo": "Work orders are on the way. For now I note it as a task."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Pending payments",
+     "texto": "Ask who owes you and mark what you collected.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pedro paid me",
+      "zymplo": "Confirm I mark his debt as paid?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Parts and pipes bought",
+     "texto": "Note what goes out at the hardware store to see what the job left you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought a flex hose and thread tape for Carla",
+      "zymplo": "Log it as today's purchase?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Quote as PDF",
+     "texto": "We are preparing quotes to send before opening the wall.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build the quote to replace the pipes",
+      "zymplo": "That is on the way. For now I note the job with its date."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Recurring maintenance",
+     "texto": "On the way: follow-up for tank and water heater checks."
+    },
+    {
+     "titulo": "Parts in the van",
+     "texto": "We are preparing tracking for what you carry."
+    },
+    {
+     "titulo": "Route for the day",
+     "texto": "On the way: order visits by area."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it tell the client I am on my way?",
+     "r": "No. Alerts are for you. Client notices are on the way."
+    },
+    {
+     "p": "Can I note things mid-job?",
+     "r": "Yes, with a short voice message when you get a second."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message and note your next visit."
+    }
+   ],
+   "cta": "Note your next visit on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá visitas, arreglos y cobros por WhatsApp, aunque estés con las manos ocupadas: un audio alcanza.",
+  "dolores": [
+   {},
+   {
+    "texto": "El cliente vuelve meses después y no recordás qué pieza pusiste."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá dirección, día y hora. Te avisa antes y preguntás qué hay hoy."
+   },
+   {
+    "texto": "Mirá lo cobrado y lo registrado de ese cliente antes de volver."
+   },
+   {
+    "texto": "De una deuda anotada generás el cobro y lo mandás vos. Según tu país y tu cuenta conectada.",
+    "ejemplo": {
+     "persona": "Generá el cobro de Pedro por la mochila del baño"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí una orden para la cañería de Carla"
+    }
+   },
+   {
+    "texto": "Preguntá quién te debe y marcá lo que cobraste.",
+    "ejemplo": {
+     "zymplo": "¿Confirmás que marque su deuda como pagada?"
+    }
+   },
+   {
+    "texto": "Anotá lo que sale en la ferretería para saber qué te dejó el trabajo."
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá el presupuesto del cambio de cañería"
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "Estamos preparando el control de lo que llevás."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Los avisos son para vos. Lo de avisar al cliente está en camino."
+   },
+   {},
+   {
+    "r": "Escribís por WhatsApp y anotás la próxima visita."
+   }
+  ],
+  "cta": "Anotá tu próxima visita por WhatsApp"
+ }
+}

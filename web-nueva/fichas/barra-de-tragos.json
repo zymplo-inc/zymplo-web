@@ -1,0 +1,469 @@
+{
+ "id": "barra-de-tragos",
+ "textos": {
+  "es": {
+   "persona": "bartender de eventos",
+   "titulo": "Tus noches de barra con fecha, gastos y saldo",
+   "bajada": "Para quien arma barra en bodas y fiestas: cada fecha, lo que gastaste en hielo e insumos y lo que falta cobrar.",
+   "dolores": [
+    {
+     "titulo": "Hielo y frutas a último momento",
+     "texto": "Compras corriendo, guardas tickets en el bolsillo y nunca sumas cuánto costó la noche."
+    },
+    {
+     "titulo": "Saldo al cerrar la barra",
+     "texto": "Termina la fiesta de madrugada y quedan en transferirte mañana."
+    },
+    {
+     "titulo": "Carta que cambia",
+     "texto": "Piden un trago sin alcohol más y otro de autor y lo dicen en un audio."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Noches reservadas",
+     "texto": "Anota fecha, lugar y hora de armado de la barra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda barra para la boda de Sol, sábado desde las 19 en la quinta.",
+      "zymplo": "Guardado: sábado 19 h, barra boda de Sol, quinta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Insumos de la noche",
+     "texto": "Hielo, limones, jarabes: cada compra registrada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré hielo y limones para lo de Sol.",
+      "zymplo": "Registrado: hielo y limones, boda de Sol."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo de la fiesta",
+     "texto": "Anótalo antes de irte y mira quién falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Sol me debe el saldo de la barra.",
+      "zymplo": "¿Lo anoto como cobro pendiente de Sol? Confirma y queda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Quienes vuelven a llamar",
+     "texto": "Salones, parejas y productoras guardados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la productora de Nacho como cliente.",
+      "zymplo": "Productora de Nacho agregada a tus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Preparar la carta",
+     "texto": "Te avisa a ti para infusionar o pedir vasos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el jueves hacer el almíbar de jengibre.",
+      "zymplo": "Anotado para el jueves: almíbar de jengibre."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Balance del mes",
+     "texto": "En la app, cuánto entró y salió para saber qué fiestas convienen.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me quedó este mes?",
+      "zymplo": "En la app ves el resumen de entradas y salidas del mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización por invitados",
+     "texto": "Pronto vas a poder ofrecer paquetes de tragos, horas y vasos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza barra libre para Sol, cuatro horas.",
+      "zymplo": "Así se verá: horas, tragos y personal detallados."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Recetas y costos",
+     "texto": "En camino: la medida de cada trago y lo que consume.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto gin necesito para la boda?",
+      "zymplo": "Pronto vas a poder calcularlo desde tus recetas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos de fecha",
+     "texto": "Más adelante podrán pedir tu barra desde un enlace."
+    },
+    {
+     "titulo": "Tu carta online",
+     "texto": "En camino: una página con tus tragos y paquetes."
+    },
+    {
+     "titulo": "Lo que queda en cajas",
+     "texto": "Vas a poder llevar botellas y vasos disponibles."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula cuánta bebida comprar?",
+     "r": "Todavía no. Hoy registra compras, fechas y cobros."
+    },
+    {
+     "p": "¿Puedo anotar desde la barra?",
+     "r": "Sí, un audio rápido entre tanda y tanda."
+    },
+    {
+     "p": "¿Sirve si trabajo con ayudantes?",
+     "r": "Te organiza a ti; aún no reparte turnos de equipo."
+    }
+   ],
+   "cta": "Ordenar mis noches de barra"
+  },
+  "pt": {
+   "persona": "bartender de eventos",
+   "titulo": "Suas noites de bar com data, gasto e saldo",
+   "bajada": "Pra quem monta bar em casamento e festa: cada data, o que foi em gelo e insumo e o que falta receber.",
+   "dolores": [
+    {
+     "titulo": "Gelo e fruta de última hora",
+     "texto": "Você compra correndo, enfia o cupom no bolso e nunca soma quanto a noite custou."
+    },
+    {
+     "titulo": "Acerto no fim do bar",
+     "texto": "A festa acaba de madrugada e ficam de fazer o pix amanhã."
+    },
+    {
+     "titulo": "Carta que muda",
+     "texto": "Pedem mais um drink sem álcool e um autoral, tudo num áudio."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Noites reservadas",
+     "texto": "Anote data, local e hora de montar o bar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca bar no casamento da Sol, sábado a partir das 19h na chácara.",
+      "zymplo": "Guardado: sábado 19h, bar do casamento da Sol, chácara."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Insumos da noite",
+     "texto": "Gelo, limão, xarope: cada compra registrada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei gelo e limão pro casamento da Sol.",
+      "zymplo": "Registrado: gelo e limão, casamento da Sol."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo da festa",
+     "texto": "Anote antes de ir embora e veja quem falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Sol me deve o restante do bar.",
+      "zymplo": "Lanço como valor pendente da Sol? Confirma que eu salvo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Quem chama de novo",
+     "texto": "Salões, casais e produtoras guardados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a produtora do Nando como cliente.",
+      "zymplo": "Produtora do Nando adicionada aos seus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Preparar a carta",
+     "texto": "Ele avisa você pra fazer infusão ou pedir copos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra quinta de fazer o xarope de gengibre.",
+      "zymplo": "Anotado pra quinta: xarope de gengibre."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Fechamento do mês",
+     "texto": "No app, o que entrou e saiu pra saber quais festas valem a pena.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto sobrou pra mim este mês?",
+      "zymplo": "No app você vê o resumo de entradas e saídas do mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento por convidado",
+     "texto": "Em breve vai dar pra oferecer pacotes de drinks, horas e copos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orça open bar pra Sol, quatro horas.",
+      "zymplo": "Vai ficar assim: horas, drinks e equipe detalhados."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Receita e custo",
+     "texto": "Vem aí: a dose de cada drink e o que consome.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto gim preciso pro casamento?",
+      "zymplo": "Em breve você calcula pelas suas receitas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedido de data",
+     "texto": "Mais pra frente vão poder pedir seu bar por um link."
+    },
+    {
+     "titulo": "Sua carta online",
+     "texto": "Vem aí: uma página com drinks e pacotes."
+    },
+    {
+     "titulo": "O que sobrou nas caixas",
+     "texto": "Vai dar pra controlar garrafas e copos disponíveis."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele calcula quanto de bebida comprar?",
+     "r": "Ainda não. Hoje registra compras, datas e recebimentos."
+    },
+    {
+     "p": "Posso anotar de trás do balcão?",
+     "r": "Sim, um áudio rápido entre um drink e outro."
+    },
+    {
+     "p": "Serve se eu trabalho com ajudantes?",
+     "r": "Organiza o seu lado; ainda não divide escala de equipe."
+    }
+   ],
+   "cta": "Organizar minhas noites de bar"
+  },
+  "en": {
+   "persona": "event bartender",
+   "titulo": "Your bar nights with date, costs and balance",
+   "bajada": "For people who run a bar at weddings and parties: each date, what went on ice and supplies, and what's still owed.",
+   "dolores": [
+    {
+     "titulo": "Last-minute ice and fruit",
+     "texto": "You dash to buy, stuff receipts in a pocket and never total the night."
+    },
+    {
+     "titulo": "Settling at closing time",
+     "texto": "The party ends at dawn and they promise to transfer tomorrow."
+    },
+    {
+     "titulo": "A menu that keeps moving",
+     "texto": "One more alcohol-free drink and a signature, all in a voice note."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Booked nights",
+     "texto": "Note date, venue and bar setup time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book the bar for Sol's wedding, Saturday from 7 pm at the farmhouse.",
+      "zymplo": "Saved: Saturday 7 pm, Sol's wedding bar, farmhouse."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "The night's supplies",
+     "texto": "Ice, limes, syrups: each purchase recorded.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought ice and limes for Sol's.",
+      "zymplo": "Recorded: ice and limes, Sol's wedding."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Party balance",
+     "texto": "Note it before you leave and check who's left.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Sol owes me the bar balance.",
+      "zymplo": "Record it as pending from Sol? Confirm and it's saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Repeat callers",
+     "texto": "Venues, couples and agencies kept.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Nate's agency as a client.",
+      "zymplo": "Nate's agency added to your clients."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Prep the menu",
+     "texto": "A nudge for you to make infusions or order glasses.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Thursday to make the ginger syrup.",
+      "zymplo": "Noted for Thursday: ginger syrup."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Monthly balance",
+     "texto": "In the app, money in and out to see which parties pay off.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I keep this month?",
+      "zymplo": "The app shows your income and costs for the month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Quotes by guest count",
+     "texto": "Soon you'll be able to offer drink, hour and glassware packages.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote an open bar for Sol, four hours.",
+      "zymplo": "This is how it will look: hours, drinks and staff itemised."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Recipes and costs",
+     "texto": "Coming soon: the measure of each drink and what it uses.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much gin for the wedding?",
+      "zymplo": "Soon you'll work it out from your recipes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Date requests",
+     "texto": "Later, people will be able to ask for your bar from a link."
+    },
+    {
+     "titulo": "Your menu online",
+     "texto": "Coming soon: a page with drinks and packages."
+    },
+    {
+     "titulo": "What's left in the crates",
+     "texto": "You'll be able to track bottles and glasses."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work out how much drink to buy?",
+     "r": "Not yet. Today it records purchases, dates and payments."
+    },
+    {
+     "p": "Can I log from behind the bar?",
+     "r": "Yes, a quick voice note between rounds."
+    },
+    {
+     "p": "What if I work with helpers?",
+     "r": "It organises your side; team shifts aren't covered yet."
+    }
+   ],
+   "cta": "Sort my bar nights"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Comprás corriendo, guardás tickets en el bolsillo y nunca sumás cuánto costó la noche."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá fecha, lugar y hora de armado de la barra.",
+    "ejemplo": {
+     "persona": "Agendá barra para la boda de Sol, sábado desde las 19 en la quinta."
+    }
+   },
+   {},
+   {
+    "texto": "Anótalo antes de irte y mirá quién falta.",
+    "ejemplo": {
+     "persona": "Anotá que Sol me debe el saldo de la barra.",
+     "zymplo": "¿Lo anoto como cobro pendiente de Sol? Confirmá y queda."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá la productora de Nacho como cliente."
+    }
+   },
+   {
+    "texto": "Te avisa a vos para infusionar o pedir vasos.",
+    "ejemplo": {
+     "persona": "Recordame el jueves hacer el almíbar de jengibre."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cotizá barra libre para Sol, cuatro horas."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Te organiza a vos; aún no reparte turnos de equipo."
+   }
+  ]
+ }
+}

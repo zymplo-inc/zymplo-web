@@ -1,0 +1,469 @@
+{
+ "id": "gestoria",
+ "textos": {
+  "es": {
+   "persona": "gestor",
+   "titulo": "Cada trámite con su fecha, su cliente y su pago anotado",
+   "bajada": "Transferencias, licencias, habilitaciones: anota en qué quedó cada gestión y quién te debe, desde la fila o la oficina.",
+   "dolores": [
+    {
+     "titulo": "Muchos trámites abiertos",
+     "texto": "Uno espera turno, otro un papel, otro una firma. Hay que acordarse de todos."
+    },
+    {
+     "titulo": "Adelantas tasas de tu bolsillo",
+     "texto": "Pagas en ventanilla por el cliente y después cuesta saber si te devolvió."
+    },
+    {
+     "titulo": "¿En qué quedó lo mío?",
+     "texto": "El cliente pregunta y tienes que reconstruir la historia en el momento."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Tasas adelantadas",
+     "texto": "Anotas lo que pagaste por un cliente y quedó debiéndote.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pagué las tasas de Hugo, me las debe",
+      "zymplo": "¿Lo anoto como deuda de Hugo? Pásame el monto y confirmo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Renovaciones que vuelven",
+     "texto": "Te avisas a ti mismo antes de una renovación, o cada semana para revisar trámites abiertos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cada lunes revisar los trámites abiertos",
+      "zymplo": "Hecho. Cada lunes te aviso para revisarlos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Datos sin volver a pedir",
+     "texto": "Guardas a cada cliente con sus datos para el próximo trámite.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Teresa como cliente nueva",
+      "zymplo": "Guardada Teresa. Dime los datos que quieras sumar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Turnos en oficinas",
+     "texto": "Anotas cada turno con fecha y hora y te avisa antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Turno de registro para Hugo el jueves a las 8",
+      "zymplo": "Anotado: jueves a las 8, registro de Hugo. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién falta pagar",
+     "texto": "Ves lo pendiente y lo vencido y marcas lo pagado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Teresa ya me pagó",
+      "zymplo": "¿Marco como pagada la deuda de Teresa? Confírmame."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo tuyo y lo de las tasas",
+     "texto": "Una foto del comprobante deja anotado el gasto y ves cuánto entró y salió en el mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando la foto del pago en ventanilla",
+      "zymplo": "Leo el comprobante y dejo anotado el gasto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Firma de autorizaciones",
+     "texto": "Estamos preparando la firma de autorizaciones desde el celular.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda la autorización para que Hugo la firme",
+      "zymplo": "La firma está en camino. Por ahora te recuerdo pedírsela."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "portal_cliente",
+     "titulo": "El cliente ve su avance",
+     "texto": "Estará un espacio para que siga su trámite sin llamarte.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que Teresa vea en qué va su trámite",
+      "zymplo": "Eso está en camino. Por ahora anoto el avance como tarea para que se lo cuentes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Conexión con otras herramientas",
+     "texto": "En camino, para no cargar los datos dos veces."
+    },
+    {
+     "titulo": "Cuentas más completas",
+     "texto": "En camino, libros y plan de cuentas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Consulta multas o deudas del vehículo?",
+     "r": "No, todavía no consulta registros. Anotas lo que averiguas y lo que falta."
+    },
+    {
+     "p": "¿Le avisa al cliente cuando sale el trámite?",
+     "r": "No le escribe solo. El aviso es para ti y tú le cuentas."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Le escribes por WhatsApp el primer trámite pendiente."
+    }
+   ],
+   "cta": "Anota tu primer trámite"
+  },
+  "pt": {
+   "persona": "despachante",
+   "titulo": "Cada serviço com data, cliente e pagamento anotados",
+   "bajada": "Transferência, licenciamento, habilitação: anote como ficou cada processo e quem deve, da fila ou do escritório.",
+   "dolores": [
+    {
+     "titulo": "Muito processo aberto",
+     "texto": "Um espera horário, outro um papel, outro a assinatura. Tem que lembrar de todos."
+    },
+    {
+     "titulo": "Taxa paga do seu bolso",
+     "texto": "Você paga no guichê pelo cliente e depois fica difícil saber se ele devolveu."
+    },
+    {
+     "titulo": "E o meu, como está?",
+     "texto": "O cliente pergunta e você precisa reconstruir a história na hora."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Taxas adiantadas",
+     "texto": "Anote o que você pagou pelo cliente e ele ficou devendo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paguei as taxas do Hugo, ele me deve",
+      "zymplo": "Anoto como dívida do Hugo? Me passa o valor e confirmo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Renovações que voltam",
+     "texto": "Receba avisos antes de uma renovação, ou toda semana para revisar os processos abertos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra toda segunda de olhar os processos abertos",
+      "zymplo": "Feito. Toda segunda eu aviso você."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Sem pedir o dado de novo",
+     "texto": "Guarde cada cliente com os dados para o próximo serviço.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Teresa como cliente nova",
+      "zymplo": "Teresa salva. Me diga os dados que quiser incluir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Horários em repartição",
+     "texto": "Anote cada atendimento marcado com data e hora e receba o aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vistoria do Hugo quinta às 8",
+      "zymplo": "Anotado: quinta às 8, vistoria do Hugo. Aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem falta pagar",
+     "texto": "Veja o que está em aberto e vencido e marque o que foi pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Teresa já me pagou",
+      "zymplo": "Marco a dívida da Teresa como paga? Confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O seu e o das taxas",
+     "texto": "Uma foto do comprovante já anota o gasto e você vê o que entrou e saiu no mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segue a foto do pagamento no guichê",
+      "zymplo": "Leio o comprovante e deixo o gasto anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Assinatura de autorizações",
+     "texto": "Estamos preparando a assinatura de autorizações pelo celular.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda a procuração para o Hugo assinar",
+      "zymplo": "A assinatura está a caminho. Por enquanto lembro você de pedir."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "portal_cliente",
+     "titulo": "O cliente acompanha",
+     "texto": "Vai ter um espaço para ele seguir o processo sem ligar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Deixa a Teresa ver como está o processo dela",
+      "zymplo": "Isso está a caminho. Por enquanto anoto o andamento como tarefa para você contar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Conexão com outras ferramentas",
+     "texto": "A caminho, para não digitar tudo duas vezes."
+    },
+    {
+     "titulo": "Contas mais completas",
+     "texto": "A caminho, livros e plano de contas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele consulta multas e débitos do veículo?",
+     "r": "Não, ainda não consulta registros. Você anota o que descobriu e o que falta."
+    },
+    {
+     "p": "Ele avisa o cliente quando o documento sai?",
+     "r": "Não escreve sozinho. O aviso é para você, que repassa."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande no WhatsApp o primeiro processo pendente."
+    }
+   ],
+   "cta": "Anote seu primeiro processo"
+  },
+  "en": {
+   "persona": "paperwork agent",
+   "titulo": "Every errand with its date, client and payment noted",
+   "bajada": "Transfers, licences, permits: note where each file stands and who owes you, from the queue or your desk.",
+   "dolores": [
+    {
+     "titulo": "So many open files",
+     "texto": "One awaits an appointment, another a paper, another a signature. You must remember all."
+    },
+    {
+     "titulo": "Fees paid out of pocket",
+     "texto": "You pay at the counter for a client and later it is hard to know if they paid you back."
+    },
+    {
+     "titulo": "Where is mine?",
+     "texto": "A client asks and you have to rebuild the story on the spot."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fees you advanced",
+     "texto": "Write down what you paid for a client and they still owe you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I paid Hugo's fees, he owes me",
+      "zymplo": "Record it as Hugo's debt? Give me the amount and I will confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Renewals that come back",
+     "texto": "Remind yourself ahead of a renewal, or weekly to review open files.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me every Monday to check open files",
+      "zymplo": "Done. I will remind you every Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "No asking twice",
+     "texto": "Save each client with their details for the next errand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Teresa as a new client",
+      "zymplo": "Teresa is saved. Tell me any details to add."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Office appointments",
+     "texto": "Note each appointment with date and time and get a reminder.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hugo's registry appointment Thursday at 8",
+      "zymplo": "Noted: Thursday at 8, Hugo at the registry. I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who still has to pay",
+     "texto": "See what is pending or overdue and mark what was paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Teresa has paid me",
+      "zymplo": "Shall I mark Teresa's debt as paid? Please confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Your money and the fees",
+     "texto": "A photo of the slip records the expense, and you see what came in and went out this month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Here is a photo of the counter payment",
+      "zymplo": "I will read the slip and record the expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Signing authorisations",
+     "texto": "We are preparing authorisation signing from the phone.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send the authorisation for Hugo to sign",
+      "zymplo": "Signing is on the way. For now I will remind you to ask him."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "portal_cliente",
+     "titulo": "Clients follow progress",
+     "texto": "A space is coming so they can follow their file without calling.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Let Teresa see where her file is",
+      "zymplo": "That is on the way. For now I will note the progress as a task for you to share."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Links with other tools",
+     "texto": "On the way, so you do not enter data twice."
+    },
+    {
+     "titulo": "Fuller accounts",
+     "texto": "On the way, ledgers and a chart of accounts."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it look up vehicle fines or debts?",
+     "r": "No, it does not query registries yet. You note what you found and what is missing."
+    },
+    {
+     "p": "Does it tell the client when the paper is ready?",
+     "r": "It does not write to them on its own. The reminder is for you to pass on."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send your first pending errand on WhatsApp."
+    }
+   ],
+   "cta": "Note your first errand"
+  }
+ },
+ "voseo": {
+  "bajada": "Transferencias, licencias, habilitaciones: anotá en qué quedó cada gestión y quién te debe, desde la fila o la oficina.",
+  "dolores": [
+   {},
+   {
+    "titulo": "Adelantás tasas de tu bolsillo",
+    "texto": "Pagás en ventanilla por el cliente y después cuesta saber si te devolvió."
+   },
+   {
+    "texto": "El cliente pregunta y tenés que reconstruir la historia en el momento."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotás lo que pagaste por un cliente y quedó debiéndote.",
+    "ejemplo": {
+     "zymplo": "¿Lo anoto como deuda de Hugo? Pasame el monto y confirmo."
+    }
+   },
+   {
+    "texto": "Te avisás a vos mismo antes de una renovación, o cada semana para revisar trámites abiertos.",
+    "ejemplo": {
+     "persona": "Recordame cada lunes revisar los trámites abiertos"
+    }
+   },
+   {
+    "texto": "Guardás a cada cliente con sus datos para el próximo trámite.",
+    "ejemplo": {
+     "persona": "Guardá a Teresa como cliente nueva",
+     "zymplo": "Guardada Teresa. Decime los datos que quieras sumar."
+    }
+   },
+   {
+    "texto": "Anotás cada turno con fecha y hora y te avisa antes."
+   },
+   {
+    "texto": "Ves lo pendiente y lo vencido y marcás lo pagado.",
+    "ejemplo": {
+     "zymplo": "¿Marco como pagada la deuda de Teresa? Confirmame."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Mandá la autorización para que Hugo la firme"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No, todavía no consulta registros. Anotás lo que averiguás y lo que falta."
+   },
+   {
+    "r": "No le escribe solo. El aviso es para vos y vos le contás."
+   },
+   {
+    "r": "Le escribís por WhatsApp el primer trámite pendiente."
+   }
+  ],
+  "cta": "Anotá tu primer trámite"
+ }
+}

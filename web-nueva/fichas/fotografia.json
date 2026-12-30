@@ -1,0 +1,445 @@
+{
+ "id": "fotografia",
+ "textos": {
+  "es": {
+   "persona": "fotógrafa o fotógrafo",
+   "titulo": "Tus sesiones con fecha y sus saldos a la vista",
+   "bajada": "Para quien vive de la cámara: fechas, señas y entregas pendientes anotadas por WhatsApp, sin revolver chats el domingo a la noche.",
+   "dolores": [
+    {
+     "titulo": "La fecha que se pisa",
+     "texto": "Confirmas una boda desde el celular y después descubres que ya había un bautizo ese día."
+    },
+    {
+     "titulo": "Saldos que quedan colgando",
+     "texto": "Entregaste la galería y el resto del pago se perdió entre audios y stickers."
+    },
+    {
+     "titulo": "Edición sin orden",
+     "texto": "Tres sesiones para retocar y nadie te recuerda cuál prometiste primero."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Sesiones y bodas anotadas",
+     "texto": "Dicta la fecha apenas la cierras, aunque estés saliendo de una cobertura.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda la boda de Carla y Nico, sábado 14 a las 17, iglesia del centro.",
+      "zymplo": "Listo, quedó en tu agenda: sábado 14, 17 h, boda de Carla y Nico. ¿Que te avise el día antes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos de entrega",
+     "texto": "Anota lo que falta cobrar de cada sesión y pregunta cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe de las sesiones?",
+      "zymplo": "Pendientes: Carla, saldo de la boda. Julián, saldo del book. ¿Quieres marcar alguno como pagado?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Fechas de entrega",
+     "texto": "Un aviso para ti cuando toca mandar el material prometido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el viernes entregar las fotos de la comunión de Mateo.",
+      "zymplo": "Anotado. El viernes te aviso: entregar fotos de la comunión de Mateo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Cola de edición",
+     "texto": "Lo que falta retocar, seleccionar o imprimir, en una lista que manejas hablando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Suma tarea: seleccionar fotos del cumple de Sofi.",
+      "zymplo": "Tarea anotada: seleccionar fotos del cumple de Sofi."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entra y lo que gastas en equipo",
+     "texto": "Manda la foto del comprobante del lente alquilado o del álbum impreso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gasté en la impresión del álbum de Carla, te mando la foto.",
+      "zymplo": "Recibido. Lo cargo como gasto en impresión. ¿Confirmas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propuestas para bodas y eventos",
+     "texto": "Pronto vas a poder armar la propuesta con horas de cobertura y entregables desde un audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma la propuesta para la boda de Lucía con álbum incluido.",
+      "zymplo": "Así se verá: un borrador con cobertura, álbum y fecha, para que lo revises antes de mandarlo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato y uso de imagen",
+     "texto": "En camino: vas a poder mandar el contrato para firmar antes de reservar la fecha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito el contrato de la sesión de Pablo para firmar.",
+      "zymplo": "Pronto vas a poder enviarlo y ver cuándo quedó firmado."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Tu portafolio con enlace",
+     "texto": "Pronto vas a tener una página para mostrar tus trabajos a quien pregunta."
+    },
+    {
+     "titulo": "Venta de copias y álbumes",
+     "texto": "En camino: que la familia elija las copias que quiere desde un enlace."
+    },
+    {
+     "titulo": "Reserva de sesiones",
+     "texto": "Más adelante podrán pedir su horario de estudio sin escribirte diez veces."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Tengo que instalar algo para probar con mi próxima sesión?",
+     "r": "No. Escribe por WhatsApp y dicta la fecha. Algunas cosas, como armar el recibo, están en la app."
+    },
+    {
+     "p": "¿Zymplo les escribe a mis clientes?",
+     "r": "No. Los avisos te llegan a ti; tú decides qué decirle a cada familia y cuándo."
+    },
+    {
+     "p": "¿Si anoto una seña ya queda cobrada en algún lado?",
+     "r": "Queda registrada en tus cuentas después de que la confirmes. El dinero lo recibes por donde siempre."
+    }
+   ],
+   "cta": "Quiero ordenar mis sesiones"
+  },
+  "pt": {
+   "persona": "fotógrafa ou fotógrafo",
+   "titulo": "Seus ensaios com data marcada e os saldos à vista",
+   "bajada": "Pra quem vive da câmera: datas, sinais e entregas pendentes anotados pelo WhatsApp, sem caçar conversa no domingo à noite.",
+   "dolores": [
+    {
+     "titulo": "Data em cima de data",
+     "texto": "Você fecha um casamento pelo celular e depois percebe que já tinha um batizado no mesmo dia."
+    },
+    {
+     "titulo": "Saldo que fica pra trás",
+     "texto": "A galeria foi entregue e o restante do pagamento sumiu entre áudios e figurinhas."
+    },
+    {
+     "titulo": "Edição sem fila",
+     "texto": "Três ensaios pra tratar e nada lembrando qual você prometeu primeiro."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Ensaios e casamentos anotados",
+     "texto": "Fale a data assim que fechar, mesmo saindo de uma cobertura.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca o casamento da Carla e do Nico, sábado 14 às 17h, na igreja do centro.",
+      "zymplo": "Pronto, está na sua agenda: sábado 14, 17h, casamento da Carla e do Nico. Quer que eu te avise na véspera?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos de entrega",
+     "texto": "Anote o que falta receber de cada ensaio e pergunte quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá me devendo dos ensaios?",
+      "zymplo": "Pendentes: Carla, saldo do casamento. Julián, saldo do book. Quer marcar algum como pago?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Prazos de entrega",
+     "texto": "Um aviso pra você na hora de mandar o material prometido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra sexta de entregar as fotos da primeira comunhão do Mateus.",
+      "zymplo": "Anotado. Sexta eu te aviso: entregar as fotos do Mateus."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Fila de edição",
+     "texto": "O que falta selecionar, tratar ou mandar pra gráfica, numa lista que você controla falando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloca tarefa: selecionar as fotos do aniversário da Sofia.",
+      "zymplo": "Tarefa anotada: selecionar as fotos do aniversário da Sofia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que entra e o que vai pro equipamento",
+     "texto": "Mande a foto do comprovante da lente alugada ou do álbum impresso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paguei a impressão do álbum da Carla, segue a foto.",
+      "zymplo": "Recebi. Lanço como gasto de impressão. Confirma?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propostas de casamento e evento",
+     "texto": "Em breve você vai montar a proposta com horas de cobertura e entregas a partir de um áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a proposta do casamento da Luciana com álbum.",
+      "zymplo": "Vai ficar assim: um rascunho com cobertura, álbum e data, pra você conferir antes de enviar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato e uso de imagem",
+     "texto": "Vem aí: mandar o contrato pra assinar antes de segurar a data.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso do contrato do ensaio do Paulo pra assinar.",
+      "zymplo": "Em breve vai dar pra enviar e ver quando foi assinado."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Portfólio com link",
+     "texto": "Em breve você vai ter uma página pra mostrar seus trabalhos a quem pergunta."
+    },
+    {
+     "titulo": "Venda de cópias e álbuns",
+     "texto": "Vem aí: a família escolher as cópias que quer por um link."
+    },
+    {
+     "titulo": "Reserva de ensaio",
+     "texto": "Mais pra frente vão poder pedir o horário do estúdio sem dez mensagens."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Preciso instalar algo pra testar com meu próximo ensaio?",
+     "r": "Não. Manda no WhatsApp a data. Algumas coisas, como o recibo, ficam no app."
+    },
+    {
+     "p": "O Zymplo manda mensagem pros meus clientes?",
+     "r": "Não. Os avisos chegam pra você, e você decide o que falar com cada família."
+    },
+    {
+     "p": "Se eu anotar um sinal, ele é cobrado por aí?",
+     "r": "Não. Ele fica registrado nas suas contas depois que você confirma. O dinheiro você recebe como sempre."
+    }
+   ],
+   "cta": "Quero organizar meus ensaios"
+  },
+  "en": {
+   "persona": "photographer",
+   "titulo": "Every shoot on the calendar, every balance in sight",
+   "bajada": "For people who live behind the camera: dates, deposits and pending deliveries noted on WhatsApp, with no Sunday-night chat digging.",
+   "dolores": [
+    {
+     "titulo": "Double-booked dates",
+     "texto": "You say yes to a wedding from your phone and later find a christening on the same day."
+    },
+    {
+     "titulo": "Balances left hanging",
+     "texto": "The gallery went out and the rest of the payment got lost among voice notes."
+    },
+    {
+     "titulo": "Editing with no queue",
+     "texto": "Three shoots to retouch and nothing telling you which one you promised first."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Shoots and weddings on record",
+     "texto": "Say the date as soon as you agree it, even while packing up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book Carla and Nico's wedding, Saturday the 14th at 5 pm, downtown church.",
+      "zymplo": "Done: Saturday the 14th, 5 pm, Carla and Nico's wedding. Want a heads-up the day before?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Delivery balances",
+     "texto": "Note what is still owed on each shoot and ask any time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who still owes me for shoots?",
+      "zymplo": "Pending: Carla, wedding balance. Julian, portfolio balance. Mark any as paid?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Delivery deadlines",
+     "texto": "A nudge for you when promised photos are due.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Friday to deliver Mateo's communion photos.",
+      "zymplo": "Noted. Friday I'll remind you: deliver Mateo's photos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Editing queue",
+     "texto": "Culling, retouching and print orders in a list you run by talking.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add task: pick the shots from Sofia's birthday.",
+      "zymplo": "Task added: pick the shots from Sofia's birthday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in, gear money out",
+     "texto": "Send a photo of the lens rental or album printing receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paid for Carla's album printing, here's the receipt.",
+      "zymplo": "Got it. I'll log it as printing. Confirm?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Wedding and event quotes",
+     "texto": "Soon you'll be able to build a quote with coverage hours and deliverables from a voice note.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Draft Lucy's wedding quote with an album.",
+      "zymplo": "This is how it will look: a draft with coverage, album and date for you to check first."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contract and image release",
+     "texto": "Coming soon: send the contract for signing before you hold the date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need Paul's session contract signed.",
+      "zymplo": "Soon you'll be able to send it and see when it's signed."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "A portfolio link",
+     "texto": "Soon you'll have a page to show your work to anyone who asks."
+    },
+    {
+     "titulo": "Prints and albums for sale",
+     "texto": "Coming soon: families picking the prints they want from a link."
+    },
+    {
+     "titulo": "Session booking",
+     "texto": "Later on, clients will be able to request a studio slot without ten messages."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Do I need to install anything to try it with my next shoot?",
+     "r": "No. Message us on WhatsApp with the date. Some things, like receipts, live in the app."
+    },
+    {
+     "p": "Does Zymplo message my clients?",
+     "r": "No. Reminders come to you, and you decide what to tell each family."
+    },
+    {
+     "p": "If I note a deposit, is it charged somewhere?",
+     "r": "No. It is recorded in your books after you confirm. You get paid the way you always do."
+    }
+   ],
+   "cta": "Organize my shoots"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Confirmás una boda desde el celular y después descubrís que ya había un bautizo ese día."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Dictá la fecha apenas la cerrás, aunque estés saliendo de una cobertura.",
+    "ejemplo": {
+     "persona": "Agendá la boda de Carla y Nico, sábado 14 a las 17, iglesia del centro."
+    }
+   },
+   {
+    "texto": "Anotá lo que falta cobrar de cada sesión y preguntá cuando quieras.",
+    "ejemplo": {
+     "zymplo": "Pendientes: Carla, saldo de la boda. Julián, saldo del book. ¿Querés marcar alguno como pagado?"
+    }
+   },
+   {
+    "texto": "Un aviso para vos cuando toca mandar el material prometido.",
+    "ejemplo": {
+     "persona": "Recordame el viernes entregar las fotos de la comunión de Mateo."
+    }
+   },
+   {
+    "texto": "Lo que falta retocar, seleccionar o imprimir, en una lista que manejás hablando.",
+    "ejemplo": {
+     "persona": "Sumá tarea: seleccionar fotos del cumple de Sofi."
+    }
+   },
+   {
+    "titulo": "Lo que entra y lo que gastás en equipo",
+    "texto": "Mandá la foto del comprobante del lente alquilado o del álbum impreso.",
+    "ejemplo": {
+     "zymplo": "Recibido. Lo cargo como gasto en impresión. ¿Confirmás?"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá la propuesta para la boda de Lucía con álbum incluido."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Escribí por WhatsApp y dictá la fecha. Algunas cosas, como armar el recibo, están en la app."
+   },
+   {
+    "r": "No. Los avisos te llegan a vos; vos decidís qué decirle a cada familia y cuándo."
+   },
+   {
+    "r": "Queda registrada en tus cuentas después de que la confirmes. El dinero lo recibís por donde siempre."
+   }
+  ]
+ }
+}

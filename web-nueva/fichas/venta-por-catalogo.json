@@ -1,0 +1,432 @@
+{
+ "id": "venta-por-catalogo",
+ "textos": {
+  "es": {
+   "persona": "quien vende por catálogo",
+   "titulo": "Cobra todo lo de la campaña antes de tu próximo pago",
+   "bajada": "Para quien vende por catálogo: quién te debe, entregas y fechas de cierre ordenadas en tu WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Pagas el pedido antes de cobrar",
+     "texto": "Llega la caja, tienes que pagar la campaña y varias clientas todavía no te dieron nada."
+    },
+    {
+     "titulo": "El pedido perdido entre audios",
+     "texto": "Alguien pidió un labial en un grupo y te enteraste cuando ya habías cerrado."
+    },
+    {
+     "titulo": "Entregas que se amontonan",
+     "texto": "Una en la oficina, otra en la escuela, otra en casa de tu tía, y alguna se te pasa."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Cuánto debe cada clienta",
+     "texto": "Anota lo que llevó y lo que va pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Vero llevó el perfume y paga a fin de mes",
+      "zymplo": "Anoto la deuda de Vero. ¿Cuál es el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién está atrasada",
+     "texto": "Te muestra lo vencido y te avisa a ti; tú le escribes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quién me falta cobrar de esta campaña",
+      "zymplo": "Faltan Vero, Celia y Mónica. Lo de Celia ya venció."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas en agenda",
+     "texto": "Agenda cada entrega y te lo recuerda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame la entrega de Celia el jueves en la tarde",
+      "zymplo": "Anotado: entrega de Celia el jueves. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus clientas y sus gustos",
+     "texto": "Ficha con lo que compra cada una.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Mónica siempre pide la crema de manos",
+      "zymplo": "Guardado en la ficha de Mónica."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro para compartir",
+     "texto": "Crea un cobro por Pix o enlace según tu país y la cuenta conectada, y compártelo tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el cobro de Vero",
+      "zymplo": "Listo el cobro de Vero. Compártelo cuando quieras."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "El cierre de campaña",
+     "texto": "Recordatorios para ti, también repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cerrar el pedido todos los lunes",
+      "zymplo": "Hecho. Cada lunes te lo recuerdo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pedidos de tus clientas",
+     "texto": "En camino: vas a poder juntar los pedidos antes de cerrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Qué pidieron para esta campaña",
+      "zymplo": "Así se vería: la lista de pedidos por clienta, para revisar antes de enviar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Catálogo en internet",
+     "texto": "Vas a poder compartir tus productos en una página."
+    },
+    {
+     "titulo": "Stock",
+     "texto": "Vas a poder saber qué te sobró de campañas anteriores."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Les cobra a mis clientas por mí?",
+     "r": "No. Te dice quién debe y te avisa a ti; el mensaje lo mandas tú."
+    },
+    {
+     "p": "¿Arma el pedido de la campaña?",
+     "r": "Todavía no. Está en camino. Hoy anotas deudas, entregas y clientas."
+    },
+    {
+     "p": "¿Funciona si vendo a la salida del trabajo?",
+     "r": "Sí. Mandas un audio cuando puedas y queda anotado."
+    }
+   ],
+   "cta": "Ordenar mi campaña"
+  },
+  "pt": {
+   "persona": "quem vende por catálogo",
+   "titulo": "Receba tudo da campanha antes do seu próximo boleto",
+   "bajada": "Pra quem vende por catálogo: quem deve, entregas e datas de fechamento em ordem no seu WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Você paga o pedido antes de receber",
+     "texto": "A caixa chega, o boleto da campanha vence e várias clientes ainda não pagaram nada."
+    },
+    {
+     "titulo": "O pedido perdido entre áudios",
+     "texto": "Alguém pediu um batom no grupo e você viu quando já tinha fechado."
+    },
+    {
+     "titulo": "Entregas que se acumulam",
+     "texto": "Uma no escritório, outra na escola, outra na casa da tia, e alguma passa batida."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Quanto cada cliente deve",
+     "texto": "Anote o que levou e o que vai pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Vera levou o perfume e paga no fim do mês",
+      "zymplo": "Anoto a dívida da Vera. Qual é o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem está atrasada",
+     "texto": "Mostra o vencido e avisa você; a mensagem é sua.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem falta me pagar dessa campanha",
+      "zymplo": "Faltam Vera, Célia e Mônica. O da Célia já venceu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas na agenda",
+     "texto": "Agende cada entrega e receba o lembrete.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda a entrega da Célia na quinta à tarde",
+      "zymplo": "Anotado: entrega da Célia quinta. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Suas clientes e os gostos",
+     "texto": "Ficha com o que cada uma compra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Mônica sempre pede o creme de mãos",
+      "zymplo": "Guardado na ficha da Mônica."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança pra mandar",
+     "texto": "Gera Pix ou link conforme seu país e a conta conectada, e você manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a cobrança da Vera",
+      "zymplo": "Cobrança da Vera pronta. Manda quando quiser."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Fechamento da campanha",
+     "texto": "Lembretes pra você, inclusive repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de fechar o pedido toda segunda",
+      "zymplo": "Feito. Toda segunda eu te lembro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pedidos das clientes",
+     "texto": "Chegando: você vai poder juntar os pedidos antes de fechar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que pediram pra essa campanha",
+      "zymplo": "Seria assim: a lista de pedidos por cliente, pra conferir antes de enviar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Catálogo na internet",
+     "texto": "Você vai poder compartilhar seus produtos numa página."
+    },
+    {
+     "titulo": "Estoque",
+     "texto": "Você vai poder saber o que sobrou de campanhas passadas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele cobra minhas clientes por mim?",
+     "r": "Não. Ele diz quem deve e avisa você; a mensagem é sua."
+    },
+    {
+     "p": "Monta o pedido da campanha?",
+     "r": "Ainda não. Está chegando. Hoje você anota dívidas, entregas e clientes."
+    },
+    {
+     "p": "Serve se eu vendo depois do trabalho?",
+     "r": "Serve. Você manda um áudio quando der e fica anotado."
+    }
+   ],
+   "cta": "Organizar minha campanha"
+  },
+  "en": {
+   "persona": "someone in direct sales",
+   "titulo": "Collect the whole campaign before your next bill is due",
+   "bajada": "For direct sellers: who owes, deliveries and closing dates kept in order on your WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "You pay the order before getting paid",
+     "texto": "The box arrives, the campaign bill is due and several customers haven't paid a thing."
+    },
+    {
+     "titulo": "The order lost among voice notes",
+     "texto": "Someone asked for a lipstick in a group and you saw it after closing."
+    },
+    {
+     "titulo": "Deliveries piling up",
+     "texto": "One at the office, one at school, one at your aunt's, and one slips by."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "What each customer owes",
+     "texto": "Note what they took and what they pay back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Vera took the perfume and pays at month end",
+      "zymplo": "Adding Vera's debt. What's the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who is late",
+     "texto": "See what's overdue and get the heads-up; you message them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who still has to pay me this campaign",
+      "zymplo": "Vera, Celia and Monica. Celia's is overdue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries on the calendar",
+     "texto": "Schedule each drop-off and get reminded.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Celia's delivery Thursday afternoon",
+      "zymplo": "Noted: Celia's delivery Thursday. I'll remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your customers and their favorites",
+     "texto": "A card with what each one buys.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Monica always orders the hand cream",
+      "zymplo": "Saved on Monica's card."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "A charge to share",
+     "texto": "Create a Pix or payment link, depending on your country and connected account, and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up Vera's charge",
+      "zymplo": "Vera's charge is ready. Share it whenever you like."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Campaign closing",
+     "texto": "Reminders for you, repeating ones too.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to close the order every Monday",
+      "zymplo": "Done. I'll remind you every Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Customer orders",
+     "texto": "Coming soon: you'll be able to gather orders before closing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did they order this campaign",
+      "zymplo": "This is how it would look: orders by customer, to check before sending."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online catalog",
+     "texto": "You'll be able to share your products on a page."
+    },
+    {
+     "titulo": "Stock",
+     "texto": "You'll be able to see what's left from past campaigns."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it chase my customers for me?",
+     "r": "No. It tells you who owes and alerts you; you send the message."
+    },
+    {
+     "p": "Does it build the campaign order?",
+     "r": "Not yet. It's on the way. Today you note debts, deliveries and customers."
+    },
+    {
+     "p": "Does it work if I sell after my day job?",
+     "r": "Yes. Send a voice note when you can and it's recorded."
+    }
+   ],
+   "cta": "Organize my campaign"
+  }
+ },
+ "voseo": {
+  "titulo": "Cobrá todo lo de la campaña antes de tu próximo pago",
+  "dolores": [
+   {
+    "titulo": "Pagás el pedido antes de cobrar",
+    "texto": "Llega la caja, tenés que pagar la campaña y varias clientas todavía no te dieron nada."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá lo que llevó y lo que va pagando.",
+    "ejemplo": {
+     "persona": "Anotá que Vero llevó el perfume y paga a fin de mes"
+    }
+   },
+   {
+    "texto": "Te muestra lo vencido y te avisa a vos; vos le escribís."
+   },
+   {
+    "ejemplo": {
+     "persona": "Agendame la entrega de Celia el jueves en la tarde"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que Mónica siempre pide la crema de manos"
+    }
+   },
+   {
+    "texto": "Creá un cobro por Pix o enlace según tu país y la cuenta conectada, y compartilo vos.",
+    "ejemplo": {
+     "persona": "Armá el cobro de Vero",
+     "zymplo": "Listo el cobro de Vero. Compartilo cuando quieras."
+    }
+   },
+   {
+    "texto": "Recordatorios para vos, también repetidos.",
+    "ejemplo": {
+     "persona": "Recordame cerrar el pedido todos los lunes"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te dice quién debe y te avisa a vos; el mensaje lo mandás vos."
+   },
+   {
+    "p": "¿Armá el pedido de la campaña?",
+    "r": "Todavía no. Está en camino. Hoy anotás deudas, entregas y clientas."
+   },
+   {
+    "r": "Sí. Mandás un audio cuando puedas y queda anotado."
+   }
+  ]
+ }
+}

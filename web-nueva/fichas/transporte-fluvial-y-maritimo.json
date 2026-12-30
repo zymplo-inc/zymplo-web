@@ -1,0 +1,390 @@
+{
+ "id": "transporte-fluvial-y-maritimo",
+ "textos": {
+  "es": {
+   "persona": "Lanchero, barquero o armador chico",
+   "titulo": "Salidas, papeles y pagos sin naufragar en mensajes",
+   "bajada": "Para transporte por río o mar: cada viaje con fecha, documentación a mano, repuestos anotados y los cobros pendientes a la vista.",
+   "dolores": [
+    {
+     "titulo": "La salida cambia con el río",
+     "texto": "Bajante, viento o niebla obligan a reprogramar y hay que avisar uno por uno."
+    },
+    {
+     "titulo": "Matafuegos, chalecos y papeles",
+     "texto": "Cada cosa vence en su fecha y una inspección sin eso detiene la embarcación."
+    },
+    {
+     "titulo": "El pasaje o la carga quedan por cobrar",
+     "texto": "Se sube gente o mercadería de confianza y después cuesta seguir el pago."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Travesías en tu agenda",
+     "texto": "Dicta salida, destino y pasajeros o carga y queda con aviso para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sábado a las siete, cruce a la isla con materiales para el señor Bravo.",
+      "zymplo": "Anotado sábado a las siete: cruce a la isla, materiales del señor Bravo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Matrícula, seguro y certificados",
+     "texto": "Guarda fotos y tenlas listas para una inspección.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el certificado de seguridad de la lancha.",
+      "zymplo": "Guardado en tus documentos como certificado de seguridad."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimientos con anticipación",
+     "texto": "Matafuegos, chalecos y habilitaciones con aviso para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame recargar el matafuego antes de que termine el mes.",
+      "zymplo": "Te aviso una semana antes de fin de mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Fletes y pasajes por cobrar",
+     "texto": "Quién debe queda a la vista y el mensaje lo mandas tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe del mes?",
+      "zymplo": "Te debe la hostería de la costa y el señor Bravo. ¿Preparo el mensaje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Taller, combustible y repuestos",
+     "texto": "Tus proveedores del puerto con contacto y lo que compraste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me arregló la hélice la otra vez?",
+      "zymplo": "Fue el taller Ribera. Su contacto está guardado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Plan de revisión del motor, en camino",
+     "texto": "En camino: avisos por horas o fecha.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Avisa cuando toque revisar el motor.",
+      "zymplo": "El plan de mantenimiento está en camino. Hoy te recuerdo en la fecha que me digas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reservar lugar en línea",
+     "texto": "En camino: el pasajero elige su travesía desde un enlace."
+    },
+    {
+     "titulo": "Control de embarque",
+     "texto": "En camino: marcar quién subió."
+    },
+    {
+     "titulo": "Ubicación de la embarcación",
+     "texto": "En camino: ver por dónde va cada viaje."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Avisa a los pasajeros si se suspende?",
+     "r": "No solo. Te ayuda a tener la lista y tú mandas el aviso."
+    },
+    {
+     "p": "¿Funciona con poca señal?",
+     "r": "Sólo algunas acciones de la app quedan en espera; el chat necesita conexión."
+    },
+    {
+     "p": "¿Lleva el manifiesto oficial?",
+     "r": "No genera manifiestos de autoridad. Guarda tus documentos como archivo."
+    }
+   ],
+   "cta": "Ordenar mis travesías"
+  },
+  "pt": {
+   "persona": "Barqueiro ou dono de embarcação",
+   "titulo": "Saídas, documentos e pagamentos sem afundar em mensagem",
+   "bajada": "Pra quem transporta por rio ou mar: cada viagem com data, documento à mão, peças anotadas e o que falta receber à vista.",
+   "dolores": [
+    {
+     "titulo": "A saída muda com o rio",
+     "texto": "Maré, vento ou neblina obrigam a remarcar e avisar um por um."
+    },
+    {
+     "titulo": "Extintor, colete e papelada",
+     "texto": "Cada coisa vence numa data, e uma fiscalização sem isso para o barco."
+    },
+    {
+     "titulo": "Passagem ou carga fiada",
+     "texto": "Sobe gente ou mercadoria de confiança e depois é difícil acompanhar o pagamento."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Travessias na agenda",
+     "texto": "Fale saída, destino e passageiro ou carga e fica com aviso pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sábado às sete, travessia pra ilha com material do seu Bravo.",
+      "zymplo": "Anotado sábado às sete: travessia pra ilha, material do seu Bravo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Registro, seguro e certificado",
+     "texto": "Guarde as fotos e deixe prontas pra fiscalização.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o certificado de segurança da lancha.",
+      "zymplo": "Guardado nos seus documentos como certificado de segurança."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimento com antecedência",
+     "texto": "Extintor, colete e licença com aviso pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de recarregar o extintor antes do fim do mês.",
+      "zymplo": "Te aviso uma semana antes do fim do mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Frete e passagem a receber",
+     "texto": "Quem deve fica à vista e a mensagem quem manda é você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá me devendo no mês?",
+      "zymplo": "A pousada da praia e o seu Bravo. Preparo a mensagem?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Oficina, combustível e peças",
+     "texto": "Seus fornecedores do porto com contato e o que comprou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem arrumou minha hélice da outra vez?",
+      "zymplo": "Foi a oficina Ribeira. O contato tá salvo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Revisão do motor, em breve",
+     "texto": "Em breve: aviso por horas ou por data.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Avisa quando for hora de revisar o motor.",
+      "zymplo": "O plano de manutenção está a caminho. Hoje te lembro na data que você falar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva de lugar online",
+     "texto": "Em breve: o passageiro escolhe a travessia por um link."
+    },
+    {
+     "titulo": "Controle de embarque",
+     "texto": "Em breve: marcar quem subiu."
+    },
+    {
+     "titulo": "Localização da embarcação",
+     "texto": "Em breve: ver por onde anda cada viagem."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele avisa os passageiros se cancelar?",
+     "r": "Não sozinho. Ajuda a ter a lista e você manda o aviso."
+    },
+    {
+     "p": "Funciona com pouco sinal?",
+     "r": "Só algumas ações do app ficam na fila; o chat precisa de conexão."
+    },
+    {
+     "p": "Faz o manifesto oficial?",
+     "r": "Não gera manifesto de autoridade. Guarde seus documentos como arquivo."
+    }
+   ],
+   "cta": "Organizar minhas travessias"
+  },
+  "en": {
+   "persona": "Boat operator or small vessel owner",
+   "titulo": "Departures, papers and payments without drowning in chats",
+   "bajada": "For river and sea transport: every trip dated, documents at hand, parts noted and unpaid fares in sight.",
+   "dolores": [
+    {
+     "titulo": "The river changes the plan",
+     "texto": "Low water, wind or fog force a reschedule and people must be told one by one."
+    },
+    {
+     "titulo": "Extinguishers, jackets, papers",
+     "texto": "Each expires on its date, and an inspection without them stops the boat."
+    },
+    {
+     "titulo": "Fares and freight on trust",
+     "texto": "People or cargo board on trust and payment is hard to follow later."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Crossings in your calendar",
+     "texto": "Say departure, destination and passengers or cargo and get a reminder.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Saturday at seven, crossing to the island with Mr. Bravo’s materials.",
+      "zymplo": "Saved for Saturday at seven: island crossing, Mr. Bravo’s materials."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Registration, insurance, certificates",
+     "texto": "Keep photos ready for an inspection.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the launch safety certificate.",
+      "zymplo": "Saved in your documents as the safety certificate."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Dates flagged early",
+     "texto": "Extinguisher, life jackets and permits with reminders to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to refill the extinguisher before month end.",
+      "zymplo": "I will remind you a week before month end."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Freight and fares to collect",
+     "texto": "See who owes, and send the message yourself.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me this month?",
+      "zymplo": "The beach inn and Mr. Bravo. Shall I draft the message?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Workshop, fuel and parts",
+     "texto": "Your dockside suppliers with contacts and purchases.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who fixed my propeller last time?",
+      "zymplo": "Riverside workshop. Their contact is saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Engine servicing plan, coming",
+     "texto": "Coming: alerts by hours or date.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Alert me when the engine needs checking.",
+      "zymplo": "Maintenance planning is coming. Today I remind you on the date you give."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online seat booking",
+     "texto": "Coming: passengers pick a crossing from a link."
+    },
+    {
+     "titulo": "Boarding control",
+     "texto": "Coming: mark who is aboard."
+    },
+    {
+     "titulo": "Where the boat is",
+     "texto": "Coming: see where each trip is."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Will it tell passengers about cancellations?",
+     "r": "Not by itself. It helps you keep the list and you send the notice."
+    },
+    {
+     "p": "Does it work with weak signal?",
+     "r": "Only some app actions wait in a queue; chat needs a connection."
+    },
+    {
+     "p": "Does it make the official manifest?",
+     "r": "No authority manifests. Keep your documents as files."
+    }
+   ],
+   "cta": "Organise my crossings"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Dictá salida, destino y pasajeros o carga y queda con aviso para vos."
+   },
+   {
+    "texto": "Guardá fotos y tenelas listas para una inspección.",
+    "ejemplo": {
+     "persona": "Guardá el certificado de seguridad de la lancha."
+    }
+   },
+   {
+    "texto": "Matafuegos, chalecos y habilitaciones con aviso para vos.",
+    "ejemplo": {
+     "persona": "Recordame recargar el matafuego antes de que termine el mes."
+    }
+   },
+   {
+    "texto": "Quién debe queda a la vista y el mensaje lo mandás vos."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Avisá cuando toque revisar el motor."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No solo. Te ayuda a tener la lista y vos mandás el aviso."
+   },
+   {},
+   {
+    "r": "No genera manifiestos de autoridad. Guardá tus documentos como archivo."
+   }
+  ]
+ }
+}

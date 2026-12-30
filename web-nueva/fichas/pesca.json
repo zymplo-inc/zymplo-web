@@ -1,0 +1,390 @@
+{
+ "id": "pesca",
+ "textos": {
+  "es": {
+   "persona": "pescador",
+   "titulo": "Lo que trae la marea, vendido y anotado sin papel mojado",
+   "bajada": "Para pescadores artesanales: ventas, gastos de cada salida y quién debe, con un audio al volver a la orilla.",
+   "dolores": [
+    {
+     "titulo": "El pescado se va rápido",
+     "texto": "Se vende en la playa a varios, algunos pagan después. Al día siguiente ya no está claro."
+    },
+    {
+     "titulo": "No se sabe si la salida dejó",
+     "texto": "Combustible, hielo, carnada y reparto con la tripulación. La cuenta se hace a ojo."
+    },
+    {
+     "titulo": "Papeles que se mojan",
+     "texto": "Licencias y permisos en una bolsa, y el vencimiento que nadie mira."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Venta en la orilla",
+     "texto": "Dictas qué vendiste y a quién, apenas amarras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí las corvinas al restaurante del muelle.",
+      "zymplo": "Anotada la venta de corvinas al restaurante del muelle. ¿Ya te pagaron?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gasto de cada salida",
+     "texto": "Combustible, hielo y carnada con una foto o un audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cargué combustible y hielo para la salida de hoy.",
+      "zymplo": "Anotados el combustible y el hielo de la salida de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "El que paga después",
+     "texto": "El fiado queda con nombre y no se discute.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La pescadería de Ruiz se llevó el cajón y paga el sábado.",
+      "zymplo": "¿Lo anoto como fiado de Ruiz para el sábado? Confírmame."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Licencias a mano",
+     "texto": "Guarda foto de tu carnet y del permiso de la embarcación.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda mi permiso de pesca.",
+      "zymplo": "Guardado como permiso de pesca. ¿Quieres un aviso antes del vencimiento?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vedas y vencimientos",
+     "texto": "Dile la fecha y te avisa antes de la veda o la renovación.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame una semana antes de que empiece la veda.",
+      "zymplo": "Dime la fecha de inicio y te aviso una semana antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto dejó el mes",
+     "texto": "Ventas menos gastos, según lo que anotaste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "Te muestro ventas, gastos y lo que falta cobrar."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Origen de cada captura",
+     "texto": "En camino: registrar especie, zona y fecha para quien compra."
+    },
+    {
+     "titulo": "Posición de la lancha",
+     "texto": "En camino: saber por dónde va la embarcación."
+    },
+    {
+     "titulo": "Ofrecer la pesca en línea",
+     "texto": "En camino: mostrar lo del día a nuevos compradores."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Reemplaza el parte de captura oficial?",
+     "r": "No. Los registros obligatorios se siguen haciendo donde corresponde."
+    },
+    {
+     "p": "No soy bueno escribiendo",
+     "r": "No hace falta: hablas y queda anotado. Si es un cobro, te pregunta antes."
+    },
+    {
+     "p": "Sin señal mar adentro, ¿qué pasa?",
+     "r": "Se guarda cuando hay conexión. Anota al volver a la orilla."
+    }
+   ],
+   "cta": "Ordenar mi pesca por WhatsApp"
+  },
+  "pt": {
+   "persona": "pescador",
+   "titulo": "O que a maré traz, vendido e anotado sem papel molhado",
+   "bajada": "Pra pescadores artesanais: venda, gasto de cada saída e quem deve, com um áudio na volta pra beira.",
+   "dolores": [
+    {
+     "titulo": "O peixe vai embora rápido",
+     "texto": "Vende na beira pra vários, uns pagam depois. No outro dia já não está claro."
+    },
+    {
+     "titulo": "Não se sabe se a saída valeu",
+     "texto": "Combustível, gelo, isca e divisão com os companheiros. Conta no olho."
+    },
+    {
+     "titulo": "Papel que molha",
+     "texto": "Licença e documento num saco, e a validade que ninguém olha."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Venda na beira",
+     "texto": "Você fala o que vendeu e pra quem, mal amarrou o barco.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi as corvinas pro restaurante do cais.",
+      "zymplo": "Venda de corvina pro restaurante do cais anotada. Já te pagaram?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gasto de cada saída",
+     "texto": "Combustível, gelo e isca por foto ou áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloquei combustível e gelo pra saída de hoje.",
+      "zymplo": "Combustível e gelo da saída de hoje anotados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Quem paga depois",
+     "texto": "O fiado fica com nome e não vira discussão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A peixaria do Ruiz levou a caixa e paga sábado.",
+      "zymplo": "Anoto como fiado do Ruiz pra sábado? Me confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Licenças à mão",
+     "texto": "Guarde foto da carteira e do registro do barco.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda minha licença de pesca.",
+      "zymplo": "Guardada como licença de pesca. Quer um aviso antes de vencer?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Defeso e vencimentos",
+     "texto": "Diga a data e ele avisa antes do defeso ou da renovação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa uma semana antes de começar o defeso.",
+      "zymplo": "Me diz a data de início que te aviso uma semana antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto sobrou no mês",
+     "texto": "Venda menos gasto, pelo que você anotou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou esse mês?",
+      "zymplo": "Te mostro vendas, gastos e o que falta receber."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Origem de cada pescado",
+     "texto": "Em breve: registrar espécie, área e data pra quem compra."
+    },
+    {
+     "titulo": "Posição do barco",
+     "texto": "Em breve: saber por onde anda a embarcação."
+    },
+    {
+     "titulo": "Oferecer o pescado online",
+     "texto": "Em breve: mostrar o que chegou a novos compradores."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Substitui o registro oficial de captura?",
+     "r": "Não. Os registros obrigatórios continuam onde devem."
+    },
+    {
+     "p": "Não sou bom de escrever",
+     "r": "Não precisa: você fala e fica anotado. Se for recebimento, ele pergunta antes."
+    },
+    {
+     "p": "Sem sinal no mar, e aí?",
+     "r": "Só salva com conexão. Anota quando voltar pra beira."
+    }
+   ],
+   "cta": "Organizar minha pesca pelo WhatsApp"
+  },
+  "en": {
+   "persona": "fisher",
+   "titulo": "Your catch sold and recorded, no soggy paper",
+   "bajada": "For small-boat fishers: sales, trip costs and who owes, with a voice note back on shore.",
+   "dolores": [
+    {
+     "titulo": "Fish sells fast",
+     "texto": "Sold on the beach to several buyers, some paying later. By tomorrow it is fuzzy."
+    },
+    {
+     "titulo": "Was the trip worth it?",
+     "texto": "Fuel, ice, bait and crew shares. The math is done by eye."
+    },
+    {
+     "titulo": "Papers get wet",
+     "texto": "Licenses in a plastic bag, and nobody checks the expiry."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Sales at the shore",
+     "texto": "Say what you sold and to whom as soon as you tie up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I sold the sea bass to the dock restaurant.",
+      "zymplo": "Sea bass sale to the dock restaurant noted. Have they paid?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cost of each trip",
+     "texto": "Fuel, ice and bait by photo or voice.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought fuel and ice for today trip.",
+      "zymplo": "Fuel and ice for today trip saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Buyers who pay later",
+     "texto": "Tabs stay under a name, no arguing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ruiz fish shop took the crate and pays Saturday.",
+      "zymplo": "Should I note it as Ruiz tab for Saturday? Please confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Licenses at hand",
+     "texto": "Keep photos of your license and boat permit.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save my fishing permit.",
+      "zymplo": "Saved as fishing permit. Want an alert before it expires?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Closed season and renewals",
+     "texto": "Give the date and get an alert before closure or renewal.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Warn me a week before the closed season starts.",
+      "zymplo": "Tell me the start date and I will warn you a week ahead."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the month left",
+     "texto": "Sales minus costs, from your notes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in this month?",
+      "zymplo": "Here are sales, costs and what is left to collect."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Origin of each catch",
+     "texto": "Coming: record species, area and date for buyers."
+    },
+    {
+     "titulo": "Where the boat is",
+     "texto": "Coming: see the boat position."
+    },
+    {
+     "titulo": "Sell the catch online",
+     "texto": "Coming: show the day's catch to new buyers."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it replace the official catch log?",
+     "r": "No. Required reports are still filed where they should be."
+    },
+    {
+     "p": "I am not good at typing",
+     "r": "No need: you talk and it is noted. For payments it asks first."
+    },
+    {
+     "p": "No signal at sea, then what?",
+     "r": "It saves when you are connected. Log it back on shore."
+    }
+   ],
+   "cta": "Organize my catch on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Dictás qué vendiste y a quién, apenas amarrás."
+   },
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "¿Lo anoto como fiado de Ruiz para el sábado? Confirmame."
+    }
+   },
+   {
+    "texto": "Guardá foto de tu carnet y del permiso de la embarcación.",
+    "ejemplo": {
+     "persona": "Guardá mi permiso de pesca.",
+     "zymplo": "Guardado como permiso de pesca. ¿Querés un aviso antes del vencimiento?"
+    }
+   },
+   {
+    "texto": "Decile la fecha y te avisa antes de la veda o la renovación.",
+    "ejemplo": {
+     "persona": "Avisame una semana antes de que empiece la veda.",
+     "zymplo": "Decime la fecha de inicio y te aviso una semana antes."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No hace falta: hablás y queda anotado. Si es un cobro, te pregunta antes."
+   },
+   {
+    "r": "Se guarda cuando hay conexión. Anotá al volver a la orilla."
+   }
+  ]
+ }
+}

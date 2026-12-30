@@ -1,0 +1,388 @@
+{
+ "id": "bar",
+ "textos": {
+  "es": {
+   "persona": "quien tiene un bar",
+   "titulo": "La cuenta abierta del habitual ya no se pierde",
+   "bajada": "Para quien tiene un bar: lo fiado, las compras de bebida y lo cobrado, anotado por audio en plena noche.",
+   "dolores": [
+    {
+     "titulo": "El \"anótamelo\" de siempre",
+     "texto": "El habitual pide que quede para la semana que viene y el papelito termina mojado bajo la barra."
+    },
+    {
+     "titulo": "La heladera vacía el viernes",
+     "texto": "Te das cuenta de que falta cerveza o hielo cuando el local ya está lleno."
+    },
+    {
+     "titulo": "Cerrar de madrugada sin ganas",
+     "texto": "Con el cansancio nadie suma nada y al día siguiente ya no cuadra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo fiado, con nombre",
+     "texto": "Anota lo que cada cliente debe y lo que va pagando, aunque sea de a poco.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota dos rondas fiadas para el Chino",
+      "zymplo": "Anotado en la cuenta del Chino con el importe que me dijiste. Te digo su saldo cuando quieras."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Bebida comprada, gasto anotado",
+     "texto": "La compra al distribuidor entra por foto o audio antes de que se pierda el remito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del remito de cerveza",
+      "zymplo": "Quedó registrada como compra de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Saber qué queda en la barra",
+     "texto": "En camino: vas a poder consultar el stock de botellas antes del fin de semana.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuánto gin queda?",
+      "zymplo": "En camino: te diría lo que queda y qué conviene reponer."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Las ventas de la noche",
+     "texto": "Anota lo cobrado al cerrar, en un audio, y consúltalo cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota lo cobrado esta noche, te paso el importe",
+      "zymplo": "Venta registrada. Puedes preguntarme por el día o la semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para no quedarte sin nada",
+     "texto": "Pon recordatorios que se repiten y Zymplo te avisa a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame todos los jueves pedir hielo y cerveza",
+      "zymplo": "Listo, cada jueves te lo recuerdo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "El mes sin adivinar",
+     "texto": "Cuánto entró, cuánto salió y en qué. Antes de anotar un cobro, Zymplo te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿En qué gasté más este mes?",
+      "zymplo": "Lo que más pesó fue la compra de bebidas. Te muestro el detalle."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cobro en la barra",
+     "texto": "En camino: registrar cada consumo y cobrarlo en el momento."
+    },
+    {
+     "titulo": "Reservas en línea",
+     "texto": "En camino: que tus clientes puedan reservar mesa sin llamarte en plena noche."
+    },
+    {
+     "titulo": "Premio al habitual",
+     "texto": "En camino: reconocer a quien vuelve seguido."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Le cobra solo a quien me debe?",
+     "r": "No. Zymplo te dice quién debe y cuánto lleva pagado; el mensaje lo decides y lo envías tú."
+    },
+    {
+     "p": "¿Controla las botellas?",
+     "r": "Todavía no. El control de stock está en camino."
+    },
+    {
+     "p": "¿Sirve en medio del ruido?",
+     "r": "Sí. Puedes escribir corto o mandar un audio cuando tengas un momento."
+    }
+   ],
+   "cta": "Ordenar mi bar"
+  },
+  "pt": {
+   "persona": "quem tem um bar",
+   "titulo": "A conta pendurada do cliente de sempre não some mais",
+   "bajada": "Pra quem tem bar: o fiado, as compras de bebida e o que entrou, anotados por áudio no meio da noite.",
+   "dolores": [
+    {
+     "titulo": "O \"põe na conta\" de sempre",
+     "texto": "O cliente fiel deixa pra semana que vem e o papelzinho termina molhado embaixo do balcão."
+    },
+    {
+     "titulo": "Freezer vazio na sexta",
+     "texto": "Você só percebe que falta cerveja ou gelo com a casa já cheia."
+    },
+    {
+     "titulo": "Fechar de madrugada sem cabeça",
+     "texto": "No cansaço ninguém soma nada e no dia seguinte não bate."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado com nome",
+     "texto": "Anote o que cada um deve e o que vai pagando, mesmo aos poucos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota duas rodadas fiadas pro Chico",
+      "zymplo": "Anotado na conta do Chico com o valor que você me disse. Falo o saldo dele quando quiser."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Bebida comprada, gasto anotado",
+     "texto": "A compra da distribuidora entra por foto ou áudio antes da nota sumir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota da cerveja",
+      "zymplo": "Registrei como compra de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Saber o que tem no bar",
+     "texto": "Em breve: consultar o estoque de garrafas antes do fim de semana.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quanto gin ainda tem?",
+      "zymplo": "Em breve: eu diria o que resta e o que vale repor."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "As vendas da noite",
+     "texto": "Anote o que foi recebido no fechamento, num áudio, e consulte quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o que entrou hoje à noite, te passo o valor",
+      "zymplo": "Venda registrada. Pode me perguntar do dia ou da semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembrete pra não faltar nada",
+     "texto": "Crie lembretes que se repetem e o Zymplo avisa você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra toda quinta de pedir gelo e cerveja",
+      "zymplo": "Pronto, toda quinta eu te lembro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O mês sem chute",
+     "texto": "Quanto entrou, quanto saiu e com o quê. Antes de anotar um recebimento, o Zymplo pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "No que eu gastei mais esse mês?",
+      "zymplo": "O que mais pesou foi a compra de bebida. Te mostro o detalhe."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cobrança no balcão",
+     "texto": "Em breve: registrar cada consumo e receber na hora."
+    },
+    {
+     "titulo": "Reserva online",
+     "texto": "Em breve: o cliente reservar mesa sem ligar no meio da noite."
+    },
+    {
+     "titulo": "Agrado pro fiel",
+     "texto": "Em breve: reconhecer quem sempre volta."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele cobra sozinho quem me deve?",
+     "r": "Não. O Zymplo mostra quem deve e o que já pagou; a mensagem você decide e manda."
+    },
+    {
+     "p": "Controla as garrafas?",
+     "r": "Ainda não. O controle de estoque está a caminho."
+    },
+    {
+     "p": "Funciona no meio da bagunça?",
+     "r": "Sim. Dá pra escrever curtinho ou mandar um áudio quando sobrar um minuto."
+    }
+   ],
+   "cta": "Organizar meu bar"
+  },
+  "en": {
+   "persona": "bar owner",
+   "titulo": "Your regular's open tab will not slip away again",
+   "bajada": "For bar owners: tabs, drink purchases and takings, noted by voice in the middle of a busy night.",
+   "dolores": [
+    {
+     "titulo": "The usual \"put it on my tab\"",
+     "texto": "A regular says next week, and the scrap of paper ends up soaked under the counter."
+    },
+    {
+     "titulo": "Empty fridge on Friday",
+     "texto": "You notice the beer or ice is short when the place is already packed."
+    },
+    {
+     "titulo": "Closing at dawn, worn out",
+     "texto": "Nobody adds anything up, and by morning it no longer matches."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Tabs with a name",
+     "texto": "Note what each person owes and what they pay off, even bit by bit.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put two rounds on Charlie's tab",
+      "zymplo": "Added to Charlie's tab with the amount you told me. Ask me for the balance anytime."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Drinks bought, expense saved",
+     "texto": "The supplier delivery goes in by photo or voice before the slip disappears.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the beer delivery slip",
+      "zymplo": "Saved as a purchase for today."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Know what is behind the bar",
+     "texto": "Coming soon: check bottle stock before the weekend.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How much gin is left?",
+      "zymplo": "Coming soon: I would tell you what is left and what to restock."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "The night's takings",
+     "texto": "Note what you collected at closing with a voice note and check it later.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note tonight's takings, here is the amount",
+      "zymplo": "Sale recorded. Ask me about the day or the week."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Reminders so nothing runs out",
+     "texto": "Set repeating reminders and Zymplo alerts you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me every Thursday to order ice and beer",
+      "zymplo": "Done, I will remind you every Thursday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "The month without guessing",
+     "texto": "What came in, what went out and on what. Zymplo asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I spend most on this month?",
+      "zymplo": "Drink purchases weighed the most. Here is the detail."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Checkout at the bar",
+     "texto": "Coming soon: record each drink and charge it on the spot."
+    },
+    {
+     "titulo": "Online bookings",
+     "texto": "Coming soon: customers booking a table without calling you mid-rush."
+    },
+    {
+     "titulo": "A perk for regulars",
+     "texto": "Coming soon: recognize the people who keep coming back."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it chase people who owe me?",
+     "r": "No. Zymplo tells you who owes and what they have paid; you decide on the message and send it."
+    },
+    {
+     "p": "Does it count bottles?",
+     "r": "Not yet. Stock tracking is coming."
+    },
+    {
+     "p": "Does it work when it is loud?",
+     "r": "Yes. Type a few words or send a voice note when you get a minute."
+    }
+   ],
+   "cta": "Get my bar in order"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Anotá lo que cada cliente debe y lo que va pagando, aunque sea de a poco.",
+    "ejemplo": {
+     "persona": "Anotá dos rondas fiadas para el Chino"
+    }
+   },
+   {},
+   {},
+   {
+    "texto": "Anotá lo cobrado al cerrar, en un audio, y consultalo cuando quieras.",
+    "ejemplo": {
+     "persona": "Anotá lo cobrado esta noche, te paso el importe",
+     "zymplo": "Venta registrada. Podés preguntarme por el día o la semana."
+    }
+   },
+   {
+    "texto": "Poné recordatorios que se repiten y Zymplo te avisa a vos.",
+    "ejemplo": {
+     "persona": "Recordame todos los jueves pedir hielo y cerveza"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Zymplo te dice quién debe y cuánto lleva pagado; el mensaje lo decidís y lo enviás vos."
+   },
+   {},
+   {
+    "r": "Sí. Podés escribir corto o mandar un audio cuando tengas un momento."
+   }
+  ]
+ }
+}

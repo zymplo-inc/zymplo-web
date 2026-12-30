@@ -1,0 +1,436 @@
+{
+ "id": "electricista",
+ "textos": {
+  "es": {
+   "persona": "electricista",
+   "titulo": "Tú en el tablero, Zymplo con la agenda y las cuentas",
+   "bajada": "Trabajos, clientes, materiales y lo que te falta cobrar, por WhatsApp y sin cortar lo que estás haciendo.",
+   "dolores": [
+    {
+     "titulo": "Guantes puestos y el teléfono sonando",
+     "texto": "Dices que sí a una visita y no queda en ningún lado."
+    },
+    {
+     "titulo": "Cable y térmicas que no cobraste",
+     "texto": "Compraste material de apuro y a la hora de cobrar solo pasaste la mano de obra."
+    },
+    {
+     "titulo": "Obras que pagan por partes",
+     "texto": "Entre la canalización y las luces, se pierde qué parte ya entró."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto eléctrico en PDF",
+     "texto": "En camino: presupuesto con materiales y mano de obra para enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el presupuesto del tablero para Diego",
+      "zymplo": "El presupuesto en PDF está en camino. Por ahora anoto la visita y lo que pidió."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Las visitas, con aviso previo",
+     "texto": "Anota por audio y pregunta qué tienes esta semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Viernes a las tres, cambiar tablero en lo de Diego",
+      "zymplo": "Anotado el viernes a las tres. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cuánto falta cobrar",
+     "texto": "Mira lo pendiente y lo vencido, cliente por cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo vencido?",
+      "zymplo": "Te listo los cobros vencidos. ¿Quieres ver el de Diego?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu factura electrónica",
+     "texto": "Donde ya está habilitada según tu país, la preparas y emites desde el chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero facturar el trabajo de Diego",
+      "zymplo": "Si tu país está habilitado, la preparo para que la revises."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué le hiciste a cada uno",
+     "texto": "Antes de volver a una casa, revisa lo registrado de ese cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué le cobré a Julia?",
+      "zymplo": "Te muestro lo cobrado y lo anotado de Julia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "El material de cada trabajo",
+     "texto": "Anota cables, llaves y térmicas, o manda foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré cable y una térmica para Julia",
+      "zymplo": "¿Lo registro como compra de hoy?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no se te pase volver",
+     "texto": "Ponte un aviso para revisar un trabajo o pedir lo que falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame pedir el disyuntor el lunes",
+      "zymplo": "Listo, el lunes te lo recuerdo a ti."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Órdenes de trabajo",
+     "texto": "En camino: cada trabajo con su detalle y estado."
+    },
+    {
+     "titulo": "Mediciones",
+     "texto": "Estamos preparando dónde guardar las lecturas de cada instalación."
+    },
+    {
+     "titulo": "Revisiones periódicas",
+     "texto": "En camino: controlar qué instalaciones toca revisar de nuevo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Hace cálculos de sección de cable?",
+     "r": "No. Los cálculos técnicos quedan en tus manos."
+    },
+    {
+     "p": "¿Manda el presupuesto al cliente?",
+     "r": "Todavía no, el presupuesto en PDF está en camino."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y cuentas tu próximo trabajo."
+    }
+   ],
+   "cta": "Cuéntale por WhatsApp tu próximo trabajo"
+  },
+  "pt": {
+   "persona": "eletricista",
+   "titulo": "Você no quadro, o Zymplo na agenda e nas contas",
+   "bajada": "Serviços, clientes, material e o que falta receber, no WhatsApp e sem parar o que está fazendo.",
+   "dolores": [
+    {
+     "titulo": "De luva e o telefone tocando",
+     "texto": "Você diz sim para uma visita e ela não fica em lugar nenhum."
+    },
+    {
+     "titulo": "Fio e disjuntor que não cobrou",
+     "texto": "Comprou material na pressa e na hora de cobrar passou só a mão de obra."
+    },
+    {
+     "titulo": "Obra que paga em partes",
+     "texto": "Entre a tubulação e a iluminação, se perde o que já entrou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento elétrico em PDF",
+     "texto": "A caminho: orçamento com material e mão de obra para enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento do quadro para o Diego",
+      "zymplo": "O orçamento em PDF está a caminho. Por enquanto anoto a visita e o que ele pediu."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas com aviso antes",
+     "texto": "Anote por áudio e pergunte o que tem na semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sexta às três, trocar o quadro no Diego",
+      "zymplo": "Anotado sexta às três. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quanto falta receber",
+     "texto": "Veja o pendente e o vencido, cliente por cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho vencido?",
+      "zymplo": "Listo as cobranças vencidas. Quer ver a do Diego?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota eletrônica",
+     "texto": "Onde já está liberada conforme o país, você prepara e emite pela conversa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero emitir a nota do serviço do Diego",
+      "zymplo": "Se o seu país está liberado, preparo para você conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que fez em cada casa",
+     "texto": "Antes de voltar, olhe o que está registrado daquele cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que cobrei da Júlia?",
+      "zymplo": "Mostro o que foi cobrado e anotado da Júlia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O material de cada serviço",
+     "texto": "Anote fios, tomadas e disjuntores, ou mande foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei fio e um disjuntor para a Júlia",
+      "zymplo": "Registro como compra de hoje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Para não esquecer de voltar",
+     "texto": "Crie um aviso para revisar um serviço ou pedir o que falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de pedir o disjuntor segunda",
+      "zymplo": "Pronto, segunda eu te lembro."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ordens de serviço",
+     "texto": "A caminho: cada serviço com detalhe e andamento."
+    },
+    {
+     "titulo": "Medições",
+     "texto": "Estamos preparando onde guardar as leituras de cada instalação."
+    },
+    {
+     "titulo": "Revisões periódicas",
+     "texto": "A caminho: controlar quais instalações revisar de novo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele calcula a bitola do cabo?",
+     "r": "Não. O cálculo técnico é com você."
+    },
+    {
+     "p": "Manda o orçamento para o cliente?",
+     "r": "Ainda não, o orçamento em PDF está a caminho."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande mensagem no WhatsApp e conte o próximo serviço."
+    }
+   ],
+   "cta": "Conte seu próximo serviço no WhatsApp"
+  },
+  "en": {
+   "persona": "electrician",
+   "titulo": "You handle the panel, Zymplo keeps the diary and money",
+   "bajada": "Jobs, clients, materials and what is still unpaid, on WhatsApp without dropping your tools for long.",
+   "dolores": [
+    {
+     "titulo": "Gloves on, phone ringing",
+     "texto": "You say yes to a visit and it ends up written nowhere."
+    },
+    {
+     "titulo": "Wire and breakers you never billed",
+     "texto": "You bought parts in a hurry and only charged for labor."
+    },
+    {
+     "titulo": "Jobs paid in parts",
+     "texto": "Between conduit and lighting you lose track of what came in."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Electrical quote as PDF",
+     "texto": "On the way: a quote with materials and labor to send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the panel quote for Diego",
+      "zymplo": "PDF quotes are on the way. For now I note the visit and his request."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visits with a heads-up",
+     "texto": "Note by voice and ask what your week holds.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Friday at three, replace the panel at Diego's",
+      "zymplo": "Noted Friday at three. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "What is left to collect",
+     "texto": "See pending and overdue amounts, client by client.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is overdue?",
+      "zymplo": "Here are the overdue charges. Want to see Diego's?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your electronic invoice",
+     "texto": "Where already enabled in your country, prepare and issue it from the chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want to invoice Diego's job",
+      "zymplo": "If your country is enabled, I prepare it for you to check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What you did at each place",
+     "texto": "Before going back, check what is recorded for that client.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I charge Julia?",
+      "zymplo": "Here is what was charged and noted for Julia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Materials per job",
+     "texto": "Note wire, switches and breakers, or send a photo of the slip.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought wire and a breaker for Julia",
+      "zymplo": "Log it as today's purchase?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "So you remember to go back",
+     "texto": "Set yourself an alert to check a job or order what is missing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to order the breaker Monday",
+      "zymplo": "Done, I will remind you Monday."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Work orders",
+     "texto": "On the way: every job with its details and status."
+    },
+    {
+     "titulo": "Measurements",
+     "texto": "We are preparing a place for each installation's readings."
+    },
+    {
+     "titulo": "Periodic checks",
+     "texto": "On the way: track which installations are due again."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it size cables?",
+     "r": "No. Technical calculations stay with you."
+    },
+    {
+     "p": "Does it send the quote to the client?",
+     "r": "Not yet, PDF quotes are on the way."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message about your next job."
+    }
+   ],
+   "cta": "Tell us your next job on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Vos en el tablero, Zymplo con la agenda y las cuentas",
+  "dolores": [
+   {
+    "texto": "Decís que sí a una visita y no queda en ningún lado."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Hacé el presupuesto del tablero para Diego"
+    }
+   },
+   {
+    "texto": "Anotá por audio y preguntá qué tenés esta semana."
+   },
+   {
+    "texto": "Mirá lo pendiente y lo vencido, cliente por cliente.",
+    "ejemplo": {
+     "zymplo": "Te listo los cobros vencidos. ¿Querés ver el de Diego?"
+    }
+   },
+   {
+    "texto": "Donde ya está habilitada según tu país, la preparás y emitís desde el chat."
+   },
+   {
+    "texto": "Antes de volver a una casa, revisá lo registrado de ese cliente."
+   },
+   {
+    "texto": "Anotá cables, llaves y térmicas, o mandá foto del comprobante."
+   },
+   {
+    "texto": "Ponete un aviso para revisar un trabajo o pedir lo que falta.",
+    "ejemplo": {
+     "persona": "Recordame pedir el disyuntor el lunes",
+     "zymplo": "Listo, el lunes te lo recuerdo a vos."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Escribís por WhatsApp y contás tu próximo trabajo."
+   }
+  ],
+  "cta": "Contale por WhatsApp tu próximo trabajo"
+ }
+}

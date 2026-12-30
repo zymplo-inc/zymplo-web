@@ -1,0 +1,457 @@
+{
+ "id": "trenzas",
+ "textos": {
+  "es": {
+   "persona": "Trenzadora",
+   "titulo": "Trenzados largos con seña y el cabello calculado",
+   "bajada": "Para quien trenza y coloca extensiones: cada turno largo con su seña, el cabello que compraste y lo que ganaste de verdad.",
+   "dolores": [
+    {
+     "titulo": "Cinco horas y no llega",
+     "texto": "Un turno largo que falta es casi un día entero sin ingreso."
+    },
+    {
+     "titulo": "El cabello sale de tu bolsillo",
+     "texto": "Compras paquetes antes y no sabes si el precio los cubrió."
+    },
+    {
+     "titulo": "Preguntas repetidas por cada estilo",
+     "texto": "Largo, grosor, cuánto dura y cuánto sale: mensaje tras mensaje."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Turnos de horas sin pisarse",
+     "texto": "Dicta inicio y duración y el día queda ocupado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sábado a las nueve, box braids para Dani, todo el día.",
+      "zymplo": "Anotado el sábado desde las nueve: Dani, box braids."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Seña antes de comprar cabello",
+     "texto": "Según país y cuenta, envías el enlace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera la seña para Dani.",
+      "zymplo": "Listo. Envíalo; te confirmo antes de anotar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Paquetes comprados por clienta",
+     "texto": "Anota qué cabello y cuántos paquetes para cada trabajo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré seis paquetes de cabello color castaño para Dani.",
+      "zymplo": "Anotada la compra, con nota para Dani."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué le hiciste la última vez",
+     "texto": "Estilo, largo y cuidado del cuero cabelludo en su historial.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué se hizo Dani antes?",
+      "zymplo": "Trenzas medianas, largo a la cintura, cuero sensible."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Venta de cuidado capilar",
+     "texto": "Registra el aceite o gorro que te compran.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dani se llevó un aceite de cuidado.",
+      "zymplo": "Venta anotada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que queda después del cabello",
+     "texto": "Ingresos menos insumos del mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me quedó este mes?",
+      "zymplo": "Te muestro lo cobrado menos las compras de cabello y otros gastos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización por estilo, en camino",
+     "texto": "En camino: enviar precio y duración por escrito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mándale a Cami el detalle de las trenzas sirena.",
+      "zymplo": "El documento está en camino. Por ahora te preparo el texto para copiar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reserva sola con horario largo, en camino",
+     "texto": "En camino: la clienta elige día según duración del estilo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que Cami reserve sola.",
+      "zymplo": "La reserva en línea viene en camino. Hoy tú me dictas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Opiniones de tus clientas",
+     "texto": "En camino: pedir y mostrar reseñas tras el trabajo."
+    },
+    {
+     "titulo": "Aparecer ante nuevas clientas",
+     "texto": "En camino: un lugar donde quien busca trenzas te encuentre."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula cuántos paquetes llevo?",
+     "r": "No. Anotas tú la cantidad; Zymplo la guarda con la clienta."
+    },
+    {
+     "p": "¿Cobra la seña si no viene?",
+     "r": "No cobra solo. Con la seña por enlace ya la tienes antes."
+    },
+    {
+     "p": "¿Envía recordatorio a la clienta?",
+     "r": "No. Te recuerda a ti y tú confirmas con ella."
+    }
+   ],
+   "cta": "Anotar mi próximo trenzado"
+  },
+  "pt": {
+   "persona": "Trancista",
+   "titulo": "Trança longa com sinal e o cabelo na conta",
+   "bajada": "Pra quem faz tranças e apliques: cada horário longo com sinal, o cabelo que você comprou e o que sobrou de verdade.",
+   "dolores": [
+    {
+     "titulo": "Cinco horas e a cliente não vem",
+     "texto": "Um horário longo perdido é quase um dia sem ganho."
+    },
+    {
+     "titulo": "O cabelo sai do seu bolso",
+     "texto": "Você compra os pacotes antes e não sabe se o preço cobriu."
+    },
+    {
+     "titulo": "Mesma pergunta a cada estilo",
+     "texto": "Comprimento, espessura, quanto dura e quanto fica: mensagem atrás de mensagem."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Horários longos sem choque",
+     "texto": "Fale o início e a duração e o dia fica ocupado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sábado às nove, box braids pra Dani, o dia todo.",
+      "zymplo": "Anotado sábado a partir das nove: Dani, box braids."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal antes de comprar o cabelo",
+     "texto": "Conforme o país e a conta, você manda o link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera o sinal da Dani.",
+      "zymplo": "Pronto. Envia; confirmo antes de anotar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Pacotes por cliente",
+     "texto": "Anote qual cabelo e quantos pacotes em cada trabalho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei seis pacotes de cabelo castanho pra Dani.",
+      "zymplo": "Compra anotada, com nota pra Dani."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que fez da última vez",
+     "texto": "Estilo, comprimento e cuidado do couro cabeludo no histórico.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que a Dani fez antes?",
+      "zymplo": "Tranças médias, na cintura, couro sensível."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Venda de cuidado capilar",
+     "texto": "Registre o óleo ou a touca que levarem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Dani levou um óleo de cuidado.",
+      "zymplo": "Venda anotada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que sobra depois do cabelo",
+     "texto": "Entradas menos material no mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto sobrou esse mês?",
+      "zymplo": "Mostro o recebido menos o cabelo e os outros gastos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento por estilo, em breve",
+     "texto": "Em breve: enviar preço e duração por escrito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda pra Cami o detalhe da trança sereia.",
+      "zymplo": "O documento está a caminho. Por enquanto preparo o texto pra copiar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reserva sozinha, a caminho",
+     "texto": "Em breve: a cliente escolhe o dia pela duração do estilo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Queria que a Cami marcasse sozinha.",
+      "zymplo": "Reserva online está a caminho. Hoje você me fala."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Avaliações das clientes",
+     "texto": "Em breve: pedir e mostrar avaliação depois do trabalho."
+    },
+    {
+     "titulo": "Ser achada por novas clientes",
+     "texto": "Em breve: um lugar onde quem procura tranças te encontra."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele calcula quantos pacotes levo?",
+     "r": "Não. Você anota a quantidade; o Zymplo guarda junto da cliente."
+    },
+    {
+     "p": "Cobra se ela faltar?",
+     "r": "Não cobra sozinho. Com o sinal por link você já recebe antes."
+    },
+    {
+     "p": "Manda lembrete pra cliente?",
+     "r": "Não. Lembra você, e você confirma com ela."
+    }
+   ],
+   "cta": "Anotar minha próxima trança"
+  },
+  "en": {
+   "persona": "Hair braider",
+   "titulo": "Long braid appointments with deposits and hair counted",
+   "bajada": "For braiders and extension artists: each long slot with a deposit, the hair you bought and what you really earned.",
+   "dolores": [
+    {
+     "titulo": "Five hours and no show",
+     "texto": "A missed long appointment is nearly a whole day without pay."
+    },
+    {
+     "titulo": "Hair comes from your pocket",
+     "texto": "Packs are bought up front and you are unsure the price covered them."
+    },
+    {
+     "titulo": "Same questions for every style",
+     "texto": "Length, thickness, how long it lasts and cost: message after message."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Long slots without clashes",
+     "texto": "Say start and length and the day is blocked.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Saturday at nine, box braids for Dani, all day.",
+      "zymplo": "Saved Saturday from nine: Dani, box braids."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposit before buying hair",
+     "texto": "Depending on country and account, send the link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the deposit link for Dani.",
+      "zymplo": "Ready. Send it; I confirm before logging."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Packs per client",
+     "texto": "Note which hair and how many packs per job.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought six packs of brown hair for Dani.",
+      "zymplo": "Purchase logged with a note for Dani."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What you did last time",
+     "texto": "Style, length and scalp care in her history.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did Dani have before?",
+      "zymplo": "Medium braids, waist length, sensitive scalp."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Hair care sales",
+     "texto": "Record the oil or bonnet they buy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dani took a care oil.",
+      "zymplo": "Sale noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What is left after the hair",
+     "texto": "Month’s takings minus materials.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I keep this month?",
+      "zymplo": "Here is collected minus hair and other costs."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Style quotes, coming",
+     "texto": "Coming: send price and duration in writing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send Cami the mermaid braids details.",
+      "zymplo": "The document is coming. For now here is text to copy."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Self-booking by duration, coming",
+     "texto": "Coming: clients pick a day by style length.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want Cami to book by herself.",
+      "zymplo": "Online booking is coming. Today you tell me."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Client reviews",
+     "texto": "Coming: ask for and show reviews after the work."
+    },
+    {
+     "titulo": "Get found by new clients",
+     "texto": "Coming: a place where people looking for braids can find you."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work out how many packs?",
+     "r": "No. You note the number; Zymplo keeps it with the client."
+    },
+    {
+     "p": "Does it charge no-shows?",
+     "r": "It does not charge by itself. With a link deposit you already have it."
+    },
+    {
+     "p": "Does it remind the client?",
+     "r": "No. It reminds you and you confirm with her."
+    }
+   ],
+   "cta": "Note my next braid job"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Comprás paquetes antes y no sabés si el precio los cubrió."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Dictá inicio y duración y el día queda ocupado."
+   },
+   {
+    "texto": "Según país y cuenta, enviás el enlace.",
+    "ejemplo": {
+     "persona": "Generá la seña para Dani.",
+     "zymplo": "Listo. Envialo; te confirmo antes de anotar."
+    }
+   },
+   {
+    "texto": "Anotá qué cabello y cuántos paquetes para cada trabajo."
+   },
+   {},
+   {
+    "texto": "Registrá el aceite o gorro que te compran."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Mandale a Cami el detalle de las trenzas sirena."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "La reserva en línea viene en camino. Hoy vos me dictás."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Anotás vos la cantidad; Zymplo la guarda con la clienta."
+   },
+   {
+    "r": "No cobra solo. Con la seña por enlace ya la tenés antes."
+   },
+   {
+    "r": "No. Te recuerda a vos y vos confirmás con ella."
+   }
+  ]
+ }
+}

@@ -1,0 +1,423 @@
+{
+ "id": "cuidado-de-mascotas",
+ "textos": {
+  "es": {
+   "persona": "cuidador de mascotas",
+   "titulo": "Paseos y estadías en orden, con cada tutor cobrado",
+   "bajada": "Para quien pasea o aloja mascotas: tu semana a la vista, cuidados de cada una y pagos sin perseguir a nadie.",
+   "dolores": [
+    {
+     "titulo": "La semana vive en el chat",
+     "texto": "Fechas de viaje, horarios de paseo y cambios de último momento, repartidos en mil mensajes."
+    },
+    {
+     "titulo": "Indicaciones que no se pueden olvidar",
+     "texto": "Remedio a la noche, nada de pollo, miedo a los truenos. Equivocarse rompe la confianza."
+    },
+    {
+     "titulo": "Cobrar da pudor",
+     "texto": "El tutor vuelve del viaje cansado y el pago se posterga."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Paseos y estadías agendados",
+     "texto": "Dictas fechas y horarios, y quedan en tu agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Del diez al catorce cuido a Nina, de la familia Rojas.",
+      "zymplo": "Agendado del diez al catorce: estadía de Nina, familia Rojas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Remedios a su hora",
+     "texto": "Avisos que se repiten mientras dure la estadía.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame la pastilla de Nina cada noche a las nueve.",
+      "zymplo": "Listo. Cada noche a las nueve te aviso de la pastilla de Nina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Cuidados de cada mascota",
+     "texto": "Lo que anotes queda con el tutor para la próxima vez.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué me había dicho la familia Rojas sobre Nina?",
+      "zymplo": "Según tus notas: le asustan los truenos y no come pollo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pago a distancia",
+     "texto": "Con la cuenta conectada y según el país, envías un enlace aunque el tutor esté lejos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme un enlace para cobrar la estadía de Nina.",
+      "zymplo": "Si tu cuenta lo permite, lo armo para que se lo envíes a la familia Rojas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Nuevos interesados",
+     "texto": "Quién preguntó y de dónde vino, para responder cuando haya lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Julia preguntó, la recomendó Rojas.",
+      "zymplo": "Anotada Julia como interesada, por recomendación de la familia Rojas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto dejó el mes",
+     "texto": "Ingresos y gastos anotados, sin hacer cuentas a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "Te muestro lo cobrado, lo pendiente y lo gastado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Recorrido del paseo",
+     "texto": "En camino: registrar por dónde caminaron.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Muéstrame el paseo de Nina.",
+      "zymplo": "El registro del recorrido está en camino. Hoy queda el horario agendado."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos de fecha en línea",
+     "texto": "En camino: que el tutor pida sus días desde un enlace."
+    },
+    {
+     "titulo": "Opiniones de los tutores",
+     "texto": "En camino: pedir y mostrar lo que opinan del cuidado."
+    },
+    {
+     "titulo": "Aparecer ante nuevos tutores",
+     "texto": "En camino: un lugar donde quien busca cuidador pueda encontrarte."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Me consigue clientes nuevos?",
+     "r": "No es un catálogo de cuidadores. Te ayuda a no perder a quien ya te escribió."
+    },
+    {
+     "p": "¿El tutor ve el recorrido?",
+     "r": "No todavía. El seguimiento en mapa está en camino."
+    },
+    {
+     "p": "¿Puedo dar un recibo?",
+     "r": "Sí, se hace en la app y compartes el enlace."
+    }
+   ],
+   "cta": "Ordenar mis paseos por WhatsApp"
+  },
+  "pt": {
+   "persona": "cuidador de pets",
+   "titulo": "Passeios e hospedagens em ordem, com cada tutor acertado",
+   "bajada": "Pra quem passeia ou hospeda pets: a semana à vista, cuidados de cada um e pagamento sem correr atrás.",
+   "dolores": [
+    {
+     "titulo": "A semana mora no chat",
+     "texto": "Datas de viagem, horário de passeio e mudança em cima da hora, tudo espalhado."
+    },
+    {
+     "titulo": "Recado que não pode esquecer",
+     "texto": "Remédio à noite, nada de frango, medo de trovão. Errar quebra a confiança."
+    },
+    {
+     "titulo": "Cobrar dá vergonha",
+     "texto": "O tutor volta de viagem cansado e o pagamento vai ficando."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Passeios e hospedagens na agenda",
+     "texto": "Você dita datas e horários e fica na sua agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Do dia dez ao catorze cuido da Nina, da família Rojas.",
+      "zymplo": "Marcado do dez ao catorze: hospedagem da Nina, família Rojas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Remédio na hora",
+     "texto": "Aviso que se repete enquanto durar a hospedagem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra do remédio da Nina toda noite às nove.",
+      "zymplo": "Pronto. Toda noite às nove te aviso do remédio da Nina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Cuidados de cada pet",
+     "texto": "O que você anota fica com o tutor pra próxima.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que a família Rojas tinha falado da Nina?",
+      "zymplo": "Pelas suas notas: tem medo de trovão e não come frango."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pagamento à distância",
+     "texto": "Com a conta conectada e conforme o país, você manda um link mesmo com o tutor longe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz um link pra cobrar a hospedagem da Nina.",
+      "zymplo": "Se sua conta permitir, monto pra você enviar pra família Rojas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Novos interessados",
+     "texto": "Quem perguntou e de onde veio, pra responder quando abrir vaga.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Júlia perguntou, veio pela indicação dos Rojas.",
+      "zymplo": "Anotei a Júlia como interessada, indicação da família Rojas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto o mês deu",
+     "texto": "Entradas e gastos anotados, sem conta na mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou esse mês?",
+      "zymplo": "Te mostro o recebido, o pendente e o que você gastou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Trajeto do passeio",
+     "texto": "Em breve: registrar por onde vocês andaram.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Mostra o passeio da Nina.",
+      "zymplo": "O registro do trajeto está a caminho. Hoje fica o horário marcado."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedido de datas online",
+     "texto": "Em breve: o tutor pede os dias por um link."
+    },
+    {
+     "titulo": "Avaliações dos tutores",
+     "texto": "Em breve: pedir e mostrar a opinião sobre o cuidado."
+    },
+    {
+     "titulo": "Ser achado por novos tutores",
+     "texto": "Em breve: um lugar onde quem procura cuidador te encontra."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele arruma cliente novo pra mim?",
+     "r": "Não é uma vitrine de cuidadores. Ajuda a não perder quem já te chamou."
+    },
+    {
+     "p": "O tutor vê o trajeto?",
+     "r": "Ainda não. O acompanhamento no mapa está a caminho."
+    },
+    {
+     "p": "Posso dar recibo?",
+     "r": "Pode, é feito no app e você compartilha o link."
+    }
+   ],
+   "cta": "Organizar meus passeios pelo WhatsApp"
+  },
+  "en": {
+   "persona": "pet sitter",
+   "titulo": "Walks and stays in order, every owner settled",
+   "bajada": "For walkers and sitters: your week in view, each pet care notes and payments without chasing.",
+   "dolores": [
+    {
+     "titulo": "Your week lives in chats",
+     "texto": "Travel dates, walk times and last minute changes, scattered across messages."
+    },
+    {
+     "titulo": "Instructions you cannot forget",
+     "texto": "Night meds, no chicken, scared of thunder. One slip breaks trust."
+    },
+    {
+     "titulo": "Asking for money feels awkward",
+     "texto": "The owner comes back tired and payment slides."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Walks and stays booked",
+     "texto": "Say the dates and times and they go on your calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "From the tenth to the fourteenth I keep Nina, Rojas family.",
+      "zymplo": "Booked from the tenth to the fourteenth: Nina stay, Rojas family."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Medicine on time",
+     "texto": "Repeating alerts for as long as the stay lasts.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me about Nina pill every night at nine.",
+      "zymplo": "Done. Every night at nine I will remind you about Nina pill."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Care notes per pet",
+     "texto": "What you note stays with the owner for next time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did the Rojas family say about Nina?",
+      "zymplo": "From your notes: scared of thunder and no chicken."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Payment from afar",
+     "texto": "With a connected account and by country, send a link even if the owner is away.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make me a link for Nina stay.",
+      "zymplo": "If your account allows it, I will set it up for you to send to the Rojas family."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "New inquiries",
+     "texto": "Who asked and how they found you, to reply when you have room.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Julia asked, referred by the Rojas.",
+      "zymplo": "Julia saved as interested, referred by the Rojas family."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the month earned",
+     "texto": "Income and costs noted, no hand math.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in this month?",
+      "zymplo": "Here is what was collected, what is pending and what you spent."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Walk route",
+     "texto": "Coming: record where you walked.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Show me Nina walk.",
+      "zymplo": "Route tracking is coming. Today the walk time is on your calendar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online date requests",
+     "texto": "Coming: owners request dates from a link."
+    },
+    {
+     "titulo": "Pet owner reviews",
+     "texto": "Coming: ask for and show feedback on care."
+    },
+    {
+     "titulo": "Get found by new owners",
+     "texto": "Coming: a place where people looking for a sitter can find you."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Will it find me new clients?",
+     "r": "It is not a sitter directory. It helps you not lose people who already wrote."
+    },
+    {
+     "p": "Can the owner see the route?",
+     "r": "Not yet. Map tracking is coming."
+    },
+    {
+     "p": "Can I give a receipt?",
+     "r": "Yes, make it in the app and share the link."
+    }
+   ],
+   "cta": "Organize my walks on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Dictás fechas y horarios, y quedan en tu agenda."
+   },
+   {
+    "ejemplo": {
+     "persona": "Recordame la pastilla de Nina cada noche a las nueve."
+    }
+   },
+   {},
+   {
+    "texto": "Con la cuenta conectada y según el país, enviás un enlace aunque el tutor esté lejos.",
+    "ejemplo": {
+     "persona": "Haceme un enlace para cobrar la estadía de Nina."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que Julia preguntó, la recomendó Rojas."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Mostrame el paseo de Nina."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Sí, se hace en la app y compartís el enlace."
+   }
+  ]
+ }
+}

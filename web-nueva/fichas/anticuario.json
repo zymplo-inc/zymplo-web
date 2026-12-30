@@ -1,0 +1,408 @@
+{
+ "id": "anticuario",
+ "textos": {
+  "es": {
+   "persona": "quien tiene un anticuario",
+   "titulo": "Recuerda cuánto pagaste por cada pieza antes de venderla",
+   "bajada": "Para anticuarios: compras con su foto de comprobante, clientes, señas y recibos guardados en tu WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "La pieza lleva años y no recuerdas su costo",
+     "texto": "Te ofrecen por la cómoda y no sabes si estás ganando o regalando."
+    },
+    {
+     "titulo": "El cliente que busca algo puntual",
+     "texto": "Alguien quería un reloj de péndulo y cuando apareció no encontraste su contacto."
+    },
+    {
+     "titulo": "Seña por una pieza única",
+     "texto": "La apartaste para alguien, otro la quiere y no hay nada escrito."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "El costo de cada pieza",
+     "texto": "Anota la compra en el momento, también con foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que compré una lámpara de bronce en el remate",
+      "zymplo": "La anoto como compra. ¿Cuál fue el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que compró cada cliente",
+     "texto": "La historia de cobros de cada persona.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Qué se llevó Alberto antes",
+      "zymplo": "Alberto: un espejo tallado y un juego de copas, pagados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no se te pase",
+     "texto": "Recordatorios para ti, con la fecha que quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el viernes llamar a Teresa por el reloj",
+      "zymplo": "Hecho. El viernes te lo recuerdo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Constancia de la seña",
+     "texto": "Recibo para compartir por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el recibo de la seña de Teresa",
+      "zymplo": "Aquí está el recibo de Teresa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar a quien está lejos",
+     "texto": "Crea un cobro por Pix o enlace según tu país y la cuenta conectada, y compártelo tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el cobro del espejo para Víctor",
+      "zymplo": "Cobro creado con el importe que me dijiste. Compártelo con Víctor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El balance del negocio",
+     "texto": "Lo que entró y salió, en un resumen.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame el resumen del mes",
+      "zymplo": "Aquí va el resumen de ingresos y gastos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Consignación",
+     "texto": "Vas a poder marcar qué piezas son de terceros y qué les toca."
+    },
+    {
+     "titulo": "Etiquetas",
+     "texto": "Vas a poder identificar cada pieza del salón."
+    },
+    {
+     "titulo": "Tienda en internet",
+     "texto": "Vas a poder mostrar tus piezas en línea."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva el inventario de piezas?",
+     "r": "Todavía no. Está en camino. Hoy anotas compras, ventas y clientes."
+    },
+    {
+     "p": "¿Tasa antigüedades?",
+     "r": "No. El precio lo decides tú."
+    },
+    {
+     "p": "¿Avisa al interesado cuando aparece algo?",
+     "r": "No. Te puede recordar a ti para que le escribas."
+    }
+   ],
+   "cta": "Cuidar mis piezas"
+  },
+  "pt": {
+   "persona": "quem tem um antiquário",
+   "titulo": "Lembre quanto pagou em cada peça antes de vender",
+   "bajada": "Pra antiquários: compras com foto do comprovante, clientes, sinais e recibos guardados no seu WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A peça está há anos e o custo sumiu",
+     "texto": "Fazem uma oferta pela cômoda e você não sabe se ganha ou entrega de graça."
+    },
+    {
+     "titulo": "O cliente atrás de algo específico",
+     "texto": "Alguém queria um relógio de pêndulo e, quando apareceu, cadê o contato."
+    },
+    {
+     "titulo": "Sinal de peça única",
+     "texto": "Você separou pra alguém, outro quer levar e não há nada escrito."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "O custo de cada peça",
+     "texto": "Anote a compra na hora, também com foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que comprei um abajur de bronze no leilão",
+      "zymplo": "Anoto como compra. Qual foi o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que cada cliente levou",
+     "texto": "O histórico de cobranças de cada pessoa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que o Alberto levou antes",
+      "zymplo": "Alberto: um espelho entalhado e um jogo de taças, pagos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pra não passar",
+     "texto": "Lembretes pra você, na data que quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra sexta de ligar pra Teresa sobre o relógio",
+      "zymplo": "Feito. Sexta eu te lembro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Comprovante do sinal",
+     "texto": "Recibo pra compartilhar por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo do sinal da Teresa",
+      "zymplo": "Aqui está o recibo da Teresa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar quem está longe",
+     "texto": "Gera Pix ou link conforme seu país e a conta conectada, e você manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a cobrança do espelho pro Vítor",
+      "zymplo": "Cobrança criada com o valor que você disse. Manda pro Vítor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O balanço do negócio",
+     "texto": "O que entrou e saiu, num resumo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra o resumo do mês",
+      "zymplo": "Aqui está o resumo de entradas e gastos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Consignação",
+     "texto": "Você vai poder marcar quais peças são de terceiros e a parte deles."
+    },
+    {
+     "titulo": "Etiquetas",
+     "texto": "Você vai poder identificar cada peça do salão."
+    },
+    {
+     "titulo": "Loja na internet",
+     "texto": "Você vai poder mostrar suas peças on-line."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla o inventário de peças?",
+     "r": "Ainda não. Está chegando. Hoje você anota compras, vendas e clientes."
+    },
+    {
+     "p": "Ele avalia antiguidades?",
+     "r": "Não. O preço é você quem decide."
+    },
+    {
+     "p": "Avisa o interessado quando aparece algo?",
+     "r": "Não. Pode lembrar você pra falar com ele."
+    }
+   ],
+   "cta": "Cuidar das minhas peças"
+  },
+  "en": {
+   "persona": "an antique dealer",
+   "titulo": "Remember what you paid for each piece before you sell it",
+   "bajada": "For antique dealers: purchases with slip photos, clients, deposits and receipts kept on your WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The piece sat for years and its cost is gone",
+     "texto": "Someone makes an offer on the dresser and you can't tell if you're winning or giving it away."
+    },
+    {
+     "titulo": "The client hunting something specific",
+     "texto": "Someone wanted a pendulum clock, and when one showed up you couldn't find them."
+    },
+    {
+     "titulo": "A deposit on a one-off",
+     "texto": "You held it for someone, another buyer wants it and nothing is written."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "The cost of each piece",
+     "texto": "Log the purchase on the spot, with a photo of the slip too.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that I bought a bronze lamp at auction",
+      "zymplo": "Logged as a purchase. What was the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What each client took",
+     "texto": "Every person's payment history.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did Albert take before",
+      "zymplo": "Albert: a carved mirror and a set of glasses, paid."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "So it doesn't slip",
+     "texto": "Reminders for you, on the date you choose.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Friday to call Teresa about the clock",
+      "zymplo": "Done. I'll remind you Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Proof of the deposit",
+     "texto": "A receipt to share by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a receipt for Teresa's deposit",
+      "zymplo": "Here's Teresa's receipt."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Charge from afar",
+     "texto": "Create a Pix or payment link, depending on your country and connected account, and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up the mirror charge for Victor",
+      "zymplo": "Charge created with the amount you told me. Share it with Victor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The business balance",
+     "texto": "What came in and went out, in one summary.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me the month's summary",
+      "zymplo": "Here's the income and expense summary."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Consignment",
+     "texto": "You'll be able to mark which pieces belong to others and their share."
+    },
+    {
+     "titulo": "Labels",
+     "texto": "You'll be able to identify each piece on the floor."
+    },
+    {
+     "titulo": "Online shop",
+     "texto": "You'll be able to show your pieces online."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it keep an inventory of pieces?",
+     "r": "Not yet. It's on the way. Today you log purchases, sales and clients."
+    },
+    {
+     "p": "Does it appraise antiques?",
+     "r": "No. You set the price."
+    },
+    {
+     "p": "Does it tell a buyer when something turns up?",
+     "r": "No. It can remind you to message them."
+    }
+   ],
+   "cta": "Look after my pieces"
+  }
+ },
+ "voseo": {
+  "titulo": "Recordá cuánto pagaste por cada pieza antes de venderla",
+  "dolores": [
+   {
+    "titulo": "La pieza lleva años y no recordás su costo",
+    "texto": "Te ofrecen por la cómoda y no sabés si estás ganando o regalando."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá la compra en el momento, también con foto del comprobante.",
+    "ejemplo": {
+     "persona": "Anotá que compré una lámpara de bronce en el remate"
+    }
+   },
+   {},
+   {
+    "texto": "Recordatorios para vos, con la fecha que quieras.",
+    "ejemplo": {
+     "persona": "Recordame el viernes llamar a Teresa por el reloj"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé el recibo de la seña de Teresa"
+    }
+   },
+   {
+    "texto": "Creá un cobro por Pix o enlace según tu país y la cuenta conectada, y compartilo vos.",
+    "ejemplo": {
+     "persona": "Armá el cobro del espejo para Víctor",
+     "zymplo": "Cobro creado con el importe que me dijiste. Compartilo con Víctor."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame el resumen del mes"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "p": "¿Llevá el inventario de piezas?",
+    "r": "Todavía no. Está en camino. Hoy anotás compras, ventas y clientes."
+   },
+   {
+    "r": "No. El precio lo decidís vos."
+   },
+   {
+    "r": "No. Te puede recordar a vos para que le escribas."
+   }
+  ]
+ }
+}

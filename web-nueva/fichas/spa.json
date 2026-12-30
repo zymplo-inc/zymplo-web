@@ -1,0 +1,408 @@
+{
+ "id": "spa",
+ "textos": {
+  "es": {
+   "persona": "Encargado o encargada de spa",
+   "titulo": "Cabinas llenas y el detrás de escena en orden",
+   "bajada": "Para spas y centros de bienestar: huéspedes, reservas anotadas, ventas de productos, compras y mensajes del equipo sin caos.",
+   "dolores": [
+    {
+     "titulo": "Recepción contesta y atiende a la vez",
+     "texto": "Mientras se cobra, llegan consultas por paquetes y alguna queda sin respuesta."
+    },
+    {
+     "titulo": "Aceites y toallas se acaban tarde",
+     "texto": "Nadie avisa hasta que la cabina ya está por usarlos."
+    },
+    {
+     "titulo": "El huésped repite su preferencia",
+     "texto": "Aromas, alergias o terapeuta favorito no quedan escritos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Huéspedes con sus gustos",
+     "texto": "Ficha con preferencias y contacto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda que la señora Lima prefiere aroma de lavanda.",
+      "zymplo": "Anotado en la ficha de la señora Lima."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Reservas de circuitos anotadas",
+     "texto": "Dicta el horario y queda en tu agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Reserva el sábado a las once, circuito para dos, familia Lima.",
+      "zymplo": "Anotado el sábado a las once: circuito para dos, familia Lima."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Venta de productos y vales",
+     "texto": "Registra lo vendido en recepción en ZyBiz.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Vendimos una crema corporal y un vale de regalo.",
+      "zymplo": "Registrada la venta de la crema y el vale."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Reposición de insumos",
+     "texto": "Compras de aceites, toallas y cremas anotadas.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Compré aceites y toallas al proveedor de siempre.",
+      "zymplo": "Anotada la compra con ese proveedor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores y lo que se les debe",
+     "texto": "Contactos y cuentas en un solo lugar.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Quién nos vende los aceites?",
+      "zymplo": "El proveedor Aroma Sur. Su contacto está guardado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Mensajes repartidos en el equipo",
+     "texto": "Todas las consultas llegan a la bandeja, con nota de quién atiende.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Quién contesta lo del paquete de cumpleaños?",
+      "zymplo": "Lo tomó Camila y anotó que confirma hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock de insumos, en camino",
+     "texto": "En camino: saber cuánto queda antes de que falte.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántas cremas quedan?",
+      "zymplo": "El control de existencias está en camino. Hoy veo tu última compra."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva en línea del huésped",
+     "texto": "En camino: el huésped elige circuito y horario libre."
+    },
+    {
+     "titulo": "Premios por volver",
+     "texto": "En camino: reconocimiento a huéspedes frecuentes."
+    },
+    {
+     "titulo": "Opiniones de los huéspedes",
+     "texto": "En camino: pedir y mostrar lo que opinan tras la visita."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Maneja turnos y comisiones del personal?",
+     "r": "Todavía no. Puede repartir tareas y mensajes; las comisiones no se calculan."
+    },
+    {
+     "p": "¿Reemplaza nuestra agenda con varias cabinas?",
+     "r": "La agenda es la tuya, por voz; no hay vista por cabina ni terapeuta."
+    },
+    {
+     "p": "¿Envía promociones masivas?",
+     "r": "No. Hoy no manda mensajes en lote a los huéspedes."
+    }
+   ],
+   "cta": "Ordenar mi spa"
+  },
+  "pt": {
+   "persona": "Gestor ou gestora de spa",
+   "titulo": "Salas cheias e os bastidores em ordem",
+   "bajada": "Pra spas e centros de bem-estar: hóspedes, reservas anotadas, venda de produtos, compras e mensagens da equipe sem bagunça.",
+   "dolores": [
+    {
+     "titulo": "A recepção atende e responde ao mesmo tempo",
+     "texto": "Enquanto cobra, chega pergunta de pacote e alguma fica sem resposta."
+    },
+    {
+     "titulo": "Óleo e toalha acabam na hora errada",
+     "texto": "Ninguém avisa até a sala já precisar."
+    },
+    {
+     "titulo": "O hóspede repete a preferência",
+     "texto": "Aroma, alergia ou terapeuta preferido não ficam escritos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Hóspedes com seus gostos",
+     "texto": "Ficha com preferências e contato.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda que a dona Lima prefere lavanda.",
+      "zymplo": "Anotado na ficha da dona Lima."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Circuitos agendados",
+     "texto": "Fale o horário e fica na sua agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Reserva sábado às onze, circuito pra duas pessoas, família Lima.",
+      "zymplo": "Anotado sábado às onze: circuito pra dois, família Lima."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Venda de produto e vale",
+     "texto": "Registre o que saiu na recepção no ZyBiz.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Vendemos um creme corporal e um vale-presente.",
+      "zymplo": "Venda do creme e do vale registrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Reposição de insumos",
+     "texto": "Compras de óleo, toalha e creme anotadas.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Comprei óleos e toalhas do fornecedor de sempre.",
+      "zymplo": "Compra anotada com esse fornecedor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores e o que se deve",
+     "texto": "Contatos e contas num lugar.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quem vende os óleos pra gente?",
+      "zymplo": "O fornecedor Aroma Sul. O contato tá salvo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Mensagens divididas na equipe",
+     "texto": "As dúvidas chegam na caixa, com nota de quem atende.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Quem responde o pacote de aniversário?",
+      "zymplo": "A Camila pegou e anotou que confirma hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque de insumos, em breve",
+     "texto": "Em breve: saber o que resta antes de faltar.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantos cremes sobraram?",
+      "zymplo": "O controle de estoque está a caminho. Hoje vejo sua última compra."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva online do hóspede",
+     "texto": "Em breve: o hóspede escolhe circuito e horário livre."
+    },
+    {
+     "titulo": "Mimo pra quem volta",
+     "texto": "Em breve: reconhecimento pra hóspede fiel."
+    },
+    {
+     "titulo": "Avaliações dos clientes do spa",
+     "texto": "Em breve: pedir e mostrar a opinião depois da visita."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla escala e comissão?",
+     "r": "Ainda não. Dá pra dividir tarefas e mensagens; comissão não é calculada."
+    },
+    {
+     "p": "Substitui nossa agenda por sala?",
+     "r": "A agenda é a sua, por voz; não há visão por sala ou terapeuta."
+    },
+    {
+     "p": "Dispara promoção em massa?",
+     "r": "Não. Hoje não envia mensagem em lote aos hóspedes."
+    }
+   ],
+   "cta": "Organizar meu spa"
+  },
+  "en": {
+   "persona": "Day spa manager",
+   "titulo": "Busy treatment rooms and a calm back office",
+   "bajada": "For spas and wellness centres: guests, bookings noted, product sales, purchases and team messages without the chaos.",
+   "dolores": [
+    {
+     "titulo": "Reception serves and replies at once",
+     "texto": "While taking payment, package questions arrive and some go unanswered."
+    },
+    {
+     "titulo": "Oils and towels run out late",
+     "texto": "Nobody flags it until a room needs them."
+    },
+    {
+     "titulo": "Guests repeat their preferences",
+     "texto": "Scents, allergies or favourite therapist are never written down."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Guests and their likes",
+     "texto": "A record with preferences and contact.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Mrs. Lima prefers lavender.",
+      "zymplo": "Saved on Mrs. Lima’s record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Ritual bookings noted",
+     "texto": "Say the time and it sits in your calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Saturday at eleven, ritual for two, the Lima family.",
+      "zymplo": "Saved for Saturday at eleven: ritual for two, Lima family."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Product and voucher sales",
+     "texto": "Record reception sales in ZyBiz.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "We sold a body cream and a gift voucher.",
+      "zymplo": "Cream and voucher sale recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Restocking supplies",
+     "texto": "Purchases of oils, towels and creams noted.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "I bought oils and towels from the usual supplier.",
+      "zymplo": "Purchase logged with that supplier."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Suppliers and what is owed",
+     "texto": "Contacts and accounts in one place.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Who sells us the oils?",
+      "zymplo": "Aroma South. Their contact is saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Messages shared by the team",
+     "texto": "Enquiries reach the inbox with a note on who handles them.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Who is replying about the birthday package?",
+      "zymplo": "Camila took it and noted she confirms today."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Supply stock, coming",
+     "texto": "Coming: know what is left before it runs out.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many creams are left?",
+      "zymplo": "Stock control is coming. Today I can show your last purchase."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Guest online booking",
+     "texto": "Coming: guests pick a ritual and free time."
+    },
+    {
+     "titulo": "Rewards for return visits",
+     "texto": "Coming: recognition for regular guests."
+    },
+    {
+     "titulo": "Guest reviews",
+     "texto": "Coming: ask for and show feedback after a visit."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it manage rotas and commissions?",
+     "r": "Not yet. It splits tasks and messages; commissions are not calculated."
+    },
+    {
+     "p": "Does it replace a room calendar?",
+     "r": "The calendar is yours, by voice; there is no view by room or therapist."
+    },
+    {
+     "p": "Does it send bulk offers?",
+     "r": "No. It does not send batch messages to guests today."
+    }
+   ],
+   "cta": "Organise my spa"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Guardá que la señora Lima prefiere aroma de lavanda."
+    }
+   },
+   {
+    "texto": "Dictá el horario y queda en tu agenda.",
+    "ejemplo": {
+     "persona": "Reservá el sábado a las once, circuito para dos, familia Lima."
+    }
+   },
+   {
+    "texto": "Registrá lo vendido en recepción en ZyBiz."
+   },
+   {},
+   {},
+   {},
+   {}
+  ]
+ }
+}

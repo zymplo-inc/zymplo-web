@@ -1,0 +1,429 @@
+{
+ "id": "despensa",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una despensa",
+   "titulo": "El fiado de tu despensa, claro y sin cuaderno",
+   "bajada": "Para despensas de barrio: quién debe, lo que vas cobrando y lo que compras, hablándole al WhatsApp entre cliente y cliente.",
+   "dolores": [
+    {
+     "titulo": "El cuaderno del fiado",
+     "texto": "Hojas manchadas, nombres repetidos y vecinos que juran que ya pagaron."
+    },
+    {
+     "titulo": "El mostrador no da respiro",
+     "texto": "Anotas en la cabeza mientras atiendes y al cerrar ya se olvidó la mitad."
+    },
+    {
+     "titulo": "Proveedores y boletas",
+     "texto": "El de la gaseosa, el del pan y el de los lácteos, cada uno con su comprobante suelto."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Cada vecino con su cuenta",
+     "texto": "Lo que debe y lo que va pagando, uno por uno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que doña Rosa lleva fideos y yerba al fiado",
+      "zymplo": "Anotado en la cuenta de doña Rosa con el importe que me dijiste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Basta un audio",
+     "texto": "Todo se hace por WhatsApp, incluso con las manos ocupadas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pagó algo el Tito de lo que debía",
+      "zymplo": "¿Cuánto te dio Tito? Lo descuento de su cuenta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Lo que entra en el día",
+     "texto": "Dictas los cobros y consultas tus ventas anotadas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto anoté de ventas hoy?",
+      "zymplo": "Te muestro las ventas que registraste hoy, una por una."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Mercadería comprada",
+     "texto": "Foto de la boleta o mensaje, para saber cuánto gastaste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la boleta del distribuidor de gaseosas",
+      "zymplo": "Anoto la compra con la foto. ¿Es mercadería para vender?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién está atrasado",
+     "texto": "Te muestra las deudas vencidas. El recordatorio al vecino lo das tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién debe hace rato?",
+      "zymplo": "Tito y la familia Gómez tienen cuentas vencidas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Ticket fiscal cuando toca",
+     "texto": "Factura o nota en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Don Julio pide factura",
+      "zymplo": "La preparo si en tu país está disponible. Dime a nombre de quién."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Cómo va la despensa",
+     "texto": "Ingresos y gastos en un resumen, para ti o tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pásame el resumen de la semana",
+      "zymplo": "Aquí va: lo que entró, lo que salió y en qué gastaste más."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: stock",
+     "texto": "Vas a poder saber qué se está acabando."
+    },
+    {
+     "titulo": "En camino: punto de venta",
+     "texto": "Vas a poder cobrar en el mostrador desde un solo lugar."
+    },
+    {
+     "titulo": "En camino: pedidos en línea",
+     "texto": "Los vecinos van a poder dejar su pedido."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Me avisa cuando se acaba la mercadería?",
+     "r": "Todavía no hay stock. Está en camino. Hoy te ayuda con tus compras y ventas."
+    },
+    {
+     "p": "¿Les reclama a los que deben?",
+     "r": "No. Te avisa a ti quién debe y tú decides cómo cobrar."
+    },
+    {
+     "p": "¿Necesito computadora?",
+     "r": "No. Con el teléfono y WhatsApp alcanza."
+    }
+   ],
+   "cta": "Ordenar mi fiado"
+  },
+  "pt": {
+   "persona": "quem tem um mercadinho",
+   "titulo": "O fiado do mercadinho claro e sem caderneta",
+   "bajada": "Pra mercadinhos de bairro: quem deve, o que você vai recebendo e o que compra, falando no WhatsApp entre um cliente e outro.",
+   "dolores": [
+    {
+     "titulo": "A caderneta do fiado",
+     "texto": "Folha manchada, nome repetido e vizinho jurando que já pagou."
+    },
+    {
+     "titulo": "Balcão sem folga",
+     "texto": "Você guarda na cabeça enquanto atende e na hora de fechar já esqueceu metade."
+    },
+    {
+     "titulo": "Fornecedor e nota solta",
+     "texto": "O do refrigerante, o do pão e o do leite, cada um com seu papel."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Cada vizinho com sua conta",
+     "texto": "Anota o que deve e o que vai pagando, um por um.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a dona Rosa levou macarrão e café fiado",
+      "zymplo": "Anotado na conta da dona Rosa com o valor que você disse."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Um áudio resolve",
+     "texto": "Tudo pelo WhatsApp, até com as mãos ocupadas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Tito pagou um pouco do que devia",
+      "zymplo": "Quanto o Tito te deu? Abato da conta dele."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "O que entra no dia",
+     "texto": "Você fala os recebimentos e consulta as vendas anotadas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto anotei de vendas hoje?",
+      "zymplo": "Mostro as vendas que você registrou hoje, uma a uma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Mercadoria comprada",
+     "texto": "Foto da nota ou mensagem, pra saber quanto gastou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota do fornecedor de refrigerante",
+      "zymplo": "Anoto a compra com a foto. É mercadoria pra revenda?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem está atrasado",
+     "texto": "Mostra o fiado vencido. Quem lembra o vizinho é você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem deve faz tempo?",
+      "zymplo": "O Tito e a família Gomes têm contas vencidas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota quando precisa",
+     "texto": "Nota fiscal nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O seu Julio quer nota",
+      "zymplo": "Preparo se estiver disponível no seu país. Em nome de quem?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Como vai o mercadinho",
+     "texto": "Entradas e gastos num resumo, pra você ou pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me passa o resumo da semana",
+      "zymplo": "Aqui vai: o que entrou, o que saiu e onde gastou mais."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: estoque",
+     "texto": "Você vai poder saber o que está acabando."
+    },
+    {
+     "titulo": "Chegando: caixa de venda",
+     "texto": "Você vai poder vender no balcão num lugar só."
+    },
+    {
+     "titulo": "Chegando: pedidos online",
+     "texto": "Os vizinhos vão poder deixar o pedido."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Avisa quando a mercadoria acaba?",
+     "r": "Ainda não tem estoque. Está a caminho. Hoje anota suas compras e vendas."
+    },
+    {
+     "p": "Manda mensagem pra quem deve?",
+     "r": "Não. Avisa você quem deve e você decide como cobrar."
+    },
+    {
+     "p": "Preciso de computador?",
+     "r": "Não. Celular e WhatsApp bastam."
+    }
+   ],
+   "cta": "Organizar meu fiado"
+  },
+  "en": {
+   "persona": "corner store owner",
+   "titulo": "Your store tabs, clear and without the notebook",
+   "bajada": "For neighbourhood stores: who owes, what you collect and what you buy, just by talking on WhatsApp between customers.",
+   "dolores": [
+    {
+     "titulo": "The tab notebook",
+     "texto": "Stained pages, repeated names and neighbours swearing they already paid."
+    },
+    {
+     "titulo": "No break at the counter",
+     "texto": "You keep it in your head while serving and by closing half is gone."
+    },
+    {
+     "titulo": "Suppliers and loose slips",
+     "texto": "The soda man, the bread man and the dairy man, each with a separate receipt."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "A tab per neighbour",
+     "texto": "Logs what each owes and keeps paying.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Rosa took pasta and coffee on tab",
+      "zymplo": "Added to Rosa's tab with the amount you told me."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "A voice note does it",
+     "texto": "All on WhatsApp, even with your hands full.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tito paid some of what he owed",
+      "zymplo": "How much did Tito give you? I will deduct it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "What comes in each day",
+     "texto": "Say your collections and look up logged sales.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much did I log in sales today?",
+      "zymplo": "Here are the sales you recorded today, one by one."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Goods bought",
+     "texto": "A slip photo or message, so you know what you spent.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the soda supplier slip",
+      "zymplo": "Logging the purchase with the photo. Is it stock for resale?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who is behind",
+     "texto": "Shows overdue tabs. You remind the neighbour.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who has owed for a while?",
+      "zymplo": "Tito and the Gomez family have overdue tabs."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices when needed",
+     "texto": "Invoice or tax receipt in the countries where it is available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Julio wants an invoice",
+      "zymplo": "I will prepare it if available in your country. In whose name?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "How the store is doing",
+     "texto": "Income and expenses in one summary, for you or your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send me this week's summary",
+      "zymplo": "Here it is: what came in, what went out and where you spent most."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: stock",
+     "texto": "You will know what is running out."
+    },
+    {
+     "titulo": "Coming: point of sale",
+     "texto": "You will be able to sell at the counter from one place."
+    },
+    {
+     "titulo": "Coming: online orders",
+     "texto": "Neighbours will be able to leave orders."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it warn me when goods run out?",
+     "r": "No stock tracking yet. It is on the way. Today it logs your purchases and sales."
+    },
+    {
+     "p": "Does it message people who owe?",
+     "r": "No. It tells you who owes and you decide how to collect."
+    },
+    {
+     "p": "Do I need a computer?",
+     "r": "No. A phone with WhatsApp is enough."
+    }
+   ],
+   "cta": "Sort out my tabs"
+  }
+ },
+ "voseo": {
+  "bajada": "Para despensas de barrio: quién debe, lo que vas cobrando y lo que comprás, hablándole al WhatsApp entre cliente y cliente.",
+  "dolores": [
+   {},
+   {
+    "texto": "Anotás en la cabeza mientras atendés y al cerrar ya se olvidó la mitad."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Anotá que doña Rosa lleva fideos y yerba al fiado"
+    }
+   },
+   {},
+   {
+    "texto": "Dictás los cobros y consultás tus ventas anotadas."
+   },
+   {},
+   {
+    "texto": "Te muestra las deudas vencidas. El recordatorio al vecino lo das vos."
+   },
+   {
+    "ejemplo": {
+     "zymplo": "La preparo si en tu país está disponible. Decime a nombre de quién."
+    }
+   },
+   {
+    "texto": "Ingresos y gastos en un resumen, para vos o tu contador.",
+    "ejemplo": {
+     "persona": "Pasame el resumen de la semana"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te avisa a vos quién debe y vos decidís cómo cobrar."
+   },
+   {}
+  ]
+ }
+}

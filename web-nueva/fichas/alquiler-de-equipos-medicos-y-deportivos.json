@@ -1,0 +1,467 @@
+{
+ "id": "alquiler-de-equipos-medicos-y-deportivos",
+ "textos": {
+  "es": {
+   "persona": "quien alquila equipos médicos y deportivos",
+   "titulo": "Sabe qué equipo salió, cuándo vuelve y quién te debe",
+   "bajada": "Para quien alquila camas, sillas de ruedas, bicicletas fijas o equipos de gimnasio: avisos de devolución, cobros del mes y clientes por chat.",
+   "dolores": [
+    {
+     "titulo": "El equipo que no vuelve",
+     "texto": "Vencía hace diez días y nadie llamó."
+    },
+    {
+     "titulo": "Cuotas mensuales que se olvidan",
+     "texto": "Se renueva el alquiler y no se anota si pagaron el nuevo mes."
+    },
+    {
+     "titulo": "Arreglos y limpieza",
+     "texto": "Cada vuelta trae un gasto de mantenimiento que no queda registrado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas y retiros en la agenda",
+     "texto": "Anota cuándo llevar y cuándo buscar cada equipo, con repetición mensual.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Retiro de la cama de don Héctor el 15 a las 10",
+      "zymplo": "Anotado el 15 a las 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso antes de que venza",
+     "texto": "Zymplo te avisa a ti para llamar y renovar o retirar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el 13 llamar a Héctor por la cama",
+      "zymplo": "Te aviso el 13."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "El mes pagado o pendiente",
+     "texto": "Anota cada cuota que falta y márcala al recibirla.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién no pagó el alquiler de este mes?",
+      "zymplo": "Te listo los cobros pendientes que anotaste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contratos y garantías",
+     "texto": "Manda una foto del contrato firmado y queda guardada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el contrato de Héctor",
+      "zymplo": "Guardado en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que cuesta mantener",
+     "texto": "Registra reparaciones, repuestos y fletes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pagué el flete de la silla de ruedas",
+      "zymplo": "Lo anoto como gasto de transporte. ¿Confirmas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Equipos disponibles, en camino",
+     "texto": "Pronto vas a poder ver qué está libre y qué está en alquiler.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Hay alguna cama libre?",
+      "zymplo": "Hay una cama disponible; las demás están en alquiler."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato firmado desde el teléfono, en camino",
+     "texto": "Vas a poder enviarlo para que el cliente lo firme sin ir al local.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda el contrato a Héctor para firmar",
+      "zymplo": "Contrato enviado a Héctor para su firma."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Revisiones programadas, en camino",
+     "texto": "Pronto vas a poder llevar el service de cada equipo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuándo toca revisar la silla dos?",
+      "zymplo": "La silla dos toca revisión la semana que viene."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Entregas a domicilio",
+     "texto": "En camino: ordenar el reparto de equipos."
+    },
+    {
+     "titulo": "Cotizaciones de alquiler",
+     "texto": "Pronto vas a poder armarlas por chat."
+    },
+    {
+     "titulo": "Reservas en línea",
+     "texto": "En camino: que pidan un equipo libre desde internet."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Avisa al cliente que vence el alquiler?",
+     "r": "No. Te avisa a ti y tú contactas."
+    },
+    {
+     "p": "¿Controla cuántos equipos tengo libres?",
+     "r": "Todavía no; la disponibilidad está en camino. Hoy lo anotas en agenda."
+    },
+    {
+     "p": "¿Cobra la cuota automáticamente?",
+     "r": "No. Anota el cobro y antes de guardarlo te pregunta."
+    }
+   ],
+   "cta": "Controla tus alquileres por WhatsApp"
+  },
+  "pt": {
+   "persona": "quem aluga equipamentos médicos e esportivos",
+   "titulo": "Saiba o que saiu, quando volta e quem está devendo",
+   "bajada": "Pra quem aluga cama, cadeira de rodas, bicicleta ergométrica ou aparelho: aviso de devolução, pagamento do mês e clientes pela conversa.",
+   "dolores": [
+    {
+     "titulo": "Equipamento que não volta",
+     "texto": "Venceu há dez dias e ninguém ligou."
+    },
+    {
+     "titulo": "Mensalidade esquecida",
+     "texto": "O aluguel renova e ninguém anota se pagaram o mês novo."
+    },
+    {
+     "titulo": "Conserto e limpeza",
+     "texto": "Cada devolução traz um gasto de manutenção que não fica registrado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas e retiradas na agenda",
+     "texto": "Anote quando levar e buscar cada equipamento, com repetição mensal.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Retirada da cama do seu Heitor dia 15 às 10",
+      "zymplo": "Anotado dia 15 às 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso antes de vencer",
+     "texto": "O Zymplo avisa você pra ligar e renovar ou buscar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra dia 13 de ligar pro Heitor da cama",
+      "zymplo": "Dia 13 te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Mês pago ou pendente",
+     "texto": "Anote cada mensalidade em aberto e marque quando receber.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem não pagou o aluguel desse mês?",
+      "zymplo": "Te listo os pagamentos pendentes que você anotou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contratos e garantias",
+     "texto": "Mande uma foto do contrato assinado e fica guardada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o contrato do Heitor",
+      "zymplo": "Guardado nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto custa manter",
+     "texto": "Registre conserto, peça e frete.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paguei o frete da cadeira de rodas",
+      "zymplo": "Anoto como gasto de transporte. Confirma?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Equipamentos disponíveis, em breve",
+     "texto": "Em breve você vai poder ver o que está livre e o que está alugado.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Tem cama livre?",
+      "zymplo": "Tem uma cama disponível; as outras estão alugadas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato assinado pelo celular, em breve",
+     "texto": "Você vai poder mandar pro cliente assinar sem ir à loja.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o contrato pro Heitor assinar",
+      "zymplo": "Contrato enviado pro Heitor assinar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Revisões programadas, em breve",
+     "texto": "Em breve você vai poder acompanhar a manutenção de cada aparelho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quando revisar a cadeira dois?",
+      "zymplo": "A cadeira dois é revisada na semana que vem."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Entrega em casa",
+     "texto": "Em breve: organizar a entrega dos equipamentos."
+    },
+    {
+     "titulo": "Orçamento de aluguel",
+     "texto": "Em breve você vai poder montar pela conversa."
+    },
+    {
+     "titulo": "Reserva on-line",
+     "texto": "Em breve: pedir um equipamento livre pela internet."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele avisa o cliente que o aluguel vence?",
+     "r": "Não. Ele avisa você, e você fala com o cliente."
+    },
+    {
+     "p": "Ele controla quantos aparelhos estão livres?",
+     "r": "Ainda não; a disponibilidade está a caminho. Hoje você anota na agenda."
+    },
+    {
+     "p": "Ele cobra a mensalidade sozinho?",
+     "r": "Não. Anota o pagamento depois de perguntar."
+    }
+   ],
+   "cta": "Controlar meus aluguéis no WhatsApp"
+  },
+  "en": {
+   "persona": "medical and sports equipment rental owner",
+   "titulo": "Know what went out, when it is back and who owes you",
+   "bajada": "For renting beds, wheelchairs, exercise bikes or gym gear: return pings, monthly payments and customers, all by chat.",
+   "dolores": [
+    {
+     "titulo": "Gear that never comes back",
+     "texto": "It was due ten days ago and nobody called."
+    },
+    {
+     "titulo": "Forgotten monthly fees",
+     "texto": "The rental rolls over and nobody notes whether the new month was paid."
+    },
+    {
+     "titulo": "Repairs and cleaning",
+     "texto": "Each return brings an upkeep cost that goes unrecorded."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Drop-offs and pickups on the calendar",
+     "texto": "Save when to deliver and collect each item, repeating monthly.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pick up Mr. Hector's bed on the 15th at 10",
+      "zymplo": "Saved for the 15th at 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "A ping before it is due",
+     "texto": "Zymplo pings you to call and renew or collect.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me on the 13th to call Hector about the bed",
+      "zymplo": "I will ping you on the 13th."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Month paid or pending",
+     "texto": "Note each open fee and tick it when received.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who has not paid this month's rental?",
+      "zymplo": "Here are the pending payments you noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contracts and guarantees",
+     "texto": "Send a photo of the signed contract and it is stored.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Keep Hector's contract",
+      "zymplo": "Saved with your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What upkeep costs",
+     "texto": "Record repairs, parts and freight.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paid the wheelchair freight",
+      "zymplo": "I will record it as a transport expense. Confirm?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Gear availability, coming soon",
+     "texto": "You'll be able to see what is free and what is out.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Is any bed free?",
+      "zymplo": "One bed is available; the rest are rented."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Phone signatures, coming soon",
+     "texto": "You'll be able to send the contract so customers sign without visiting.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send Hector the contract to sign",
+      "zymplo": "Contract sent to Hector for signature."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Scheduled servicing, coming soon",
+     "texto": "You'll be able to track each item's upkeep.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "When is chair two due for a check?",
+      "zymplo": "Chair two is due next week."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Home delivery",
+     "texto": "Coming soon: organize equipment drop-offs."
+    },
+    {
+     "titulo": "Rental quotes",
+     "texto": "You'll be able to build them by chat."
+    },
+    {
+     "titulo": "Online reservations",
+     "texto": "Coming soon: request a free item from the web."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it tell the customer the rental is ending?",
+     "r": "No. It pings you and you contact them."
+    },
+    {
+     "p": "Does it track how many items are free?",
+     "r": "Not yet; availability is on the way. Today you keep it on the calendar."
+    },
+    {
+     "p": "Does it charge the monthly fee by itself?",
+     "r": "No. It notes the payment after asking."
+    }
+   ],
+   "cta": "Track my rentals on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé qué equipo salió, cuándo vuelve y quién te debe",
+  "resuelve": [
+   {
+    "texto": "Anotá cuándo llevar y cuándo buscar cada equipo, con repetición mensual."
+   },
+   {
+    "texto": "Zymplo te avisa a vos para llamar y renovar o retirar.",
+    "ejemplo": {
+     "persona": "Recordame el 13 llamar a Héctor por la cama"
+    }
+   },
+   {
+    "texto": "Anotá cada cuota que falta y marcala al recibirla."
+   },
+   {
+    "texto": "Mandá una foto del contrato firmado y queda guardada.",
+    "ejemplo": {
+     "persona": "Guardá el contrato de Héctor"
+    }
+   },
+   {
+    "texto": "Registrá reparaciones, repuestos y fletes.",
+    "ejemplo": {
+     "zymplo": "Lo anoto como gasto de transporte. ¿Confirmás?"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Mandá el contrato a Héctor para firmar"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te avisa a vos y vos contactás."
+   },
+   {
+    "r": "Todavía no; la disponibilidad está en camino. Hoy lo anotás en agenda."
+   },
+   {
+    "r": "No. Anotá el cobro y antes de guardarlo te pregunta."
+   }
+  ],
+  "cta": "Controlá tus alquileres por WhatsApp"
+ }
+}

@@ -1,0 +1,475 @@
+{
+ "id": "locucion-y-doblaje",
+ "textos": {
+  "es": {
+   "persona": "locutora o locutor",
+   "titulo": "Tus grabaciones, plazos y honorarios a mano",
+   "bajada": "Para voces de publicidad, audiolibros y doblaje: sesiones con hora, guiones guardados y lo que cada estudio debe.",
+   "dolores": [
+    {
+     "titulo": "El plazo de una toma",
+     "texto": "Piden la corrección para hoy y el mensaje quedó tapado por otros tres encargos."
+    },
+    {
+     "titulo": "Pagos a treinta días y más",
+     "texto": "Grabaste hace semanas y no sabes si la agencia ya depositó."
+    },
+    {
+     "titulo": "Licencias de uso difusas",
+     "texto": "Se acordó radio un mes y nadie guardó el acuerdo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Sesiones y entregas",
+     "texto": "Anota la hora de cabina y la fecha de cada toma.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda grabación para la agencia de Valeria, martes a las 11.",
+      "zymplo": "Agendado: martes 11 h, agencia de Valeria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Guiones y licencias",
+     "texto": "Guarda el texto y las condiciones de uso que te envían.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el guion de la campaña de Valeria.",
+      "zymplo": "Guardado en tus documentos: guion de la campaña."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Honorarios pendientes",
+     "texto": "Pregunta qué estudios no pagaron todavía.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué agencias me deben?",
+      "zymplo": "Pendiente: Valeria, campaña de radio. Estudio Sur, capítulos de doblaje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para agencias",
+     "texto": "Emite tu factura o nota según tu país sin buscar datos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito facturar el audiolibro de Estudio Sur.",
+      "zymplo": "Preparamos el comprobante según tu país. Revisa concepto y cliente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Retomas y envíos",
+     "texto": "Cada corrección pedida queda como tarea.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: regrabar el final del spot de Valeria.",
+      "zymplo": "Tarea anotada: regrabar final del spot."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Productoras que preguntan",
+     "texto": "Guarda quién pidió muestra de voz y de dónde llegó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Lucas de productora Faro, me conoció por un colega.",
+      "zymplo": "Lucas quedó como interesado. Origen: un colega."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Tu carta de voces",
+     "texto": "Pronto vas a poder reunir muestras por estilo en un enlace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda mis muestras comerciales.",
+      "zymplo": "Así se verá: una página con audios por estilo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización por uso",
+     "texto": "En camino: propuesta según medio, duración y territorio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza un spot para redes.",
+      "zymplo": "Pronto vas a poder armarla desde acá."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Encargos nuevos",
+     "texto": "Vas a poder aparecer donde productoras buscan voces."
+    },
+    {
+     "titulo": "Pedido con guion",
+     "texto": "En camino: que te manden texto y plazo en un formulario."
+    },
+    {
+     "titulo": "Tu perfil encontrable",
+     "texto": "Más adelante podrás figurar en un directorio de oficios."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo graba o edita audio?",
+     "r": "No. Organiza tus sesiones, documentos y cobros."
+    },
+    {
+     "p": "¿Puedo saber cuánto entró este mes?",
+     "r": "Sí, con los ingresos que hayas anotado; en la app ves el resumen."
+    },
+    {
+     "p": "¿Cómo empiezo entre toma y toma?",
+     "r": "Escribe por WhatsApp tu próxima grabación."
+    }
+   ],
+   "cta": "Ordenar mis grabaciones"
+  },
+  "pt": {
+   "persona": "locutora ou locutor",
+   "titulo": "Suas gravações, prazos e cachês à mão",
+   "bajada": "Pra voz de publicidade, audiolivro e dublagem: sessões com hora, roteiros guardados e o que cada estúdio deve.",
+   "dolores": [
+    {
+     "titulo": "Prazo de retake",
+     "texto": "Pedem a correção pra hoje e o recado sumiu entre três trabalhos."
+    },
+    {
+     "titulo": "Pagamento que demora",
+     "texto": "Você gravou há semanas e não sabe se a agência depositou."
+    },
+    {
+     "titulo": "Uso mal definido",
+     "texto": "Combinaram rádio por um mês e ninguém guardou o acordo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Sessões e entregas",
+     "texto": "Anote a hora de cabine e a data de cada take.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca gravação pra agência da Valéria, terça às 11h.",
+      "zymplo": "Marcado: terça 11h, agência da Valéria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Roteiros e licenças",
+     "texto": "Guarde o texto e as condições de uso que enviarem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o roteiro da campanha da Valéria.",
+      "zymplo": "Guardado nos seus documentos: roteiro da campanha."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cachês em aberto",
+     "texto": "Pergunte quais estúdios ainda não pagaram.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais agências me devem?",
+      "zymplo": "Pendente: Valéria, campanha de rádio. Estúdio Sul, episódios de dublagem."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pra agência",
+     "texto": "Emita sua nota sem caçar dados, dependendo do seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso faturar o audiolivro do Estúdio Sul.",
+      "zymplo": "Vamos preparar, dependendo do seu país. Confira descrição e cliente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Retakes e envios",
+     "texto": "Cada correção pedida vira tarefa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: regravar o final do spot da Valéria.",
+      "zymplo": "Tarefa anotada: regravar o final do spot."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Produtoras que pedem voz",
+     "texto": "Guarde quem pediu amostra de voz e como chegou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o Lucas da produtora Farol, conheceu por um colega.",
+      "zymplo": "Lucas guardado como interessado. Origem: um colega."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Seu catálogo de vozes",
+     "texto": "Em breve dá pra reunir amostras por estilo num link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda minhas amostras comerciais.",
+      "zymplo": "Vai ficar assim: uma página com áudios por estilo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento por uso",
+     "texto": "Vem aí: proposta por mídia, duração e praça.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orça um spot pra redes.",
+      "zymplo": "Em breve você monta por aqui."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Trabalhos novos",
+     "texto": "Vai dar pra aparecer pra produtoras que procuram voz."
+    },
+    {
+     "titulo": "Pedido com roteiro",
+     "texto": "Vem aí: mandarem texto e prazo num formulário."
+    },
+    {
+     "titulo": "Seu perfil visível",
+     "texto": "Mais pra frente você pode aparecer numa lista de ofícios."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo grava ou edita áudio?",
+     "r": "Não. Ele organiza sessões, documentos e recebimentos."
+    },
+    {
+     "p": "Dá pra ver quanto entrou no mês?",
+     "r": "Sim, com o que você anotou; no app fica o resumo."
+    },
+    {
+     "p": "Como começo entre um take e outro?",
+     "r": "Mande no WhatsApp sua próxima gravação."
+    }
+   ],
+   "cta": "Organizar minhas gravações"
+  },
+  "en": {
+   "persona": "voice artist",
+   "titulo": "Your sessions, deadlines and fees at hand",
+   "bajada": "For commercial, audiobook and dubbing voices: booth times, saved scripts and what each studio still owes.",
+   "dolores": [
+    {
+     "titulo": "Retake deadlines",
+     "texto": "A fix is due today and the message is buried under three other jobs."
+    },
+    {
+     "titulo": "Slow payments",
+     "texto": "You recorded weeks ago and don't know if the agency paid."
+    },
+    {
+     "titulo": "Fuzzy usage rights",
+     "texto": "Radio for one month was agreed and nobody kept the note."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Sessions and deliveries",
+     "texto": "Note booth time and each take's due date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book recording for Valerie's agency, Tuesday at 11.",
+      "zymplo": "Booked: Tuesday 11 am, Valerie's agency."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Scripts and licences",
+     "texto": "Keep the copy and usage terms they send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the script for Valerie's campaign.",
+      "zymplo": "Saved to your documents: campaign script."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Outstanding fees",
+     "texto": "Ask which studios haven't paid yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which agencies owe me?",
+      "zymplo": "Pending: Valerie, radio campaign. South Studio, dubbing episodes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Agency invoices",
+     "texto": "Issue your invoice without digging for details, where available in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need to invoice South Studio's audiobook.",
+      "zymplo": "Let's prepare it, where available in your country. Check description and client."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Retakes and sends",
+     "texto": "Each requested fix becomes a task.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: re-record the ending of Valerie's spot.",
+      "zymplo": "Task added: re-record the spot ending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Producers asking around",
+     "texto": "Keep who asked for a reel and how they found you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Lucas from Beacon Productions, heard of me through a colleague.",
+      "zymplo": "Lucas saved as an enquiry. Source: a colleague."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Your voice reel page",
+     "texto": "Soon you'll be able to group samples by style in one link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send my commercial samples.",
+      "zymplo": "This is how it will look: a page with audio by style."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Usage-based quotes",
+     "texto": "Coming soon: offers by media, length and territory.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote a social media spot.",
+      "zymplo": "Soon you'll build it here."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "New jobs",
+     "texto": "You'll be able to show up where producers look for voices."
+    },
+    {
+     "titulo": "Orders with script",
+     "texto": "Coming soon: clients sending copy and deadline in a form."
+    },
+    {
+     "titulo": "A findable profile",
+     "texto": "Later you'll be able to appear in a trades directory."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo record or edit audio?",
+     "r": "No. It organises your sessions, documents and payments."
+    },
+    {
+     "p": "Can I see what came in this month?",
+     "r": "Yes, from the income you've recorded; the app shows a summary."
+    },
+    {
+     "p": "How do I start between takes?",
+     "r": "Send your next recording on WhatsApp."
+    }
+   ],
+   "cta": "Organise my sessions"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Grabaste hace semanas y no sabés si la agencia ya depositó."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá la hora de cabina y la fecha de cada toma.",
+    "ejemplo": {
+     "persona": "Agendá grabación para la agencia de Valeria, martes a las 11."
+    }
+   },
+   {
+    "texto": "Guardá el texto y las condiciones de uso que te envían.",
+    "ejemplo": {
+     "persona": "Guardá el guion de la campaña de Valeria."
+    }
+   },
+   {
+    "texto": "Preguntá qué estudios no pagaron todavía."
+   },
+   {
+    "texto": "Emití tu factura o nota según tu país sin buscar datos.",
+    "ejemplo": {
+     "zymplo": "Preparamos el comprobante según tu país. Revisá concepto y cliente."
+    }
+   },
+   {},
+   {
+    "texto": "Guardá quién pidió muestra de voz y de dónde llegó.",
+    "ejemplo": {
+     "persona": "Anotá a Lucas de productora Faro, me conoció por un colega."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mandá mis muestras comerciales."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cotizá un spot para redes."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Escribí por WhatsApp tu próxima grabación."
+   }
+  ]
+ }
+}

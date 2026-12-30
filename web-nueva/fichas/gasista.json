@@ -1,0 +1,489 @@
+{
+ "id": "gasista",
+ "textos": {
+  "es": {
+   "persona": "gasista",
+   "titulo": "Cada calefón y cada cocina, con su fecha y su cliente",
+   "bajada": "Anota instalaciones, revisiones y cobros por WhatsApp, y ponte avisos para volver a revisar.",
+   "dolores": [
+    {
+     "titulo": "La revisión que nadie recordó",
+     "texto": "Quedaste en volver a controlar un artefacto y pasó el año sin que lo vieras."
+    },
+    {
+     "titulo": "No saber qué instalaste",
+     "texto": "Te llaman por una estufa y no sabes si fuiste tú, ni cuándo."
+    },
+    {
+     "titulo": "Papeles en la guantera",
+     "texto": "Fechas, direcciones y saldos repartidos en papeles y chats."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para volver a revisar",
+     "texto": "Ponte un recordatorio para la fecha del próximo control. El aviso te llega a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el mes que viene revisar el calefón de Rosa",
+      "zymplo": "Listo, te aviso a ti en esa fecha."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo registrado en cada casa",
+     "texto": "Revisa lo que le cobraste y lo anotado antes de tocar un artefacto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo registrado de Rosa?",
+      "zymplo": "Te muestro sus cobros y notas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Pruebas y visitas agendadas",
+     "texto": "Anota la prueba de hermeticidad o la conexión con día y hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Miércoles a las once, prueba de gas en lo de Hugo",
+      "zymplo": "Agendado el miércoles a las once. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Orden por instalación",
+     "texto": "En camino: orden de trabajo con artefacto, detalle y estado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre la orden de la cocina de Hugo",
+      "zymplo": "Las órdenes están en camino. Por ahora lo anoto como tarea."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo al terminar",
+     "texto": "Pide el recibo del trabajo y que se envíe al cliente cuando tú digas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el recibo de Hugo y mándalo por WhatsApp",
+      "zymplo": "Recibo listo para enviar. ¿Confirmas el envío?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes y direcciones juntos",
+     "texto": "Guarda nombre, dirección y el artefacto en sus datos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Rosa, calefón en el lavadero",
+      "zymplo": "Rosa quedó guardada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos sin cobrar",
+     "texto": "Pregunta quién te debe y marca lo pagado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe?",
+      "zymplo": "Hugo tiene un saldo pendiente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto del tendido en PDF",
+     "texto": "Estamos preparando presupuestos para mandar al cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el presupuesto de la cañería nueva",
+      "zymplo": "Eso está en camino. Por ahora anoto la visita."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Turnos que pide el cliente",
+     "texto": "En camino: que el cliente pueda reservar su visita."
+    },
+    {
+     "titulo": "Visitas por zona",
+     "texto": "Estamos preparando rutas para ordenar el día."
+    },
+    {
+     "titulo": "Repuestos que llevas",
+     "texto": "En camino: control de reguladores, flexibles y llaves."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Emite certificados de gas?",
+     "r": "No. Los certificados e informes técnicos los haces por donde corresponde."
+    },
+    {
+     "p": "¿Le avisa al cliente del control?",
+     "r": "No. Te avisa a ti y tú lo llamas."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y pones tu primer aviso de revisión."
+    }
+   ],
+   "cta": "Pon por WhatsApp tu próximo aviso de revisión"
+  },
+  "pt": {
+   "persona": "instalador de gás",
+   "titulo": "Cada aquecedor e fogão com sua data e seu cliente",
+   "bajada": "Anote instalações, revisões e recebimentos no WhatsApp e crie avisos para voltar a conferir.",
+   "dolores": [
+    {
+     "titulo": "A revisão que ninguém lembrou",
+     "texto": "Combinou de voltar a conferir um aparelho e o ano passou."
+    },
+    {
+     "titulo": "Não saber o que instalou",
+     "texto": "Ligam por um aquecedor e você não sabe se foi você, nem quando."
+    },
+    {
+     "titulo": "Papel no porta-luvas",
+     "texto": "Datas, endereços e saldos espalhados em papel e conversa."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para voltar a revisar",
+     "texto": "Crie um lembrete para a data do próximo controle. O aviso chega para você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra mês que vem de revisar o aquecedor da Rosa",
+      "zymplo": "Pronto, te aviso nessa data."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O registrado em cada casa",
+     "texto": "Confira o que cobrou e anotou antes de mexer no aparelho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho registrado da Rosa?",
+      "zymplo": "Mostro as cobranças e anotações dela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Testes e visitas marcados",
+     "texto": "Anote o teste de estanqueidade ou a ligação com dia e hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quarta às onze, teste de gás no Hugo",
+      "zymplo": "Marcado quarta às onze. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordem por instalação",
+     "texto": "A caminho: ordem de serviço com aparelho, detalhe e andamento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre a ordem do fogão do Hugo",
+      "zymplo": "As ordens estão a caminho. Por enquanto anoto como tarefa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo ao terminar",
+     "texto": "Peça o recibo do serviço e envie ao cliente quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo do Hugo e manda pelo WhatsApp",
+      "zymplo": "Recibo pronto para enviar. Confirma o envio?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes e endereços juntos",
+     "texto": "Guarde nome, endereço e o aparelho nos dados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Rosa, aquecedor na área de serviço",
+      "zymplo": "Rosa salva."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos a receber",
+     "texto": "Pergunte quem te deve e marque o que foi pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem está me devendo?",
+      "zymplo": "O Hugo tem valor pendente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento da tubulação em PDF",
+     "texto": "Estamos preparando orçamentos para mandar ao cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o orçamento da tubulação nova",
+      "zymplo": "Isso está a caminho. Por enquanto anoto a visita."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Visita marcada pelo cliente",
+     "texto": "A caminho: o cliente poder reservar a visita."
+    },
+    {
+     "titulo": "Visitas por região",
+     "texto": "Estamos preparando rotas para organizar o dia."
+    },
+    {
+     "titulo": "Peças que você leva",
+     "texto": "A caminho: controle de reguladores, flexíveis e registros."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Emite laudo ou certificado de gás?",
+     "r": "Não. Laudos e documentos técnicos você faz pelo caminho próprio."
+    },
+    {
+     "p": "Avisa o cliente sobre a revisão?",
+     "r": "Não. Ele avisa você, e você chama o cliente."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande mensagem no WhatsApp e crie o primeiro aviso de revisão."
+    }
+   ],
+   "cta": "Crie no WhatsApp seu próximo aviso de revisão"
+  },
+  "en": {
+   "persona": "gas fitter",
+   "titulo": "Every heater and cooker with its date and client",
+   "bajada": "Note installs, checks and payments on WhatsApp, and set yourself alerts to go back and inspect.",
+   "dolores": [
+    {
+     "titulo": "The check nobody remembered",
+     "texto": "You said you would return to inspect a unit and the year went by."
+    },
+    {
+     "titulo": "Not knowing what you installed",
+     "texto": "Someone calls about a heater and you cannot tell if it was you, or when."
+    },
+    {
+     "titulo": "Paper in the glovebox",
+     "texto": "Dates, addresses and balances spread across scraps and chats."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Alerts to check again",
+     "texto": "Set a reminder for the next inspection date. The alert comes to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me next month to check Rosa's heater",
+      "zymplo": "Done, I will alert you on that date."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What is on file per home",
+     "texto": "Review charges and notes before touching an appliance.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Rosa?",
+      "zymplo": "Here are her charges and notes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Tests and visits booked",
+     "texto": "Note the leak test or connection with day and time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Wednesday at eleven, gas test at Hugo's",
+      "zymplo": "Booked Wednesday at eleven. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "An order per install",
+     "texto": "On the way: work order with appliance, details and status.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open the order for Hugo's cooker",
+      "zymplo": "Work orders are on the way. For now I note it as a task."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Receipt when done",
+     "texto": "Ask for the job receipt and send it to the client when you say.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Hugo's receipt and send it on WhatsApp",
+      "zymplo": "Receipt ready to send. Confirm?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clients and addresses together",
+     "texto": "Keep name, address and appliance in their details.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Rosa, water heater in the laundry room",
+      "zymplo": "Rosa is saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Unpaid balances",
+     "texto": "Ask who owes you and mark what was paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me?",
+      "zymplo": "Hugo has an open balance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Pipe run quote as PDF",
+     "texto": "We are preparing quotes to send the client.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build the quote for the new pipework",
+      "zymplo": "That is on the way. For now I note the visit."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Visits booked by clients",
+     "texto": "On the way: letting clients reserve their own visit."
+    },
+    {
+     "titulo": "Visits by area",
+     "texto": "We are preparing routes to order your day."
+    },
+    {
+     "titulo": "Parts you carry",
+     "texto": "On the way: tracking regulators, flex hoses and valves."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it issue gas certificates?",
+     "r": "No. You do certificates and technical reports through the proper channel."
+    },
+    {
+     "p": "Does it remind the client about checks?",
+     "r": "No. It alerts you, and you call them."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message and set your first inspection alert."
+    }
+   ],
+   "cta": "Set your next inspection alert on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá instalaciones, revisiones y cobros por WhatsApp, y ponete avisos para volver a revisar.",
+  "dolores": [
+   {},
+   {
+    "texto": "Te llaman por una estufa y no sabés si fuiste vos, ni cuándo."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Ponete un recordatorio para la fecha del próximo control. El aviso te llega a vos.",
+    "ejemplo": {
+     "persona": "Recordame el mes que viene revisar el calefón de Rosa",
+     "zymplo": "Listo, te aviso a vos en esa fecha."
+    }
+   },
+   {
+    "texto": "Revisá lo que le cobraste y lo anotado antes de tocar un artefacto."
+   },
+   {
+    "texto": "Anotá la prueba de hermeticidad o la conexión con día y hora."
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí la orden de la cocina de Hugo"
+    }
+   },
+   {
+    "texto": "Pedí el recibo del trabajo y que se envíe al cliente cuando vos digas.",
+    "ejemplo": {
+     "persona": "Hacé el recibo de Hugo y mandalo por WhatsApp",
+     "zymplo": "Recibo listo para enviar. ¿Confirmás el envío?"
+    }
+   },
+   {
+    "texto": "Guardá nombre, dirección y el artefacto en sus datos.",
+    "ejemplo": {
+     "persona": "Guardá a Rosa, calefón en el lavadero"
+    }
+   },
+   {
+    "texto": "Preguntá quién te debe y marcá lo pagado."
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá el presupuesto de la cañería nueva"
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {},
+   {
+    "titulo": "Repuestos que llevás"
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Los certificados e informes técnicos los hacés por donde corresponde."
+   },
+   {
+    "r": "No. Te avisa a vos y vos lo llamás."
+   },
+   {
+    "r": "Escribís por WhatsApp y ponés tu primer aviso de revisión."
+   }
+  ],
+  "cta": "Poné por WhatsApp tu próximo aviso de revisión"
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "id": "elaboracion-de-bebidas-y-hielo",
+ "textos": {
+  "es": {
+   "persona": "quien hace bebidas y hielo",
+   "titulo": "Más entregas cumplidas y menos hielo fiado en el olvido",
+   "bajada": "Para quien fabrica hielo o bebidas: el reparto agendado, cada cliente con su ficha y tus cobros a la vista, por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Pedidos de último minuto",
+     "texto": "Llega el calor, suenan los audios y una entrega para un evento queda sin anotar."
+    },
+    {
+     "titulo": "Bolsas que salen y no vuelven pagas",
+     "texto": "El bar paga el viernes, el quiosco la otra semana y nadie lleva la cuenta."
+    },
+    {
+     "titulo": "Máquinas y envases sin fecha",
+     "texto": "Cambiar filtros o pasar a buscar bidones vacíos se recuerda cuando ya es tarde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Tu reparto en orden",
+     "texto": "Agendas entregas por chat o audio y Zymplo te las recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame hielo para el cumple de Marta el sábado",
+      "zymplo": "Agendado para el sábado. Te lo recuerdo a ti antes de salir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro por enlace",
+     "texto": "Creas el cobro según tu país y la cuenta que tengas conectada, y tú se lo compartes al cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme el cobro del pedido del Bar Central",
+      "zymplo": "Creo el cobro con el importe que me dijiste. Te paso el enlace para que se lo mandes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Bares y quioscos ordenados",
+     "texto": "Ficha de cada cliente con sus datos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el contacto del quiosco de Julián",
+      "zymplo": "Listo, quedó en tus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que te compró cada uno",
+     "texto": "Historial de cobros y trabajos de cada cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué pasó con el Bar Central?",
+      "zymplo": "Aquí va su historial de cobros y entregas anotadas. Hay uno sin pagar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién debe y qué venció",
+     "texto": "Te lo muestra a ti, para que reclames cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe del reparto?",
+      "zymplo": "El quiosco de Julián está vencido. El Bar Central vence esta semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Recordatorios que se repiten",
+     "texto": "Para filtros, envases y tareas fijas, cada lunes o cada cierto día del mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cambiar el filtro cada primero de mes",
+      "zymplo": "Hecho. Te aviso cada primero de mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo para compartir",
+     "texto": "Generas el recibo del cobro y lo envías por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dame el recibo de Julián",
+      "zymplo": "Aquí está el recibo del cobro. Compártelo cuando quieras."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reparto",
+     "texto": "En camino: organizar los pedidos para entregar y seguir su estado."
+    },
+    {
+     "titulo": "Stock",
+     "texto": "En camino: saber cuántas bolsas y botellas quedan."
+    },
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "En camino: tus clientes van a poder dejar su pedido."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Toma los pedidos de mis clientes?",
+     "r": "Todavía no. Hoy anotas tú la entrega en tu agenda; los pedidos en línea están en camino."
+    },
+    {
+     "p": "¿Le recuerda al cliente que tiene que pagar?",
+     "r": "No. El aviso es para ti; tú decides cómo cobrarle."
+    },
+    {
+     "p": "¿Sirve para el cobro por enlace en mi país?",
+     "r": "Depende de tu país y la cuenta que tengas conectada. Primero se crea el cobro y luego lo compartes."
+    }
+   ],
+   "cta": "Ordenar mi reparto"
+  },
+  "pt": {
+   "persona": "quem faz bebidas e gelo",
+   "titulo": "Mais entregas cumpridas e menos gelo fiado esquecido",
+   "bajada": "Pra quem produz gelo ou bebidas: entregas agendadas, cada cliente com sua ficha e o que falta receber, pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Pedido em cima da hora",
+     "texto": "Bate o calor, chegam os áudios e a entrega de uma festa fica sem anotar."
+    },
+    {
+     "titulo": "Saco que sai e não volta pago",
+     "texto": "O bar paga na sexta, a banca na outra semana e ninguém controla."
+    },
+    {
+     "titulo": "Máquina e garrafão sem data",
+     "texto": "Trocar filtro ou buscar galão vazio só vem à cabeça quando já passou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Sua rota em ordem",
+     "texto": "Você agenda entregas por texto ou áudio e o Zymplo lembra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda gelo pra festa da Marta no sábado",
+      "zymplo": "Agendado pro sábado. Lembro você antes de sair."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por link",
+     "texto": "Você cria a cobrança conforme seu país e a conta que tiver conectada, e manda pro cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cria a cobrança do pedido do Bar Central",
+      "zymplo": "Crio com o valor que você disse. Te passo o link pra você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Bares e bancas organizados",
+     "texto": "Ficha de cada cliente com os dados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o contato da banca do Julio",
+      "zymplo": "Pronto, está nos seus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que cada um comprou",
+     "texto": "Histórico de recebimentos e trabalhos de cada cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como está o Bar Central?",
+      "zymplo": "Aqui vai o histórico de recebimentos e entregas anotadas. Tem um em aberto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem deve e o que venceu",
+     "texto": "Mostra pra você cobrar quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem me deve das entregas?",
+      "zymplo": "A banca do Julio venceu. O Bar Central vence essa semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembrete que se repete",
+     "texto": "Pra filtro, galão e tarefa fixa, toda segunda ou todo mês no mesmo dia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de trocar o filtro todo dia primeiro",
+      "zymplo": "Feito. Aviso você todo dia primeiro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo pra compartilhar",
+     "texto": "Você gera o recibo do recebimento e manda por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me dá o recibo do Julio",
+      "zymplo": "Aqui está o recibo do recebimento. Envie quando quiser."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Entregas",
+     "texto": "Chegando: organizar os pedidos pra entregar e acompanhar o andamento."
+    },
+    {
+     "titulo": "Estoque",
+     "texto": "Chegando: saber quantos sacos e garrafas restam."
+    },
+    {
+     "titulo": "Pedidos online",
+     "texto": "Chegando: seus clientes vão poder deixar o pedido."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele pega os pedidos dos meus clientes?",
+     "r": "Ainda não. Hoje você anota a entrega na agenda; o pedido online está a caminho."
+    },
+    {
+     "p": "Lembra o cliente de pagar?",
+     "r": "Não. O aviso é pra você; você decide como cobrar."
+    },
+    {
+     "p": "Dá pra cobrar por link no meu país?",
+     "r": "Depende do país e da conta conectada. A cobrança é criada primeiro e depois você compartilha."
+    }
+   ],
+   "cta": "Organizar minhas entregas"
+  },
+  "en": {
+   "persona": "ice and beverage maker",
+   "titulo": "More deliveries kept, fewer unpaid bags of ice forgotten",
+   "bajada": "For ice and drink makers: deliveries scheduled, a file for every customer and payments due in sight, all on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Last-minute orders",
+     "texto": "Heat arrives, voice notes pile up and a party delivery never gets written down."
+    },
+    {
+     "titulo": "Bags that leave and are not paid",
+     "texto": "The bar pays Friday, the kiosk next week and nobody keeps score."
+    },
+    {
+     "titulo": "Machines and jugs with no date",
+     "texto": "Changing filters or collecting empties comes to mind too late."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Your route in order",
+     "texto": "Schedule deliveries by text or voice and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule ice for Marta's party on Saturday",
+      "zymplo": "Booked for Saturday. I will remind you before you head out."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Payment links",
+     "texto": "Create the charge according to your country and connected account, then share it with the customer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create the charge for Central Bar's order",
+      "zymplo": "I will create it with the amount you told me and hand you the link to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Bars and kiosks organised",
+     "texto": "A file with each customer's details.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the contact for Julian's kiosk",
+      "zymplo": "Done, it is in your customers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What each one bought",
+     "texto": "Payment and job history for every customer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is the story with Central Bar?",
+      "zymplo": "Here is their history of payments and logged deliveries. One is unpaid."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who owes and what is overdue",
+     "texto": "Shown to you, so you ask when you choose.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me from deliveries?",
+      "zymplo": "Julian's kiosk is overdue. Central Bar is due this week."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Repeating reminders",
+     "texto": "For filters, jugs and fixed chores, every Monday or a set day each month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to change the filter every first of the month",
+      "zymplo": "Done. I will alert you on each first of the month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "A receipt to share",
+     "texto": "Create the payment receipt and send it by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Give me Julian's receipt",
+      "zymplo": "Here is the payment receipt. Share it whenever you like."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Delivery",
+     "texto": "Coming: organise orders to deliver and follow their status."
+    },
+    {
+     "titulo": "Stock",
+     "texto": "Coming: know how many bags and bottles are left."
+    },
+    {
+     "titulo": "Online orders",
+     "texto": "Coming: your customers will be able to leave their orders."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it take orders from my customers?",
+     "r": "Not yet. Today you log the delivery in your schedule; online orders are on the way."
+    },
+    {
+     "p": "Does it remind the customer to pay?",
+     "r": "No. The alert is for you; you decide how to collect."
+    },
+    {
+     "p": "Do payment links work in my country?",
+     "r": "It depends on your country and connected account. The charge is created first, then you share it."
+    }
+   ],
+   "cta": "Sort out my deliveries"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Agendás entregas por chat o audio y Zymplo te las recuerda a vos.",
+    "ejemplo": {
+     "persona": "Agendame hielo para el cumple de Marta el sábado",
+     "zymplo": "Agendado para el sábado. Te lo recuerdo a vos antes de salir."
+    }
+   },
+   {
+    "texto": "Creás el cobro según tu país y la cuenta que tengas conectada, y vos se lo compartís al cliente.",
+    "ejemplo": {
+     "persona": "Haceme el cobro del pedido del Bar Central"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá el contacto del quiosco de Julián"
+    }
+   },
+   {},
+   {
+    "texto": "Te lo muestra a vos, para que reclames cuando quieras."
+   },
+   {
+    "ejemplo": {
+     "persona": "Recordame cambiar el filtro cada primero de mes"
+    }
+   },
+   {
+    "texto": "Generás el recibo del cobro y lo enviás por WhatsApp o correo.",
+    "ejemplo": {
+     "zymplo": "Aquí está el recibo del cobro. Compartilo cuando quieras."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Hoy anotás vos la entrega en tu agenda; los pedidos en línea están en camino."
+   },
+   {
+    "r": "No. El aviso es para vos; vos decidís cómo cobrarle."
+   },
+   {
+    "r": "Depende de tu país y la cuenta que tengas conectada. Primero se crea el cobro y luego lo compartís."
+   }
+  ]
+ }
+}

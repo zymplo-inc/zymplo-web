@@ -1,0 +1,485 @@
+{
+ "id": "despachante-de-aduanas",
+ "textos": {
+  "es": {
+   "persona": "despachante de aduana",
+   "titulo": "Cada operación con su fecha, su gasto y su cobro",
+   "bajada": "Anota por WhatsApp los vencimientos de cada carga, lo que adelantaste por el importador y lo que falta que te paguen.",
+   "dolores": [
+    {
+     "titulo": "Plazos que cuestan caro",
+     "texto": "Una carga en depósito corre contra reloj y un documento olvidado sale en demoras."
+    },
+    {
+     "titulo": "Adelantos sin recuperar",
+     "texto": "Pagas tasas, estadía y flete por el cliente y luego cuesta reclamar cada importe."
+    },
+    {
+     "titulo": "Carpetas que se mezclan",
+     "texto": "Varios importadores a la vez y no recuerdas qué le falta presentar a cada uno."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimientos que te persiguen a ti",
+     "texto": "Avisos para ti por cada plazo de carga, una vez o repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame el jueves que vence el depósito de la carga de Esteban",
+      "zymplo": "Te aviso el jueves."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Papeles que faltan",
+     "texto": "Lista de documentos a pedir o presentar, con fecha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pedir el certificado de origen a Laura el lunes",
+      "zymplo": "Anotado en tus pendientes para el lunes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lo adelantado por el cliente",
+     "texto": "Registra tasas, fletes y estadías, o manda la foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pagué la estadía del contenedor de Esteban",
+      "zymplo": "¿Cuánto fue? Lo anoto como gasto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Importadores que deben",
+     "texto": "Mira honorarios y reintegros pendientes. Antes de anotar un cobro te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe?",
+      "zymplo": "Esteban tiene un saldo pendiente y Laura uno vencido."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Datos de cada importador",
+     "texto": "Guarda contactos y datos, y encuéntralos al momento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Laura, importadora de repuestos",
+      "zymplo": "Guardada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura de honorarios",
+     "texto": "Prepara y emite tu factura o nota electrónica donde ya está habilitada, según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura de honorarios para Laura",
+      "zymplo": "Si tu país ya está habilitado, preparo el borrador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Costeo de la operación en PDF",
+     "texto": "El presupuesto en PDF para el importador está en camino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el presupuesto de la importación de Esteban",
+      "zymplo": "El presupuesto en PDF está en camino. Por ahora puedo recordarte que se lo pases."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Estado de la carga al cliente",
+     "texto": "Que un asistente responda a tus importadores está en camino.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Contéstale a Laura cómo va su carga",
+      "zymplo": "Responder a tus clientes está en camino. Por ahora puedo anotarte que le escribas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cuentas ampliadas",
+     "texto": "En camino. Hoy ves ingresos, gastos y pendientes."
+    },
+    {
+     "titulo": "Conexión con otros programas",
+     "texto": "En camino: enlazar tus datos con las herramientas que ya usas."
+    },
+    {
+     "titulo": "Ubicación de la carga",
+     "texto": "En camino: saber dónde está cada transporte."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Presenta declaraciones ante la aduana?",
+     "r": "No. No clasifica ni presenta nada; anotas plazos, gastos y cobros."
+    },
+    {
+     "p": "¿Guarda los documentos de cada carga?",
+     "r": "No es un archivo de carpetas. Puedes anotar qué falta y cuándo."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp el próximo plazo que no puedes perder."
+    }
+   ],
+   "cta": "Anota tu próximo plazo por WhatsApp"
+  },
+  "pt": {
+   "persona": "despachante aduaneiro",
+   "titulo": "Cada processo com prazo, gasto e recebimento",
+   "bajada": "Anote no WhatsApp os prazos de cada carga, o que adiantou pelo importador e o que ainda falta receber.",
+   "dolores": [
+    {
+     "titulo": "Prazo que custa caro",
+     "texto": "Carga no terminal corre contra o relógio e um documento esquecido vira demurrage."
+    },
+    {
+     "titulo": "Adiantamento sem retorno",
+     "texto": "Você paga taxas, armazenagem e frete pelo cliente e depois é um sufoco cobrar cada valor."
+    },
+    {
+     "titulo": "Pastas misturadas",
+     "texto": "Vários importadores ao mesmo tempo e você não lembra o que falta de cada um."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Prazos avisados para você",
+     "texto": "Avisos para você em cada prazo de carga, uma vez ou repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa quinta que vence a armazenagem da carga do Estêvão",
+      "zymplo": "Te aviso na quinta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Papéis que faltam",
+     "texto": "Lista de documentos para pedir ou protocolar, com data.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pedir o certificado de origem para a Laura na segunda",
+      "zymplo": "Anotado nas pendências para segunda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O que você adiantou",
+     "texto": "Registre taxas, fretes e armazenagem, ou mande a foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paguei a armazenagem do contêiner do Estêvão",
+      "zymplo": "Quanto foi? Anoto como despesa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Importadores em aberto",
+     "texto": "Veja honorários e reembolsos pendentes. Antes de anotar um recebimento, ele pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem está me devendo?",
+      "zymplo": "O Estêvão tem saldo pendente e a Laura um vencido."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Dados de cada importador",
+     "texto": "Guarde contatos e dados e ache na hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Laura, importadora de peças",
+      "zymplo": "Salva."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota dos honorários",
+     "texto": "Prepare e emita sua nota eletrônica onde já está habilitada, conforme o seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota de honorários para a Laura",
+      "zymplo": "Se já estiver habilitada para você, preparo o rascunho."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Estimativa da operação em PDF",
+     "texto": "O orçamento em PDF para o importador está a caminho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o orçamento da importação do Estêvão",
+      "zymplo": "O orçamento em PDF está a caminho. Por enquanto posso te lembrar de passar os valores."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Situação da carga ao cliente",
+     "texto": "Um assistente que responda aos seus importadores está a caminho.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Responde a Laura como anda a carga",
+      "zymplo": "Responder clientes está a caminho. Por enquanto posso te lembrar de escrever."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Contas ampliadas",
+     "texto": "A caminho. Hoje você vê receitas, despesas e pendências."
+    },
+    {
+     "titulo": "Ligação com outros programas",
+     "texto": "A caminho: conectar seus dados com o que você já usa."
+    },
+    {
+     "titulo": "Localização da carga",
+     "texto": "A caminho: saber onde está cada transporte."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele registra declarações na aduana?",
+     "r": "Não. Não classifica nem protocola nada; você anota prazos, gastos e recebimentos."
+    },
+    {
+     "p": "Guarda os documentos de cada carga?",
+     "r": "Não é um arquivo de pastas. Dá para anotar o que falta e quando."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Mande no WhatsApp o próximo prazo que você não pode perder."
+    }
+   ],
+   "cta": "Anote o próximo prazo pelo WhatsApp"
+  },
+  "en": {
+   "persona": "customs broker",
+   "titulo": "Every shipment with its deadline, cost and fee",
+   "bajada": "Note on WhatsApp each cargo deadline, what you advanced for the importer and what is still unpaid.",
+   "dolores": [
+    {
+     "titulo": "Costly deadlines",
+     "texto": "Cargo in storage runs against the clock and a missed document turns into charges."
+    },
+    {
+     "titulo": "Advances not recovered",
+     "texto": "You pay duties, storage and freight for the client and then chase every amount."
+    },
+    {
+     "titulo": "Files that blur",
+     "texto": "Several importers at once and you forget what each still has to provide."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Deadline reminders to you",
+     "texto": "Reminders for each cargo date, once or repeating.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Thursday that storage for Stephen's cargo ends",
+      "zymplo": "I will remind you on Thursday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Missing paperwork",
+     "texto": "A dated list of documents to request or file.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ask Laura for the certificate of origin on Monday",
+      "zymplo": "On your list for Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "What you advanced",
+     "texto": "Record duties, freight and storage, or send a photo of the receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I paid storage for Stephen's container",
+      "zymplo": "How much was it? I will log it as an expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Importers who owe you",
+     "texto": "See pending fees and reimbursements. It asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me?",
+      "zymplo": "Stephen has a pending balance and Laura an overdue one."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Each importer's details",
+     "texto": "Save contacts and data and find them right away.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Laura, spare parts importer",
+      "zymplo": "Saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Fee invoice",
+     "texto": "Prepare and issue your electronic invoice where it is already enabled, depending on your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Fee invoice for Laura",
+      "zymplo": "If it is enabled for your country, I will prepare the draft."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF cost estimate",
+     "texto": "PDF quotes for importers are on the way.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Draft the quote for Stephen's import",
+      "zymplo": "PDF quotes are on the way. For now I can remind you to send the figures."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Cargo updates for clients",
+     "texto": "An assistant that answers your importers is on the way.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tell Laura how her cargo is going",
+      "zymplo": "Replying to clients is on the way. For now I can remind you to write."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Fuller accounts",
+     "texto": "On the way. Today you see income, expenses and pending amounts."
+    },
+    {
+     "titulo": "Links to other programs",
+     "texto": "On the way: connecting your data with what you already use."
+    },
+    {
+     "titulo": "Cargo location",
+     "texto": "On the way: knowing where each transport is."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it file customs declarations?",
+     "r": "No. It does not classify or file anything; you note deadlines, costs and payments."
+    },
+    {
+     "p": "Does it store each shipment's documents?",
+     "r": "It is not a file archive. You can note what is missing and when."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send us on WhatsApp the next deadline you cannot miss."
+    }
+   ],
+   "cta": "Log your next deadline on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá por WhatsApp los vencimientos de cada carga, lo que adelantaste por el importador y lo que falta que te paguen.",
+  "dolores": [
+   {},
+   {
+    "texto": "Pagás tasas, estadía y flete por el cliente y después cuesta reclamar cada importe."
+   },
+   {
+    "texto": "Varios importadores a la vez y no recordás qué le falta presentar a cada uno."
+   }
+  ],
+  "resuelve": [
+   {
+    "titulo": "Vencimientos que te persiguen a vos",
+    "texto": "Avisos para vos por cada plazo de carga, una vez o repetidos.",
+    "ejemplo": {
+     "persona": "Avisame el jueves que vence el depósito de la carga de Esteban"
+    }
+   },
+   {},
+   {
+    "texto": "Registrá tasas, fletes y estadías, o mandá la foto del comprobante."
+   },
+   {
+    "texto": "Mirá honorarios y reintegros pendientes. Antes de anotar un cobro te pregunta."
+   },
+   {
+    "texto": "Guardá contactos y datos, y encontralos al momento.",
+    "ejemplo": {
+     "persona": "Guardá a Laura, importadora de repuestos"
+    }
+   },
+   {
+    "texto": "Prepará y emití tu factura o nota electrónica donde ya está habilitada, según tu país."
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá el presupuesto de la importación de Esteban"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Contestale a Laura cómo va su carga"
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "En camino: enlazar tus datos con las herramientas que ya usás."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. No clasifica ni presenta nada; anotás plazos, gastos y cobros."
+   },
+   {
+    "r": "No es un archivo de carpetas. Podés anotar qué falta y cuándo."
+   },
+   {
+    "r": "Escribís por WhatsApp el próximo plazo que no podés perder."
+   }
+  ],
+  "cta": "Anotá tu próximo plazo por WhatsApp"
+ }
+}

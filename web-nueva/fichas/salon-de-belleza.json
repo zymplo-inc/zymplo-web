@@ -1,0 +1,428 @@
+{
+ "id": "salon-de-belleza",
+ "textos": {
+  "es": {
+   "persona": "dueña de salón de belleza",
+   "titulo": "Tu salón sin libreta: citas, clientas y cuentas del mes",
+   "bajada": "Para dueñas de salón: lo que se agenda, quién debe y lo que se gasta en productos, dicho por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Todo pasa por tu teléfono",
+     "texto": "Turnos, cambios y consultas llegan juntos mientras atiendes."
+    },
+    {
+     "titulo": "No sabes qué deja el salón",
+     "texto": "Entra plata todos los días y a fin de mes no está claro qué quedó."
+    },
+    {
+     "titulo": "Proveedoras y pagos por fechas",
+     "texto": "Cosméticos, lavandería, alquiler. Un olvido y hay corte o recargo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "El mes del salón claro",
+     "texto": "Ingresos, gastos y pendientes sin planillas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo va el salón este mes?",
+      "zymplo": "Te muestro lo que entró, lo gastado y lo pendiente según lo anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Agenda dictada",
+     "texto": "Anotas cada cita con servicio y clienta desde el celular.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorena, alisado, martes a las tres.",
+      "zymplo": "Agendado el martes a las tres: alisado de Lorena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores guardados",
+     "texto": "Quién te trae cada producto y qué le compras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Delia como proveedora de cosméticos.",
+      "zymplo": "Guardada Delia como proveedora de cosméticos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Alquiler y pagos sin atraso",
+     "texto": "Compromisos que se repiten cada mes, con aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame pagar el alquiler el día cinco de cada mes.",
+      "zymplo": "Listo. Cada mes, el día cinco, te aviso del alquiler."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientas con su ficha",
+     "texto": "Servicios que prefiere y notas importantes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorena es sensible al amoníaco.",
+      "zymplo": "Anotado en la ficha de Lorena: sensible al amoníaco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura o nota a la clienta",
+     "texto": "Donde está disponible según el país, desde el mismo lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la factura del alisado de Lorena.",
+      "zymplo": "Si en tu país está disponible, la preparo para que la revises."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Turnos del equipo",
+     "texto": "En camino: quién trabaja cada día y su agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién atiende el sábado?",
+      "zymplo": "Los turnos del equipo están en camino. Hoy te muestro tu agenda."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva desde un enlace",
+     "texto": "En camino: la clienta elige servicio y hora."
+    },
+    {
+     "titulo": "Club de clientas",
+     "texto": "En camino: premiar a las que vuelven."
+    },
+    {
+     "titulo": "Pagos al personal",
+     "texto": "En camino: ordenar lo que cobra cada persona."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Mis estilistas tienen su acceso?",
+     "r": "No todavía. Las agendas por persona y las comisiones están en camino."
+    },
+    {
+     "p": "¿Contesta a las clientas solo?",
+     "r": "No. Tú contestas; Zymplo te ayuda a anotar lo que acuerdan."
+    },
+    {
+     "p": "¿Lleva el stock de productos?",
+     "r": "El control de existencias está en camino. Hoy registra las compras."
+    }
+   ],
+   "cta": "Ordenar mi salón por WhatsApp"
+  },
+  "pt": {
+   "persona": "dona de salão de beleza",
+   "titulo": "Seu salão sem caderninho: horários, clientes e contas do mês",
+   "bajada": "Pra donas de salão: o que se marca, quem deve e o que se gasta em produto, falado no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Tudo cai no seu celular",
+     "texto": "Horário, remarcação e dúvida chegam juntos enquanto você atende."
+    },
+    {
+     "titulo": "Não sabe o que o salão deixa",
+     "texto": "Entra dinheiro todo dia e no fim do mês não fica claro o que sobrou."
+    },
+    {
+     "titulo": "Fornecedor e conta com data",
+     "texto": "Cosmético, lavanderia, aluguel. Um esquecimento e vem multa."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "O mês do salão claro",
+     "texto": "Entradas, gastos e pendências sem planilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como tá o salão esse mês?",
+      "zymplo": "Te mostro o que entrou, os gastos e as pendências pelo anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Agenda ditada",
+     "texto": "Cada horário com serviço e cliente, pelo celular.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorena, progressiva, terça às três.",
+      "zymplo": "Marcado terça às três: progressiva da Lorena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores guardados",
+     "texto": "Quem traz cada produto e o que você compra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Délia como fornecedora de cosméticos.",
+      "zymplo": "Guardei a Délia como fornecedora de cosméticos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aluguel e contas em dia",
+     "texto": "Compromissos que se repetem todo mês, com aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de pagar o aluguel todo dia cinco.",
+      "zymplo": "Pronto. Todo dia cinco te aviso do aluguel."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes com ficha",
+     "texto": "Serviço preferido e observações importantes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Lorena é sensível a amônia.",
+      "zymplo": "Anotado na ficha da Lorena: sensível a amônia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pra cliente",
+     "texto": "Onde estiver disponível no país, no mesmo lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota da progressiva da Lorena.",
+      "zymplo": "Se estiver disponível no seu país, preparo pra você conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Escala da equipe",
+     "texto": "Em breve: quem trabalha cada dia e a agenda de cada um.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem atende sábado?",
+      "zymplo": "A escala da equipe está a caminho. Hoje te mostro a sua agenda."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva por link",
+     "texto": "Em breve: a cliente escolhe serviço e horário."
+    },
+    {
+     "titulo": "Clube de clientes",
+     "texto": "Em breve: premiar quem volta."
+    },
+    {
+     "titulo": "Pagamento da equipe",
+     "texto": "Em breve: organizar o que cada pessoa recebe."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Minhas profissionais têm acesso próprio?",
+     "r": "Ainda não. Agenda por pessoa e comissão estão a caminho."
+    },
+    {
+     "p": "Ele responde as clientes sozinho?",
+     "r": "Não. Você responde; o Zymplo ajuda a anotar o combinado."
+    },
+    {
+     "p": "Controla estoque de produto?",
+     "r": "O controle de estoque está a caminho. Hoje registra as compras."
+    }
+   ],
+   "cta": "Organizar meu salão pelo WhatsApp"
+  },
+  "en": {
+   "persona": "beauty salon owner",
+   "titulo": "Your salon without the notebook: bookings, clients and the month",
+   "bajada": "For salon owners: bookings, who owes and product spending, all said over WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Everything hits your phone",
+     "texto": "Bookings, changes and questions arrive together while you work."
+    },
+    {
+     "titulo": "What the salon really leaves",
+     "texto": "Money comes in daily and at month end it is unclear what remains."
+    },
+    {
+     "titulo": "Suppliers and due dates",
+     "texto": "Cosmetics, laundry, rent. Miss one and there is a penalty."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Your salon month, clear",
+     "texto": "Income, costs and pending items without spreadsheets.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How is the salon doing this month?",
+      "zymplo": "Here is what came in, what was spent and what is pending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Calendar by voice",
+     "texto": "Each appointment with service and client, from your phone.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorena, straightening, Tuesday at three.",
+      "zymplo": "Booked Tuesday at three: straightening for Lorena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Suppliers saved",
+     "texto": "Who brings each product and what you buy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Delia as cosmetics supplier.",
+      "zymplo": "Delia saved as cosmetics supplier."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Rent and bills on time",
+     "texto": "Monthly commitments with an alert.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to pay rent on the fifth every month.",
+      "zymplo": "Done. On the fifth of each month I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Client records",
+     "texto": "Preferred services and important notes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorena is sensitive to ammonia.",
+      "zymplo": "Noted on Lorena record: sensitive to ammonia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice the client",
+     "texto": "Where available in your country, from the same place.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Lorena invoice for the straightening.",
+      "zymplo": "If it is available in your country, I will prepare it for review."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Staff shifts",
+     "texto": "Coming: who works each day and their calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who works on Saturday?",
+      "zymplo": "Staff shifts are coming. Today I can show your calendar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Booking from a link",
+     "texto": "Coming: clients choose service and time."
+    },
+    {
+     "titulo": "Client club",
+     "texto": "Coming: reward the ones who return."
+    },
+    {
+     "titulo": "Staff pay",
+     "texto": "Coming: keep what each person earns in order."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Do my stylists get their own login?",
+     "r": "Not yet. Per person calendars and commissions are coming."
+    },
+    {
+     "p": "Does it answer clients by itself?",
+     "r": "No. You reply; Zymplo helps you note what you agreed."
+    },
+    {
+     "p": "Does it track product stock?",
+     "r": "Stock tracking is coming. Today it records purchases."
+    }
+   ],
+   "cta": "Organize my salon on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Turnos, cambios y consultas llegan juntos mientras atendés."
+   },
+   {
+    "titulo": "No sabés qué deja el salón"
+   },
+   {}
+  ],
+  "resuelve": [
+   {},
+   {
+    "texto": "Anotás cada cita con servicio y clienta desde el celular."
+   },
+   {
+    "texto": "Quién te trae cada producto y qué le comprás.",
+    "ejemplo": {
+     "persona": "Guardá a Delia como proveedora de cosméticos."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Recordame pagar el alquiler el día cinco de cada mes."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Hacé la factura del alisado de Lorena."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Vos contestás; Zymplo te ayuda a anotar lo que acuerdan."
+   },
+   {}
+  ]
+ }
+}

@@ -1,0 +1,426 @@
+{
+ "id": "transporte-de-carga",
+ "textos": {
+  "es": {
+   "persona": "Camionero o dueño de camiones",
+   "titulo": "Tus viajes, papeles y fletes por cobrar, al día",
+   "bajada": "Para quien transporta carga con uno o pocos camiones: los comprobantes no se pierden en la cabina y sabes qué flete sigue sin pagarse.",
+   "dolores": [
+    {
+     "titulo": "El saldo del flete no llega",
+     "texto": "Se cobra un adelanto, se entrega la carga y el resto se estira semanas sin que nadie lo siga."
+    },
+    {
+     "titulo": "Papeles en la guantera",
+     "texto": "Remitos, pólizas y comprobantes se mojan, se pierden o aparecen cuando ya no sirven."
+    },
+    {
+     "titulo": "El taller y las cubiertas sorprenden",
+     "texto": "Un gasto grande cae sin aviso porque nadie anotó cuándo fue el último cambio."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Papeles del viaje guardados",
+     "texto": "Manda la foto del remito o la póliza y queda archivada para encontrarla.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda este remito del viaje a Córdoba.",
+      "zymplo": "Guardado en tus documentos como remito del viaje a Córdoba."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu factura o nota del flete",
+     "texto": "Donde está disponible en tu país, la emites con los datos del cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura del flete para la distribuidora.",
+      "zymplo": "La armo con los datos de la distribuidora. Confirma antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Talleres, gomerías y estaciones",
+     "texto": "Tus proveedores con su contacto y lo que les debes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuál es la gomería de la ruta donde pagué la última vez?",
+      "zymplo": "Es la gomería El Cruce. Tienes su contacto guardado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras del camión anotadas",
+     "texto": "Cubiertas, aceite o repuestos quedan registrados con su fecha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré dos cubiertas traseras hoy.",
+      "zymplo": "Anotada la compra de dos cubiertas con fecha de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "El saldo pendiente no se olvida",
+     "texto": "Zymplo te avisa de cobros vencidos y el mensaje lo mandas tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué fletes me deben?",
+      "zymplo": "Te deben el viaje de la distribuidora y el de Rosario. El de Rosario ya venció."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Revisiones a tiempo, en camino",
+     "texto": "En camino: avisos de service por fecha o recorrido en ZyMAP.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "¿Cuándo toca el cambio de aceite?",
+      "zymplo": "El plan de mantenimiento está en camino. Mientras, puedo recordártelo en una fecha que me digas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Posición del camión, en camino",
+     "texto": "En camino: ver dónde anda cada unidad y sus alertas.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "¿Por dónde va el camión de Raúl?",
+      "zymplo": "Cuando esté conectado te muestro su última posición."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Control del combustible",
+     "texto": "En camino: carga y consumo por camión."
+    },
+    {
+     "titulo": "Ruta sobre el mapa",
+     "texto": "En camino: planear el viaje antes de salir."
+    },
+    {
+     "titulo": "Encontrar cargas nuevas",
+     "texto": "En camino: un lugar donde ofrecer viajes disponibles."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Me consigue cargas?",
+     "r": "No. Zymplo no es una bolsa de fletes; ordena los viajes que ya tienes."
+    },
+    {
+     "p": "¿Funciona sin señal en la ruta?",
+     "r": "Sólo algunas acciones de la app quedan en espera. Para chatear necesitas conexión."
+    },
+    {
+     "p": "¿Emite la documentación de transporte?",
+     "r": "Emite tu factura o nota donde está disponible; los documentos de carga propios de cada país los guardas como archivo."
+    }
+   ],
+   "cta": "Ordenar mis viajes"
+  },
+  "pt": {
+   "persona": "Caminhoneiro ou dono de caminhões",
+   "titulo": "Viagens, papéis e fretes a receber em dia",
+   "bajada": "Pra quem transporta carga com um ou poucos caminhões: comprovante não some na cabine e você sabe qual frete ainda não foi pago.",
+   "dolores": [
+    {
+     "titulo": "O saldo do frete não cai",
+     "texto": "Pega o adiantamento, entrega a carga e o resto se arrasta por semanas sem ninguém acompanhar."
+    },
+    {
+     "titulo": "Papelada no porta-luvas",
+     "texto": "Canhoto, apólice e comprovante molham, somem ou aparecem tarde demais."
+    },
+    {
+     "titulo": "Oficina e pneu pegam de surpresa",
+     "texto": "O gasto grande chega sem aviso porque ninguém anotou a última troca."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Papéis da viagem guardados",
+     "texto": "Mande a foto do canhoto ou da apólice e fica arquivado pra achar depois.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda esse canhoto da viagem pra Curitiba.",
+      "zymplo": "Guardado nos seus documentos como canhoto da viagem pra Curitiba."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota do frete",
+     "texto": "Onde estiver disponível no seu país, você emite com os dados do cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota do frete pra distribuidora.",
+      "zymplo": "Monto com os dados da distribuidora. Confirma antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Oficinas, borracharias e postos",
+     "texto": "Seus fornecedores com contato e o que você deve a eles.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Qual foi a borracharia da estrada que usei da última vez?",
+      "zymplo": "Foi a borracharia Trevo. O contato tá salvo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras do caminhão anotadas",
+     "texto": "Pneu, óleo e peça ficam registrados com a data.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei dois pneus traseiros hoje.",
+      "zymplo": "Compra de dois pneus anotada com a data de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo pendente não é esquecido",
+     "texto": "O Zymplo avisa você dos recebimentos vencidos e a mensagem quem manda é você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais fretes me devem?",
+      "zymplo": "O da distribuidora e o de Londrina. O de Londrina já venceu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Revisão na hora certa, em breve",
+     "texto": "Em breve: aviso de manutenção por data ou rodagem no ZyMAP.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Quando é a próxima troca de óleo?",
+      "zymplo": "O plano de manutenção está a caminho. Enquanto isso, posso te lembrar numa data que você falar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Posição do caminhão, em breve",
+     "texto": "Em breve: ver onde cada caminhão está e seus alertas.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Onde tá o caminhão do Raul?",
+      "zymplo": "Quando ele estiver conectado, te mostro a última posição."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Controle do combustível",
+     "texto": "Em breve: abastecimento e consumo por caminhão."
+    },
+    {
+     "titulo": "Rota no mapa",
+     "texto": "Em breve: planejar a viagem antes de sair."
+    },
+    {
+     "titulo": "Achar novas cargas",
+     "texto": "Em breve: um lugar pra oferecer viagens disponíveis."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele arruma carga pra mim?",
+     "r": "Não. O Zymplo não é bolsa de fretes; organiza as viagens que você já tem."
+    },
+    {
+     "p": "Funciona sem sinal na estrada?",
+     "r": "Só algumas ações do app ficam na fila. Pra conversar, precisa de conexão."
+    },
+    {
+     "p": "Emite documento de transporte?",
+     "r": "Emite sua nota onde estiver disponível; documentos de carga de cada país você guarda como arquivo."
+    }
+   ],
+   "cta": "Organizar minhas viagens"
+  },
+  "en": {
+   "persona": "Truck driver or small fleet owner",
+   "titulo": "Trips, paperwork and unpaid loads, all up to date",
+   "bajada": "For people hauling freight with one or a few trucks: slips stop vanishing in the cab and you know which load is still unpaid.",
+   "dolores": [
+    {
+     "titulo": "The balance never lands",
+     "texto": "You get an advance, deliver the load and the rest drags for weeks with nobody tracking it."
+    },
+    {
+     "titulo": "Paper in the glovebox",
+     "texto": "Delivery slips and policies get wet, get lost or turn up too late."
+    },
+    {
+     "titulo": "Workshop and tyre shocks",
+     "texto": "A big bill arrives unannounced because nobody noted the last change."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Trip papers kept safe",
+     "texto": "Send a photo of the slip or policy and it is filed where you can find it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save this slip from the northern run.",
+      "zymplo": "Saved in your documents as the northern run slip."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your freight invoice or note",
+     "texto": "Where available in your country, issue it with the client’s details.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice the distributor for that load.",
+      "zymplo": "I will prepare it with their details. Confirm before issuing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Workshops, tyre shops and stations",
+     "texto": "Your suppliers with contacts and what you owe them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which roadside tyre shop did I use last?",
+      "zymplo": "Crossroads Tyres. Their contact is saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Truck purchases noted",
+     "texto": "Tyres, oil and parts are recorded with their date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought two rear tyres today.",
+      "zymplo": "Purchase of two tyres logged with today’s date."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balances are not forgotten",
+     "texto": "Zymplo tells you about overdue payments, and you send the message.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which loads are unpaid?",
+      "zymplo": "The distributor’s and the coast run. The coast run is overdue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Servicing on time, coming",
+     "texto": "Coming: service alerts by date or distance in ZyMAP.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "When is the next oil change?",
+      "zymplo": "Maintenance planning is coming. Meanwhile I can remind you on a date you choose."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Truck position, coming",
+     "texto": "Coming: see where each truck is and its alerts.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Where is Raul’s truck?",
+      "zymplo": "Once it is connected I will show its last position."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Fuel tracking",
+     "texto": "Coming: fill-ups and consumption per truck."
+    },
+    {
+     "titulo": "Route on a map",
+     "texto": "Coming: plan the trip before leaving."
+    },
+    {
+     "titulo": "Find new loads",
+     "texto": "Coming: a place to offer open trips."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Will it find me loads?",
+     "r": "No. Zymplo is not a freight board; it organises the trips you already have."
+    },
+    {
+     "p": "Does it work with no signal?",
+     "r": "Only some app actions wait in a queue. Chatting needs a connection."
+    },
+    {
+     "p": "Does it issue transport documents?",
+     "r": "It issues your invoice or note where available; country-specific load papers you keep as files."
+    }
+   ],
+   "cta": "Organise my trips"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien transporta carga con uno o pocos camiones: los comprobantes no se pierden en la cabina y sabés qué flete sigue sin pagarse.",
+  "resuelve": [
+   {
+    "texto": "Mandá la foto del remito o la póliza y queda archivada para encontrarla.",
+    "ejemplo": {
+     "persona": "Guardá este remito del viaje a Córdoba."
+    }
+   },
+   {
+    "texto": "Donde está disponible en tu país, la emitís con los datos del cliente.",
+    "ejemplo": {
+     "zymplo": "La armo con los datos de la distribuidora. Confirmá antes de emitir."
+    }
+   },
+   {
+    "texto": "Tus proveedores con su contacto y lo que les debés.",
+    "ejemplo": {
+     "zymplo": "Es la gomería El Cruce. Tenés su contacto guardado."
+    }
+   },
+   {},
+   {
+    "texto": "Zymplo te avisa de cobros vencidos y el mensaje lo mandás vos."
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Zymplo no es una bolsa de fletes; ordena los viajes que ya tenés."
+   },
+   {
+    "r": "Sólo algunas acciones de la app quedan en espera. Para chatear necesitás conexión."
+   },
+   {
+    "r": "Emite tu factura o nota donde está disponible; los documentos de carga propios de cada país los guardás como archivo."
+   }
+  ]
+ }
+}

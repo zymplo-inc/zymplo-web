@@ -1,0 +1,476 @@
+{
+ "id": "celulares",
+ "textos": {
+  "es": {
+   "persona": "técnico de celulares",
+   "titulo": "Sabe qué equipo está listo, cuál espera pantalla y quién debe",
+   "bajada": "Para el que repara celulares en mostrador o a domicilio: equipos recibidos, señas, repuestos y saldos anotados por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "¿Ya está mi celular?",
+     "texto": "Preguntan a cada rato y tienes que mirar el cajón y la memoria."
+    },
+    {
+     "titulo": "Pantallas pedidas y sin llegar",
+     "texto": "Entre módulos, baterías y flex, cuesta saber qué pediste para cada equipo."
+    },
+    {
+     "titulo": "Señas en el aire",
+     "texto": "Dejan una parte para la pantalla y después nadie recuerda cuánto falta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "La cola del mostrador",
+     "texto": "Dicta lo que entra y táchalo cuando salga.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota revisar el teléfono de Kevin, no carga",
+      "zymplo": "Anotada la tarea: revisar el equipo de Kevin, no carga."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que deja el día",
+     "texto": "Anota cada reparación cobrada y cada pantalla comprada; pide el total del mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré dos baterías al mayorista",
+      "zymplo": "Gasto registrado en repuestos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Señas y restos",
+     "texto": "Queda escrito quién dejó saldo y cuánto falta cobrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me debe Yesica?",
+      "zymplo": "Yesica tiene un saldo pendiente por el cambio de pantalla."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "El pedido al proveedor",
+     "texto": "Zymplo te avisa a ti para reclamar el repuesto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame a las 11 preguntar por el módulo de Kevin",
+      "zymplo": "A las 11 te aviso: módulo de Kevin."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu factura o nota",
+     "texto": "Según tu país, la emites desde Zymplo después de cobrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la nota de Yesica por la pantalla",
+      "zymplo": "Según tu país, armo la nota de Yesica por la pantalla para que la revises."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fotos de recibido guardadas",
+     "texto": "Manda la orden firmada o la foto del equipo y queda en tus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda esta foto del equipo de Kevin con la tapa rota",
+      "zymplo": "Guardada en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Pronto, una orden por equipo",
+     "texto": "Vas a poder registrar falla, estado y accesorios de cada celular que recibas.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Orden para el equipo de Kevin, sin funda ni chip",
+      "zymplo": "Así se va a ver: orden con falla, estado y accesorios."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "serie_imei",
+     "titulo": "Pronto, el identificador de cada equipo",
+     "texto": "Vas a poder guardar el número del teléfono que recibes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el identificador del equipo de Yesica",
+      "zymplo": "Así se va a ver: identificador asociado a la orden de Yesica."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de repuestos",
+     "texto": "Pronto vas a poder ver cuántas pantallas y baterías te quedan."
+    },
+    {
+     "titulo": "Venta de fundas en el mostrador",
+     "texto": "En camino: cobrar fundas y cargadores junto con la reparación."
+    },
+    {
+     "titulo": "Clientes que vuelven",
+     "texto": "Pronto vas a poder premiar a quien siempre te trae sus equipos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo le escribe al cliente que ya está listo?",
+     "r": "No. Tú le escribes; Zymplo te ayuda a no olvidarlo."
+    },
+    {
+     "p": "¿Puedo anotar el IMEI?",
+     "r": "Guardar el identificador por equipo todavía está en camino."
+    },
+    {
+     "p": "¿Puedo ver el total del mes?",
+     "r": "Sí, pregunta por WhatsApp o mira el resumen en la app."
+    }
+   ],
+   "cta": "Ordenar mi mostrador por WhatsApp"
+  },
+  "pt": {
+   "persona": "técnico de celular",
+   "titulo": "Saiba qual aparelho está pronto, qual espera tela e quem deve",
+   "bajada": "Pra quem conserta celular no balcão ou em domicílio: aparelhos recebidos, sinal, peças e saldo anotados pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Meu celular já tá pronto?",
+     "texto": "Perguntam toda hora e você olha a gaveta e puxa pela memória."
+    },
+    {
+     "titulo": "Tela pedida que não chegou",
+     "texto": "Entre display, bateria e flex, é difícil lembrar o que pediu pra cada aparelho."
+    },
+    {
+     "titulo": "Sinal no ar",
+     "texto": "Deixam uma parte pra tela e depois ninguém lembra quanto falta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "A fila do balcão",
+     "texto": "Dite o que entrou e risque quando sair.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota olhar o aparelho do Kauê, não carrega",
+      "zymplo": "Tarefa anotada: olhar o aparelho do Kauê, não carrega."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que sobra no dia",
+     "texto": "Anote cada conserto recebido e cada tela comprada; peça o total do mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei duas baterias no atacado",
+      "zymplo": "Gasto registrado em peças."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Sinal e restante",
+     "texto": "Fica escrito quem deixou saldo e quanto falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto a Jéssica me deve?",
+      "zymplo": "A Jéssica tem saldo pendente da troca de tela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "O pedido no fornecedor",
+     "texto": "O Zymplo avisa você pra cobrar a peça.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra às 11 de perguntar do display do Kauê",
+      "zymplo": "Às 11 eu te aviso: display do Kauê."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota",
+     "texto": "Dependendo do seu país, você emite pelo Zymplo depois de receber.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota da Jéssica pela tela",
+      "zymplo": "Dependendo do seu país, preparo a nota da Jéssica pela tela pra você conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Foto de entrada guardada",
+     "texto": "Mande a ficha assinada ou a foto do aparelho e fica nos seus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda essa foto do aparelho do Kauê com a tampa quebrada",
+      "zymplo": "Guardada nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Em breve, uma ordem por aparelho",
+     "texto": "Você vai poder registrar defeito, estado e acessórios de cada celular.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ordem do aparelho do Kauê, sem capa nem chip",
+      "zymplo": "Vai aparecer assim: ordem com defeito, estado e acessórios."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "serie_imei",
+     "titulo": "Em breve, o identificador de cada aparelho",
+     "texto": "Você vai poder guardar o número do aparelho que recebe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o identificador do aparelho da Jéssica",
+      "zymplo": "Vai aparecer assim: identificador ligado à ordem da Jéssica."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque de peças",
+     "texto": "Em breve você vai poder ver quantas telas e baterias restam."
+    },
+    {
+     "titulo": "Venda de capinha no balcão",
+     "texto": "Em breve: receber capas e carregadores junto com o conserto."
+    },
+    {
+     "titulo": "Cliente que volta",
+     "texto": "Em breve você vai poder agradar quem sempre traz os aparelhos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo avisa o cliente que ficou pronto?",
+     "r": "Não. Você manda a mensagem; o Zymplo ajuda você a não esquecer."
+    },
+    {
+     "p": "Dá pra anotar o IMEI?",
+     "r": "Guardar o identificador por aparelho ainda está a caminho."
+    },
+    {
+     "p": "Vejo o total do mês?",
+     "r": "Vê: pergunte no WhatsApp ou olhe o resumo no app."
+    }
+   ],
+   "cta": "Organizar meu balcão no zap"
+  },
+  "en": {
+   "persona": "phone repair technician",
+   "titulo": "Know which phone is ready, which waits for a screen and who owes",
+   "bajada": "For phone repair at the counter or on the road: drop-offs, deposits, parts and balances noted on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Is my phone ready yet?",
+     "texto": "People keep asking and you check the drawer and your memory."
+    },
+    {
+     "titulo": "Screens ordered, not arrived",
+     "texto": "Between displays, batteries and flex cables, it's hard to recall what you ordered for each."
+    },
+    {
+     "titulo": "Deposits adrift",
+     "texto": "Someone leaves part for the screen and later no one recalls what's left."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "The counter queue",
+     "texto": "Dictate what came in and tick it off when it leaves.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note to check Kevin's phone, it won't charge",
+      "zymplo": "Task saved: check Kevin's phone, won't charge."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the day leaves",
+     "texto": "Log each paid repair and each screen you buy; ask for the month's total.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought two batteries from the wholesaler",
+      "zymplo": "Expense saved under parts."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Deposits and leftovers",
+     "texto": "Who left a balance and how much is left stays written.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much does Jessica owe me?",
+      "zymplo": "Jessica has a pending balance for the screen swap."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "The supplier order",
+     "texto": "Zymplo reminds you to chase the part.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me at 11 to ask about Kevin's display",
+      "zymplo": "At 11 I'll remind you: Kevin's display."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your invoice",
+     "texto": "Where available in your country, issue it from Zymplo after payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Jessica's invoice for the screen",
+      "zymplo": "Where available in your country, I'll draft Jessica's invoice for you to check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Drop-off photos kept",
+     "texto": "Send the signed slip or the phone photo and it's saved in your documents.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save this photo of Kevin's phone with the cracked back",
+      "zymplo": "Saved in your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Coming soon, one order per device",
+     "texto": "You'll be able to record fault, condition and accessories for every phone.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Order for Kevin's phone, no case or SIM",
+      "zymplo": "Here's how it will look: order with fault, condition and accessories."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "serie_imei",
+     "titulo": "Coming soon, each device's ID",
+     "texto": "You'll be able to save the number of the phone you take in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the ID for Jessica's phone",
+      "zymplo": "Here's how it will look: the ID linked to Jessica's order."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Parts stock",
+     "texto": "Soon you'll be able to see how many screens and batteries remain."
+    },
+    {
+     "titulo": "Counter accessory sales",
+     "texto": "Coming soon: take payment for cases and chargers along with the repair."
+    },
+    {
+     "titulo": "Returning customers",
+     "texto": "Soon you'll be able to reward those who always bring you their phones."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo text the customer when it's ready?",
+     "r": "No. You send the message; Zymplo helps you not forget."
+    },
+    {
+     "p": "Can I save the IMEI?",
+     "r": "Keeping the ID per device is still on the way."
+    },
+    {
+     "p": "Can I see the month's total?",
+     "r": "Yes, ask on WhatsApp or check the summary in the app."
+    }
+   ],
+   "cta": "Organize my counter on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé qué equipo está listo, cuál espera pantalla y quién debe",
+  "dolores": [
+   {
+    "texto": "Preguntan a cada rato y tenés que mirar el cajón y la memoria."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Dictá lo que entra y táchalo cuando salga.",
+    "ejemplo": {
+     "persona": "Anotá revisar el teléfono de Kevin, no carga"
+    }
+   },
+   {
+    "texto": "Anotá cada reparación cobrada y cada pantalla comprada; pedí el total del mes."
+   },
+   {},
+   {
+    "texto": "Zymplo te avisa a vos para reclamar el repuesto.",
+    "ejemplo": {
+     "persona": "Recordame a las 11 preguntar por el módulo de Kevin"
+    }
+   },
+   {
+    "texto": "Según tu país, la emitís desde Zymplo después de cobrar.",
+    "ejemplo": {
+     "persona": "Hacé la nota de Yesica por la pantalla",
+     "zymplo": "Según tu país, armo la nota de Yesica por la pantalla para que la revisés."
+    }
+   },
+   {
+    "texto": "Mandá la orden firmada o la foto del equipo y queda en tus documentos.",
+    "ejemplo": {
+     "persona": "Guardá esta foto del equipo de Kevin con la tapa rota"
+    }
+   },
+   {},
+   {
+    "texto": "Vas a poder guardar el número del teléfono que recibís.",
+    "ejemplo": {
+     "persona": "Guardá el identificador del equipo de Yesica"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Vos le escribís; Zymplo te ayuda a no olvidarlo."
+   },
+   {},
+   {
+    "r": "Sí, preguntá por WhatsApp o mirá el resumen en la app."
+   }
+  ]
+ }
+}

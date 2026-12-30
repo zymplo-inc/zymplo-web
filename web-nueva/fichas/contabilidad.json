@@ -1,0 +1,452 @@
+{
+ "id": "contabilidad",
+ "textos": {
+  "es": {
+   "persona": "contador",
+   "titulo": "Tus vencimientos y tus honorarios, anotados desde WhatsApp",
+   "bajada": "Anota qué cliente debe documentos, qué vence esta semana y quién no te pagó el mes. Todo escribiendo o con un audio.",
+   "dolores": [
+    {
+     "titulo": "Los papeles llegan tarde",
+     "texto": "Pides las boletas, el cliente promete mandarlas y el día del cierre sigues esperando."
+    },
+    {
+     "titulo": "Muchas fechas a la vez",
+     "texto": "Cada cliente tiene sus declaraciones y sus plazos. Una que se pasa te cuesta caro."
+    },
+    {
+     "titulo": "Tus honorarios quedan para después",
+     "texto": "Cuidas las cuentas de todos y la tuya es la última que miras."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Plazos que te avisan",
+     "texto": "Creas avisos para ti, una vez o repetidos cada semana o cada mes, antes de cada vencimiento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cada mes, el día 10, cerrar las declaraciones",
+      "zymplo": "Listo. Te aviso cada mes, el día 10, para cerrar las declaraciones."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendientes por cliente",
+     "texto": "Una lista con fecha y aviso: pedir extractos, revisar planillas, presentar el balance.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega tarea: pedir los extractos a Marta el viernes",
+      "zymplo": "Anotado: pedir los extractos a Marta, el viernes. Te aviso ese día."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Honorarios al día",
+     "texto": "Preguntas quién te debe y ves lo pendiente y lo vencido. Cada mañana puede avisarte.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe honorarios?",
+      "zymplo": "Tienes pendientes a Jorge y a Lucía. Lo de Jorge ya está vencido."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu propia factura",
+     "texto": "Preparas y emites la factura de tus honorarios desde el chat, en los países donde ya está habilitada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazle la factura a Pedro por la liquidación del mes",
+      "zymplo": "La preparo si tu país ya está habilitado. Revisa los datos antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "La cartera a mano",
+     "texto": "Guardas cada cliente con sus datos y lo encuentras sin revolver carpetas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pásame los datos de Carmen",
+      "zymplo": "Aquí están los datos guardados de Carmen."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Cómo va tu despacho",
+     "texto": "Un resumen de los ingresos y gastos que registraste, con informes para exportar desde la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumen del mes",
+      "zymplo": "Aquí va lo que entró y salió este mes, según lo que registraste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "contabilidad",
+     "titulo": "Libros y plan de cuentas",
+     "texto": "Estamos preparando libros y plan de cuentas. Hoy anotas ingresos y gastos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el libro diario de mi cliente",
+      "zymplo": "Eso está en camino. Por ahora puedo anotar ingresos, gastos y tus pendientes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Planillas de sueldos",
+     "texto": "En camino, para ordenar las liquidaciones de sueldos."
+    },
+    {
+     "titulo": "Consultas de tus clientes",
+     "texto": "En camino, un asistente que atienda las preguntas repetidas de tus clientes."
+    },
+    {
+     "titulo": "Conexión con otras herramientas",
+     "texto": "En camino, para no copiar los mismos datos dos veces."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva la contabilidad de mis clientes?",
+     "r": "Todavía no lleva libros ni plan de cuentas, está en camino. Hoy te ordena plazos, pendientes, cobros y tu facturación donde está habilitada."
+    },
+    {
+     "p": "¿Les recuerda solo a mis clientes que manden papeles?",
+     "r": "No. El aviso te llega a ti y tú decides cuándo escribirles."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Le escribes por WhatsApp y le cuentas tu primer pendiente."
+    }
+   ],
+   "cta": "Anota tu próximo vencimiento"
+  },
+  "pt": {
+   "persona": "contador",
+   "titulo": "Seus prazos e seus honorários anotados pelo WhatsApp",
+   "bajada": "Anote qual cliente deve documentos, o que vence na semana e quem não pagou o mês. Tudo escrevendo ou com um áudio.",
+   "dolores": [
+    {
+     "titulo": "Os papéis chegam em cima da hora",
+     "texto": "Você pede os comprovantes, o cliente promete mandar e no dia do fechamento você ainda espera."
+    },
+    {
+     "titulo": "Muita data junta",
+     "texto": "Cada cliente tem suas declarações e seus prazos. Um que passa sai caro."
+    },
+    {
+     "titulo": "Seu honorário fica por último",
+     "texto": "Você cuida das contas de todo mundo e a sua é a última que olha."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Prazos que avisam você",
+     "texto": "Crie avisos para você mesmo, uma vez ou repetidos toda semana ou todo mês, antes de cada vencimento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra todo mês, no dia 10, de fechar as declarações",
+      "zymplo": "Pronto. Aviso você todo dia 10 para fechar as declarações."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendências por cliente",
+     "texto": "Uma lista com data e aviso: pedir extrato, revisar folha, entregar o balanço.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cria tarefa: pedir os extratos para a Marta na sexta",
+      "zymplo": "Anotado: pedir os extratos para a Marta, na sexta. Aviso você no dia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Honorários em dia",
+     "texto": "Pergunte quem deve e veja o que está em aberto e vencido. Toda manhã pode avisar você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem está me devendo honorário?",
+      "zymplo": "Estão em aberto o Jorge e a Lúcia. O do Jorge já venceu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "A sua própria nota",
+     "texto": "Prepare e emita a nota dos seus honorários pelo chat, nos países onde isso já está habilitado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota do Pedro pelo fechamento do mês",
+      "zymplo": "Preparo se o seu país já estiver habilitado. Confira os dados antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Sua carteira à mão",
+     "texto": "Guarde cada cliente com os dados e ache sem revirar pasta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me passa os dados da Carmen",
+      "zymplo": "Aqui estão os dados salvos da Carmen."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Como anda seu escritório",
+     "texto": "Um resumo das entradas e saídas que você registrou, com relatórios para exportar pelo app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumo do mês",
+      "zymplo": "Aqui vai o que entrou e saiu no mês, conforme o que você registrou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "contabilidad",
+     "titulo": "Livros e plano de contas",
+     "texto": "Estamos preparando livros e plano de contas. Hoje você anota entradas e gastos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o livro diário do meu cliente",
+      "zymplo": "Isso está a caminho. Por enquanto posso anotar entradas, gastos e suas pendências."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Folha de pagamento",
+     "texto": "A caminho, para organizar os salários."
+    },
+    {
+     "titulo": "Dúvidas dos seus clientes",
+     "texto": "A caminho, um assistente que responda as perguntas repetidas dos seus clientes."
+    },
+    {
+     "titulo": "Conexão com outras ferramentas",
+     "texto": "A caminho, para você não digitar o mesmo dado duas vezes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele faz a contabilidade dos meus clientes?",
+     "r": "Ainda não faz livros nem plano de contas, está a caminho. Hoje organiza prazos, pendências, cobranças e suas notas onde já está habilitado."
+    },
+    {
+     "p": "Ele cobra documentos dos clientes sozinho?",
+     "r": "Não. O aviso chega para você e você decide quando falar com eles."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande uma mensagem no WhatsApp contando sua primeira pendência."
+    }
+   ],
+   "cta": "Anote seu próximo prazo"
+  },
+  "en": {
+   "persona": "accountant",
+   "titulo": "Your deadlines and your fees, noted over WhatsApp",
+   "bajada": "Note which client still owes you papers, what is due this week and who has not paid. Just type or send a voice note.",
+   "dolores": [
+    {
+     "titulo": "Paperwork shows up late",
+     "texto": "You ask for receipts, the client promises, and on closing day you are still waiting."
+    },
+    {
+     "titulo": "Too many dates at once",
+     "texto": "Every client has filings and due dates. Missing one is costly."
+    },
+    {
+     "titulo": "Your own fees come last",
+     "texto": "You watch everyone's accounts and look at yours at the very end."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Deadlines that alert you",
+     "texto": "Set reminders for yourself, once or repeating weekly or monthly, ahead of each due date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me every month on the 10th to close the filings",
+      "zymplo": "Done. I will remind you on the 10th of every month to close the filings."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "To-dos per client",
+     "texto": "A list with dates and alerts: ask for statements, check payroll sheets, deliver the balance.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add a task: ask Marta for her statements on Friday",
+      "zymplo": "Noted: ask Marta for her statements on Friday. I will remind you that day."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Fees under control",
+     "texto": "Ask who owes you and see what is pending or overdue. It can tell you each morning.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me fees?",
+      "zymplo": "Jorge and Lucia are pending. Jorge is already overdue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your own invoice",
+     "texto": "Prepare and issue the invoice for your fees from the chat, in countries where it is already enabled.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Pedro for this month's closing",
+      "zymplo": "I can prepare it if your country is already enabled. Check the details before issuing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your client list at hand",
+     "texto": "Save each client with their details and find them without digging through folders.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send me Carmen's details",
+      "zymplo": "Here are the details saved for Carmen."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "How your practice is doing",
+     "texto": "A summary of the income and expenses you recorded, with reports to export from the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monthly summary",
+      "zymplo": "Here is what came in and went out this month, based on what you recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "contabilidad",
+     "titulo": "Ledgers and chart of accounts",
+     "texto": "We are preparing ledgers and a chart of accounts. Today you record income and expenses.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build my client's general journal",
+      "zymplo": "That is on the way. For now I can record income, expenses and your to-dos."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Payroll",
+     "texto": "On the way, to keep salary runs in order."
+    },
+    {
+     "titulo": "Your clients' questions",
+     "texto": "On the way, an assistant to answer the questions your clients keep repeating."
+    },
+    {
+     "titulo": "Links with other tools",
+     "texto": "On the way, so you do not type the same data twice."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it keep my clients' books?",
+     "r": "It does not keep ledgers or a chart of accounts yet; that is on the way. Today it organizes deadlines, to-dos, collections and your invoicing where enabled."
+    },
+    {
+     "p": "Does it chase my clients for papers on its own?",
+     "r": "No. The reminder comes to you and you decide when to write them."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message with your first pending item."
+    }
+   ],
+   "cta": "Note your next deadline"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá qué cliente debe documentos, qué vence esta semana y quién no te pagó el mes. Todo escribiendo o con un audio.",
+  "dolores": [
+   {
+    "texto": "Pedís las boletas, el cliente promete mandarlas y el día del cierre seguís esperando."
+   },
+   {},
+   {
+    "texto": "Cuidás las cuentas de todos y la tuya es la última que mirás."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Creás avisos para vos, una vez o repetidos cada semana o cada mes, antes de cada vencimiento.",
+    "ejemplo": {
+     "persona": "Recordame cada mes, el día 10, cerrar las declaraciones"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Agregá tarea: pedir los extractos a Marta el viernes"
+    }
+   },
+   {
+    "texto": "Preguntás quién te debe y ves lo pendiente y lo vencido. Cada mañana puede avisarte.",
+    "ejemplo": {
+     "zymplo": "Tenés pendientes a Jorge y a Lucía. Lo de Jorge ya está vencido."
+    }
+   },
+   {
+    "texto": "Preparás y emitís la factura de tus honorarios desde el chat, en los países donde ya está habilitada.",
+    "ejemplo": {
+     "persona": "Hacele la factura a Pedro por la liquidación del mes",
+     "zymplo": "La preparo si tu país ya está habilitado. Revisá los datos antes de emitir."
+    }
+   },
+   {
+    "texto": "Guardás cada cliente con sus datos y lo encontrás sin revolver carpetas.",
+    "ejemplo": {
+     "persona": "Pasame los datos de Carmen",
+     "zymplo": "Acá están los datos guardados de Carmen."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Acá va lo que entró y salió este mes, según lo que registraste."
+    }
+   },
+   {
+    "texto": "Estamos preparando libros y plan de cuentas. Hoy anotás ingresos y gastos.",
+    "ejemplo": {
+     "persona": "Armá el libro diario de mi cliente"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. El aviso te llega a vos y vos decidís cuándo escribirles."
+   },
+   {
+    "r": "Le escribís por WhatsApp y le contás tu primer pendiente."
+   }
+  ],
+  "cta": "Anotá tu próximo vencimiento"
+ }
+}

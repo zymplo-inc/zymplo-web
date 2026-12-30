@@ -1,0 +1,403 @@
+{
+ "id": "fabricacion-de-calzado",
+ "textos": {
+  "es": {
+   "persona": "quien fabrica calzado",
+   "titulo": "Sabe cuánto deja cada tanda de zapatos y quién falta pagar",
+   "bajada": "Para tu fábrica de calzado: compras de material, zapaterías que deben y resumen del mes por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Materiales pagados mucho antes de vender",
+     "texto": "Cuero, suelas y pegamento salen hoy; los zapatos se cobran semanas después."
+    },
+    {
+     "titulo": "La zapatería que estira el pago",
+     "texto": "Te pide otra tanda cuando todavía no canceló la anterior y no lo tienes claro."
+    },
+    {
+     "titulo": "Pedidos con talles en un audio",
+     "texto": "Docenas, colores y números dictados rápido, y al cortar falta un dato."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "reportes",
+     "titulo": "El mes de la fábrica",
+     "texto": "Ingresos y gastos resumidos para mirar o pasar a tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame cómo cerró el mes",
+      "zymplo": "Aquí va tu resumen de ingresos y gastos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cuero, suelas y avíos",
+     "texto": "Cada compra anotada, con foto del comprobante si quieres.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota la compra de suelas de hoy",
+      "zymplo": "Compra anotada. ¿Cuál fue el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Cada tanda en su paso",
+     "texto": "En camino: vas a poder seguir qué pares están en corte, armado o listos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Cómo va el pedido de botas",
+      "zymplo": "Así se vería: cortadas, en aparado, falta pegar la suela."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus zapaterías y distribuidores",
+     "texto": "Ficha de cada cliente con sus cobros.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a la zapatería de Omar como cliente",
+      "zymplo": "Ficha creada para la zapatería de Omar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién está vencido",
+     "texto": "Te dice qué cuentas pasaron la fecha y te avisa a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quién me debe de la temporada",
+      "zymplo": "La zapatería de Omar tiene saldo vencido. Lo de Delia vence pronto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura de la entrega",
+     "texto": "Factura o nota desde el chat, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme la factura de las sandalias para Delia",
+      "zymplo": "Te muestro los datos antes de emitir."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock",
+     "texto": "Vas a poder saber qué materiales y pares quedan."
+    },
+    {
+     "titulo": "Fichas de modelo",
+     "texto": "Vas a poder guardar horma, materiales y talles de cada modelo."
+    },
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "Vas a poder recibir pedidos de tus clientes por internet."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Controla la producción por pares?",
+     "r": "Todavía no. Está en camino. Hoy ordenas compras, clientes y cobros."
+    },
+    {
+     "p": "¿Cobra solo a las zapaterías?",
+     "r": "No. Te avisa a ti y tú reclamas."
+    },
+    {
+     "p": "¿Lo puede usar más de una persona de la fábrica?",
+     "r": "Zymplo está pensado para quien lleva las cuentas; hablas por WhatsApp o usas la app."
+    }
+   ],
+   "cta": "Ordenar mi fábrica"
+  },
+  "pt": {
+   "persona": "quem fabrica calçados",
+   "titulo": "Saiba quanto cada lote de sapatos deixa e quem falta pagar",
+   "bajada": "Pra sua fábrica de calçados: compras de material, sapatarias que devem e resumo do mês pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Material pago bem antes de vender",
+     "texto": "Couro, sola e cola saem hoje; o sapato é recebido semanas depois."
+    },
+    {
+     "titulo": "A sapataria que empurra o pagamento",
+     "texto": "Pede outro lote sem ter quitado o anterior e você não tem isso claro."
+    },
+    {
+     "titulo": "Pedido com numeração num áudio",
+     "texto": "Dúzias, cores e números falados depressa, e na hora do corte falta dado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "reportes",
+     "titulo": "O mês da fábrica",
+     "texto": "Entradas e gastos resumidos pra olhar ou passar pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra como fechou o mês",
+      "zymplo": "Aqui está seu resumo de entradas e gastos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Couro, sola e aviamentos",
+     "texto": "Cada compra anotada, com foto do comprovante se quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a compra de solas de hoje",
+      "zymplo": "Compra anotada. Qual foi o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Cada lote na sua etapa",
+     "texto": "Chegando: você vai poder ver quais pares estão no corte, na montagem ou prontos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Como está o pedido de botas",
+      "zymplo": "Seria assim: cortadas, no pesponto, falta colar a sola."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Suas sapatarias e distribuidores",
+     "texto": "Ficha de cada cliente com as cobranças.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cadastra a sapataria do Omar como cliente",
+      "zymplo": "Ficha criada pra sapataria do Omar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem está vencido",
+     "texto": "Diz quais contas passaram da data e avisa você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem está me devendo da temporada",
+      "zymplo": "A sapataria do Omar tem saldo vencido. A da Délia vence logo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota da entrega",
+     "texto": "Nota pelo chat, nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota das sandálias pra Délia",
+      "zymplo": "Te mostro os dados antes de emitir."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque",
+     "texto": "Você vai poder saber que material e pares sobraram."
+    },
+    {
+     "titulo": "Fichas de modelo",
+     "texto": "Você vai poder guardar forma, materiais e numeração de cada modelo."
+    },
+    {
+     "titulo": "Pedidos on-line",
+     "texto": "Você vai poder receber pedidos dos clientes pela internet."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla a produção por pares?",
+     "r": "Ainda não. Está chegando. Hoje você organiza compras, clientes e cobranças."
+    },
+    {
+     "p": "Ele cobra as sapatarias sozinho?",
+     "r": "Não. Avisa você, e você cobra."
+    },
+    {
+     "p": "Dá pra usar na fábrica?",
+     "r": "É pensado pra quem cuida das contas; você fala pelo WhatsApp ou usa o app."
+    }
+   ],
+   "cta": "Organizar minha fábrica"
+  },
+  "en": {
+   "persona": "a shoemaker with a workshop",
+   "titulo": "Know what each shoe batch earns and who still has to pay",
+   "bajada": "For your shoe factory: material purchases, stores that owe and a monthly summary over WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Materials paid long before sales",
+     "texto": "Leather, soles and glue go out today; shoes get paid weeks later."
+    },
+    {
+     "titulo": "The store that stretches payment",
+     "texto": "They want a new batch before settling the last one and you're not sure."
+    },
+    {
+     "titulo": "Size runs in a voice note",
+     "texto": "Dozens, colors and sizes rattled off, and at cutting time something is missing."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "reportes",
+     "titulo": "The factory month",
+     "texto": "Income and expenses summed up to review or pass to your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me how the month closed",
+      "zymplo": "Here's your income and expense summary."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Leather, soles and trims",
+     "texto": "Every purchase logged, with a photo of the slip if you like.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note today's sole purchase",
+      "zymplo": "Purchase logged. What was the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Each batch at its step",
+     "texto": "Coming soon: you'll be able to see which pairs are in cutting, lasting or done.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How is the boot order going",
+      "zymplo": "This is how it would look: cut, being stitched, soles still to glue."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your shoe stores and distributors",
+     "texto": "A card for each client with their payments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Omar's shoe store as a client",
+      "zymplo": "Card created for Omar's store."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who is overdue",
+     "texto": "See which accounts are past due and get the alert.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me from the season",
+      "zymplo": "Omar's store is overdue. Delia's is due soon."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Delivery invoice",
+     "texto": "Invoices from the chat, in the countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the sandal invoice for Delia",
+      "zymplo": "I'll show you the details before issuing."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock",
+     "texto": "You'll be able to see which materials and pairs are left."
+    },
+    {
+     "titulo": "Style sheets",
+     "texto": "You'll be able to keep last, materials and sizes per style."
+    },
+    {
+     "titulo": "Online orders",
+     "texto": "You'll be able to take client orders online."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track production by pair?",
+     "r": "Not yet. It's on the way. Today you organize purchases, clients and collections."
+    },
+    {
+     "p": "Does it chase the stores on its own?",
+     "r": "No. It alerts you and you follow up."
+    },
+    {
+     "p": "Can I use it at the factory?",
+     "r": "It's built for whoever handles the accounts; talk on WhatsApp or use the app."
+    }
+   ],
+   "cta": "Organize my factory"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé cuánto deja cada tanda de zapatos y quién falta pagar",
+  "dolores": [
+   {},
+   {
+    "texto": "Te pide otra tanda cuando todavía no canceló la anterior y no lo tenés claro."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Mostrame cómo cerró el mes"
+    }
+   },
+   {
+    "texto": "Cada compra anotada, con foto del comprobante si querés.",
+    "ejemplo": {
+     "persona": "Anotá la compra de suelas de hoy"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Anotá a la zapatería de Omar como cliente"
+    }
+   },
+   {
+    "texto": "Te dice qué cuentas pasaron la fecha y te avisa a vos."
+   },
+   {
+    "ejemplo": {
+     "persona": "Haceme la factura de las sandalias para Delia"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "p": "¿Controlá la producción por pares?",
+    "r": "Todavía no. Está en camino. Hoy ordenás compras, clientes y cobros."
+   },
+   {
+    "p": "¿Cobrá solo a las zapaterías?",
+    "r": "No. Te avisa a vos y vos reclamás."
+   },
+   {
+    "r": "Zymplo está pensado para quien lleva las cuentas; hablás por WhatsApp o usás la app."
+   }
+  ]
+ }
+}

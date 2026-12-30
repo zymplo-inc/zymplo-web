@@ -1,0 +1,359 @@
+{
+ "id": "jugos",
+ "textos": {
+  "es": {
+   "persona": "quien vende jugos y licuados",
+   "titulo": "Que la fruta no se pudra junto con tu ganancia",
+   "bajada": "Para quien vende jugos: la compra de fruta, lo vendido y lo que dejó el día, anotados desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Fruta que se pasa",
+     "texto": "Compras de más por las dudas y los mangos terminan en la basura."
+    },
+    {
+     "titulo": "Vasos vendidos sin contar",
+     "texto": "Se vende toda la mañana y al final no sabes cuánto fue."
+    },
+    {
+     "titulo": "El hielo y los descartables",
+     "texto": "Gastos chicos de cada día que no se anotan y suman mucho."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "La fruta, anotada al llegar",
+     "texto": "Foto de la boleta del mercado y queda como compra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de naranjas y frutillas",
+      "zymplo": "Guardada como compra de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Lo vendido del día",
+     "texto": "Un audio al cerrar y consultas las ventas después.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota las ventas de hoy, te paso el importe",
+      "zymplo": "Registrado. Puedes preguntar por la semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no falte hielo",
+     "texto": "Recordatorios repetidos para pedir fruta, hielo y vasos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cada mañana pedir hielo",
+      "zymplo": "Hecho, todos los días."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Ganancia real",
+     "texto": "Lo que entró menos lo gastado. Antes de anotar un cobro, Zymplo te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Me dejó algo esta semana?",
+      "zymplo": "Te muestro entradas y salidas de la semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro rápido",
+     "texto": "Según tu país y la cuenta conectada, creas un Pix o enlace y lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobro para los licuados de la oficina de Vero",
+      "zymplo": "Creado con el importe que me dijiste. Aquí va el enlace."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de fruta",
+     "texto": "En camino: saber qué queda antes de ir al mercado."
+    },
+    {
+     "titulo": "Balanza",
+     "texto": "En camino: vender por peso y que quede registrado."
+    },
+    {
+     "titulo": "Sellos sin cartón",
+     "texto": "En camino: premiar al que vuelve todos los días."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Me dice cuánta fruta tengo?",
+     "r": "Todavía no. Puedes anotar las compras; el stock está en camino."
+    },
+    {
+     "p": "¿Puedo usarlo desde el puesto?",
+     "r": "Sí, con un audio por WhatsApp."
+    },
+    {
+     "p": "¿Guarda cada vaso vendido?",
+     "r": "Puedes anotar el total del día, sin descontar insumos."
+    }
+   ],
+   "cta": "Ordenar mi puesto de jugos"
+  },
+  "pt": {
+   "persona": "quem vende sucos e açaí",
+   "titulo": "Que a fruta não estrague junto com o seu lucro",
+   "bajada": "Pra quem vende suco e açaí: compra de fruta, vendas e o que o dia deixou, anotados pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Fruta passando do ponto",
+     "texto": "Compra a mais por garantia e a manga vai pro lixo."
+    },
+    {
+     "titulo": "Copo vendido sem contar",
+     "texto": "Vende a manhã toda e no fim não sabe quanto foi."
+    },
+    {
+     "titulo": "Gelo e descartáveis",
+     "texto": "Gastinhos de todo dia que ninguém anota e somam muito."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Fruta anotada na chegada",
+     "texto": "Foto da nota da feira e vira compra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de laranja e morango",
+      "zymplo": "Guardei como compra de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "O que vendeu no dia",
+     "texto": "Um áudio no fechamento e você consulta as vendas depois.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota as vendas de hoje, te passo o valor",
+      "zymplo": "Registrado. Pode perguntar da semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Sem faltar gelo",
+     "texto": "Lembretes repetidos pra pedir fruta, gelo e copo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra todo dia cedo de pedir gelo",
+      "zymplo": "Feito, todo dia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lucro de verdade",
+     "texto": "O que entrou menos o gasto. Antes de anotar um recebimento, o Zymplo pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sobrou alguma coisa essa semana?",
+      "zymplo": "Te mostro entradas e saídas da semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança rápida",
+     "texto": "Conforme seu país e a conta conectada, crie um Pix ou link e compartilhe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobrança das vitaminas do escritório da Vera",
+      "zymplo": "Criada com o valor que você me disse. Segue o link."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque de fruta",
+     "texto": "Em breve: saber o que ainda tem antes de ir na feira."
+    },
+    {
+     "titulo": "Balança",
+     "texto": "Em breve: vender por quilo e já ficar registrado."
+    },
+    {
+     "titulo": "Fidelidade sem cartela",
+     "texto": "Em breve: agradar quem volta todo dia."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele me diz quanta fruta tenho?",
+     "r": "Ainda não. Dá pra anotar as compras; o estoque está a caminho."
+    },
+    {
+     "p": "Dá pra usar do quiosque?",
+     "r": "Sim, um áudio no WhatsApp resolve."
+    },
+    {
+     "p": "Ele conta cada copo?",
+     "r": "Você pode anotar o total do dia, sem baixar insumos."
+    }
+   ],
+   "cta": "Organizar meu ponto de suco"
+  },
+  "en": {
+   "persona": "juice bar owner",
+   "titulo": "Stop your fruit and your profit going to waste",
+   "bajada": "For juice bar owners: fruit buying, takings and what the day left, noted from WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Fruit going soft",
+     "texto": "You overbuy just in case and the mangoes end up in the bin."
+    },
+    {
+     "titulo": "Cups sold, uncounted",
+     "texto": "You sell all morning and at the end you do not know how much."
+    },
+    {
+     "titulo": "Ice and disposables",
+     "texto": "Small daily costs nobody writes down that add up fast."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Fruit noted on arrival",
+     "texto": "Photo of the market receipt and it becomes a purchase.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the oranges and strawberries",
+      "zymplo": "Saved as today's purchase."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "The day's takings",
+     "texto": "One voice note at closing and you can look sales up later.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note today's sales, here is the amount",
+      "zymplo": "Recorded. Ask me about the week."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Never short of ice",
+     "texto": "Repeating reminders to order fruit, ice and cups.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me every morning to order ice",
+      "zymplo": "Done, every day."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Real profit",
+     "texto": "What came in minus what you spent. Zymplo asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Did anything stay with me this week?",
+      "zymplo": "Here are the week's money in and out."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Quick payment",
+     "texto": "Depending on your country and connected account, create a Pix or link and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Request for the smoothies at Vera's office",
+      "zymplo": "Created with the amount you told me. Here is the link."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Fruit stock",
+     "texto": "Coming soon: know what is left before going to market."
+    },
+    {
+     "titulo": "Scale",
+     "texto": "Coming soon: sell by weight and have it recorded."
+    },
+    {
+     "titulo": "Stamps without cards",
+     "texto": "Coming soon: reward the daily regulars."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it tell me how much fruit I have?",
+     "r": "Not yet. You can note purchases; stock is coming."
+    },
+    {
+     "p": "Can I use it from my stand?",
+     "r": "Yes, a voice note on WhatsApp is enough."
+    },
+    {
+     "p": "Does it count every cup?",
+     "r": "You can note the daily total; it does not deduct supplies."
+    }
+   ],
+   "cta": "Get my juice stand in order"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Comprás de más por las dudas y los mangos terminan en la basura."
+   },
+   {
+    "texto": "Se vende toda la mañana y al final no sabés cuánto fue."
+   },
+   {}
+  ],
+  "resuelve": [
+   {},
+   {
+    "texto": "Un audio al cerrar y consultás las ventas después.",
+    "ejemplo": {
+     "persona": "Anotá las ventas de hoy, te paso el importe",
+     "zymplo": "Registrado. Podés preguntar por la semana."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Recordame cada mañana pedir hielo"
+    }
+   },
+   {},
+   {
+    "texto": "Según tu país y la cuenta conectada, creás un Pix o enlace y lo compartís."
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Podés anotar las compras; el stock está en camino."
+   },
+   {},
+   {
+    "r": "Podés anotar el total del día, sin descontar insumos."
+   }
+  ]
+ }
+}

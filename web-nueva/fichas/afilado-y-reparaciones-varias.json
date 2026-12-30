@@ -1,0 +1,438 @@
+{
+ "id": "afilado-y-reparaciones-varias",
+ "textos": {
+  "es": {
+   "persona": "afilador o afiladora",
+   "titulo": "Cuchillos, tijeras y herramientas: sabe qué es de quién y para cuándo",
+   "bajada": "Para quien afila y hace arreglos varios: entregas a peluquerías y carnicerías, rondas, cobros y avisos por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Paquetes que se parecen",
+     "texto": "Cinco juegos de cuchillos envueltos en papel y un solo recuerdo de cuál es cuál."
+    },
+    {
+     "titulo": "Clientes que repiten cada tanto",
+     "texto": "La carnicería necesita filo de nuevo y tú te acuerdas tarde."
+    },
+    {
+     "titulo": "Muchos cobros chicos",
+     "texto": "Monedas, billetes y \"después te paso\": la cuenta del día se pierde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "La vuelta de cada cliente",
+     "texto": "Pide un aviso para volver a pasar y ofrecer el afilado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el mes que viene pasar por la carnicería de Mario",
+      "zymplo": "Anotado: te aviso para pasar por la carnicería de Mario."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus clientes de ronda",
+     "texto": "Peluquerías, carnicerías y vecinos en una lista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega la peluquería de Vanesa",
+      "zymplo": "La peluquería de Vanesa quedó en tu lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Retiros y devoluciones",
+     "texto": "Anota por qué barrio pasas cada día; la ronda se repite.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota los miércoles a las 9 ronda por la calle de Mario",
+      "zymplo": "Anotado: cada miércoles a las 9, ronda de Mario."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Lo cobrado en la calle",
+     "texto": "Di cuánto entró apenas cobras y queda como ingreso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobré el afilado de las tijeras de Vanesa",
+      "zymplo": "Anotado como ingreso: tijeras de Vanesa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Los que pagan después",
+     "texto": "Queda escrito quién te debe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mario se quedó con el saldo del juego de cuchillos",
+      "zymplo": "¿Anoto el saldo pendiente de Mario por los cuchillos?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota para el comercio",
+     "texto": "Según tu país, puedes emitir tu factura o nota.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la nota de la carnicería de Mario",
+      "zymplo": "Según tu país, preparo la nota de Mario para que la revises."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Pronto, comprobante de entrega",
+     "texto": "Vas a poder dar un papel por cada juego que recibes.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Comprobante para las tijeras de Vanesa",
+      "zymplo": "Así se va a ver: comprobante con piezas y fecha de entrega."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Opiniones de tus clientes",
+     "texto": "Pronto vas a poder juntar lo que dicen de tu filo."
+    },
+    {
+     "titulo": "La ronda ordenada",
+     "texto": "En camino: ver las direcciones de tu ronda en orden."
+    },
+    {
+     "titulo": "Piedras y repuestos",
+     "texto": "Pronto vas a poder saber cuándo reponer discos y piedras."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo avisa a mis clientes que les toca?",
+     "r": "No. Te avisa a ti y tú decides a quién escribir."
+    },
+    {
+     "p": "¿Sirve si trabajo en la calle?",
+     "r": "Sí, todo se anota por WhatsApp."
+    },
+    {
+     "p": "¿Calcula el precio del afilado?",
+     "r": "No. Anotas lo que cobras."
+    }
+   ],
+   "cta": "Ordenar mi ronda por WhatsApp"
+  },
+  "pt": {
+   "persona": "amolador ou amoladora",
+   "titulo": "Faca, tesoura e ferramenta: saiba o que é de quem e pra quando",
+   "bajada": "Pra quem amola e faz consertos variados: salão, açougue, rondas, recebimentos e avisos anotados pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Pacotes parecidos",
+     "texto": "Cinco jogos de faca embrulhados em papel e uma só lembrança de qual é qual."
+    },
+    {
+     "titulo": "Cliente que repete",
+     "texto": "O açougue precisa de fio de novo e você lembra tarde."
+    },
+    {
+     "titulo": "Muito recebimento pequeno",
+     "texto": "Moeda, nota e \"depois te pago\": a conta do dia se perde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "A volta de cada cliente",
+     "texto": "Peça um aviso pra passar de novo e oferecer o serviço.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra mês que vem de passar no açougue do Mário",
+      "zymplo": "Anotado: te aviso pra passar no açougue do Mário."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Seus clientes de ronda",
+     "texto": "Salão, açougue e vizinho numa lista só.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Adiciona o salão da Vanessa",
+      "zymplo": "O salão da Vanessa está na sua lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Buscar e devolver",
+     "texto": "Anote o bairro de cada dia; a ronda se repete.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca toda quarta às 9 ronda na rua do Mário",
+      "zymplo": "Marcado: toda quarta às 9, ronda do Mário."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "O que recebeu na rua",
+     "texto": "Diga quanto entrou na hora e vira entrada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recebi o fio das tesouras da Vanessa",
+      "zymplo": "Anotado como entrada: tesouras da Vanessa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Quem paga depois",
+     "texto": "Fica escrito quem deve.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Mário ficou de pagar o resto do jogo de facas",
+      "zymplo": "Anoto o saldo pendente do Mário pelas facas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pro comércio",
+     "texto": "Dependendo do seu país, você emite sua nota.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota do açougue do Mário",
+      "zymplo": "Dependendo do seu país, preparo a nota do Mário pra você conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Em breve, comprovante de entrada",
+     "texto": "Você vai poder dar um papel por cada jogo que receber.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Comprovante das tesouras da Vanessa",
+      "zymplo": "Vai aparecer assim: comprovante com as peças e a data."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Avaliações de clientes",
+     "texto": "Em breve você vai poder juntar o que falam do seu fio."
+    },
+    {
+     "titulo": "Ronda em ordem",
+     "texto": "Em breve: ver os endereços da ronda em sequência."
+    },
+    {
+     "titulo": "Pedra e peça",
+     "texto": "Em breve você vai poder saber quando repor disco e pedra."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo avisa meus clientes?",
+     "r": "Não. Ele avisa você, e você decide quem chamar."
+    },
+    {
+     "p": "Serve pra quem trabalha na rua?",
+     "r": "Serve, tudo se anota pelo WhatsApp."
+    },
+    {
+     "p": "Calcula o preço do serviço?",
+     "r": "Não. Você anota o que cobra."
+    }
+   ],
+   "cta": "Organizar minha ronda no zap"
+  },
+  "en": {
+   "persona": "knife sharpener",
+   "titulo": "Knives, scissors and tools: know whose is whose and by when",
+   "bajada": "For sharpening and odd repairs: salons, butchers, regular rounds, payments and reminders on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Look-alike bundles",
+     "texto": "Five sets of knives wrapped in paper and one memory of which is which."
+    },
+    {
+     "titulo": "Regulars who come around",
+     "texto": "The butcher needs an edge again and you remember too late."
+    },
+    {
+     "titulo": "Lots of small payments",
+     "texto": "Coins, notes and \"I'll settle later\": the day's tally gets lost."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Each client's return",
+     "texto": "Ask for a nudge to drop by again and offer a sharpen.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me next month to stop by Mario's butcher shop",
+      "zymplo": "Saved: I'll remind you to stop by Mario's butcher shop."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your round clients",
+     "texto": "Salons, butchers and neighbors in one list.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Vanessa's salon",
+      "zymplo": "Vanessa's salon is on your client list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Collecting and returning",
+     "texto": "Note which street you do each day; the round repeats.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add the round on Mario's street every Wednesday at 9",
+      "zymplo": "Added: every Wednesday at 9, Mario's round."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Takings on the street",
+     "texto": "Say what came in as soon as you're paid and it's logged as income.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I got paid for sharpening Vanessa's scissors",
+      "zymplo": "Saved as income: Vanessa's scissors."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Those who pay later",
+     "texto": "Who owes you stays written down.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mario still owes the rest for the knife set",
+      "zymplo": "Shall I record Mario's pending balance for the knives?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice for the business",
+     "texto": "Where available in your country, issue your invoice.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the invoice for Mario's butcher shop",
+      "zymplo": "Where available in your country, I'll prepare Mario's invoice for you to check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Coming soon, a drop-off slip",
+     "texto": "You'll be able to hand out a slip for each set you take in.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Slip for Vanessa's scissors",
+      "zymplo": "Here's how it will look: a slip with the pieces and return date."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Customer reviews",
+     "texto": "Soon you'll be able to collect what people say about your edge."
+    },
+    {
+     "titulo": "Your round in order",
+     "texto": "Coming soon: see your round's addresses in sequence."
+    },
+    {
+     "titulo": "Stones and parts",
+     "texto": "Soon you'll be able to know when to restock wheels and stones."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo message my clients?",
+     "r": "No. It reminds you and you choose who to text."
+    },
+    {
+     "p": "Does it work if I'm out on the street?",
+     "r": "Yes, everything is noted on WhatsApp."
+    },
+    {
+     "p": "Does it price the sharpening?",
+     "r": "No. You note what you charge."
+    }
+   ],
+   "cta": "Organize my round on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Cuchillos, tijeras y herramientas: sabé qué es de quién y para cuándo",
+  "dolores": [
+   {},
+   {
+    "texto": "La carnicería necesita filo de nuevo y vos te acordás tarde."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Pedí un aviso para volver a pasar y ofrecer el afilado.",
+    "ejemplo": {
+     "persona": "Recordame el mes que viene pasar por la carnicería de Mario"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Agregá la peluquería de Vanesa"
+    }
+   },
+   {
+    "texto": "Anotá por qué barrio pasás cada día; la ronda se repite.",
+    "ejemplo": {
+     "persona": "Anotá los miércoles a las 9 ronda por la calle de Mario"
+    }
+   },
+   {
+    "texto": "Decí cuánto entró apenas cobrás y queda como ingreso."
+   },
+   {},
+   {
+    "texto": "Según tu país, podés emitir tu factura o nota.",
+    "ejemplo": {
+     "persona": "Hacé la nota de la carnicería de Mario",
+     "zymplo": "Según tu país, preparo la nota de Mario para que la revisés."
+    }
+   },
+   {
+    "texto": "Vas a poder dar un papel por cada juego que recibís."
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te avisa a vos y vos decidís a quién escribir."
+   },
+   {},
+   {
+    "r": "No. Anotás lo que cobrás."
+   }
+  ]
+ }
+}

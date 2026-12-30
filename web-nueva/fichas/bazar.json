@@ -1,0 +1,392 @@
+{
+ "id": "bazar",
+ "textos": {
+  "es": {
+   "persona": "quien tiene un bazar",
+   "titulo": "De todo un poco en tu bazar, sin perder la cuenta",
+   "bajada": "Para bazares: lo que vendes, lo que compras a mayoristas, el fiado y los pendientes, anotado desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Mil artículos distintos",
+     "texto": "Vasos, pilas, juguetes y cintas, y no sabes qué dejó plata y qué quedó juntando polvo."
+    },
+    {
+     "titulo": "Viajes al mayorista",
+     "texto": "Vuelves con bolsas y comprobantes arrugados que nadie pasa en limpio."
+    },
+    {
+     "titulo": "Encargos de vecinos",
+     "texto": "Alguien pide una olla grande, lo anotas en un papel y el papel desaparece."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Cada venta anotada",
+     "texto": "Dictas lo cobrado y lo consultas después. No descuenta stock.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí un juego de vasos a Irene, pagó",
+      "zymplo": "¿Lo anoto como cobro de Irene?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Las compras al mayorista",
+     "texto": "Foto del comprobante o un mensaje, al volver.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando el comprobante de las pilas y las cintas",
+      "zymplo": "Anoto la compra con la foto. ¿Todo es mercadería?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto entra y cuánto sale",
+     "texto": "Un resumen para decidir qué volver a traer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo quedó el mes?",
+      "zymplo": "Te muestro ingresos y gastos, con las compras más grandes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para quien pide",
+     "texto": "Factura o nota en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El colegio quiere factura por las cartulinas",
+      "zymplo": "La preparo con el importe que me dijiste, si tu país la tiene."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado sin enredos",
+     "texto": "Lo que debe cada uno y lo que va pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Don Beto debe el ventilador",
+      "zymplo": "Anotado en la cuenta de Don Beto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Los encargos en una lista",
+     "texto": "Tareas para traer lo que te pidieron.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Apunta traer la olla grande para Nélida",
+      "zymplo": "Anotado en tus tareas."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: stock",
+     "texto": "Vas a saber qué se acabó sin revisar estante por estante."
+    },
+    {
+     "titulo": "En camino: punto de venta",
+     "texto": "Vas a poder cobrar en el mostrador desde un solo lugar."
+    },
+    {
+     "titulo": "En camino: tienda en línea",
+     "texto": "Vas a poder mostrar y vender tus artículos en la web."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Me dice qué artículos se acabaron?",
+     "r": "Todavía no. El stock está en camino."
+    },
+    {
+     "p": "¿Puedo vender en línea?",
+     "r": "Aún no. La tienda en línea está en camino."
+    },
+    {
+     "p": "¿Tengo que cargar todos mis productos?",
+     "r": "No. Empiezas anotando tus compras y cobros como vayan pasando."
+    }
+   ],
+   "cta": "Ordenar mi bazar"
+  },
+  "pt": {
+   "persona": "quem tem um bazar",
+   "titulo": "De tudo um pouco no bazar, sem perder a conta",
+   "bajada": "Pra bazares: o que você vende, o que compra no atacado, o fiado e as pendências, anotado pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Mil itens diferentes",
+     "texto": "Copo, pilha, brinquedo e fita, e não dá pra saber o que deu dinheiro e o que ficou juntando pó."
+    },
+    {
+     "titulo": "Ida ao atacado",
+     "texto": "Você volta com sacolas e notas amassadas que ninguém passa a limpo."
+    },
+    {
+     "titulo": "Encomenda de vizinho",
+     "texto": "Alguém pede uma panela grande, você anota num papel e o papel some."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Cada venda anotada",
+     "texto": "Você fala o que recebeu e consulta depois. Não baixa estoque.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi um jogo de copos pra Irene, pagou",
+      "zymplo": "Anoto como recebimento da Irene?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "As compras no atacado",
+     "texto": "Foto do comprovante ou mensagem, na volta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vou mandar o comprovante das pilhas e fitas",
+      "zymplo": "Anoto a compra com a foto. É tudo mercadoria?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto entra e sai",
+     "texto": "Um resumo pra decidir o que trazer de novo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como ficou o mês?",
+      "zymplo": "Mostro entradas e gastos, com as maiores compras."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pra quem pede",
+     "texto": "Nota fiscal nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A escola quer nota das cartolinas",
+      "zymplo": "Preparo com o valor que você disse, se seu país tiver."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado sem confusão",
+     "texto": "O que cada um deve e o que vai pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que o seu Beto deve o ventilador",
+      "zymplo": "Anotado na conta do seu Beto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Encomendas numa lista",
+     "texto": "Tarefas pra trazer o que pediram.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota trazer a panela grande pra Nélida",
+      "zymplo": "Anotado nas suas tarefas."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: estoque",
+     "texto": "Você vai saber o que acabou sem olhar prateleira por prateleira."
+    },
+    {
+     "titulo": "Chegando: ponto de venda",
+     "texto": "Você vai poder cobrar no balcão num lugar só."
+    },
+    {
+     "titulo": "Chegando: loja online",
+     "texto": "Você vai poder mostrar e vender seus itens na web."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Diz quais itens acabaram?",
+     "r": "Ainda não. O estoque está a caminho."
+    },
+    {
+     "p": "Dá pra vender online?",
+     "r": "Ainda não. A loja online está a caminho."
+    },
+    {
+     "p": "Preciso cadastrar todos os produtos?",
+     "r": "Não. Você começa anotando compras e recebimentos conforme acontecem."
+    }
+   ],
+   "cta": "Organizar meu bazar"
+  },
+  "en": {
+   "persona": "variety store owner",
+   "titulo": "A bit of everything in your store, without losing count",
+   "bajada": "For variety stores: what you sell, what you buy wholesale, tabs and to-dos, all logged from WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A thousand different items",
+     "texto": "Glasses, batteries, toys and tape, and you cannot tell what earned and what gathers dust."
+    },
+    {
+     "titulo": "Wholesale runs",
+     "texto": "You come back with bags and crumpled slips nobody copies down."
+    },
+    {
+     "titulo": "Neighbour requests",
+     "texto": "Someone asks for a big pot, you note it on paper and the paper vanishes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Every sale logged",
+     "texto": "Say what you were paid and look it up later. It does not deduct stock.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sold Irene a set of glasses, she paid",
+      "zymplo": "Shall I log it as payment from Irene?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Wholesale purchases",
+     "texto": "A receipt photo or a message when you get back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sending the receipt for batteries and tape",
+      "zymplo": "Logging the purchase with the photo. All goods?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and out",
+     "texto": "A summary to decide what to bring again.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did the month end?",
+      "zymplo": "Here are income and expenses, with your biggest purchases."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices on request",
+     "texto": "Invoice or tax receipt in the countries where it is available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The school wants an invoice for the card stock",
+      "zymplo": "I will prepare it with the amount you told me, if your country has it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Tabs made simple",
+     "texto": "What each owes and keeps paying.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Beto owes for the fan",
+      "zymplo": "Added to Beto's account."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Requests in one list",
+     "texto": "Tasks to bring in what was asked.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note to bring the big pot for Nelida",
+      "zymplo": "Added to your tasks."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: stock",
+     "texto": "You will know what ran out without checking shelf by shelf."
+    },
+    {
+     "titulo": "Coming: point of sale",
+     "texto": "You will be able to charge at the counter from one place."
+    },
+    {
+     "titulo": "Coming: online store",
+     "texto": "You will be able to show and sell your items on the web."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it tell me which items ran out?",
+     "r": "Not yet. Stock is on the way."
+    },
+    {
+     "p": "Can I sell online?",
+     "r": "Not yet. An online store is on the way."
+    },
+    {
+     "p": "Do I need to load all my products?",
+     "r": "No. Start by logging purchases and payments as they happen."
+    }
+   ],
+   "cta": "Sort out my store"
+  }
+ },
+ "voseo": {
+  "bajada": "Para bazares: lo que vendés, lo que comprás a mayoristas, el fiado y los pendientes, anotado desde WhatsApp.",
+  "dolores": [
+   {
+    "texto": "Vasos, pilas, juguetes y cintas, y no sabés qué dejó plata y qué quedó juntando polvo."
+   },
+   {
+    "texto": "Volvés con bolsas y comprobantes arrugados que nadie pasa en limpio."
+   },
+   {
+    "texto": "Alguien pide una olla grande, lo anotás en un papel y el papel desaparece."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Dictás lo cobrado y lo consultás después. No descuenta stock."
+   },
+   {},
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Anotá que Don Beto debe el ventilador"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Apuntá traer la olla grande para Nélida"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "No. Empezás anotando tus compras y cobros como vayan pasando."
+   }
+  ]
+ }
+}

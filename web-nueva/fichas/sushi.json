@@ -1,0 +1,423 @@
+{
+ "id": "sushi",
+ "textos": {
+  "es": {
+   "persona": "quien prepara sushi",
+   "titulo": "Cada combinado con cliente, hora y cobro claros",
+   "bajada": "Para quien hace sushi y comida asiática: clientes, reservas anotadas, pescado comprado y cobros por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El salmón que no perdona",
+     "texto": "Se compra caro y fresco, y si no hay orden, se tira."
+    },
+    {
+     "titulo": "El cliente alérgico",
+     "texto": "Uno no come mariscos, otro pide sin sésamo, y la memoria no alcanza."
+    },
+    {
+     "titulo": "Los encargos de viernes",
+     "texto": "Llegan todos juntos y cuesta saber qué va primero."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha con alergias",
+     "texto": "Guarda lo que cada cliente evita para tenerlo a la vista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda que Lucas es alérgico a los mariscos",
+      "zymplo": "Quedó en la ficha de Lucas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Encargos con hora",
+     "texto": "Anota la bandeja y Zymplo te lo recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota combinado grande para Ana, viernes a las nueve",
+      "zymplo": "Agendado para el viernes. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Seña antes de cortar",
+     "texto": "Según tu país y la cuenta conectada, creas el cobro y lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el cobro del encargo de Ana",
+      "zymplo": "Creado con el importe que me dijiste. Aquí está el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Reparto ordenado",
+     "texto": "En camino: seguir las bandejas hasta la casa del cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salió la bandeja de Ana",
+      "zymplo": "En camino: quedaría el envío registrado y si llegó."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que pidió la última vez",
+     "texto": "Sus trabajos y cobros anteriores, a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué encargó Ana antes?",
+      "zymplo": "Te muestro lo anterior."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "El pescado como gasto",
+     "texto": "Foto del comprobante del pescadero.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de salmón",
+      "zymplo": "Registrada como compra de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Saber el margen del mes",
+     "texto": "Ingresos y gastos en un informe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame el mes",
+      "zymplo": "Aquí va el resumen de entradas y gastos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "En camino: que elijan sus piezas desde un enlace."
+    },
+    {
+     "titulo": "Promociones a tus clientes",
+     "texto": "En camino: avisar novedades a quienes ya te compraron."
+    },
+    {
+     "titulo": "Cliente frecuente",
+     "texto": "En camino: premiar al que vuelve cada viernes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo les hace llegar promos a mis clientes?",
+     "r": "Todavía no. Está en camino."
+    },
+    {
+     "p": "¿Recibe pedidos por mí?",
+     "r": "Todavía no. Hoy te ayuda a anotarlos, cobrar y recordar."
+    },
+    {
+     "p": "¿Puedo guardar alergias?",
+     "r": "Sí, en la ficha de cada cliente. Revísala antes de preparar."
+    }
+   ],
+   "cta": "Ordenar mi sushi"
+  },
+  "pt": {
+   "persona": "quem faz sushi",
+   "titulo": "Cada combinado com cliente, hora e pagamento claros",
+   "bajada": "Pra quem faz sushi e comida japonesa: clientes, reservas anotadas, peixe comprado e cobranças no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O salmão não perdoa",
+     "texto": "É caro e fresco, e sem organização vai pro lixo."
+    },
+    {
+     "titulo": "O cliente alérgico",
+     "texto": "Um não come frutos do mar, outro pede sem gergelim, e a cabeça não dá conta."
+    },
+    {
+     "titulo": "As encomendas de sexta",
+     "texto": "Chegam todas juntas e é difícil saber o que sai primeiro."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha com alergias",
+     "texto": "Guarde o que cada cliente evita pra ter à vista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda que o Lucas é alérgico a frutos do mar",
+      "zymplo": "Ficou na ficha do Lucas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Encomendas com horário",
+     "texto": "Anote a barca e o Zymplo lembra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota combinado grande pra Ana, sexta às nove",
+      "zymplo": "Agendado pra sexta. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal antes de cortar",
+     "texto": "Conforme seu país e a conta conectada, crie a cobrança e compartilhe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a cobrança da encomenda da Ana",
+      "zymplo": "Criada com o valor que você me disse. Segue o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Entrega organizada",
+     "texto": "Em breve: acompanhar as barcas até a casa do cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Saiu a barca da Ana",
+      "zymplo": "Em breve: a entrega ficaria registrada e se chegou."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que pediu da última vez",
+     "texto": "Os pedidos e recebimentos antigos à mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que a Ana encomendou antes?",
+      "zymplo": "Te mostro o histórico."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O peixe como gasto",
+     "texto": "Foto do comprovante da peixaria.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de salmão",
+      "zymplo": "Registrei como compra de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Saber a margem do mês",
+     "texto": "Entradas e gastos num relatório.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra o mês",
+      "zymplo": "Aqui vai o resumo de entradas e gastos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos online",
+     "texto": "Em breve: o cliente escolher as peças por um link."
+    },
+    {
+     "titulo": "Promoções pros clientes",
+     "texto": "Em breve: avisar novidades pra quem já comprou de você."
+    },
+    {
+     "titulo": "Cliente frequente",
+     "texto": "Em breve: agradar quem volta toda sexta."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo manda promoção pros meus clientes?",
+     "r": "Ainda não. Está a caminho."
+    },
+    {
+     "p": "Ele recebe pedido por mim?",
+     "r": "Ainda não. Hoje ajuda a anotar, cobrar e lembrar."
+    },
+    {
+     "p": "Dá pra guardar alergia?",
+     "r": "Sim, na ficha de cada cliente. Confira antes de montar."
+    }
+   ],
+   "cta": "Organizar meu sushi"
+  },
+  "en": {
+   "persona": "sushi maker",
+   "titulo": "Every platter with its client, time and payment clear",
+   "bajada": "For sushi and asian food sellers: clients, noted bookings, fish purchases and payments on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Salmon does not forgive",
+     "texto": "It is pricey and fresh, and without order it ends up in the bin."
+    },
+    {
+     "titulo": "The allergic client",
+     "texto": "One skips shellfish, another wants no sesame, and memory cannot hold it."
+    },
+    {
+     "titulo": "Friday orders",
+     "texto": "They all land at once and it is hard to know what goes first."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "A card with allergies",
+     "texto": "Keep what each client avoids where you can see it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Lucas is allergic to shellfish",
+      "zymplo": "Saved on Lucas's card."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Orders with a time",
+     "texto": "Note the platter and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note a large set for Anna, Friday at nine",
+      "zymplo": "Scheduled for Friday. I will remind you beforehand."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposit before you slice",
+     "texto": "Depending on your country and connected account, create the request and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up the request for Anna's order",
+      "zymplo": "Created with the amount you told me. Here is the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Organized delivery",
+     "texto": "Coming soon: follow platters to the client's home.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anna's platter has left",
+      "zymplo": "Coming soon: the drop-off and arrival would be recorded."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What they ordered last",
+     "texto": "Past orders and payments at hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did Anna order before?",
+      "zymplo": "Here is the history."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Fish as an expense",
+     "texto": "Photo of the fishmonger receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the salmon purchase",
+      "zymplo": "Saved as today's purchase."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Know the month's margin",
+     "texto": "Income and expenses in one report.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me the month",
+      "zymplo": "Here is the income and expense summary."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online orders",
+     "texto": "Coming soon: customers pick their pieces from a link."
+    },
+    {
+     "titulo": "Offers to your clients",
+     "texto": "Coming soon: tell past buyers what is new."
+    },
+    {
+     "titulo": "Frequent clients",
+     "texto": "Coming soon: reward the Friday regulars."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo send offers to my clients?",
+     "r": "Not yet. It is coming."
+    },
+    {
+     "p": "Does it take orders for me?",
+     "r": "Not yet. Today it helps you note, charge and remember."
+    },
+    {
+     "p": "Can I keep allergies?",
+     "r": "Yes, on each client's card. Check it before you prepare."
+    }
+   ],
+   "cta": "Get my sushi orders in order"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Guardá lo que cada cliente evita para tenerlo a la vista.",
+    "ejemplo": {
+     "persona": "Guardá que Lucas es alérgico a los mariscos"
+    }
+   },
+   {
+    "texto": "Anotá la bandeja y Zymplo te lo recuerda a vos.",
+    "ejemplo": {
+     "persona": "Anotá combinado grande para Ana, viernes a las nueve"
+    }
+   },
+   {
+    "texto": "Según tu país y la cuenta conectada, creás el cobro y lo compartís.",
+    "ejemplo": {
+     "persona": "Armá el cobro del encargo de Ana"
+    }
+   },
+   {},
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Mostrame el mes"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Sí, en la ficha de cada cliente. Revisala antes de preparar."
+   }
+  ]
+ }
+}

@@ -1,0 +1,463 @@
+{
+ "id": "ingenieria",
+ "textos": {
+  "es": {
+   "persona": "ingeniero",
+   "titulo": "Tus informes, visitas y honorarios de ingeniería en orden",
+   "bajada": "Anota la inspección, la memoria de cálculo que debes entregar y el pago que falta. Escribes o hablas por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Entregas cruzadas",
+     "texto": "Un informe para una obra, un cálculo para otra y una inspección en el medio."
+    },
+    {
+     "titulo": "El cliente aprueba y tarda en pagar",
+     "texto": "El trabajo ya está entregado y el saldo queda sin seguimiento."
+    },
+    {
+     "titulo": "Gastos en terreno",
+     "texto": "Combustible, ensayos, copias: si no se anotan en el momento, salen de tu ganancia."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Entregas con fecha",
+     "texto": "Informes, cálculos y firmas pendientes en una lista que te avisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entregar la memoria de cálculo de la nave de Diego el viernes",
+      "zymplo": "Anotado para el viernes: memoria de cálculo de Diego."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos de obra",
+     "texto": "Registras ensayos, combustible e insumos apenas los pagas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cargué combustible para ir a la inspección",
+      "zymplo": "Lo registro como gasto. Dime cuánto fue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Inspecciones",
+     "texto": "Anotas cada inspección con hora, te avisa antes y ves tu semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Inspección en la obra de Carla mañana a las 7",
+      "zymplo": "Anotada: inspección de Carla, mañana a las 7."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro del saldo",
+     "texto": "Generas un enlace o QR Pix de una deuda anotada para enviarlo tú. Depende del país y de la cuenta que conectes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara el cobro del saldo de Diego",
+      "zymplo": "Si tu cuenta conectada y tu país lo permiten, te paso el enlace para enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto quedó",
+     "texto": "Ves lo que entró y salió y el resumen del mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo voy este mes?",
+      "zymplo": "Te paso el resumen de ingresos y gastos registrados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Laboratorios y contratistas",
+     "texto": "Tienes tu lista de proveedores en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo mis proveedores?",
+      "zymplo": "Los tienes en la sección de proveedores de la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propuesta técnica en PDF",
+     "texto": "Estamos preparando el presupuesto en PDF por servicio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme el presupuesto en PDF del cálculo estructural",
+      "zymplo": "El PDF está en camino. Por ahora anoto el pedido y la fecha."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Firma del encargo",
+     "texto": "Estamos preparando la firma de contratos desde el celular.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que Carla firme el contrato desde su teléfono",
+      "zymplo": "La firma está en camino. Por ahora puedo recordarte pedírsela."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Conexión con otras herramientas",
+     "texto": "En camino, para no copiar datos a mano."
+    },
+    {
+     "titulo": "Respuestas a consultas",
+     "texto": "En camino, para quien escribe preguntando por un servicio."
+    },
+    {
+     "titulo": "Libros y cuentas",
+     "texto": "En camino, libros y plan de cuentas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Hace cálculos estructurales?",
+     "r": "No. Ordena tus fechas, gastos y cobros; el cálculo lo haces en tus programas."
+    },
+    {
+     "p": "¿Archiva planos e informes?",
+     "r": "No es un archivo de documentos. Anota qué entregar y cuándo."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Mandas por WhatsApp tu próxima entrega."
+    }
+   ],
+   "cta": "Anota tu próxima entrega"
+  },
+  "pt": {
+   "persona": "engenheiro",
+   "titulo": "Seus laudos, vistorias e honorários de engenharia em ordem",
+   "bajada": "Anote a vistoria, o memorial de cálculo a entregar e o pagamento que falta. Escreva ou fale pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Entregas atravessadas",
+     "texto": "Um laudo para uma obra, um cálculo para outra e uma vistoria no meio."
+    },
+    {
+     "titulo": "Aprova e demora a pagar",
+     "texto": "O trabalho já foi entregue e o saldo fica sem acompanhamento."
+    },
+    {
+     "titulo": "Gasto de campo",
+     "texto": "Combustível, ensaio, cópias: se não anota na hora, sai do seu lucro."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Entregas com data",
+     "texto": "Laudos, cálculos e assinaturas pendentes numa lista que avisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entregar o memorial de cálculo do galpão do Diego na sexta",
+      "zymplo": "Anotado para sexta: memorial de cálculo do Diego."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos de obra",
+     "texto": "Registre ensaio, combustível e material assim que pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abasteci para ir na vistoria",
+      "zymplo": "Registro como gasto. Me diga quanto foi."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Vistorias",
+     "texto": "Anote cada vistoria com horário, receba o aviso e veja sua semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vistoria na obra da Carla amanhã às 7",
+      "zymplo": "Anotada: vistoria da Carla, amanhã às 7."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança do saldo",
+     "texto": "Gere link ou QR Pix de uma dívida anotada para você enviar. Depende do país e da conta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara a cobrança do saldo do Diego",
+      "zymplo": "Se a conta conectada e o país permitirem, passo o link para você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto sobrou",
+     "texto": "Veja o que entrou e saiu e o resumo do mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como estou este mês?",
+      "zymplo": "Segue o resumo das entradas e saídas registradas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Laboratórios e empreiteiros",
+     "texto": "Tenha sua lista de fornecedores no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo meus fornecedores?",
+      "zymplo": "Estão na área de fornecedores do app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Proposta técnica em PDF",
+     "texto": "Estamos preparando o orçamento em PDF por serviço.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento em PDF do cálculo estrutural",
+      "zymplo": "O PDF está a caminho. Por enquanto anoto o pedido e o prazo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Assinatura do serviço",
+     "texto": "Estamos preparando a assinatura de contratos pelo celular.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que a Carla assine o contrato no telefone dela",
+      "zymplo": "A assinatura está a caminho. Por enquanto posso lembrar você de pedir."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Conexão com outras ferramentas",
+     "texto": "A caminho, para não copiar dado na mão."
+    },
+    {
+     "titulo": "Resposta a consultas",
+     "texto": "A caminho, para quem pergunta sobre um serviço."
+    },
+    {
+     "titulo": "Livros e contas",
+     "texto": "A caminho, livros e plano de contas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele faz cálculo estrutural?",
+     "r": "Não. Organiza seus prazos, gastos e cobranças; o cálculo fica nos seus programas."
+    },
+    {
+     "p": "Ele arquiva plantas e laudos?",
+     "r": "Não é um arquivo de documentos. Anota o que entregar e quando."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande no WhatsApp sua próxima entrega."
+    }
+   ],
+   "cta": "Anote sua próxima entrega"
+  },
+  "en": {
+   "persona": "engineer",
+   "titulo": "Your reports, inspections and engineering fees in order",
+   "bajada": "Note the inspection, the calculation report you owe and the payment still missing. Type or talk on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Overlapping deliveries",
+     "texto": "A report for one site, a calculation for another and an inspection in between."
+    },
+    {
+     "titulo": "Approved, then slow to pay",
+     "texto": "The work is delivered and nobody is following the balance."
+    },
+    {
+     "titulo": "Field expenses",
+     "texto": "Fuel, testing, copies: if not noted on the spot, they come out of your earnings."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Deliveries with dates",
+     "texto": "Reports, calculations and pending signatures on a list that reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Deliver the calculation report for Diego's warehouse on Friday",
+      "zymplo": "Noted for Friday: Diego's calculation report."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Site expenses",
+     "texto": "Record testing, fuel and supplies as soon as you pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I filled up to drive to the inspection",
+      "zymplo": "I will record it as an expense. How much was it?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Inspections",
+     "texto": "Note each inspection with its time, get a reminder and see your week.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Inspection at Carla's site tomorrow at 7",
+      "zymplo": "Noted: Carla's inspection, tomorrow at 7."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Collecting the balance",
+     "texto": "Create a link or Pix QR from a recorded debt for you to send. It depends on your country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepare the request for Diego's balance",
+      "zymplo": "If your connected account and country allow it, I will give you the link to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What is left",
+     "texto": "See money in and out and the monthly summary.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How am I doing this month?",
+      "zymplo": "Here is the summary of recorded income and expenses."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Labs and contractors",
+     "texto": "Keep your supplier list in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see my suppliers?",
+      "zymplo": "They are in the suppliers section of the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Technical proposal in PDF",
+     "texto": "We are preparing PDF quotes by service.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a PDF quote for the structural calculation",
+      "zymplo": "The PDF is on the way. For now I will note the request and the date."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Signing the engagement",
+     "texto": "We are preparing contract signing from the phone.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Let Carla sign the contract on her phone",
+      "zymplo": "Signing is on the way. For now I can remind you to ask her."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Links with other tools",
+     "texto": "On the way, so you do not copy data by hand."
+    },
+    {
+     "titulo": "Replies to enquiries",
+     "texto": "On the way, for people asking about a service."
+    },
+    {
+     "titulo": "Books and accounts",
+     "texto": "On the way, ledgers and a chart of accounts."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it run structural calculations?",
+     "r": "No. It keeps your dates, expenses and collections; calculations stay in your engineering tools."
+    },
+    {
+     "p": "Does it archive drawings and reports?",
+     "r": "It is not a document archive. It notes what to deliver and when."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send your next delivery on WhatsApp."
+    }
+   ],
+   "cta": "Note your next delivery"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá la inspección, la memoria de cálculo que debés entregar y el pago que falta. Escribís o hablás por WhatsApp.",
+  "resuelve": [
+   {},
+   {
+    "texto": "Registrás ensayos, combustible e insumos apenas los pagás.",
+    "ejemplo": {
+     "zymplo": "Lo registro como gasto. Decime cuánto fue."
+    }
+   },
+   {
+    "texto": "Anotás cada inspección con hora, te avisa antes y ves tu semana."
+   },
+   {
+    "texto": "Generás un enlace o QR Pix de una deuda anotada para enviarlo vos. Depende del país y de la cuenta que conectes.",
+    "ejemplo": {
+     "persona": "Prepará el cobro del saldo de Diego"
+    }
+   },
+   {},
+   {
+    "texto": "Tenés tu lista de proveedores en la app.",
+    "ejemplo": {
+     "zymplo": "Los tenés en la sección de proveedores de la app."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Haceme el presupuesto en PDF del cálculo estructural"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Ordena tus fechas, gastos y cobros; el cálculo lo hacés en tus programas."
+   },
+   {},
+   {
+    "r": "Mandás por WhatsApp tu próxima entrega."
+   }
+  ],
+  "cta": "Anotá tu próxima entrega"
+ }
+}

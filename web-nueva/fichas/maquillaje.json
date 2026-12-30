@@ -1,0 +1,427 @@
+{
+ "id": "maquillaje",
+ "textos": {
+  "es": {
+   "persona": "maquilladora",
+   "titulo": "Bodas y eventos con fecha asegurada, seña y saldo claros",
+   "bajada": "Para maquilladoras: pruebas y eventos en agenda, lo que pide cada clienta y quién falta pagar.",
+   "dolores": [
+    {
+     "titulo": "Dos novias el mismo sábado",
+     "texto": "La fecha se promete por mensaje y no se anota. Después hay que elegir."
+    },
+    {
+     "titulo": "Seña, prueba, saldo",
+     "texto": "Cada evento tiene varios pagos y es fácil perder la cuenta."
+    },
+    {
+     "titulo": "Lo que pidió en la prueba",
+     "texto": "Labial, pestañas, alergias. El día del evento hay que recordarlo todo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Fechas sin choques",
+     "texto": "Prueba y evento van a tu agenda con dirección.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Boda de Agustina el sábado veinte, prueba antes el jueves.",
+      "zymplo": "Agendado: prueba el jueves y boda de Agustina el sábado veinte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Seña para reservar la fecha",
+     "texto": "Con la cuenta conectada y según el país, envías un enlace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el enlace de la seña de Agustina.",
+      "zymplo": "Si tu cuenta lo permite, lo dejo listo para que se lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos antes del evento",
+     "texto": "Ves lo pendiente y mandas el mensaje con tiempo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién debe saldo de la semana?",
+      "zymplo": "Falta el saldo de Agustina. ¿Preparo el mensaje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Ficha de cada rostro",
+     "texto": "Tono de piel, productos usados y lo que no le gusta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agustina prefiere labial nude y es alérgica al látex.",
+      "zymplo": "Guardado en el historial de Agustina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fotos de referencia y acuerdos",
+     "texto": "Guardadas con el nombre, para mirarlas el día del evento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda esta foto de referencia de Agustina.",
+      "zymplo": "Guardada como referencia de Agustina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Consultas que no se enfrían",
+     "texto": "Quién preguntó por qué fecha y de dónde llegó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Rocío consulta por un egreso en diciembre.",
+      "zymplo": "Anotada Rocío como interesada en un egreso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto del cortejo",
+     "texto": "En camino: armar por persona y enviarlo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza novia y tres damas.",
+      "zymplo": "El presupuesto en documento está en camino. Hoy guardo la nota del pedido."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva de fecha en línea",
+     "texto": "En camino: la novia aparta su día desde un enlace."
+    },
+    {
+     "titulo": "Opiniones después del evento",
+     "texto": "En camino: pedir unas palabras tras la fiesta."
+    },
+    {
+     "titulo": "Premio a la clienta que vuelve",
+     "texto": "En camino: reconocer a quien reserva varias veces."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Hace contratos firmados?",
+     "r": "La firma de contratos está en camino. Hoy guardas tu acuerdo como documento."
+    },
+    {
+     "p": "Viajo a la casa de la clienta, ¿sirve?",
+     "r": "Sí, anotas la dirección en la cita. El mapa está en camino."
+    },
+    {
+     "p": "¿Reserva la fecha sola la clienta?",
+     "r": "No todavía. Tú anotas la fecha cuando confirman."
+    }
+   ],
+   "cta": "Ordenar mis eventos por WhatsApp"
+  },
+  "pt": {
+   "persona": "maquiadora",
+   "titulo": "Noivas e eventos com data garantida, sinal e saldo claros",
+   "bajada": "Pra maquiadoras: prova e evento na agenda, o que cada cliente pede e quem falta pagar.",
+   "dolores": [
+    {
+     "titulo": "Duas noivas no mesmo sábado",
+     "texto": "A data é prometida por mensagem e não anotada. Depois tem que escolher."
+    },
+    {
+     "titulo": "Sinal, prova, saldo",
+     "texto": "Cada evento tem vários pagamentos e é fácil se perder."
+    },
+    {
+     "titulo": "O que pediu na prova",
+     "texto": "Batom, cílios, alergia. No dia do evento tem que lembrar tudo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Datas sem choque",
+     "texto": "Prova e evento vão pra agenda com endereço.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Casamento da Agustina sábado dia vinte, prova antes na quinta.",
+      "zymplo": "Marcado: prova na quinta e casamento da Agustina no sábado dia vinte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal pra travar a data",
+     "texto": "Com conta conectada e conforme o país, você manda um link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o link do sinal da Agustina.",
+      "zymplo": "Se sua conta permitir, deixo pronto pra você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo antes do evento",
+     "texto": "Você vê o que falta e manda a mensagem com antecedência.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem deve saldo essa semana?",
+      "zymplo": "Falta o saldo da Agustina. Preparo a mensagem?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Ficha de cada rosto",
+     "texto": "Tom de pele, produtos usados e o que não gosta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Agustina prefere batom nude e tem alergia a látex.",
+      "zymplo": "Guardado no histórico da Agustina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fotos de referência e combinados",
+     "texto": "Guardados com o nome, pra olhar no dia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda essa foto de referência da Agustina.",
+      "zymplo": "Guardada como referência da Agustina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Consultas que não esfriam",
+     "texto": "Quem perguntou que data e de onde veio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Rocío perguntou de formatura em dezembro.",
+      "zymplo": "Anotei a Rocío como interessada em formatura."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento do cortejo",
+     "texto": "Em breve: montar por pessoa e enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orça noiva e três madrinhas.",
+      "zymplo": "O orçamento em documento está a caminho. Hoje guardo a nota do pedido."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva de data online",
+     "texto": "Em breve: a noiva garante o dia por um link."
+    },
+    {
+     "titulo": "Avaliações depois da festa",
+     "texto": "Em breve: pedir umas palavras após o evento."
+    },
+    {
+     "titulo": "Mimo pra cliente que volta",
+     "texto": "Em breve: reconhecer quem marca várias vezes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Faz contrato assinado?",
+     "r": "A assinatura está a caminho. Hoje você guarda o combinado como documento."
+    },
+    {
+     "p": "Vou até a casa da cliente, serve?",
+     "r": "Serve, você anota o endereço no horário. O mapa está a caminho."
+    },
+    {
+     "p": "A cliente reserva a data sozinha?",
+     "r": "Ainda não. Você anota a data quando ela confirma."
+    }
+   ],
+   "cta": "Organizar meus eventos pelo WhatsApp"
+  },
+  "en": {
+   "persona": "makeup artist",
+   "titulo": "Weddings and events with dates held, deposit and balance clear",
+   "bajada": "For makeup artists: trials and events on the calendar, each client wishes and who still owes.",
+   "dolores": [
+    {
+     "titulo": "Two brides, same Saturday",
+     "texto": "A date promised over chat and not noted. Then you must choose."
+    },
+    {
+     "titulo": "Deposit, trial, balance",
+     "texto": "Each event has several payments and it is easy to lose track."
+    },
+    {
+     "titulo": "What she chose at the trial",
+     "texto": "Lipstick, lashes, allergies. On the day you need it all."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "No clashing dates",
+     "texto": "Trial and event go on your calendar with address.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agustina wedding Saturday the twentieth, trial that Thursday before.",
+      "zymplo": "Booked: trial Thursday and Agustina wedding Saturday the twentieth."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposit to hold the date",
+     "texto": "With a connected account and by country, send a link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up Agustina deposit link.",
+      "zymplo": "If your account allows it, I will have it ready for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balances before the day",
+     "texto": "See what is pending and send a message in time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes a balance this week?",
+      "zymplo": "Agustina balance is pending. Shall I draft the message?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Face notes per client",
+     "texto": "Skin tone, products used and dislikes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agustina prefers nude lipstick and is allergic to latex.",
+      "zymplo": "Saved to Agustina history."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Reference photos and terms",
+     "texto": "Saved by name to check on the day.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save this reference photo for Agustina.",
+      "zymplo": "Saved as Agustina reference."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Inquiries stay warm",
+     "texto": "Who asked about which date and how they found you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Rocio asked about a December graduation.",
+      "zymplo": "Rocio saved as interested in a graduation."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Party quote",
+     "texto": "Coming: price per person and send it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote bride and three bridesmaids.",
+      "zymplo": "Quote documents are coming. Today I save the request as a note."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online date booking",
+     "texto": "Coming: brides hold the date from a link."
+    },
+    {
+     "titulo": "Reviews after the event",
+     "texto": "Coming: ask for a few words afterward."
+    },
+    {
+     "titulo": "Reward returning clients",
+     "texto": "Coming: thank the ones who book again."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can it get contracts signed?",
+     "r": "Signing is coming. Today you can save your agreement as a document."
+    },
+    {
+     "p": "I travel to clients, does it fit?",
+     "r": "Yes, add the address to the booking. Maps are coming."
+    },
+    {
+     "p": "Can the client book the date herself?",
+     "r": "Not yet. You note the date once she confirms."
+    }
+   ],
+   "cta": "Organize my events on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {
+    "texto": "Con la cuenta conectada y según el país, enviás un enlace.",
+    "ejemplo": {
+     "persona": "Armá el enlace de la seña de Agustina."
+    }
+   },
+   {
+    "texto": "Ves lo pendiente y mandás el mensaje con tiempo."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá esta foto de referencia de Agustina."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que Rocío consulta por un egreso en diciembre."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cotizá novia y tres damas."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "La firma de contratos está en camino. Hoy guardás tu acuerdo como documento."
+   },
+   {
+    "r": "Sí, anotás la dirección en la cita. El mapa está en camino."
+   },
+   {
+    "r": "No todavía. Vos anotás la fecha cuando confirman."
+   }
+  ]
+ }
+}

@@ -1,0 +1,457 @@
+{
+ "id": "traducciones",
+ "textos": {
+  "es": {
+   "persona": "traductor",
+   "titulo": "Encargos, plazos de entrega y cobros de traducción en el chat",
+   "bajada": "Anota cada documento que te piden, para cuándo es y si ya te pagaron, sin cortar el ritmo de la traducción.",
+   "dolores": [
+    {
+     "titulo": "Todo es urgente",
+     "texto": "Un contrato para mañana, un manual para la semana y una partida para hoy."
+    },
+    {
+     "titulo": "Clientes de una sola vez",
+     "texto": "Mandan el texto, reciben la traducción y el pago se enfría."
+    },
+    {
+     "titulo": "Recibos y facturas al final",
+     "texto": "Terminas cansado y los papeles de cobro quedan para después."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo del encargo",
+     "texto": "Haces el recibo y lo envías por WhatsApp o correo cuando lo pides.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo para Irene por la traducción de la partida",
+      "zymplo": "Preparo el recibo de Irene. ¿Se lo mando por correo?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas con hora",
+     "texto": "Anotas la entrega con fecha y hora, te avisa antes y preguntas qué vence hoy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entregar el manual de Óscar el jueves a las 17",
+      "zymplo": "Anotado: manual de Óscar, jueves a las 17. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura según tu país",
+     "texto": "Preparas y emites tu factura donde ya está habilitada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura para Óscar por el manual",
+      "zymplo": "La preparo si tu país está habilitado. Confirma los datos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Lo que falta cobrar",
+     "texto": "Ves lo pendiente y lo vencido y marcas lo pagado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué encargos faltan cobrar?",
+      "zymplo": "Quedan pendientes Irene y Óscar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Agencias y particulares",
+     "texto": "Guardas sus datos para el próximo encargo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Busca los datos de la agencia de Camila",
+      "zymplo": "Aquí están los datos guardados de Camila."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto deja el mes",
+     "texto": "Ves lo que entró y salió y el resumen del mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "Te paso el resumen con lo registrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización en PDF",
+     "texto": "Estamos preparando presupuestos en PDF.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza en PDF el contrato de Camila",
+      "zymplo": "El PDF está en camino. Por ahora anoto el encargo y la fecha."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Opiniones de clientes",
+     "texto": "En camino, para juntar lo que dicen de tu trabajo."
+    },
+    {
+     "titulo": "Respuestas a consultas",
+     "texto": "En camino, para contestar qué idiomas y trabajos haces."
+    },
+    {
+     "titulo": "Conexión con otras herramientas",
+     "texto": "En camino, para no copiar datos de un lado a otro."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Traduce mis documentos?",
+     "r": "No. Te ayuda con encargos, fechas, clientes y cobros."
+    },
+    {
+     "p": "¿Guarda los archivos del cliente?",
+     "r": "No sirve como archivo. Sigue guardándolos donde ya los tienes."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Le escribes por WhatsApp tu próxima entrega."
+    }
+   ],
+   "cta": "Anota tu próximo encargo"
+  },
+  "pt": {
+   "persona": "tradutor",
+   "titulo": "Pedidos, prazos de entrega e pagamentos de tradução no chat",
+   "bajada": "Anote cada documento pedido, para quando é e se já pagaram, sem quebrar o ritmo da tradução.",
+   "dolores": [
+    {
+     "titulo": "Tudo é urgente",
+     "texto": "Um contrato para amanhã, um manual para a semana e uma certidão para hoje."
+    },
+    {
+     "titulo": "Cliente de uma vez só",
+     "texto": "Manda o texto, recebe a tradução e o pagamento esfria."
+    },
+    {
+     "titulo": "Recibo e nota por último",
+     "texto": "Você termina cansado e os papéis de cobrança ficam para depois."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo do trabalho",
+     "texto": "Faça o recibo e envie por WhatsApp ou e-mail quando pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo da Irene pela tradução da certidão",
+      "zymplo": "Preparo o recibo da Irene. Mando por e-mail?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas com horário",
+     "texto": "Anote a entrega com data e hora, receba o aviso e pergunte o que vence hoje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entregar o manual do Oscar quinta às 17",
+      "zymplo": "Anotado: manual do Oscar, quinta às 17. Aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota conforme o país",
+     "texto": "Prepare e emita sua nota onde já está habilitado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota para o Oscar pelo manual",
+      "zymplo": "Preparo se o seu país estiver habilitado. Confirme os dados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "O que falta receber",
+     "texto": "Veja o que está em aberto ou vencido e marque o que foi pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais trabalhos faltam receber?",
+      "zymplo": "Estão em aberto a Irene e o Oscar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Agências e particulares",
+     "texto": "Guarde os dados para o próximo pedido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Acha os dados da agência da Camila",
+      "zymplo": "Aqui estão os dados salvos da Camila."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto o mês rende",
+     "texto": "Veja o que entrou e saiu e o resumo do mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou este mês?",
+      "zymplo": "Segue o resumo do que foi registrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento em PDF",
+     "texto": "Estamos preparando orçamentos em PDF.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento em PDF do contrato da Camila",
+      "zymplo": "O PDF está a caminho. Por enquanto anoto o pedido e o prazo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Avaliações de clientes",
+     "texto": "A caminho, para reunir o que falam do seu trabalho."
+    },
+    {
+     "titulo": "Respostas a consultas",
+     "texto": "A caminho, para dizer quais idiomas e serviços você faz."
+    },
+    {
+     "titulo": "Conexão com outras ferramentas",
+     "texto": "A caminho, para não copiar dado de um lado para outro."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele traduz meus documentos?",
+     "r": "Não. Ajuda com pedidos, datas, clientes e cobranças."
+    },
+    {
+     "p": "Ele guarda os arquivos do cliente?",
+     "r": "Não serve como arquivo. Continue guardando onde já guarda."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande no WhatsApp sua próxima entrega."
+    }
+   ],
+   "cta": "Anote seu próximo pedido"
+  },
+  "en": {
+   "persona": "translator",
+   "titulo": "Translation jobs, due times and payments, all in chat",
+   "bajada": "Note each document requested, when it is due and whether it was paid, without breaking your translating flow.",
+   "dolores": [
+    {
+     "titulo": "Everything is urgent",
+     "texto": "A contract for tomorrow, a manual for the week and a birth certificate today."
+    },
+    {
+     "titulo": "One-off clients",
+     "texto": "They send the text, get the translation and the payment goes cold."
+    },
+    {
+     "titulo": "Receipts and invoices last",
+     "texto": "You finish tired and the billing papers wait."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Job receipt",
+     "texto": "Make the receipt and send it by WhatsApp or email when you ask.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Receipt for Irene for the certificate translation",
+      "zymplo": "Preparing Irene's receipt. Send it by email?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries with a time",
+     "texto": "Note a delivery with date and time, get a reminder and ask what is due today.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Deliver Oscar's manual Thursday at 17",
+      "zymplo": "Noted: Oscar's manual, Thursday at 17. I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice for your country",
+     "texto": "Prepare and issue your invoice where it is already enabled.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Oscar for the manual",
+      "zymplo": "I will prepare it if your country is enabled. Confirm the details."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "What is still due",
+     "texto": "See what is pending or overdue and mark what was paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which jobs are still unpaid?",
+      "zymplo": "Irene and Oscar are pending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Agencies and individuals",
+     "texto": "Save their details for the next job.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Find the details for Camila's agency",
+      "zymplo": "Here are Camila's saved details."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the month brings",
+     "texto": "See money in and out and the monthly summary.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in this month?",
+      "zymplo": "Here is the summary of what was recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF quotes",
+     "texto": "We are preparing PDF quotes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a PDF quote for Camila's contract",
+      "zymplo": "The PDF is on the way. For now I will note the job and the date."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Client reviews",
+     "texto": "On the way, to gather what people say about your work."
+    },
+    {
+     "titulo": "Replies to enquiries",
+     "texto": "On the way, to say which languages and jobs you take."
+    },
+    {
+     "titulo": "Links with other tools",
+     "texto": "On the way, so you do not copy data back and forth."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it translate my documents?",
+     "r": "No. It helps with jobs, dates, clients and collections."
+    },
+    {
+     "p": "Does it store client files?",
+     "r": "It is not an archive. Keep them where you already do."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send your next delivery on WhatsApp."
+    }
+   ],
+   "cta": "Note your next job"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá cada documento que te piden, para cuándo es y si ya te pagaron, sin cortar el ritmo de la traducción.",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Terminás cansado y los papeles de cobro quedan para después."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Hacés el recibo y lo enviás por WhatsApp o correo cuando lo pedís."
+   },
+   {
+    "texto": "Anotás la entrega con fecha y hora, te avisa antes y preguntás qué vence hoy."
+   },
+   {
+    "texto": "Preparás y emitís tu factura donde ya está habilitada.",
+    "ejemplo": {
+     "zymplo": "La preparo si tu país está habilitado. Confirmá los datos."
+    }
+   },
+   {
+    "texto": "Ves lo pendiente y lo vencido y marcás lo pagado."
+   },
+   {
+    "texto": "Guardás sus datos para el próximo encargo.",
+    "ejemplo": {
+     "persona": "Buscá los datos de la agencia de Camila",
+     "zymplo": "Acá están los datos guardados de Camila."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cotizá en PDF el contrato de Camila"
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "En camino, para contestar qué idiomas y trabajos hacés."
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No sirve como archivo. Seguí guardándolos donde ya los tenés."
+   },
+   {
+    "r": "Le escribís por WhatsApp tu próxima entrega."
+   }
+  ],
+  "cta": "Anotá tu próximo encargo"
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "Recibos y facturas al final",
+    "Los recibos al final"
+   ]
+  ],
+  "en": [
+   [
+    "Receipts and invoices last",
+    "Receipts come last"
+   ]
+  ]
+ }
+}

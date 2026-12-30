@@ -1,0 +1,447 @@
+{
+ "id": "publicidad-y-promocion",
+ "textos": {
+  "es": {
+   "persona": "publicista",
+   "titulo": "Tus cuentas de agencia sin perseguir planillas",
+   "bajada": "Reuniones, entregas, fees por cobrar y gastos de cada campaña, anotados por WhatsApp con un mensaje o un audio.",
+   "dolores": [
+    {
+     "titulo": "Entregas cruzadas",
+     "texto": "Varias marcas a la vez y la pieza de una se vence mientras resuelves la urgencia de otra."
+    },
+    {
+     "titulo": "Fees que se atrasan",
+     "texto": "La campaña ya salió al aire y la factura sigue sin pagarse sin que nadie lo note."
+    },
+    {
+     "titulo": "Gastos que se escapan",
+     "texto": "Pauta, fotógrafo, locutor e impresiones: cuando cierras el proyecto ya no sabes qué te dejó."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Entregas de cada marca",
+     "texto": "Anota piezas, correcciones y publicaciones con fecha, y recibe el aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entregar los videos de la marca de Sofía el martes",
+      "zymplo": "Anotado como pendiente para el martes. Te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Reuniones y sesiones",
+     "texto": "Guarda presentaciones, rodajes y llamadas, y pregunta qué tienes hoy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo esta semana?",
+      "zymplo": "Reunión con Andrés el lunes y sesión de fotos el jueves."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura desde el chat",
+     "texto": "Prepara y emite tu factura o nota electrónica donde ya está habilitada, según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara la factura del fee de Andrés",
+      "zymplo": "Si tu país ya la tiene habilitada, armo el borrador y lo revisas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entró y lo que salió",
+     "texto": "Resumen del mes, y la foto del comprobante deja anotado el gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto gasté en producción este mes?",
+      "zymplo": "Te paso los gastos registrados del mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interesados de tus anuncios",
+     "texto": "En la app, quienes llegan por tus propios anuncios quedan anotados como interesados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo los contactos de mis anuncios?",
+      "zymplo": "En la app, en tu lista de interesados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propuestas en PDF",
+     "texto": "Están en camino. Hoy puedes anotar la entrega de la propuesta como pendiente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma la propuesta para la marca de Sofía",
+      "zymplo": "Las propuestas en PDF están en camino. Por ahora puedo recordarte la entrega."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Fee mensual automático",
+     "texto": "El cobro repetido a tus clientes está en camino. Hoy te pones un aviso mensual a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cóbrale solo a Andrés cada mes",
+      "zymplo": "El cobro repetido está en camino. Por ahora puedo avisarte a ti cada mes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Campañas",
+     "texto": "En camino: preparar y seguir envíos a tus clientes."
+    },
+    {
+     "titulo": "Cuentas más finas",
+     "texto": "En camino. Hoy ves ingresos y gastos registrados."
+    },
+    {
+     "titulo": "Respuesta a consultas",
+     "texto": "En camino: atender a quien escribe mientras estás en reunión."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Mide horas y rentabilidad por proyecto?",
+     "r": "No. Anotas tareas y gastos y ves el resumen de ingresos y gastos."
+    },
+    {
+     "p": "¿El cliente puede aprobar piezas ahí?",
+     "r": "No, no hay aprobación de piezas. Puedes anotarte el plazo de la respuesta."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp la próxima entrega o el primer cliente que quieras guardar."
+    }
+   ],
+   "cta": "Escribe tu próxima entrega por WhatsApp"
+  },
+  "pt": {
+   "persona": "publicitário",
+   "titulo": "Sua agência sem correr atrás de planilha",
+   "bajada": "Reuniões, entregas, fee a receber e gastos de cada campanha, anotados no WhatsApp por mensagem ou áudio.",
+   "dolores": [
+    {
+     "titulo": "Entregas cruzadas",
+     "texto": "Várias marcas ao mesmo tempo e a peça de uma vence enquanto você apaga o incêndio de outra."
+    },
+    {
+     "titulo": "Fee que atrasa",
+     "texto": "A campanha já foi ao ar e o pagamento ficou parado sem ninguém notar."
+    },
+    {
+     "titulo": "Gasto que escapa",
+     "texto": "Mídia, fotógrafo, locutor e gráfica: no fim do projeto você não sabe o que sobrou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Entregas de cada marca",
+     "texto": "Anote peças, ajustes e publicações com data e receba o aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entregar os vídeos da marca da Sofia na terça",
+      "zymplo": "Anotado como pendência para terça. Te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Reuniões e captações",
+     "texto": "Guarde apresentações, gravações e ligações, e pergunte o que tem hoje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho nesta semana?",
+      "zymplo": "Reunião com o André na segunda e ensaio de fotos na quinta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pelo chat",
+     "texto": "Prepare e emita sua nota eletrônica onde já está habilitada, conforme o seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara a nota do fee do André",
+      "zymplo": "Se já estiver habilitada para você, monto o rascunho para conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que entrou e saiu",
+     "texto": "Resumo do mês, e a foto do comprovante já deixa a despesa anotada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto gastei com produção neste mês?",
+      "zymplo": "Te mostro as despesas registradas do mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interessados dos seus anúncios",
+     "texto": "No app, quem chega pelos seus próprios anúncios fica anotado como interessado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo os contatos dos meus anúncios?",
+      "zymplo": "No app, na sua lista de interessados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propostas em PDF",
+     "texto": "Estão a caminho. Hoje você anota a entrega da proposta como pendência.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a proposta para a marca da Sofia",
+      "zymplo": "Propostas em PDF estão a caminho. Por enquanto posso te lembrar da entrega."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Fee mensal automático",
+     "texto": "A cobrança recorrente dos seus clientes está a caminho. Hoje você cria um aviso mensal para você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra o André sozinho todo mês",
+      "zymplo": "A cobrança recorrente está a caminho. Por enquanto posso avisar você todo mês."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Campanhas",
+     "texto": "A caminho: preparar e acompanhar envios aos seus clientes."
+    },
+    {
+     "titulo": "Contas mais detalhadas",
+     "texto": "A caminho. Hoje você vê receitas e despesas registradas."
+    },
+    {
+     "titulo": "Resposta a consultas",
+     "texto": "A caminho: atender quem escreve enquanto você está em reunião."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Mede horas e lucro por projeto?",
+     "r": "Não. Você anota tarefas e gastos e vê o resumo de receitas e despesas."
+    },
+    {
+     "p": "O cliente aprova peças ali?",
+     "r": "Não, não há aprovação de peças. Você pode anotar o prazo da resposta."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Escreva no WhatsApp a próxima entrega ou o primeiro cliente para guardar."
+    }
+   ],
+   "cta": "Mande sua próxima entrega pelo WhatsApp"
+  },
+  "en": {
+   "persona": "advertising pro",
+   "titulo": "Run your agency without chasing spreadsheets",
+   "bajada": "Meetings, deliveries, fees due and campaign costs, noted on WhatsApp with a message or a voice note.",
+   "dolores": [
+    {
+     "titulo": "Crossed deadlines",
+     "texto": "Several brands at once, and one asset is due while you put out another fire."
+    },
+    {
+     "titulo": "Fees that slip",
+     "texto": "The campaign already ran and the payment sits there unnoticed."
+    },
+    {
+     "titulo": "Costs that leak",
+     "texto": "Media, photographer, voice talent and print: at wrap-up you cannot tell what was left."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Deliveries for each brand",
+     "texto": "Note assets, revisions and publish dates, and get a reminder.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Deliver Sofia's brand videos on Tuesday",
+      "zymplo": "Added to your list for Tuesday. I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Meetings and shoots",
+     "texto": "Keep pitches, shoots and calls, and ask what is on today.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have this week?",
+      "zymplo": "Meeting with Andrew on Monday and a photo shoot on Thursday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice from the chat",
+     "texto": "Prepare and issue your electronic invoice where it is already enabled, depending on your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepare the invoice for Andrew's fee",
+      "zymplo": "If it is enabled for your country, I will draft it for you to check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What came in and went out",
+     "texto": "A monthly summary, and a photo of a receipt logs the expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I spend on production this month?",
+      "zymplo": "Here are the expenses recorded this month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Leads from your own ads",
+     "texto": "In the app, people who reach you through your ads are saved as interested contacts.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see contacts from my ads?",
+      "zymplo": "In the app, in your list of interested contacts."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF proposals",
+     "texto": "On the way. Today you can note the proposal deadline as a task.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Write the proposal for Sofia's brand",
+      "zymplo": "PDF proposals are on the way. For now I can remind you of the deadline."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Automatic monthly fee",
+     "texto": "Recurring charges to your clients are on the way. Today you set yourself a monthly reminder.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Charge Andrew by yourself every month",
+      "zymplo": "Recurring charges are on the way. For now I can remind you each month."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Campaigns",
+     "texto": "On the way: preparing and tracking messages to your clients."
+    },
+    {
+     "titulo": "Finer accounts",
+     "texto": "On the way. Today you see recorded income and expenses."
+    },
+    {
+     "titulo": "Answering enquiries",
+     "texto": "On the way: replies while you are in a meeting."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track hours and project profit?",
+     "r": "No. You note tasks and costs and see a summary of income and expenses."
+    },
+    {
+     "p": "Can clients approve creative there?",
+     "r": "No, there is no approval step. You can note when you expect an answer."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Message us on WhatsApp with your next delivery or first client to save."
+    }
+   ],
+   "cta": "Send your next deadline on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Varias marcas a la vez y la pieza de una se vence mientras resolvés la urgencia de otra."
+   },
+   {},
+   {
+    "texto": "Pauta, fotógrafo, locutor e impresiones: cuando cerrás el proyecto ya no sabés qué te dejó."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá piezas, correcciones y publicaciones con fecha, y recibí el aviso."
+   },
+   {
+    "texto": "Guardá presentaciones, rodajes y llamadas, y preguntá qué tenés hoy."
+   },
+   {
+    "texto": "Prepará y emití tu factura o nota electrónica donde ya está habilitada, según tu país.",
+    "ejemplo": {
+     "persona": "Prepará la factura del fee de Andrés",
+     "zymplo": "Si tu país ya la tiene habilitada, armo el borrador y lo revisás."
+    }
+   },
+   {},
+   {},
+   {
+    "texto": "Están en camino. Hoy podés anotar la entrega de la propuesta como pendiente.",
+    "ejemplo": {
+     "persona": "Armá la propuesta para la marca de Sofía"
+    }
+   },
+   {
+    "texto": "El cobro repetido a tus clientes está en camino. Hoy te ponés un aviso mensual a vos.",
+    "ejemplo": {
+     "persona": "Cobrale solo a Andrés cada mes",
+     "zymplo": "El cobro repetido está en camino. Por ahora puedo avisarte a vos cada mes."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Anotás tareas y gastos y ves el resumen de ingresos y gastos."
+   },
+   {
+    "r": "No, no hay aprobación de piezas. Podés anotarte el plazo de la respuesta."
+   },
+   {
+    "r": "Escribís por WhatsApp la próxima entrega o el primer cliente que quieras guardar."
+   }
+  ],
+  "cta": "Escribí tu próxima entrega por WhatsApp"
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "la factura sigue sin pagarse",
+    "el cobro sigue pendiente"
+   ]
+  ]
+ }
+}
