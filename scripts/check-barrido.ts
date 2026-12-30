@@ -7,6 +7,7 @@
  *      servicio, y su campo de teléfono tiene un patrón que el navegador acepta y que frena lo que no es un número.
  *   4. Los términos en español no dicen «forever free».
  *   5. Ni la página de cumplimiento ni otro archivo de texto publicado anuncia lo que todavía no está («Portugal, pronto»).
+ *   6. Las páginas de vuelta del pago existen en es, pt y en, con noindex y el botón a WhatsApp.
  *
  * Si cambia un texto del ingreso, cambia también en `INGRESO`: la tabla está escrita acá a propósito, porque
  * leerla del mismo componente daría por bueno un texto puesto en el idioma equivocado.
@@ -160,6 +161,19 @@ for (const ruta of todos.filter((r) => /\.(html|md|txt|js|json|xml|webmanifest)$
   if (ANUNCIO.test(readFileSync(join(DIST, ruta), 'utf8')))
     problemas.push(`${ruta}: anuncia lo que todavía no está`);
 
+// 6 · las páginas a las que vuelve quien paga o cancela: las arma el asistente de zymplo (payments/vuelta.py)
+let vueltas = 0;
+for (const [prefijo, idioma] of [['', 'es'], ['pt/', 'pt'], ['en/', 'en']] as const)
+  for (const resultado of ['listo', 'cancelado']) {
+    const ruta = `${prefijo}pago/${resultado}`;
+    const html = leer(`${ruta}/index.html`);
+    if (!html) continue;
+    vueltas++;
+    if (idiomaDe(html) !== idioma) problemas.push(`${ruta}: lang «${idiomaDe(html)}», esperaba «${idioma}»`);
+    if (!/<meta name="robots" content="noindex/.test(html)) problemas.push(`${ruta}: falta noindex`);
+    if (!/<a href="https:\/\/wa\.me\/\d+"/.test(html)) problemas.push(`${ruta}: no tiene el botón para volver a WhatsApp`);
+  }
+
 if (enEspanol === 0 || cumplimiento.length === 0) noPude('no encontré términos en español o páginas de cumplimiento');
 
 if (problemas.length) {
@@ -167,4 +181,4 @@ if (problemas.length) {
   for (const p of problemas.slice(0, 20)) console.error(`   ${p}`);
   process.exit(1);
 }
-console.log(`✅ check-barrido: 0 archivos internos publicados · ${enlaces}/${LEGAL_COUNTRY_SLUGS.length} términos enlazan a sus planes · ingreso en es, pt y en · ${enEspanol} términos en español y ${cumplimiento.length} páginas de cumplimiento miradas`);
+console.log(`✅ check-barrido: 0 archivos internos publicados · ${enlaces}/${LEGAL_COUNTRY_SLUGS.length} términos enlazan a sus planes · ingreso en es, pt y en · ${enEspanol} términos en español y ${cumplimiento.length} páginas de cumplimiento miradas · ${vueltas}/6 páginas de vuelta del pago`);
