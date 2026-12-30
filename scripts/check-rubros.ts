@@ -30,6 +30,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { PORTALES, RAICES, carpetaDeRubro } from './portales-rubros';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
+import { GRUPO_DE_COMERCIO, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
 
 const DIST = join(process.cwd(), 'dist');
 const ESPERADO = JSON.parse(readFileSync(join(process.cwd(), 'scripts', 'rubros-267.json'), 'utf8')) as { filas: number; rubros: { id: string; caso: string }[] };
@@ -183,6 +184,22 @@ for (const p of SEGUIDAS) {
   else if (dichas.some((n) => n + sugeridas !== ids.size)) problemas.push(`${p.portada}: dice +${dichas.join(', +')} con ${sugeridas} a la vista y el directorio tiene ${ids.size}`);
   else cifras++;
 }
+
+// Los comercios están en el grupo de comercio en el directorio de cada portada (`agrupar-comercios.ts`).
+let agrupadas = 0;
+for (const p of SEGUIDAS) {
+  const ruta = join(DIST, p.portada);
+  if (!existsSync(ruta)) continue; // ya se anotó arriba
+  const html = readFileSync(ruta, 'utf8');
+  // Cada tramo empieza en un grupo y termina donde empieza el siguiente.
+  const tramos = html.split(/(?=\{\\"id\\":\\"[a-z0-9-]+\\",\\"icono\\":)/);
+  const comercio = tramos.find((t) => t.startsWith(`{\\"id\\":\\"${GRUPO_DE_COMERCIO}\\"`)) ?? '';
+  const delGrupo = new Set([...comercio.slice(0, comercio.indexOf('}]}') + 1).matchAll(RUBRO)].map((m) => m[1]));
+  const fuera = RUBROS_DE_COMERCIO.filter((id) => !delGrupo.has(id));
+  if (fuera.length) problemas.push(`${p.portada}: fuera del grupo de comercio: ${fuera.join(', ')}`);
+  else agrupadas++;
+}
+resumen.push(`comercios en «${GRUPO_DE_COMERCIO}»: ${agrupadas} de ${SEGUIDAS.length} portadas`);
 
 // Toda portada con directorio tiene que estar en la lista que se sigue.
 const enLista = new Set(SEGUIDAS.map((p) => p.portada));
