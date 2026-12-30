@@ -26,8 +26,8 @@
      "texto": "Manda un audio y queda la cita, con repetición si es control periódico.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Agenda a Carlos el martes a las 10 para control",
-      "zymplo": "Hecho: martes a las 10, control de Carlos."
+      "persona": "Agenda a Marcelo el martes a las 10 para control",
+      "zymplo": "Hecho: martes a las 10, control de Marcelo."
      },
      "estado": "hoy"
     },
@@ -92,8 +92,8 @@
      "texto": "Pronto vas a poder ver la ficha de cada paciente antes de que se siente.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Ficha de Carlos antes de la cita",
-      "zymplo": "Ficha de Carlos: tus notas y lo que quedó planeado para hoy."
+      "persona": "Ficha de Marcelo antes de la cita",
+      "zymplo": "Ficha de Marcelo: tus notas y lo que quedó planeado para hoy."
      },
      "estado": "en_camino"
     },
@@ -160,8 +160,8 @@
      "texto": "Mande um áudio e o horário fica salvo, com repetição se for retorno periódico.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Marca o Carlos terça às 10 pra revisão",
-      "zymplo": "Feito: terça às 10, revisão do Carlos."
+      "persona": "Marca o Marcelo terça às 10 pra revisão",
+      "zymplo": "Feito: terça às 10, revisão do Marcelo."
      },
      "estado": "hoy"
     },
@@ -226,8 +226,8 @@
      "texto": "Em breve você vai poder ver a ficha de cada paciente antes dele sentar.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Ficha do Carlos antes da consulta",
-      "zymplo": "Ficha do Carlos: suas anotações e o que ficou planejado pra hoje."
+      "persona": "Ficha do Marcelo antes da consulta",
+      "zymplo": "Ficha do Marcelo: suas anotações e o que ficou planejado pra hoje."
      },
      "estado": "en_camino"
     },
@@ -294,8 +294,8 @@
      "texto": "Send a voice note and the visit is saved, repeating if it is a regular check.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Book Carlos on Tuesday at 10 for a check",
-      "zymplo": "Done: Tuesday at 10, Carlos's check."
+      "persona": "Book Marcelo on Tuesday at 10 for a check",
+      "zymplo": "Done: Tuesday at 10, Marcelo's check."
      },
      "estado": "hoy"
     },
@@ -360,8 +360,8 @@
      "texto": "You'll be able to see each patient's chart before they sit down.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Carlos's chart before the visit",
-      "zymplo": "Carlos's chart: your notes and what was planned for today."
+      "persona": "Marcelo's chart before the visit",
+      "zymplo": "Marcelo's chart: your notes and what was planned for today."
      },
      "estado": "en_camino"
     },
@@ -417,7 +417,7 @@
    {
     "texto": "Mandá un audio y queda la cita, con repetición si es control periódico.",
     "ejemplo": {
-     "persona": "Agendá a Carlos el martes a las 10 para control"
+     "persona": "Agendá a Marcelo el martes a las 10 para control"
     }
    },
    {

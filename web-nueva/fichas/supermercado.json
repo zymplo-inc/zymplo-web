@@ -45,11 +45,11 @@
     {
      "funcion": "compras",
      "titulo": "Cada ingreso de mercadería",
-     "texto": "Anota con foto del comprobante y consúltalo cuando haga falta.",
+     "texto": "Anota desde la foto del comprobante y la compra queda anotada.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Foto del comprobante de la distribuidora de limpieza",
-      "zymplo": "Anoto la compra con la foto. ¿Algo más de ese proveedor?"
+      "zymplo": "Anoto la compra a partir de la foto. ¿Algo más de ese proveedor?"
      },
      "estado": "hoy"
     },
@@ -172,11 +172,11 @@
     {
      "funcion": "compras",
      "titulo": "Cada entrada de mercadoria",
-     "texto": "Anote com foto do comprovante e consulte quando precisar.",
+     "texto": "Anote a partir da foto do comprovante e a compra fica anotada.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Foto da nota da distribuidora de limpeza",
-      "zymplo": "Anoto a compra com a foto. Mais alguma coisa desse fornecedor?"
+      "zymplo": "Anoto a compra a partir da foto. Mais alguma coisa desse fornecedor?"
      },
      "estado": "hoy"
     },
@@ -299,11 +299,11 @@
     {
      "funcion": "compras",
      "titulo": "Every goods delivery",
-     "texto": "Log it with a receipt photo and look it up when needed.",
+     "texto": "Send a receipt photo and the purchase gets logged.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Photo of the cleaning supplier receipt",
-      "zymplo": "Logging the purchase with the photo. Anything else from them?"
+      "zymplo": "Logging the purchase from the photo. Anything else from them?"
      },
      "estado": "hoy"
     },
@@ -393,7 +393,7 @@
     }
    },
    {
-    "texto": "Anotá con foto del comprobante y consultalo cuando haga falta."
+    "texto": "Anotá desde la foto del comprobante y consultalo cuando haga falta."
    },
    {
     "ejemplo": {

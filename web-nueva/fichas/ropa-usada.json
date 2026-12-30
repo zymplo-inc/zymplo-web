@@ -23,7 +23,7 @@
     {
      "funcion": "compras",
      "titulo": "Lo que te cuesta cada lote",
-     "texto": "Anota el fardo o la bolsa que compraste, por mensaje o con foto del comprobante.",
+     "texto": "Anota el fardo o la bolsa que compraste, por mensaje o desde la foto del comprobante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota el fardo de camperas que traje hoy",
@@ -353,7 +353,7 @@
   ],
   "resuelve": [
    {
-    "texto": "Anotá el fardo o la bolsa que compraste, por mensaje o con foto del comprobante.",
+    "texto": "Anotá el fardo o la bolsa que compraste, por mensaje o desde la foto del comprobante.",
     "ejemplo": {
      "persona": "Anotá el fardo de camperas que traje hoy"
     }

@@ -38,7 +38,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Te mando el comprobante de las pilas y las cintas",
-      "zymplo": "Anoto la compra con la foto. ¿Todo es mercadería?"
+      "zymplo": "Anoto la compra a partir de la foto. ¿Todo es mercadería?"
      },
      "estado": "hoy"
     },
@@ -154,7 +154,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Vou mandar o comprovante das pilhas e fitas",
-      "zymplo": "Anoto a compra com a foto. É tudo mercadoria?"
+      "zymplo": "Anoto a compra a partir da foto. É tudo mercadoria?"
      },
      "estado": "hoy"
     },
@@ -270,7 +270,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Sending the receipt for batteries and tape",
-      "zymplo": "Logging the purchase with the photo. All goods?"
+      "zymplo": "Logging the purchase from the photo. All goods?"
      },
      "estado": "hoy"
     },

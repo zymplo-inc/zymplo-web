@@ -66,7 +66,7 @@
     },
     {
      "funcion": "finanzas",
-     "titulo": "Gastos con foto",
+     "titulo": "Gastos desde una foto",
      "texto": "Manda la foto del comprobante del proveedor y queda categorizada.",
      "herramienta": "Zymplo",
      "ejemplo": {
@@ -149,7 +149,7 @@
      "texto": "Vizinho de sempre que acerta no fim do mês, anotado num caderninho."
     },
     {
-     "titulo": "Distribuidoras e boletos",
+     "titulo": "Distribuidoras e contas",
      "texto": "Várias contas, cada uma com sua data, e alguma passa."
     },
     {
@@ -183,7 +183,7 @@
     {
      "funcion": "recordatorios",
      "titulo": "Datas de pagamento",
-     "texto": "O Zymplo avisa você antes do boleto vencer, se pedir.",
+     "texto": "O Zymplo avisa você antes da conta vencer, se pedir.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Me lembra dia 10 de pagar a Distribuidora Sul",

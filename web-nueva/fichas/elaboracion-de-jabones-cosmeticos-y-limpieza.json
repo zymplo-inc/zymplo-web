@@ -121,7 +121,7 @@
     },
     {
      "p": "¿Sirve si vendo sólo en ferias?",
-     "r": "Sí. Anota ventas con un audio y cobra con enlace según tu país y cuenta."
+     "r": "Sí. Anota ventas con un audio y anota lo que te deben."
     }
    ],
    "cta": "Ordenar mi taller"
@@ -246,7 +246,7 @@
     },
     {
      "p": "Serve se vendo só em feira?",
-     "r": "Serve. Anote a venda por áudio e cobre por link conforme país e conta."
+     "r": "Serve. Anote a venda por áudio e anote o que te devem."
     }
    ],
    "cta": "Organizar meu ateliê"
@@ -371,7 +371,7 @@
     },
     {
      "p": "Is it useful if I only sell at markets?",
-     "r": "Yes. Note sales by voice and collect by link depending on country and account."
+     "r": "Yes. Note sales by voice and note what you are owed."
     }
    ],
    "cta": "Organise my workshop"
@@ -420,7 +420,7 @@
     "r": "No hace trámites de salud. Guardá tus papeles como documentos."
    },
    {
-    "r": "Sí. Anotá ventas con un audio y cobrá con enlace según tu país y cuenta."
+    "r": "Sí. Anotá ventas con un audio y anotá lo que te deben."
    }
   ]
  }

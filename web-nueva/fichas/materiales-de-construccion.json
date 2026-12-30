@@ -48,7 +48,7 @@
      "texto": "Anota el flete con día y hora y recibe el aviso antes. Al cliente no se le envía nada.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "El jueves temprano llevar la arena a la obra de Carlos",
+      "persona": "El jueves temprano llevar la arena a la obra de Marcelo",
       "zymplo": "Anotado para el jueves. Te aviso antes de salir."
      },
      "estado": "hoy"
@@ -175,7 +175,7 @@
      "texto": "Anote o frete com dia e hora e receba o aviso antes. Nada é enviado ao cliente.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Quinta cedo levar a areia na obra do Carlos",
+      "persona": "Quinta cedo levar a areia na obra do Marcelo",
       "zymplo": "Anotado pra quinta. Te aviso antes de sair."
      },
      "estado": "hoy"
@@ -302,7 +302,7 @@
      "texto": "Note the haul with day and time and get an alert beforehand. Nothing is sent to the customer.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Thursday early, take the sand to Carlos's site",
+      "persona": "Thursday early, take the sand to Marcelo's site",
       "zymplo": "Noted for Thursday. I will alert you before you leave."
      },
      "estado": "hoy"

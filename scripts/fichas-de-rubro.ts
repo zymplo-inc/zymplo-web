@@ -6,6 +6,9 @@
  *  - `voseo`: sólo lo que cambia del `es` para los países de vos (`voseo-de-las-paginas.ts`); en una lista, `{}` es «igual».
  *  - `sin_nota`: pares `[buscar, poner]` por idioma, para quien está en un país sin ruta de nota (`alcanceHoy.ts`). Ahí, además,
  *    no va la fila de factura y la pregunta que la nombra se cambia por la de `src/data/textosDeFicha.json`.
+ *
+ * Lo que se da como «hoy» depende del país de la página. Fuera de Brasil (`br`) la fila de cobro por enlace sale «en camino»,
+ * con el texto de `textosDeFicha.json`, y en portugués la nota se llama «fatura».
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -61,7 +64,20 @@ const enCadaTexto = <T>(o: T, f: (t: string) => string): T =>
 export function textosPara(ficha: Ficha, idioma: Idioma, pais: string): Textos {
   let t = ficha.textos[idioma];
   if (idioma === 'es' && PAISES_DE_VOS.includes(pais)) t = encima(t, ficha.voseo);
-  if (!(PAISES_SIN_RUTA_DE_NOTA as readonly string[]).includes(pais)) return t;
+  if ((PAISES_SIN_RUTA_DE_NOTA as readonly string[]).includes(pais)) t = sinRutaDeNota(ficha, idioma, t);
+  return pais === PAIS_DE_PIX ? t : fueraDeBrasil(idioma, t);
+}
+
+/** El único país donde la ficha puede dar el cobro por enlace como «hoy» y nombrar Pix. */
+export const PAIS_DE_PIX = 'br';
+
+function fueraDeBrasil(idioma: Idioma, t: Textos): Textos {
+  const resuelve = t.resuelve.map((r): Fila => (r.funcion === 'cobro_link' ? { ...r, ...TEXTOS[idioma].enlaceEnCamino, estado: 'en_camino' } : r));
+  const salida = { ...t, resuelve };
+  return idioma === 'pt' ? enCadaTexto(salida, (x) => x.replace(/notas fiscais/gi, 'faturas').replace(/nota fiscal/gi, 'fatura')) : salida;
+}
+
+function sinRutaDeNota(ficha: Ficha, idioma: Idioma, t: Textos): Textos {
   for (const [buscar, poner] of ficha.sin_nota?.[idioma] ?? []) t = enCadaTexto(t, (x) => x.split(buscar).join(poner));
   let cambiada = false;
   return {
@@ -105,6 +121,13 @@ export const PROHIBIDAS: RegExp = new RegExp(
 );
 /** Ni precios, ni montos, ni teléfonos, ni asteriscos. */
 const MONTOS = /[$€£₲*]|\d{5,}|\d[\d.,]*\s?(?:reais|pesos|d[oó]lares|dollars|guaran[ií]es|euros|bolivianos|soles)/i;
+
+/** Lo que sólo existe en Brasil. «boleto» se mira en portugués: en español es otra cosa (una entrada, una compraventa). */
+const DE_BRASIL: Record<Idioma, RegExp> = {
+  es: /\b(pix|cnpj|cpf|nfs-?e|lgpd)\b/i,
+  pt: /\b(pix|cnpj|cpf|nfs-?e|lgpd|boletos?|notas? fisca(l|is))\b/i,
+  en: /\b(pix|cnpj|cpf|nfs-?e|lgpd)\b/i,
+};
 
 const lleno = (v: unknown): v is string => typeof v === 'string' && v.trim().length > 0;
 const largo = (t: string) => [...t].length;
@@ -167,6 +190,8 @@ export function revisarFichas(fichas: Map<string, Ficha>, ids: ReadonlySet<strin
         for (const texto of visibles(t)) {
           const palabra = texto.match(PROHIBIDAS)?.[0] ?? texto.match(MONTOS)?.[0];
           if (palabra) vistos.add(`${i}: palabra o signo prohibido «${palabra}»`);
+          const deBrasil = pais === PAIS_DE_PIX ? undefined : texto.match(DE_BRASIL[i])?.[0];
+          if (deBrasil) vistos.add(`${i}: «${deBrasil}» fuera de Brasil`);
         }
       }
       vistos.forEach(mal);

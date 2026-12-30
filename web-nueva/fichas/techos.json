@@ -34,7 +34,7 @@
     {
      "funcion": "compras",
      "titulo": "Cada chapa anotada",
-     "texto": "Registra lo que compras para la obra. Con la foto del comprobante también queda el gasto.",
+     "texto": "Registra lo que compras para la obra. Desde la foto del comprobante también anotas el gasto.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Compré membrana y clavos para lo de Marta",
@@ -367,7 +367,7 @@
     }
    },
    {
-    "texto": "Registrá lo que comprás para la obra. Con la foto del comprobante también queda el gasto."
+    "texto": "Registrá lo que comprás para la obra. Desde la foto del comprobante también anotas el gasto."
    },
    {
     "texto": "Dictás la visita desde la obra, te avisa antes y preguntás qué tenés esta semana.",

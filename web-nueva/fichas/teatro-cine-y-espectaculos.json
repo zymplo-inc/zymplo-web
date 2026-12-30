@@ -78,7 +78,7 @@
     {
      "funcion": "finanzas",
      "titulo": "Cuentas de la temporada",
-     "texto": "Ingresos y gastos por categoría, con foto del comprobante.",
+     "texto": "Ingresos y gastos por categoría, desde la foto del comprobante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "¿Cuánto entró este mes por funciones?",
@@ -216,7 +216,7 @@
     {
      "funcion": "finanzas",
      "titulo": "Contas da temporada",
-     "texto": "Entradas e gastos por categoria, com foto do comprovante.",
+     "texto": "Entradas e gastos por categoria, a partir da foto do comprovante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Quanto entrou de apresentações este mês?",
@@ -354,7 +354,7 @@
     {
      "funcion": "finanzas",
      "titulo": "Season accounts",
-     "texto": "Income and costs by category, with receipt photos.",
+     "texto": "Income and costs by category, from receipt photos.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "How much came in from shows this month?",

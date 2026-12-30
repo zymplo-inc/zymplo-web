@@ -70,8 +70,8 @@
      "texto": "Reparte la semana según lo que lleva cada trabajo.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Agenda amortiguadores del auto de Lucas el martes a las 8.",
-      "zymplo": "Agendado: martes a las 8, amortiguadores, Lucas."
+      "persona": "Agenda amortiguadores del auto de Tobías el martes a las 8.",
+      "zymplo": "Agendado: martes a las 8, amortiguadores, Tobías."
      },
      "estado": "hoy"
     },
@@ -92,7 +92,7 @@
      "texto": "Pronto vas a poder seguir cada etapa del trabajo en una orden.",
      "herramienta": "ZyBiz",
      "ejemplo": {
-      "persona": "Abre orden para la camioneta de Lucas.",
+      "persona": "Abre orden para la camioneta de Tobías.",
       "zymplo": "Todavía no; cuando llegue, vas a ver ahí etapa y repuestos."
      },
      "estado": "en_camino"
@@ -197,8 +197,8 @@
      "texto": "Divida a semana conforme o tempo de cada serviço.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Marca os amortecedores do carro do Lucas terça às 8.",
-      "zymplo": "Marcado: terça às 8, amortecedores, Lucas."
+      "persona": "Marca os amortecedores do carro do Tobías terça às 8.",
+      "zymplo": "Marcado: terça às 8, amortecedores, Tobías."
      },
      "estado": "hoy"
     },
@@ -219,7 +219,7 @@
      "texto": "Em breve você vai acompanhar cada etapa numa ordem.",
      "herramienta": "ZyBiz",
      "ejemplo": {
-      "persona": "Abre ordem pra caminhonete do Lucas.",
+      "persona": "Abre ordem pra caminhonete do Tobías.",
       "zymplo": "Ainda não; quando chegar, você vai ver a etapa e as peças ali."
      },
      "estado": "en_camino"
@@ -324,8 +324,8 @@
      "texto": "Spread the week based on how long each job takes.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Book Lucas's shocks Tuesday at 8.",
-      "zymplo": "Booked: Tuesday at 8, shocks, Lucas."
+      "persona": "Book Tobías's shocks Tuesday at 8.",
+      "zymplo": "Booked: Tuesday at 8, shocks, Tobías."
      },
      "estado": "hoy"
     },
@@ -346,7 +346,7 @@
      "texto": "Soon you'll be able to follow each stage in one order.",
      "herramienta": "ZyBiz",
      "ejemplo": {
-      "persona": "Open an order for Lucas's truck.",
+      "persona": "Open an order for Tobías's truck.",
       "zymplo": "Not yet; once it lands, you'll see stage and parts there."
      },
      "estado": "en_camino"
@@ -415,7 +415,7 @@
    {
     "texto": "Repartí la semana según lo que lleva cada trabajo.",
     "ejemplo": {
-     "persona": "Agendá amortiguadores del auto de Lucas el martes a las 8."
+     "persona": "Agendá amortiguadores del auto de Tobías el martes a las 8."
     }
    },
    {
@@ -423,7 +423,7 @@
    },
    {
     "ejemplo": {
-     "persona": "Abrí orden para la camioneta de Lucas."
+     "persona": "Abrí orden para la camioneta de Tobías."
     }
    }
   ],

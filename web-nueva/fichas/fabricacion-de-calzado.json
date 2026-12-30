@@ -34,7 +34,7 @@
     {
      "funcion": "compras",
      "titulo": "Cuero, suelas y avíos",
-     "texto": "Cada compra anotada, con foto del comprobante si quieres.",
+     "texto": "Cada compra anotada, desde la foto del comprobante si quieres.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota la compra de suelas de hoy",
@@ -150,7 +150,7 @@
     {
      "funcion": "compras",
      "titulo": "Couro, sola e aviamentos",
-     "texto": "Cada compra anotada, com foto do comprovante se quiser.",
+     "texto": "Cada compra anotada, a partir da foto do comprovante se quiser.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota a compra de solas de hoje",
@@ -266,7 +266,7 @@
     {
      "funcion": "compras",
      "titulo": "Leather, soles and trims",
-     "texto": "Every purchase logged, with a photo of the slip if you like.",
+     "texto": "Every purchase logged, or from a photo of the slip, if you like.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Note today's sole purchase",
@@ -366,7 +366,7 @@
     }
    },
    {
-    "texto": "Cada compra anotada, con foto del comprobante si querés.",
+    "texto": "Cada compra anotada, desde la foto del comprobante si querés.",
     "ejemplo": {
      "persona": "Anotá la compra de suelas de hoy"
     }

@@ -71,7 +71,7 @@
      "herramienta": "ZyBiz",
      "ejemplo": {
       "persona": "Foto del remito del camión de eucalipto.",
-      "zymplo": "Compra de eucalipto registrada con la foto del remito."
+      "zymplo": "Compra de eucalipto registrada a partir de la foto del remito."
      },
      "estado": "hoy"
     },
@@ -194,7 +194,7 @@
      "herramienta": "ZyBiz",
      "ejemplo": {
       "persona": "Foto do romaneio do caminhão de eucalipto.",
-      "zymplo": "Compra de eucalipto registrada com a foto do romaneio."
+      "zymplo": "Compra de eucalipto registrada a partir da foto do romaneio."
      },
      "estado": "hoy"
     },
@@ -317,7 +317,7 @@
      "herramienta": "ZyBiz",
      "ejemplo": {
       "persona": "Photo of the eucalyptus truck slip.",
-      "zymplo": "Eucalyptus purchase recorded with the slip photo."
+      "zymplo": "Eucalyptus purchase recorded from the slip photo."
      },
      "estado": "hoy"
     },

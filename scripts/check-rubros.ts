@@ -382,6 +382,31 @@ for (const p of PORTALES) {
     else if (tiene) conFicha++;
   }
 }
+if (!fichas.size && !process.env.FICHAS_DIR) problemas.push('no hay ninguna ficha: se publicarían las páginas de antes');
+
+// 11 · Lo publicado de cada rubro, mirado en `dist/`: fuera de `br/` no se nombra Pix (la <template> que sólo lee quien está en
+// Brasil no cuenta), y la página con ficha trae su canónica, sus tres idiomas y cada «en camino» con su rótulo.
+const conPix: string[] = [];
+const rotas: string[] = [];
+let fueraDeBr = 0;
+for (const archivo of readdirSync(DIST, { recursive: true, encoding: 'utf8' })) {
+  const ruta = archivo.split('\\').join('/');
+  if (!/(^|\/)rubros\/[^/]+\/index\.html$/.test(ruta)) continue;
+  const html = readFileSync(join(DIST, ruta), 'utf8');
+  if (!ruta.startsWith('br/')) {
+    fueraDeBr++;
+    if (/\bpix\b/i.test(html.replace(/<template data-ru-pais="br"[\s\S]*?<\/template>/g, ''))) conPix.push(ruta);
+  }
+  if (!html.includes('data-ficha=""')) continue;
+  const canonica = html.match(/<link rel="canonical" href="https:\/\/([^/"]+)\/([^"]*)"/);
+  const idiomas = [...html.matchAll(/<link rel="alternate" hreflang="(\w+)"/g)].map((m) => m[1]).join(' ');
+  const propio = canonica && /(^|\/)rubros\//.test(canonica[2]) && ruta.endsWith(`${canonica[2]}index.html`);
+  const sinRotulo = (html.match(/fi-camino" data-estado="en_camino"/g)?.length ?? 0) !== (html.match(/data-estado="en_camino"><div><p class="fi-meta"><span>[^<]*<\/span><span class="fi-estado">(En camino|A caminho|On the way)</g)?.length ?? 0);
+  if (!propio || idiomas !== 'es pt en' || sinRotulo) rotas.push(ruta);
+}
+if (conPix.length) problemas.push(`${conPix.length} de ${fueraDeBr} páginas de rubro fuera de br/ nombran Pix (${conPix.slice(0, 3).join(', ')})`);
+if (rotas.length) problemas.push(`${rotas.length} páginas con ficha sin su canónica, sus tres idiomas o el rótulo «en camino» (${rotas.slice(0, 3).join(', ')})`);
+resumen.push(`páginas fuera de br con Pix: ${conPix.length} de ${fueraDeBr}`);
 if (sinSuFicha.length) problemas.push(`${sinSuFicha.length} páginas no coinciden con las fichas (${sinSuFicha.slice(0, 3).join(', ')})`);
 resumen.push(`rubros con ficha: ${fichas.size} de ${idsEsperados.length} (${conFicha} páginas) · sin ficha: ${idsEsperados.length - fichas.size}`);
 

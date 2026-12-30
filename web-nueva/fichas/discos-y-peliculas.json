@@ -34,7 +34,7 @@
     {
      "funcion": "compras",
      "titulo": "Lotes y colecciones",
-     "texto": "Registra lo que compras, con foto si quieres.",
+     "texto": "Registra lo que compras, o desde una foto, si quieres.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota la caja de películas que compré",
@@ -150,7 +150,7 @@
     {
      "funcion": "compras",
      "titulo": "Lotes e coleções",
-     "texto": "Registre o que compra, com foto se quiser.",
+     "texto": "Registre o que compra, ou a partir de uma foto, se quiser.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota a caixa de filmes que comprei",
@@ -266,7 +266,7 @@
     {
      "funcion": "compras",
      "titulo": "Lots and collections",
-     "texto": "Record what you buy, with a photo if you like.",
+     "texto": "Record what you buy, or from a photo, if you like.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Note the box of movies I bought",

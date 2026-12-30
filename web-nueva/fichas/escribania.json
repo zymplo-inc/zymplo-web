@@ -38,7 +38,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "¿Qué firmas tengo esta semana?",
-      "zymplo": "Tienes la firma de Patricia el miércoles y la de Víctor el viernes."
+      "zymplo": "Tienes la firma de Patricia el miércoles y la de Ulises el viernes."
      },
      "estado": "hoy"
     },
@@ -48,8 +48,8 @@
      "texto": "Preparas el recibo y, cuando lo pides, lo mandas al cliente por WhatsApp o correo.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Recibo para Víctor por la certificación de firma",
-      "zymplo": "Listo el recibo de Víctor. ¿Se lo envío por WhatsApp o por correo?"
+      "persona": "Recibo para Ulises por la certificación de firma",
+      "zymplo": "Listo el recibo de Ulises. ¿Se lo envío por WhatsApp o por correo?"
      },
      "estado": "hoy"
     },
@@ -292,7 +292,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Which signings do I have this week?",
-      "zymplo": "You have Patricia on Wednesday and Victor on Friday."
+      "zymplo": "You have Patricia on Wednesday and Ulises on Friday."
      },
      "estado": "hoy"
     },
@@ -302,8 +302,8 @@
      "texto": "Prepare the receipt and, when you ask, send it to the client by WhatsApp or email.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Receipt for Victor for the signature certification",
-      "zymplo": "Victor's receipt is ready. Should I send it by WhatsApp or email?"
+      "persona": "Receipt for Ulises for the signature certification",
+      "zymplo": "Ulises's receipt is ready. Should I send it by WhatsApp or email?"
      },
      "estado": "hoy"
     },
@@ -392,7 +392,7 @@
    {
     "texto": "Anotás la firma con fecha y hora, te avisa antes y ves la semana cuando preguntás.",
     "ejemplo": {
-     "zymplo": "Tenés la firma de Patricia el miércoles y la de Víctor el viernes."
+     "zymplo": "Tenés la firma de Patricia el miércoles y la de Ulises el viernes."
     }
    },
    {

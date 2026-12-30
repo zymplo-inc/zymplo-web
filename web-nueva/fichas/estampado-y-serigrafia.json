@@ -129,8 +129,8 @@
      "r": "Todavía no, está en camino. Por ahora lo confirmas en tu chat y anotas el pendiente."
     },
     {
-     "p": "¿Puedo cobrar la seña con Pix o enlace?",
-     "r": "Depende de tu país y de la cuenta que conectes. Se genera sobre una deuda anotada y tú lo envías."
+     "p": "¿Puedo cobrar la seña antes de imprimir?",
+     "r": "El cobro lo haces tú. Anotas la seña que te deben y el pago cuando llega."
     },
     {
      "p": "¿Cómo empiezo?",
@@ -267,8 +267,8 @@
      "r": "Ainda não, está a caminho. Por enquanto confirme na sua conversa e anote a pendência."
     },
     {
-     "p": "Dá para cobrar o sinal com Pix ou link?",
-     "r": "Depende do seu país e da conta que você conectar. É gerado sobre uma dívida anotada e você envia."
+     "p": "Dá para cobrar o sinal antes de imprimir?",
+     "r": "Quem cobra é você. Anote o sinal que te devem e o pagamento quando chegar."
     },
     {
      "p": "Como começo?",
@@ -405,8 +405,8 @@
      "r": "Not yet, it is on the way. For now confirm it in your chat and note the task."
     },
     {
-     "p": "Can I collect the deposit with Pix or a link?",
-     "r": "It depends on your country and the account you connect. It is made from a recorded debt and you send it."
+     "p": "Can I take the deposit before printing?",
+     "r": "You do the collecting. Note the deposit owed and the payment when it arrives."
     },
     {
      "p": "How do I start?",

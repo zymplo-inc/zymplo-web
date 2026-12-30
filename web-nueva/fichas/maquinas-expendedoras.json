@@ -44,12 +44,12 @@
     },
     {
      "funcion": "compras",
-     "titulo": "Cada compra con su foto",
+     "titulo": "Cada compra desde una foto",
      "texto": "Anotas la compra o el gasto por mensaje o foto.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota la compra de vasos y café, va la foto",
-      "zymplo": "Anotada con la foto del comprobante."
+      "zymplo": "Anotada a partir de la foto del comprobante."
      },
      "estado": "hoy"
     },
@@ -160,12 +160,12 @@
     },
     {
      "funcion": "compras",
-     "titulo": "Cada compra com foto",
+     "titulo": "Cada compra a partir de uma foto",
      "texto": "Anota a compra ou o gasto por mensagem ou foto.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota a compra de copo e café, segue a foto",
-      "zymplo": "Anotada com a foto do comprovante."
+      "zymplo": "Anotada a partir da foto do comprovante."
      },
      "estado": "hoy"
     },
@@ -276,12 +276,12 @@
     },
     {
      "funcion": "compras",
-     "titulo": "Every purchase with a photo",
+     "titulo": "Every purchase from a photo",
      "texto": "Note a purchase or expense by message or photo.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Note the cup and coffee purchase, here is the photo",
-      "zymplo": "Saved with the receipt photo."
+      "zymplo": "Saved from the receipt photo."
      },
      "estado": "hoy"
     },

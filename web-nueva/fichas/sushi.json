@@ -26,8 +26,8 @@
      "texto": "Guarda lo que cada cliente evita para tenerlo a la vista.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Guarda que Lucas es alérgico a los mariscos",
-      "zymplo": "Quedó en la ficha de Lucas."
+      "persona": "Guarda que Tobías es alérgico a los mariscos",
+      "zymplo": "Quedó en la ficha de Tobías."
      },
      "estado": "hoy"
     },
@@ -153,8 +153,8 @@
      "texto": "Guarde o que cada cliente evita pra ter à vista.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Guarda que o Lucas é alérgico a frutos do mar",
-      "zymplo": "Ficou na ficha do Lucas."
+      "persona": "Guarda que o Tobías é alérgico a frutos do mar",
+      "zymplo": "Ficou na ficha do Tobías."
      },
      "estado": "hoy"
     },
@@ -280,8 +280,8 @@
      "texto": "Keep what each client avoids where you can see it.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Note that Lucas is allergic to shellfish",
-      "zymplo": "Saved on Lucas's card."
+      "persona": "Note that Tobías is allergic to shellfish",
+      "zymplo": "Saved on Tobías's card."
      },
      "estado": "hoy"
     },
@@ -388,7 +388,7 @@
    {
     "texto": "Guardá lo que cada cliente evita para tenerlo a la vista.",
     "ejemplo": {
-     "persona": "Guardá que Lucas es alérgico a los mariscos"
+     "persona": "Guardá que Tobías es alérgico a los mariscos"
     }
    },
    {

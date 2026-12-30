@@ -4,7 +4,7 @@
   "es": {
    "persona": "quien vende ropa infantil",
    "titulo": "Que las mamás paguen fácil y nada quede sin anotar",
-   "bajada": "Para tiendas de ropa infantil: cobros por enlace, cuentas de cada familia y facturas, desde WhatsApp.",
+   "bajada": "Para tiendas de ropa infantil: cobros pendientes, cuentas de cada familia y facturas, desde WhatsApp.",
    "dolores": [
     {
      "titulo": "El pago que \"hago esta noche\"",
@@ -120,7 +120,7 @@
   "pt": {
    "persona": "quem vende moda infantil",
    "titulo": "Que as mães paguem fácil e nada fique sem anotar",
-   "bajada": "Pra loja de roupa infantil: cobrança por link, a conta de cada família e notas, pelo WhatsApp.",
+   "bajada": "Pra loja de roupa infantil: pagamentos pendentes, a conta de cada família e notas, pelo WhatsApp.",
    "dolores": [
     {
      "titulo": "O \"pago hoje à noite\"",
@@ -236,7 +236,7 @@
   "en": {
    "persona": "kids clothing seller",
    "titulo": "Let parents pay easily and keep everything noted",
-   "bajada": "For kids clothing shops: payment links, each family's tab and invoices, on WhatsApp.",
+   "bajada": "For kids clothing shops: payments due, each family's tab and invoices, on WhatsApp.",
    "dolores": [
     {
      "titulo": "The \"I will pay tonight\"",
@@ -399,14 +399,14 @@
  "sin_nota": {
   "es": [
    [
-    "enlace, cuentas de cada familia y facturas",
-    "enlace y cuentas de cada familia"
+    "pendientes, cuentas de cada familia y facturas",
+    "pendientes y cuentas de cada familia"
    ]
   ],
   "en": [
    [
-    "payment links, each family's tab and invoices",
-    "payment links and each family's tab"
+    "payments due, each family's tab and invoices",
+    "payments due and each family's tab"
    ]
   ]
  }

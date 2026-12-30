@@ -49,7 +49,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Te mando el comprobante de la harina",
-      "zymplo": "Anoto la compra de harina con su foto. ¿Algo de huevos también?"
+      "zymplo": "Anoto la compra de harina a partir de la foto. ¿Algo de huevos también?"
      },
      "estado": "hoy"
     },
@@ -165,7 +165,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Vou mandar o comprovante da farinha",
-      "zymplo": "Anoto a compra da farinha com a foto. Teve ovo também?"
+      "zymplo": "Anoto a compra da farinha a partir da foto. Teve ovo também?"
      },
      "estado": "hoy"
     },
@@ -281,7 +281,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Sending the flour receipt",
-      "zymplo": "Logging the flour with its photo. Any eggs too?"
+      "zymplo": "Logging the flour from its photo. Any eggs too?"
      },
      "estado": "hoy"
     },

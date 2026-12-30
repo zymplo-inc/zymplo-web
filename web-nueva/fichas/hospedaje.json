@@ -45,7 +45,7 @@
     {
      "funcion": "compras",
      "titulo": "Lo que consume la casa",
-     "texto": "Registra pan, limpieza y arreglos; con la foto del comprobante queda el gasto.",
+     "texto": "Registra pan, limpieza y arreglos; desde la foto del comprobante queda anotado el gasto.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Foto de la compra del desayuno",
@@ -172,7 +172,7 @@
     {
      "funcion": "compras",
      "titulo": "O que a casa consome",
-     "texto": "Registre pão, limpeza e consertos; com a foto do comprovante fica o gasto.",
+     "texto": "Registre pão, limpeza e consertos; a partir da foto do comprovante o gasto fica anotado.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Foto da compra do café da manhã",
@@ -406,7 +406,7 @@
     }
    },
    {
-    "texto": "Registrá pan, limpieza y arreglos; con la foto del comprobante queda el gasto."
+    "texto": "Registrá pan, limpieza y arreglos; desde la foto del comprobante queda anotado el gasto."
    },
    {
     "texto": "Prepará y emití tu factura o nota electrónica donde ya está habilitada, según tu país."

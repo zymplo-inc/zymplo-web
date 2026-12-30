@@ -56,11 +56,11 @@
     {
      "funcion": "compras",
      "titulo": "Cada pieza que entra",
-     "texto": "Compra anotada con foto del comprobante o por mensaje.",
+     "texto": "Compra anotada desde la foto del comprobante o por mensaje.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Mando la boleta de las hormas de sardo",
-      "zymplo": "Anoto la compra con la foto. ¿Es mercadería?"
+      "zymplo": "Anoto la compra a partir de la foto. ¿Es mercadería?"
      },
      "estado": "hoy"
     },
@@ -172,11 +172,11 @@
     {
      "funcion": "compras",
      "titulo": "Cada peça que entra",
-     "texto": "Compra anotada com foto do comprovante ou por mensagem.",
+     "texto": "Compra anotada a partir da foto do comprovante ou por mensagem.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Vou mandar a nota das peças de parmesão",
-      "zymplo": "Anoto a compra com a foto. É mercadoria?"
+      "zymplo": "Anoto a compra a partir da foto. É mercadoria?"
      },
      "estado": "hoy"
     },
@@ -288,11 +288,11 @@
     {
      "funcion": "compras",
      "titulo": "Every piece coming in",
-     "texto": "Log purchases with a receipt photo or a message.",
+     "texto": "Log purchases from a receipt photo or a message.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Sending the slip for the pecorino wheels",
-      "zymplo": "Logging the purchase with the photo. Is it goods?"
+      "zymplo": "Logging the purchase from the photo. Is it goods?"
      },
      "estado": "hoy"
     },

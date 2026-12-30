@@ -172,7 +172,7 @@
     {
      "funcion": "cobranza",
      "titulo": "Qual família deve",
-     "texto": "Anote o pendente e marque como pago quando cair o Pix.",
+     "texto": "Anote o pendente e marque como pago quando o pagamento cair.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "A filha do seu Luiz ficou de pagar sexta",

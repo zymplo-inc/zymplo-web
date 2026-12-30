@@ -81,8 +81,8 @@
      "texto": "Guarda quién pidió muestra de voz y de dónde llegó.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Anota a Lucas de productora Faro, me conoció por un colega.",
-      "zymplo": "Lucas quedó como interesado. Origen: un colega."
+      "persona": "Anota a Tobías de productora Faro, me conoció por un colega.",
+      "zymplo": "Tobías quedó como interesado. Origen: un colega."
      },
      "estado": "hoy"
     },
@@ -219,8 +219,8 @@
      "texto": "Guarde quem pediu amostra de voz e como chegou.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Anota o Lucas da produtora Farol, conheceu por um colega.",
-      "zymplo": "Lucas guardado como interessado. Origem: um colega."
+      "persona": "Anota o Tobías da produtora Farol, conheceu por um colega.",
+      "zymplo": "Tobías guardado como interessado. Origem: um colega."
      },
      "estado": "hoy"
     },
@@ -357,8 +357,8 @@
      "texto": "Keep who asked for a reel and how they found you.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Note Lucas from Beacon Productions, heard of me through a colleague.",
-      "zymplo": "Lucas saved as an enquiry. Source: a colleague."
+      "persona": "Note Tobías from Beacon Productions, heard of me through a colleague.",
+      "zymplo": "Tobías saved as an enquiry. Source: a colleague."
      },
      "estado": "hoy"
     },
@@ -450,7 +450,7 @@
    {
     "texto": "Guardá quién pidió muestra de voz y de dónde llegó.",
     "ejemplo": {
-     "persona": "Anotá a Lucas de productora Faro, me conoció por un colega."
+     "persona": "Anotá a Tobías de productora Faro, me conoció por un colega."
     }
    },
    {

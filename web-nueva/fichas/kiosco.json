@@ -45,11 +45,11 @@
     {
      "funcion": "finanzas",
      "titulo": "Lo que entra y lo que sale",
-     "texto": "Los gastos también cuentan, con foto si tienes el comprobante.",
+     "texto": "Los gastos también cuentan, y se anotan desde una foto si tienes el comprobante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Pagué al repartidor de helados, va la foto",
-      "zymplo": "Anoto la salida con la foto. ¿La pongo como mercadería?"
+      "zymplo": "Anoto la salida a partir de la foto. ¿La pongo como mercadería?"
      },
      "estado": "hoy"
     },
@@ -161,11 +161,11 @@
     {
      "funcion": "finanzas",
      "titulo": "O que entra e o que sai",
-     "texto": "Os gastos também contam, com foto se tiver o comprovante.",
+     "texto": "Os gastos também contam, e são anotados a partir de uma foto se tiver o comprovante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Paguei o entregador de sorvete, vai a foto",
-      "zymplo": "Anoto a saída com a foto. Coloco como mercadoria?"
+      "zymplo": "Anoto a saída a partir da foto. Coloco como mercadoria?"
      },
      "estado": "hoy"
     },
@@ -277,11 +277,11 @@
     {
      "funcion": "finanzas",
      "titulo": "Money in and out",
-     "texto": "Expenses count too, with a photo if you have the receipt.",
+     "texto": "Expenses count too, and can be logged from a photo if you have the receipt.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Paid the ice cream delivery, here is the photo",
-      "zymplo": "Logging the expense with the photo. File it as goods?"
+      "zymplo": "Logging the expense from the photo. File it as goods?"
      },
      "estado": "hoy"
     },

@@ -67,7 +67,7 @@
     {
      "funcion": "finanzas",
      "titulo": "Lo que entró y lo que salió",
-     "texto": "Cobros y gastos en un mismo lugar; con una foto del ticket de nafta queda anotado.",
+     "texto": "Cobros y gastos en un mismo lugar; desde una foto del ticket de nafta queda anotado.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Te mando la foto del ticket de combustible.",
@@ -183,7 +183,7 @@
     {
      "funcion": "finanzas",
      "titulo": "O que entrou e o que saiu",
-     "texto": "Recebimentos e gastos juntos; com a foto do cupom do posto, o gasto já fica anotado.",
+     "texto": "Recebimentos e gastos juntos; a partir da foto do cupom do posto, o gasto já fica anotado.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Tô mandando a foto do cupom do combustível.",

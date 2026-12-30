@@ -48,8 +48,8 @@
      "texto": "Anota el saldo del comprador antes de que el camión arranque.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Víctor cargó ladrillos y paga la semana que viene",
-      "zymplo": "¿Qué monto le anoto a Víctor? Lo confirmo antes."
+      "persona": "Ulises cargó ladrillos y paga la semana que viene",
+      "zymplo": "¿Qué monto le anoto a Ulises? Lo confirmo antes."
      },
      "estado": "hoy"
     },
@@ -175,8 +175,8 @@
      "texto": "Anote o saldo do comprador antes do caminhão sair.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "O Víctor carregou tijolo e paga semana que vem",
-      "zymplo": "Qual valor anoto pro Víctor? Confirmo antes."
+      "persona": "O Ulises carregou tijolo e paga semana que vem",
+      "zymplo": "Qual valor anoto pro Ulises? Confirmo antes."
      },
      "estado": "hoy"
     },
@@ -302,8 +302,8 @@
      "texto": "Note the buyer's balance before the truck pulls out.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Víctor loaded bricks and pays next week",
-      "zymplo": "What amount should I note for Víctor? I will confirm first."
+      "persona": "Ulises loaded bricks and pays next week",
+      "zymplo": "What amount should I note for Ulises? I will confirm first."
      },
      "estado": "hoy"
     },

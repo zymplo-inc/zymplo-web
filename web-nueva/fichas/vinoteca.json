@@ -4,7 +4,7 @@
   "es": {
    "persona": "quien tiene una vinoteca",
    "titulo": "Recuerda qué le gusta a cada cliente de tu vinoteca",
-   "bajada": "Para vinotecas y licorerías: clientes con su historia, cobros por enlace, entregas y cajas de bodega anotadas en WhatsApp.",
+   "bajada": "Para vinotecas y licorerías: clientes con su historia, cobros pendientes, entregas y cajas de bodega anotadas en WhatsApp.",
    "dolores": [
     {
      "titulo": "¿Cuál llevó la última vez?",
@@ -89,11 +89,11 @@
     {
      "funcion": "compras",
      "titulo": "Compras a bodegas",
-     "texto": "Cada comprobante anotado con foto o mensaje.",
+     "texto": "Cada comprobante anotado desde una foto o un mensaje.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Llegó el pedido de la bodega, mando la foto",
-      "zymplo": "Anoto la compra con la foto. ¿Todo mercadería?"
+      "zymplo": "Anoto la compra a partir de la foto. ¿Todo mercadería?"
      },
      "estado": "hoy"
     }
@@ -122,8 +122,8 @@
      "r": "Aún no. El stock está en camino."
     },
     {
-     "p": "¿Cómo funciona el enlace de pago?",
-     "r": "Depende de tu país y de la cuenta conectada. Se crea el cobro y tú lo compartes con el cliente."
+     "p": "¿Cómo llevo lo que me deben?",
+     "r": "Anotas la deuda del cliente y, cuando paga, el pago. El cobro lo haces tú."
     }
    ],
    "cta": "Guardar mis clientes"
@@ -131,7 +131,7 @@
   "pt": {
    "persona": "quem tem uma adega",
    "titulo": "Lembre o gosto de cada cliente da sua adega",
-   "bajada": "Pra adegas e distribuidoras de bebida: clientes com histórico, cobrança por link, entregas e caixas anotadas no WhatsApp.",
+   "bajada": "Pra adegas e distribuidoras de bebida: clientes com histórico, pagamentos pendentes, entregas e caixas anotadas no WhatsApp.",
    "dolores": [
     {
      "titulo": "Qual foi o da outra vez?",
@@ -216,11 +216,11 @@
     {
      "funcion": "compras",
      "titulo": "Compras das vinícolas",
-     "texto": "Cada nota anotada com foto ou mensagem.",
+     "texto": "Cada nota anotada a partir de uma foto ou mensagem.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Chegou o pedido da vinícola, vou mandar a foto",
-      "zymplo": "Anoto a compra com a foto. Tudo mercadoria?"
+      "zymplo": "Anoto a compra a partir da foto. Tudo mercadoria?"
      },
      "estado": "hoy"
     }
@@ -249,8 +249,8 @@
      "r": "Ainda não. O estoque está a caminho."
     },
     {
-     "p": "Como funciona o link de pagamento?",
-     "r": "Depende do país e da conta conectada. A cobrança é criada e você compartilha com o cliente."
+     "p": "Como controlo o que me devem?",
+     "r": "Você anota a dívida do cliente e, quando ele pagar, o pagamento. Quem cobra é você."
     }
    ],
    "cta": "Guardar meus clientes"
@@ -258,7 +258,7 @@
   "en": {
    "persona": "wine shop owner",
    "titulo": "Remember what every wine shop customer likes",
-   "bajada": "For wine and liquor shops: customers with history, payment links, deliveries and supplier crates logged on WhatsApp.",
+   "bajada": "For wine and liquor shops: customers with history, payments due, deliveries and supplier crates logged on WhatsApp.",
    "dolores": [
     {
      "titulo": "Which one was it last time?",
@@ -343,11 +343,11 @@
     {
      "funcion": "compras",
      "titulo": "Winery purchases",
-     "texto": "Every receipt logged by photo or message.",
+     "texto": "Every receipt logged from a photo or message.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "The winery order arrived, sending a photo",
-      "zymplo": "Logging the purchase with the photo. All goods?"
+      "zymplo": "Logging the purchase from the photo. All goods?"
      },
      "estado": "hoy"
     }
@@ -376,8 +376,8 @@
      "r": "Not yet. Stock is on the way."
     },
     {
-     "p": "How do payment links work?",
-     "r": "It depends on your country and connected account. The charge is created and you share it."
+     "p": "How do I keep track of what I am owed?",
+     "r": "You note what the customer owes and, once they pay, the payment. You do the collecting."
     }
    ],
    "cta": "Save my customers"
@@ -422,9 +422,7 @@
     "r": "Todavía no. Las campañas están en camino. Hoy guardás a tus clientes y su historia."
    },
    {},
-   {
-    "r": "Depende de tu país y de la cuenta conectada. Se crea el cobro y vos lo compartís con el cliente."
-   }
+   {}
   ]
  }
 }

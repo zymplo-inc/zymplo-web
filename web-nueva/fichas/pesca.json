@@ -34,7 +34,7 @@
     {
      "funcion": "compras",
      "titulo": "Gasto de cada salida",
-     "texto": "Combustible, hielo y carnada con una foto o un audio.",
+     "texto": "Combustible, hielo y carnada desde una foto o un audio.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Cargué combustible y hielo para la salida de hoy.",

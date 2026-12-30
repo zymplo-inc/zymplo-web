@@ -26,7 +26,7 @@
      "texto": "Registra caños, chapas, electrodos y pintura apenas pagas.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Compré caño estructural y electrodos para el portón de Víctor",
+      "persona": "Compré caño estructural y electrodos para el portón de Ulises",
       "zymplo": "¿Lo registro como compra de hoy?"
      },
      "estado": "hoy"
@@ -48,7 +48,7 @@
      "texto": "Prepara y emite tu factura electrónica donde ya está habilitada.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Factura el portón de Víctor",
+      "persona": "Factura el portón de Ulises",
       "zymplo": "Si tu país está habilitado, la preparo y la revisas."
      },
      "estado": "hoy"
@@ -59,7 +59,7 @@
      "texto": "Con la deuda anotada, genera QR o enlace y envíalo tú. Según país y cuenta.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Genera el cobro del saldo de Víctor",
+      "persona": "Genera el cobro del saldo de Ulises",
       "zymplo": "Si tu cuenta lo permite, aquí tienes el enlace para mandarle."
      },
      "estado": "hoy"
@@ -92,7 +92,7 @@
      "texto": "Agenda la toma de medidas y el montaje.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Martes a las ocho, colocar el portón de Víctor",
+      "persona": "Martes a las ocho, colocar el portón de Ulises",
       "zymplo": "Agendado el martes a las ocho. Te aviso antes."
      },
      "estado": "hoy"
@@ -164,7 +164,7 @@
      "texto": "Registre tubo, chapa, eletrodo e tinta assim que pagar.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Comprei metalon e eletrodo para o portão do Victor",
+      "persona": "Comprei metalon e eletrodo para o portão do Ulises",
       "zymplo": "Registro como compra de hoje?"
      },
      "estado": "hoy"
@@ -186,7 +186,7 @@
      "texto": "Prepare e emita sua nota eletrônica onde já está liberada.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Emite a nota do portão do Victor",
+      "persona": "Emite a nota do portão do Ulises",
       "zymplo": "Se o seu país está liberado, preparo e você confere."
      },
      "estado": "hoy"
@@ -197,7 +197,7 @@
      "texto": "Com a dívida anotada, gere QR Pix ou link e envie você. Conforme país e conta.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Gera a cobrança do saldo do Victor",
+      "persona": "Gera a cobrança do saldo do Ulises",
       "zymplo": "Se a sua conta permitir, aqui está o link para mandar."
      },
      "estado": "hoy"
@@ -230,7 +230,7 @@
      "texto": "Marque a medição e a montagem.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Terça às oito, instalar o portão do Victor",
+      "persona": "Terça às oito, instalar o portão do Ulises",
       "zymplo": "Marcado terça às oito. Te aviso antes."
      },
      "estado": "hoy"
@@ -302,7 +302,7 @@
      "texto": "Log tube, plate, rods and paint as soon as you pay.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "I bought square tube and welding rods for Victor's gate",
+      "persona": "I bought square tube and welding rods for Ulises's gate",
       "zymplo": "Log it as today's purchase?"
      },
      "estado": "hoy"
@@ -324,7 +324,7 @@
      "texto": "Prepare and issue your electronic invoice where already enabled.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Invoice Victor's gate",
+      "persona": "Invoice Ulises's gate",
       "zymplo": "If your country is enabled, I prepare it for you to check."
      },
      "estado": "hoy"
@@ -335,7 +335,7 @@
      "texto": "With the debt recorded, create a QR or link and send it yourself. Depends on country and account.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Create the charge for Victor's balance",
+      "persona": "Create the charge for Ulises's balance",
       "zymplo": "If your account allows it, here is the link to send."
      },
      "estado": "hoy"
@@ -368,7 +368,7 @@
      "texto": "Book the measuring and the fitting.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Tuesday at eight, fit Victor's gate",
+      "persona": "Tuesday at eight, fit Ulises's gate",
       "zymplo": "Booked Tuesday at eight. I will alert you before."
      },
      "estado": "hoy"
@@ -429,14 +429,14 @@
    {
     "texto": "Prepará y emití tu factura electrónica donde ya está habilitada.",
     "ejemplo": {
-     "persona": "Facturá el portón de Víctor",
+     "persona": "Facturá el portón de Ulises",
      "zymplo": "Si tu país está habilitado, la preparo y la revisás."
     }
    },
    {
     "texto": "Con la deuda anotada, generá QR o enlace y envialo vos. Según país y cuenta.",
     "ejemplo": {
-     "persona": "Generá el cobro del saldo de Víctor",
+     "persona": "Generá el cobro del saldo de Ulises",
      "zymplo": "Si tu cuenta lo permite, aquí tenés el enlace para mandarle."
     }
    },

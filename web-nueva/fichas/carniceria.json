@@ -26,7 +26,7 @@
      "texto": "Agendas el pedido y Zymplo te lo recuerda a ti.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Agéndame el asado de don Víctor para el sábado",
+      "persona": "Agéndame el asado de don Ulises para el sábado",
       "zymplo": "Agendado. Te lo recuerdo a ti el sábado temprano."
      },
      "estado": "hoy"
@@ -45,11 +45,11 @@
     {
      "funcion": "compras",
      "titulo": "Hacienda y proveedores",
-     "texto": "Cada compra al frigorífico, con foto del remito o comprobante.",
+     "texto": "Cada compra al frigorífico, desde una foto del remito o comprobante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Te mando el comprobante de la media res",
-      "zymplo": "Anoto la compra con la foto. ¿Del frigorífico de siempre?"
+      "zymplo": "Anoto la compra a partir de la foto. ¿Del frigorífico de siempre?"
      },
      "estado": "hoy"
     },
@@ -59,7 +59,7 @@
      "texto": "Según tu país y cuenta conectada: creas el cobro y tú lo mandas.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Hazme un cobro por el asado de Víctor",
+      "persona": "Hazme un cobro por el asado de Ulises",
       "zymplo": "Lo creo con el importe que me dijiste. Aquí está el enlace."
      },
      "estado": "hoy"
@@ -70,7 +70,7 @@
      "texto": "Historial de cobros y trabajos para atender mejor.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "¿Qué historial tengo de don Víctor?",
+      "persona": "¿Qué historial tengo de don Ulises?",
       "zymplo": "Sus cobros anotados y el encargo del mes pasado."
      },
      "estado": "hoy"
@@ -153,7 +153,7 @@
      "texto": "Você agenda o pedido e o Zymplo lembra você.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Agenda o churrasco do seu Victor pro sábado",
+      "persona": "Agenda o churrasco do seu Ulises pro sábado",
       "zymplo": "Agendado. Lembro você no sábado cedo."
      },
      "estado": "hoy"
@@ -172,11 +172,11 @@
     {
      "funcion": "compras",
      "titulo": "Carne e fornecedores",
-     "texto": "Cada compra do frigorífico, com foto do comprovante.",
+     "texto": "Cada compra do frigorífico, a partir da foto do comprovante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Vou mandar o comprovante da meia carcaça",
-      "zymplo": "Anoto a compra com a foto. Do frigorífico de sempre?"
+      "zymplo": "Anoto a compra a partir da foto. Do frigorífico de sempre?"
      },
      "estado": "hoy"
     },
@@ -186,7 +186,7 @@
      "texto": "Conforme país e conta conectada: você cria a cobrança e manda.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Faz uma cobrança do churrasco do Victor",
+      "persona": "Faz uma cobrança do churrasco do Ulises",
       "zymplo": "Crio com o valor que você disse. Aqui está o link."
      },
      "estado": "hoy"
@@ -197,7 +197,7 @@
      "texto": "Histórico de recebimentos e trabalhos pra atender melhor.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Qual o histórico do seu Victor?",
+      "persona": "Qual o histórico do seu Ulises?",
       "zymplo": "Os recebimentos anotados e a encomenda do mês passado."
      },
      "estado": "hoy"
@@ -280,7 +280,7 @@
      "texto": "Schedule the order and Zymplo reminds you.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Schedule Victor's barbecue for Saturday",
+      "persona": "Schedule Ulises's barbecue for Saturday",
       "zymplo": "Booked. I will remind you early Saturday."
      },
      "estado": "hoy"
@@ -299,11 +299,11 @@
     {
      "funcion": "compras",
      "titulo": "Meat and suppliers",
-     "texto": "Every meat plant purchase with a photo of the slip.",
+     "texto": "Every meat plant purchase from a photo of the slip.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Sending the side of beef receipt",
-      "zymplo": "Logging the purchase with the photo. Usual meat plant?"
+      "zymplo": "Logging the purchase from the photo. Usual meat plant?"
      },
      "estado": "hoy"
     },
@@ -313,7 +313,7 @@
      "texto": "By country and connected account: you create the charge and send it.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Make a charge for Victor's barbecue",
+      "persona": "Make a charge for Ulises's barbecue",
       "zymplo": "I will create it with the amount you told me. Here is the link."
      },
      "estado": "hoy"
@@ -324,7 +324,7 @@
      "texto": "Payment and job history, to serve them better.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "What history do I have on Victor?",
+      "persona": "What history do I have on Ulises?",
       "zymplo": "His logged payments and last month's order."
      },
      "estado": "hoy"
@@ -388,7 +388,7 @@
    {
     "texto": "Agendás el pedido y Zymplo te lo recuerda a vos.",
     "ejemplo": {
-     "persona": "Agendame el asado de don Víctor para el sábado",
+     "persona": "Agendame el asado de don Ulises para el sábado",
      "zymplo": "Agendado. Te lo recuerdo a vos el sábado temprano."
     }
    },
@@ -401,7 +401,7 @@
    {
     "texto": "Según tu país y cuenta conectada: creás el cobro y vos lo mandás.",
     "ejemplo": {
-     "persona": "Haceme un cobro por el asado de Víctor"
+     "persona": "Haceme un cobro por el asado de Ulises"
     }
    },
    {},

@@ -93,7 +93,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Publica mi taller para que se anoten.",
-      "zymplo": "La venta en línea está en camino. Hoy compartes el enlace de cobro."
+      "zymplo": "La venta en línea está en camino. Hoy anotas quién te pagó."
      },
      "estado": "en_camino"
     },
@@ -121,7 +121,7 @@
     },
     {
      "p": "¿Puedo cobrar la seña antes?",
-     "r": "Puedes enviar un enlace si tu país y cuenta lo permiten, o anotar el pago que recibas por otro medio."
+     "r": "Puedes anotar la seña que te deben y el pago cuando lo recibas."
     }
    ],
    "cta": "Llenar mi próximo taller"
@@ -218,7 +218,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Publica minha oficina pra galera se inscrever.",
-      "zymplo": "A venda online está a caminho. Hoje você compartilha o link de cobrança."
+      "zymplo": "A venda online está a caminho. Hoje você anota quem te pagou."
      },
      "estado": "en_camino"
     },
@@ -246,7 +246,7 @@
     },
     {
      "p": "Dá pra cobrar sinal antes?",
-     "r": "Dá pra mandar um link se seu país e conta permitirem, ou anotar o que receber por outro meio."
+     "r": "Dá pra anotar o sinal que te devem e o pagamento quando receber."
     }
    ],
    "cta": "Encher minha próxima turma"
@@ -343,7 +343,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Publish my workshop so people enrol.",
-      "zymplo": "Online selling is coming. Today you share the payment link."
+      "zymplo": "Online selling is coming. Today you note who paid you."
      },
      "estado": "en_camino"
     },
@@ -371,7 +371,7 @@
     },
     {
      "p": "Can I take a deposit first?",
-     "r": "You can send a link if your country and account allow, or note money received another way."
+     "r": "You can note the deposit owed and the payment once you receive it."
     }
    ],
    "cta": "Fill my next workshop"
@@ -405,7 +405,7 @@
    {
     "ejemplo": {
      "persona": "Publicá mi taller para que se anoten.",
-     "zymplo": "La venta en línea está en camino. Hoy compartís el enlace de cobro."
+     "zymplo": "La venta en línea está en camino. Hoy anotás quién te pagó."
     }
    },
    {
@@ -420,7 +420,7 @@
     "r": "No. Guarda a quienes preguntaron; vos les escribís."
    },
    {
-    "r": "Podés enviar un enlace si tu país y cuenta lo permiten, o anotar el pago que recibas por otro medio."
+    "r": "Podés anotar la seña que te deben y el pago cuando lo recibas."
    }
   ]
  }

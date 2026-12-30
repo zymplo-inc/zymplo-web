@@ -119,7 +119,7 @@
     },
     {
      "p": "¿Los clientes pagan por ahí?",
-     "r": "Según tu país y cuenta, puedes mandar un enlace de cobro. El efectivo lo anotas tú."
+     "r": "Zymplo no cobra por ti. Anotas el fiado y cada pago que recibes."
     },
     {
      "p": "¿Me arma la ruta?",
@@ -246,7 +246,7 @@
     },
     {
      "p": "O cliente paga por ali?",
-     "r": "Conforme o país e a conta, você manda um link de pagamento. Dinheiro vivo você anota."
+     "r": "O Zymplo não cobra por você. Você anota o fiado e cada pagamento recebido."
     },
     {
      "p": "Monta a rota pra mim?",
@@ -373,7 +373,7 @@
     },
     {
      "p": "Can customers pay through it?",
-     "r": "Depending on your country and account, send a payment link. Cash you note yourself."
+     "r": "Zymplo does not collect for you. You note the credit and each payment you receive."
     },
     {
      "p": "Does it plan my route?",
@@ -412,7 +412,7 @@
     "r": "No hay control de stock ni de envases todavía. Podés anotarlo en la ficha del cliente."
    },
    {
-    "r": "Según tu país y cuenta, podés mandar un enlace de cobro. El efectivo lo anotás vos."
+    "r": "Zymplo no cobra por vos. Anotás el fiado y cada pago que recibís."
    },
    {}
   ]

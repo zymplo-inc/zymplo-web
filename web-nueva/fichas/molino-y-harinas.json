@@ -45,11 +45,11 @@
     {
      "funcion": "compras",
      "titulo": "Cada compra de grano anotada",
-     "texto": "Por mensaje o con la foto del comprobante, y queda para consultar.",
+     "texto": "Por mensaje o a partir de la foto del comprobante, y queda para consultar.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Compré maíz a don Ismael, va la foto",
-      "zymplo": "Anoto la compra a don Ismael con la foto. ¿Es materia prima?"
+      "zymplo": "Anoto la compra a don Ismael a partir de la foto. ¿Es materia prima?"
      },
      "estado": "hoy"
     },
@@ -172,11 +172,11 @@
     {
      "funcion": "compras",
      "titulo": "Cada compra de grão anotada",
-     "texto": "Por mensagem ou com a foto do comprovante, e fica pra consultar.",
+     "texto": "Por mensagem ou a partir da foto do comprovante, e fica pra consultar.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Comprei milho do seu Ismael, vai a foto",
-      "zymplo": "Anoto a compra do seu Ismael com a foto. É matéria-prima?"
+      "zymplo": "Anoto a compra do seu Ismael a partir da foto. É matéria-prima?"
      },
      "estado": "hoy"
     },
@@ -303,7 +303,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Bought corn from Ismael, here is the photo",
-      "zymplo": "Logging the purchase from Ismael with the photo. Is it raw material?"
+      "zymplo": "Logging the purchase from Ismael from the photo. Is it raw material?"
      },
      "estado": "hoy"
     },

@@ -34,7 +34,7 @@
     {
      "funcion": "compras",
      "titulo": "Granos, leche y vasos",
-     "texto": "Cada compra al proveedor queda como gasto con foto o mensaje.",
+     "texto": "Cada compra al proveedor queda como gasto desde una foto o un mensaje.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Compré leche y café en grano, va la foto",
@@ -161,7 +161,7 @@
     {
      "funcion": "compras",
      "titulo": "Grão, leite e copo",
-     "texto": "Toda compra vira gasto, com foto ou mensagem.",
+     "texto": "Toda compra vira gasto, a partir de uma foto ou mensagem.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Comprei leite e café em grão, segue a foto",
@@ -288,7 +288,7 @@
     {
      "funcion": "compras",
      "titulo": "Beans, milk and cups",
-     "texto": "Every supplier purchase is saved as an expense by photo or message.",
+     "texto": "Every supplier purchase is saved as an expense from a photo or message.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "I bought milk and coffee beans, photo attached",

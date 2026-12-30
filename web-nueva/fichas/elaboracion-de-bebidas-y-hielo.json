@@ -122,8 +122,8 @@
      "r": "No. El aviso es para ti; tú decides cómo cobrarle."
     },
     {
-     "p": "¿Sirve para el cobro por enlace en mi país?",
-     "r": "Depende de tu país y la cuenta que tengas conectada. Primero se crea el cobro y luego lo compartes."
+     "p": "¿Cómo llevo lo que me deben?",
+     "r": "Anotas la deuda del cliente y, cuando paga, el pago. El cobro lo haces tú."
     }
    ],
    "cta": "Ordenar mi reparto"
@@ -249,8 +249,8 @@
      "r": "Não. O aviso é pra você; você decide como cobrar."
     },
     {
-     "p": "Dá pra cobrar por link no meu país?",
-     "r": "Depende do país e da conta conectada. A cobrança é criada primeiro e depois você compartilha."
+     "p": "Como controlo o que me devem?",
+     "r": "Você anota a dívida do cliente e, quando ele pagar, o pagamento. Quem cobra é você."
     }
    ],
    "cta": "Organizar minhas entregas"
@@ -376,8 +376,8 @@
      "r": "No. The alert is for you; you decide how to collect."
     },
     {
-     "p": "Do payment links work in my country?",
-     "r": "It depends on your country and connected account. The charge is created first, then you share it."
+     "p": "How do I keep track of what I am owed?",
+     "r": "You note what the customer owes and, once they pay, the payment. You do the collecting."
     }
    ],
    "cta": "Sort out my deliveries"
@@ -426,9 +426,7 @@
    {
     "r": "No. El aviso es para vos; vos decidís cómo cobrarle."
    },
-   {
-    "r": "Depende de tu país y la cuenta que tengas conectada. Primero se crea el cobro y luego lo compartís."
-   }
+   {}
   ]
  }
 }

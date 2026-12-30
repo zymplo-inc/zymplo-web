@@ -126,7 +126,7 @@
     },
     {
      "p": "¿Cobra la seña si no viene?",
-     "r": "No cobra solo. Con la seña por enlace ya la tienes antes."
+     "r": "No cobra solo. Anotas quién dejó seña y quién no."
     },
     {
      "p": "¿Envía recordatorio a la clienta?",
@@ -260,7 +260,7 @@
     },
     {
      "p": "Cobra se ela faltar?",
-     "r": "Não cobra sozinho. Com o sinal por link você já recebe antes."
+     "r": "Não cobra sozinho. Você anota quem deixou sinal e quem não."
     },
     {
      "p": "Manda lembrete pra cliente?",
@@ -394,7 +394,7 @@
     },
     {
      "p": "Does it charge no-shows?",
-     "r": "It does not charge by itself. With a link deposit you already have it."
+     "r": "It does not charge by itself. You note who left a deposit and who did not."
     },
     {
      "p": "Does it remind the client?",
@@ -447,7 +447,7 @@
     "r": "No. Anotás vos la cantidad; Zymplo la guarda con la clienta."
    },
    {
-    "r": "No cobra solo. Con la seña por enlace ya la tenés antes."
+    "r": "No cobra solo. Anotás quién dejó seña y quién no."
    },
    {
     "r": "No. Te recuerda a vos y vos confirmás con ella."

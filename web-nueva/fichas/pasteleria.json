@@ -67,7 +67,7 @@
     {
      "funcion": "compras",
      "titulo": "Compras de repostería",
-     "texto": "Crema, chocolate y cajas quedan como gasto con una foto.",
+     "texto": "Crema, chocolate y cajas quedan como gasto desde una foto.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Foto de la compra de chocolate",
@@ -321,7 +321,7 @@
     {
      "funcion": "compras",
      "titulo": "Baking purchases",
-     "texto": "Cream, chocolate and boxes become expenses with one photo.",
+     "texto": "Cream, chocolate and boxes become expenses from one photo.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Photo of the chocolate purchase",

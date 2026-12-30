@@ -37,7 +37,7 @@
      "texto": "De una deuda anotada generas QR Pix o enlace y lo envías tú. Depende de tu país y de la cuenta que conectes.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Genera el enlace de la seña de Lucas",
+      "persona": "Genera el enlace de la seña de Tobías",
       "zymplo": "Con tu cuenta conectada lo preparo para que se lo mandes."
      },
      "estado": "hoy"
@@ -160,7 +160,7 @@
      "texto": "De uma dívida anotada você gera QR Pix ou link e envia. Depende do país e da conta que conectar.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Gera o link do sinal do Lucas",
+      "persona": "Gera o link do sinal do Tobías",
       "zymplo": "Com sua conta conectada preparo para você mandar."
      },
      "estado": "hoy"
@@ -283,7 +283,7 @@
      "texto": "From a noted debt, generate a Pix QR or link and send it. Depends on your country and connected account.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Generate the deposit link for Lucas",
+      "persona": "Generate the deposit link for Tobías",
       "zymplo": "With your account connected I will prepare it for you to send."
      },
      "estado": "hoy"
@@ -387,7 +387,7 @@
    {
     "texto": "De una deuda anotada generás QR Pix o enlace y lo enviás vos. Depende de tu país y de la cuenta que conectes.",
     "ejemplo": {
-     "persona": "Generá el enlace de la seña de Lucas"
+     "persona": "Generá el enlace de la seña de Tobías"
     }
    },
    {

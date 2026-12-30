@@ -45,7 +45,7 @@
     {
      "funcion": "compras",
      "titulo": "Cada perfil comprado",
-     "texto": "Registra perfiles, herrajes, vidrio y burletes; con la foto del comprobante queda el gasto.",
+     "texto": "Registra perfiles, herrajes, vidrio y burletes; desde la foto del comprobante queda anotado el gasto.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Compré herrajes para la obra de Elena",
@@ -402,7 +402,7 @@
     "texto": "Ves quién debe el resto, lo vencido y marcás lo que entra."
    },
    {
-    "texto": "Registrá perfiles, herrajes, vidrio y burletes; con la foto del comprobante queda el gasto."
+    "texto": "Registrá perfiles, herrajes, vidrio y burletes; desde la foto del comprobante queda anotado el gasto."
    },
    {
     "texto": "Anotás la instalación, te avisa antes y la movés si la obra no está lista."

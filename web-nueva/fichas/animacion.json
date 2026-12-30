@@ -67,7 +67,7 @@
     {
      "funcion": "finanzas",
      "titulo": "Gastos de materiales",
-     "texto": "Globos, pinturas y premios anotados con foto del ticket.",
+     "texto": "Globos, pinturas y premios anotados desde la foto del ticket.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Compré globos y pinturas, mando el ticket.",
@@ -194,7 +194,7 @@
     {
      "funcion": "finanzas",
      "titulo": "Gasto com material",
-     "texto": "Balão, tinta e brinde com foto do cupom.",
+     "texto": "Balão, tinta e brinde a partir da foto do cupom.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Comprei balão e tinta, vou mandar o cupom.",
@@ -321,7 +321,7 @@
     {
      "funcion": "finanzas",
      "titulo": "Supply costs",
-     "texto": "Balloons, paints and prizes logged with a receipt photo.",
+     "texto": "Balloons, paints and prizes logged from a receipt photo.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Bought balloons and paint, sending the receipt.",

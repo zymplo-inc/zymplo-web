@@ -60,7 +60,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Foto de la boleta del distribuidor de gaseosas",
-      "zymplo": "Anoto la compra con la foto. ¿Es mercadería para vender?"
+      "zymplo": "Anoto la compra a partir de la foto. ¿Es mercadería para vender?"
      },
      "estado": "hoy"
     },
@@ -187,7 +187,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Foto da nota do fornecedor de refrigerante",
-      "zymplo": "Anoto a compra com a foto. É mercadoria pra revenda?"
+      "zymplo": "Anoto a compra a partir da foto. É mercadoria pra revenda?"
      },
      "estado": "hoy"
     },
@@ -314,7 +314,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Photo of the soda supplier slip",
-      "zymplo": "Logging the purchase with the photo. Is it stock for resale?"
+      "zymplo": "Logging the purchase from the photo. Is it stock for resale?"
      },
      "estado": "hoy"
     },

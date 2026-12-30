@@ -45,7 +45,7 @@
     {
      "funcion": "compras",
      "titulo": "Carne, pan y aderezos",
-     "texto": "Cada compra con una foto del comprobante.",
+     "texto": "Cada compra desde una foto del comprobante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Foto de la boleta del pan",
@@ -277,7 +277,7 @@
     {
      "funcion": "compras",
      "titulo": "Meat, bread and sauces",
-     "texto": "Each purchase with a photo of the receipt.",
+     "texto": "Each purchase from a photo of the receipt.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Photo of the bread receipt",

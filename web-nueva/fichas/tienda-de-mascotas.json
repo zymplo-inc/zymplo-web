@@ -56,7 +56,7 @@
     {
      "funcion": "compras",
      "titulo": "Reposición anotada",
-     "texto": "Lo que entra del distribuidor queda como compra, con su foto.",
+     "texto": "Lo que entra del distribuidor queda anotado como compra desde una foto.",
      "herramienta": "ZyBiz",
      "ejemplo": {
       "persona": "Foto del comprobante del distribuidor de alimento.",
@@ -172,7 +172,7 @@
     {
      "funcion": "compras",
      "titulo": "Reposição anotada",
-     "texto": "O que chega do distribuidor vira compra, com a foto.",
+     "texto": "O que chega do distribuidor é anotado como compra a partir de uma foto.",
      "herramienta": "ZyBiz",
      "ejemplo": {
       "persona": "Foto da nota do distribuidor de ração.",
@@ -288,7 +288,7 @@
     {
      "funcion": "compras",
      "titulo": "Restock on record",
-     "texto": "What arrives from the distributor is saved as a purchase, with photo.",
+     "texto": "What arrives from the distributor is logged as a purchase from a photo.",
      "herramienta": "ZyBiz",
      "ejemplo": {
       "persona": "Photo of the food distributor receipt.",

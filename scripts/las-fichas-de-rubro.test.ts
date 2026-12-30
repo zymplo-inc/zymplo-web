@@ -96,3 +96,35 @@ test('rotura 3: título largo, bajada larga y palabra prohibida dan rojo', () =>
   assert.match(dicho, /en: bajada de 161 letras/);
   assert.match(dicho, /pt: palabra o signo prohibido «software»/);
 });
+
+const FUERA_DE_BR = ['otro', 'py', 'ar', 'bo', 'cl', 'co', 'ec', 'mx', 'es', 'pe', 'uy', 'us', 'cr'];
+
+test('fuera de Brasil no se nombra Pix ni se da como «hoy» el cobro por enlace', () => {
+  const mal: string[] = [];
+  for (const [id, f] of fichas) {
+    for (const pais of FUERA_DE_BR) {
+      for (const idioma of ['es', 'pt', 'en'] as const) {
+        const t = textosPara(f, idioma, pais);
+        if (/\bpix\b/i.test(JSON.stringify(t))) mal.push(`${id} ${pais} ${idioma}: Pix`);
+        if (t.resuelve.some((r) => r.funcion === 'cobro_link' && r.estado === 'hoy')) mal.push(`${id} ${pais} ${idioma}: cobro_link hoy`);
+        if (idioma === 'pt' && /notas? fisca(l|is)|boleto/i.test(JSON.stringify(t))) mal.push(`${id} ${pais} ${idioma}: voz de Brasil`);
+      }
+    }
+  }
+  assert.equal(mal.length, 0, `${mal.length} casos: ${mal.slice(0, 5).join(' · ')}`);
+});
+
+// El asistente lee la foto de un comprobante y anota el gasto; no la deja unida a la compra.
+const FOTO_UNIDA = /(anot\w+|logging|saved|recorded)[^.?]*\b(con|com|with)\b (la |su |a |the |its )?(receipt |slip )?(foto|photo)|compras? con su foto|(queda|vira compra|is saved as a purchase)[^.]*, (con|com|with) (su |a )?(foto|photo)|(purchase|compra) (with a|con|com) (photo|foto|su foto)$/i;
+
+test('ninguna ficha promete que la foto queda guardada con la compra', () => {
+  const mal: string[] = [];
+  for (const [id, f] of fichas) {
+    for (const idioma of ['es', 'pt', 'en'] as const) {
+      const t = textosPara(f, idioma, 'otro');
+      const textos = [t.bajada, ...t.resuelve.filter((r) => ['compras', 'finanzas', 'proveedores'].includes(r.funcion)).flatMap((r) => [r.titulo, r.texto, r.ejemplo.zymplo])];
+      for (const x of textos) if (FOTO_UNIDA.test(x)) mal.push(`${id} ${idioma}: ${x}`);
+    }
+  }
+  assert.equal(mal.length, 0, `${mal.length} casos: ${mal.slice(0, 5).join(' · ')}`);
+});

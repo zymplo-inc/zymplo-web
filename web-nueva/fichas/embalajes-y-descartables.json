@@ -49,7 +49,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota la compra de film y bolsas, te mando la foto",
-      "zymplo": "Anotada con la foto del comprobante."
+      "zymplo": "Anotada a partir de la foto del comprobante."
      },
      "estado": "hoy"
     },
@@ -176,7 +176,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota a compra de filme e sacola, mando a foto",
-      "zymplo": "Anotada com a foto do comprovante."
+      "zymplo": "Anotada a partir da foto do comprovante."
      },
      "estado": "hoy"
     },
@@ -303,7 +303,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Note the film and bag purchase, sending the photo",
-      "zymplo": "Saved with the receipt photo."
+      "zymplo": "Saved from the receipt photo."
      },
      "estado": "hoy"
     },

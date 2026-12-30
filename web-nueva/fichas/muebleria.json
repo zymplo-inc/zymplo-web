@@ -56,11 +56,11 @@
     {
      "funcion": "compras",
      "titulo": "Las compras y los gastos",
-     "texto": "Anotas telas, madera y fletes con foto del comprobante.",
+     "texto": "Anotas telas, madera y fletes desde la foto del comprobante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota la compra de madera, te paso la foto",
-      "zymplo": "Anotada con la foto del comprobante."
+      "zymplo": "Anotada a partir de la foto del comprobante."
      },
      "estado": "hoy"
     },
@@ -183,11 +183,11 @@
     {
      "funcion": "compras",
      "titulo": "Compras e gastos",
-     "texto": "Anota tecido, madeira e frete com foto do comprovante.",
+     "texto": "Anota tecido, madeira e frete a partir da foto do comprovante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota a compra de madeira, mando a foto",
-      "zymplo": "Anotada com a foto do comprovante."
+      "zymplo": "Anotada a partir da foto do comprovante."
      },
      "estado": "hoy"
     },
@@ -310,11 +310,11 @@
     {
      "funcion": "compras",
      "titulo": "Purchases and expenses",
-     "texto": "Note fabric, wood and freight with a receipt photo.",
+     "texto": "Note fabric, wood and freight from a receipt photo.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Note the wood purchase, sending the photo",
-      "zymplo": "Saved with the receipt photo."
+      "zymplo": "Saved from the receipt photo."
      },
      "estado": "hoy"
     },
@@ -410,7 +410,7 @@
     }
    },
    {
-    "texto": "Anotás telas, madera y fletes con foto del comprobante.",
+    "texto": "Anotás telas, madera y fletes desde la foto del comprobante.",
     "ejemplo": {
      "persona": "Anotá la compra de madera, te paso la foto"
     }

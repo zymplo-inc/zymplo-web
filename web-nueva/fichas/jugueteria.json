@@ -56,7 +56,7 @@
     {
      "funcion": "compras",
      "titulo": "Compras de temporada",
-     "texto": "Anota cada compra al mayorista, con foto si quieres.",
+     "texto": "Anota cada compra al mayorista, o desde una foto, si quieres.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota la compra de autitos que llegó hoy",
@@ -172,7 +172,7 @@
     {
      "funcion": "compras",
      "titulo": "Compras de temporada",
-     "texto": "Anote cada compra no atacado, com foto se quiser.",
+     "texto": "Anote cada compra no atacado, ou a partir de uma foto, se quiser.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota a compra de carrinhos que chegou hoje",
@@ -288,7 +288,7 @@
     {
      "funcion": "compras",
      "titulo": "Season purchases",
-     "texto": "Log each wholesale order, with a photo if you like.",
+     "texto": "Log each wholesale order, or from a photo, if you like.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Note the toy car order that arrived today",

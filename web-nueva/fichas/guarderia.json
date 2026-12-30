@@ -38,7 +38,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Te mando el comprobante de los pañales.",
-      "zymplo": "Gasto anotado con la foto."
+      "zymplo": "Gasto anotado a partir de la foto."
      },
      "estado": "hoy"
     },
@@ -168,7 +168,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Segue o comprovante das fraldas.",
-      "zymplo": "Despesa anotada com a foto."
+      "zymplo": "Despesa anotada a partir da foto."
      },
      "estado": "hoy"
     },
@@ -298,7 +298,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Here is the nappy receipt.",
-      "zymplo": "Expense logged with the photo."
+      "zymplo": "Expense logged from the photo."
      },
      "estado": "hoy"
     },

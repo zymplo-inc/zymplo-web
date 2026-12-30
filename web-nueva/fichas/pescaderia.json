@@ -27,7 +27,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Llegó surubí y boga de don Ramón, va la foto",
-      "zymplo": "Anoto la compra con la foto, con el importe que me dijiste."
+      "zymplo": "Anoto la compra a partir de la foto, con el importe que me dijiste."
      },
      "estado": "hoy"
     },
@@ -143,7 +143,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Chegou tainha e corvina do seu Ramon, vai a foto",
-      "zymplo": "Anoto a compra com a foto e o valor que você disse."
+      "zymplo": "Anoto a compra a partir da foto e o valor que você disse."
      },
      "estado": "hoy"
     },
@@ -259,7 +259,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Bream and sea bass arrived from Ramon, photo coming",
-      "zymplo": "Logging the purchase with the photo and the amount you told me."
+      "zymplo": "Logging the purchase from the photo and the amount you told me."
      },
      "estado": "hoy"
     },

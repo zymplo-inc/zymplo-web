@@ -26,8 +26,8 @@
      "texto": "Anota el corte quincenal y, si llueve, muévelo con un mensaje.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Llovió, pasa el jardín de Don Víctor al viernes a las 8",
-      "zymplo": "Listo, el jardín de Don Víctor quedó para el viernes a las 8."
+      "persona": "Llovió, pasa el jardín de Don Ulises al viernes a las 8",
+      "zymplo": "Listo, el jardín de Don Ulises quedó para el viernes a las 8."
      },
      "estado": "hoy"
     },
@@ -254,8 +254,8 @@
      "texto": "Add the fortnightly cut and, if it rains, move it with one message.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "It rained, move Victor's garden to Friday at 8",
-      "zymplo": "Done, Victor's garden is now Friday at 8."
+      "persona": "It rained, move Ulises's garden to Friday at 8",
+      "zymplo": "Done, Ulises's garden is now Friday at 8."
      },
      "estado": "hoy"
     },
@@ -357,7 +357,7 @@
    {
     "texto": "Anotá el corte quincenal y, si llueve, movelo con un mensaje.",
     "ejemplo": {
-     "persona": "Llovió, pasá el jardín de Don Víctor al viernes a las 8"
+     "persona": "Llovió, pasá el jardín de Don Ulises al viernes a las 8"
     }
    },
    {

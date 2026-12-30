@@ -117,7 +117,7 @@
     },
     {
      "p": "¿Tiene tienda en línea?",
-     "r": "No hay carrito ni cobro en línea. Puedes cobrar con enlace según tu país y cuenta."
+     "r": "No hay carrito ni cobro en línea. Puedes anotar lo que te deben y el pago cuando llega."
     },
     {
      "p": "¿Emite factura o nota?",
@@ -242,7 +242,7 @@
     },
     {
      "p": "Tem loja online?",
-     "r": "Não há carrinho nem pagamento na página. Dá pra cobrar por link conforme país e conta."
+     "r": "Não há carrinho nem pagamento na página. Dá pra anotar o que te devem e o pagamento quando chegar."
     },
     {
      "p": "Emite nota?",
@@ -367,7 +367,7 @@
     },
     {
      "p": "Is there an online store?",
-     "r": "No cart or page checkout. You can collect by link depending on country and account."
+     "r": "No cart or page checkout. You can note what you are owed and the payment when it arrives."
     },
     {
      "p": "Does it issue invoices?",
@@ -409,7 +409,7 @@
   "preguntas": [
    {},
    {
-    "r": "No hay carrito ni cobro en línea. Podés cobrar con enlace según tu país y cuenta."
+    "r": "No hay carrito ni cobro en línea. Podés anotar lo que te deben y el pago cuando llega."
    },
    {}
   ]

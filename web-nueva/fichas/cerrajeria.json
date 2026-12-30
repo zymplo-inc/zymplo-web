@@ -34,7 +34,7 @@
     {
      "funcion": "finanzas",
      "titulo": "Caja del mes a la vista",
-     "texto": "Lo que entró y salió queda resumido, con la foto de cada comprobante como gasto.",
+     "texto": "Lo que entró y salió queda resumido, con cada foto de comprobante anotada como gasto.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "¿Cuánto entró este mes?",
@@ -157,7 +157,7 @@
     {
      "funcion": "finanzas",
      "titulo": "Caixa do mês à vista",
-     "texto": "O que entrou e saiu fica resumido, com a foto de cada comprovante como despesa.",
+     "texto": "O que entrou e saiu fica resumido, com cada foto de comprovante anotada como despesa.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Quanto entrou esse mês?",

@@ -56,7 +56,7 @@
     {
      "funcion": "compras",
      "titulo": "Muzzarella y harina",
-     "texto": "Cada compra al proveedor queda como gasto con foto o audio.",
+     "texto": "Cada compra al proveedor queda como gasto desde una foto o un audio.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Foto de la boleta del queso",
@@ -183,7 +183,7 @@
     {
      "funcion": "compras",
      "titulo": "Muçarela e farinha",
-     "texto": "Cada compra do fornecedor vira gasto com foto ou áudio.",
+     "texto": "Cada compra do fornecedor vira gasto a partir de uma foto ou áudio.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Foto da nota do queijo",

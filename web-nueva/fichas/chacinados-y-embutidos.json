@@ -23,11 +23,11 @@
     {
      "funcion": "compras",
      "titulo": "Lo que entra a la cámara, anotado",
-     "texto": "Registra carne, tripa y especias por mensaje o con foto del comprobante.",
+     "texto": "Registra carne, tripa y especias por mensaje o desde la foto del comprobante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Compré paleta de cerdo y tripa, va la foto",
-      "zymplo": "Anoto la compra con la foto. ¿Todo como materia prima?"
+      "zymplo": "Anoto la compra a partir de la foto. ¿Todo como materia prima?"
      },
      "estado": "hoy"
     },
@@ -154,7 +154,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Comprei paleta de porco e tripa, vai a foto",
-      "zymplo": "Anoto a compra com a foto. Tudo como matéria-prima?"
+      "zymplo": "Anoto a compra a partir da foto. Tudo como matéria-prima?"
      },
      "estado": "hoy"
     },
@@ -281,7 +281,7 @@
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Bought pork shoulder and casings, here is the photo",
-      "zymplo": "Logging the purchase with the photo. All as raw material?"
+      "zymplo": "Logging the purchase from the photo. All as raw material?"
      },
      "estado": "hoy"
     },
@@ -393,7 +393,7 @@
   ],
   "resuelve": [
    {
-    "texto": "Registrá carne, tripa y especias por mensaje o con foto del comprobante."
+    "texto": "Registrá carne, tripa y especias por mensaje o desde la foto del comprobante."
    },
    {
     "texto": "Dictás lo que cobraste y después lo consultás."

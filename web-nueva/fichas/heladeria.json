@@ -45,7 +45,7 @@
     {
      "funcion": "compras",
      "titulo": "Bases, leche y conos",
-     "texto": "Cada compra queda como gasto con foto o audio.",
+     "texto": "Cada compra queda como gasto desde una foto o un audio.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Foto del comprobante de los cucuruchos",
@@ -161,7 +161,7 @@
     {
      "funcion": "compras",
      "titulo": "Base, leite e casquinha",
-     "texto": "Toda compra vira gasto com foto ou áudio.",
+     "texto": "Toda compra vira gasto a partir de uma foto ou áudio.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Foto da nota das casquinhas",

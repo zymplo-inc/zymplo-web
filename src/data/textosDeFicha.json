@@ -9,6 +9,7 @@
     "camino": "En camino",
     "mensaje": "Mensaje:",
     "respuesta": "Zymplo",
+    "enlaceEnCamino": {"titulo": "Cobro por enlace", "texto": "Generar un enlace de pago para tu cliente todavía está en camino.", "ejemplo": {"persona": "Quiero cobrar con un enlace de pago.", "zymplo": "Eso está en camino. Hoy puedo anotar lo que te deben y, cuando paguen, el pago."}},
     "sinNota": { "p": "¿Hay que instalar algo para empezar?", "r": "La primera consulta se hace por WhatsApp. Después depende de la herramienta." }
   },
   "pt": {
@@ -21,6 +22,7 @@
     "camino": "A caminho",
     "mensaje": "Mensagem:",
     "respuesta": "Zymplo",
+    "enlaceEnCamino": {"titulo": "Cobrança por link", "texto": "Gerar um link de pagamento para o seu cliente ainda está a caminho.", "ejemplo": {"persona": "Quero cobrar com um link de pagamento.", "zymplo": "Isso está a caminho. Hoje eu anoto o que te devem e, quando pagarem, o pagamento."}},
     "sinNota": { "p": "Precisa instalar algo para começar?", "r": "A primeira consulta é pelo WhatsApp. Depois depende da ferramenta." }
   },
   "en": {
@@ -33,6 +35,7 @@
     "camino": "On the way",
     "mensaje": "Message:",
     "respuesta": "Zymplo",
+    "enlaceEnCamino": {"titulo": "Payment links", "texto": "Creating a payment link for your customer is still on the way.", "ejemplo": {"persona": "I want to get paid with a payment link.", "zymplo": "That is on the way. Today I can note what you are owed and, once they pay, the payment."}},
     "sinNota": { "p": "Do I have to install anything to start?", "r": "Your first question goes on WhatsApp. After that it depends on the tool." }
   }
 }

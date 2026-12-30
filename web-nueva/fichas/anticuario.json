@@ -4,7 +4,7 @@
   "es": {
    "persona": "quien tiene un anticuario",
    "titulo": "Recuerda cuánto pagaste por cada pieza antes de venderla",
-   "bajada": "Para anticuarios: compras con su foto de comprobante, clientes, señas y recibos guardados en tu WhatsApp.",
+   "bajada": "Para anticuarios: compras anotadas desde la foto del comprobante, clientes, señas y recibos, en tu WhatsApp.",
    "dolores": [
     {
      "titulo": "La pieza lleva años y no recuerdas su costo",
@@ -23,7 +23,7 @@
     {
      "funcion": "compras",
      "titulo": "El costo de cada pieza",
-     "texto": "Anota la compra en el momento, también con foto del comprobante.",
+     "texto": "Anota la compra en el momento, también desde la foto del comprobante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota que compré una lámpara de bronce en el remate",
@@ -70,8 +70,8 @@
      "texto": "Crea un cobro por Pix o enlace según tu país y la cuenta conectada, y compártelo tú.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Arma el cobro del espejo para Víctor",
-      "zymplo": "Cobro creado con el importe que me dijiste. Compártelo con Víctor."
+      "persona": "Arma el cobro del espejo para Ulises",
+      "zymplo": "Cobro creado con el importe que me dijiste. Compártelo con Ulises."
      },
      "estado": "hoy"
     },
@@ -120,7 +120,7 @@
   "pt": {
    "persona": "quem tem um antiquário",
    "titulo": "Lembre quanto pagou em cada peça antes de vender",
-   "bajada": "Pra antiquários: compras com foto do comprovante, clientes, sinais e recibos guardados no seu WhatsApp.",
+   "bajada": "Pra antiquários: compras anotadas a partir da foto do comprovante, clientes, sinais e recibos, no seu WhatsApp.",
    "dolores": [
     {
      "titulo": "A peça está há anos e o custo sumiu",
@@ -139,7 +139,7 @@
     {
      "funcion": "compras",
      "titulo": "O custo de cada peça",
-     "texto": "Anote a compra na hora, também com foto do comprovante.",
+     "texto": "Anote a compra na hora, também a partir da foto do comprovante.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Anota que comprei um abajur de bronze no leilão",
@@ -236,7 +236,7 @@
   "en": {
    "persona": "an antique dealer",
    "titulo": "Remember what you paid for each piece before you sell it",
-   "bajada": "For antique dealers: purchases with slip photos, clients, deposits and receipts kept on your WhatsApp.",
+   "bajada": "For antique dealers: purchases logged from a photo of the slip, plus clients, deposits and receipts, on your WhatsApp.",
    "dolores": [
     {
      "titulo": "The piece sat for years and its cost is gone",
@@ -255,7 +255,7 @@
     {
      "funcion": "compras",
      "titulo": "The cost of each piece",
-     "texto": "Log the purchase on the spot, with a photo of the slip too.",
+     "texto": "Log the purchase on the spot, or from a photo of the slip.",
      "herramienta": "Zymplo",
      "ejemplo": {
       "persona": "Note that I bought a bronze lamp at auction",
@@ -302,8 +302,8 @@
      "texto": "Create a Pix or payment link, depending on your country and connected account, and share it.",
      "herramienta": "Zymplo",
      "ejemplo": {
-      "persona": "Set up the mirror charge for Victor",
-      "zymplo": "Charge created with the amount you told me. Share it with Victor."
+      "persona": "Set up the mirror charge for Ulises",
+      "zymplo": "Charge created with the amount you told me. Share it with Ulises."
      },
      "estado": "hoy"
     },
@@ -362,7 +362,7 @@
   ],
   "resuelve": [
    {
-    "texto": "Anotá la compra en el momento, también con foto del comprobante.",
+    "texto": "Anotá la compra en el momento, también desde la foto del comprobante.",
     "ejemplo": {
      "persona": "Anotá que compré una lámpara de bronce en el remate"
     }
@@ -382,8 +382,8 @@
    {
     "texto": "Creá un cobro por Pix o enlace según tu país y la cuenta conectada, y compartilo vos.",
     "ejemplo": {
-     "persona": "Armá el cobro del espejo para Víctor",
-     "zymplo": "Cobro creado con el importe que me dijiste. Compartilo con Víctor."
+     "persona": "Armá el cobro del espejo para Ulises",
+     "zymplo": "Cobro creado con el importe que me dijiste. Compartilo con Ulises."
     }
    },
    {

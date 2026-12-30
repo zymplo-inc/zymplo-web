@@ -134,7 +134,7 @@
     },
     {
      "p": "¿Le manda la cuenta al cliente solo?",
-     "r": "No. Tú decides cuándo escribirle o generar el cobro."
+     "r": "No. Tú decides cuándo escribirle para cobrar."
     }
    ],
    "cta": "Pasa tu libreta de fiado a WhatsApp"
@@ -448,7 +448,7 @@
     "r": "No hay plan de cuotas. Anotás lo que se debe y marcás lo que va pagando."
    },
    {
-    "r": "No. Vos decidís cuándo escribirle o generar el cobro."
+    "r": "No. Vos decidís cuándo escribirle para cobrar."
    }
   ],
   "cta": "Pasá tu libreta de fiado a WhatsApp"
