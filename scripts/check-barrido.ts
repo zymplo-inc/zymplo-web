@@ -7,6 +7,8 @@
  *      servicio, y su campo de teléfono tiene un patrón que el navegador acepta y que frena lo que no es un número.
  *   4. Los términos en español no dicen «forever free».
  *   5. Ni la página de cumplimiento ni otro archivo de texto publicado anuncia lo que todavía no está («Portugal, pronto»).
+ *   6. Las páginas de vuelta del pago existen en es, pt y en, con noindex y su texto exacto; las del cliente de
+ *      un negocio no llevan ningún enlace y las demás tienen el botón a WhatsApp.
  *
  * Si cambia un texto del ingreso, cambia también en `INGRESO`: la tabla está escrita acá a propósito, porque
  * leerla del mismo componente daría por bueno un texto puesto en el idioma equivocado.
@@ -160,6 +162,61 @@ for (const ruta of todos.filter((r) => /\.(html|md|txt|js|json|xml|webmanifest)$
   if (ANUNCIO.test(readFileSync(join(DIST, ruta), 'utf8')))
     problemas.push(`${ruta}: anuncia lo que todavía no está`);
 
+// 6 · las páginas a las que vuelve quien paga o cancela: las arma el asistente de zymplo (payments/vuelta.py)
+// Lo que puede decir cada una, entero. Si cambia un texto de la página, cambia también acá.
+const VUELTAS = {
+  es: {
+    prefijo: '',
+    paginas: [
+      ['listo', 'Paso de pago completado', 'Te confirmamos por WhatsApp apenas se apruebe el pago. Si la confirmación no llega, conviene escribir por WhatsApp antes de volver a pagar.', 'Volver a WhatsApp'],
+      ['cancelado', 'El pago no se completó', 'Para intentarlo de nuevo, basta con pedir otro enlace por WhatsApp.', 'Volver a WhatsApp'],
+      ['desde-app/listo', 'Paso de pago completado', 'El estado de tu plan se ve en la app de Zymplo. Ante cualquier duda, conviene escribir por WhatsApp antes de volver a pagar.', 'Volver a WhatsApp'],
+      ['cobro/listo', 'Paso de pago completado', 'Quien te envió el cobro puede confirmar si el pago entró. Ante cualquier duda, conviene consultarle antes de volver a pagar.', ''],
+      ['cobro/cancelado', 'El pago no se completó', 'Para intentarlo de nuevo, conviene pedirle el enlace a quien te envió el cobro.', ''],
+    ],
+  },
+  pt: {
+    prefijo: 'pt/',
+    paginas: [
+      ['listo', 'Etapa de pagamento concluída', 'Assim que o pagamento for aprovado, a gente confirma pelo WhatsApp. Se a confirmação não chegar, fale com a gente pelo WhatsApp antes de pagar de novo.', 'Voltar para o WhatsApp'],
+      ['cancelado', 'O pagamento não foi concluído', 'Para tentar de novo, é só pedir outro link pelo WhatsApp.', 'Voltar para o WhatsApp'],
+      ['desde-app/listo', 'Etapa de pagamento concluída', 'O status do seu plano aparece no app da Zymplo. Em caso de dúvida, fale com a gente pelo WhatsApp antes de pagar de novo.', 'Voltar para o WhatsApp'],
+      ['cobro/listo', 'Etapa de pagamento concluída', 'Quem enviou a cobrança pode confirmar se o pagamento entrou. Em caso de dúvida, fale com essa pessoa antes de pagar de novo.', ''],
+      ['cobro/cancelado', 'O pagamento não foi concluído', 'Para tentar de novo, peça o link para quem enviou a cobrança.', ''],
+    ],
+  },
+  en: {
+    prefijo: 'en/',
+    paginas: [
+      ['listo', 'Payment step completed', "We'll confirm on WhatsApp as soon as the payment is approved. If the confirmation doesn't arrive, message us on WhatsApp before paying again.", 'Back to WhatsApp'],
+      ['cancelado', "The payment wasn't completed", 'To try again, just ask for a new link on WhatsApp.', 'Back to WhatsApp'],
+      ['desde-app/listo', 'Payment step completed', 'Your plan status shows in the Zymplo app. If in doubt, message us on WhatsApp before paying again.', 'Back to WhatsApp'],
+      ['cobro/listo', 'Payment step completed', 'Whoever sent you the charge can confirm whether the payment came through. If in doubt, check with them before paying again.', ''],
+      ['cobro/cancelado', "The payment wasn't completed", 'To try again, ask whoever sent you the charge for the link.', ''],
+    ],
+  },
+} as const;
+let vueltas = 0;
+let esperadas = 0;
+for (const [idioma, { prefijo, paginas }] of Object.entries(VUELTAS))
+  for (const [pagina, encabezado, texto, boton] of paginas) {
+    esperadas++;
+    const ruta = `${prefijo}pago/${pagina}`;
+    const html = leer(`${ruta}/index.html`);
+    if (!html) continue;
+    vueltas++;
+    if (idiomaDe(html) !== idioma) problemas.push(`${ruta}: lang «${idiomaDe(html)}», esperaba «${idioma}»`);
+    if (!/<meta name="robots" content="noindex/.test(html)) problemas.push(`${ruta}: falta noindex`);
+    // Todo lo que se ve, entero: una promesa de más o el texto de otra página no pasan.
+    const visible = limpio(
+      (html.match(/<body\b[^>]*>([\s\S]*)<\/body>/i)?.[1] ?? '').replace(/<[^>]*>/g, ' '),
+    );
+    const va = limpio([encabezado, texto, boton].join(' '));
+    if (visible !== va) problemas.push(`${ruta}: dice «${visible}», esperaba «${va}»`);
+    if (boton ? !/<a href="https:\/\/wa\.me\/\d+"/.test(html) : /wa\.me|<a\b/i.test(html))
+      problemas.push(boton ? `${ruta}: no tiene el botón para volver a WhatsApp` : `${ruta}: lleva a quien paga a un negocio hacia otro lado`);
+  }
+
 if (enEspanol === 0 || cumplimiento.length === 0) noPude('no encontré términos en español o páginas de cumplimiento');
 
 if (problemas.length) {
@@ -167,4 +224,4 @@ if (problemas.length) {
   for (const p of problemas.slice(0, 20)) console.error(`   ${p}`);
   process.exit(1);
 }
-console.log(`✅ check-barrido: 0 archivos internos publicados · ${enlaces}/${LEGAL_COUNTRY_SLUGS.length} términos enlazan a sus planes · ingreso en es, pt y en · ${enEspanol} términos en español y ${cumplimiento.length} páginas de cumplimiento miradas`);
+console.log(`✅ check-barrido: 0 archivos internos publicados · ${enlaces}/${LEGAL_COUNTRY_SLUGS.length} términos enlazan a sus planes · ingreso en es, pt y en · ${enEspanol} términos en español y ${cumplimiento.length} páginas de cumplimiento miradas · ${vueltas}/${esperadas} páginas de vuelta del pago`);
