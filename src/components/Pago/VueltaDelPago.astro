@@ -1,13 +1,17 @@
 ---
 /**
- * La página a la que vuelve la persona después de pagar o cancelar, una sola para los tres idiomas.
- * Rutas: /pago/listo/ y /pago/cancelado/ (es), con /pt/ y /en/ delante. El asistente las arma en
- * zymplo-langgraph/src/integrations/payments/vuelta.py: si cambian acá, cambian allá.
+ * La página a la que vuelve la persona después de pagar o cancelar, una sola para los tres idiomas. El asistente
+ * las arma en zymplo-langgraph/src/integrations/payments/vuelta.py: si cambian acá, cambian allá.
+ *   listo · cancelado           /pago/listo/ · /pago/cancelado/          el plan pedido por WhatsApp
+ *   app                         /pago/desde-app/listo/                     el plan pedido desde la app
+ *   cobro · cobroCancelado      /pago/cobro/listo/ · /pago/cobro/cancelado/  el cliente de un negocio
+ * (con /pt/ y /en/ delante). Cada texto promete sólo lo que pasa: sólo «listo» recibe un mensaje nuestro, y al
+ * cliente de un negocio se lo manda a quien le cobró, sin botón a Zymplo.
  * Volver del proveedor no prueba que el cobro se aprobó: el texto no lo afirma.
  */
 import { waNumberFor } from '@data/countries';
 
-export interface Props { idioma: 'es' | 'pt' | 'en'; resultado: 'listo' | 'cancelado' }
+export interface Props { idioma: 'es' | 'pt' | 'en'; resultado: 'listo' | 'cancelado' | 'app' | 'cobro' | 'cobroCancelado' }
 const { idioma, resultado } = Astro.props;
 
 const TEXTOS = {
@@ -15,38 +19,76 @@ const TEXTOS = {
     lang: 'es', boton: 'Volver a WhatsApp',
     listo: {
       titulo: 'Paso de pago completado',
-      texto: 'Te confirmamos por WhatsApp apenas se apruebe el pago. No hace falta pagar de nuevo.',
+      texto: 'Te confirmamos por WhatsApp apenas se apruebe el pago. Si la confirmación no llega, conviene escribir por WhatsApp antes de volver a pagar.',
     },
     cancelado: {
       titulo: 'El pago no se completó',
       texto: 'Para intentarlo de nuevo, basta con pedir otro enlace por WhatsApp.',
+    },
+    app: {
+      titulo: 'Paso de pago completado',
+      texto: 'El estado de tu plan se ve en la app de Zymplo. Ante cualquier duda, conviene escribir por WhatsApp antes de volver a pagar.',
+    },
+    cobro: {
+      titulo: 'Paso de pago completado',
+      texto: 'Quien te envió el cobro puede confirmar si el pago entró. Ante cualquier duda, conviene consultarle antes de volver a pagar.',
+    },
+    cobroCancelado: {
+      titulo: 'El pago no se completó',
+      texto: 'Para intentarlo de nuevo, conviene pedirle el enlace a quien te envió el cobro.',
     },
   },
   pt: {
     lang: 'pt-BR', boton: 'Voltar para o WhatsApp',
     listo: {
       titulo: 'Etapa de pagamento concluída',
-      texto: 'Assim que o pagamento for aprovado, a gente confirma pelo WhatsApp. Não precisa pagar de novo.',
+      texto: 'Assim que o pagamento for aprovado, a gente confirma pelo WhatsApp. Se a confirmação não chegar, fale com a gente pelo WhatsApp antes de pagar de novo.',
     },
     cancelado: {
       titulo: 'O pagamento não foi concluído',
       texto: 'Para tentar de novo, é só pedir outro link pelo WhatsApp.',
+    },
+    app: {
+      titulo: 'Etapa de pagamento concluída',
+      texto: 'O status do seu plano aparece no app da Zymplo. Em caso de dúvida, fale com a gente pelo WhatsApp antes de pagar de novo.',
+    },
+    cobro: {
+      titulo: 'Etapa de pagamento concluída',
+      texto: 'Quem enviou a cobrança pode confirmar se o pagamento entrou. Em caso de dúvida, fale com essa pessoa antes de pagar de novo.',
+    },
+    cobroCancelado: {
+      titulo: 'O pagamento não foi concluído',
+      texto: 'Para tentar de novo, peça o link para quem enviou a cobrança.',
     },
   },
   en: {
     lang: 'en', boton: 'Back to WhatsApp',
     listo: {
       titulo: 'Payment step completed',
-      texto: "We'll confirm on WhatsApp as soon as the payment is approved. No need to pay again.",
+      texto: "We'll confirm on WhatsApp as soon as the payment is approved. If the confirmation doesn't arrive, message us on WhatsApp before paying again.",
     },
     cancelado: {
       titulo: "The payment wasn't completed",
       texto: 'To try again, just ask for a new link on WhatsApp.',
     },
+    app: {
+      titulo: 'Payment step completed',
+      texto: 'Your plan status shows in the Zymplo app. If in doubt, message us on WhatsApp before paying again.',
+    },
+    cobro: {
+      titulo: 'Payment step completed',
+      texto: 'Whoever sent you the charge can confirm whether the payment came through. If in doubt, check with them before paying again.',
+    },
+    cobroCancelado: {
+      titulo: "The payment wasn't completed",
+      texto: 'To try again, ask whoever sent you the charge for the link.',
+    },
   },
 };
 const t = TEXTOS[idioma];
 const { titulo, texto } = t[resultado];
+// El cliente de un negocio no le escribe a Zymplo.
+const conBoton = resultado !== 'cobro' && resultado !== 'cobroCancelado';
 // El portugués escribe al número de Brasil; el español y el inglés, al global.
 const whatsapp = `https://wa.me/${waNumberFor(idioma === 'pt' ? 'br' : undefined)}`;
 ---
@@ -70,6 +112,7 @@ const whatsapp = `https://wa.me/${waNumberFor(idioma === 'pt' ? 'br' : undefined
     img { width: 56px; height: 56px; margin: 0 auto 16px; display: block; }
     h1 { font-family: Sora, system-ui, sans-serif; font-weight: 700; font-size: 24px; margin: 0 0 12px; }
     p { color: #475569; line-height: 1.55; margin: 0 0 24px; }
+    p:last-child { margin-bottom: 0; }
     a { display: block; background: #0F766E; color: #fff; padding: 14px; border-radius: 10px; font-weight: 600; text-decoration: none; }
     @media (prefers-color-scheme: dark) {
       body { background: #0F0F0F; color: #E8E8E8; }
@@ -84,7 +127,7 @@ const whatsapp = `https://wa.me/${waNumberFor(idioma === 'pt' ? 'br' : undefined
     <img src="/brand/isotipo.svg" alt="Zymplo">
     <h1>{titulo}</h1>
     <p>{texto}</p>
-    <a href={whatsapp}>{t.boton}</a>
+    {conBoton && <a href={whatsapp}>{t.boton}</a>}
   </main>
 </body>
 </html>

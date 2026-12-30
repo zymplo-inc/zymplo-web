@@ -35,4 +35,7 @@ probar "enlace a /precios/ desde privacidad" 1 "sed -i 's#</body>#<a href=\"http
 probar "vuelve «free forever» en español" 1 "sed -i 's/gratis para siempre/free forever/' py/legal/terms/index.html"
 probar "vuelve «próximamente Portugal»" 1 "sed -i 's/13 países\\./13 países, próximamente Portugal./' legal/compliance/index.html"
 probar "el anuncio vuelve en AGENTS.md" 1 "echo '13 countries · Portugal coming soon' >> AGENTS.md"
+probar "la vuelta promete de más" 1 "sed -i 's/Assim que o pagamento for aprovado, a gente confirma pelo WhatsApp/Seu plano já está ativo/' pt/pago/listo/index.html"
+probar "falta la vuelta del cliente de un negocio" 1 "rm en/pago/cobro/cancelado/index.html"
+probar "el cliente de un negocio recibe el botón a Zymplo" 1 "sed -i 's#</main>#<a href=\"https://wa.me/1\">x</a></main>#' pago/cobro/cancelado/index.html"
 exit $mal
