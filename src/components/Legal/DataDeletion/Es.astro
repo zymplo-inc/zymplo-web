@@ -24,7 +24,7 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 //     (0 REFERENCES en la migración) → no hay cascada. Por eso la página dice
 //     en voz alta que ese borrado se pide por correo y se hace a mano.
 // 30-dic-2026: la página no promete plazo de borrado ni años de conservación; lo
-// guardado por obligación legal cita LGPD (Ley 13.709) art. 16, I. Los mismos
+// guardado dice «según la ley de tu país» y nombra LGPD art. 16, I para Brasil. Los mismos
 // hechos van en Pt.astro, En.astro y la sección 7 de Privacy.
 export const meta = {
   title: 'Borrado de datos · Zymplo',
@@ -87,7 +87,7 @@ const { base } = Astro.props;
   <p><span class="step-num">1</span> Escribinos a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> con el asunto <strong>"Borrado de datos"</strong>.</p>
   <p><span class="step-num">2</span> Decinos qué querés borrar: todo, o sólo lo de Instagram o Facebook.</p>
   <p><span class="step-num">3</span> Sumá tu número de WhatsApp de Zymplo y, si aplica, tu usuario de Instagram o el nombre de tu página de Facebook.</p>
-  <p>Borramos la conexión (identificador, nombre público, permisos y llave de acceso) y los mensajes que llegaron por ese canal.</p>
+  <p>Cuando ejecutamos el pedido, a mano, borramos la conexión (identificador, nombre público, permisos y llave de acceso) y los mensajes que llegaron por ese canal.</p>
 </div>
 
 <h3>Camino 2 · Desde la app (pide el borrado de tu cuenta Zymplo)</h3>
@@ -96,7 +96,7 @@ const { base } = Astro.props;
   <p><span class="step-num">2</span> En <strong>Tu cuenta</strong>, tocá <strong>Eliminar cuenta</strong> y confirmá.</p>
 </div>
 <div class="box-warning">
-  <strong>Ojo:</strong> hoy el borrado desde la app no alcanza a la conexión con Instagram o Facebook ni a los mensajes que llegaron por ahí. Para borrar eso, pedilo por correo (camino 1): lo hacemos a mano y te lo confirmamos.
+  <strong>Ojo:</strong> hoy el borrado desde la app no alcanza a la conexión con Instagram o Facebook ni a los mensajes que llegaron por ahí. Para borrar eso, pedilo por correo (camino 1): lo hacemos a mano. Para saber en qué está el pedido, escribí a privacy@zymplo.com.
 </div>
 
 <h3>Además · cortá el acceso desde Meta</h3>
@@ -108,14 +108,14 @@ const { base } = Astro.props;
 
 <h2>En cuánto tiempo</h2>
 <ul>
-  <li>Si pedís borrar tus datos (desde la app o a privacy@zymplo.com), el pedido queda registrado y, cuando el borrado esté hecho, te lo confirmamos por escrito. No prometemos un plazo.</li>
-  <li>El borrado automático no garantiza que se quiten las copias de audios y fotos que haya en nuestros servidores; para pedirlo, escribinos a privacy@zymplo.com.</li>
+  <li>Si pedís borrar tus datos desde la app o por WhatsApp, el pedido queda registrado; si lo pedís a privacy@zymplo.com, se atiende a mano. Registrado todavía no es borrado y no prometemos un plazo. Para saber en qué está el pedido, escribí a privacy@zymplo.com.</li>
+  <li>Al ejecutar el pedido no se garantiza que se quiten las copias de audios y fotos que haya en nuestros servidores; para pedirlo, escribinos a privacy@zymplo.com.</li>
   <li>El pedido de borrado no asegura que un plan pago quede cancelado: para cancelarlo, escribí a <a href="mailto:support@zymplo.com">support@zymplo.com</a>.</li>
 </ul>
 
 <h2>Qué queda guardado, y por cuánto</h2>
 <ul>
-  <li><strong>Facturas, notas fiscales (NFS-e en Brasil) y registros financieros:</strong> se conservan porque la ley obliga a guardarlos (LGPD, Ley 13.709, art. 16, I). El pedido de borrado no los elimina.</li>
+  <li><strong>Facturas, notas fiscales (NFS-e en Brasil) y registros financieros:</strong> se conservan según la ley de tu país (en Brasil, la LGPD, Ley 13.709, art. 16, I, lo permite). El pedido de borrado no los elimina.</li>
 </ul>
 
 <div class="box-warning">
