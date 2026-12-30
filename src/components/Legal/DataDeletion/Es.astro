@@ -23,15 +23,14 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 //     → 1 resultado y es un comentario · y la tabla no tiene FK a empresas
 //     (0 REFERENCES en la migración) → no hay cascada. Por eso la página dice
 //     en voz alta que ese borrado se pide por correo y se hace a mano.
-// Plazos: los de la sección 7 de src/components/Legal/Privacy/Es.astro (borrado o
-// anonimización en hasta 15 días · NFS-e 5 años, por ley). 2-nov-2026: se quitaron
-// los plazos automáticos (30 días, 90 días, backups 30 días) porque ningún código
-// los ejecuta.
+// 30-dic-2026: la página no promete plazo de borrado ni años de conservación; lo
+// guardado por obligación legal cita LGPD (Ley 13.709) art. 16, I. Los mismos
+// hechos van en Pt.astro, En.astro y la sección 7 de Privacy.
 export const meta = {
   title: 'Borrado de datos · Zymplo',
   description:
     'Cómo pedir que Zymplo borre tus datos, incluidos los que llegan desde Instagram y Facebook.',
-  lastUpdated: '2026-11-02',
+  lastUpdated: '2026-12-30',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -91,7 +90,7 @@ const { base } = Astro.props;
   <p>Borramos la conexión (identificador, nombre público, permisos y llave de acceso) y los mensajes que llegaron por ese canal.</p>
 </div>
 
-<h3>Camino 2 · Desde la app (borra tu cuenta Zymplo)</h3>
+<h3>Camino 2 · Desde la app (pide el borrado de tu cuenta Zymplo)</h3>
 <div class="step">
   <p><span class="step-num">1</span> Abrí la app Zymplo, entrá a <strong>Negocio</strong> y tocá <strong>Tus datos</strong>.</p>
   <p><span class="step-num">2</span> En <strong>Tu cuenta</strong>, tocá <strong>Eliminar cuenta</strong> y confirmá.</p>
@@ -109,13 +108,14 @@ const { base } = Astro.props;
 
 <h2>En cuánto tiempo</h2>
 <ul>
-  <li>Si pedís borrar tus datos (desde la app o a privacy@zymplo.com), los borramos o anonimizamos en hasta <strong>15 días</strong>, salvo lo que la ley obliga a guardar.</li>
-  <li>Si pedís borrar tus datos, también borramos las copias de audios y fotos que haya en nuestros servidores.</li>
+  <li>Si pedís borrar tus datos (desde la app o a privacy@zymplo.com), el pedido queda registrado y, cuando el borrado esté hecho, te lo confirmamos por escrito. No prometemos un plazo.</li>
+  <li>El borrado automático no garantiza que se quiten las copias de audios y fotos que haya en nuestros servidores; para pedirlo, escribinos a privacy@zymplo.com.</li>
+  <li>El pedido de borrado no asegura que un plan pago quede cancelado: para cancelarlo, escribí a <a href="mailto:support@zymplo.com">support@zymplo.com</a>.</li>
 </ul>
 
 <h2>Qué queda guardado, y por cuánto</h2>
 <ul>
-  <li><strong>Notas fiscales (NFS-e) emitidas en Brasil:</strong> 5 años, por ley. No podemos borrarlas. Quedan atadas a un identificador anónimo.</li>
+  <li><strong>Facturas, notas fiscales (NFS-e en Brasil) y registros financieros:</strong> se conservan porque la ley obliga a guardarlos (LGPD, Ley 13.709, art. 16, I). El pedido de borrado no los elimina.</li>
 </ul>
 
 <div class="box-warning">

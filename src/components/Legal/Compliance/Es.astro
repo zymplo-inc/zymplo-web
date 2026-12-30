@@ -4,7 +4,7 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 export const meta = {
   title: 'Cumplimiento normativo · Zymplo',
   description: 'Las leyes de protección de datos y de facturación que Zymplo usa como referencia en cada país donde opera.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2026-12-30',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -76,17 +76,17 @@ const { base } = Astro.props;
 <ul>
   <li>Acceder a sus datos · pedirnos copia</li>
   <li>Corregir datos incorrectos</li>
-  <li>Borrar su cuenta y datos asociados (<a href={`${base}/legal/delete-account/`}>/legal/delete-account/</a>)</li>
+  <li>Pedir el borrado de su cuenta y datos asociados (<a href={`${base}/legal/delete-account/`}>/legal/delete-account/</a>)</li>
   <li>Portabilidad · exportar en JSON</li>
   <li>Oponerse a usos no esenciales</li>
   <li>Revocar consentimiento sin afectar tratamientos previos</li>
 </ul>
-<p>Ejercé tus derechos: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> · respondemos en hasta 15 días. Si pedís borrar tus datos, los borramos o anonimizamos en hasta 15 días, salvo lo que la ley obliga a guardar (notas fiscales: 5 años).</p>
+<p>Ejercé tus derechos: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>. Si pedís borrar tus datos, el pedido queda registrado y te confirmamos por escrito cuando esté hecho. Según el dato, se borra o se anonimiza; las facturas y los registros financieros se conservan por obligación legal (LGPD, Ley 13.709, art. 16, I). El pedido no asegura que un plan pago quede cancelado: escribí a <a href="mailto:support@zymplo.com">support@zymplo.com</a>.</p>
 
 <h2>6. Notificación de brechas</h2>
 <p>Si un incidente de seguridad puede afectar datos personales:</p>
 <ul>
-  <li>Avisamos a la autoridad reguladora dentro del plazo legal de cada país (en Brasil, 3 días hábiles: Res. CD/ANPD n.º 15/2024).</li>
+  <li>Avisamos a la autoridad reguladora dentro del plazo legal de cada país (en Brasil, 3 días hábiles: Res. CD/ANPD n.º 15/2024, arts. 6º y 9º).</li>
   <li>Avisamos a los usuarios afectados por WhatsApp y email cuando aplique.</li>
 </ul>
 

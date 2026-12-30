@@ -4,7 +4,7 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 export const meta = {
   title: 'Regulatory Compliance · Zymplo',
   description: 'The data protection and invoicing laws Zymplo uses as reference in each country where it operates.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2026-12-30',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -76,17 +76,17 @@ const { base } = Astro.props;
 <ul>
   <li>Access their data · request a copy</li>
   <li>Correct inaccurate data</li>
-  <li>Delete their account and associated data (<a href={`${base}/legal/delete-account/`}>/legal/delete-account/</a>)</li>
+  <li>Ask for their account and associated data to be deleted (<a href={`${base}/legal/delete-account/`}>/legal/delete-account/</a>)</li>
   <li>Portability · export in JSON</li>
   <li>Object to non-essential uses</li>
   <li>Withdraw consent without affecting prior processing</li>
 </ul>
-<p>Exercise your rights: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> · we respond within 15 days. If you ask us to delete your data, we delete or anonymize it within 15 days, except for what the law requires us to keep (tax receipts: 5 years).</p>
+<p>Exercise your rights: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>. If you ask us to delete your data, the request is recorded and we confirm it to you in writing once it is done. Depending on the data, it is deleted or anonymized; invoices and financial records are kept by legal obligation (LGPD, Law 13.709, art. 16, I). The request does not ensure that a paid plan is cancelled: write to <a href="mailto:support@zymplo.com">support@zymplo.com</a>.</p>
 
 <h2>6. Breach notification</h2>
 <p>If a security incident may affect personal data:</p>
 <ul>
-  <li>We notify the regulatory authority within the legal timeframe of each country (in Brazil, 3 business days: Res. CD/ANPD No. 15/2024).</li>
+  <li>We notify the regulatory authority within the legal timeframe of each country (in Brazil, 3 business days: Res. CD/ANPD No. 15/2024, arts. 6 and 9).</li>
   <li>We notify affected users via WhatsApp and email where applicable.</li>
 </ul>
 
