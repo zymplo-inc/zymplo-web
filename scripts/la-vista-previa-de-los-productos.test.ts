@@ -6,7 +6,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import sharp from 'sharp';
-import { ALTO, ANCHO, ANCHO_EN_MINIATURA, FONDO, LETRA, PRODUCTOS, TAMANOS_DE_LETRA } from './vista-previa';
+import { ALTO, ANCHO, ANCHO_EN_MINIATURA, FONDO, LETRA, PRODUCTOS, TAMANOS_DE_LETRA, letras, type Carpeta } from './vista-previa';
 import { PAISES_DE_VOS } from './voseo-de-las-paginas';
 
 const DIST = join(process.cwd(), 'dist');
@@ -23,6 +23,79 @@ const ogImagen = (rel: string) => {
 };
 /** `https://py.zymplo.com/zybiz/x.png?h` → `dist/py/zybiz/x.png`. */
 const archivoDeUrl = (u: URL) => join(DIST, u.hostname === 'zymplo.com' ? '' : u.hostname.split('.')[0], u.pathname);
+
+/** Los títulos del dibujo aprobado (Figma, archivo 3, página 278:974), escritos acá a propósito: no se leen del código. */
+const DIBUJO: Record<string, Partial<Record<Carpeta, string>>> = {
+  'zymplo/': { es: 'Organiza tu trabajo', 'voseo/es': 'Organizá tu trabajo', pt: 'Organize seu trabalho', en: 'Organize your work' },
+  'zybiz/': { es: 'Ventas, compras y stock', pt: 'Vendas, compras e estoque', en: 'Sales, purchases and stock' },
+  'zychat/': { es: 'Tus chats, en equipo', pt: 'Suas conversas, em equipe', en: 'Your chats, as a team' },
+  'zycall/': { es: 'Atiende y llama en equipo', pt: 'Atenda e faça chamadas', en: 'Handle calls with your team' },
+  'zymap/': { es: 'Vehículos y alertas', pt: 'Veículos e alertas', en: 'Vehicles and alerts' },
+};
+
+// Va primera: si algo ya cargó el TTF en este proceso, `sharp` lo encuentra aunque el código apunte a otro lado.
+test('la letra con la que se dibuja es Sora Bold: una frase conocida mide lo que mide en Sora', async () => {
+  const { width } = await letras('conversaciones', 70);
+  assert.ok(Math.abs(width - 567) <= 3, `«conversaciones» a 70 px mide ${width} px y en Sora Bold mide 567: se está usando otra letra`);
+});
+
+test('los 16 títulos son los del dibujo, palabra por palabra', () => {
+  const dichos = Object.fromEntries(
+    Object.entries(PRODUCTOS).map(([x, p]) => [x, Object.fromEntries(Object.entries(p.titulo).map(([c, l]) => [c, l!.join(' ')]))]),
+  );
+  assert.deepEqual(dichos, DIBUJO);
+  assert.equal(Object.values(DIBUJO).flatMap((t) => Object.values(t)).length, 16);
+});
+
+test('en las 16 imágenes publicadas el título está dibujado en Sora Bold a 100 px', async () => {
+  let medidas = 0;
+  for (const [x, titulos] of Object.entries(DIBUJO)) {
+    for (const carpeta of Object.keys(titulos) as Carpeta[]) {
+      const rel = carpeta === 'voseo/es' ? `py/${x}` : carpeta === 'es' ? x : `${carpeta}/${x}`;
+      // El 100 va escrito: cambiar la constante o el tamaño con que se dibuja tiene que dar rojo.
+      const texto = await sharp({
+        text: { text: `<span foreground="#FFFFFF">${PRODUCTOS[x].titulo[carpeta]!.join('\n')}</span>`, font: 'Sora Bold 100', fontfile: join(process.cwd(), 'scripts/fuentes/Sora-Bold.ttf'), rgba: true, dpi: 72, align: 'centre' },
+      })
+        .png()
+        .toBuffer({ resolveWithObject: true });
+      const { width, height } = texto.info;
+      const esperado = await sharp({ create: { width, height, channels: 3, background: '#0F766E' } })
+        .composite([{ input: texto.data }])
+        .removeAlpha()
+        .raw()
+        .toBuffer();
+      const imagen = await sharp(archivoDeUrl(ogImagen(rel))).removeAlpha().raw().toBuffer();
+      const izquierda = Math.round((ANCHO - width) / 2);
+      let esta = false;
+      for (let arriba = 0; arriba <= ALTO - height && !esta; arriba++) {
+        let fila = 0;
+        while (fila < height) {
+          const desde = ((arriba + fila) * ANCHO + izquierda) * 3;
+          if (imagen.compare(esperado, fila * width * 3, (fila + 1) * width * 3, desde, desde + width * 3) !== 0) break;
+          fila++;
+        }
+        esta = fila === height;
+      }
+      assert.ok(esta, `${rel}: «${titulos[carpeta]}» no está dibujado en Sora Bold a 100 px`);
+      medidas++;
+    }
+  }
+  assert.equal(medidas, 16);
+});
+
+test('las páginas de producto de cada país dan la misma imagen en `twitter:image` que en `og:image`', () => {
+  let miradas = 0;
+  for (const pais of PAISES) {
+    for (const rel of pais ? PRODUCTO.map((x) => join(pais, x)) : LAS_15) {
+      const html = readFileSync(join(DIST, rel, 'index.html'), 'utf8');
+      const tw = [...html.matchAll(/<meta name="twitter:image" content="([^"]*)"/g)];
+      assert.equal(tw.length, 1, `${rel}: trae ${tw.length} twitter:image`);
+      assert.equal(tw[0][1], ogImagen(rel).href, rel);
+      miradas++;
+    }
+  }
+  assert.ok(miradas > 60, `sólo ${miradas} páginas`);
+});
 
 test('las 15 páginas apuntan a una imagen propia que existe en dist/, de 1200×630 y menos de 600 KB', async () => {
   assert.equal(LAS_15.length, 15);

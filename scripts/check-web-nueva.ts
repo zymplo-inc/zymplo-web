@@ -177,6 +177,7 @@ function etiquetasDelHtml(sinGuiones: string) {
       titulo: decodificar(/<title>([^<]*)<\/title>/.exec(sinGuiones)?.[1] ?? ''),
       locale: metas.find((a) => a.property === 'og:locale')?.content ?? '',
       imagen: metas.find((a) => a.property === 'og:image')?.content ?? '',
+      twImagen: metas.find((a) => a.name === 'twitter:image')?.content ?? '',
       descripcion: decodificar(metas.find((a) => a.name === 'description')?.content ?? ''),
       ogTitulo: decodificar(metas.find((a) => a.property === 'og:title')?.content ?? ''),
       ogDescripcion: decodificar(metas.find((a) => a.property === 'og:description')?.content ?? ''),
@@ -433,7 +434,7 @@ function comprobarImagenes(rel: string, html: string, pagina: Pagina, pais: stri
   const cargas = [flujoDelHtml(html).toString('utf8'), ...pagina.txt.map((n) => join(DIST, rel.replace(/index\.html$/, n))).filter(esArchivo).map((a) => readFileSync(a, 'utf8'))];
   const metas = [...html.replace(/<script\b[\s\S]*?<\/script>/g, '').matchAll(/<meta\b[^>]*>/g)].map((m) => atributos(m[0]));
   const producto = PRODUCTOS[pagina.x];
-  for (const [atributo, nombre, archivo] of [['property', 'og:image', producto ? VISTA_PREVIA : 'opengraph-image'], ['name', 'twitter:image', 'twitter-image']]) {
+  for (const [atributo, nombre, archivo] of [['property', 'og:image', producto ? VISTA_PREVIA : 'opengraph-image'], ['name', 'twitter:image', producto ? VISTA_PREVIA : 'twitter-image']]) {
     const esperada = `${anfitrion(pais)}/${pagina.x}${archivo}?`;
     const declaradas = [
       metas.filter((a) => a[atributo] === nombre).map((a) => a.content ?? ''),
@@ -518,7 +519,7 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
     idiomaEsperado = { ...idiomaEsperado, imagen: idiomaEsperado.imagen.replace(`${SITIO}/es/`, `${anfitrion(pais)}/`) };
     comprobarImagenes(rel, html, pagina, pais);
   }
-  // En las páginas de producto, `og:image` es la dibujada: la misma carpeta que la del export, otro archivo y su huella.
+  // En las páginas de producto, `og:image` y `twitter:image` son la dibujada: la misma carpeta que la del export, otro archivo y su huella.
   if (PRODUCTOS[pagina.x]) idiomaEsperado = { ...idiomaEsperado, imagen: direccionNueva(idiomaEsperado.imagen, deVos ? 'voseo/es' : idiomaFuente, pagina.x) };
   if (idiomaFuente === 'es') {
     const [si, no] = deVos ? [SLOGAN_DE_VOS, SLOGAN_DE_TU] : [SLOGAN_DE_TU, SLOGAN_DE_VOS];
@@ -532,6 +533,7 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
   for (const campo of ['lang', 'titulo', 'locale', 'imagen', 'descripcion', 'ogTitulo', 'ogDescripcion', 'twTitulo', 'twDescripcion'] as const) {
     if (dicho[campo] !== idiomaEsperado[campo]) anotar('2 · idioma de la página', `${rel}: ${campo} «${dicho[campo].slice(0, 50)}» y ${esPortada ? 'la portada de Astro' : `el export en ${idiomaFuente}`} dice «${idiomaEsperado[campo].slice(0, 50)}»`);
   }
+  if (PRODUCTOS[pagina.x] && dicho.twImagen !== idiomaEsperado.imagen) anotar('2 · idioma de la página', `${rel}: twitter:image «${dicho.twImagen}» y se espera la dibujada «${idiomaEsperado.imagen}»`);
   idiomasMirados++;
 
   // El grupo de alternates: completo, sin códigos repetidos, cada uno a su dirección y a un archivo que existe.

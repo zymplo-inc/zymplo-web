@@ -454,7 +454,7 @@ function reescribir(pg: Pagina, pais: string, de: string, nueva?: Identidad): st
   }
   const deVos = PAISES_DE_VOS.includes(pais) && pg.idioma === 'es';
   if (deVos) t = conImagenDelPais(t, pg, pais, de);
-  // En las páginas de producto, `og:image` es la imagen que se lee achicada (scripts/vista-previa.ts), no la de la exportación.
+  // En las páginas de producto, `og:image` y `twitter:image` son la imagen que se lee achicada (scripts/vista-previa.ts), no la de la exportación.
   t = conVistaPrevia(t, deVos ? 'voseo/es' : pg.idioma, pg.x);
   // La portada de un país conserva lo que Astro tenía: idioma regional, título, descripción y og:locale, en los mismos tres lugares.
   if (nueva && pg.identidad) {
