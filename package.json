@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "tsx scripts/escribir-redirects.ts && node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs scripts/el-eslogan-es-el-oficial.test.mjs && tsx --test scripts/el-subdominio-de-vos-manda.test.ts && tsx scripts/check-numeros-wa.ts && tsx scripts/check-i18n.ts && tsx scripts/check-entidades.ts && astro build && tsx scripts/poner-eslogan.ts && tsx scripts/check-seo.ts && tsx scripts/superponer-web-nueva.ts && tsx scripts/generar-rubros.ts && tsx scripts/check-web-nueva.ts && tsx scripts/agrupar-comercios.ts && tsx scripts/check-rubros.ts && tsx scripts/check-sin-paneles.ts && tsx scripts/check-pie.ts && tsx scripts/check-barrido.ts",
+    "build": "tsx scripts/escribir-redirects.ts && node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs scripts/el-eslogan-es-el-oficial.test.mjs && tsx --test scripts/el-subdominio-de-vos-manda.test.ts && tsx scripts/check-numeros-wa.ts && tsx scripts/check-i18n.ts && tsx scripts/check-entidades.ts && astro build && tsx scripts/poner-eslogan.ts && tsx scripts/check-seo.ts && tsx scripts/superponer-web-nueva.ts && tsx scripts/generar-rubros.ts && tsx scripts/check-web-nueva.ts && tsx scripts/agrupar-comercios.ts && tsx --test scripts/el-entrar-de-los-productos.test.ts && tsx scripts/entrar-de-productos.ts && tsx scripts/check-rubros.ts && tsx scripts/check-sin-paneles.ts && tsx scripts/check-pie.ts && tsx scripts/check-barrido.ts",
     "preview": "astro preview",
     "astro": "astro",
     "validate:content": "tsx scripts/validate-content.ts",
@@ -16,6 +16,7 @@
     "check:numeros": "tsx scripts/check-numeros-wa.ts",
     "check:i18n": "tsx scripts/check-i18n.ts",
     "check:numeros:arnes": "bash scripts/mutar-check-numeros.sh",
+    "test:entrar": "tsx --test scripts/el-entrar-de-los-productos.test.ts",
     "test:barrido": "bash scripts/romper-check-barrido.sh",
     "test:leyes": "node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs",
     "test:eslogan": "node --test scripts/el-eslogan-es-el-oficial.test.mjs",
