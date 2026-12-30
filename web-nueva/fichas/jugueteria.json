@@ -1,0 +1,416 @@
+{
+ "id": "jugueteria",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una juguetería",
+   "titulo": "Llega a Navidad y al Día del Niño con las cuentas al día",
+   "bajada": "Para tu juguetería: ventas, compras a mayoristas, fiados y facturas por WhatsApp, también con el local lleno.",
+   "dolores": [
+    {
+     "titulo": "Compras mucho antes de la fecha",
+     "texto": "Llenas el depósito para Navidad y después no sabes si lo vendido alcanzó para cubrirlo."
+    },
+    {
+     "titulo": "El juguete apartado para sorpresa",
+     "texto": "Una mamá deja algo pagado a medias, vuelve semanas después y nadie recuerda cuánto falta."
+    },
+    {
+     "titulo": "La lista de pendientes en la cabeza",
+     "texto": "Armar vidriera, pedir pilas, llamar al distribuidor. Con el local lleno, algo se cae."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura en el mostrador",
+     "texto": "Pide la factura o nota desde el chat, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme la factura del juego de mesa para Rodrigo",
+      "zymplo": "Te muestro los datos de Rodrigo antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Ventas sin frenar la fila",
+     "texto": "Un audio corto y la venta queda registrada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí una muñeca y un rompecabezas",
+      "zymplo": "Anoto las dos ventas. ¿Qué importes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo apartado y lo que falta",
+     "texto": "Lo que cada familia debe y lo que ya pagó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Karina dejó la bicicleta apartada, dio una parte",
+      "zymplo": "Anoto lo que pagó y lo que queda. Dime los importes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras de temporada",
+     "texto": "Anota cada compra al mayorista, o desde una foto, si quieres.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota la compra de autitos que llegó hoy",
+      "zymplo": "Compra registrada. ¿Cuál es el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Tu lista de pendientes",
+     "texto": "Anota tareas y míralas cuando tengas un respiro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que tengo que armar la vidriera de Navidad",
+      "zymplo": "Tarea anotada: armar la vidriera de Navidad."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Cómo te fue en la temporada",
+     "texto": "Resumen de ingresos y gastos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame cuánto entró y salió en la semana",
+      "zymplo": "Aquí va el resumen de la semana."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock",
+     "texto": "Vas a poder saber qué juguete se está terminando."
+    },
+    {
+     "titulo": "Punto de venta",
+     "texto": "Vas a poder cobrar en el mostrador y registrar de una."
+    },
+    {
+     "titulo": "Fidelización",
+     "texto": "Vas a poder premiar a las familias que vuelven."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Me avisa cuando se acaba un juguete?",
+     "r": "Todavía no. El stock está en camino."
+    },
+    {
+     "p": "¿Puedo anotar pagos por partes?",
+     "r": "Sí, se guarda la deuda y cada pago."
+    },
+    {
+     "p": "¿Cambia algo en mi forma de vender?",
+     "r": "No. Atiendes como siempre y le cuentas a Zymplo por WhatsApp."
+    }
+   ],
+   "cta": "Preparar mi temporada"
+  },
+  "pt": {
+   "persona": "quem tem uma loja de brinquedos",
+   "titulo": "Chegue no Natal e no Dia das Crianças com as contas em dia",
+   "bajada": "Pra sua loja de brinquedos: vendas, compras no atacado, fiado e notas pelo WhatsApp, até com a loja cheia.",
+   "dolores": [
+    {
+     "titulo": "Compra muito antes da data",
+     "texto": "Enche o depósito pro Natal e depois não sabe se o vendido pagou a compra."
+    },
+    {
+     "titulo": "O brinquedo guardado pra surpresa",
+     "texto": "Uma mãe deixa parte paga, volta semanas depois e ninguém lembra quanto falta."
+    },
+    {
+     "titulo": "As pendências só na cabeça",
+     "texto": "Montar vitrine, pedir pilha, ligar pro distribuidor. Com a loja cheia, algo cai."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota no balcão",
+     "texto": "Peça a nota pelo chat, nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota do jogo de tabuleiro pro Rodrigo",
+      "zymplo": "Te mostro os dados do Rodrigo antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Venda sem parar a fila",
+     "texto": "Um áudio curto e a venda fica registrada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi uma boneca e um quebra-cabeça",
+      "zymplo": "Anoto as duas vendas. Quais valores?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O separado e o que falta",
+     "texto": "O que cada família deve e o que já pagou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Karina deixou a bicicleta separada e deu uma parte",
+      "zymplo": "Anoto o que pagou e o que falta. Me diz os valores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras de temporada",
+     "texto": "Anote cada compra no atacado, ou a partir de uma foto, se quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a compra de carrinhos que chegou hoje",
+      "zymplo": "Compra registrada. Qual é o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Sua lista de pendências",
+     "texto": "Anote tarefas e veja quando der um respiro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que preciso montar a vitrine de Natal",
+      "zymplo": "Tarefa anotada: montar a vitrine de Natal."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Como foi a temporada",
+     "texto": "Resumo de entradas e gastos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra quanto entrou e saiu na semana",
+      "zymplo": "Aqui está o resumo da semana."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque",
+     "texto": "Você vai poder saber qual brinquedo está acabando."
+    },
+    {
+     "titulo": "Ponto de venda",
+     "texto": "Você vai poder cobrar no balcão e já registrar."
+    },
+    {
+     "titulo": "Fidelidade",
+     "texto": "Você vai poder premiar as famílias que voltam."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele avisa quando um brinquedo acaba?",
+     "r": "Ainda não. O estoque está chegando."
+    },
+    {
+     "p": "Posso anotar pagamento em partes?",
+     "r": "Pode, fica a dívida e cada pagamento."
+    },
+    {
+     "p": "Muda meu jeito de vender?",
+     "r": "Não. Você atende como sempre e conta pro Zymplo pelo WhatsApp."
+    }
+   ],
+   "cta": "Preparar minha temporada"
+  },
+  "en": {
+   "persona": "someone who runs a toy store",
+   "titulo": "Reach the holiday season with your accounts up to date",
+   "bajada": "For your toy store: sales, wholesale purchases, tabs and invoices over WhatsApp, even when the shop is packed.",
+   "dolores": [
+    {
+     "titulo": "You buy big before the season",
+     "texto": "The storeroom fills up for Christmas and later you can't tell if sales covered it."
+    },
+    {
+     "titulo": "The toy held for a surprise",
+     "texto": "A mom pays part, comes back weeks later and nobody recalls what's left."
+    },
+    {
+     "titulo": "To-dos that live in your head",
+     "texto": "Dress the window, order batteries, call the supplier. With a full shop, something drops."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices at the counter",
+     "texto": "Ask for the invoice from the chat, in the countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the board game invoice for Rodrigo",
+      "zymplo": "I'll show you Rodrigo's details before issuing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Sales without stopping the line",
+     "texto": "A short voice note and the sale is recorded.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I sold a doll and a puzzle",
+      "zymplo": "Noting both sales. What amounts?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Held items and what's left",
+     "texto": "What each family owes and has paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Karina put the bike on hold and paid part",
+      "zymplo": "I'll note what she paid and what's left. Tell me the amounts."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Season purchases",
+     "texto": "Log each wholesale order, or from a photo, if you like.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note the toy car order that arrived today",
+      "zymplo": "Purchase recorded. What's the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Your to-do list",
+     "texto": "Jot tasks and check them when you catch a break.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that I need to set up the holiday window",
+      "zymplo": "Task saved: set up the holiday window."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "How the season went",
+     "texto": "A summary of income and expenses.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me what came in and went out this week",
+      "zymplo": "Here's the week's summary."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock",
+     "texto": "You'll be able to see which toy is running low."
+    },
+    {
+     "titulo": "Point of sale",
+     "texto": "You'll be able to ring up at the counter and record it."
+    },
+    {
+     "titulo": "Loyalty",
+     "texto": "You'll be able to reward families who come back."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it warn me when a toy runs out?",
+     "r": "Not yet. Stock tracking is on the way."
+    },
+    {
+     "p": "Can I record part payments?",
+     "r": "Yes, the debt and each payment are kept."
+    },
+    {
+     "p": "Does it change how I sell?",
+     "r": "No. Serve as usual and tell Zymplo over WhatsApp."
+    }
+   ],
+   "cta": "Get my season ready"
+  }
+ },
+ "voseo": {
+  "titulo": "Llegá a Navidad y al Día del Niño con las cuentas al día",
+  "dolores": [
+   {
+    "titulo": "Comprás mucho antes de la fecha",
+    "texto": "Llenás el depósito para Navidad y después no sabés si lo vendido alcanzó para cubrirlo."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Pedí la factura o nota desde el chat, en los países donde está disponible.",
+    "ejemplo": {
+     "persona": "Haceme la factura del juego de mesa para Rodrigo"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "Anoto lo que pagó y lo que queda. Decime los importes."
+    }
+   },
+   {
+    "texto": "Anotá cada compra al mayorista, con foto si querés.",
+    "ejemplo": {
+     "persona": "Anotá la compra de autitos que llegó hoy"
+    }
+   },
+   {
+    "texto": "Anotá tareas y miralas cuando tengas un respiro.",
+    "ejemplo": {
+     "persona": "Anotá que tengo que armar la vidriera de Navidad"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame cuánto entró y salió en la semana"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "No. Atendés como siempre y le contás a Zymplo por WhatsApp."
+   }
+  ]
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "mayoristas, fiados y facturas",
+    "mayoristas y fiados"
+   ]
+  ],
+  "en": [
+   [
+    "wholesale purchases, tabs and invoices",
+    "wholesale purchases and tabs"
+   ]
+  ]
+ }
+}

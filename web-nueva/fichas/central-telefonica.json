@@ -1,0 +1,381 @@
+{
+ "id": "central-telefonica",
+ "textos": {
+  "es": {
+   "persona": "responsable de la central telefónica de un negocio",
+   "titulo": "Las llamadas de tu negocio en camino; sus pendientes, ya",
+   "bajada": "Para oficinas que quieren dejar de depender de un celular: hoy ordenas recados y seguimientos, la central llega después.",
+   "dolores": [
+    {
+     "titulo": "Recados en papelitos",
+     "texto": "Quien atiende anota el nombre en un papel y la persona buscada nunca lo ve."
+    },
+    {
+     "titulo": "El celular de la recepción",
+     "texto": "Si esa persona sale o se enferma, nadie sabe quién llamó."
+    },
+    {
+     "titulo": "Derivar a ciegas",
+     "texto": "El cliente explica su asunto, lo pasan y vuelve a explicarlo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "telefonia",
+     "titulo": "Central para el equipo",
+     "texto": "En camino: menú de opciones, cola, transferencias y buzón desde el navegador.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Quiero que las llamadas entren a ventas o administración.",
+      "zymplo": "La central telefónica está en camino. Hoy puedo ordenar los recados."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quién llamó preguntando",
+     "texto": "Anota el interesado y cómo llegó para que alguien lo contacte.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Llamó un señor Ortega por una instalación, vio la web.",
+      "zymplo": "Sumado a interesados, origen web."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada cliente",
+     "texto": "Datos y asunto a mano cuando vuelva a comunicarse.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué pidió el señor Ortega?",
+      "zymplo": "Cotizar una instalación, según tu registro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para devolver",
+     "texto": "La llamada pendiente llega como recordatorio a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame devolverle a Ortega a las once.",
+      "zymplo": "Te aviso a las once."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Mensaje en lugar de recado",
+     "texto": "Los que escriben por WhatsApp llegan a la bandeja del equipo.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Ortega escribió?",
+      "zymplo": "Sí, envió la dirección por mensaje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Recados como tareas",
+     "texto": "Cada encargo queda a la vista hasta que se cierre.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tarea para administración: enviar el comprobante pedido por teléfono.",
+      "zymplo": "Tarea creada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "multi_sucursal",
+     "titulo": "Varias sedes",
+     "texto": "En camino: repartir llamadas entre sucursales.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Que suene en la sede del centro si la otra no atiende.",
+      "zymplo": "La atención entre sedes está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Preguntas tras la llamada",
+     "texto": "En camino: saber si la persona quedó conforme."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Puedo dejar de usar mi central actual ya?",
+     "r": "No todavía. La central en Zymplo está en camino."
+    },
+    {
+     "p": "¿Mantengo mi número?",
+     "r": "Lo veremos cuando la telefonía esté disponible; hoy no hay que cambiar nada."
+    },
+    {
+     "p": "¿Qué gano mientras tanto?",
+     "r": "Recados, clientes y pendientes en un solo lugar, sin papelitos."
+    }
+   ],
+   "cta": "Ordenar los recados de mi negocio"
+  },
+  "pt": {
+   "persona": "responsável pela central telefônica de um negócio",
+   "titulo": "A central de ligações a caminho; as pendências, já",
+   "bajada": "Pra escritórios que querem parar de depender de um celular: hoje você organiza recados e retornos, a central vem depois.",
+   "dolores": [
+    {
+     "titulo": "Recado em papelzinho",
+     "texto": "Quem atende anota o nome num papel e a pessoa procurada nunca vê."
+    },
+    {
+     "titulo": "O celular da recepção",
+     "texto": "Se essa pessoa sai ou adoece, ninguém sabe quem ligou."
+    },
+    {
+     "titulo": "Transferir no escuro",
+     "texto": "O cliente explica o assunto, é passado e explica outra vez."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "telefonia",
+     "titulo": "Central pra equipe",
+     "texto": "Em breve: menu de opções, fila, transferência e caixa de voz pelo navegador.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Quero que a ligação vá pra vendas ou financeiro.",
+      "zymplo": "A central telefônica está a caminho. Hoje posso organizar os recados."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem ligou perguntando",
+     "texto": "Anote o interessado e como chegou, pra alguém retornar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ligou o seu Ortega sobre uma instalação, viu o site.",
+      "zymplo": "Nos interessados, origem site."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada cliente",
+     "texto": "Dados e assunto à mão quando ele voltar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que o seu Ortega pediu?",
+      "zymplo": "Orçar uma instalação, pelo seu registro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso pra retornar",
+     "texto": "A ligação pendente chega como lembrete pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de ligar pro Ortega às onze.",
+      "zymplo": "Te aviso às onze."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Mensagem no lugar do recado",
+     "texto": "Quem escreve no WhatsApp chega na caixa da equipe.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "O Ortega escreveu?",
+      "zymplo": "Sim, mandou o endereço por mensagem."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Recados viram tarefas",
+     "texto": "Cada pedido fica à vista até ser concluído.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tarefa pro financeiro: mandar a nota pedida por telefone.",
+      "zymplo": "Tarefa criada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "multi_sucursal",
+     "titulo": "Várias unidades",
+     "texto": "Em breve: distribuir ligações entre filiais.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Quero que toque no centro se a outra não atender.",
+      "zymplo": "O atendimento entre unidades está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pergunta depois da ligação",
+     "texto": "Em breve: saber se a pessoa ficou satisfeita."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Já posso largar minha central atual?",
+     "r": "Ainda não. A central no Zymplo está a caminho."
+    },
+    {
+     "p": "Mantenho meu número?",
+     "r": "Vamos ver quando a telefonia estiver disponível; hoje não precisa mudar nada."
+    },
+    {
+     "p": "O que ganho enquanto isso?",
+     "r": "Recados, clientes e pendências num lugar, sem papelzinho."
+    }
+   ],
+   "cta": "Organizar os recados do negócio"
+  },
+  "en": {
+   "persona": "person in charge of a business phone line",
+   "titulo": "Your phone switchboard is coming; the follow ups work now",
+   "bajada": "For offices tired of relying on one mobile: today you sort messages and callbacks, the switchboard comes later.",
+   "dolores": [
+    {
+     "titulo": "Notes on scraps",
+     "texto": "Whoever answers writes the name on paper and the person wanted never sees it."
+    },
+    {
+     "titulo": "The reception phone",
+     "texto": "If that person steps out or is ill, nobody knows who called."
+    },
+    {
+     "titulo": "Blind transfers",
+     "texto": "The caller explains, gets passed on and explains again."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "telefonia",
+     "titulo": "Team switchboard",
+     "texto": "Coming: menu, queue, transfers and voicemail from the browser.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "I want calls to reach sales or admin.",
+      "zymplo": "The switchboard is coming. Today I can sort the messages."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Who called to ask",
+     "texto": "Note the enquirer and how they found you, so someone follows up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Mr. Ortega called about an installation, he saw the website.",
+      "zymplo": "Added to leads, source website."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A record per client",
+     "texto": "Details and subject at hand when they return.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did Mr. Ortega ask for?",
+      "zymplo": "An installation quote, per your record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Callback alerts",
+     "texto": "The pending call reaches you as a reminder.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to call Ortega back at eleven.",
+      "zymplo": "I'll alert you at eleven."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Messages instead of notes",
+     "texto": "People who write on WhatsApp reach the team inbox.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Did Ortega write?",
+      "zymplo": "Yes, he sent the address by message."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Requests as tasks",
+     "texto": "Each request stays visible until closed.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Task for admin: send the receipt asked for by phone.",
+      "zymplo": "Task created."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "multi_sucursal",
+     "titulo": "Several locations",
+     "texto": "Coming: share calls between branches.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Ring the downtown office if the other does not answer.",
+      "zymplo": "Multi location answering is coming."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Question after the call",
+     "texto": "Coming: find out if the caller was satisfied."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I drop my current phone setup now?",
+     "r": "Not yet. The switchboard in Zymplo is coming."
+    },
+    {
+     "p": "Do I keep my number?",
+     "r": "We will look at it when telephony is available; nothing needs changing today."
+    },
+    {
+     "p": "What do I gain meanwhile?",
+     "r": "Messages, clients and open items in one place, with no scraps of paper."
+    }
+   ],
+   "cta": "Sort our business messages"
+  }
+ },
+ "voseo": {
+  "bajada": "Para oficinas que quieren dejar de depender de un celular: hoy ordenás recados y seguimientos, la central llega después.",
+  "resuelve": [
+   {},
+   {
+    "texto": "Anotá el interesado y cómo llegó para que alguien lo contacte."
+   },
+   {},
+   {
+    "texto": "La llamada pendiente llega como recordatorio a vos.",
+    "ejemplo": {
+     "persona": "Recordame devolverle a Ortega a las once."
+    }
+   },
+   {},
+   {},
+   {}
+  ]
+ }
+}

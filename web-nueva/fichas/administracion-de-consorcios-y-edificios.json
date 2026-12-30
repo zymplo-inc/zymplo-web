@@ -1,0 +1,439 @@
+{
+ "id": "administracion-de-consorcios-y-edificios",
+ "textos": {
+  "es": {
+   "persona": "administrador de edificios",
+   "titulo": "El edificio ordenado: expensas, arreglos y pagos",
+   "bajada": "Lleva por WhatsApp quién debe la expensa, cuándo viene el técnico del ascensor y qué se gastó en cada arreglo.",
+   "dolores": [
+    {
+     "titulo": "Pagos que no aparecen",
+     "texto": "Un vecino jura que pagó, otro atrasa hace meses y tú revisas comprobantes uno por uno."
+    },
+    {
+     "titulo": "Mantenimientos que se vencen",
+     "texto": "Ascensor, bombas, extintores y limpieza tienen fechas distintas y alguna se te pasa."
+    },
+    {
+     "titulo": "Rendir cuentas a la junta",
+     "texto": "Cada gasto del edificio tiene que estar a mano cuando preguntan en la asamblea."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "proveedores",
+     "titulo": "Técnicos y servicios del edificio",
+     "texto": "Ten en la app la lista de plomero, ascensorista, limpieza y seguridad.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo a mis proveedores?",
+      "zymplo": "En la app, en proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién debe la expensa",
+     "texto": "Consulta pendientes y vencidos, y marca lo pagado. Antes de anotar un cobro te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién no pagó este mes?",
+      "zymplo": "Figuran pendientes los departamentos de Raúl y de Inés."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Fechas fijas del edificio",
+     "texto": "Avisos para ti cada mes o semana: bombas, extintores, limpieza de tanques.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cada mes recuérdame revisar las bombas",
+      "zymplo": "Hecho. Te aviso cada mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Entradas y gastos del mes",
+     "texto": "La foto del comprobante deja anotado el gasto y ves el resumen del mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando el comprobante del ascensor",
+      "zymplo": "Recibido. Lo dejo anotado como gasto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Informe para la junta",
+     "texto": "Resumen de ingresos y gastos registrados, con informes para exportar desde la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerró el mes?",
+      "zymplo": "Te paso los ingresos y gastos anotados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Consultas de vecinos",
+     "texto": "Un asistente que responda a los propietarios está en camino.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Contesta a los vecinos sobre el agua",
+      "zymplo": "Atender vecinos está en camino. Por ahora puedo anotarte que les respondas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "control_acceso",
+     "titulo": "Ingresos al edificio",
+     "texto": "El registro de accesos está en camino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién entró anoche?",
+      "zymplo": "El control de acceso está en camino. Por ahora puedo anotar lo que me cuentes como pendiente."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva de espacios comunes",
+     "texto": "En camino: que cada vecino aparte el quincho o salón."
+    },
+    {
+     "titulo": "Sueldos de encargados",
+     "texto": "En camino. Hoy anotas el pago como gasto."
+    },
+    {
+     "titulo": "Actas y contratos firmados",
+     "texto": "En camino: firmar sin juntar a todos en persona."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Liquida las expensas?",
+     "r": "No calcula ni reparte expensas. Anotas lo que debe cada unidad y lo que paga."
+    },
+    {
+     "p": "¿Le llega el aviso al vecino?",
+     "r": "No. Los avisos te llegan a ti y tú escribes al vecino."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp el primer gasto del edificio o quién está debiendo."
+    }
+   ],
+   "cta": "Ordena tu edificio desde WhatsApp"
+  },
+  "pt": {
+   "persona": "administrador de condomínios",
+   "titulo": "Condomínio em ordem: taxas, reparos e gastos",
+   "bajada": "Acompanhe no WhatsApp quem deve a taxa, quando vem o técnico do elevador e o que se gastou em cada reparo.",
+   "dolores": [
+    {
+     "titulo": "Pagamento que não aparece",
+     "texto": "Um morador jura que pagou, outro atrasa há meses e você confere comprovante um por um."
+    },
+    {
+     "titulo": "Manutenção que vence",
+     "texto": "Elevador, bombas, extintores e limpeza têm datas diferentes e alguma passa."
+    },
+    {
+     "titulo": "Prestar contas na assembleia",
+     "texto": "Cada despesa do prédio precisa estar à mão quando perguntam."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "proveedores",
+     "titulo": "Técnicos e serviços do prédio",
+     "texto": "Deixe no app a lista de encanador, elevador, limpeza e segurança.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo meus fornecedores?",
+      "zymplo": "No app, em fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem deve a taxa",
+     "texto": "Veja pendentes e vencidos e marque o pago. Antes de anotar um recebimento, ele pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem não pagou neste mês?",
+      "zymplo": "Estão pendentes os apartamentos do Raul e da Inês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Datas fixas do prédio",
+     "texto": "Avisos para você todo mês ou semana: bombas, extintores, limpeza de caixa d'água.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Todo mês me lembra de ver as bombas",
+      "zymplo": "Feito. Te aviso todo mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Entradas e gastos do mês",
+     "texto": "A foto do comprovante deixa a despesa anotada e você vê o resumo do mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segue o comprovante do elevador",
+      "zymplo": "Recebi. Deixo anotado como despesa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Relatório para a assembleia",
+     "texto": "Resumo de receitas e despesas registradas, com relatórios para exportar no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como fechou o mês?",
+      "zymplo": "Te mostro as receitas e despesas anotadas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Dúvidas dos moradores",
+     "texto": "Um assistente que responda aos condôminos está a caminho.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Responde os moradores sobre a água",
+      "zymplo": "Atender moradores está a caminho. Por enquanto posso te lembrar de responder."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "control_acceso",
+     "titulo": "Entradas no prédio",
+     "texto": "O registro de acessos está a caminho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem entrou ontem à noite?",
+      "zymplo": "O controle de acesso está a caminho. Por enquanto posso anotar o que você contar como pendência."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva de áreas comuns",
+     "texto": "A caminho: cada morador reservar o salão ou a churrasqueira."
+    },
+    {
+     "titulo": "Salários dos funcionários",
+     "texto": "A caminho. Hoje você anota o pagamento como despesa."
+    },
+    {
+     "titulo": "Atas e contratos assinados",
+     "texto": "A caminho: assinar sem reunir todo mundo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele calcula o rateio?",
+     "r": "Não calcula nem divide taxas. Você anota o que cada unidade deve e paga."
+    },
+    {
+     "p": "O morador recebe o aviso?",
+     "r": "Não. Os avisos chegam para você e você fala com ele."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Mande no WhatsApp a primeira despesa do prédio ou quem está devendo."
+    }
+   ],
+   "cta": "Organize seu condomínio pelo WhatsApp"
+  },
+  "en": {
+   "persona": "building manager",
+   "titulo": "Your building in order: fees, repairs, costs",
+   "bajada": "Track on WhatsApp who owes the fee, when the lift technician comes and what each repair cost.",
+   "dolores": [
+    {
+     "titulo": "Payments that go missing",
+     "texto": "One resident swears they paid, another is months behind and you check receipts one by one."
+    },
+    {
+     "titulo": "Maintenance that lapses",
+     "texto": "Lift, pumps, extinguishers and cleaning run on different dates and one slips."
+    },
+    {
+     "titulo": "Answering to the meeting",
+     "texto": "Every building expense must be at hand when owners ask."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "proveedores",
+     "titulo": "Trades and building services",
+     "texto": "Keep your plumber, lift, cleaning and security contacts listed in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where are my suppliers?",
+      "zymplo": "In the app, under suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who owes the fee",
+     "texto": "See pending and overdue and mark what was paid. It asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who has not paid this month?",
+      "zymplo": "Raul's and Ines's flats are pending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Fixed building dates",
+     "texto": "Reminders to you, weekly or monthly: pumps, extinguishers, tank cleaning.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me monthly to check the pumps",
+      "zymplo": "Done. I will remind you every month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and out",
+     "texto": "A photo of a receipt logs the expense and you get a monthly summary.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Here is the lift receipt",
+      "zymplo": "Got it. I will log it as an expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Report for the meeting",
+     "texto": "A summary of recorded income and expenses, with reports to export from the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did the month close?",
+      "zymplo": "Here is the recorded income and spending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Resident questions",
+     "texto": "An assistant that answers owners is on the way.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Answer residents about the water",
+      "zymplo": "Answering residents is on the way. For now I can remind you to reply."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "control_acceso",
+     "titulo": "Building entries",
+     "texto": "Access logging is on the way.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who came in last night?",
+      "zymplo": "Access control is on the way. For now I can note what you tell me as a task."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Booking shared spaces",
+     "texto": "On the way: residents reserving the hall or barbecue area."
+    },
+    {
+     "titulo": "Staff pay",
+     "texto": "On the way. Today you log the payment as an expense."
+    },
+    {
+     "titulo": "Signed minutes and contracts",
+     "texto": "On the way: signing without gathering everyone."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it calculate each unit's share?",
+     "r": "It does not calculate or split fees. You note what each unit owes and pays."
+    },
+    {
+     "p": "Do residents get the reminder?",
+     "r": "No. Reminders come to you and you contact them."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send us on WhatsApp the first building expense or who still owes."
+    }
+   ],
+   "cta": "Sort out your building on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Llevá por WhatsApp quién debe la expensa, cuándo viene el técnico del ascensor y qué se gastó en cada arreglo.",
+  "dolores": [
+   {
+    "texto": "Un vecino jura que pagó, otro atrasa hace meses y vos revisás comprobantes uno por uno."
+   },
+   {
+    "texto": "Ascensor, bombas, matafuegos y limpieza tienen fechas distintas y alguna se te pasa."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Tené en la app la lista de plomero, ascensorista, limpieza y seguridad."
+   },
+   {
+    "texto": "Consultá pendientes y vencidos, y marcá lo pagado. Antes de anotar un cobro te pregunta."
+   },
+   {
+    "texto": "Avisos para vos cada mes o semana: bombas, matafuegos, limpieza de tanques.",
+    "ejemplo": {
+     "persona": "Cada mes recordame revisar las bombas"
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Contestá a los vecinos sobre el agua"
+    }
+   },
+   {}
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "En camino. Hoy anotás el pago como gasto."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No calcula ni reparte expensas. Anotás lo que debe cada unidad y lo que paga."
+   },
+   {
+    "r": "No. Los avisos te llegan a vos y vos le escribís al vecino."
+   },
+   {
+    "r": "Escribís por WhatsApp el primer gasto del edificio o quién está debiendo."
+   }
+  ],
+  "cta": "Ordená tu edificio desde WhatsApp"
+ }
+}

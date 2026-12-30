@@ -1,0 +1,390 @@
+{
+ "id": "veterinaria",
+ "textos": {
+  "es": {
+   "persona": "veterinario",
+   "titulo": "Consultas, vacunas y cobros del consultorio en un solo WhatsApp",
+   "bajada": "Para quien atiende animales: tu agenda por audio, avisos de refuerzos y la cuenta de cada tutor clara.",
+   "dolores": [
+    {
+     "titulo": "El refuerzo que se pierde",
+     "texto": "La vacuna del año que viene queda en un carnet que tú no ves. El tutor tampoco la recuerda."
+    },
+    {
+     "titulo": "Atender y anotar a la vez",
+     "texto": "Con el perro en la mesa, la nota queda para la noche y se escribe a medias."
+    },
+    {
+     "titulo": "La cuenta que queda para después",
+     "texto": "Urgencias y tratamientos largos se pagan en partes y nadie quiere recordarlo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Turnos y visitas a domicilio",
+     "texto": "Un audio y queda en tu agenda, con el nombre del animal y del tutor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mañana a las diez, control de Toby, el de la señora Ana.",
+      "zymplo": "Agendado mañana a las diez: control de Toby, tutora Ana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Refuerzos que te avisan",
+     "texto": "Anotas cuándo toca y el aviso te llega a ti para que escribas al tutor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame en un año el refuerzo de Misha.",
+      "zymplo": "Listo. En un año te aviso del refuerzo de Misha para que escribas a su tutora."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo atendido por cada tutor",
+     "texto": "Visitas, servicios y pagos de cada cliente en un solo lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuándo vino por última vez la señora Ana?",
+      "zymplo": "Te muestro la última visita de Ana y lo que se le hizo según tus notas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos sin pena",
+     "texto": "Ves lo pendiente y mandas el mensaje amable desde tu número.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién quedó debiendo de la semana?",
+      "zymplo": "Está pendiente el tutor de Rocco. ¿Preparo un mensaje amable para que lo mandes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura o nota del servicio",
+     "texto": "Donde está disponible según el país, sale sin salir de Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme la factura de la consulta de Toby.",
+      "zymplo": "Si en tu país está disponible, preparo la factura para que la revises."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Insumos y vacunas",
+     "texto": "Foto del comprobante del distribuidor y queda como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de vacunas y jeringas.",
+      "zymplo": "Anotada la compra de vacunas y jeringas."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Historia clínica por paciente",
+     "texto": "En camino: peso, diagnóstico y tratamiento de cada animal."
+    },
+    {
+     "titulo": "Turnos en línea",
+     "texto": "En camino: que el tutor elija hora sin llamarte."
+    },
+    {
+     "titulo": "Fichas de productos",
+     "texto": "En camino: dosis y notas de cada insumo a mano."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Guarda la historia clínica?",
+     "r": "No todavía. Hoy puedes guardar estudios como documentos y ver las visitas de cada tutor."
+    },
+    {
+     "p": "¿Le manda el aviso de vacuna al tutor?",
+     "r": "El aviso te llega a ti. Tú le escribes al tutor."
+    },
+    {
+     "p": "Atiendo solo, ¿me conviene?",
+     "r": "Sí, está pensado para hablarle entre paciente y paciente."
+    }
+   ],
+   "cta": "Ordenar mi consultorio por WhatsApp"
+  },
+  "pt": {
+   "persona": "veterinário",
+   "titulo": "Consultas, vacinas e recebimentos num WhatsApp só",
+   "bajada": "Pra quem atende bichos: agenda por áudio, aviso de reforço e a conta de cada tutor clara.",
+   "dolores": [
+    {
+     "titulo": "O reforço que se perde",
+     "texto": "A vacina do ano que vem fica na carteirinha que você não vê. O tutor também esquece."
+    },
+    {
+     "titulo": "Atender e anotar ao mesmo tempo",
+     "texto": "Com o cachorro na mesa, a anotação fica pra noite e sai pela metade."
+    },
+    {
+     "titulo": "A conta que fica pra depois",
+     "texto": "Urgência e tratamento longo são pagos aos poucos e é chato cobrar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Consultas e visitas em casa",
+     "texto": "Um áudio e fica na agenda, com o nome do bicho e do tutor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Amanhã às dez, retorno do Toby, da dona Ana.",
+      "zymplo": "Marcado amanhã às dez: retorno do Toby, tutora Ana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Reforços que te avisam",
+     "texto": "Você anota quando é e o aviso chega pra você chamar o tutor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa daqui a um ano do reforço da Misha.",
+      "zymplo": "Feito. Daqui a um ano te aviso do reforço da Misha pra você chamar a tutora."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que cada tutor já fez",
+     "texto": "Visitas, serviços e pagamentos de cada cliente num lugar só.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quando a dona Ana veio pela última vez?",
+      "zymplo": "Te mostro a última visita da Ana e o que foi feito pelas suas anotações."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo sem vergonha",
+     "texto": "Você vê o que falta e manda a mensagem gentil do seu número.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem ficou devendo essa semana?",
+      "zymplo": "Falta o tutor do Rocco. Preparo uma mensagem gentil pra você mandar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota do serviço",
+     "texto": "Onde estiver disponível no país, sai sem sair do Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota da consulta do Toby.",
+      "zymplo": "Se estiver disponível no seu país, preparo a nota pra você conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Insumos e vacinas",
+     "texto": "Foto da nota do distribuidor e já fica como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de vacinas e seringas.",
+      "zymplo": "Anotei a compra de vacinas e seringas."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Prontuário por paciente",
+     "texto": "Em breve: peso, diagnóstico e tratamento de cada animal."
+    },
+    {
+     "titulo": "Agendamento online",
+     "texto": "Em breve: o tutor escolhe o horário sem te ligar."
+    },
+    {
+     "titulo": "Fichas de produtos",
+     "texto": "Em breve: dose e observações de cada insumo à mão."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Guarda o prontuário?",
+     "r": "Ainda não. Hoje dá pra guardar exames como documentos e ver as visitas de cada tutor."
+    },
+    {
+     "p": "Manda o aviso de vacina pro tutor?",
+     "r": "O aviso chega pra você. Você chama o tutor."
+    },
+    {
+     "p": "Atendo sozinho, vale a pena?",
+     "r": "Vale, foi pensado pra você falar com ele entre um paciente e outro."
+    }
+   ],
+   "cta": "Organizar meu consultório pelo WhatsApp"
+  },
+  "en": {
+   "persona": "veterinarian",
+   "titulo": "Visits, vaccines and payments, all from one WhatsApp",
+   "bajada": "For animal care: your calendar by voice, booster reminders and a clear account for each pet owner.",
+   "dolores": [
+    {
+     "titulo": "Boosters get lost",
+     "texto": "Next year shot lives on a card you never see. The owner forgets it too."
+    },
+    {
+     "titulo": "Treating and writing at once",
+     "texto": "With a dog on the table, notes wait for the night and come out half done."
+    },
+    {
+     "titulo": "Tabs left for later",
+     "texto": "Emergencies and long treatments are paid bit by bit and asking is awkward."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Appointments and house calls",
+     "texto": "One voice note puts it on your calendar, with pet and owner names.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tomorrow at ten, checkup for Toby, Ana dog.",
+      "zymplo": "Booked tomorrow at ten: checkup for Toby, owner Ana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Booster alerts for you",
+     "texto": "Note when it is due and get the alert so you can message the owner.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me in a year about Misha booster.",
+      "zymplo": "Done. In a year I will remind you about Misha booster so you can message the owner."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each owner history",
+     "texto": "Visits, services and payments for every client in one place.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "When did Ana last come in?",
+      "zymplo": "Here is Ana last visit and what was done, from your notes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balances without awkwardness",
+     "texto": "See what is pending and send a kind message from your number.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who still owes from this week?",
+      "zymplo": "Rocco owner is pending. Shall I draft a kind message for you to send?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice for the visit",
+     "texto": "Where available in your country, issue it without leaving Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the invoice for Toby visit.",
+      "zymplo": "If it is available in your country, I will prepare it for your review."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Supplies and vaccines",
+     "texto": "Photograph the distributor receipt and it is saved as an expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the vaccines and syringes order.",
+      "zymplo": "Saved the vaccines and syringes purchase."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Medical record per patient",
+     "texto": "Coming: weight, diagnosis and treatment for each animal."
+    },
+    {
+     "titulo": "Online booking",
+     "texto": "Coming: owners pick a time without calling you."
+    },
+    {
+     "titulo": "Product sheets",
+     "texto": "Coming: dosage and notes for each supply at hand."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it keep medical records?",
+     "r": "Not yet. Today you can save test results as documents and see each owner visits."
+    },
+    {
+     "p": "Does it send the vaccine alert to the owner?",
+     "r": "The alert comes to you. You message the owner."
+    },
+    {
+     "p": "I work alone, is it for me?",
+     "r": "Yes, it is built to talk to between patients."
+    }
+   ],
+   "cta": "Organize my practice on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "La vacuna del año que viene queda en un carnet que vos no ves. El tutor tampoco la recuerda."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {},
+   {
+    "texto": "Anotás cuándo toca y el aviso te llega a vos para que escribas al tutor.",
+    "ejemplo": {
+     "persona": "Avisame en un año el refuerzo de Misha."
+    }
+   },
+   {},
+   {
+    "texto": "Ves lo pendiente y mandás el mensaje amable desde tu número."
+   },
+   {
+    "ejemplo": {
+     "persona": "Haceme la factura de la consulta de Toby."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No todavía. Hoy podés guardar estudios como documentos y ver las visitas de cada tutor."
+   },
+   {
+    "r": "El aviso te llega a vos. Vos le escribís al tutor."
+   },
+   {}
+  ]
+ }
+}

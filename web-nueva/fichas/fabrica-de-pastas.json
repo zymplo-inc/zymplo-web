@@ -1,0 +1,399 @@
+{
+ "id": "fabrica-de-pastas",
+ "textos": {
+  "es": {
+   "persona": "quien hace pastas frescas",
+   "titulo": "Cada encargo de pasta anotado antes del domingo",
+   "bajada": "Para fábricas de pastas: encargos con día y hora, harina y huevos anotados y cobros claros, sin soltar la masa.",
+   "dolores": [
+    {
+     "titulo": "El domingo estalla",
+     "texto": "Sorrentinos, ravioles y tallarines pedidos por audio, y uno siempre se traspapela."
+    },
+    {
+     "titulo": "Masa que sobra",
+     "texto": "Haces de más por las dudas y lo que no sale se pierde al día siguiente."
+    },
+    {
+     "titulo": "Harina, huevos y ricota",
+     "texto": "Compras chicas y seguidas que se olvidan, y no sabes qué deja cada semana."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Los encargos con fecha",
+     "texto": "Agendas cada pedido por chat o audio y Zymplo te lo recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame sorrentinos de Beatriz para el domingo a las once",
+      "zymplo": "Agendado para el domingo. Te lo recuerdo a ti antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Lo cobrado, anotado",
+     "texto": "Dictas cada venta cobrada y la consultas cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobré los ravioles de Omar",
+      "zymplo": "¿Anoto el cobro con el importe que me dijiste?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Tus insumos al día",
+     "texto": "Foto del comprobante o un mensaje para cada compra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando el comprobante de la harina",
+      "zymplo": "Anoto la compra de harina a partir de la foto. ¿Algo de huevos también?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus clientes de siempre",
+     "texto": "Cada uno con sus datos e historia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a la señora Beatriz",
+      "zymplo": "Guardada en tus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro antes de entregar",
+     "texto": "Creas el cobro según tu país y cuenta conectada, y tú lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme un cobro para el encargo de Omar",
+      "zymplo": "Creo el cobro con el importe que me dijiste. Aquí tienes el enlace para mandárselo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Qué dejó el fin de semana",
+     "texto": "Resumen de ingresos y gastos, sin hacer cuentas en servilletas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo me fue esta semana?",
+      "zymplo": "Te muestro lo que entró y lo que gastaste en insumos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: pedidos de producción",
+     "texto": "Vas a poder ver cuánto amasar según los encargos del día."
+    },
+    {
+     "titulo": "En camino: stock de la heladera",
+     "texto": "Vas a saber cuánto queda de cada pasta y relleno."
+    },
+    {
+     "titulo": "En camino: etiquetas",
+     "texto": "Vas a poder preparar etiquetas con la fecha de cada bandeja."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Toma los encargos de mis clientes solo?",
+     "r": "No. Tú anotas cada encargo en tu agenda, por texto o audio."
+    },
+    {
+     "p": "¿Me calcula cuánto amasar?",
+     "r": "Todavía no. Los pedidos de producción están en camino."
+    },
+    {
+     "p": "¿Le confirmo el pedido al cliente desde aquí?",
+     "r": "La agenda es para ti; no escribimos a tus clientes. Puedes compartir el cobro o el recibo cuando quieras."
+    }
+   ],
+   "cta": "Anotar mis encargos"
+  },
+  "pt": {
+   "persona": "quem faz massa fresca",
+   "titulo": "Toda encomenda de massa anotada antes do domingo",
+   "bajada": "Pra fábricas de massas: encomendas com dia e hora, farinha e ovos anotados e recebimentos claros, sem largar a massa.",
+   "dolores": [
+    {
+     "titulo": "Domingo é correria",
+     "texto": "Sorrentino, ravióli e talharim pedidos por áudio, e um sempre se perde."
+    },
+    {
+     "titulo": "Massa sobrando",
+     "texto": "Você faz a mais por garantia e o que não sai vai pro lixo no dia seguinte."
+    },
+    {
+     "titulo": "Farinha, ovo e ricota",
+     "texto": "Comprinhas pequenas e frequentes que escapam, e não dá pra saber o que sobra na semana."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Encomendas com data",
+     "texto": "Você agenda cada pedido por texto ou áudio e o Zymplo lembra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda os sorrentinos da Beatriz pro domingo às onze",
+      "zymplo": "Agendado pro domingo. Lembro você antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "O que recebeu, anotado",
+     "texto": "Você fala cada venda recebida e consulta quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recebi os raviólis do Omar",
+      "zymplo": "Anoto o recebimento no valor que você disse?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Seus insumos em dia",
+     "texto": "Foto do comprovante ou mensagem pra cada compra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vou mandar o comprovante da farinha",
+      "zymplo": "Anoto a compra da farinha a partir da foto. Teve ovo também?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Seus clientes de sempre",
+     "texto": "Cada um com dados e histórico.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a dona Beatriz",
+      "zymplo": "Salva nos seus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança antes da entrega",
+     "texto": "Você cria a cobrança conforme país e conta conectada, e compartilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz uma cobrança pra encomenda do Omar",
+      "zymplo": "Crio com o valor que você disse. Aqui está o link pra mandar pra ele."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O que o fim de semana deixou",
+     "texto": "Resumo de entradas e gastos, sem conta em guardanapo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como foi minha semana?",
+      "zymplo": "Mostro o que entrou e o que você gastou em insumo."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: pedidos de produção",
+     "texto": "Você vai ver quanto amassar conforme as encomendas do dia."
+    },
+    {
+     "titulo": "Chegando: estoque da geladeira",
+     "texto": "Você vai saber quanto sobra de cada massa e recheio."
+    },
+    {
+     "titulo": "Chegando: etiquetas",
+     "texto": "Você vai poder preparar etiqueta com a data de cada bandeja."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele pega as encomendas sozinho?",
+     "r": "Não. Você anota cada encomenda na agenda, por texto ou áudio."
+    },
+    {
+     "p": "Calcula quanto amassar?",
+     "r": "Ainda não. Os pedidos de produção estão a caminho."
+    },
+    {
+     "p": "Confirma o pedido com o cliente?",
+     "r": "A agenda é pra você; a gente não escreve pros seus clientes. Dá pra compartilhar a cobrança ou o recibo quando quiser."
+    }
+   ],
+   "cta": "Anotar minhas encomendas"
+  },
+  "en": {
+   "persona": "fresh pasta maker",
+   "titulo": "Every pasta order written down before Sunday",
+   "bajada": "For pasta shops: orders with day and time, flour and eggs logged and payments clear, without leaving the dough.",
+   "dolores": [
+    {
+     "titulo": "Sunday is a rush",
+     "texto": "Sorrentini, ravioli and noodles asked by voice note, and one always goes missing."
+    },
+    {
+     "titulo": "Dough left over",
+     "texto": "You make extra just in case and what does not sell is wasted next day."
+    },
+    {
+     "titulo": "Flour, eggs and ricotta",
+     "texto": "Small frequent purchases that slip away, so you cannot see what each week leaves."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Orders with a date",
+     "texto": "Schedule each order by text or voice and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Beatriz's sorrentini for Sunday at eleven",
+      "zymplo": "Booked for Sunday. I will remind you ahead."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Money received, logged",
+     "texto": "Say each paid sale and look it up whenever you want.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I got paid for Omar's ravioli",
+      "zymplo": "Shall I record it with the amount you told me?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Supplies up to date",
+     "texto": "A receipt photo or a message for every purchase.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sending the flour receipt",
+      "zymplo": "Logging the flour from its photo. Any eggs too?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your regulars",
+     "texto": "Each with details and history.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Mrs Beatriz",
+      "zymplo": "Saved in your customers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Get paid before pickup",
+     "texto": "Create the charge according to your country and connected account, then share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a charge for Omar's order",
+      "zymplo": "I will create it with the amount you told me. Here is the link to send him."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "What the weekend left",
+     "texto": "Income and expense summary, no sums on napkins.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did my week go?",
+      "zymplo": "Here is what came in and what you spent on supplies."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: production orders",
+     "texto": "You will see how much to knead from the day's orders."
+    },
+    {
+     "titulo": "Coming: fridge stock",
+     "texto": "You will know how much of each pasta and filling is left."
+    },
+    {
+     "titulo": "Coming: labels",
+     "texto": "You will be able to prepare labels with each tray's date."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it take orders on its own?",
+     "r": "No. You note each order in your schedule, by text or voice."
+    },
+    {
+     "p": "Will it work out how much to knead?",
+     "r": "Not yet. Production orders are on the way."
+    },
+    {
+     "p": "Does it confirm orders with customers?",
+     "r": "The schedule is for you; we do not message your customers. You can share the charge or receipt whenever you like."
+    }
+   ],
+   "cta": "Note my orders"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Hacés de más por las dudas y lo que no sale se pierde al día siguiente."
+   },
+   {
+    "texto": "Compras chicas y seguidas que se olvidan, y no sabés qué deja cada semana."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Agendás cada pedido por chat o audio y Zymplo te lo recuerda a vos.",
+    "ejemplo": {
+     "persona": "Agendame sorrentinos de Beatriz para el domingo a las once",
+     "zymplo": "Agendado para el domingo. Te lo recuerdo a vos antes."
+    }
+   },
+   {
+    "texto": "Dictás cada venta cobrada y la consultás cuando quieras."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá a la señora Beatriz"
+    }
+   },
+   {
+    "texto": "Creás el cobro según tu país y cuenta conectada, y vos lo compartís.",
+    "ejemplo": {
+     "persona": "Haceme un cobro para el encargo de Omar",
+     "zymplo": "Creo el cobro con el importe que me dijiste. Aquí tenés el enlace para mandárselo."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Vos anotás cada encargo en tu agenda, por texto o audio."
+   },
+   {},
+   {
+    "r": "La agenda es para vos; no escribimos a tus clientes. Podés compartir el cobro o el recibo cuando quieras."
+   }
+  ]
+ }
+}

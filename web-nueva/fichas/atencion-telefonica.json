@@ -1,0 +1,406 @@
+{
+ "id": "atencion-telefonica",
+ "textos": {
+  "es": {
+   "persona": "quien atiende el teléfono de su negocio",
+   "titulo": "Que la llamada que no alcanzaste a atender no se olvide",
+   "bajada": "Para quien trabaja con las manos ocupadas: anotas el recado hablando y decides cuándo devolver; atender llamadas va en camino.",
+   "dolores": [
+    {
+     "titulo": "Suena mientras trabajas",
+     "texto": "Tienes las manos ocupadas y la llamada queda perdida entre otras."
+    },
+    {
+     "titulo": "Devolver tarde",
+     "texto": "Cuando por fin llamas, la persona ya consiguió a otro."
+    },
+    {
+     "titulo": "Datos que se olvidan",
+     "texto": "Dirección, horario y motivo se dicen rápido y no quedan escritos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "telefonia",
+     "titulo": "Atención de llamadas organizada",
+     "texto": "En camino: contestar desde el navegador, con cola y buzón de voz.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "¿Quién atiende cuando no puedo?",
+      "zymplo": "La atención telefónica en Zymplo está en camino. Por ahora anota tus recados conmigo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "El turno dictado al colgar",
+     "texto": "Un audio y la cita queda en tu agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La señora Ruiz quiere venir el miércoles a las cuatro.",
+      "zymplo": "Anotado el miércoles a las cuatro con la señora Ruiz."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quién llamó",
+     "texto": "Cada interesado guardado con el motivo y cómo te conoció.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Llamó Germán por un arreglo, lo mandó un vecino.",
+      "zymplo": "Sumado a tus interesados, origen recomendación."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Devolver a tiempo",
+     "texto": "Te avisa a la hora que elijas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame llamar a Germán cuando termine, a las seis.",
+      "zymplo": "Te aviso a las seis."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Seguir por mensaje",
+     "texto": "Si el cliente escribe, el mensaje queda en la bandeja con lo demás.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Germán mandó la foto?",
+      "zymplo": "Sí, está en la conversación."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Asistente que contesta",
+     "texto": "En camino: tomar el recado cuando no puedes.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Que conteste por mí mientras estoy ocupado.",
+      "zymplo": "Ese asistente está en camino. Hoy puedo recordarte devolver las llamadas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar la reserva",
+     "texto": "Según el país y la cuenta, envías un enlace de pago después de hablar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mándame el enlace de la seña de la señora Ruiz.",
+      "zymplo": "Con tu cuenta conectada te lo preparo para que se lo envíes."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Respuestas ya preparadas",
+     "texto": "En camino: que quien conteste sepa qué decir sobre horarios y servicios."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo contesta el teléfono hoy?",
+     "r": "No. La telefonía está en camino. Hoy te ayuda con los recados y la agenda."
+    },
+    {
+     "p": "¿Puedo anotar sin escribir?",
+     "r": "Sí, con un audio por WhatsApp."
+    },
+    {
+     "p": "¿Le avisa al cliente la cita?",
+     "r": "No automáticamente. Tú le escribes cuando quieras."
+    }
+   ],
+   "cta": "Que no se me pierdan los recados"
+  },
+  "pt": {
+   "persona": "quem atende o telefone do próprio negócio",
+   "titulo": "Que a ligação que você não atendeu não caia no esquecimento",
+   "bajada": "Pra quem trabalha com as mãos ocupadas: anota o recado falando e decide quando retornar; atender ligações está a caminho.",
+   "dolores": [
+    {
+     "titulo": "Toca na hora do serviço",
+     "texto": "Mãos ocupadas e a chamada se perde entre outras."
+    },
+    {
+     "titulo": "Retorno tarde",
+     "texto": "Quando você liga, a pessoa já arrumou outro."
+    },
+    {
+     "titulo": "Dado que se esquece",
+     "texto": "Endereço, horário e motivo são ditos rápido e não ficam escritos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "telefonia",
+     "titulo": "Atendimento de ligações",
+     "texto": "Em breve: atender pelo navegador, com fila e caixa de voz.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Quem atende quando eu não posso?",
+      "zymplo": "O atendimento telefônico no Zymplo está a caminho. Por ora anote os recados comigo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Horário ditado ao desligar",
+     "texto": "Um áudio e o compromisso fica na agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A dona Ruiz quer vir quarta às quatro.",
+      "zymplo": "Anotado quarta às quatro com a dona Ruiz."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem ligou",
+     "texto": "Cada interessado salvo com o motivo e como te conheceu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ligou o Germano sobre um conserto, indicação do vizinho.",
+      "zymplo": "Nos interessados, origem indicação."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Retornar na hora certa",
+     "texto": "O aviso chega no horário que você escolher.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de ligar pro Germano quando eu terminar, às seis.",
+      "zymplo": "Te aviso às seis."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Seguir por mensagem",
+     "texto": "Se o cliente escreve, a mensagem fica na caixa junto das outras.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "O Germano mandou a foto?",
+      "zymplo": "Mandou, está na conversa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Assistente que atende",
+     "texto": "Em breve: pegar o recado quando você não puder.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Quero que atenda por mim quando eu estiver ocupado.",
+      "zymplo": "Esse assistente está a caminho. Hoje posso te lembrar de retornar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar o sinal",
+     "texto": "Conforme o país e a conta, você manda um link de pagamento depois de falar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o link do sinal da dona Ruiz.",
+      "zymplo": "Com sua conta conectada, preparo pra você enviar."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Respostas já prontas",
+     "texto": "Em breve: quem atende saber o que dizer sobre horário e serviço."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo atende o telefone hoje?",
+     "r": "Não. Telefonia está a caminho. Hoje ajuda nos recados e na agenda."
+    },
+    {
+     "p": "Dá pra anotar sem digitar?",
+     "r": "Dá, com um áudio no WhatsApp."
+    },
+    {
+     "p": "Ele avisa o cliente do horário?",
+     "r": "Não sozinho. Quem escreve pro cliente é você."
+    }
+   ],
+   "cta": "Não quero mais perder recado"
+  },
+  "en": {
+   "persona": "owner who answers their own phone",
+   "titulo": "Stop the call you could not take from being forgotten",
+   "bajada": "For people with busy hands: record the message by voice and pick when to return it; call handling is coming.",
+   "dolores": [
+    {
+     "titulo": "It rings mid job",
+     "texto": "Hands full, and the call drowns among others."
+    },
+    {
+     "titulo": "Calling back late",
+     "texto": "By the time you ring, the person has found someone else."
+    },
+    {
+     "titulo": "Details that evaporate",
+     "texto": "Address, time and reason are said fast and never written down."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "telefonia",
+     "titulo": "Organized call handling",
+     "texto": "Coming: answer in the browser, with queue and voicemail.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Who picks up when I can't?",
+      "zymplo": "Phone handling in Zymplo is coming. For now note your messages with me."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Booking dictated after hanging up",
+     "texto": "One voice note and the appointment is in your calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mrs. Ruiz wants to come Wednesday at four.",
+      "zymplo": "Noted Wednesday at four with Mrs. Ruiz."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Who rang",
+     "texto": "Each prospect saved with reason and how they found you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "German called about a repair, a neighbor sent him.",
+      "zymplo": "Added to leads, source referral."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Call back on time",
+     "texto": "The alert arrives at the time you choose.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to ring German at six when I finish.",
+      "zymplo": "I'll alert you at six."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Carry on by message",
+     "texto": "If the client writes, the message sits in the inbox with the rest.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Did German send the photo?",
+      "zymplo": "Yes, it is in the conversation."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Assistant that answers",
+     "texto": "Coming: take the message when you cannot.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Have it pick up while I'm busy.",
+      "zymplo": "That assistant is coming. Today I can remind you to call back."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Collect a deposit",
+     "texto": "Depending on country and account, send a payment link after you talk.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the deposit link for Mrs. Ruiz.",
+      "zymplo": "With your account connected, I'll prepare it for you to send."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ready answers",
+     "texto": "Coming: whoever picks up knows what to say about hours and services."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo answer my phone today?",
+     "r": "No. Telephony is coming. Today it helps with messages and your calendar."
+    },
+    {
+     "p": "Can I note things without typing?",
+     "r": "Yes, with a WhatsApp voice note."
+    },
+    {
+     "p": "Does it tell the client the time?",
+     "r": "Not by itself. You message the client."
+    }
+   ],
+   "cta": "Stop losing my messages"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien trabaja con las manos ocupadas: anotás el recado hablando y decidís cuándo devolver; atender llamadas va en camino.",
+  "dolores": [
+   {
+    "titulo": "Suena mientras trabajás",
+    "texto": "Tenés las manos ocupadas y la llamada queda perdida entre otras."
+   },
+   {
+    "texto": "Cuando por fin llamás, la persona ya consiguió a otro."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "zymplo": "La atención telefónica en Zymplo está en camino. Por ahora anotá tus recados conmigo."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Recordame llamar a Germán cuando termine, a las seis."
+    }
+   },
+   {},
+   {
+    "texto": "En camino: tomar el recado cuando no podés."
+   },
+   {
+    "texto": "Según el país y la cuenta, enviás un enlace de pago después de hablar.",
+    "ejemplo": {
+     "persona": "Mandame el enlace de la seña de la señora Ruiz."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "No automáticamente. Vos le escribís cuando quieras."
+   }
+  ]
+ }
+}

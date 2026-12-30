@@ -1,0 +1,468 @@
+{
+ "id": "redes-sociales",
+ "textos": {
+  "es": {
+   "persona": "community manager",
+   "titulo": "Publicaciones, aprobaciones y abonos de tus cuentas, al día",
+   "bajada": "Anota qué se publica, qué espera el visto bueno y qué cliente no pagó el mes. Con un audio entre grabación y grabación.",
+   "dolores": [
+    {
+     "titulo": "Cada marca, su calendario",
+     "texto": "Varias cuentas a la vez y fechas especiales que no perdonan."
+    },
+    {
+     "titulo": "Esperando el visto bueno",
+     "texto": "La pieza está lista, el cliente no contesta y se pasa la hora."
+    },
+    {
+     "titulo": "El abono mensual",
+     "texto": "Publicas todos los días y a fin de mes toca perseguir el pago."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Calendario de publicaciones",
+     "texto": "Anotas cada publicación o grabación con fecha y hora y te avisa antes. Publicas tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Reel de la cafetería de Sol el viernes a las 18",
+      "zymplo": "Anotado: reel de Sol, viernes a las 18. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Abonos sin perseguir a ciegas",
+     "texto": "Ves quién pagó el mes y quién está vencido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién no pagó el abono?",
+      "zymplo": "Está pendiente Sol y vencido Tomás."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Aprobaciones pendientes",
+     "texto": "Dejas en tu lista lo que falta aprobar o corregir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Falta que Tomás apruebe los textos, revisar mañana",
+      "zymplo": "Anotado para mañana: textos de Tomás por aprobar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Fechas y reportes",
+     "texto": "Avisos para ti cada semana o cada mes, como preparar el informe de cada cuenta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cada mes el informe de Sol",
+      "zymplo": "Hecho, cada mes te lo recuerdo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cuentas que manejas",
+     "texto": "Guardas a cada cliente con sus datos y lo buscas rápido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Tomás como cliente",
+      "zymplo": "Guardado Tomás."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Lo que vendiste",
+     "texto": "Consultas las ventas registradas de tus servicios.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué vendí este mes?",
+      "zymplo": "Te paso las ventas registradas del mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "programacion",
+     "titulo": "Publicar solo",
+     "texto": "Estamos preparando la publicación programada en redes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Publica el reel de Sol el viernes",
+      "zymplo": "Publicar está en camino. Por ahora te aviso el viernes para que lo subas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Abono que se repite",
+     "texto": "Estamos preparando cobros mensuales que salen solos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que Sol pague sola cada mes",
+      "zymplo": "Eso está en camino. Por ahora te recuerdo mandarle el cobro."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Respuestas a mensajes",
+     "texto": "En camino, para contestar las preguntas que se repiten."
+    },
+    {
+     "titulo": "Opiniones de clientes",
+     "texto": "En camino, para seguir lo que dicen."
+    },
+    {
+     "titulo": "Campañas de mensajes",
+     "texto": "En camino, para armar envíos a tus contactos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Publica en las redes de mis clientes?",
+     "r": "Todavía no, está en camino. Hoy te avisa cuándo subirlo."
+    },
+    {
+     "p": "¿Arma el informe de alcance?",
+     "r": "No saca métricas de redes. Los informes son de tus ingresos y gastos."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Le escribes por WhatsApp tu próxima publicación."
+    }
+   ],
+   "cta": "Anota tu próxima publicación"
+  },
+  "pt": {
+   "persona": "social media",
+   "titulo": "Posts, aprovações e mensalidades das suas contas em dia",
+   "bajada": "Anote o que vai ao ar, o que espera o ok e quem não pagou o mês. Um áudio entre uma gravação e outra.",
+   "dolores": [
+    {
+     "titulo": "Cada marca tem seu calendário",
+     "texto": "Várias contas ao mesmo tempo e datas especiais que não perdoam."
+    },
+    {
+     "titulo": "Esperando o ok",
+     "texto": "A arte está pronta, o cliente some e o horário passa."
+    },
+    {
+     "titulo": "A mensalidade",
+     "texto": "Você posta todo dia e no fim do mês precisa correr atrás do pagamento."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Calendário de posts",
+     "texto": "Anote cada post ou gravação com data e hora e receba o aviso antes. Quem publica é você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Reels da cafeteria da Sol sexta às 18",
+      "zymplo": "Anotado: reels da Sol, sexta às 18. Aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Mensalidades claras",
+     "texto": "Veja quem pagou o mês e quem está atrasado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem não pagou a mensalidade?",
+      "zymplo": "Está em aberto a Sol e vencido o Tomás."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Aprovações pendentes",
+     "texto": "Deixe na lista o que falta aprovar ou corrigir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Falta o Tomás aprovar as legendas, ver amanhã",
+      "zymplo": "Anotado para amanhã: legendas do Tomás para aprovar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Datas e relatórios",
+     "texto": "Avisos para você toda semana ou todo mês, como preparar o relatório de cada conta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra todo mês do relatório da Sol",
+      "zymplo": "Feito, todo mês eu lembro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "As contas que você cuida",
+     "texto": "Guarde cada cliente com os dados e ache rápido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Tomás como cliente",
+      "zymplo": "Tomás salvo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "O que você vendeu",
+     "texto": "Consulte as vendas registradas dos seus serviços.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que vendi neste mês?",
+      "zymplo": "Segue as vendas registradas do mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "programacion",
+     "titulo": "Publicação programada",
+     "texto": "Estamos preparando o agendamento de posts nas redes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Publica o reels da Sol na sexta",
+      "zymplo": "Publicar está a caminho. Por enquanto aviso na sexta para você subir."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade que se repete",
+     "texto": "Estamos preparando cobranças mensais automáticas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que a Sol pague automático todo mês",
+      "zymplo": "Isso está a caminho. Por enquanto lembro você de mandar a cobrança."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Resposta a mensagens",
+     "texto": "A caminho, para responder as perguntas repetidas."
+    },
+    {
+     "titulo": "Avaliações de clientes",
+     "texto": "A caminho, para acompanhar o que falam."
+    },
+    {
+     "titulo": "Campanhas de mensagens",
+     "texto": "A caminho, para montar envios aos seus contatos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele posta nas redes dos clientes?",
+     "r": "Ainda não, está a caminho. Hoje ele avisa a hora de subir."
+    },
+    {
+     "p": "Ele monta relatório de alcance?",
+     "r": "Não puxa métricas das redes. Os relatórios são das suas entradas e saídas."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande no WhatsApp seu próximo post."
+    }
+   ],
+   "cta": "Anote seu próximo post"
+  },
+  "en": {
+   "persona": "social media manager",
+   "titulo": "Posts, approvals and retainers for your accounts on track",
+   "bajada": "Note what goes live, what awaits the OK and who has not paid this month. A voice note between shoots.",
+   "dolores": [
+    {
+     "titulo": "Every brand, its calendar",
+     "texto": "Several accounts at once and special dates that do not forgive."
+    },
+    {
+     "titulo": "Waiting for the OK",
+     "texto": "The piece is ready, the client goes quiet and the slot passes."
+    },
+    {
+     "titulo": "The monthly retainer",
+     "texto": "You post daily and at month end you still chase the payment."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Posting calendar",
+     "texto": "Note each post or shoot with date and time and get a reminder. You do the publishing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sol's cafe reel Friday at 18",
+      "zymplo": "Noted: Sol's reel, Friday at 18. I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Clear retainers",
+     "texto": "See who paid this month and who is overdue.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who has not paid the retainer?",
+      "zymplo": "Sol is pending and Tomas is overdue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pending approvals",
+     "texto": "Keep on your list what still needs approval or edits.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tomas still has to approve the captions, check tomorrow",
+      "zymplo": "Noted for tomorrow: Tomas's captions awaiting approval."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Dates and reports",
+     "texto": "Weekly or monthly reminders for you, such as preparing each account's report.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me monthly about Sol's report",
+      "zymplo": "Done, I will remind you every month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Accounts you manage",
+     "texto": "Save each client with their details and find them fast.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Tomas as a client",
+      "zymplo": "Tomas is saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "What you sold",
+     "texto": "Check the recorded sales of your services.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I sell this month?",
+      "zymplo": "Here are this month's recorded sales."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "programacion",
+     "titulo": "Scheduled publishing",
+     "texto": "We are preparing scheduled posting to social networks.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Publish Sol's reel on Friday",
+      "zymplo": "Publishing is on the way. For now I will remind you Friday to upload it."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Repeating retainer",
+     "texto": "We are preparing automatic monthly charges.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Sol pay automatically every month",
+      "zymplo": "That is on the way. For now I will remind you to send the request."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Replies to messages",
+     "texto": "On the way, to answer repeated questions."
+    },
+    {
+     "titulo": "Client reviews",
+     "texto": "On the way, to follow what people say."
+    },
+    {
+     "titulo": "Message campaigns",
+     "texto": "On the way, to put together sends to your contacts."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it post to my clients' accounts?",
+     "r": "Not yet, it is on the way. Today it reminds you when to upload."
+    },
+    {
+     "p": "Does it build reach reports?",
+     "r": "It does not pull social metrics. Reports cover your income and expenses."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send your next post on WhatsApp."
+    }
+   ],
+   "cta": "Note your next post"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá qué se publica, qué espera el visto bueno y qué cliente no pagó el mes. Con un audio entre grabación y grabación.",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Publicás todos los días y a fin de mes toca perseguir el pago."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotás cada publicación o grabación con fecha y hora y te avisa antes. Publicás vos."
+   },
+   {},
+   {
+    "texto": "Dejás en tu lista lo que falta aprobar o corregir."
+   },
+   {
+    "texto": "Avisos para vos cada semana o cada mes, como preparar el informe de cada cuenta.",
+    "ejemplo": {
+     "persona": "Recordame cada mes el informe de Sol"
+    }
+   },
+   {
+    "titulo": "Cuentas que manejás",
+    "texto": "Guardás a cada cliente con sus datos y lo buscás rápido.",
+    "ejemplo": {
+     "persona": "Guardá a Tomás como cliente"
+    }
+   },
+   {
+    "texto": "Consultás las ventas registradas de tus servicios."
+   },
+   {
+    "ejemplo": {
+     "persona": "Publicá el reel de Sol el viernes"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Le escribís por WhatsApp tu próxima publicación."
+   }
+  ],
+  "cta": "Anotá tu próxima publicación"
+ }
+}

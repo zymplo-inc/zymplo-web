@@ -1,0 +1,495 @@
+{
+ "id": "programacion",
+ "textos": {
+  "es": {
+   "persona": "programador",
+   "titulo": "Entregas, mantenimientos y pagos de tus clientes, sin planillas",
+   "bajada": "Anota el bug que prometiste, la cuota de mantenimiento y lo que falta cobrar. Un mensaje y sigues programando.",
+   "dolores": [
+    {
+     "titulo": "El arreglo chiquito",
+     "texto": "Te piden algo por chat mientras estás en otra cosa y se te borra."
+    },
+    {
+     "titulo": "Mantenimientos mensuales",
+     "texto": "Hay clientes que pagan cada mes y revisarlo uno por uno cansa."
+    },
+    {
+     "titulo": "Facturar da pereza",
+     "texto": "El código salió a tiempo y la factura quedó para otro día."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura sin salir del chat",
+     "texto": "Preparas y emites tu factura en los países donde ya está habilitada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura a Bruno por la web",
+      "zymplo": "La preparo si tu país está habilitado. Revisa antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Cobros de cada mes",
+     "texto": "Te avisas cada mes de los mantenimientos para cobrarlos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cada día 5 recuérdame cobrar el mantenimiento de Bruno",
+      "zymplo": "Listo. Cada día 5 te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Lo que prometiste",
+     "texto": "Arreglos y mejoras en una lista con fecha y aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arreglar el formulario de Valeria el miércoles",
+      "zymplo": "Anotado para el miércoles: formulario de Valeria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Antes de responder",
+     "texto": "Ves lo que ya le cobraste y lo registrado de ese cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué le cobré a Valeria?",
+      "zymplo": "Te muestro lo cobrado y lo registrado de Valeria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Dominios y servicios pagos",
+     "texto": "Registras hospedaje, dominios y licencias que pagas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Renové el dominio de Bruno",
+      "zymplo": "Lo anoto como gasto. ¿Cuánto pagaste?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "También en el teléfono",
+     "texto": "Además del chat tienes una app para revisar informes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Tiene app?",
+      "zymplo": "Sí, hay app para el teléfono además del chat."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cuotas automáticas",
+     "texto": "Estamos preparando los cobros que se repiten solos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cóbrale a Bruno automático cada mes",
+      "zymplo": "Eso está en camino. Por ahora te aviso cada mes para cobrarle."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato del proyecto",
+     "texto": "Estamos preparando la firma de contratos desde el celular.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda el contrato a Valeria para firmar",
+      "zymplo": "La firma está en camino. Por ahora puedo recordarte pedírsela."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Conexiones propias",
+     "texto": "En camino, para unir Zymplo con lo que ya usas."
+    },
+    {
+     "titulo": "Opiniones de clientes",
+     "texto": "En camino, para juntar lo que dicen de tu trabajo."
+    },
+    {
+     "titulo": "Tus servicios en una página",
+     "texto": "En camino, para mostrar lo que ofreces."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Puedo conectarlo a mi código?",
+     "r": "Todavía no hay conexión para que la uses, está en camino. Hoy se maneja por chat y app."
+    },
+    {
+     "p": "¿Cobra solo las mensualidades?",
+     "r": "No. Te avisa y tú mandas el cobro."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp tu primer pendiente."
+    }
+   ],
+   "cta": "Anota lo que prometiste entregar"
+  },
+  "pt": {
+   "persona": "programador",
+   "titulo": "Entregas, manutenção e pagamentos dos clientes sem planilha",
+   "bajada": "Anote o bug prometido, a mensalidade de manutenção e o que falta receber. Uma mensagem e você volta ao código.",
+   "dolores": [
+    {
+     "titulo": "O ajuste pequeno",
+     "texto": "Pedem algo no chat enquanto você está em outra e a lembrança some."
+    },
+    {
+     "titulo": "Manutenção mensal",
+     "texto": "Tem cliente que paga todo mês e conferir um por um cansa."
+    },
+    {
+     "titulo": "Nota dá preguiça",
+     "texto": "O código saiu no prazo e a nota ficou para outro dia."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota sem sair do chat",
+     "texto": "Prepare e emita sua nota nos países onde já está habilitado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota do site do Bruno",
+      "zymplo": "Preparo se o seu país estiver habilitado. Confira antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Cobranças de todo mês",
+     "texto": "Receba o aviso mensal das manutenções para cobrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Todo dia 5 me lembra de cobrar a manutenção do Bruno",
+      "zymplo": "Pronto. Todo dia 5 eu aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "O que você prometeu",
+     "texto": "Correções e melhorias numa lista com data e aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arrumar o formulário da Valéria na quarta",
+      "zymplo": "Anotado para quarta: formulário da Valéria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Antes de responder",
+     "texto": "Veja o que já cobrou e o que está registrado daquele cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que eu cobrei da Valéria?",
+      "zymplo": "Mostro o que foi cobrado e registrado da Valéria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Domínios e serviços pagos",
+     "texto": "Registre hospedagem, domínios e licenças que você paga.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Renovei o domínio do Bruno",
+      "zymplo": "Anoto como gasto. Quanto você pagou?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "No telefone também",
+     "texto": "Além do chat, há um app para ver seus relatórios.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tem app?",
+      "zymplo": "Tem sim, um app no telefone além do chat."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade automática",
+     "texto": "Estamos preparando cobranças que se repetem sozinhas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra o Bruno automático todo mês",
+      "zymplo": "Isso está a caminho. Por enquanto aviso você todo mês para cobrar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato do projeto",
+     "texto": "Estamos preparando a assinatura de contratos pelo celular.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o contrato para a Valéria assinar",
+      "zymplo": "A assinatura está a caminho. Por enquanto lembro você de pedir."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Conexões próprias",
+     "texto": "A caminho, para ligar o Zymplo ao que você já usa."
+    },
+    {
+     "titulo": "Avaliações de clientes",
+     "texto": "A caminho, para reunir o que falam do seu trabalho."
+    },
+    {
+     "titulo": "Seus serviços numa página",
+     "texto": "A caminho, para mostrar o que você oferece."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Posso ligar ao meu código?",
+     "r": "Ainda não há conexão para você usar, está a caminho. Hoje funciona por chat e app."
+    },
+    {
+     "p": "Ele cobra as mensalidades sozinho?",
+     "r": "Não. Ele avisa e você envia a cobrança."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande no WhatsApp sua primeira pendência."
+    }
+   ],
+   "cta": "Anote o que você prometeu entregar"
+  },
+  "en": {
+   "persona": "developer",
+   "titulo": "Deliveries, upkeep and client payments with no spreadsheets",
+   "bajada": "Note the promised bug fix, the monthly upkeep fee and what is still unpaid. One message and you are back to code.",
+   "dolores": [
+    {
+     "titulo": "The tiny fix",
+     "texto": "Someone asks in chat while you are busy and it slips your mind."
+    },
+    {
+     "titulo": "Monthly upkeep",
+     "texto": "Some clients pay every month and checking them one by one is tiring."
+    },
+    {
+     "titulo": "Invoicing drags",
+     "texto": "The code shipped on time and the invoice got left for later."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice from the chat",
+     "texto": "Prepare and issue your invoice in countries where it is already enabled.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Bruno for the website",
+      "zymplo": "I will prepare it if your country is enabled. Check before issuing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Monthly collections",
+     "texto": "Get a monthly nudge about upkeep fees to collect.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Every 5th remind me to charge Bruno's upkeep",
+      "zymplo": "Done. I will remind you every 5th."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "What you promised",
+     "texto": "Fixes and improvements on a list with dates and alerts.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Fix Valeria's form on Wednesday",
+      "zymplo": "Noted for Wednesday: Valeria's form."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Before you reply",
+     "texto": "See what you already charged and what is on record for that client.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I charge Valeria?",
+      "zymplo": "Here is what was charged and recorded for Valeria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Domains and paid services",
+     "texto": "Record hosting, domains and licences you pay for.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I renewed Bruno's domain",
+      "zymplo": "I will note it as an expense. How much did you pay?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "On your phone too",
+     "texto": "Besides the chat there is an app to check your reports.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Is there an app?",
+      "zymplo": "Yes, there is a phone app besides the chat."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Automatic monthly fees",
+     "texto": "We are preparing charges that repeat on their own.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Charge Bruno automatically every month",
+      "zymplo": "That is on the way. For now I will remind you monthly to charge him."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Project contract",
+     "texto": "We are preparing contract signing from the phone.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send Valeria the contract to sign",
+      "zymplo": "Signing is on the way. For now I can remind you to ask her."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Your own connections",
+     "texto": "On the way, to link Zymplo with what you already use."
+    },
+    {
+     "titulo": "Client reviews",
+     "texto": "On the way, to gather what people say about your work."
+    },
+    {
+     "titulo": "Your services on a page",
+     "texto": "On the way, to show what you offer."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I hook it into my code?",
+     "r": "There is no connection for you to use yet; it is on the way. Today it runs through chat and app."
+    },
+    {
+     "p": "Does it charge monthly fees by itself?",
+     "r": "No. It reminds you and you send the request."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send your first pending item on WhatsApp."
+    }
+   ],
+   "cta": "Note what you promised to ship"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá el bug que prometiste, la cuota de mantenimiento y lo que falta cobrar. Un mensaje y seguís programando.",
+  "resuelve": [
+   {
+    "texto": "Preparás y emitís tu factura en los países donde ya está habilitada.",
+    "ejemplo": {
+     "zymplo": "La preparo si tu país está habilitado. Revisá antes de emitir."
+    }
+   },
+   {
+    "texto": "Te avisás cada mes de los mantenimientos para cobrarlos.",
+    "ejemplo": {
+     "persona": "Cada día 5 recordame cobrar el mantenimiento de Bruno"
+    }
+   },
+   {},
+   {},
+   {
+    "texto": "Registrás hospedaje, dominios y licencias que pagás."
+   },
+   {
+    "texto": "Además del chat tenés una app para revisar informes."
+   },
+   {
+    "ejemplo": {
+     "persona": "Cobrale a Bruno automático cada mes"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mandá el contrato a Valeria para firmar"
+    }
+   }
+  ],
+  "viene": [
+   {
+    "texto": "En camino, para unir Zymplo con lo que ya usás."
+   },
+   {},
+   {
+    "texto": "En camino, para mostrar lo que ofrecés."
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te avisa y vos mandás el cobro."
+   },
+   {
+    "r": "Escribís por WhatsApp tu primer pendiente."
+   }
+  ],
+  "cta": "Anotá lo que prometiste entregar"
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "Facturar da pereza",
+    "Cobrar queda para después"
+   ],
+   [
+    "la factura quedó para otro día",
+    "el cobro quedó para otro día"
+   ]
+  ],
+  "en": [
+   [
+    "Invoicing drags",
+    "Billing drags"
+   ],
+   [
+    "the invoice got left",
+    "the billing got left"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,427 @@
+{
+ "id": "guia-de-turismo",
+ "textos": {
+  "es": {
+   "persona": "guía de turismo",
+   "titulo": "Tus recorridos del día sin cruces ni señas olvidadas",
+   "bajada": "Anota salidas, grupos y pagos por WhatsApp entre el punto de encuentro y la próxima parada.",
+   "dolores": [
+    {
+     "titulo": "Dos grupos en la misma mañana",
+     "texto": "Confirmaste por chat a una pareja sin ver que ya tenías la caminata del centro."
+    },
+    {
+     "titulo": "La seña que no sabes si llegó",
+     "texto": "Temporada alta, muchos mensajes y ninguna certeza de quién pagó."
+    },
+    {
+     "titulo": "Gastos del recorrido que se evaporan",
+     "texto": "Entradas, traslado y agua salen de tu bolsillo y no quedan anotados."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Recorridos con hora y aviso",
+     "texto": "Anota cada salida por texto o audio. Te avisa antes y puedes preguntar qué tienes hoy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué recorridos tengo hoy?",
+      "zymplo": "Centro histórico a las nueve con el grupo de Hannah y atardecer a las cinco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Seña con enlace de pago",
+     "texto": "De una deuda anotada generas QR Pix o enlace y lo envías tú. Depende de tu país y de la cuenta que conectes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el enlace de la seña de Tobías",
+      "zymplo": "Con tu cuenta conectada lo preparo para que se lo mandes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos de la salida anotados",
+     "texto": "Registra entradas, traslados y refrigerios, o manda foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del ticket de las entradas del museo",
+      "zymplo": "Dejé el gasto de las entradas anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Qué dejó la temporada",
+     "texto": "Cuánto entró y salió y un resumen de cada mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo me fue este mes?",
+      "zymplo": "Te muestro lo que entró, lo que salió y el resumen."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Viajeros y hoteles que te recomiendan",
+     "texto": "Guarda sus datos para encontrarlos cuando vuelven a escribir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda al recepcionista Tomás, me manda grupos",
+      "zymplo": "Guardé a Tomás con esa nota."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reserva en línea, en camino",
+     "texto": "Estamos preparando que el viajero reserve su lugar. Todavía no está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que la gente reserve sola el recorrido",
+      "zymplo": "Eso está en camino. Por ahora anota tú la reserva y yo te aviso."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Vitrina de tus paseos, en camino",
+     "texto": "Estamos preparando una vitrina para mostrar tus recorridos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Publica mi paseo en barco",
+      "zymplo": "Eso está en camino. Por ahora puedo recordarte promocionarlo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Opiniones de tus grupos",
+     "texto": "En camino: pedir y reunir las opiniones después del recorrido."
+    },
+    {
+     "titulo": "Cobrar en el lugar",
+     "texto": "En camino: registrar ventas al momento en el punto de encuentro."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿El turista reserva sin escribirme?",
+     "r": "Todavía no, está en camino. Tú anotas la reserva."
+    },
+    {
+     "p": "¿Controla los cupos del grupo?",
+     "r": "No controla cupos. Puedes anotar cuántos van en el detalle de cada salida."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y dictas las salidas que ya tienes tomadas."
+    }
+   ],
+   "cta": "Anota tu próximo recorrido"
+  },
+  "pt": {
+   "persona": "guia de turismo",
+   "titulo": "Passeios do dia sem choque nem sinal esquecido",
+   "bajada": "Anote saídas, grupos e pagamentos pelo WhatsApp entre o ponto de encontro e a próxima parada.",
+   "dolores": [
+    {
+     "titulo": "Dois grupos na mesma manhã",
+     "texto": "Confirmou um casal pelo chat sem ver que já tinha a caminhada do centro."
+    },
+    {
+     "titulo": "O sinal que não se sabe se caiu",
+     "texto": "Alta temporada, muita mensagem e nenhuma certeza de quem pagou."
+    },
+    {
+     "titulo": "Gasto do passeio que evapora",
+     "texto": "Ingresso, transporte e água saem do seu bolso e não ficam anotados."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Passeios com hora e aviso",
+     "texto": "Anote cada saída por texto ou áudio. Ele avisa antes e você pergunta o que tem hoje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais passeios tenho hoje?",
+      "zymplo": "Centro histórico às nove com o grupo da Hannah e pôr do sol às cinco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal com link de pagamento",
+     "texto": "De uma dívida anotada você gera QR Pix ou link e envia. Depende do país e da conta que conectar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera o link do sinal do Tobías",
+      "zymplo": "Com sua conta conectada preparo para você mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos da saída anotados",
+     "texto": "Registre ingressos, transporte e lanches, ou mande foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto do recibo dos ingressos do museu",
+      "zymplo": "Deixei o gasto dos ingressos anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que a temporada deixou",
+     "texto": "Quanto entrou e saiu e um resumo de cada mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como foi meu mês?",
+      "zymplo": "Mostro o que entrou, o que saiu e o resumo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Viajantes e hotéis parceiros",
+     "texto": "Guarde os dados para achar quando voltarem a escrever.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o recepcionista Tomás, ele me manda grupos",
+      "zymplo": "Guardei o Tomás com essa nota."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reserva online, a caminho",
+     "texto": "Estamos preparando para o viajante reservar a vaga. Ainda não está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Deixa o pessoal reservar o passeio sozinho",
+      "zymplo": "Isso está a caminho. Por ora anote a reserva e eu te aviso."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Vitrine de passeios, a caminho",
+     "texto": "Estamos preparando uma vitrine para mostrar seus roteiros.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Publica meu passeio de barco",
+      "zymplo": "Isso está a caminho. Por enquanto posso te lembrar de divulgar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Avaliações dos grupos",
+     "texto": "A caminho: pedir e juntar opiniões depois do passeio."
+    },
+    {
+     "titulo": "Vender no local",
+     "texto": "A caminho: registrar vendas na hora no ponto de encontro."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O turista reserva sem falar comigo?",
+     "r": "Ainda não, está a caminho. Você anota a reserva."
+    },
+    {
+     "p": "Controla as vagas do grupo?",
+     "r": "Não controla vagas. Dá para anotar quantos vão no detalhe de cada saída."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Escreva pelo WhatsApp e dite as saídas já fechadas."
+    }
+   ],
+   "cta": "Anote seu próximo passeio"
+  },
+  "en": {
+   "persona": "tour guide",
+   "titulo": "Today's tours without clashes or forgotten deposits",
+   "bajada": "Note departures, groups and payments on WhatsApp between the meeting point and the next stop.",
+   "dolores": [
+    {
+     "titulo": "Two groups in one morning",
+     "texto": "You confirmed a couple in chat without seeing the downtown walk was already booked."
+    },
+    {
+     "titulo": "Did the deposit arrive",
+     "texto": "Peak season, many messages and no certainty about who paid."
+    },
+    {
+     "titulo": "Tour costs that vanish",
+     "texto": "Tickets, transport and water come out of your pocket and go unrecorded."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Tours with time and alert",
+     "texto": "Note each departure by text or voice. You get an alert and can ask what is on today.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What tours do I have today?",
+      "zymplo": "Old town at nine with Hannah's group and sunset at five."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposit with a payment link",
+     "texto": "From a noted debt, generate a Pix QR or link and send it. Depends on your country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Generate the deposit link for Tobías",
+      "zymplo": "With your account connected I will prepare it for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Tour expenses noted",
+     "texto": "Record tickets, transport and snacks, or send a photo of the receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the museum ticket receipt",
+      "zymplo": "I have logged the ticket expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the season left you",
+     "texto": "Money in, money out and a summary of each month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did this month go?",
+      "zymplo": "Here is what came in, what went out and the summary."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Travellers and hotel contacts",
+     "texto": "Save their details so you can find them when they write again.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save receptionist Tomas, he sends me groups",
+      "zymplo": "Saved Tomas with that note."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Online booking, on the way",
+     "texto": "We are preparing for travellers to book their spot. Not available yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Let people book the tour themselves",
+      "zymplo": "That is on the way. For now note the booking and I will alert you."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Tour showcase, on the way",
+     "texto": "We are preparing a showcase for your tours.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Publish my boat trip",
+      "zymplo": "That is on the way. For now I can remind you to promote it."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Group reviews",
+     "texto": "On the way: ask for and gather opinions after the tour."
+    },
+    {
+     "titulo": "Selling on the spot",
+     "texto": "On the way: record sales right at the meeting point."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can tourists book without messaging me?",
+     "r": "Not yet, it is on the way. You note the booking."
+    },
+    {
+     "p": "Does it manage group capacity?",
+     "r": "It does not manage capacity. You can note headcount in each departure's details."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Write on WhatsApp and dictate the departures already booked."
+    }
+   ],
+   "cta": "Note your next tour"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá salidas, grupos y pagos por WhatsApp entre el punto de encuentro y la próxima parada.",
+  "dolores": [
+   {},
+   {
+    "titulo": "La seña que no sabés si llegó"
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá cada salida por texto o audio. Te avisa antes y podés preguntar qué tenés hoy."
+   },
+   {
+    "texto": "De una deuda anotada generás QR Pix o enlace y lo enviás vos. Depende de tu país y de la cuenta que conectes.",
+    "ejemplo": {
+     "persona": "Generá el enlace de la seña de Tobías"
+    }
+   },
+   {
+    "texto": "Registrá entradas, traslados y refrigerios, o mandá foto del comprobante."
+   },
+   {},
+   {
+    "texto": "Guardá sus datos para encontrarlos cuando vuelven a escribir.",
+    "ejemplo": {
+     "persona": "Guardá al recepcionista Tomás, me manda grupos"
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Eso está en camino. Por ahora anotá vos la reserva y yo te aviso."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Publicá mi paseo en barco"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no, está en camino. Vos anotás la reserva."
+   },
+   {
+    "r": "No controla cupos. Podés anotar cuántos van en el detalle de cada salida."
+   },
+   {
+    "r": "Escribís por WhatsApp y dictás las salidas que ya tenés tomadas."
+   }
+  ],
+  "cta": "Anotá tu próximo recorrido"
+ }
+}

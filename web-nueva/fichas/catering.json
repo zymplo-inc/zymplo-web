@@ -1,0 +1,459 @@
+{
+ "id": "catering",
+ "textos": {
+  "es": {
+   "persona": "cocinera o cocinero de catering",
+   "titulo": "Eventos, compras del mercado y cobros ordenados",
+   "bajada": "Para quien cocina para fiestas y reuniones: qué se entrega cada día, cuánto costó el mercado y quién falta pagar.",
+   "dolores": [
+    {
+     "titulo": "Compras sin cuenta",
+     "texto": "Vas al mercado tres veces por evento y al final no sabes si el menú dejó margen."
+    },
+    {
+     "titulo": "Cantidad de invitados que cambia",
+     "texto": "Avisan por audio que son diez más y queda enterrado en el chat."
+    },
+    {
+     "titulo": "Señas para comprar insumos",
+     "texto": "Empiezas a cocinar sin recordar si la familia dejó el adelanto."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Fechas de servicio",
+     "texto": "Cada evento con hora de entrega y cantidad de personas en el título.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda almuerzo para ochenta de la familia Ríos, domingo a las 12.",
+      "zymplo": "Anotado: domingo 12 h, almuerzo familia Ríos, ochenta personas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Mercado y carnicería",
+     "texto": "Registra cada compra del evento apenas pagas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré carne y verduras para el almuerzo Ríos.",
+      "zymplo": "Compra registrada: carne y verduras, almuerzo Ríos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus proveedores de confianza",
+     "texto": "Carnicería, verdulería y alquiler de vajilla guardados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la verdulería de don Pepe.",
+      "zymplo": "Don Pepe quedó en tus proveedores, verduras."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto dejó el mes",
+     "texto": "Ingresos y gastos desde la foto del comprobante, por categoría.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo voy con la meta de este mes?",
+      "zymplo": "Te muestro lo que entró contra tu meta del mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para eventos de empresa",
+     "texto": "Tu factura o nota según tu país, para quien la necesita.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La oficina de Lorena pide factura del desayuno.",
+      "zymplo": "Preparamos el comprobante según tu país. Revisa los datos antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Adelantos y saldos",
+     "texto": "Mira quién falta antes de cargar las bandejas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿La familia Ríos completó?",
+      "zymplo": "Saldo pendiente. Si te pagaron, dime y lo marco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pedidos desde un enlace",
+     "texto": "Pronto tus clientes van a poder elegir menú y cantidad.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero que elijan el menú solos.",
+      "zymplo": "Así se verá: pedido con menú, personas y fecha para que aceptes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Recetas por porción",
+     "texto": "En camino: calcular ingredientes según los invitados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto arroz para ochenta?",
+      "zymplo": "Pronto vas a poder verlo desde tu receta."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Propuesta de menú",
+     "texto": "Vas a poder cotizar por persona, con entrada, plato y servicio."
+    },
+    {
+     "titulo": "Despensa al día",
+     "texto": "En camino: saber qué queda antes de volver a comprar."
+    },
+    {
+     "titulo": "Tu carta de eventos",
+     "texto": "Más adelante, una página para mostrar tus menús."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula las porciones?",
+     "r": "Todavía no. Hoy organiza fechas, compras, gastos y cobros."
+    },
+    {
+     "p": "¿Puedo anotar compras desde el mercado?",
+     "r": "Sí, con un audio o la foto del ticket."
+    },
+    {
+     "p": "¿Necesito la app para empezar?",
+     "r": "No, para anotar tu primer evento basta WhatsApp."
+    }
+   ],
+   "cta": "Ordenar mis eventos de cocina"
+  },
+  "pt": {
+   "persona": "quem faz buffet e comida pra festa",
+   "titulo": "Festas, compras do mercado e recebimentos em ordem",
+   "bajada": "Pra quem cozinha pra evento: o que entrega em cada dia, quanto foi no mercado e quem falta pagar.",
+   "dolores": [
+    {
+     "titulo": "Compra sem conta",
+     "texto": "Você vai três vezes ao mercado por festa e no fim não sabe se o cardápio deu lucro."
+    },
+    {
+     "titulo": "Número de convidados que muda",
+     "texto": "Avisam por áudio que são dez a mais e fica enterrado no chat."
+    },
+    {
+     "titulo": "Sinal pra comprar insumo",
+     "texto": "Você começa a cozinhar sem lembrar se a família adiantou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Datas de serviço",
+     "texto": "Cada festa com hora de entrega e quantidade de gente no título.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca almoço pra oitenta da família Ribeiro, domingo às 12h.",
+      "zymplo": "Anotado: domingo 12h, almoço família Ribeiro, oitenta pessoas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Mercado e açougue",
+     "texto": "Registre cada compra da festa assim que pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei carne e legumes pro almoço dos Ribeiro.",
+      "zymplo": "Compra registrada: carne e legumes, almoço Ribeiro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores de confiança",
+     "texto": "Açougue, hortifruti e locação de louça guardados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o hortifruti do seu Pedro.",
+      "zymplo": "Seu Pedro está nos seus fornecedores, legumes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto o mês deixou",
+     "texto": "Entradas e gastos a partir da foto do comprovante, por categoria.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como tô na meta deste mês?",
+      "zymplo": "Te mostro o que entrou em relação à sua meta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pra evento de empresa",
+     "texto": "Sua nota pra quem precisa, dependendo do seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O escritório da Lorena pede nota do café da manhã.",
+      "zymplo": "Vamos preparar, dependendo do seu país. Confira os dados antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Sinal e restante",
+     "texto": "Veja quem falta antes de carregar as travessas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A família Ribeiro quitou?",
+      "zymplo": "Saldo pendente. Se pagaram, me fala que eu marco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pedido por link",
+     "texto": "Em breve seus clientes vão escolher cardápio e quantidade.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que escolham o cardápio sozinhos.",
+      "zymplo": "Vai ficar assim: pedido com cardápio, pessoas e data pra você aceitar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Receita por porção",
+     "texto": "Vem aí: calcular ingredientes pelo número de convidados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto arroz pra oitenta?",
+      "zymplo": "Em breve você vai ver pela sua receita."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Proposta de cardápio",
+     "texto": "Vai dar pra orçar por pessoa, com entrada, prato e serviço."
+    },
+    {
+     "titulo": "Despensa em dia",
+     "texto": "Vem aí: saber o que sobrou antes de comprar de novo."
+    },
+    {
+     "titulo": "Seu cardápio de eventos",
+     "texto": "Mais pra frente, uma página com seus menus."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele calcula as porções?",
+     "r": "Ainda não. Hoje organiza datas, compras, gastos e recebimentos."
+    },
+    {
+     "p": "Posso anotar compra de dentro do mercado?",
+     "r": "Pode, com áudio ou foto do cupom."
+    },
+    {
+     "p": "Preciso do app pra começar?",
+     "r": "Não, pra marcar a primeira festa basta o WhatsApp."
+    }
+   ],
+   "cta": "Organizar meus buffets"
+  },
+  "en": {
+   "persona": "caterer",
+   "titulo": "Events, market runs and payments in order",
+   "bajada": "For people who cook for parties and gatherings: what's due each day, what the shopping cost and who still has to pay.",
+   "dolores": [
+    {
+     "titulo": "Shopping with no tally",
+     "texto": "Three market runs per event and you can't tell if the menu made money."
+    },
+    {
+     "titulo": "Guest numbers that shift",
+     "texto": "A voice note says ten more are coming and it gets buried."
+    },
+    {
+     "titulo": "Deposits for ingredients",
+     "texto": "You start cooking unsure whether the family paid upfront."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Service dates",
+     "texto": "Each event with delivery time and headcount in the title.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book lunch for eighty, the Rivers family, Sunday at noon.",
+      "zymplo": "Noted: Sunday noon, Rivers lunch, eighty guests."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Market and butcher",
+     "texto": "Record each event purchase as you pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought meat and veg for the Rivers lunch.",
+      "zymplo": "Purchase recorded: meat and veg, Rivers lunch."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Trusted suppliers",
+     "texto": "Butcher, greengrocer and crockery hire kept.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Pete's greengrocery.",
+      "zymplo": "Pete added to your suppliers, vegetables."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the month left",
+     "texto": "Income and costs from receipt photos, by category.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How am I doing on this month's goal?",
+      "zymplo": "Here's what came in against your monthly goal."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices for office events",
+     "texto": "Your invoice for whoever needs one, where available in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorraine's office wants an invoice for the breakfast.",
+      "zymplo": "Let's prepare it, where available in your country. Check the details first."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Deposits and balances",
+     "texto": "See who's left before you load the trays.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Did the Rivers family settle?",
+      "zymplo": "Balance pending. If they paid, tell me and I'll mark it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Orders from a link",
+     "texto": "Soon clients will be able to pick a menu and headcount.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want them to choose the menu themselves.",
+      "zymplo": "This is how it will look: menu, guests and date for you to accept."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Recipes per portion",
+     "texto": "Coming soon: work out ingredients from guest numbers.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much rice for eighty?",
+      "zymplo": "Soon you'll see it from your recipe."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Menu proposals",
+     "texto": "You'll be able to quote per head with starter, main and service."
+    },
+    {
+     "titulo": "Pantry up to date",
+     "texto": "Coming soon: know what's left before shopping again."
+    },
+    {
+     "titulo": "Your event menus",
+     "texto": "Later, a page to show your menus."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it calculate portions?",
+     "r": "Not yet. Today it organises dates, purchases, costs and payments."
+    },
+    {
+     "p": "Can I log shopping from the market?",
+     "r": "Yes, with a voice note or receipt photo."
+    },
+    {
+     "p": "Do I need the app to start?",
+     "r": "No, WhatsApp is enough to book your first event."
+    }
+   ],
+   "cta": "Sort my catering jobs"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Vas al mercado tres veces por evento y al final no sabés si el menú dejó margen."
+   },
+   {},
+   {
+    "texto": "Empezás a cocinar sin recordar si la familia dejó el adelanto."
+   }
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Agendá almuerzo para ochenta de la familia Ríos, domingo a las 12."
+    }
+   },
+   {
+    "texto": "Registrá cada compra del evento apenas pagás."
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá la verdulería de don Pepe."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "Preparamos el comprobante según tu país. Revisá los datos antes."
+    }
+   },
+   {
+    "texto": "Mirá quién falta antes de cargar las bandejas.",
+    "ejemplo": {
+     "zymplo": "Saldo pendiente. Si te pagaron, decime y lo marco."
+    }
+   },
+   {},
+   {}
+  ]
+ }
+}

@@ -1,0 +1,453 @@
+{
+ "id": "proveedor-de-internet",
+ "textos": {
+  "es": {
+   "persona": "dueño o dueña de un proveedor de internet chico",
+   "titulo": "Abonados, instalaciones y cobros de tu red en un solo lugar",
+   "bajada": "Para proveedores de barrio o de pueblo: quién debe, qué visita toca y qué escribió cada abonado, sin cruzar planillas.",
+   "dolores": [
+    {
+     "titulo": "Morosidad que se acumula",
+     "texto": "Cuando hay muchos abonados, revisar pagos a mano lleva días y se escapan cuentas."
+    },
+    {
+     "titulo": "Reclamos por varios lados",
+     "texto": "Llamadas, mensajes y vecinos: la queja de la señal lenta se anota en ningún lugar."
+    },
+    {
+     "titulo": "Instalaciones sin orden",
+     "texto": "El técnico recibe cambios por audio y alguna visita queda sin hacer."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Abonados con pago pendiente",
+     "texto": "Zymplo te avisa lo vencido y prepara el mensaje; lo mandas tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién está atrasado este mes?",
+      "zymplo": "Tienes pendientes a Ramón Acosta y a la familia Benítez. ¿Preparo los mensajes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada abonado",
+     "texto": "Dirección, plan contratado según anotes y contactos a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Ramón Acosta, casa al final de la calle, router en el living.",
+      "zymplo": "Guardado Ramón con sus notas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Instalaciones en tu agenda",
+     "texto": "Visitas y cambios dictados con un audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Instalación en lo de los Benítez el jueves a las nueve.",
+      "zymplo": "Anotada el jueves a las nueve."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura o nota donde está disponible",
+     "texto": "Según tu país, emites el documento del cobro desde Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito la factura o nota de Ramón.",
+      "zymplo": "Si en tu país está disponible, la preparamos con tus datos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Trabajos pendientes",
+     "texto": "Cada reclamo se convierte en tarea hasta resolverlo.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tarea: revisar el cable de los Benítez.",
+      "zymplo": "Tarea creada para el técnico."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Mensajes de abonados juntos",
+     "texto": "Lo que escriben entra a una bandeja para responder.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Qué reclamos llegaron hoy?",
+      "zymplo": "Hay mensajes de Ramón y de otro abonado por señal lenta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Equipos entregados",
+     "texto": "En camino: saber qué router o antena queda y dónde está.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántos routers tengo?",
+      "zymplo": "El control de existencias está en camino. Puedo anotarte las compras."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cargo mensual automático",
+     "texto": "En camino: la cuota del plan repetida cada mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra los abonos solos.",
+      "zymplo": "El cobro recurrente está en camino. Te aviso la fecha para enviar los mensajes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Recorrido del técnico",
+     "texto": "En camino: ordenar las visitas sobre un mapa."
+    },
+    {
+     "titulo": "Ubicación de la camioneta",
+     "texto": "En camino: saber dónde va el equipo."
+    },
+    {
+     "titulo": "Reclamos con número",
+     "texto": "En camino: cada falla como un caso que se cierra."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Corta el servicio al moroso?",
+     "r": "No. No se conecta a tu red; te muestra quién debe para que decidas."
+    },
+    {
+     "p": "¿Controla mis equipos de fibra?",
+     "r": "No. Zymplo ordena clientes, cobros, visitas y mensajes, no la red."
+    },
+    {
+     "p": "¿Sirve con muchos abonados?",
+     "r": "Está pensado para operaciones chicas. Cuéntanos tu volumen antes de decidir."
+    }
+   ],
+   "cta": "Ordenar mis abonados"
+  },
+  "pt": {
+   "persona": "dono ou dona de provedor de internet pequeno",
+   "titulo": "Assinantes, instalações e cobranças da sua rede num lugar só",
+   "bajada": "Pra provedor de bairro ou de cidade pequena: quem deve, qual visita vem e o que cada assinante escreveu, sem cruzar planilha.",
+   "dolores": [
+    {
+     "titulo": "Inadimplência que acumula",
+     "texto": "Com muito assinante, conferir pagamento na mão leva dias e conta escapa."
+    },
+    {
+     "titulo": "Reclamação por todo lado",
+     "texto": "Ligação, mensagem e vizinho: a queixa de sinal lento não vai parar em lugar nenhum."
+    },
+    {
+     "titulo": "Instalação sem ordem",
+     "texto": "O técnico recebe mudança por áudio e alguma visita fica pra trás."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Assinantes em atraso",
+     "texto": "O Zymplo avisa do vencido e prepara a mensagem; quem manda é você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá atrasado este mês?",
+      "zymplo": "Pendentes: Ramón Acosta e família Benítez. Preparo as mensagens?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada assinante",
+     "texto": "Endereço, plano do jeito que anotar e contatos à mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Ramón Acosta, casa no fim da rua, roteador na sala.",
+      "zymplo": "Ramón salvo com as anotações."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Instalações na agenda",
+     "texto": "Visitas e mudanças ditadas num áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Instalação na casa dos Benítez quinta às nove.",
+      "zymplo": "Marcada quinta às nove."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota onde está disponível",
+     "texto": "Conforme o seu país, você emite o documento da cobrança pelo Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso da nota do Ramón.",
+      "zymplo": "Se for disponível no seu país, a gente prepara com seus dados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Serviços pendentes",
+     "texto": "Cada reclamação vira tarefa até resolver.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tarefa: verificar o cabo dos Benítez.",
+      "zymplo": "Tarefa criada pro técnico."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Mensagens dos assinantes juntas",
+     "texto": "O que escrevem cai numa caixa pra responder.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Que reclamações chegaram hoje?",
+      "zymplo": "Tem mensagem do Ramón e de outro assinante sobre sinal lento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Equipamentos entregues",
+     "texto": "Em breve: saber quantos roteadores e antenas restam e onde estão.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantos roteadores eu tenho?",
+      "zymplo": "O controle de estoque está a caminho. Posso anotar suas compras."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade automática",
+     "texto": "Em breve: o plano repetindo todo mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra as mensalidades sozinho.",
+      "zymplo": "A cobrança recorrente está a caminho. Te aviso a data pra enviar as mensagens."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Roteiro do técnico",
+     "texto": "Em breve: ordenar as visitas num mapa."
+    },
+    {
+     "titulo": "Posição do carro",
+     "texto": "Em breve: saber por onde a equipe está."
+    },
+    {
+     "titulo": "Chamados numerados",
+     "texto": "Em breve: cada falha como um chamado que se fecha."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele corta o sinal de quem não paga?",
+     "r": "Não. Não se conecta à sua rede; mostra quem deve pra você decidir."
+    },
+    {
+     "p": "Controla meus equipamentos de fibra?",
+     "r": "Não. O Zymplo organiza clientes, cobranças, visitas e mensagens, não a rede."
+    },
+    {
+     "p": "Serve com muito assinante?",
+     "r": "Foi pensado pra operação pequena. Conta seu volume antes de decidir."
+    }
+   ],
+   "cta": "Organizar meus assinantes"
+  },
+  "en": {
+   "persona": "small internet provider owner",
+   "titulo": "Subscribers, installs and payments for your network in one place",
+   "bajada": "For neighborhood and small town providers: who owes, which visit is next and what each subscriber wrote.",
+   "dolores": [
+    {
+     "titulo": "Arrears that pile up",
+     "texto": "With many subscribers, checking payments by hand takes days and accounts slip through."
+    },
+    {
+     "titulo": "Complaints from every side",
+     "texto": "Calls, messages and neighbors: the slow signal gripe ends up written nowhere."
+    },
+    {
+     "titulo": "Installs in disorder",
+     "texto": "The technician gets changes by voice note and some visit goes undone."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Subscribers behind",
+     "texto": "Zymplo alerts you to overdue ones and drafts the message; you send it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who is late this month?",
+      "zymplo": "Pending: Ramon Acosta and the Benitez family. Draft the messages?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A record per subscriber",
+     "texto": "Address, plan as you note it and contacts at hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Ramon Acosta, house at the end of the street, router in the lounge.",
+      "zymplo": "Ramon saved with your notes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Installs on your calendar",
+     "texto": "Visits and changes dictated in a voice note.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Install at the Benitez home Thursday at nine.",
+      "zymplo": "Booked Thursday at nine."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice where available",
+     "texto": "Depending on your country, issue the billing document from Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need Ramon's invoice.",
+      "zymplo": "If it is available in your country, we prepare it with your details."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pending jobs",
+     "texto": "Each complaint becomes a task until solved.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Task: check the Benitez cable.",
+      "zymplo": "Task created for the technician."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Subscriber messages together",
+     "texto": "What they write reaches one inbox to answer.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Which complaints came in today?",
+      "zymplo": "Messages from Ramon and another subscriber about slow signal."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Equipment handed out",
+     "texto": "Coming: know which routers or antennas remain and where.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many routers do I have?",
+      "zymplo": "Stock tracking is coming. I can note your purchases."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Automatic monthly charge",
+     "texto": "Coming: the plan fee repeating every month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Charge subscriptions automatically.",
+      "zymplo": "Recurring charging is coming. I'll alert you to the date to send messages."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Technician routes",
+     "texto": "Coming: order visits on a map."
+    },
+    {
+     "titulo": "Van location",
+     "texto": "Coming: see where the crew is."
+    },
+    {
+     "titulo": "Numbered faults",
+     "texto": "Coming: each fault as a case that closes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it cut off non payers?",
+     "r": "No. It does not connect to your network; it shows who owes so you decide."
+    },
+    {
+     "p": "Does it manage my fiber equipment?",
+     "r": "No. Zymplo organizes clients, payments, visits and messages, not the network."
+    },
+    {
+     "p": "Does it cope with many subscribers?",
+     "r": "It is built for small operations. Tell us your volume before deciding."
+    }
+   ],
+   "cta": "Organize my subscribers"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Zymplo te avisa lo vencido y prepara el mensaje; lo mandás vos.",
+    "ejemplo": {
+     "zymplo": "Tenés pendientes a Ramón Acosta y a la familia Benítez. ¿Preparo los mensajes?"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá a Ramón Acosta, casa al final de la calle, router en el living."
+    }
+   },
+   {},
+   {
+    "texto": "Según tu país, emitís el documento del cobro desde Zymplo."
+   },
+   {},
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cobrá los abonos solos."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Está pensado para operaciones chicas. Contanos tu volumen antes de decidir."
+   }
+  ]
+ }
+}

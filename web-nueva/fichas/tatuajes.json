@@ -1,0 +1,455 @@
+{
+ "id": "tatuajes",
+ "textos": {
+  "es": {
+   "persona": "Tatuador o tatuadora",
+   "titulo": "Del mensaje con la idea a la sesión señada",
+   "bajada": "Para artistas y estudios: cada pedido con su seña, sesiones largas reservadas, consentimientos guardados y nada perdido en los mensajes.",
+   "dolores": [
+    {
+     "titulo": "Las ideas llegan por todos lados",
+     "texto": "Fotos de referencia, medidas y zonas del cuerpo perdidas entre chats."
+    },
+    {
+     "titulo": "El hueco de medio día que se cae",
+     "texto": "Alguien no aparece a una sesión larga y el día se pierde."
+    },
+    {
+     "titulo": "Consentimientos en papel",
+     "texto": "Hojas sueltas que se mojan de tinta o no aparecen."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quién preguntó y qué quiere",
+     "texto": "Idea, zona y de dónde te conoció.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Nico, quiere una manga de flores, me vio en mi perfil.",
+      "zymplo": "Anotado Nico: manga de flores, origen: perfil."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Seña antes de dibujar",
+     "texto": "Según país y cuenta, envías el enlace de la seña.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Enlace de seña para Nico.",
+      "zymplo": "Listo. Mándaselo; te confirmo antes de anotar el pago."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Sesiones largas reservadas",
+     "texto": "Bloques en tu agenda, incluidas las siguientes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sesiones de Nico: viernes a la una y dos semanas después.",
+      "zymplo": "Anotadas las dos sesiones de Nico."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Consentimientos y referencias guardados",
+     "texto": "Foto de la ficha firmada y del diseño aprobado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el consentimiento firmado de Nico.",
+      "zymplo": "Guardado en tus documentos a nombre de Nico."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendientes del estudio",
+     "texto": "Esterilizar, pedir tinta, pasar el boceto: con responsable.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tarea para Lau: preparar el boceto de Nico antes del jueves.",
+      "zymplo": "Tarea creada para Lau."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Un solo lugar para los mensajes del estudio",
+     "texto": "Varios artistas responden sin pisarse, con notas.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Quién le contestó a la chica del lettering?",
+      "zymplo": "La tomó Lau y anotó que pasa medidas mañana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Firma desde el teléfono, en camino",
+     "texto": "En camino: el cliente firma antes de llegar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda el consentimiento a Nico para firmar.",
+      "zymplo": "La firma en línea viene en camino. Por ahora guarda la foto firmada."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto escrito, en camino",
+     "texto": "En camino: documento con tamaño, zona y sesiones.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Presupuesto para la manga de Nico.",
+      "zymplo": "El documento está en camino; te dejo el texto para copiar, con el precio que me digas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva desde el perfil",
+     "texto": "En camino: el cliente elige hora libre y deja su idea."
+    },
+    {
+     "titulo": "Premio a quien vuelve a tatuarse",
+     "texto": "En camino: reconocer a la gente que repite."
+    },
+    {
+     "titulo": "Ficha de salud antes de tatuar",
+     "texto": "En camino: alergias y cuidados en cada ficha."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para artista independiente?",
+     "r": "Sí. Puedes usarlo sólo con tu agenda, señas y documentos."
+    },
+    {
+     "p": "¿Reparte el pago entre artistas?",
+     "r": "No. No calcula porcentajes ni comisiones."
+    },
+    {
+     "p": "¿Recibe los mensajes de redes sociales?",
+     "r": "Aquí la bandeja es de WhatsApp; otras redes no las juntamos."
+    }
+   ],
+   "cta": "Anotar mi próxima sesión"
+  },
+  "pt": {
+   "persona": "Tatuador ou tatuadora",
+   "titulo": "Da ideia no chat à sessão com sinal pago",
+   "bajada": "Pra tatuadores e estúdios: cada pedido com sinal, sessões longas reservadas, termos guardados e nada perdido nas mensagens.",
+   "dolores": [
+    {
+     "titulo": "A ideia chega de todo lado",
+     "texto": "Referência, tamanho e parte do corpo se perdem entre conversas."
+    },
+    {
+     "titulo": "A vaga de meio dia que cai",
+     "texto": "Alguém falta numa sessão longa e o dia vai embora."
+    },
+    {
+     "titulo": "Termo em papel",
+     "texto": "Folha solta que suja de tinta ou some."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem perguntou e o que quer",
+     "texto": "Ideia, local no corpo e de onde te conheceu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o Nico, quer um braço de flores, me viu no meu perfil.",
+      "zymplo": "Nico anotado: braço de flores, origem: perfil."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal antes de desenhar",
+     "texto": "Conforme o país e a conta, você manda o link do sinal.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Link de sinal pro Nico.",
+      "zymplo": "Pronto. Manda pra ele; confirmo antes de anotar o pagamento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Sessões longas reservadas",
+     "texto": "Blocos na agenda, inclusive as próximas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sessões do Nico: sexta à uma e duas semanas depois.",
+      "zymplo": "As duas sessões do Nico estão anotadas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Termos e referências guardados",
+     "texto": "Foto da ficha assinada e do desenho aprovado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o termo assinado do Nico.",
+      "zymplo": "Guardado nos seus documentos no nome do Nico."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendências do estúdio",
+     "texto": "Esterilizar, pedir tinta, fazer o decalque: com responsável.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tarefa pra Lau: preparar o desenho do Nico até quinta.",
+      "zymplo": "Tarefa criada pra Lau."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Um lugar só pras mensagens do estúdio",
+     "texto": "Vários artistas respondem sem atropelar, com notas.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Quem respondeu a menina do lettering?",
+      "zymplo": "A Lau pegou e anotou que manda medidas amanhã."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Assinatura pelo celular, em breve",
+     "texto": "Em breve: o cliente assina antes de chegar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o termo pro Nico assinar.",
+      "zymplo": "Assinatura online está a caminho. Por enquanto guarde a foto assinada."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento escrito, em breve",
+     "texto": "Em breve: documento com tamanho, local e sessões.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orçamento do braço do Nico.",
+      "zymplo": "O documento está a caminho; deixo o texto pra copiar, com o valor que você disser."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva pelo perfil",
+     "texto": "Em breve: o cliente escolhe horário e conta a ideia."
+    },
+    {
+     "titulo": "Mimo pra quem volta pra tatuar",
+     "texto": "Em breve: reconhecer quem sempre retorna."
+    },
+    {
+     "titulo": "Ficha de saúde antes da tattoo",
+     "texto": "Em breve: alergias e cuidados em cada ficha."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra tatuador sozinho?",
+     "r": "Serve. Use só agenda, sinal e documentos."
+    },
+    {
+     "p": "Divide o pagamento entre artistas?",
+     "r": "Não. Não calcula porcentagem nem comissão."
+    },
+    {
+     "p": "Recebe mensagens de outras redes?",
+     "r": "A caixa aqui é do WhatsApp; outras redes a gente não junta."
+    }
+   ],
+   "cta": "Anotar minha próxima sessão"
+  },
+  "en": {
+   "persona": "Tattoo artist",
+   "titulo": "From an idea in chat to a deposit-backed session",
+   "bajada": "For artists and studios: each request with a deposit, long sessions held, consents kept and nothing lost in messages.",
+   "dolores": [
+    {
+     "titulo": "Ideas arrive from everywhere",
+     "texto": "Reference photos, sizes and body placement get lost across chats."
+    },
+    {
+     "titulo": "A half-day slot that falls through",
+     "texto": "Someone misses a long session and the day is gone."
+    },
+    {
+     "titulo": "Paper consent forms",
+     "texto": "Loose sheets that get ink on them or cannot be found."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Who asked and what they want",
+     "texto": "Idea, placement and how they found you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Nico, wants a floral sleeve, saw my profile.",
+      "zymplo": "Saved Nico: floral sleeve, source: profile."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposit before drawing",
+     "texto": "Depending on country and account, send the deposit link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Deposit link for Nico.",
+      "zymplo": "Ready. Send it; I confirm before logging the payment."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Long sessions held",
+     "texto": "Blocks in your calendar, including follow-ups.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nico’s sessions: Friday at one and two weeks later.",
+      "zymplo": "Both of Nico’s sessions are saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Consents and references kept",
+     "texto": "Photos of the signed form and approved design.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Nico’s signed consent.",
+      "zymplo": "Saved in your documents under Nico."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Studio to-dos",
+     "texto": "Sterilising, ordering ink, stencils: each with an owner.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Task for Lau: prepare Nico’s sketch before Thursday.",
+      "zymplo": "Task created for Lau."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "One place for studio messages",
+     "texto": "Several artists reply without clashing, with notes.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Who replied to the lettering enquiry?",
+      "zymplo": "Lau took it and noted she sends measurements tomorrow."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Signing on the phone, coming",
+     "texto": "Coming: clients sign before arriving.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send Nico the consent to sign.",
+      "zymplo": "Online signing is coming. For now keep a photo of the signed one."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Written quote, coming",
+     "texto": "Coming: a document with size, placement and sessions.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote for Nico’s sleeve.",
+      "zymplo": "The document is coming; here is text to copy with the price you give me."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Booking from your profile",
+     "texto": "Coming: clients pick a free slot and share the idea."
+    },
+    {
+     "titulo": "Reward repeat clients",
+     "texto": "Coming: thank people who come back for more ink."
+    },
+    {
+     "titulo": "Health record before inking",
+     "texto": "Coming: allergies and aftercare on each record."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Is it for a solo artist?",
+     "r": "Yes. Use it just for calendar, deposits and documents."
+    },
+    {
+     "p": "Does it split payments between artists?",
+     "r": "No. It does not work out percentages or commissions."
+    },
+    {
+     "p": "Does it take messages from other networks?",
+     "r": "The inbox here is WhatsApp; we do not merge other networks."
+    }
+   ],
+   "cta": "Note my next session"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Anotá a Nico, quiere una manga de flores, me vio en mi perfil."
+    }
+   },
+   {
+    "texto": "Según país y cuenta, enviás el enlace de la seña.",
+    "ejemplo": {
+     "zymplo": "Listo. Mandáselo; te confirmo antes de anotar el pago."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá el consentimiento firmado de Nico."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Mandá el consentimiento a Nico para firmar."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Sí. Podés usarlo sólo con tu agenda, señas y documentos."
+   },
+   {},
+   {}
+  ]
+ }
+}

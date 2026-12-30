@@ -1,0 +1,429 @@
+{
+ "id": "fabrica-de-ladrillos-y-premoldeados",
+ "textos": {
+  "es": {
+   "persona": "ladrillero",
+   "titulo": "Pedidos, insumos y cobros de tu fábrica, al día",
+   "bajada": "Anota por WhatsApp a quién le prometiste ladrillos o bloques, qué compraste y cuánto falta cobrar.",
+   "dolores": [
+    {
+     "titulo": "Pedidos en la memoria",
+     "texto": "Un corralón quiere bloques, una obra pide adoquines y las fechas se mezclan."
+    },
+    {
+     "titulo": "Mezcla que no se anota",
+     "texto": "Cemento, arena y leña entran seguido y al final no sabes cuánto se fue en insumos."
+    },
+    {
+     "titulo": "Retiran y después pagan",
+     "texto": "El camión sale cargado y el saldo del comprador queda para cuando pase."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Fechas de retiro y entrega",
+     "texto": "Anota cuándo sale cada pedido y recibe el aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El viernes sale el pedido de bloques de Pablo",
+      "zymplo": "Anotado para el viernes. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cemento, arena y leña",
+     "texto": "Registra cada insumo que compras para producir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré cemento y leña para el horno",
+      "zymplo": "¿Cuánto fue cada uno? Los registro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Carga que sale debiendo",
+     "texto": "Anota el saldo del comprador antes de que el camión arranque.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ulises cargó ladrillos y paga la semana que viene",
+      "zymplo": "¿Qué monto le anoto a Ulises? Lo confirmo antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Compradores guardados",
+     "texto": "Corralones, constructores y particulares, con sus datos a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Pablo, del corralón",
+      "zymplo": "Listo, Pablo quedó en tus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Cómo va la fábrica",
+     "texto": "Resumen de ingresos y gastos registrados, con informes en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumen del mes, por favor",
+      "zymplo": "Estos son los ingresos y gastos que registraste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Órdenes de producción",
+     "texto": "Estamos preparando el seguimiento de cada tanda, del molde al curado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre una tanda de bloques para Pablo",
+      "zymplo": "La producción está en camino. Por ahora puedo anotarlo como tarea."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock de pallets",
+     "texto": "Estamos preparando el control de lo fabricado y los insumos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántos pallets de adoquín hay?",
+      "zymplo": "El stock está en camino. Aún no puedo contarlos."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cada tanda identificada",
+     "texto": "En camino: saber de qué tanda salió cada pallet."
+    },
+    {
+     "titulo": "Dosificaciones guardadas",
+     "texto": "En camino: tener la mezcla de cada producto."
+    },
+    {
+     "titulo": "Cuentas más completas",
+     "texto": "En camino: ordenar mejor los números para tu contador."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Descuenta materia prima al producir?",
+     "r": "Todavía no. El stock y la producción están en camino."
+    },
+    {
+     "p": "¿Calcula cuánto me cuesta cada ladrillo?",
+     "r": "No. Hoy registras compras y ves ingresos y gastos."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribe por WhatsApp y anota el próximo pedido que tienes que entregar."
+    }
+   ],
+   "cta": "Anota tu próximo pedido de ladrillos"
+  },
+  "pt": {
+   "persona": "oleiro",
+   "titulo": "Pedidos, insumos e cobranças da fábrica em dia",
+   "bajada": "Anote pelo WhatsApp pra quem prometeu tijolo ou bloco, o que comprou e quanto falta receber.",
+   "dolores": [
+    {
+     "titulo": "Pedido na cabeça",
+     "texto": "Um depósito quer bloco, uma obra pede piso intertravado e as datas se misturam."
+    },
+    {
+     "titulo": "Massa que ninguém anota",
+     "texto": "Cimento, areia e lenha entram sempre e no fim não se sabe quanto foi de insumo."
+    },
+    {
+     "titulo": "Leva e paga depois",
+     "texto": "O caminhão sai carregado e o saldo do comprador fica pra quando der."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Datas de retirada e entrega",
+     "texto": "Anote quando sai cada pedido e receba o aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sexta sai o pedido de bloco do Pablo",
+      "zymplo": "Anotado pra sexta. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cimento, areia e lenha",
+     "texto": "Registre cada insumo que comprar pra produzir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei cimento e lenha pro forno",
+      "zymplo": "Quanto foi cada um? Registro os dois."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Carga que sai no fiado",
+     "texto": "Anote o saldo do comprador antes do caminhão sair.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Ulises carregou tijolo e paga semana que vem",
+      "zymplo": "Qual valor anoto pro Ulises? Confirmo antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Compradores guardados",
+     "texto": "Depósitos, construtores e particulares, com os dados à mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Pablo, do depósito",
+      "zymplo": "Pronto, o Pablo está nos seus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Como vai a fábrica",
+     "texto": "Resumo de receitas e despesas registradas, com relatórios no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumo do mês, por favor",
+      "zymplo": "Essas são as receitas e despesas que você registrou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Ordens de produção",
+     "texto": "Estamos preparando o acompanhamento de cada fornada, do molde à cura.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre uma leva de blocos pro Pablo",
+      "zymplo": "A produção está a caminho. Por enquanto anoto como tarefa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque de paletes",
+     "texto": "Estamos preparando o controle do que foi fabricado e dos insumos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantos paletes de piso tem?",
+      "zymplo": "O estoque está a caminho. Ainda não consigo contar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cada leva identificada",
+     "texto": "A caminho: saber de qual leva saiu cada palete."
+    },
+    {
+     "titulo": "Traços guardados",
+     "texto": "A caminho: ter o traço de cada produto."
+    },
+    {
+     "titulo": "Contas mais completas",
+     "texto": "A caminho: organizar melhor os números pro seu contador."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Baixa matéria-prima quando produz?",
+     "r": "Ainda não. Estoque e produção estão a caminho."
+    },
+    {
+     "p": "Calcula o custo de cada tijolo?",
+     "r": "Não. Hoje você registra compras e vê receitas e despesas."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Mande mensagem no WhatsApp e anote o próximo pedido que precisa entregar."
+    }
+   ],
+   "cta": "Anote seu próximo pedido de tijolo"
+  },
+  "en": {
+   "persona": "brickmaker",
+   "titulo": "Your brick yard's orders, inputs and collections up to date",
+   "bajada": "Note on WhatsApp who you promised bricks or blocks, what you bought and how much is still unpaid.",
+   "dolores": [
+    {
+     "titulo": "Orders kept in your head",
+     "texto": "A yard wants blocks, a site asks for pavers and the dates get mixed up."
+    },
+    {
+     "titulo": "Inputs nobody writes down",
+     "texto": "Cement, sand and firewood keep coming in and you lose track of the spend."
+    },
+    {
+     "titulo": "Loads now, pays later",
+     "texto": "The truck leaves full and the buyer's balance waits for whenever."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Pickup and delivery dates",
+     "texto": "Note when each order leaves and get an alert beforehand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pablo's block order leaves Friday",
+      "zymplo": "Noted for Friday. I will alert you beforehand."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cement, sand and firewood",
+     "texto": "Record every input you buy to produce.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought cement and firewood for the kiln",
+      "zymplo": "How much was each? I will record both."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Loads that leave unpaid",
+     "texto": "Note the buyer's balance before the truck pulls out.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ulises loaded bricks and pays next week",
+      "zymplo": "What amount should I note for Ulises? I will confirm first."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Saved buyers",
+     "texto": "Supply yards, builders and households, with details at hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Pablo, from the supply yard",
+      "zymplo": "Done, Pablo is in your customers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "How the works is doing",
+     "texto": "A summary of recorded income and expenses, with reports in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Month summary, please",
+      "zymplo": "These are the income and expenses you recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Production orders",
+     "texto": "We are preparing tracking of each batch, from mould to curing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open a block batch for Pablo",
+      "zymplo": "Production tracking is on the way. For now I can note it as a task."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Pallet stock",
+     "texto": "We are preparing control of finished goods and inputs.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many pallets of pavers are there?",
+      "zymplo": "Stock is on the way. I cannot count them yet."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Each batch identified",
+     "texto": "On the way: know which batch each pallet came from."
+    },
+    {
+     "titulo": "Saved mix designs",
+     "texto": "On the way: keep the mix for each product."
+    },
+    {
+     "titulo": "Fuller accounts",
+     "texto": "On the way: better organised figures for your accountant."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it deduct raw material when producing?",
+     "r": "Not yet. Stock and production are on the way."
+    },
+    {
+     "p": "Does it cost out each brick?",
+     "r": "No. Today you record purchases and see income and expenses."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Message on WhatsApp and note the next order you must deliver."
+    }
+   ],
+   "cta": "Note your next brick order"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá por WhatsApp a quién le prometiste ladrillos o bloques, qué compraste y cuánto falta cobrar.",
+  "dolores": [
+   {},
+   {
+    "texto": "Cemento, arena y leña entran seguido y al final no sabés cuánto se fue en insumos."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá cuándo sale cada pedido y recibí el aviso antes."
+   },
+   {
+    "texto": "Registrá cada insumo que comprás para producir."
+   },
+   {
+    "texto": "Anotá el saldo del comprador antes de que el camión arranque."
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá a Pablo, del corralón"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Abrí una tanda de bloques para Pablo"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Hoy registrás compras y ves ingresos y gastos."
+   },
+   {
+    "r": "Escribí por WhatsApp y anotá el próximo pedido que tenés que entregar."
+   }
+  ],
+  "cta": "Anotá tu próximo pedido de ladrillos"
+ }
+}

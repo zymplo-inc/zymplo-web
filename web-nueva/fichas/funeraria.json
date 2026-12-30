@@ -1,0 +1,462 @@
+{
+ "id": "funeraria",
+ "textos": {
+  "es": {
+   "persona": "funerario",
+   "titulo": "Cada servicio atendido, sin descuidar las cuentas",
+   "bajada": "Horarios de velatorio, pagos de las familias y gastos de cada servicio, anotados por WhatsApp aun en jornadas largas.",
+   "dolores": [
+    {
+     "titulo": "Horarios que no admiten error",
+     "texto": "Velatorio, traslado y ceremonia se coordinan en horas y un cruce no se puede reparar."
+    },
+    {
+     "titulo": "Cobrar con delicadeza",
+     "texto": "Algunas familias pagan en partes y cuesta saber cuánto falta sin revisar cuadernos."
+    },
+    {
+     "titulo": "Gastos de cada servicio",
+     "texto": "Flores, ataúd, traslado y sala se pagan por separado y al final no queda claro cuánto costó."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Velatorios y traslados en hora",
+     "texto": "Anota cada horario con texto o audio, y pregunta qué hay hoy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mañana a las nueve traslado para la familia de Rosa",
+      "zymplo": "Anotado para mañana a las nueve. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo de cada familia",
+     "texto": "Consulta lo pendiente y marca lo pagado. Antes de anotar un cobro te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto falta de la familia de Rosa?",
+      "zymplo": "Tiene un saldo pendiente. ¿Quieres ver el detalle?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo con respeto",
+     "texto": "Cuando lo pides, haces el recibo y se lo envías a la familia por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo para Manuel por el pago de hoy",
+      "zymplo": "Listo. ¿Se lo envío por correo o WhatsApp?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Florería, cementerio y traslados",
+     "texto": "Ten en la app la lista de quienes te ayudan en cada servicio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde está mi lista de proveedores?",
+      "zymplo": "En la app, en proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lo que sale en cada servicio",
+     "texto": "Registra flores, ataúdes o combustible, o manda la foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pagué las coronas del servicio de hoy",
+      "zymplo": "¿Cuánto fue? Lo anoto como gasto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura del servicio",
+     "texto": "Prepara y emite tu factura o nota electrónica donde ya está habilitada, según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura para Manuel",
+      "zymplo": "Si tu país ya está habilitado, preparo la factura para que la revises."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contratos firmados",
+     "texto": "La firma de contratos de servicio está en camino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que la familia firme desde el teléfono",
+      "zymplo": "La firma está en camino. Por ahora puedo anotarte que les lleves el contrato."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto escrito",
+     "texto": "El presupuesto en PDF para la familia está en camino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara el presupuesto del servicio",
+      "zymplo": "El presupuesto en PDF está en camino. Por ahora puedo recordarte que lo entregues."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ataúdes y urnas",
+     "texto": "En camino: saber qué queda en depósito."
+    },
+    {
+     "titulo": "Cuentas ampliadas",
+     "texto": "En camino. Hoy ves ingresos y gastos registrados."
+    },
+    {
+     "titulo": "Arreglos en la web",
+     "texto": "En camino: que la familia elija flores y arreglos en línea."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva planes de previsión con cuotas?",
+     "r": "Todavía no, está en camino. Hoy puedes anotar saldos y ponerte avisos."
+    },
+    {
+     "p": "¿Zymplo escribe a las familias?",
+     "r": "No. Los avisos te llegan a ti; tú decides cuándo y cómo hablarles."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp el próximo horario o el primer pago que quieras anotar."
+    }
+   ],
+   "cta": "Escribe el próximo horario por WhatsApp"
+  },
+  "pt": {
+   "persona": "agente funerário",
+   "titulo": "Cada atendimento cuidado, sem largar as contas",
+   "bajada": "Horários de velório, pagamentos das famílias e despesas de cada serviço, anotados no WhatsApp mesmo em dias longos.",
+   "dolores": [
+    {
+     "titulo": "Horário sem margem de erro",
+     "texto": "Velório, traslado e cerimônia se acertam em horas e um desencontro não tem conserto."
+    },
+    {
+     "titulo": "Cobrar com delicadeza",
+     "texto": "Algumas famílias pagam aos poucos e é difícil saber o que falta sem olhar caderno."
+    },
+    {
+     "titulo": "Despesa de cada serviço",
+     "texto": "Flores, urna, traslado e sala saem separados e no fim não fica claro quanto custou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Velório e traslado na hora",
+     "texto": "Anote cada horário por texto ou áudio e pergunte o que tem hoje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Amanhã às nove traslado da família da Rosa",
+      "zymplo": "Anotado para amanhã às nove. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo de cada família",
+     "texto": "Veja o pendente e marque o que foi pago. Antes de anotar um recebimento, ele pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto falta da família da Rosa?",
+      "zymplo": "Há um saldo pendente. Quer ver o detalhe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo com cuidado",
+     "texto": "Quando você pede, faz o recibo e envia à família por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo para o Manoel pelo pagamento de hoje",
+      "zymplo": "Pronto. Envio por e-mail ou WhatsApp?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Floricultura, cemitério e transporte",
+     "texto": "Deixe no app a lista de quem ajuda em cada atendimento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde está minha lista de fornecedores?",
+      "zymplo": "No app, em fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O que sai em cada serviço",
+     "texto": "Registre flores, urnas ou combustível, ou mande a foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paguei as coroas do serviço de hoje",
+      "zymplo": "Quanto foi? Anoto como despesa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota do serviço",
+     "texto": "Prepare e emita sua nota eletrônica onde já está habilitada, conforme o seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota para o Manoel",
+      "zymplo": "Se já estiver habilitada para você, preparo a nota para conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contratos assinados",
+     "texto": "A assinatura de contratos de serviço está a caminho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que a família assine pelo celular",
+      "zymplo": "A assinatura está a caminho. Por enquanto posso te lembrar de levar o contrato."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento por escrito",
+     "texto": "O orçamento em PDF para a família está a caminho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara o orçamento do serviço",
+      "zymplo": "O orçamento em PDF está a caminho. Por enquanto posso te lembrar de entregar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Urnas e materiais",
+     "texto": "A caminho: saber o que ainda há no depósito."
+    },
+    {
+     "titulo": "Contas ampliadas",
+     "texto": "A caminho. Hoje você vê receitas e despesas registradas."
+    },
+    {
+     "titulo": "Arranjos pela web",
+     "texto": "A caminho: a família escolher flores e arranjos online."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla planos funerários com mensalidade?",
+     "r": "Ainda não, está a caminho. Hoje dá para anotar saldos e criar avisos."
+    },
+    {
+     "p": "O Zymplo escreve para as famílias?",
+     "r": "Não. Os avisos chegam para você; você decide quando e como falar com elas."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Escreva no WhatsApp o próximo horário ou o primeiro pagamento para anotar."
+    }
+   ],
+   "cta": "Mande o próximo horário pelo WhatsApp"
+  },
+  "en": {
+   "persona": "funeral director",
+   "titulo": "Care for every family and keep the books",
+   "bajada": "Service times, family payments and costs for each funeral, noted on WhatsApp even on long days.",
+   "dolores": [
+    {
+     "titulo": "Times with no room for error",
+     "texto": "Wake, transfer and ceremony are set within hours, and a clash cannot be undone."
+    },
+    {
+     "titulo": "Asking for payment gently",
+     "texto": "Some families pay in parts and it is hard to know the balance without digging through notebooks."
+    },
+    {
+     "titulo": "Cost of each service",
+     "texto": "Flowers, casket, transport and chapel are paid separately and the total stays unclear."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Wakes and transfers on time",
+     "texto": "Note each time by text or voice and ask what is on today.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tomorrow at nine, transfer for Rosa's family",
+      "zymplo": "Noted for tomorrow at nine. I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Each family's balance",
+     "texto": "See what is pending and mark what was paid. It asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is left from Rosa's family?",
+      "zymplo": "There is a pending balance. Want the details?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "A thoughtful receipt",
+     "texto": "When you ask, create the receipt and send it to the family by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A receipt for Manuel's payment today",
+      "zymplo": "Ready. Send it by email or WhatsApp?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Florist, cemetery and transport",
+     "texto": "Keep the people who help with each service listed in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where is my supplier list?",
+      "zymplo": "In the app, under suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "What each service costs",
+     "texto": "Record flowers, caskets or fuel, or send a photo of the receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I paid for today's wreaths",
+      "zymplo": "How much was it? I will log it as an expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Service invoice",
+     "texto": "Prepare and issue your electronic invoice where it is already enabled, depending on your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice for Manuel",
+      "zymplo": "If it is enabled for your country, I will prepare it for you to check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Signed agreements",
+     "texto": "Signing service agreements is on the way.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Let the family sign on their phone",
+      "zymplo": "Signing is on the way. For now I can remind you to take the agreement."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Written estimate",
+     "texto": "PDF estimates for families are on the way.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepare the estimate for the service",
+      "zymplo": "PDF estimates are on the way. For now I can remind you to deliver it."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Caskets and urns",
+     "texto": "On the way: knowing what is left in storage."
+    },
+    {
+     "titulo": "Fuller accounts",
+     "texto": "On the way. Today you see recorded income and expenses."
+    },
+    {
+     "titulo": "Online arrangements",
+     "texto": "On the way: families choosing flowers and arrangements online."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it run prepaid funeral plans?",
+     "r": "Not yet, it is on the way. Today you can note balances and set reminders."
+    },
+    {
+     "p": "Does Zymplo message families?",
+     "r": "No. Reminders come to you; you decide when and how to talk to them."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Message us on WhatsApp with the next service time or first payment."
+    }
+   ],
+   "cta": "Send the next service time on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Anotá cada horario con texto o audio, y preguntá qué hay hoy."
+   },
+   {
+    "texto": "Consultá lo pendiente y marcá lo pagado. Antes de anotar un cobro te pregunta.",
+    "ejemplo": {
+     "zymplo": "Tiene un saldo pendiente. ¿Querés ver el detalle?"
+    }
+   },
+   {
+    "texto": "Cuando lo pedís, hacés el recibo y se lo enviás a la familia por WhatsApp o correo."
+   },
+   {
+    "texto": "Tené en la app la lista de quienes te ayudan en cada servicio."
+   },
+   {
+    "texto": "Registrá flores, ataúdes o combustible, o mandá la foto del comprobante."
+   },
+   {
+    "texto": "Prepará y emití tu factura o nota electrónica donde ya está habilitada, según tu país."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Prepará el presupuesto del servicio"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no, está en camino. Hoy podés anotar saldos y ponerte avisos."
+   },
+   {
+    "r": "No. Los avisos te llegan a vos; vos decidís cuándo y cómo hablarles."
+   },
+   {
+    "r": "Escribís por WhatsApp el próximo horario o el primer pago que quieras anotar."
+   }
+  ],
+  "cta": "Escribí el próximo horario por WhatsApp"
+ }
+}

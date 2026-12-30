@@ -1,0 +1,437 @@
+{
+ "id": "pisos-y-ceramicos",
+ "textos": {
+  "es": {
+   "persona": "colocador de pisos",
+   "titulo": "Cada piso colocado, cada pago a la vista",
+   "bajada": "Anota clientes, pegamento, cajas extra y saldos por WhatsApp mientras la mezcla fragua.",
+   "dolores": [
+    {
+     "titulo": "Las cajas que faltan",
+     "texto": "Entre cortes y roturas falta porcelanato, sales a buscar más y ese gasto se pierde en el bolsillo."
+    },
+    {
+     "titulo": "El cliente aún no eligió",
+     "texto": "Quedó de confirmar el diseño o el color de la junta y la fecha se te va corriendo."
+    },
+    {
+     "titulo": "Terminado y sin cobrar",
+     "texto": "Entregaste el baño, limpiaste la junta y el saldo quedó para «cuando venga mi marido»."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente con sus datos",
+     "texto": "Guarda nombre y contacto y lo encuentras cuando te pide el siguiente ambiente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Laura, quiere piso en la cocina",
+      "zymplo": "Listo, Laura queda guardada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Colocación sin choques",
+     "texto": "Anotas la fecha de cada obra, te avisa antes y ves la semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lo de Laura arranca el lunes a las 7",
+      "zymplo": "Anotado. Te aviso antes del lunes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Pegamento, pastina y más",
+     "texto": "Registra cada compra de la obra; la foto del comprobante deja el gasto anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré pegamento y niveladores",
+      "zymplo": "¿Cuánto pagaste? Lo dejo registrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización en PDF, en camino",
+     "texto": "Estamos preparando el PDF para presentarle el trabajo al cliente. Aún no está.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazle el PDF del baño a Diego",
+      "zymplo": "Eso está en camino. Por ahora te recuerdo enviarlo cuando quieras."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobra el saldo al entregar",
+     "texto": "Con la deuda anotada generas QR Pix o enlace para enviarlo tú, según el país y la cuenta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el enlace de lo que debe Diego",
+      "zymplo": "Con tu cuenta conectada, lo preparo para que se lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo de la seña",
+     "texto": "Le mandas al cliente su recibo cuando lo pides, por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo de la seña de Laura, por favor",
+      "zymplo": "¿Cuánto te dejó? Lo preparo y se lo envío."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto dejó el mes",
+     "texto": "Lo que entró y lo que salió, resumido sin planillas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo voy este mes?",
+      "zymplo": "Te muestro lo que entró y lo que salió según lo anotado."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Superficie del ambiente",
+     "texto": "En camino: apoyo para registrar medidas y no calcular a ojo."
+    },
+    {
+     "titulo": "Diseño aprobado",
+     "texto": "En camino: que el cliente firme el diseño elegido antes del primer corte."
+    },
+    {
+     "titulo": "Cajas que sobran",
+     "texto": "En camino: llevar la cuenta del material guardado de otras obras."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula las cajas que tengo que comprar?",
+     "r": "No todavía. Tú haces el cálculo; Zymplo anota compras y gastos."
+    },
+    {
+     "p": "¿Sirve si trabajo solo?",
+     "r": "Sí, está pensado para llevar tus obras y cobros desde tu propio WhatsApp."
+    },
+    {
+     "p": "¿Le cobra al cliente por mí?",
+     "r": "No. Te muestra quién debe y prepara el cobro; tú lo envías."
+    }
+   ],
+   "cta": "Empieza a anotar tus obras por WhatsApp"
+  },
+  "pt": {
+   "persona": "azulejista",
+   "titulo": "Cada piso assentado, cada pagamento à vista",
+   "bajada": "Anote clientes, argamassa, caixas extras e saldos pelo WhatsApp enquanto o contrapiso cura.",
+   "dolores": [
+    {
+     "titulo": "Faltaram caixas",
+     "texto": "Entre recortes e quebras falta porcelanato, você corre para comprar e o gasto se perde."
+    },
+    {
+     "titulo": "Cliente sem decidir",
+     "texto": "Ficou de confirmar a paginação ou a cor do rejunte e a data vai escorregando."
+    },
+    {
+     "titulo": "Entregue e não pago",
+     "texto": "O banheiro ficou pronto, o rejunte limpo e o saldo ficou para «quando meu marido chegar»."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente com seus dados",
+     "texto": "Guarde nome e contato e ache quando ele pedir o próximo cômodo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Laura, quer piso na cozinha",
+      "zymplo": "Pronto, Laura está salva."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Obras sem bater data",
+     "texto": "Anote o início de cada obra, receba o aviso antes e veja a semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Laura começa segunda às 7",
+      "zymplo": "Anotado. Te aviso antes de segunda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Argamassa, rejunte e afins",
+     "texto": "Registre cada compra da obra; a foto do comprovante deixa a despesa anotada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei argamassa e niveladores",
+      "zymplo": "Quanto você pagou? Deixo registrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento em PDF, a caminho",
+     "texto": "Estamos preparando o PDF para apresentar o serviço ao cliente. Ainda não está pronto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o PDF do banheiro pro Diego",
+      "zymplo": "Isso está a caminho. Por enquanto te lembro de enviar quando quiser."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobre o saldo na entrega",
+     "texto": "Com a dívida anotada, gere QR Pix ou link para você enviar, conforme o país e a conta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera o link do que o Diego deve",
+      "zymplo": "Com sua conta conectada, preparo para você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo do sinal",
+     "texto": "Mande o recibo ao cliente quando pedir, por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo do sinal da Laura",
+      "zymplo": "Quanto ela deixou? Preparo e envio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto sobrou no mês",
+     "texto": "O que entrou e o que saiu, resumido sem planilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como estou esse mês?",
+      "zymplo": "Te mostro entradas e saídas do que foi anotado."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Área do cômodo",
+     "texto": "A caminho: apoio para registrar medidas e não calcular no olho."
+    },
+    {
+     "titulo": "Paginação aprovada",
+     "texto": "A caminho: o cliente assinar a paginação antes do primeiro corte."
+    },
+    {
+     "titulo": "Caixas que sobraram",
+     "texto": "A caminho: controlar o material guardado de outras obras."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula quantas caixas comprar?",
+     "r": "Ainda não. O cálculo é seu; o Zymplo anota compras e despesas."
+    },
+    {
+     "p": "Serve para quem trabalha sozinho?",
+     "r": "Serve, foi pensado para cuidar das obras e cobranças no seu WhatsApp."
+    },
+    {
+     "p": "Ele cobra o cliente por mim?",
+     "r": "Não. Mostra quem deve e prepara a cobrança; quem envia é você."
+    }
+   ],
+   "cta": "Comece a anotar suas obras no WhatsApp"
+  },
+  "en": {
+   "persona": "tiler",
+   "titulo": "Every floor laid, every payment in sight",
+   "bajada": "Note clients, adhesive, extra boxes and balances on WhatsApp while the screed cures.",
+   "dolores": [
+    {
+     "titulo": "Short on boxes",
+     "texto": "Cuts and breakage leave you short of tile, you rush out for more and the cost disappears."
+    },
+    {
+     "titulo": "Client still choosing",
+     "texto": "They owe you a layout or grout colour and the start date keeps drifting."
+    },
+    {
+     "titulo": "Finished, not paid",
+     "texto": "Bathroom done, grout wiped, and the balance waits for 'when my husband gets home'."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Every client with details",
+     "texto": "Save name and contact and find them when they want the next room.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Laura, she wants kitchen tiles",
+      "zymplo": "Done, Laura is saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Jobs without clashes",
+     "texto": "Log each start date, get a heads up and see your week.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Laura starts Monday at 7",
+      "zymplo": "Logged. I will remind you before Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Adhesive, grout and more",
+     "texto": "Record each job purchase; a receipt photo logs the expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought adhesive and levelling clips",
+      "zymplo": "How much did you pay? I will record it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF quotes, on the way",
+     "texto": "We are preparing PDF quotes to present the job to the client. Not available yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Diego's bathroom PDF",
+      "zymplo": "That is on the way. For now I can remind you to send it."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Collect on handover",
+     "texto": "With the debt recorded, create a Pix QR or link to send yourself, depending on country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create the link for what Diego owes",
+      "zymplo": "With your account connected, I will prepare it for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Deposit receipt",
+     "texto": "Send the client a receipt when you ask, by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Receipt for Laura's deposit, please",
+      "zymplo": "How much did she leave? I will prepare and send it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the month left",
+     "texto": "Money in and out, summed up without spreadsheets.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How am I doing this month?",
+      "zymplo": "Here is money in and out from what you logged."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Room area",
+     "texto": "On the way: support for recording measurements instead of guessing."
+    },
+    {
+     "titulo": "Approved layout",
+     "texto": "On the way: the client signs the layout before the first cut."
+    },
+    {
+     "titulo": "Leftover boxes",
+     "texto": "On the way: keeping count of material saved from other jobs."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work out how many boxes to buy?",
+     "r": "Not yet. The calculation is yours; Zymplo records purchases and expenses."
+    },
+    {
+     "p": "Does it suit someone working alone?",
+     "r": "Yes, it is made for keeping your jobs and payments on your own WhatsApp."
+    },
+    {
+     "p": "Will it chase the client for me?",
+     "r": "No. It shows who owes and prepares the request; you send it."
+    }
+   ],
+   "cta": "Start logging your jobs on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá clientes, pegamento, cajas extra y saldos por WhatsApp mientras la mezcla fragua.",
+  "dolores": [
+   {
+    "texto": "Entre cortes y roturas falta porcelanato, salís a buscar más y ese gasto se pierde en el bolsillo."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Guarda nombre y contacto y lo encontrás cuando te pide el siguiente ambiente.",
+    "ejemplo": {
+     "persona": "Guardá a Laura, quiere piso en la cocina"
+    }
+   },
+   {
+    "texto": "Anotás la fecha de cada obra, te avisa antes y ves la semana."
+   },
+   {
+    "texto": "Registrá cada compra de la obra; la foto del comprobante deja el gasto anotado."
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacele el PDF del baño a Diego"
+    }
+   },
+   {
+    "titulo": "Cobrá el saldo al entregar",
+    "texto": "Con la deuda anotada generás QR Pix o enlace para enviarlo vos, según el país y la cuenta conectada.",
+    "ejemplo": {
+     "persona": "Generá el enlace de lo que debe Diego",
+     "zymplo": "Con tu cuenta conectada, lo preparo para que se lo mandes."
+    }
+   },
+   {
+    "texto": "Le mandás al cliente su recibo cuando lo pedís, por WhatsApp o correo."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No todavía. Vos hacés el cálculo; Zymplo anota compras y gastos."
+   },
+   {},
+   {
+    "r": "No. Te muestra quién debe y prepara el cobro; vos lo enviás."
+   }
+  ],
+  "cta": "Empezá a anotar tus obras por WhatsApp"
+ }
+}

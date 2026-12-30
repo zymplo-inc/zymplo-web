@@ -1,0 +1,463 @@
+{
+ "id": "elaboracion-de-alimentos-envasados",
+ "textos": {
+  "es": {
+   "persona": "quien elabora alimentos envasados",
+   "titulo": "Tu producción vendida, cobrada y con las cuentas claras",
+   "bajada": "Para quien elabora y envasa alimentos: tus compras, ventas a comercios y cobros pendientes, todo desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Frascos entregados, plata en la calle",
+     "texto": "Dejas cajas en varios comercios y después cuesta recordar quién pagó, quién debe y desde cuándo."
+    },
+    {
+     "titulo": "Insumos que se van sin rastro",
+     "texto": "Envases, tapas, azúcar y etiquetas comprados a distintos proveedores, con comprobantes perdidos en la mochila."
+    },
+    {
+     "titulo": "Cocinas mucho y no sabes qué quedó",
+     "texto": "Semanas enteras envasando y a fin de mes no está claro si la producción dejó ganancia."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Tus insumos anotados al momento",
+     "texto": "Foto del comprobante o un mensaje, y la compra queda registrada para consultarla.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré frascos y tapas, te mando la foto",
+      "zymplo": "Listo, anoto la compra con el comprobante. ¿La pongo como envases?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura sin salir del chat",
+     "texto": "Factura o nota en los países donde está disponible, a partir de la venta que le cuentas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito la factura para el almacén de doña Elsa",
+      "zymplo": "Preparo la factura con el importe que me dijiste, si en tu país está disponible. ¿La revisas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién te debe y desde cuándo",
+     "texto": "Te muestra lo pendiente y lo vencido, para que decidas a quién reclamar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué comercios me deben?",
+      "zymplo": "Tienes pendientes a Mercado La Plaza y a la despensa de Rubén. La de Rubén ya está vencida."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Cuánto entró y salió",
+     "texto": "Un resumen de ingresos y gastos para saber cómo va el mes y pasarlo a tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerró el mes?",
+      "zymplo": "Te armo el resumen de ingresos y gastos. Los insumos fueron el gasto que más pesó."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada comercio con su ficha",
+     "texto": "Contactos e historia de cada punto donde dejas tus productos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el contacto de la tienda Don Aldo",
+      "zymplo": "Guardado. Ahí quedan sus cobros y lo que le entregaste cuando lo anotes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo para quien te paga",
+     "texto": "Generas el recibo del cobro y lo compartes por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La despensa de Rubén me pagó, quiero el recibo",
+      "zymplo": "¿Confirmo el cobro por el importe que me dijiste? Después te dejo el recibo para compartir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "En camino: stock de envasados",
+     "texto": "Vas a poder ver cuántas unidades quedan de cada producto contándolo por chat.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántos frascos de mermelada de frutilla quedan?",
+      "zymplo": "Cuando llegue el stock, te voy a decir lo que queda de frutilla y avisarte si conviene producir."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "trazabilidad_lotes",
+     "titulo": "En camino: lotes rastreables",
+     "texto": "Vas a poder saber qué lote fue a cada comercio si hace falta retirarlo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Dónde dejé el lote de salsa de la semana pasada?",
+      "zymplo": "Cuando esté, te voy a listar los comercios que recibieron ese lote."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Fichas de cada receta",
+     "texto": "En camino: tus recetas con sus insumos y cantidades en un solo lugar."
+    },
+    {
+     "titulo": "Etiquetas",
+     "texto": "En camino: preparar las etiquetas de tus productos con sus datos."
+    },
+    {
+     "titulo": "Órdenes de producción",
+     "texto": "En camino: anotar qué toca producir y seguir cómo avanza."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva el stock de mis productos?",
+     "r": "Todavía no. El stock está en camino. Hoy te ayuda con compras, cobros, recibos y el resumen de tu dinero."
+    },
+    {
+     "p": "¿Contacta a los comercios que me deben?",
+     "r": "No. Te avisa a ti qué está vencido y tú decides cuándo y cómo reclamar."
+    },
+    {
+     "p": "¿Puedo facturar mis ventas?",
+     "r": "En los países donde está disponible la factura o nota. Te lo decimos según dónde estés."
+    }
+   ],
+   "cta": "Ordenar mi producción"
+  },
+  "pt": {
+   "persona": "quem produz alimentos embalados",
+   "titulo": "Sua produção vendida, cobrada e com as contas claras",
+   "bajada": "Pra quem produz e embala comida: suas compras, vendas pra mercados e o que falta receber, tudo pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Potes entregues, dinheiro na rua",
+     "texto": "Você deixa caixas em várias lojas e depois é difícil lembrar quem pagou, quem deve e desde quando."
+    },
+    {
+     "titulo": "Insumo que some sem rastro",
+     "texto": "Embalagem, tampa, açúcar e rótulo comprados em vários fornecedores, com comprovante perdido na mochila."
+    },
+    {
+     "titulo": "Muita panela e pouca certeza",
+     "texto": "Semanas embalando e no fim do mês não dá pra saber se a produção deu lucro."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Seus insumos anotados na hora",
+     "texto": "Foto do comprovante ou uma mensagem, e a compra fica registrada pra consultar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei potes e tampas, vou mandar a foto",
+      "zymplo": "Pronto, anoto a compra com o comprovante. Coloco como embalagem?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota sem sair da conversa",
+     "texto": "Nota fiscal nos países onde está disponível, a partir da venda que você contar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso da nota pro mercadinho da dona Elsa",
+      "zymplo": "Preparo a nota com o valor que você me disse, se estiver disponível no seu país. Quer conferir?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem te deve e desde quando",
+     "texto": "Mostra o que está pendente e o que venceu, pra você decidir quem cobrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais lojas me devem?",
+      "zymplo": "Faltam o Mercado da Praça e o mercadinho do Rubens. O do Rubens já venceu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Quanto entrou e saiu",
+     "texto": "Um resumo de entradas e gastos pra saber como foi o mês e passar pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como fechou o mês?",
+      "zymplo": "Montei o resumo de entradas e gastos. Os insumos foram o gasto que mais pesou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada loja com sua ficha",
+     "texto": "Contato e histórico de cada ponto onde você deixa seus produtos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o contato da loja do seu Aldo",
+      "zymplo": "Salvo. Os recebimentos e o que você entregar ficam ali quando anotar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo pra quem te paga",
+     "texto": "Você gera o recibo do recebimento e compartilha pelo WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O mercadinho do Rubens pagou, quero o recibo",
+      "zymplo": "Confirmo o recebimento no valor que você disse? Depois deixo o recibo pronto pra enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Chegando: estoque de embalados",
+     "texto": "Você vai poder ver quantas unidades restam de cada produto falando no chat.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantos potes de geleia de morango sobraram?",
+      "zymplo": "Quando o estoque chegar, vou te dizer o que resta de morango e avisar se vale produzir."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "trazabilidad_lotes",
+     "titulo": "Chegando: lote rastreável",
+     "texto": "Você vai poder saber pra qual loja foi cada lote, caso precise recolher.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Onde deixei o lote de molho da semana passada?",
+      "zymplo": "Quando estiver pronto, listo as lojas que receberam esse lote."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha de cada receita",
+     "texto": "Chegando: suas receitas com insumos e quantidades num só lugar."
+    },
+    {
+     "titulo": "Rótulos",
+     "texto": "Chegando: preparar os rótulos dos seus produtos com os dados."
+    },
+    {
+     "titulo": "Ordens de produção",
+     "texto": "Chegando: anotar o que precisa produzir e acompanhar o andamento."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla o estoque dos meus produtos?",
+     "r": "Ainda não. O estoque está a caminho. Hoje ajuda com compras, recebimentos, recibos e o resumo do seu dinheiro."
+    },
+    {
+     "p": "Manda mensagem pras lojas que me devem?",
+     "r": "Não. Avisa você do que venceu, e você decide quando e como cobrar."
+    },
+    {
+     "p": "Dá pra emitir nota das minhas vendas?",
+     "r": "Nos países onde a nota está disponível. A gente confirma conforme onde você está."
+    }
+   ],
+   "cta": "Organizar minha produção"
+  },
+  "en": {
+   "persona": "packaged food maker",
+   "titulo": "Your batches sold, paid for and clearly accounted",
+   "bajada": "For people who cook and pack food: your purchases, sales to shops and pending payments, all from WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Jars delivered, money still out",
+     "texto": "You leave boxes at several shops and later it is hard to recall who paid, who owes and since when."
+    },
+    {
+     "titulo": "Supplies with no trail",
+     "texto": "Jars, lids, sugar and labels bought from different suppliers, with receipts lost in a bag."
+    },
+    {
+     "titulo": "Lots of cooking, little certainty",
+     "texto": "Weeks of packing and at month end it is unclear whether production made money."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Supplies logged on the spot",
+     "texto": "A receipt photo or a message, and the purchase is saved so you can look it up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought jars and lids, sending the photo",
+      "zymplo": "Done, I will log the purchase with the receipt. File it under packaging?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice without leaving the chat",
+     "texto": "Invoice or tax receipt in the countries where it is available, based on the sale you describe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need an invoice for Elsa's corner store",
+      "zymplo": "I will prepare it with the amount you told me, if available in your country. Want to check it?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who owes you and since when",
+     "texto": "Shows what is pending and overdue, so you choose whom to chase.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which shops owe me?",
+      "zymplo": "Plaza Market and Ruben's store are pending. Ruben's is already overdue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "What came in and went out",
+     "texto": "An income and expense summary to see how the month went and share with your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did the month end?",
+      "zymplo": "Here is your income and expense summary. Supplies were your biggest cost."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A file for every shop",
+     "texto": "Contact and history for each place that carries your products.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the contact for Aldo's shop",
+      "zymplo": "Saved. Payments and deliveries you log will stay there."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "A receipt for whoever pays",
+     "texto": "Create the payment receipt and share it by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ruben's store paid, I want the receipt",
+      "zymplo": "Shall I confirm the payment for the amount you told me? Then I will have the receipt ready to share."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Coming: packaged stock",
+     "texto": "You will be able to see how many units of each product are left, just by chatting.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many strawberry jam jars are left?",
+      "zymplo": "Once stock arrives, I will tell you what is left and whether it is worth making more."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "trazabilidad_lotes",
+     "titulo": "Coming: traceable batches",
+     "texto": "You will be able to know which batch went to which shop if you ever need to recall it.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Where did last week's sauce batch go?",
+      "zymplo": "Once ready, I will list the shops that received that batch."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Recipe sheets",
+     "texto": "Coming: your recipes with ingredients and quantities in one place."
+    },
+    {
+     "titulo": "Labels",
+     "texto": "Coming: prepare your product labels with their details."
+    },
+    {
+     "titulo": "Production orders",
+     "texto": "Coming: note what needs making and follow its progress."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track my product stock?",
+     "r": "Not yet. Stock is on the way. Today it helps with purchases, payments, receipts and your money summary."
+    },
+    {
+     "p": "Does it message shops that owe me?",
+     "r": "No. It tells you what is overdue and you decide when and how to ask."
+    },
+    {
+     "p": "Can I invoice my sales?",
+     "r": "In the countries where invoicing is available. We confirm it based on where you are."
+    }
+   ],
+   "cta": "Sort out my production"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Dejás cajas en varios comercios y después cuesta recordar quién pagó, quién debe y desde cuándo."
+   },
+   {},
+   {
+    "titulo": "Cocinás mucho y no sabés qué quedó"
+   }
+  ],
+  "resuelve": [
+   {},
+   {
+    "texto": "Factura o nota en los países donde está disponible, a partir de la venta que le contás.",
+    "ejemplo": {
+     "zymplo": "Preparo la factura con el importe que me dijiste, si en tu país está disponible. ¿La revisás?"
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Tenés pendientes a Mercado La Plaza y a la despensa de Rubén. La de Rubén ya está vencida."
+    }
+   },
+   {},
+   {
+    "texto": "Contactos e historia de cada punto donde dejás tus productos.",
+    "ejemplo": {
+     "persona": "Guardá el contacto de la tienda Don Aldo"
+    }
+   },
+   {
+    "texto": "Generás el recibo del cobro y lo compartís por WhatsApp o correo."
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te avisa a vos qué está vencido y vos decidís cuándo y cómo reclamar."
+   },
+   {}
+  ]
+ }
+}

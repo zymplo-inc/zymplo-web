@@ -1,0 +1,459 @@
+{
+ "id": "clinica-y-sanatorio",
+ "textos": {
+  "es": {
+   "persona": "quien administra la clínica o el sanatorio",
+   "titulo": "La administración del día en orden, desde el teléfono",
+   "bajada": "Para clínicas y sanatorios chicos: compromisos, gastos desde una foto, proveedores, cobros pendientes y el resumen del mes, sin sumar papeles.",
+   "dolores": [
+    {
+     "titulo": "Todo pasa por una sola persona",
+     "texto": "Cobros, proveedores y reuniones en la misma cabeza, con interrupciones todo el día."
+    },
+    {
+     "titulo": "Gastos dispersos",
+     "texto": "Comprobantes de farmacia, lavandería y limpieza quedan en bolsillos y cajones."
+    },
+    {
+     "titulo": "Convenios que tardan",
+     "texto": "Las empresas pagan a plazo y nadie sigue cuáles ya deberían haber pagado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Convenios y particulares",
+     "texto": "Anota lo que falta cobrar y recibe aviso de lo vencido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué cobros están vencidos?",
+      "zymplo": "Te muestro los pendientes vencidos que anotaste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gastos por foto y meta mensual",
+     "texto": "Cada comprobante queda categorizado y comparas con la meta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(foto del comprobante de lavandería)",
+      "zymplo": "¿La guardo como gasto de lavandería?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores de la casa",
+     "texto": "Oxígeno, lavandería, insumos: cada contacto guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Gasmed como proveedor de oxígeno",
+      "zymplo": "Guardado Gasmed."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Tu agenda de administración",
+     "texto": "Reuniones, visitas de inspección y firmas, por audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Inspección municipal el lunes a las 9",
+      "zymplo": "Anotada el lunes a las 9."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Habilitaciones guardadas",
+     "texto": "Manda habilitaciones y pólizas y quedan en tus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la póliza del edificio",
+      "zymplo": "Guardada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendientes del equipo, anotados por ti",
+     "texto": "Anota, cambia o borra lo que no puede quedar colgado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: revisar el contrato del ascensor",
+      "zymplo": "Tarea anotada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Historia clínica, en camino",
+     "texto": "Pronto vas a poder consultar fichas desde un solo lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre la ficha de ingreso de la habitación tres",
+      "zymplo": "Ficha abierta con los datos de ingreso de la habitación tres."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Turnos en línea, en camino",
+     "texto": "Vas a poder ofrecer horarios de consulta para que se pidan solos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(un paciente) Quiero turno con traumatología",
+      "zymplo": "Hay lugar el jueves a las 10. ¿Te lo reservo?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Insumos bajo control",
+     "texto": "En camino: saber qué falta en el depósito."
+    },
+    {
+     "titulo": "Consultas a distancia",
+     "texto": "Pronto vas a poder atender por video con el turno."
+    },
+    {
+     "titulo": "Informes de recepción",
+     "texto": "En camino: respuestas sobre horarios de visita y especialidades."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva datos de pacientes?",
+     "r": "Hoy organiza la administración. No mandes diagnósticos; la historia clínica está en camino."
+    },
+    {
+     "p": "¿Puede usarlo más de una persona con la misma agenda?",
+     "r": "No por ahora: la agenda es de quien escribe."
+    },
+    {
+     "p": "¿Puedo exportar la información?",
+     "r": "Sí, puedes exportar tus datos."
+    }
+   ],
+   "cta": "Ordena la administración por chat"
+  },
+  "pt": {
+   "persona": "quem administra a clínica ou o hospital",
+   "titulo": "A administração do dia em ordem, pelo celular",
+   "bajada": "Pra clínica e hospital pequeno: compromissos, gasto por foto, fornecedores, recebimentos pendentes e o resumo do mês, sem mais papel.",
+   "dolores": [
+    {
+     "titulo": "Tudo passa por uma pessoa",
+     "texto": "Recebimento, fornecedor e reunião na mesma cabeça, com interrupção o dia todo."
+    },
+    {
+     "titulo": "Gasto espalhado",
+     "texto": "Comprovante de farmácia, lavanderia e limpeza fica em bolso e gaveta."
+    },
+    {
+     "titulo": "Convênio que demora",
+     "texto": "Empresas pagam a prazo e ninguém acompanha quais já deviam ter pago."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Convênios e particulares",
+     "texto": "Anote o que falta receber e tenha aviso do que venceu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais recebimentos estão vencidos?",
+      "zymplo": "Te mostro os pendentes vencidos que você anotou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gasto por foto e meta do mês",
+     "texto": "Cada comprovante entra na categoria e você compara com a meta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(foto da nota da lavanderia)",
+      "zymplo": "Guardo como gasto de lavanderia?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores da casa",
+     "texto": "Oxigênio, lavanderia, material: cada contato salvo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cadastra a Gasmed como fornecedora de oxigênio",
+      "zymplo": "Gasmed salva."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Sua agenda de gestor",
+     "texto": "Reunião, vistoria e assinatura, por áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vistoria da prefeitura segunda às 9",
+      "zymplo": "Anotada segunda às 9."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Alvarás guardados",
+     "texto": "Mande alvará e apólice e ficam nos seus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a apólice do prédio",
+      "zymplo": "Guardada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendências anotadas por você",
+     "texto": "Anote, mude ou apague o que não pode ficar solto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: revisar o contrato do elevador",
+      "zymplo": "Tarefa anotada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Prontuário, em breve",
+     "texto": "Em breve você vai poder consultar fichas num só lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre a ficha de entrada do quarto três",
+      "zymplo": "Ficha aberta com os dados de entrada do quarto três."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Consultas on-line, em breve",
+     "texto": "Você vai poder oferecer horários pra serem marcados sozinhos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(um paciente) Quero consulta com ortopedista",
+      "zymplo": "Tem quinta às 10. Reservo pra você?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Material sob controle",
+     "texto": "Em breve: saber o que falta no almoxarifado."
+    },
+    {
+     "titulo": "Consulta à distância",
+     "texto": "Em breve você vai poder atender por vídeo junto do horário."
+    },
+    {
+     "titulo": "Informações da recepção",
+     "texto": "Em breve: respostas sobre horário de visita e especialidades."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele guarda dado de paciente?",
+     "r": "Hoje organiza a administração. Não mande diagnóstico; o prontuário está a caminho."
+    },
+    {
+     "p": "Várias pessoas usam a mesma agenda?",
+     "r": "Por enquanto não: a agenda é de quem escreve."
+    },
+    {
+     "p": "Posso exportar as informações?",
+     "r": "Pode, seus dados são exportáveis."
+    }
+   ],
+   "cta": "Organizar a administração no WhatsApp"
+  },
+  "en": {
+   "persona": "clinic or hospital administrator",
+   "titulo": "The day's admin in order, from your phone",
+   "bajada": "For small clinics and hospitals: commitments, expense photos, suppliers, open collections and the monthly summary, without more paper.",
+   "dolores": [
+    {
+     "titulo": "Everything runs through one person",
+     "texto": "Collections, suppliers and meetings in one head, with interruptions all day."
+    },
+    {
+     "titulo": "Scattered expenses",
+     "texto": "Pharmacy, laundry and cleaning slips end up in pockets and drawers."
+    },
+    {
+     "titulo": "Slow corporate accounts",
+     "texto": "Companies pay on terms and nobody tracks which should have paid already."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Accounts and private payers",
+     "texto": "Note what is left to collect and get pinged on overdue ones.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which collections are overdue?",
+      "zymplo": "Here are the overdue pending items you noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Expense photos and monthly goal",
+     "texto": "Each slip is categorized and you compare against your goal.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(photo of the laundry bill)",
+      "zymplo": "Save it as a laundry expense?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "House suppliers",
+     "texto": "Oxygen, laundry, supplies: every contact saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Gasmed as oxygen supplier",
+      "zymplo": "Gasmed saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Your admin calendar",
+     "texto": "Meetings, inspections and signings, by voice.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "City inspection Monday at 9",
+      "zymplo": "Saved for Monday at 9."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Permits stored",
+     "texto": "Send permits and policies and they stay with your documents.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Keep the building insurance policy",
+      "zymplo": "Saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Loose ends on your list",
+     "texto": "Add, change or delete what cannot be left hanging.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: review the elevator contract",
+      "zymplo": "Task saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Patient records, coming soon",
+     "texto": "You'll be able to check charts from one place.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open the intake chart for room three",
+      "zymplo": "Chart open with the intake details for room three."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Online appointments, coming soon",
+     "texto": "You'll be able to offer consultation slots that people book themselves.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(a patient) I want an orthopedics slot",
+      "zymplo": "There is one Thursday at 10. Shall I hold it for you?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Supplies under control",
+     "texto": "Coming soon: know what is missing in the storeroom."
+    },
+    {
+     "titulo": "Remote consultations",
+     "texto": "You'll be able to see people by video tied to the slot."
+    },
+    {
+     "titulo": "Front desk answers",
+     "texto": "Coming soon: replies about visiting hours and specialties."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it hold patient data?",
+     "r": "Today it organizes admin. Do not send diagnoses; patient records are on the way."
+    },
+    {
+     "p": "Can several people share one calendar?",
+     "r": "Not for now: the calendar belongs to whoever writes."
+    },
+    {
+     "p": "Can I export the information?",
+     "r": "Yes, you can export your data."
+    }
+   ],
+   "cta": "Sort my admin over chat"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Anotá lo que falta cobrar y recibí aviso de lo vencido."
+   },
+   {
+    "texto": "Cada comprobante queda categorizado y comparás con la meta."
+   },
+   {
+    "ejemplo": {
+     "persona": "Agregá a Gasmed como proveedor de oxígeno"
+    }
+   },
+   {},
+   {
+    "texto": "Mandá habilitaciones y pólizas y quedan en tus documentos.",
+    "ejemplo": {
+     "persona": "Guardá la póliza del edificio"
+    }
+   },
+   {
+    "titulo": "Pendientes del equipo, anotados por vos",
+    "texto": "Anotá, cambiá o borrá lo que no puede quedar colgado."
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí la ficha de ingreso de la habitación tres"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Sí, podés exportar tus datos."
+   }
+  ],
+  "cta": "Ordená la administración por chat"
+ }
+}

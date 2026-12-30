@@ -1,0 +1,439 @@
+{
+ "id": "nutricion",
+ "textos": {
+  "es": {
+   "persona": "nutricionista",
+   "titulo": "Menos tiempo persiguiendo controles, más tiempo con tu gente",
+   "bajada": "Para nutricionistas independientes: controles agendados, pagos anotados y quién preguntó por primera vez, sin una planilla más.",
+   "dolores": [
+    {
+     "titulo": "El control que nadie agenda",
+     "texto": "La persona sale contenta, pero sin fecha para volver, y se enfría."
+    },
+    {
+     "titulo": "Consultas sueltas sin seguimiento",
+     "texto": "Te escriben preguntando por el plan de alimentación y después no recuerdas a quién contestarle."
+    },
+    {
+     "titulo": "Paquetes de consultas",
+     "texto": "Alguien pagó la mitad y tienes que revisar el chat para saber cuánto falta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quién preguntó y de dónde vino",
+     "texto": "Anota a cada interesado y si llegó por Instagram, una amiga o el gimnasio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Escribió Paula, vino por el gimnasio",
+      "zymplo": "Anotada Paula como interesada, origen: gimnasio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Próximo control con fecha",
+     "texto": "Antes de despedirse, dicta el control y queda en tu agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Control de Diego en tres semanas, martes a las 11",
+      "zymplo": "Anotado el martes a las 11: control de Diego."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Seguimiento a tiempo",
+     "texto": "Zymplo te avisa para preguntar cómo va alguien.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el miércoles a las 10 escribir a Paula",
+      "zymplo": "Te aviso el miércoles a las 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Paquetes con lo que falta claro",
+     "texto": "Anota el pendiente y marca como pagado cuando entra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Diego ya pagó lo que faltaba",
+      "zymplo": "¿Marco como pagado el cobro pendiente de Diego?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo para compartir",
+     "texto": "En la app armas el recibo del cobro anotado y compartes su enlace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo le paso el recibo a Paula?",
+      "zymplo": "Abre el cobro en la app, arma el recibo y compártelo con su enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes en una mirada",
+     "texto": "En la app ves lo que entró y salió, y puedes exportar tus datos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo me fue este mes?",
+      "zymplo": "Te dejo el resumen del mes en la app, con lo que entró y salió."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Contestar lo de siempre, en camino",
+     "texto": "Pronto Zymplo va a poder responder precios de consulta y horarios a quien escribe.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "(alguien pregunta) ¿Atiendes los sábados?",
+      "zymplo": "Sí, los sábados por la mañana. ¿Quiere que le pase el turno a la nutricionista?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha de cada persona",
+     "texto": "En camino: tus notas de consulta ordenadas y a mano antes de cada control."
+    },
+    {
+     "titulo": "Medidas a lo largo del tiempo",
+     "texto": "Pronto vas a poder anotar mediciones y ver cómo cambian entre controles."
+    },
+    {
+     "titulo": "Consulta por video",
+     "texto": "En camino: el enlace de la videollamada unido a cada turno."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Hace planes de alimentación?",
+     "r": "No. Organiza tu trabajo: turnos, cobros, interesados y gastos. El plan lo haces tú."
+    },
+    {
+     "p": "¿Puedo llevar consultas en línea y presenciales juntas?",
+     "r": "Sí, todo va a la misma agenda; tú anotas cómo es cada una."
+    },
+    {
+     "p": "¿Necesito instalar algo?",
+     "r": "No para empezar, escribe por WhatsApp. El recibo y el resumen del mes están en la app."
+    }
+   ],
+   "cta": "Organiza tus consultas"
+  },
+  "pt": {
+   "persona": "nutricionista",
+   "titulo": "Menos tempo correndo atrás de retorno, mais tempo com quem atende",
+   "bajada": "Pra nutricionista autônoma: retorno marcado, pagamento anotado e quem perguntou pela primeira vez, sem mais uma planilha.",
+   "dolores": [
+    {
+     "titulo": "O retorno que ninguém marca",
+     "texto": "A pessoa sai animada, mas sem data pra voltar, e esfria."
+    },
+    {
+     "titulo": "Pergunta solta sem resposta",
+     "texto": "Chegam perguntando do acompanhamento e depois você não lembra pra quem responder."
+    },
+    {
+     "titulo": "Pacote de consultas",
+     "texto": "Alguém pagou a metade e você tem que caçar no chat quanto falta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem perguntou e de onde veio",
+     "texto": "Anote cada interessado e se veio do Instagram, de uma amiga ou da academia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Paula chamou, veio da academia",
+      "zymplo": "Anotei a Paula como interessada, origem: academia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Próximo retorno com data",
+     "texto": "Antes da despedida, fale o retorno e ele entra na sua agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Retorno do Diego daqui três semanas, terça às 11",
+      "zymplo": "Anotado na terça às 11: retorno do Diego."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Acompanhamento na hora certa",
+     "texto": "O Zymplo avisa você pra saber como alguém está indo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra quarta às 10 de chamar a Paula",
+      "zymplo": "Quarta às 10 eu te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Pacote com o que falta claro",
+     "texto": "Anote o pendente e marque como pago quando entrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Diego pagou o que faltava",
+      "zymplo": "Marco como pago o valor pendente do Diego?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo pra compartilhar",
+     "texto": "No app você monta o recibo do pagamento anotado e compartilha o link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como passo o recibo pra Paula?",
+      "zymplo": "Abra o pagamento no app, monte o recibo e compartilhe o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês numa olhada",
+     "texto": "No app você vê o que entrou e saiu, e pode exportar seus dados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como foi meu mês?",
+      "zymplo": "O resumo do mês está no app, com o que entrou e saiu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Responder o de sempre, em breve",
+     "texto": "Em breve o Zymplo vai poder responder valor de consulta e horários pra quem escreve.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "(alguém pergunta) Você atende sábado?",
+      "zymplo": "Atende sim, sábado de manhã. Posso passar seu contato pra nutricionista?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha de cada pessoa",
+     "texto": "Em breve: suas anotações de consulta organizadas e à mão antes de cada retorno."
+    },
+    {
+     "titulo": "Medidas ao longo do tempo",
+     "texto": "Em breve você vai poder anotar medidas e ver como mudam entre os retornos."
+    },
+    {
+     "titulo": "Consulta por vídeo",
+     "texto": "Em breve: o link da chamada preso a cada horário."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele monta plano alimentar?",
+     "r": "Não. Ele organiza seu trabalho: horários, pagamentos, interessados e gastos. O plano é você quem faz."
+    },
+    {
+     "p": "Dá pra juntar consulta on-line e presencial?",
+     "r": "Dá, tudo vai pra mesma agenda; você anota como é cada uma."
+    },
+    {
+     "p": "Preciso instalar algo?",
+     "r": "Não pra começar, é só mandar mensagem no WhatsApp. O recibo e o resumo do mês ficam no app."
+    }
+   ],
+   "cta": "Organizar minhas consultas"
+  },
+  "en": {
+   "persona": "nutritionist",
+   "titulo": "Less chasing follow-ups, more time with the people you coach",
+   "bajada": "For independent nutritionists: follow-ups booked, payments noted and new enquiries tracked, without one more spreadsheet.",
+   "dolores": [
+    {
+     "titulo": "The follow-up nobody books",
+     "texto": "The person leaves motivated but with no return date, and the momentum fades."
+    },
+    {
+     "titulo": "Loose enquiries",
+     "texto": "People ask about your meal coaching and later you forget who still needs a reply."
+    },
+    {
+     "titulo": "Visit bundles",
+     "texto": "Someone paid half and you scroll the chat to find what is left."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Who asked and where from",
+     "texto": "Note each prospect and whether they came via Instagram, a friend or the gym.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paula messaged, she came from the gym",
+      "zymplo": "Noted Paula as a prospect, source: gym."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Next follow-up with a date",
+     "texto": "Before they leave, say the follow-up and it goes on your calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Diego's follow-up in three weeks, Tuesday at 11",
+      "zymplo": "Saved Tuesday at 11: Diego's follow-up."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Check-ins on time",
+     "texto": "Zymplo pings you to ask how someone is doing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Wednesday at 10 to message Paula",
+      "zymplo": "I will ping you Wednesday at 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Bundles with the balance clear",
+     "texto": "Note what is pending and mark it paid when it comes in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Diego paid what was left",
+      "zymplo": "Should I mark Diego's pending payment as paid?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "A receipt to share",
+     "texto": "In the app you create the receipt for a noted payment and share its link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How do I send Paula her receipt?",
+      "zymplo": "Open the payment in the app, create the receipt and share its link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The month at a glance",
+     "texto": "In the app you see what came in and went out, and you can export your data.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did my month go?",
+      "zymplo": "The monthly summary is in the app, with money in and out."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Answering the usual, coming soon",
+     "texto": "Zymplo will be able to answer visit fees and hours to people who write in.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "(someone asks) Do you see people on Saturdays?",
+      "zymplo": "Yes, Saturday mornings. Shall I pass your contact to the nutritionist?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "A file for each person",
+     "texto": "Coming soon: your visit notes sorted and handy before each follow-up."
+    },
+    {
+     "titulo": "Measurements over time",
+     "texto": "You'll be able to record measurements and see how they change between visits."
+    },
+    {
+     "titulo": "Video visits",
+     "texto": "Coming soon: the call link attached to each slot."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it write meal plans?",
+     "r": "No. It organizes your work: slots, payments, prospects and expenses. The plan is yours."
+    },
+    {
+     "p": "Can I mix online and in-person visits?",
+     "r": "Yes, they all go on the same calendar; you note which is which."
+    },
+    {
+     "p": "Do I need to install anything?",
+     "r": "Not to start, just message on WhatsApp. Receipts and the monthly summary are in the app."
+    }
+   ],
+   "cta": "Organize my visits"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Te escriben preguntando por el plan de alimentación y después no recordás a quién contestarle."
+   },
+   {
+    "texto": "Alguien pagó la mitad y tenés que revisar el chat para saber cuánto falta."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá a cada interesado y si llegó por Instagram, una amiga o el gimnasio."
+   },
+   {
+    "texto": "Antes de despedirse, dictá el control y queda en tu agenda."
+   },
+   {
+    "ejemplo": {
+     "persona": "Recordame el miércoles a las 10 escribir a Paula"
+    }
+   },
+   {
+    "texto": "Anotá el pendiente y marcá como pagado cuando entra."
+   },
+   {
+    "texto": "En la app armás el recibo del cobro anotado y compartís su enlace.",
+    "ejemplo": {
+     "zymplo": "Abrí el cobro en la app, armá el recibo y compartilo con su enlace."
+    }
+   },
+   {
+    "texto": "En la app ves lo que entró y salió, y podés exportar tus datos."
+   },
+   {
+    "ejemplo": {
+     "persona": "(alguien pregunta) ¿Atendés los sábados?"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Organiza tu trabajo: turnos, cobros, interesados y gastos. El plan lo hacés vos."
+   },
+   {
+    "r": "Sí, todo va a la misma agenda; vos anotás cómo es cada una."
+   },
+   {
+    "r": "No para empezar, escribí por WhatsApp. El recibo y el resumen del mes están en la app."
+   }
+  ],
+  "cta": "Organizá tus consultas"
+ }
+}

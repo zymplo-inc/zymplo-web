@@ -1,0 +1,440 @@
+{
+ "id": "restauracion-de-muebles",
+ "textos": {
+  "es": {
+   "persona": "restaurador o restauradora de muebles",
+   "titulo": "Cada mueble con su historia: qué falta, cuándo sale y qué se cobró",
+   "bajada": "Para quien restaura muebles viejos: etapas, barnices, plazos largos y cobros anotados por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Trabajos de semanas",
+     "texto": "Lijar, reparar, teñir y barnizar toma tiempo y la fecha prometida se corre."
+    },
+    {
+     "titulo": "Secados que mandan",
+     "texto": "Una capa espera a la otra y tienes que acordarte de volver al taller."
+    },
+    {
+     "titulo": "Valor difícil de explicar",
+     "texto": "Materiales y horas se mezclan y al final no sabes si el trabajo rindió."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Las etapas de cada pieza",
+     "texto": "Anota lijado, encolado y barniz, y márcalos al terminar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota en la cómoda de Amalia: falta la segunda mano de barniz",
+      "zymplo": "Tarea anotada: segunda mano de barniz, cómoda de Amalia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Tiempos de secado",
+     "texto": "Pide un aviso para la siguiente capa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame mañana a las 9 lijar la mesa de Ernesto",
+      "zymplo": "Mañana a las 9 te aviso: lijar la mesa de Ernesto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fotos del antes",
+     "texto": "Manda la foto como llegó el mueble y queda guardada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la foto de la silla de Amalia antes de restaurar",
+      "zymplo": "Guardada en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Barniz, lija y herrajes",
+     "texto": "Anota gastos por foto y lo cobrado, para mirar cuánto deja el mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré goma laca y herrajes antiguos",
+      "zymplo": "Gasto registrado en materiales."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas con fecha",
+     "texto": "Anota la entrega y muévela si el barniz pide más tiempo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pasa la entrega de la mesa de Ernesto al sábado a las 11",
+      "zymplo": "Listo, la entrega quedó para el sábado a las 11."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo del trabajo",
+     "texto": "En la app armas el recibo de un cobro anotado y lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo le mando recibo a Amalia?",
+      "zymplo": "En la app, desde su cobro anotado, se arma y se comparte con un enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu nota a quien la pida",
+     "texto": "Según tu país, puedes emitir tu factura o nota.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la factura de Ernesto",
+      "zymplo": "Según tu país, preparo la factura de Ernesto para que la revises."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Pronto, tus restauraciones a la vista",
+     "texto": "Vas a poder mostrar el antes y el después en una página propia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero mostrar la cómoda terminada",
+      "zymplo": "Así se va a ver: la cómoda con su antes y después en tu página."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "¿Sirve si los trabajos duran meses?",
+     "r": "Sí, puedes anotar etapas, fechas y avisos, y cambiarlos cuando quieras."
+    },
+    {
+     "p": "¿Calcula cuánto cobrar?",
+     "r": "No pone precios. Anota lo que gastas y cobras."
+    },
+    {
+     "p": "¿Qué pasa con las fotos?",
+     "r": "Se guardan como documentos; no hay álbum por mueble."
+    }
+   ],
+   "cta": "Ordenar mis restauraciones por WhatsApp"
+  },
+  "pt": {
+   "persona": "restaurador ou restauradora de móveis",
+   "titulo": "Cada móvel com sua história: o que falta, quando sai e o que pagou",
+   "bajada": "Pra quem restaura móvel antigo: etapas, verniz, prazo longo e recebimentos anotados pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Serviço de semanas",
+     "texto": "Lixar, consertar, tingir e envernizar leva tempo e a data prometida escorrega."
+    },
+    {
+     "titulo": "A secagem manda",
+     "texto": "Uma demão espera a outra e você precisa lembrar de voltar pra oficina."
+    },
+    {
+     "titulo": "Difícil explicar o valor",
+     "texto": "Material e hora se misturam e você não sabe se compensou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "As etapas de cada peça",
+     "texto": "Anote lixa, colagem e verniz e marque ao terminar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota na cômoda da Amélia: falta a segunda demão de verniz",
+      "zymplo": "Tarefa anotada: segunda demão, cômoda da Amélia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Tempo de secagem",
+     "texto": "Peça um aviso pra próxima demão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra amanhã às 9 de lixar a mesa do Ernesto",
+      "zymplo": "Amanhã às 9 eu te aviso: lixar a mesa do Ernesto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Foto do antes",
+     "texto": "Mande a foto de como o móvel chegou e fica guardada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a foto da cadeira da Amélia antes de restaurar",
+      "zymplo": "Guardada nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Verniz, lixa e ferragem",
+     "texto": "Anote gasto por foto e o que recebeu, pra ver quanto o mês deu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei goma-laca e ferragem antiga",
+      "zymplo": "Gasto registrado em material."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entrega com data",
+     "texto": "Anote a entrega e mude se o verniz pedir mais tempo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Passa a entrega da mesa do Ernesto pra sábado às 11",
+      "zymplo": "Pronto, a entrega ficou pra sábado às 11."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo do serviço",
+     "texto": "No app você monta o recibo de um pagamento anotado e compartilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como mando recibo pra Amélia?",
+      "zymplo": "No app, pelo pagamento anotado, monta e compartilha o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota pra quem pedir",
+     "texto": "Dependendo do seu país, você emite sua nota.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota do Ernesto",
+      "zymplo": "Dependendo do seu país, preparo a nota do Ernesto pra você conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Em breve, suas restaurações à mostra",
+     "texto": "Você vai poder mostrar o antes e depois numa página sua.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero mostrar a cômoda pronta",
+      "zymplo": "Vai aparecer assim: a cômoda com antes e depois na sua página."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Serve pra serviço de meses?",
+     "r": "Serve: anote etapas, datas e avisos e mude quando quiser."
+    },
+    {
+     "p": "Calcula quanto cobrar?",
+     "r": "Não define preço. Anota o que você gasta e recebe."
+    },
+    {
+     "p": "E as fotos?",
+     "r": "Ficam guardadas como documentos; álbum por móvel não tem."
+    }
+   ],
+   "cta": "Organizar minhas restaurações no zap"
+  },
+  "en": {
+   "persona": "furniture restorer",
+   "titulo": "Every piece with its story: what's left, when it leaves, what's paid",
+   "bajada": "For restoring old furniture: stages, varnish, long deadlines and payments noted on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Jobs that take weeks",
+     "texto": "Sanding, repairing, staining and varnishing take time and the promised date slides."
+    },
+    {
+     "titulo": "Drying sets the pace",
+     "texto": "One coat waits on another and you must remember to get back to the bench."
+    },
+    {
+     "titulo": "Value that's hard to explain",
+     "texto": "Materials and hours blur and you can't tell if the job paid off."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Each piece's stages",
+     "texto": "Note sanding, gluing and varnish and tick them off.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note on Amelia's dresser: second coat of varnish pending",
+      "zymplo": "Task saved: second coat, Amelia's dresser."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Drying times",
+     "texto": "Ask for a nudge for the next coat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me tomorrow at 9 to sand Ernest's table",
+      "zymplo": "Tomorrow at 9 I'll remind you: sand Ernest's table."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Before photos",
+     "texto": "Send a photo of how the piece arrived and it's saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the photo of Amelia's chair before restoring",
+      "zymplo": "Saved in your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Varnish, sandpaper and hardware",
+     "texto": "Log costs by photo and what you're paid, to see the month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought shellac and antique hardware",
+      "zymplo": "Expense saved under materials."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries with a date",
+     "texto": "Set the handover and move it if the varnish needs more time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Move Ernest's table delivery to Saturday at 11",
+      "zymplo": "Done, delivery is now Saturday at 11."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Receipt for the job",
+     "texto": "In the app, make a receipt from a logged payment and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How do I send Amelia a receipt?",
+      "zymplo": "In the app, build it from her logged payment and share the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your invoice on request",
+     "texto": "Where available in your country, issue your invoice.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Ernest's invoice",
+      "zymplo": "Where available in your country, I'll prepare Ernest's invoice for you to check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Coming soon, your restorations on show",
+     "texto": "You'll be able to show before and after on your own page.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want to show the finished dresser",
+      "zymplo": "Here's how it will look: the dresser's before and after on your page."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Is it useful for jobs lasting months?",
+     "r": "Yes, note stages, dates and reminders and change them anytime."
+    },
+    {
+     "p": "Does it work out what to charge?",
+     "r": "It doesn't set prices. It records what you spend and earn."
+    },
+    {
+     "p": "What happens to the photos?",
+     "r": "They're kept as documents; there's no album per piece."
+    }
+   ],
+   "cta": "Organize my restorations on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Una capa espera a la otra y tenés que acordarte de volver al taller."
+   },
+   {
+    "texto": "Materiales y horas se mezclan y al final no sabés si el trabajo rindió."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá lijado, encolado y barniz, y marcalos al terminar.",
+    "ejemplo": {
+     "persona": "Anotá en la cómoda de Amalia: falta la segunda mano de barniz"
+    }
+   },
+   {
+    "texto": "Pedí un aviso para la siguiente capa.",
+    "ejemplo": {
+     "persona": "Recordame mañana a las 9 lijar la mesa de Ernesto"
+    }
+   },
+   {
+    "texto": "Mandá la foto como llegó el mueble y queda guardada.",
+    "ejemplo": {
+     "persona": "Guardá la foto de la silla de Amalia antes de restaurar"
+    }
+   },
+   {
+    "texto": "Anotá gastos por foto y lo cobrado, para mirar cuánto deja el mes."
+   },
+   {
+    "texto": "Anotá la entrega y movela si el barniz pide más tiempo.",
+    "ejemplo": {
+     "persona": "Pasá la entrega de la mesa de Ernesto al sábado a las 11"
+    }
+   },
+   {
+    "texto": "En la app armás el recibo de un cobro anotado y lo compartís."
+   },
+   {
+    "texto": "Según tu país, podés emitir tu factura o nota.",
+    "ejemplo": {
+     "persona": "Hacé la factura de Ernesto",
+     "zymplo": "Según tu país, preparo la factura de Ernesto para que la revisés."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Sí, podés anotar etapas, fechas y avisos, y cambiarlos cuando quieras."
+   },
+   {
+    "r": "No pone precios. Anota lo que gastás y cobrás."
+   },
+   {}
+  ]
+ }
+}

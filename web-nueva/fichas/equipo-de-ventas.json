@@ -1,0 +1,454 @@
+{
+ "id": "equipo-de-ventas",
+ "textos": {
+  "es": {
+   "persona": "jefe o jefa de equipo de ventas",
+   "titulo": "Que ningún interesado de tu equipo de ventas se enfríe",
+   "bajada": "Para equipos chicos que venden por WhatsApp: cada consulta con su etapa, su historia y el próximo paso anotado.",
+   "dolores": [
+    {
+     "titulo": "Consultas del anuncio sin seguimiento",
+     "texto": "Entran juntas, se contestan las primeras y el resto se pierde en la lista."
+    },
+    {
+     "titulo": "Cada vendedor en su teléfono",
+     "texto": "Cuando alguien falta, nadie sabe qué prometió ni a quién."
+    },
+    {
+     "titulo": "No saber dónde se caen",
+     "texto": "Se habla con mucha gente pero no se ve en qué paso dejan de contestar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "De dónde llegó cada interesado",
+     "texto": "Queda quién preguntó y por qué medio, para saber qué está trayendo gente.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Melisa preguntó por el anuncio de la promoción.",
+      "zymplo": "Guardada como interesada, origen anuncio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Etapas de venta",
+     "texto": "Ves quién está consultando, quién pidió precio y quién está por decidir.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Mueve a Melisa a propuesta enviada.",
+      "zymplo": "Melisa ahora está en propuesta enviada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Los mensajes en un lugar",
+     "texto": "Las conversaciones de los canales conectados llegan a una bandeja.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Qué consultas nuevas hay?",
+      "zymplo": "Entraron mensajes de Marcos y de Melisa. ¿Quieres verlos?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "El próximo paso como tarea",
+     "texto": "Cada seguimiento queda anotado para que no dependa de la memoria.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Crea tarea: llamar a Marcos mañana con la propuesta.",
+      "zymplo": "Tarea creada para mañana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Historia al pasar un cliente",
+     "texto": "Si otra persona toma la venta, lee lo conversado.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Marcos pasa a Sebastián.",
+      "zymplo": "Derivado a Sebastián con el historial de la conversación."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas en la agenda",
+     "texto": "Las reuniones con clientes se anotan con un audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Reunión con Melisa el jueves a las once.",
+      "zymplo": "Anotada el jueves a las once en tu agenda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Primer filtro automático",
+     "texto": "En camino: un asistente que hace las preguntas iniciales y deriva.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Que el asistente pregunte qué necesita cada uno.",
+      "zymplo": "El asistente para atender interesados está en camino. Hoy la consulta llega a la bandeja."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto en PDF por chat",
+     "texto": "En camino: armar la propuesta sin salir de la conversación.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el presupuesto de Marcos.",
+      "zymplo": "El presupuesto en PDF por chat está en camino. Te creo la tarea para prepararlo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Llamadas del equipo",
+     "texto": "En camino: atender y registrar llamadas junto a los chats."
+    },
+    {
+     "titulo": "Opinión del cliente",
+     "texto": "En camino: encuestas cortas después de la compra."
+    },
+    {
+     "titulo": "Recorridos de visita",
+     "texto": "En camino: ordenar el día de quien sale a la calle."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para medir a cada vendedor?",
+     "r": "Puedes ver etapas, tareas y conversaciones derivadas. Las métricas avanzadas no son parte de lo que prometemos hoy."
+    },
+    {
+     "p": "¿Responde solo a los interesados?",
+     "r": "Aún no. Eso está en camino; hoy contesta tu equipo."
+    },
+    {
+     "p": "¿Arma cotizaciones?",
+     "r": "En camino. Hoy organiza la consulta y el seguimiento."
+    }
+   ],
+   "cta": "Ordenar mis ventas por WhatsApp"
+  },
+  "pt": {
+   "persona": "líder de equipe de vendas",
+   "titulo": "Que nenhum interessado da sua equipe esfrie",
+   "bajada": "Pra equipe pequena que vende no WhatsApp: cada consulta com etapa, história e próximo passo anotado.",
+   "dolores": [
+    {
+     "titulo": "Lead do anúncio sem retorno",
+     "texto": "Chegam juntos, respondem os primeiros e o resto some na lista."
+    },
+    {
+     "titulo": "Cada vendedor no seu celular",
+     "texto": "Quando alguém falta, ninguém sabe o que foi prometido nem pra quem."
+    },
+    {
+     "titulo": "Sem saber onde trava",
+     "texto": "Fala-se com muita gente, mas não se vê em que passo param de responder."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "De onde veio cada interessado",
+     "texto": "Fica quem perguntou e por onde, pra saber o que tá trazendo gente.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "A Melissa perguntou pelo anúncio da promoção.",
+      "zymplo": "Salva como interessada, origem anúncio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Etapas da venda",
+     "texto": "Você vê quem está perguntando, quem pediu valor e quem tá quase fechando.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Passa a Melissa pra proposta enviada.",
+      "zymplo": "Melissa agora está em proposta enviada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Mensagens num lugar",
+     "texto": "As conversas dos canais conectados chegam numa caixa.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tem consulta nova?",
+      "zymplo": "Chegaram mensagens do Marcos e da Melissa. Quer ver?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Próximo passo como tarefa",
+     "texto": "Cada retorno fica anotado, sem depender de memória.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Cria tarefa: falar com o Marcos amanhã sobre a proposta.",
+      "zymplo": "Tarefa criada pra amanhã."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "História ao passar o cliente",
+     "texto": "Quem assume a venda lê o que já foi conversado.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "O Marcos vai pro Sebastião.",
+      "zymplo": "Passado pro Sebastião com o histórico da conversa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas na agenda",
+     "texto": "Reuniões com cliente anotadas com um áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Reunião com a Melissa quinta às onze.",
+      "zymplo": "Marcada quinta às onze na sua agenda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Primeiro filtro automático",
+     "texto": "Em breve: um assistente que faz as perguntas iniciais e passa adiante.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Quero que o assistente pergunte o que cada um precisa.",
+      "zymplo": "O assistente pra atender interessados está a caminho. Hoje a consulta chega na caixa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento em PDF pelo chat",
+     "texto": "Em breve: montar a proposta sem sair da conversa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o orçamento do Marcos.",
+      "zymplo": "O orçamento em PDF pelo chat está a caminho. Crio a tarefa pra preparar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ligações da equipe",
+     "texto": "Em breve: atender e registrar ligação junto das conversas."
+    },
+    {
+     "titulo": "Opinião do cliente",
+     "texto": "Em breve: pesquisa curta depois da compra."
+    },
+    {
+     "titulo": "Roteiro de visitas",
+     "texto": "Em breve: organizar o dia de quem vai pra rua."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Dá pra acompanhar cada vendedor?",
+     "r": "Você vê etapas, tarefas e conversas passadas adiante. Métricas avançadas não fazem parte do que prometemos hoje."
+    },
+    {
+     "p": "Ele responde os interessados sozinho?",
+     "r": "Ainda não. Está a caminho; hoje quem responde é sua equipe."
+    },
+    {
+     "p": "Ele faz orçamento?",
+     "r": "Em breve. Hoje organiza a consulta e o acompanhamento."
+    }
+   ],
+   "cta": "Organizar minhas vendas no WhatsApp"
+  },
+  "en": {
+   "persona": "sales team lead",
+   "titulo": "Keep every lead your sales team gets from going cold",
+   "bajada": "For small teams selling on WhatsApp: each enquiry with its stage, its history and the next step noted.",
+   "dolores": [
+    {
+     "titulo": "Ad enquiries left hanging",
+     "texto": "They arrive together, the first get answered and the rest vanish down the list."
+    },
+    {
+     "titulo": "Every seller on their own phone",
+     "texto": "When someone is away, nobody knows what was promised or to whom."
+    },
+    {
+     "titulo": "No view of where deals stall",
+     "texto": "You talk to plenty of people but cannot see at which step they stop replying."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Where each lead came from",
+     "texto": "Keep who asked and through which channel, so you know what brings people.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Melissa asked about the promo ad.",
+      "zymplo": "Saved as a lead, source ad."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Sales stages",
+     "texto": "See who is asking, who wants a price and who is about to decide.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Move Melissa to proposal sent.",
+      "zymplo": "Melissa is now in proposal sent."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Messages in one place",
+     "texto": "Conversations from connected channels reach one inbox.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Any new enquiries?",
+      "zymplo": "Messages from Marcos and Melissa arrived. Want to see them?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Next step as a task",
+     "texto": "Each follow up is noted, so it does not hang on memory.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Create a task: contact Marcos tomorrow about the proposal.",
+      "zymplo": "Task created for tomorrow."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "History on reassignment",
+     "texto": "Whoever takes the deal reads what was said.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Marcos goes to Sebastian.",
+      "zymplo": "Handed to Sebastian with the conversation history."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visits on the calendar",
+     "texto": "Client meetings noted with a voice note.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Meeting with Melissa Thursday at eleven.",
+      "zymplo": "Booked Thursday at eleven in your calendar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Automatic first filter",
+     "texto": "Coming: an assistant that asks opening questions and hands over.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Have the assistant ask what each person needs.",
+      "zymplo": "The assistant for leads is coming. Today the enquiry reaches the inbox."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Quote as PDF in chat",
+     "texto": "Coming: build the proposal without leaving the conversation.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Marcos's quote.",
+      "zymplo": "PDF quotes in chat are coming. I'll create the task to prepare it."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Team calls",
+     "texto": "Coming: take and log calls alongside chats."
+    },
+    {
+     "titulo": "Customer feedback",
+     "texto": "Coming: short surveys after purchase."
+    },
+    {
+     "titulo": "Visit routes",
+     "texto": "Coming: order the day for whoever goes out."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I follow each seller?",
+     "r": "You see stages, tasks and handed over conversations. Advanced metrics are not part of what we promise today."
+    },
+    {
+     "p": "Does it reply to leads by itself?",
+     "r": "Not yet. That is coming; today your team replies."
+    },
+    {
+     "p": "Does it build quotes?",
+     "r": "Coming. Today it organizes the enquiry and follow up."
+    }
+   ],
+   "cta": "Organize my WhatsApp sales"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {
+    "ejemplo": {
+     "persona": "Mové a Melisa a propuesta enviada."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Entraron mensajes de Marcos y de Melisa. ¿Querés verlos?"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Creá tarea: llamar a Marcos mañana con la propuesta."
+    }
+   },
+   {},
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Armá el presupuesto de Marcos."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Podés ver etapas, tareas y conversaciones derivadas. Las métricas avanzadas no son parte de lo que prometemos hoy."
+   },
+   {},
+   {}
+  ]
+ }
+}

@@ -1,0 +1,400 @@
+{
+ "id": "panaderia",
+ "textos": {
+  "es": {
+   "persona": "panadero",
+   "titulo": "Encargos, harina y fiado del barrio, sin papelitos",
+   "bajada": "Para quien hace pan cada día: los encargos quedan agendados, el fiado anotado y sabes cuánto se fue en harina.",
+   "dolores": [
+    {
+     "titulo": "El encargo entre el humo del horno",
+     "texto": "Te piden medialunas para mañana mientras sacas una tanda y se olvida."
+    },
+    {
+     "titulo": "El vecino que paga después",
+     "texto": "El pan fiado del barrio suma más de lo que parece y nadie lleva la cuenta."
+    },
+    {
+     "titulo": "La bolsa de harina que subió",
+     "texto": "Compras al apuro y no sabes cuánto pesó ese aumento en el mes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Encargos con día y hora",
+     "texto": "Cuéntalo en un audio y Zymplo te lo recuerda a ti a tiempo para hornear.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame dos bandejas de medialunas para doña Rosa el sábado temprano",
+      "zymplo": "Agendado para el sábado. Te aviso el viernes por la noche."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "El pan fiado, anotado",
+     "texto": "Cada vecino con su saldo y sus pagos, sin cuaderno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota pan y leche fiados a don Julio",
+      "zymplo": "Quedó en su cuenta con el importe que me dijiste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Harina, levadura, manteca",
+     "texto": "Foto de la boleta y la compra queda registrada como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la boleta de la harina",
+      "zymplo": "Anotada como compra. Te la sumo a los gastos del mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus proveedores a mano",
+     "texto": "Guarda en la app a quién le compras cada cosa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo a quién le compro la levadura?",
+      "zymplo": "En la app está tu lista de proveedores, ahí los tienes juntos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto deja el horno",
+     "texto": "Entradas contra salidas del mes. Antes de anotar un cobro, Zymplo te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo vengo este mes?",
+      "zymplo": "Te muestro lo que entró y lo que salió, con la harina bien visible."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no falte nada de madrugada",
+     "texto": "Recordatorios repetidos para pedir insumos o pagar el gas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cada miércoles pedir harina",
+      "zymplo": "Hecho, todos los miércoles."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de insumos",
+     "texto": "En camino: saber cuánta harina y manteca quedan antes de que falte."
+    },
+    {
+     "titulo": "Reparto",
+     "texto": "En camino: seguir las entregas a almacenes y vecinos."
+    },
+    {
+     "titulo": "Costo de cada receta",
+     "texto": "En camino: vas a poder ver cuánto te cuesta hacer cada producto."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo le avisa a mi cliente que su encargo está listo?",
+     "r": "No. Te lo recuerda a ti y tú le escribes."
+    },
+    {
+     "p": "¿Calcula cuánto me cuesta el pan?",
+     "r": "Todavía no. Puedes anotar las compras; el costo por receta está en camino."
+    },
+    {
+     "p": "¿Puedo usarlo con las manos ocupadas?",
+     "r": "Sí, con un audio corto por WhatsApp alcanza."
+    }
+   ],
+   "cta": "Ordenar mi panadería"
+  },
+  "pt": {
+   "persona": "padeiro",
+   "titulo": "Encomenda, farinha e fiado do bairro sem papelzinho",
+   "bajada": "Pra quem faz pão todo dia: encomendas agendadas, fiado anotado e a conta do que foi em farinha.",
+   "dolores": [
+    {
+     "titulo": "Encomenda no calor do forno",
+     "texto": "Pedem pão doce pra amanhã enquanto sai uma fornada e a cabeça esquece."
+    },
+    {
+     "titulo": "O vizinho que paga depois",
+     "texto": "O pão fiado do bairro soma mais do que parece e ninguém controla."
+    },
+    {
+     "titulo": "O saco de farinha que subiu",
+     "texto": "Compra na correria e não sabe quanto o aumento pesou no mês."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Encomenda com dia e hora",
+     "texto": "Fale num áudio e o Zymplo lembra você a tempo de assar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda duas bandejas de pão doce pra dona Rosa no sábado cedo",
+      "zymplo": "Agendado pra sábado. Te aviso na sexta à noite."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Pão fiado anotado",
+     "texto": "Cada vizinho com o saldo e os pagamentos, sem caderneta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota pão e leite fiado pro seu Júlio",
+      "zymplo": "Ficou na conta dele com o valor que você me disse."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Farinha, fermento, manteiga",
+     "texto": "Foto da nota e a compra fica registrada como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota da farinha",
+      "zymplo": "Anotei como compra. Já entra nos gastos do mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores à mão",
+     "texto": "Guarde no app de quem você compra cada coisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo de quem eu compro o fermento?",
+      "zymplo": "No app fica sua lista de fornecedores, tudo junto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto o forno deixa",
+     "texto": "Entradas contra saídas do mês. Antes de anotar um recebimento, o Zymplo pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como tô indo esse mês?",
+      "zymplo": "Te mostro o que entrou e saiu, com a farinha bem visível."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Nada faltando de madrugada",
+     "texto": "Lembretes repetidos pra pedir insumo ou pagar o gás.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra toda quarta de pedir farinha",
+      "zymplo": "Feito, toda quarta."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque de insumos",
+     "texto": "Em breve: saber quanta farinha e manteiga ainda tem antes de faltar."
+    },
+    {
+     "titulo": "Entregas",
+     "texto": "Em breve: acompanhar o que sai pra mercadinhos e vizinhos."
+    },
+    {
+     "titulo": "Custo de cada receita",
+     "texto": "Em breve: ver quanto custa fazer cada produto."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo avisa o cliente que a encomenda está pronta?",
+     "r": "Não. Ele lembra você, e você manda a mensagem."
+    },
+    {
+     "p": "Calcula quanto custa o pão?",
+     "r": "Ainda não. Dá pra anotar as compras; o custo por receita está a caminho."
+    },
+    {
+     "p": "Dá pra usar com a mão na massa?",
+     "r": "Sim, um áudio curto no WhatsApp resolve."
+    }
+   ],
+   "cta": "Organizar minha padaria"
+  },
+  "en": {
+   "persona": "baker",
+   "titulo": "Orders, flour and neighborhood tabs, no paper scraps",
+   "bajada": "For daily bread makers: orders on your calendar, tabs written down and a clear view of what went on flour.",
+   "dolores": [
+    {
+     "titulo": "An order in the oven rush",
+     "texto": "Someone asks for pastries for tomorrow while a batch is coming out, and it slips."
+    },
+    {
+     "titulo": "The neighbor who pays later",
+     "texto": "Bread on credit adds up more than it seems and nobody keeps track."
+    },
+    {
+     "titulo": "Flour went up again",
+     "texto": "You buy in a hurry and cannot tell how much the rise weighed on the month."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Orders with day and time",
+     "texto": "Say it in a voice note and Zymplo reminds you in time to bake.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule two trays of pastries for Mrs. Rose early Saturday",
+      "zymplo": "Scheduled for Saturday. I will remind you Friday night."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Bread on credit, written down",
+     "texto": "Each neighbor with their balance and payments, no notebook.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put bread and milk on Mr. Julian's tab",
+      "zymplo": "Added to his account with the amount you told me."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Flour, yeast, butter",
+     "texto": "Photograph the receipt and the purchase is saved as an expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the flour receipt",
+      "zymplo": "Saved as a purchase and counted in this month's expenses."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Suppliers at hand",
+     "texto": "Keep a list in the app of who you buy each thing from.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see who sells me the yeast?",
+      "zymplo": "Your supplier list is in the app, all in one place."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the oven earns",
+     "texto": "Money in against money out. Zymplo asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How am I doing this month?",
+      "zymplo": "Here is what came in and went out, with flour clearly shown."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Nothing missing at dawn",
+     "texto": "Repeating reminders to order supplies or pay the gas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me every Wednesday to order flour",
+      "zymplo": "Done, every Wednesday."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Supply stock",
+     "texto": "Coming soon: know how much flour and butter is left before it runs out."
+    },
+    {
+     "titulo": "Delivery rounds",
+     "texto": "Coming soon: follow what goes out to shops and neighbors."
+    },
+    {
+     "titulo": "Cost per recipe",
+     "texto": "Coming soon: see what each product costs you to make."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo tell my customer the order is ready?",
+     "r": "No. It reminds you, and you send the message."
+    },
+    {
+     "p": "Does it work out what a loaf costs me?",
+     "r": "Not yet. You can note purchases; recipe costing is coming."
+    },
+    {
+     "p": "Can I use it with floury hands?",
+     "r": "Yes, a short voice note on WhatsApp is enough."
+    }
+   ],
+   "cta": "Get my bakery in order"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien hace pan cada día: los encargos quedan agendados, el fiado anotado y sabés cuánto se fue en harina.",
+  "dolores": [
+   {
+    "texto": "Te piden medialunas para mañana mientras sacás una tanda y se olvida."
+   },
+   {},
+   {
+    "texto": "Comprás al apuro y no sabés cuánto pesó ese aumento en el mes."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Contalo en un audio y Zymplo te lo recuerda a vos a tiempo para hornear.",
+    "ejemplo": {
+     "persona": "Agendame dos bandejas de medialunas para doña Rosa el sábado temprano"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá pan y leche fiados a don Julio"
+    }
+   },
+   {},
+   {
+    "texto": "Guardá en la app a quién le comprás cada cosa.",
+    "ejemplo": {
+     "zymplo": "En la app está tu lista de proveedores, ahí los tenés juntos."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Recordame cada miércoles pedir harina"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te lo recuerda a vos y vos le escribís."
+   },
+   {
+    "r": "Todavía no. Podés anotar las compras; el costo por receta está en camino."
+   },
+   {}
+  ]
+ }
+}

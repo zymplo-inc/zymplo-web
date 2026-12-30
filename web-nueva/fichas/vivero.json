@@ -1,0 +1,367 @@
+{
+ "id": "vivero",
+ "textos": {
+  "es": {
+   "persona": "viverista",
+   "titulo": "Encargos de plantas, ventas y riego sin perder nada entre canteros",
+   "bajada": "Para viveros: cada encargo anotado con nombre, avisos de siembra y trasplante, y ventas y compras ordenadas.",
+   "dolores": [
+    {
+     "titulo": "El encargo dicho al pasar",
+     "texto": "Cien plantines para octubre, prometidos entre macetas. Sin anotarlo, se venden a otro."
+    },
+    {
+     "titulo": "El paisajista paga después",
+     "texto": "Se lleva la camioneta llena y queda la cuenta abierta. Varias así y no se sabe cuánto hay en la calle."
+    },
+    {
+     "titulo": "Cada planta tiene su calendario",
+     "texto": "Sembrar, repicar, fumigar. Lo que se pasa de fecha se nota meses después."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Ventas del mostrador y del portón",
+     "texto": "Se registra lo vendido y quién lo llevó, desde el navegador.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Venta a la señora Irma: plantines de lavanda y dos macetas.",
+      "zymplo": "Registrada la venta a Irma con los plantines y las macetas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Paisajistas y vecinos",
+     "texto": "Cada cliente con lo que suele pedir, para avisarle cuando vuelve la temporada.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Qué llevó el paisajista Duarte la última vez?",
+      "zymplo": "Te muestro su última compra y lo que quedó pendiente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Riego, repique y fumigación",
+     "texto": "Di la tarea y la fecha, y el aviso te llega a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame repicar los tomates en doce días.",
+      "zymplo": "Anotado. En doce días te aviso para repicar los tomates."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Sustrato, macetas y semilla",
+     "texto": "Cada compra queda con su proveedor y sabes cuánto cuesta producir.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Compra de sustrato y bandejas al corralón.",
+      "zymplo": "Compra registrada con el corralón como proveedor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cuentas abiertas a la vista",
+     "texto": "Quién debe y el mensaje de cobro que mandas desde tu número.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe plantas?",
+      "zymplo": "Están pendientes Duarte y el club del barrio. ¿Preparo el mensaje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Cuántas plantas quedan",
+     "texto": "En camino: existencias por especie y tamaño.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántas lavandas me quedan?",
+      "zymplo": "El control de existencias está en camino. Hoy te muestro las ventas de lavanda registradas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos desde un enlace",
+     "texto": "En camino: el cliente elige plantas y el encargo te llega armado."
+    },
+    {
+     "titulo": "Ficha de cuidado por especie",
+     "texto": "En camino: sol, riego y poda listos para mandar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿La puede usar mi empleado en el vivero?",
+     "r": "Las ventas y compras se ven en el navegador. Los permisos para varias personas están en camino."
+    },
+    {
+     "p": "¿Cuenta las plantas del stock?",
+     "r": "No todavía. El control de existencias está en camino."
+    },
+    {
+     "p": "¿Puedo mandar el recibo al cliente?",
+     "r": "Sí, el recibo se hace en la app y compartes su enlace."
+    }
+   ],
+   "cta": "Ordenar mi vivero por WhatsApp"
+  },
+  "pt": {
+   "persona": "viveirista",
+   "titulo": "Encomendas de mudas, vendas e rega sem nada se perder",
+   "bajada": "Pra viveiros: cada encomenda com nome, aviso de semeadura e transplante, vendas e compras em ordem.",
+   "dolores": [
+    {
+     "titulo": "Encomenda falada de passagem",
+     "texto": "As mudas prometidas pra primavera entre um vaso e outro. Sem anotar, vão pra outro."
+    },
+    {
+     "titulo": "O paisagista paga depois",
+     "texto": "Sai com a caminhonete cheia e a conta fica aberta. Várias assim e você não sabe quanto tem na rua."
+    },
+    {
+     "titulo": "Cada planta tem seu calendário",
+     "texto": "Semear, repicar, pulverizar. O que passa da data aparece meses depois."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Vendas no balcão e no portão",
+     "texto": "Você registra o que vendeu e pra quem, no navegador.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Venda pra dona Irma: mudas de lavanda e dois vasos.",
+      "zymplo": "Venda da Irma registrada com as mudas e os vasos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Paisagistas e vizinhos",
+     "texto": "Cada cliente com o que costuma pedir, pra você avisar quando a estação voltar.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "O que o Duarte paisagista levou da última vez?",
+      "zymplo": "Te mostro a última compra dele e o que ficou em aberto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Rega, repique e pulverização",
+     "texto": "Fala o serviço e a data, e o aviso chega pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de repicar os tomates em doze dias.",
+      "zymplo": "Anotado. Em doze dias te aviso pra repicar os tomates."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Substrato, vasos e semente",
+     "texto": "Cada compra fica com o fornecedor e você sabe o custo de produzir.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Compra de substrato e bandejas no depósito.",
+      "zymplo": "Compra registrada com o depósito como fornecedor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Contas abertas à vista",
+     "texto": "Quem deve e a mensagem de cobrança que você manda do seu número.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá me devendo muda?",
+      "zymplo": "Estão em aberto o Duarte e o clube do bairro. Preparo a mensagem?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Quantas mudas restam",
+     "texto": "Em breve: estoque por espécie e tamanho.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantas lavandas ainda tenho?",
+      "zymplo": "O controle de estoque está a caminho. Hoje te mostro as vendas de lavanda registradas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos por um link",
+     "texto": "Em breve: o cliente escolhe as mudas e o pedido chega montado."
+    },
+    {
+     "titulo": "Ficha de cuidado por espécie",
+     "texto": "Em breve: sol, rega e poda prontos pra enviar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Meu funcionário consegue usar?",
+     "r": "Vendas e compras aparecem no navegador. Permissões pra várias pessoas estão a caminho."
+    },
+    {
+     "p": "Conta as mudas do estoque?",
+     "r": "Ainda não. O controle de estoque está a caminho."
+    },
+    {
+     "p": "Posso mandar recibo pro cliente?",
+     "r": "Pode, o recibo é feito no app e você compartilha o link."
+    }
+   ],
+   "cta": "Organizar meu viveiro pelo WhatsApp"
+  },
+  "en": {
+   "persona": "nursery grower",
+   "titulo": "Plant orders, sales and watering dates, nothing lost among the beds",
+   "bajada": "For plant nurseries: every order with a name, sowing and potting reminders, sales and purchases in order.",
+   "dolores": [
+    {
+     "titulo": "Orders said in passing",
+     "texto": "Seedlings promised for spring between the pots. Unnoted, they get sold to someone else."
+    },
+    {
+     "titulo": "The landscaper pays later",
+     "texto": "The truck leaves full and the tab stays open. A few of those and you lose track of what is owed."
+    },
+    {
+     "titulo": "Every plant has its calendar",
+     "texto": "Sow, pot up, spray. A missed date shows up months later."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Sales at the counter and gate",
+     "texto": "Record what was sold and to whom, right in the browser.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Sale to Irma: lavender seedlings and two pots.",
+      "zymplo": "Sale to Irma recorded with the seedlings and pots."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Landscapers and neighbors",
+     "texto": "Each client with what they usually order, ready for next season.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "What did Duarte the landscaper take last time?",
+      "zymplo": "Here is his last purchase and anything still open."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Watering, potting and spraying",
+     "texto": "Say the job and the date, and the alert comes to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to pot up the tomatoes in twelve days.",
+      "zymplo": "Noted. In twelve days I will remind you to pot up the tomatoes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Soil, pots and seed",
+     "texto": "Each purchase is kept with its supplier so you know production cost.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Bought potting mix and trays from the yard.",
+      "zymplo": "Purchase recorded with the yard as supplier."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Open tabs in plain sight",
+     "texto": "Who owes you, with a payment message you send from your own number.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me for plants?",
+      "zymplo": "Duarte and the neighborhood club are pending. Shall I draft the message?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "How many plants remain",
+     "texto": "Coming: stock by species and size.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many lavenders do I have left?",
+      "zymplo": "Stock tracking is coming. Today I can show the lavender sales on record."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Orders from a link",
+     "texto": "Coming: clients pick plants and the order reaches you ready."
+    },
+    {
+     "titulo": "Care sheet per species",
+     "texto": "Coming: light, water and pruning notes ready to send."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can my helper use it?",
+     "r": "Sales and purchases show in the browser. Permissions for several people are coming."
+    },
+    {
+     "p": "Does it count the plants in stock?",
+     "r": "Not yet. Stock tracking is coming."
+    },
+    {
+     "p": "Can I send the client a receipt?",
+     "r": "Yes, you make the receipt in the app and share its link."
+    }
+   ],
+   "cta": "Organize my nursery on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {},
+   {
+    "texto": "Decí la tarea y la fecha, y el aviso te llega a vos.",
+    "ejemplo": {
+     "persona": "Recordame repicar los tomates en doce días."
+    }
+   },
+   {
+    "texto": "Cada compra queda con su proveedor y sabés cuánto cuesta producir."
+   },
+   {
+    "texto": "Quién debe y el mensaje de cobro que mandás desde tu número."
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Sí, el recibo se hace en la app y compartís su enlace."
+   }
+  ]
+ }
+}

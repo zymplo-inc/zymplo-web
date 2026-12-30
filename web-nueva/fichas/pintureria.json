@@ -1,0 +1,429 @@
+{
+ "id": "pintureria",
+ "textos": {
+  "es": {
+   "persona": "comerciante de pinturas",
+   "titulo": "Tu pinturería sin cuentas sueltas entre latas",
+   "bajada": "Mira por WhatsApp cuánto entró y salió, qué se vendió y qué te deben los pintores de siempre.",
+   "dolores": [
+    {
+     "titulo": "La cuenta del pintor",
+     "texto": "Se lleva látex, rodillos y lija, y dice que paga cuando cobre la obra."
+    },
+    {
+     "titulo": "El color de la otra vez",
+     "texto": "La clienta vuelve por el mismo tono y nadie recuerda qué llevó."
+    },
+    {
+     "titulo": "Caja cerrada, dudas abiertas",
+     "texto": "Se vendió todo el día, pero entre proveedores y gastos no sabes cuánto quedó."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Lo que se vendió",
+     "texto": "Consulta las ventas registradas y mira cómo va la semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué ventas tengo registradas esta semana?",
+      "zymplo": "Te muestro las ventas anotadas de la semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Entradas y salidas del mes",
+     "texto": "Pide el resumen del mes. Una foto del comprobante deja anotado el gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo voy este mes?",
+      "zymplo": "Este es tu resumen de lo que entró y salió."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué pasó con cada cliente",
+     "texto": "Mira lo que se le cobró y lo registrado de cada cliente, también lo que anotaste sobre su color.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo registrado de Lucía?",
+      "zymplo": "Te paso lo anotado y cobrado a Lucía."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "La cuenta del pintor",
+     "texto": "Anota lo que quedó debiendo antes de que salga con las latas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Miguel llevó látex y queda debiendo",
+      "zymplo": "¿Cuánto le anoto a Miguel? Te lo confirmo antes de guardar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus distribuidores juntos",
+     "texto": "Ten en la app la lista de quienes te surten pintura, solventes y accesorios.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo mis proveedores?",
+      "zymplo": "La lista de proveedores está en la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Latas, colores y envases",
+     "texto": "Estamos preparando el control de stock por producto.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Me quedan baldes de blanco mate?",
+      "zymplo": "El stock está en camino. Por ahora puedo anotarte el pedido al proveedor como tarea."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "El mostrador",
+     "texto": "Estamos preparando la venta en mostrador con sus productos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Cobra estos rodillos en el mostrador",
+      "zymplo": "La venta de mostrador está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Más de un local",
+     "texto": "En camino: ver cada local por separado y todo junto."
+    },
+    {
+     "titulo": "Presupuesto de obra pintada",
+     "texto": "En camino: pasarle al cliente en PDF los productos y cantidades."
+    },
+    {
+     "titulo": "Tu muestrario en línea",
+     "texto": "En camino: que vean tus productos antes de ir al local."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Guarda las fórmulas de tintado?",
+     "r": "No maneja la máquina de tintar. Puedes anotar el color como parte de lo registrado del cliente."
+    },
+    {
+     "p": "¿Controla existencias?",
+     "r": "Todavía no, está en camino."
+    },
+    {
+     "p": "¿Qué hago para empezar?",
+     "r": "Escribe por WhatsApp y registra la primera venta o la cuenta de un pintor."
+    }
+   ],
+   "cta": "Ordena tu pinturería por WhatsApp"
+  },
+  "pt": {
+   "persona": "lojista de tintas",
+   "titulo": "Sua loja de tintas sem contas soltas entre as latas",
+   "bajada": "Veja pelo WhatsApp quanto entrou e saiu, o que foi vendido e o que os pintores de sempre estão devendo.",
+   "dolores": [
+    {
+     "titulo": "A conta do pintor",
+     "texto": "Leva látex, rolo e lixa e diz que paga quando receber da obra."
+    },
+    {
+     "titulo": "A cor da outra vez",
+     "texto": "A cliente volta pelo mesmo tom e ninguém lembra o que ela levou."
+    },
+    {
+     "titulo": "Caixa fechado, dúvida aberta",
+     "texto": "Vendeu o dia todo, mas entre fornecedor e despesa não dá pra saber o que sobrou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "O que foi vendido",
+     "texto": "Consulte as vendas registradas e veja como anda a semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais vendas estão registradas nesta semana?",
+      "zymplo": "Te mostro as vendas anotadas da semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Entradas e saídas do mês",
+     "texto": "Peça o resumo do mês. Uma foto do comprovante já deixa a despesa anotada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como estou neste mês?",
+      "zymplo": "Aqui está o resumo do que entrou e saiu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O histórico de cada cliente",
+     "texto": "Veja o que foi cobrado e registrado de cada um, até o que você anotou sobre a cor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho registrado da Lucía?",
+      "zymplo": "Te passo o que foi anotado e cobrado da Lucía."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "A conta do pintor",
+     "texto": "Anote o que ficou devendo antes de ele sair com as latas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Miguel levou látex e ficou devendo",
+      "zymplo": "Quanto anoto pro Miguel? Confirmo antes de salvar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Seus distribuidores juntos",
+     "texto": "Tenha no app a lista de quem fornece tinta, solvente e acessórios.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo meus fornecedores?",
+      "zymplo": "A lista de fornecedores está no app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Latas, cores e embalagens",
+     "texto": "Estamos preparando o controle de estoque por produto.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ainda tenho balde de branco fosco?",
+      "zymplo": "O estoque está a caminho. Por enquanto anoto o pedido ao fornecedor como tarefa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "O balcão",
+     "texto": "Estamos preparando a venda no balcão com os produtos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Cobra esses rolos no balcão",
+      "zymplo": "A venda de balcão está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Mais de uma loja",
+     "texto": "A caminho: ver cada loja separada e tudo junto."
+    },
+    {
+     "titulo": "Orçamento da pintura",
+     "texto": "A caminho: mandar ao cliente em PDF os produtos e quantidades."
+    },
+    {
+     "titulo": "Seu mostruário online",
+     "texto": "A caminho: o cliente ver seus produtos antes de ir à loja."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Guarda as fórmulas da tintométrica?",
+     "r": "Não controla a máquina de tingir. Você pode anotar a cor junto do registro do cliente."
+    },
+    {
+     "p": "Controla estoque?",
+     "r": "Ainda não, está a caminho."
+    },
+    {
+     "p": "O que faço pra começar?",
+     "r": "Mande mensagem no WhatsApp e registre a primeira venda ou a conta de um pintor."
+    }
+   ],
+   "cta": "Organize sua loja de tintas pelo WhatsApp"
+  },
+  "en": {
+   "persona": "paint retailer",
+   "titulo": "A paint store with no loose tabs among the cans",
+   "bajada": "Check on WhatsApp what came in and went out, what sold and what your regular painters owe.",
+   "dolores": [
+    {
+     "titulo": "The painter's tab",
+     "texto": "They take latex, rollers and sandpaper and say they will pay when the job pays."
+    },
+    {
+     "titulo": "That shade from last time",
+     "texto": "A customer returns for the same tone and nobody remembers what she took."
+    },
+    {
+     "titulo": "Till closed, doubts open",
+     "texto": "You sold all day, but with suppliers and expenses you cannot tell what is left."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "What sold",
+     "texto": "Look up recorded sales and see how the week is going.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What sales are recorded this week?",
+      "zymplo": "Here are this week's recorded sales."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and out this month",
+     "texto": "Ask for the monthly summary. A photo of a receipt logs the expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How am I doing this month?",
+      "zymplo": "Here is your summary of what came in and went out."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each customer's record",
+     "texto": "See what you charged and recorded for each one, including your note about their colour.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Lucía?",
+      "zymplo": "Here is what was noted and charged to Lucía."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "The painter's tab",
+     "texto": "Note what is owed before they walk out with the cans.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Miguel took latex and owes me",
+      "zymplo": "How much should I note for Miguel? I will confirm before saving."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Your distributors together",
+     "texto": "Keep in the app the list of who supplies paint, solvents and accessories.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see my suppliers?",
+      "zymplo": "Your supplier list is in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Cans, colours and sizes",
+     "texto": "We are preparing stock control by product.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Do I still have buckets of matte white?",
+      "zymplo": "Stock is on the way. For now I can note the supplier order as a task."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "The counter",
+     "texto": "We are preparing counter sales with your products.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ring up these rollers at the counter",
+      "zymplo": "Counter sales are on the way."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "More than one store",
+     "texto": "On the way: see each store on its own and all together."
+    },
+    {
+     "titulo": "Paint job quote",
+     "texto": "On the way: send the customer products and quantities in PDF."
+    },
+    {
+     "titulo": "Your range online",
+     "texto": "On the way: customers see your products before visiting."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it store tinting formulas?",
+     "r": "It does not run the tinting machine. You can note the colour with the customer's record."
+    },
+    {
+     "p": "Does it control stock?",
+     "r": "Not yet, it is on the way."
+    },
+    {
+     "p": "How do I get started?",
+     "r": "Message us on WhatsApp and record your first sale or a painter's tab."
+    }
+   ],
+   "cta": "Organise your paint store on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Mirá por WhatsApp cuánto entró y salió, qué se vendió y qué te deben los pintores de siempre.",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Se vendió todo el día, pero entre proveedores y gastos no sabés cuánto quedó."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Consultá las ventas registradas y mirá cómo va la semana."
+   },
+   {
+    "texto": "Pedí el resumen del mes. Una foto del comprobante deja anotado el gasto."
+   },
+   {
+    "texto": "Mirá lo que se le cobró y lo registrado de cada cliente, también lo que anotaste sobre su color."
+   },
+   {
+    "texto": "Anotá lo que quedó debiendo antes de que salga con las latas."
+   },
+   {
+    "texto": "Tené en la app la lista de quienes te surten pintura, solventes y accesorios."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cobrá estos rodillos en el mostrador"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No maneja la máquina de tintar. Podés anotar el color como parte de lo registrado del cliente."
+   },
+   {},
+   {
+    "r": "Escribí por WhatsApp y registrá la primera venta o la cuenta de un pintor."
+   }
+  ],
+  "cta": "Ordená tu pinturería por WhatsApp"
+ }
+}

@@ -1,0 +1,483 @@
+{
+ "id": "inmobiliaria",
+ "textos": {
+  "es": {
+   "persona": "agente inmobiliario",
+   "titulo": "Que ningún interesado se enfríe entre visita y visita",
+   "bajada": "Anota visitas, clientes y cobros desde WhatsApp, entre una llave que entregas y la próxima puerta que abres.",
+   "dolores": [
+    {
+     "titulo": "El interesado que se perdió",
+     "texto": "Preguntó por un departamento, quedaste en llamarlo y el mensaje quedó enterrado entre cientos de chats."
+    },
+    {
+     "titulo": "Dos visitas a la misma hora",
+     "texto": "Anotaste una en el papel y otra en la cabeza. Uno de los dos te espera en la puerta."
+    },
+    {
+     "titulo": "La comisión que falta cobrar",
+     "texto": "Se cerró la operación hace semanas y ya no recuerdas quién te pagó una parte y quién no."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Los contactos de tus anuncios, anotados",
+     "texto": "En la app, quienes llegan desde tus anuncios quedan registrados como interesados para que los sigas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo a los que llegaron por el anuncio?",
+      "zymplo": "En la app están anotados como interesados. Desde ahí sigues cada contacto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas con hora y aviso",
+     "texto": "Dices la visita por texto o audio y recibes el aviso antes. También preguntas qué tienes hoy o esta semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota visita con Carolina el jueves a las cinco, casa de la esquina",
+      "zymplo": "Anotado para el jueves a las cinco. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada comprador y propietario a mano",
+     "texto": "Guarda los datos y lo que busca cada uno, y encuéntralo cuando aparece la propiedad justa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Martín, busca dos dormitorios cerca del parque",
+      "zymplo": "Guardé a Martín con lo que busca."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Seguimiento que no se te pasa",
+     "texto": "Pídete un aviso para volver a llamar a un interesado o revisar un alquiler cada mes. El aviso te llega a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el viernes llamar a Lucía por el local",
+      "zymplo": "Listo, te aviso el viernes para que la llames."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Comisiones y reservas pendientes",
+     "texto": "Pregunta quién te debe, qué está vencido y marca lo que ya te pagaron.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe comisión?",
+      "zymplo": "Tienes pendiente la de Andrés. Cuando te pague, dime y la marco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "El recibo de la reserva, al momento",
+     "texto": "Haces un recibo y se lo mandas al cliente por WhatsApp o correo cuando tú lo pides.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazle un recibo a Sofía por la reserva y mándaselo",
+      "zymplo": "Preparé el recibo. Confírmame y se lo envío a Sofía."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Firma del contrato, en camino",
+     "texto": "Estamos preparando la firma de contratos desde el chat. Todavía no está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda el contrato de alquiler para que lo firmen",
+      "zymplo": "Eso está en camino. Por ahora puedo anotarte la tarea de enviarlo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Vitrina de propiedades, en camino",
+     "texto": "Estamos preparando una vitrina para mostrar tus propiedades. Todavía no está disponible.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Publica la casa nueva en mi catálogo",
+      "zymplo": "Eso está en camino. Por ahora puedo recordarte publicarla."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Administrar alquileres",
+     "texto": "En camino: llevar contratos de alquiler, vencimientos y lo que corresponde a cada propietario."
+    },
+    {
+     "titulo": "Atender consultas por ti",
+     "texto": "En camino: un asistente que responda a los interesados mientras estás en una visita."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿El interesado puede reservar su visita solo?",
+     "r": "Todavía no. Tú anotas la visita y Zymplo te avisa a ti antes."
+    },
+    {
+     "p": "¿Administra los alquileres completos?",
+     "r": "Todavía no, está en camino. Hoy puedes anotar lo que te deben y ponerte avisos."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y cuentas la primera visita o el primer cliente, con texto o audio."
+    }
+   ],
+   "cta": "Anota tu próxima visita por WhatsApp"
+  },
+  "pt": {
+   "persona": "corretor de imóveis",
+   "titulo": "Nenhum interessado esfria entre uma visita e outra",
+   "bajada": "Anote visitas, clientes e valores a receber pelo WhatsApp, entre uma chave entregue e a próxima porta.",
+   "dolores": [
+    {
+     "titulo": "O interessado que sumiu",
+     "texto": "Perguntou do apartamento, você ficou de ligar e a mensagem afundou no meio de tantas conversas."
+    },
+    {
+     "titulo": "Duas visitas no mesmo horário",
+     "texto": "Uma ficou no papel, outra só na cabeça. Alguém vai esperar você no portão."
+    },
+    {
+     "titulo": "A comissão que falta entrar",
+     "texto": "O negócio fechou há semanas e você já não lembra quem pagou uma parte e quem não pagou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Contatos dos anúncios, anotados",
+     "texto": "No app, quem chega pelos seus anúncios fica registrado como interessado para você acompanhar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo quem veio pelo anúncio?",
+      "zymplo": "No app eles estão anotados como interessados. Dali você acompanha cada contato."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas com hora e aviso",
+     "texto": "Fale a visita por texto ou áudio e receba o aviso antes. Também dá para perguntar o que tem hoje ou na semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota visita com a Carolina quinta às cinco, casa da esquina",
+      "zymplo": "Anotado para quinta às cinco. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Comprador e proprietário à mão",
+     "texto": "Guarde os dados e o que cada um procura, e encontre quando aparecer o imóvel certo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o Martim, quer dois quartos perto do parque",
+      "zymplo": "Guardei o Martim com o que ele procura."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Retorno que não passa batido",
+     "texto": "Peça um aviso para ligar de novo ou conferir um aluguel todo mês. O aviso chega para você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra sexta de ligar para a Lúcia sobre a loja",
+      "zymplo": "Pronto, te aviso sexta para você ligar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Comissões e sinais pendentes",
+     "texto": "Pergunte quem te deve, o que venceu e marque o que já foi pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem me deve comissão?",
+      "zymplo": "Está pendente a do André. Quando ele pagar, me avise que eu marco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo do sinal na hora",
+     "texto": "Faça um recibo e mande ao cliente por WhatsApp ou e-mail quando você pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz um recibo do sinal da Sofia e manda para ela",
+      "zymplo": "Preparei o recibo. Confirme que eu envio para a Sofia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Assinatura do contrato, a caminho",
+     "texto": "Estamos preparando a assinatura de contratos pelo chat. Ainda não está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o contrato de aluguel para assinarem",
+      "zymplo": "Isso está a caminho. Por enquanto posso anotar a tarefa de enviar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Vitrine de imóveis, a caminho",
+     "texto": "Estamos preparando uma vitrine para mostrar seus imóveis. Ainda não está disponível.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Publica a casa nova no meu catálogo",
+      "zymplo": "Isso está a caminho. Por enquanto posso te lembrar de publicar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Administração de aluguéis",
+     "texto": "A caminho: acompanhar contratos de aluguel, vencimentos e o que cabe a cada proprietário."
+    },
+    {
+     "titulo": "Atendimento das consultas",
+     "texto": "A caminho: um assistente que responde os interessados enquanto você está numa visita."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O interessado marca a visita sozinho?",
+     "r": "Ainda não. Você anota a visita e o Zymplo avisa você antes."
+    },
+    {
+     "p": "Ele administra os aluguéis por completo?",
+     "r": "Ainda não, está a caminho. Hoje dá para anotar o que te devem e criar avisos."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Escreva pelo WhatsApp e conte a primeira visita ou o primeiro cliente, em texto ou áudio."
+    }
+   ],
+   "cta": "Anote sua próxima visita pelo WhatsApp"
+  },
+  "en": {
+   "persona": "real estate agent",
+   "titulo": "Keep every interested buyer warm between viewings",
+   "bajada": "Note viewings, clients and money owed on WhatsApp, between handing over one key and opening the next door.",
+   "dolores": [
+    {
+     "titulo": "The lead that went quiet",
+     "texto": "They asked about a flat, you promised to call back, and the message sank under a pile of chats."
+    },
+    {
+     "titulo": "Two viewings at once",
+     "texto": "One was on paper, the other only in your head. Someone will be waiting at the door."
+    },
+    {
+     "titulo": "The commission still missing",
+     "texto": "The deal closed weeks ago and you no longer remember who paid part and who did not."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Contacts from your ads, noted",
+     "texto": "In the app, people who come from your ads are recorded as interested so you can follow up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see who came from the ad?",
+      "zymplo": "They are noted as interested contacts in the app. Follow each one from there."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Viewings with time and alert",
+     "texto": "Say the viewing by text or voice and get an alert beforehand. Ask what you have today or this week.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note a viewing with Carolina Thursday at five, corner house",
+      "zymplo": "Noted for Thursday at five. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Buyers and owners at hand",
+     "texto": "Save their details and what each one wants, and find them when the right property shows up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Martin, wants two bedrooms near the park",
+      "zymplo": "Saved Martin with what he is looking for."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Follow ups that do not slip",
+     "texto": "Ask for an alert to call back or to check a rental every month. The alert comes to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Friday to call Lucia about the shop",
+      "zymplo": "Done, I will remind you Friday to call her."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Commissions and deposits due",
+     "texto": "Ask who owes you, what is overdue, and mark what has been paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me commission?",
+      "zymplo": "Andrew's is still pending. Tell me when he pays and I will mark it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Deposit receipt on the spot",
+     "texto": "Make a receipt and send it to your client by WhatsApp or email when you ask.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a receipt for Sofia's deposit and send it",
+      "zymplo": "Receipt ready. Confirm and I will send it to Sofia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contract signing, on the way",
+     "texto": "We are preparing contract signing from the chat. It is not available yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send the lease for them to sign",
+      "zymplo": "That is on the way. For now I can note the task of sending it."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Property showcase, on the way",
+     "texto": "We are preparing a showcase for your properties. It is not available yet.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Publish the new house in my catalogue",
+      "zymplo": "That is on the way. For now I can remind you to publish it."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Rental management",
+     "texto": "On the way: track leases, due dates and what belongs to each owner."
+    },
+    {
+     "titulo": "Answering enquiries",
+     "texto": "On the way: an assistant that replies to interested people while you are at a viewing."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can a buyer book a viewing alone?",
+     "r": "Not yet. You note the viewing and Zymplo alerts you beforehand."
+    },
+    {
+     "p": "Does it manage rentals end to end?",
+     "r": "Not yet, it is on the way. Today you can note what you are owed and set alerts."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Write on WhatsApp and tell it your first viewing or client, by text or voice."
+    }
+   ],
+   "cta": "Note your next viewing on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá visitas, clientes y cobros desde WhatsApp, entre una llave que entregás y la próxima puerta que abrís.",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Se cerró la operación hace semanas y ya no recordás quién te pagó una parte y quién no."
+   }
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "zymplo": "En la app están anotados como interesados. Desde ahí seguís cada contacto."
+    }
+   },
+   {
+    "texto": "Decís la visita por texto o audio y recibís el aviso antes. También preguntás qué tenés hoy o esta semana.",
+    "ejemplo": {
+     "persona": "Anotá visita con Carolina el jueves a las cinco, casa de la esquina"
+    }
+   },
+   {
+    "texto": "Guardá los datos y lo que busca cada uno, y encontralo cuando aparece la propiedad justa.",
+    "ejemplo": {
+     "persona": "Guardá a Martín, busca dos dormitorios cerca del parque"
+    }
+   },
+   {
+    "texto": "Pedite un aviso para volver a llamar a un interesado o revisar un alquiler cada mes. El aviso te llega a vos.",
+    "ejemplo": {
+     "persona": "Recordame el viernes llamar a Lucía por el local"
+    }
+   },
+   {
+    "texto": "Preguntá quién te debe, qué está vencido y marcá lo que ya te pagaron.",
+    "ejemplo": {
+     "zymplo": "Tenés pendiente la de Andrés. Cuando te pague, decime y la marco."
+    }
+   },
+   {
+    "texto": "Hacés un recibo y se lo mandás al cliente por WhatsApp o correo cuando vos lo pedís.",
+    "ejemplo": {
+     "persona": "Hacele un recibo a Sofía por la reserva y mandáselo",
+     "zymplo": "Preparé el recibo. Confirmame y se lo envío a Sofía."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mandá el contrato de alquiler para que lo firmen"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Publicá la casa nueva en mi catálogo"
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {
+    "titulo": "Atender consultas por vos"
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Vos anotás la visita y Zymplo te avisa a vos antes."
+   },
+   {
+    "r": "Todavía no, está en camino. Hoy podés anotar lo que te deben y ponerte avisos."
+   },
+   {
+    "r": "Escribís por WhatsApp y contás la primera visita o el primer cliente, con texto o audio."
+   }
+  ],
+  "cta": "Anotá tu próxima visita por WhatsApp"
+ }
+}

@@ -1,0 +1,443 @@
+{
+ "id": "comida-casera",
+ "textos": {
+  "es": {
+   "persona": "quien vende viandas y comida casera",
+   "titulo": "Sabe quién te debe las viandas de la semana",
+   "bajada": "Para quien vende viandas: los pedidos fiados de oficina, las compras y lo cobrado, ordenados en tu WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Las viandas fiadas de la oficina",
+     "texto": "Te piden toda la semana y pagan el viernes, o no pagan, y ya no sabes quién comió qué."
+    },
+    {
+     "titulo": "Cocinar y cobrar a la vez",
+     "texto": "Entre la olla y el reparto no hay mano para anotar nada."
+    },
+    {
+     "titulo": "El cliente sin sal",
+     "texto": "Uno no come cebolla, otro es celíaco, y la memoria falla."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "whatsapp",
+     "titulo": "Manda un audio y listo",
+     "texto": "Anota pedidos cobrados, gastos y avisos hablando mientras cocinas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Marta se lleva cinco viandas esta semana",
+      "zymplo": "Anotado. Si queda a cuenta, dime el importe."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién te debe",
+     "texto": "Zymplo te muestra lo pendiente y lo vencido, y te avisa a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe de la semana pasada?",
+      "zymplo": "Aquí están las personas con saldo. Tú decides a quién escribir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha con gustos",
+     "texto": "Guarda qué no come cada cliente y su historia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda que Raúl no come cebolla",
+      "zymplo": "Quedó en la ficha de Raúl."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro por Pix o enlace",
+     "texto": "Según tu país y cuenta conectada, creas el cobro y lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el cobro semanal de Marta",
+      "zymplo": "Creado con el importe que me dijiste. Aquí está el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Las compras del mercado",
+     "texto": "Foto de la boleta y queda como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de verduras",
+      "zymplo": "Registrada como compra de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Tus entregas del día",
+     "texto": "Agenda a qué hora sale cada tanda y Zymplo te lo recuerda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame mañana salir a las once con las viandas del banco",
+      "zymplo": "Te aviso mañana antes de las once."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto quedó de verdad",
+     "texto": "Lo que entró menos lo que gastaste en el mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Me está rindiendo?",
+      "zymplo": "Te muestro ingresos y gastos del mes, lado a lado."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reparto ordenado",
+     "texto": "En camino: seguir cada entrega desde que sale de tu cocina."
+    },
+    {
+     "titulo": "Menú en una página",
+     "texto": "En camino: compartir el menú de la semana con un enlace."
+    },
+    {
+     "titulo": "Premio al que repite",
+     "texto": "En camino: reconocer a quien pide todas las semanas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo recibe los pedidos de mis clientes?",
+     "r": "Todavía no. Te ayuda a ti a anotar, cobrar y ver tus números."
+    },
+    {
+     "p": "¿Les recuerda que me paguen?",
+     "r": "No. Te avisa a ti quién debe; el mensaje lo envías tú."
+    },
+    {
+     "p": "¿Puedo usarlo solo con audios?",
+     "r": "Sí, hablas por WhatsApp y Zymplo lo ordena."
+    }
+   ],
+   "cta": "Ordenar mis viandas"
+  },
+  "pt": {
+   "persona": "quem vende marmitas e quentinhas",
+   "titulo": "Saiba quem ainda deve as marmitas da semana",
+   "bajada": "Pra quem vende marmita: fiado do escritório, compras e recebimentos em ordem no seu WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Marmita fiada do escritório",
+     "texto": "Pedem a semana toda e pagam na sexta, ou não pagam, e já não dá pra saber quem comeu o quê."
+    },
+    {
+     "titulo": "Cozinhar e cobrar junto",
+     "texto": "Entre a panela e a entrega não sobra mão pra anotar."
+    },
+    {
+     "titulo": "O cliente sem cebola",
+     "texto": "Um não come cebola, outro é celíaco, e a memória falha."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "whatsapp",
+     "titulo": "Manda áudio e pronto",
+     "texto": "Anote recebimentos, gastos e avisos falando enquanto cozinha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Marta vai levar cinco marmitas essa semana",
+      "zymplo": "Anotado. Se ficar na conta, me diz o valor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem está devendo",
+     "texto": "O Zymplo mostra o que está aberto e vencido, e avisa você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem me deve da semana passada?",
+      "zymplo": "Aqui estão as pessoas com saldo. Você decide pra quem escrever."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha com preferências",
+     "texto": "Guarde o que cada cliente não come e o histórico dele.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda que o Raul não come cebola",
+      "zymplo": "Ficou na ficha do Raul."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por Pix ou link",
+     "texto": "Conforme seu país e a conta conectada, crie a cobrança e compartilhe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a cobrança semanal da Marta",
+      "zymplo": "Criada com o valor que você me disse. Segue o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras da feira",
+     "texto": "Foto do cupom e vira gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de verdura",
+      "zymplo": "Registrei como compra de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas do dia",
+     "texto": "Agende a saída de cada leva e o Zymplo lembra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra amanhã de sair às onze com as marmitas do banco",
+      "zymplo": "Te aviso amanhã antes das onze."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto sobrou mesmo",
+     "texto": "O que entrou menos o que você gastou no mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tá valendo a pena?",
+      "zymplo": "Te mostro entradas e gastos do mês, lado a lado."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Entrega organizada",
+     "texto": "Em breve: acompanhar cada entrega desde a saída da cozinha."
+    },
+    {
+     "titulo": "Cardápio numa página",
+     "texto": "Em breve: compartilhar o cardápio da semana num link."
+    },
+    {
+     "titulo": "Agrado pra quem repete",
+     "texto": "Em breve: reconhecer quem pede toda semana."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo recebe os pedidos dos meus clientes?",
+     "r": "Ainda não. Ele ajuda você a anotar, cobrar e ver os números."
+    },
+    {
+     "p": "Ele lembra o cliente de pagar?",
+     "r": "Não. Ele avisa você quem deve; a mensagem você manda."
+    },
+    {
+     "p": "Dá pra usar só com áudio?",
+     "r": "Sim, fale no WhatsApp e o Zymplo organiza."
+    }
+   ],
+   "cta": "Organizar minhas marmitas"
+  },
+  "en": {
+   "persona": "home meal seller",
+   "titulo": "Know who still owes you for this week's meals",
+   "bajada": "For home meal sellers: office tabs, shopping and takings kept in order right in your WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Meals on the office tab",
+     "texto": "They order all week and pay Friday, or do not, and you lose track of who ate what."
+    },
+    {
+     "titulo": "Cooking and charging at once",
+     "texto": "Between the pot and the drop-off you have no free hand to write."
+    },
+    {
+     "titulo": "The no-onion customer",
+     "texto": "One skips onions, another is celiac, and memory fails."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "whatsapp",
+     "titulo": "Send a voice note, done",
+     "texto": "Note payments, expenses and reminders by talking while you cook.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Martha is taking five meals this week",
+      "zymplo": "Noted. If it goes on her tab, tell me the amount."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who owes you",
+     "texto": "Zymplo shows what is pending and overdue, and alerts you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me from last week?",
+      "zymplo": "Here are the people with a balance. You decide whom to message."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A card with preferences",
+     "texto": "Keep what each client does not eat and their history.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Raul does not eat onion",
+      "zymplo": "Saved on Raul's card."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pix or pay link",
+     "texto": "Depending on your country and connected account, create the request and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up Martha's weekly payment request",
+      "zymplo": "Created with the amount you told me. Here is the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Market runs",
+     "texto": "Snap the receipt and it becomes an expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the vegetable shopping",
+      "zymplo": "Saved as today's purchase."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Today's drop-offs",
+     "texto": "Schedule when each batch leaves and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me tomorrow to leave at eleven with the bank meals",
+      "zymplo": "I will remind you tomorrow before eleven."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What you really kept",
+     "texto": "Money in minus what you spent this month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Is this paying off?",
+      "zymplo": "Here are the month's income and expenses, side by side."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Organized delivery",
+     "texto": "Coming soon: follow each drop-off from your kitchen."
+    },
+    {
+     "titulo": "Menu on a page",
+     "texto": "Coming soon: share the week's menu with a link."
+    },
+    {
+     "titulo": "A perk for repeat buyers",
+     "texto": "Coming soon: recognize people who order every week."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo take my customers' orders?",
+     "r": "Not yet. It helps you note, charge and see your numbers."
+    },
+    {
+     "p": "Does it remind clients to pay?",
+     "r": "No. It tells you who owes; you send the message."
+    },
+    {
+     "p": "Can I use only voice notes?",
+     "r": "Yes, talk on WhatsApp and Zymplo sorts it."
+    }
+   ],
+   "cta": "Get my meal orders in order"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé quién te debe las viandas de la semana",
+  "dolores": [
+   {
+    "texto": "Te piden toda la semana y pagan el viernes, o no pagan, y ya no sabés quién comió qué."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "titulo": "Mandá un audio y listo",
+    "texto": "Anotá pedidos cobrados, gastos y avisos hablando mientras cocinás.",
+    "ejemplo": {
+     "persona": "Anotá que Marta se lleva cinco viandas esta semana",
+     "zymplo": "Anotado. Si queda a cuenta, decime el importe."
+    }
+   },
+   {
+    "texto": "Zymplo te muestra lo pendiente y lo vencido, y te avisa a vos.",
+    "ejemplo": {
+     "zymplo": "Aquí están las personas con saldo. Vos decidís a quién escribir."
+    }
+   },
+   {
+    "texto": "Guardá qué no come cada cliente y su historia.",
+    "ejemplo": {
+     "persona": "Guardá que Raúl no come cebolla"
+    }
+   },
+   {
+    "texto": "Según tu país y cuenta conectada, creás el cobro y lo compartís.",
+    "ejemplo": {
+     "persona": "Armá el cobro semanal de Marta"
+    }
+   },
+   {},
+   {
+    "texto": "Agendá a qué hora sale cada tanda y Zymplo te lo recuerda.",
+    "ejemplo": {
+     "persona": "Recordame mañana salir a las once con las viandas del banco"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Te ayuda a vos a anotar, cobrar y ver tus números."
+   },
+   {
+    "r": "No. Te avisa a vos quién debe; el mensaje lo enviás vos."
+   },
+   {
+    "r": "Sí, hablás por WhatsApp y Zymplo lo ordena."
+   }
+  ]
+ }
+}

@@ -1,0 +1,477 @@
+{
+ "id": "ortopedia",
+ "textos": {
+  "es": {
+   "persona": "ortopedista o encargado de casa ortopédica",
+   "titulo": "Pedidos a medida y cobros, sin papelitos en el mostrador",
+   "bajada": "Para casas de ortopedia: clientes, señas, pedidos a proveedores y avisos para entregar plantillas, muletas o sillas, todo por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El pedido a medida",
+     "texto": "Plantillas o fajas que tardan en llegar y nadie recuerda quién las espera."
+    },
+    {
+     "titulo": "Señas sin registrar",
+     "texto": "Dejaron un adelanto en efectivo y al entregar nadie sabe cuánto."
+    },
+    {
+     "titulo": "Obras sociales y familiares",
+     "texto": "El que paga no es el que usa, y la cuenta queda confusa."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Quién espera qué",
+     "texto": "Guarda cada cliente y a quién hay que llamar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Silvia, espera las plantillas de su hijo",
+      "zymplo": "Guardada Silvia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Señas y saldos claros",
+     "texto": "Anota lo que falta pagar y pregunta el saldo al entregar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Silvia dejó una parte, falta el resto",
+      "zymplo": "¿Anoto el saldo pendiente de Silvia? Dime el monto y confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos de entrega",
+     "texto": "Zymplo te avisa a ti para llamar cuando llega el producto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el jueves llamar a Silvia por las plantillas",
+      "zymplo": "Te aviso el jueves."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fabricantes y distribuidores",
+     "texto": "Guarda a quién le pides cada cosa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Distribuidora Norte para fajas",
+      "zymplo": "Guardada Distribuidora Norte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papeles de la venta",
+     "texto": "Manda comprobantes o autorizaciones y quedan guardados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el comprobante de Distribuidora Norte",
+      "zymplo": "Guardado en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para el reintegro",
+     "texto": "Pide tu factura o nota por chat, según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura para Silvia de las plantillas",
+      "zymplo": "Si en tu país está disponible, la preparo. Confirma los datos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Muletas y sillas en stock, en camino",
+     "texto": "Pronto vas a poder saber qué hay antes de prometerlo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Hay sillas de ruedas plegables?",
+      "zymplo": "Hay dos sillas plegables disponibles."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Entregas a domicilio, en camino",
+     "texto": "Vas a poder ordenar los envíos a quienes no pueden acercarse.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué entregas tengo hoy?",
+      "zymplo": "Hoy tienes dos entregas: andador y colchón."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Venta en mostrador",
+     "texto": "En camino: cobrar y registrar en el mismo paso."
+    },
+    {
+     "titulo": "Presupuestos a medida",
+     "texto": "Pronto vas a poder armarlos por chat."
+    },
+    {
+     "titulo": "Diseño de piezas",
+     "texto": "En camino: apoyo para el diseño de productos a medida."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Guarda indicaciones médicas de los clientes?",
+     "r": "No pide datos de salud. Anota nombres, pedidos y montos."
+    },
+    {
+     "p": "¿Le avisa al cliente que llegó su pedido?",
+     "r": "No. El aviso te llega a ti."
+    },
+    {
+     "p": "¿Necesito instalar la app?",
+     "r": "Para empezar no, escribe por WhatsApp."
+    }
+   ],
+   "cta": "Ordena tus pedidos por WhatsApp"
+  },
+  "pt": {
+   "persona": "ortopedista ou responsável pela casa ortopédica",
+   "titulo": "Encomendas sob medida e pagamentos, sem bilhetinho no balcão",
+   "bajada": "Pra casa ortopédica: clientes, sinais, pedidos a fornecedor e aviso pra entregar palmilha, muleta ou cadeira, tudo pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A encomenda sob medida",
+     "texto": "Palmilha ou cinta que demora e ninguém lembra quem está esperando."
+    },
+    {
+     "titulo": "Sinal sem registro",
+     "texto": "Deixaram uma entrada em dinheiro e na entrega ninguém sabe quanto."
+    },
+    {
+     "titulo": "Convênio e família",
+     "texto": "Quem paga não é quem usa, e a conta fica confusa."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Quem espera o quê",
+     "texto": "Guarde cada cliente e quem precisa ser avisado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Sílvia, espera as palmilhas do filho",
+      "zymplo": "Sílvia salva."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Sinal e saldo claros",
+     "texto": "Anote o que falta pagar e pergunte o saldo na entrega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Sílvia deixou uma parte, falta o resto",
+      "zymplo": "Anoto o saldo pendente da Sílvia? Me fala o valor e confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos de entrega",
+     "texto": "O Zymplo avisa você pra ligar quando o produto chegar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra quinta de ligar pra Sílvia das palmilhas",
+      "zymplo": "Quinta te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fabricantes e distribuidores",
+     "texto": "Guarde de quem você pede cada coisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cadastra a Distribuidora Norte pras cintas",
+      "zymplo": "Distribuidora Norte salva."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papéis da venda",
+     "texto": "Mande notas ou autorizações e ficam guardadas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a nota da Distribuidora Norte",
+      "zymplo": "Guardada nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pro reembolso",
+     "texto": "Peça sua nota pela conversa, dependendo do seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota da Sílvia das palmilhas",
+      "zymplo": "Se estiver disponível no seu país, eu preparo. Confirma os dados?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Muletas e cadeiras em estoque, em breve",
+     "texto": "Em breve você vai poder saber o que tem antes de prometer.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Tem cadeira de rodas dobrável?",
+      "zymplo": "Tem duas cadeiras dobráveis disponíveis."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Entrega em casa, em breve",
+     "texto": "Você vai poder organizar os envios pra quem não consegue ir até a loja.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais entregas tenho hoje?",
+      "zymplo": "Hoje são duas: um andador e um colchão."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Venda no balcão",
+     "texto": "Em breve: receber e registrar no mesmo passo."
+    },
+    {
+     "titulo": "Orçamentos sob medida",
+     "texto": "Em breve você vai poder montar pela conversa."
+    },
+    {
+     "titulo": "Desenho de peças",
+     "texto": "Em breve: apoio pro desenho de produtos sob medida."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele guarda orientação médica do cliente?",
+     "r": "Ele não pede dado de saúde. Anote nomes, pedidos e valores."
+    },
+    {
+     "p": "Ele avisa o cliente que o pedido chegou?",
+     "r": "Não. O aviso chega pra você."
+    },
+    {
+     "p": "Preciso instalar o app?",
+     "r": "Pra começar não, é só mandar mensagem no WhatsApp."
+    }
+   ],
+   "cta": "Organizar meus pedidos no WhatsApp"
+  },
+  "en": {
+   "persona": "orthopedic supply shop keeper",
+   "titulo": "Custom orders and payments without slips on the counter",
+   "bajada": "For orthopedic supply shops: customers, deposits, supplier orders and delivery pings for insoles, crutches or chairs, by WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The custom order",
+     "texto": "Insoles or braces take a while, and nobody remembers who is waiting."
+    },
+    {
+     "titulo": "Unrecorded deposits",
+     "texto": "A cash deposit was left and at pickup nobody knows how much."
+    },
+    {
+     "titulo": "Payer is not the user",
+     "texto": "A relative or insurer pays for someone else, and the account gets muddy."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Who is waiting for what",
+     "texto": "Save each customer and who to call.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Silvia, waiting for her son's insoles",
+      "zymplo": "Silvia saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Deposits and balances clear",
+     "texto": "Note what is left to pay and ask for the balance at handover.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Silvia paid part, the rest is due",
+      "zymplo": "Note Silvia's open balance? Tell me the amount and confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Delivery pings",
+     "texto": "Zymplo pings you to call when the product arrives.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Thursday to call Silvia about the insoles",
+      "zymplo": "I will ping you Thursday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Makers and distributors",
+     "texto": "Keep track of whom you order each item from.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Distribuidora Norte for braces",
+      "zymplo": "Distribuidora Norte saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Sale paperwork",
+     "texto": "Send bills or approvals and they are stored.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Keep the Distribuidora Norte bill",
+      "zymplo": "Saved with your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice for reimbursement",
+     "texto": "Ask for your invoice by chat, where available in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Silvia for the insoles",
+      "zymplo": "If it is available in your country, I will prepare it. Can you confirm the details?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Crutches and chairs in stock, coming soon",
+     "texto": "You'll be able to know what you have before you promise it.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Any folding wheelchairs?",
+      "zymplo": "Two folding chairs are available."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Home delivery, coming soon",
+     "texto": "You'll be able to organize drop-offs for those who cannot come in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What deliveries do I have today?",
+      "zymplo": "Two today: a walker and a mattress."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Counter sales",
+     "texto": "Coming soon: charge and record in one step."
+    },
+    {
+     "titulo": "Made-to-measure quotes",
+     "texto": "You'll be able to build them by chat."
+    },
+    {
+     "titulo": "Part design",
+     "texto": "Coming soon: support for designing custom products."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it keep customers' medical instructions?",
+     "r": "It does not ask for health data. Note names, orders and amounts."
+    },
+    {
+     "p": "Does it tell the customer the order arrived?",
+     "r": "No. The ping comes to you."
+    },
+    {
+     "p": "Do I need to install the app?",
+     "r": "Not to start, just message on WhatsApp."
+    }
+   ],
+   "cta": "Organize my orders on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Guardá cada cliente y a quién hay que llamar.",
+    "ejemplo": {
+     "persona": "Guardá a Silvia, espera las plantillas de su hijo"
+    }
+   },
+   {
+    "texto": "Anotá lo que falta pagar y preguntá el saldo al entregar.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el saldo pendiente de Silvia? Decime el monto y confirmá."
+    }
+   },
+   {
+    "texto": "Zymplo te avisa a vos para llamar cuando llega el producto.",
+    "ejemplo": {
+     "persona": "Recordame el jueves llamar a Silvia por las plantillas"
+    }
+   },
+   {
+    "texto": "Guardá a quién le pedís cada cosa.",
+    "ejemplo": {
+     "persona": "Agregá a Distribuidora Norte para fajas"
+    }
+   },
+   {
+    "texto": "Mandá comprobantes o autorizaciones y quedan guardados.",
+    "ejemplo": {
+     "persona": "Guardá el comprobante de Distribuidora Norte"
+    }
+   },
+   {
+    "texto": "Pedí tu factura o nota por chat, según tu país.",
+    "ejemplo": {
+     "zymplo": "Si en tu país está disponible, la preparo. Confirmá los datos."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "Hoy tenés dos entregas: andador y colchón."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No pide datos de salud. Anotá nombres, pedidos y montos."
+   },
+   {
+    "r": "No. El aviso te llega a vos."
+   },
+   {
+    "r": "Para empezar no, escribí por WhatsApp."
+   }
+  ],
+  "cta": "Ordená tus pedidos por WhatsApp"
+ }
+}

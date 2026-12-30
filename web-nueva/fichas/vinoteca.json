@@ -1,0 +1,428 @@
+{
+ "id": "vinoteca",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una vinoteca",
+   "titulo": "Recuerda qué le gusta a cada cliente de tu vinoteca",
+   "bajada": "Para vinotecas y licorerías: clientes con su historia, cobros pendientes, entregas y cajas de bodega anotadas en WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "¿Cuál llevó la última vez?",
+     "texto": "El cliente vuelve por ese tinto y nadie recuerda la etiqueta ni la bodega."
+    },
+    {
+     "titulo": "Cajas que llegan con papeles",
+     "texto": "Las compras a distribuidoras se mezclan con las de otras marcas y cuesta revisar costos."
+    },
+    {
+     "titulo": "Pedidos para eventos",
+     "texto": "Un cumpleaños pide varias cajas, se acuerda por audio y la fecha se pierde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Tus clientes con nombre",
+     "texto": "Cada uno con su ficha y contacto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Ricardo, le gusta el malbec",
+      "zymplo": "Guardado en tus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que fue llevando",
+     "texto": "Historial de cobros y trabajos para saber qué ofrecer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué historial tengo de Ricardo?",
+      "zymplo": "Sus cobros anotados. El último fue una caja de malbec."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro por enlace",
+     "texto": "Según tu país y cuenta conectada: creas el cobro y tú lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme el cobro de las cajas para el casamiento",
+      "zymplo": "Lo creo con el importe que me dijiste. Te paso el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas de eventos",
+     "texto": "Agendas la fecha y Zymplo te recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame las cajas de Sofía para el viernes",
+      "zymplo": "Agendado. Te lo recuerdo a ti el jueves."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo del cobro",
+     "texto": "Para compartir por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Envíame el recibo de las cajas de Sofía",
+      "zymplo": "Aquí está el recibo para que se lo mandes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El resumen del mes",
+     "texto": "Ingresos y gastos en la app o para tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pásame el resumen de diciembre",
+      "zymplo": "Aquí va, con lo que entró y lo que gastaste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras a bodegas",
+     "texto": "Cada comprobante anotado desde una foto o un mensaje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Llegó el pedido de la bodega, mando la foto",
+      "zymplo": "Anoto la compra a partir de la foto. ¿Todo mercadería?"
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: stock de botellas",
+     "texto": "Vas a saber cuántas quedan de cada etiqueta."
+    },
+    {
+     "titulo": "En camino: campañas",
+     "texto": "Vas a poder avisar novedades y promos a tus clientes."
+    },
+    {
+     "titulo": "En camino: catálogo en la web",
+     "texto": "Vas a poder mostrar tus botellas en línea."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Mis clientes reciben promociones?",
+     "r": "Todavía no. Las campañas están en camino. Hoy guardas a tus clientes y su historia."
+    },
+    {
+     "p": "¿Sabe cuántas botellas hay?",
+     "r": "Aún no. El stock está en camino."
+    },
+    {
+     "p": "¿Cómo llevo lo que me deben?",
+     "r": "Anotas la deuda del cliente y, cuando paga, el pago. El cobro lo haces tú."
+    }
+   ],
+   "cta": "Guardar mis clientes"
+  },
+  "pt": {
+   "persona": "quem tem uma adega",
+   "titulo": "Lembre o gosto de cada cliente da sua adega",
+   "bajada": "Pra adegas e distribuidoras de bebida: clientes com histórico, pagamentos pendentes, entregas e caixas anotadas no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Qual foi o da outra vez?",
+     "texto": "O cliente volta por aquele tinto e ninguém lembra o rótulo nem a vinícola."
+    },
+    {
+     "titulo": "Caixas que chegam com nota",
+     "texto": "Compras de várias distribuidoras se misturam e fica difícil conferir custo."
+    },
+    {
+     "titulo": "Pedido pra festa",
+     "texto": "Um aniversário pede várias caixas, é combinado por áudio e a data some."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Seus clientes com nome",
+     "texto": "Cada um com ficha e contato.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Ricardo, ele gosta de malbec",
+      "zymplo": "Salvo nos seus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que foi levando",
+     "texto": "Histórico de recebimentos e trabalhos pra saber o que oferecer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Qual o histórico do Ricardo?",
+      "zymplo": "Os recebimentos anotados. O último foi uma caixa de malbec."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por link",
+     "texto": "Conforme país e conta conectada: você cria a cobrança e compartilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a cobrança das caixas do casamento",
+      "zymplo": "Crio com o valor que você disse. Te passo o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas de festa",
+     "texto": "Você agenda a data e o Zymplo lembra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda as caixas da Sofia pra sexta",
+      "zymplo": "Agendado. Lembro você na quinta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo do recebimento",
+     "texto": "Pra compartilhar pelo WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me manda o recibo das caixas da Sofia",
+      "zymplo": "Aqui está o recibo pra você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O resumo do mês",
+     "texto": "Entradas e gastos no app ou pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me passa o resumo de dezembro",
+      "zymplo": "Aqui vai, com o que entrou e o que gastou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras das vinícolas",
+     "texto": "Cada nota anotada a partir de uma foto ou mensagem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Chegou o pedido da vinícola, vou mandar a foto",
+      "zymplo": "Anoto a compra a partir da foto. Tudo mercadoria?"
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: estoque de garrafas",
+     "texto": "Você vai saber quantas restam de cada rótulo."
+    },
+    {
+     "titulo": "Chegando: campanhas",
+     "texto": "Você vai poder avisar novidades e promoções aos clientes."
+    },
+    {
+     "titulo": "Chegando: catálogo na web",
+     "texto": "Você vai poder mostrar suas garrafas online."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Manda promoção pros meus clientes?",
+     "r": "Ainda não. As campanhas estão a caminho. Hoje você guarda clientes e histórico."
+    },
+    {
+     "p": "Sabe quantas garrafas há?",
+     "r": "Ainda não. O estoque está a caminho."
+    },
+    {
+     "p": "Como controlo o que me devem?",
+     "r": "Você anota a dívida do cliente e, quando ele pagar, o pagamento. Quem cobra é você."
+    }
+   ],
+   "cta": "Guardar meus clientes"
+  },
+  "en": {
+   "persona": "wine shop owner",
+   "titulo": "Remember what every wine shop customer likes",
+   "bajada": "For wine and liquor shops: customers with history, payments due, deliveries and supplier crates logged on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Which one was it last time?",
+     "texto": "The customer comes back for that red and nobody remembers label or winery."
+    },
+    {
+     "titulo": "Crates with paperwork",
+     "texto": "Purchases from several distributors blur together and checking costs is hard."
+    },
+    {
+     "titulo": "Party orders",
+     "texto": "A birthday wants several cases, it is agreed by voice note and the date gets lost."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Customers by name",
+     "texto": "Each with a file and contact.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Ricardo, he likes malbec",
+      "zymplo": "Saved in your customers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What they have bought",
+     "texto": "Payment and job history, so you know what to offer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What history do I have on Ricardo?",
+      "zymplo": "His logged payments. The latest was a case of malbec."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Payment links",
+     "texto": "By country and connected account: you create the charge and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create the charge for the wedding cases",
+      "zymplo": "I will create it with the amount you told me and send you the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Party deliveries",
+     "texto": "Schedule the date and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Sofia's cases for Friday",
+      "zymplo": "Booked. I will remind you Thursday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Payment receipt",
+     "texto": "Share it by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send me the receipt for Sofia's cases",
+      "zymplo": "Here is the receipt for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The month's summary",
+     "texto": "Income and expenses in the app or for your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send me December's summary",
+      "zymplo": "Here it is, with what came in and what you spent."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Winery purchases",
+     "texto": "Every receipt logged from a photo or message.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The winery order arrived, sending a photo",
+      "zymplo": "Logging the purchase from the photo. All goods?"
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: bottle stock",
+     "texto": "You will know how many of each label remain."
+    },
+    {
+     "titulo": "Coming: campaigns",
+     "texto": "You will be able to announce new arrivals and offers to customers."
+    },
+    {
+     "titulo": "Coming: web catalogue",
+     "texto": "You will be able to show your bottles online."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it send promos to my customers?",
+     "r": "Not yet. Campaigns are on the way. Today you save customers and their history."
+    },
+    {
+     "p": "Does it know how many bottles are left?",
+     "r": "Not yet. Stock is on the way."
+    },
+    {
+     "p": "How do I keep track of what I am owed?",
+     "r": "You note what the customer owes and, once they pay, the payment. You do the collecting."
+    }
+   ],
+   "cta": "Save my customers"
+  }
+ },
+ "voseo": {
+  "titulo": "Recordá qué le gusta a cada cliente de tu vinoteca",
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Guardá a Ricardo, le gusta el malbec"
+    }
+   },
+   {},
+   {
+    "texto": "Según tu país y cuenta conectada: creás el cobro y vos lo compartís.",
+    "ejemplo": {
+     "persona": "Haceme el cobro de las cajas para el casamiento"
+    }
+   },
+   {
+    "texto": "Agendás la fecha y Zymplo te recuerda a vos.",
+    "ejemplo": {
+     "persona": "Agendame las cajas de Sofía para el viernes",
+     "zymplo": "Agendado. Te lo recuerdo a vos el jueves."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Enviame el recibo de las cajas de Sofía"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Pasame el resumen de diciembre"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Las campañas están en camino. Hoy guardás a tus clientes y su historia."
+   },
+   {},
+   {}
+  ]
+ }
+}

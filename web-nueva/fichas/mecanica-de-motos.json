@@ -1,0 +1,436 @@
+{
+ "id": "mecanica-de-motos",
+ "textos": {
+  "es": {
+   "persona": "mecánico de motos",
+   "titulo": "Motos en el taller sin olvidar quién debe ni qué se compró",
+   "bajada": "Para mecánicos de motos que atienden repartidores apurados y necesitan cobrar en orden, registrar repuestos y recordar cada service.",
+   "dolores": [
+    {
+     "titulo": "El repartidor tiene prisa",
+     "texto": "Se lleva la moto y \"después te paso\" se vuelve costumbre."
+    },
+    {
+     "titulo": "Repuestos chicos, gasto grande",
+     "texto": "Cables, bujías, cadenas y pastillas que no anotas al comprar."
+    },
+    {
+     "titulo": "Service sin aviso",
+     "texto": "Nadie te recuerda que a la moto de Mateo le toca cadena."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Lo que quedó sin pagar",
+     "texto": "Anota el pendiente y márcalo cuando pague.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mateo me debe el kit de arrastre, paga el sábado.",
+      "zymplo": "¿Anoto el pendiente de Mateo para el sábado? Responde sí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué se hizo con cada piloto",
+     "texto": "Consulta cobros y compromisos anotados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué hay de Jonatan?",
+      "zymplo": "Jonatan: cambio de aceite cobrado y turno para revisar el carburador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Fila de motos",
+     "texto": "Organiza el día según quién la necesita antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda la moto de Yani hoy a las 4 de la tarde, frenos.",
+      "zymplo": "Hoy a las 4, frenos, moto de Yani."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Bujías y cadenas anotadas",
+     "texto": "Registra cada compra para no perder la cuenta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré bujías y una cadena para la de Mateo.",
+      "zymplo": "Compra registrada: bujías y cadena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos del service",
+     "texto": "Zymplo te avisa a ti para llamar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame en tres semanas preguntarle a Mateo por la cadena.",
+      "zymplo": "Listo, en tres semanas te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Orden por moto, en camino",
+     "texto": "Pronto vas a poder anotar falla, piezas y estado de cada moto.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Abre orden para la moto de Yani.",
+      "zymplo": "Aún no está: cuando llegue, vas a ver cada etapa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Repuestos en estante, en camino",
+     "texto": "Pronto vas a saber qué te queda antes de desarmar.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Tengo cámara para esa moto?",
+      "zymplo": "Todavía no llevo stock; está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Presupuesto de arreglo",
+     "texto": "En camino: cotizar el motor antes de abrirlo."
+    },
+    {
+     "titulo": "Venta de accesorios",
+     "texto": "En camino: registrar cascos y accesorios en mostrador."
+    },
+    {
+     "titulo": "Ficha de la moto",
+     "texto": "En camino: datos de cada moto juntos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para un taller de barrio de una persona?",
+     "r": "Sí, se usa desde tu WhatsApp, sin computadora."
+    },
+    {
+     "p": "¿Le manda mensaje al que me debe?",
+     "r": "No. Te avisa a ti; tú hablas con él."
+    },
+    {
+     "p": "¿Puedo corregir lo que anoté mal?",
+     "r": "Sí, puedes cambiar o borrar compromisos y tareas por WhatsApp."
+    }
+   ],
+   "cta": "Ordenar mi taller de motos"
+  },
+  "pt": {
+   "persona": "mecânico de motos",
+   "titulo": "Moto na oficina sem esquecer quem deve nem o que comprou",
+   "bajada": "Para mecânico de moto que atende motoboy com pressa e precisa anotar o fiado, registrar peça e lembrar de cada revisão.",
+   "dolores": [
+    {
+     "titulo": "Motoboy com pressa",
+     "texto": "Leva a moto e \"depois eu acerto\" vira costume."
+    },
+    {
+     "titulo": "Peça pequena, gasto grande",
+     "texto": "Cabo, vela, corrente e pastilha que você compra e não anota."
+    },
+    {
+     "titulo": "Revisão sem aviso",
+     "texto": "Ninguém te lembra que a corrente do Mateus já tá na hora."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "O que ficou sem pagar",
+     "texto": "Anote o pendente e dê baixa quando pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Mateus deve o kit relação, paga no sábado.",
+      "zymplo": "Anoto o pendente do Mateus pro sábado? Responde sim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que foi feito com cada piloto",
+     "texto": "Veja cobranças e compromissos anotados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tem do Jonatan?",
+      "zymplo": "Jonatan: troca de óleo paga e horário pra ver o carburador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Fila de motos",
+     "texto": "Organize o dia por quem precisa antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca a moto da Yasmin hoje às 4 da tarde, freio.",
+      "zymplo": "Hoje às 4, freio, moto da Yasmin."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Vela e corrente anotadas",
+     "texto": "Registre cada compra pra não perder a conta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei vela e corrente pra moto do Mateus.",
+      "zymplo": "Compra registrada: vela e corrente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de revisão",
+     "texto": "O Zymplo te avisa pra você ligar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra daqui três semanas de perguntar pro Mateus da corrente.",
+      "zymplo": "Pronto, daqui três semanas eu te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordem por moto, em breve",
+     "texto": "Em breve você vai anotar defeito, peças e andamento de cada moto.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Abre ordem pra moto da Yasmin.",
+      "zymplo": "Ainda não dá: quando chegar, você vê cada etapa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Peças na prateleira, em breve",
+     "texto": "Em breve você vai saber o que tem antes de desmontar.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Tenho câmara pra essa moto?",
+      "zymplo": "Ainda não controlo estoque; está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Orçamento do conserto",
+     "texto": "Em breve: orçar o motor antes de abrir."
+    },
+    {
+     "titulo": "Venda de acessório",
+     "texto": "Em breve: registrar capacete e acessório no balcão."
+    },
+    {
+     "titulo": "Ficha da moto",
+     "texto": "Em breve: os dados de cada moto juntos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra oficina de bairro com uma pessoa só?",
+     "r": "Serve, é pelo seu WhatsApp, sem computador."
+    },
+    {
+     "p": "Ele manda mensagem pra quem me deve?",
+     "r": "Não. Ele te avisa; quem fala é você."
+    },
+    {
+     "p": "Dá pra corrigir o que anotei errado?",
+     "r": "Dá, você muda ou apaga compromissos e tarefas pelo WhatsApp."
+    }
+   ],
+   "cta": "Organizar minha oficina de motos"
+  },
+  "en": {
+   "persona": "motorcycle mechanic",
+   "titulo": "Bikes in the shop, with tabs and parts never forgotten",
+   "bajada": "For motorcycle mechanics serving rushed couriers who need to log tabs, track parts and remember every service.",
+   "dolores": [
+    {
+     "titulo": "Couriers in a hurry",
+     "texto": "They ride off and \"I'll pay you later\" becomes a habit."
+    },
+    {
+     "titulo": "Small parts, big spend",
+     "texto": "Cables, plugs, chains and pads you buy and never write down."
+    },
+    {
+     "titulo": "No service nudge",
+     "texto": "Nothing reminds you Matthew's chain is due."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "What's still unpaid",
+     "texto": "Log the open amount and mark it paid later.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Matthew owes me for the chain kit, pays Saturday.",
+      "zymplo": "Log Matthew's balance for Saturday? Reply yes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What you did for each rider",
+     "texto": "Check logged charges and appointments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What's on Jonathan?",
+      "zymplo": "Jonathan: paid oil change and a slot to look at the carburetor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "The bike queue",
+     "texto": "Order the day by who needs theirs first.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put Yani's bike today at 4 pm, brakes.",
+      "zymplo": "Today at 4, brakes, Yani's bike."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Plugs and chains logged",
+     "texto": "Record each purchase so nothing slips.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought plugs and a chain for Matthew's bike.",
+      "zymplo": "Purchase logged: plugs and chain."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Service reminders",
+     "texto": "Zymplo reminds you to make the call.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me in three weeks to ask Matthew about the chain.",
+      "zymplo": "Done, I'll remind you in three weeks."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Per-bike orders, coming soon",
+     "texto": "Soon you'll note fault, parts and status for each bike.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Open an order for Yani's bike.",
+      "zymplo": "Not there yet: once it arrives, you'll see each stage."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Parts on the shelf, coming soon",
+     "texto": "Soon you'll know what you have before taking a bike apart.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Do I have a tube for that bike?",
+      "zymplo": "I don't track stock yet; it's on the way."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Repair quotes",
+     "texto": "Coming soon: price an engine job before opening it."
+    },
+    {
+     "titulo": "Accessory sales",
+     "texto": "Coming soon: ring up helmets and gear at the counter."
+    },
+    {
+     "titulo": "Bike sheet",
+     "texto": "Coming soon: each bike's details together."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Is it useful for a one-person neighborhood shop?",
+     "r": "Yes, it runs on your WhatsApp, no computer needed."
+    },
+    {
+     "p": "Does it message people who owe me?",
+     "r": "No. It tells you; you do the talking."
+    },
+    {
+     "p": "Can I fix a wrong entry?",
+     "r": "Yes, you can change or delete appointments and tasks on WhatsApp."
+    }
+   ],
+   "cta": "Organize my motorcycle shop"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Cables, bujías, cadenas y pastillas que no anotás al comprar."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá el pendiente y marcalo cuando pague.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el pendiente de Mateo para el sábado? Respondé sí."
+    }
+   },
+   {
+    "texto": "Consultá cobros y compromisos anotados."
+   },
+   {
+    "texto": "Organizá el día según quién la necesita antes.",
+    "ejemplo": {
+     "persona": "Agendá la moto de Yani hoy a las 4 de la tarde, frenos."
+    }
+   },
+   {
+    "texto": "Registrá cada compra para no perder la cuenta."
+   },
+   {
+    "texto": "Zymplo te avisa a vos para llamar.",
+    "ejemplo": {
+     "persona": "Recordame en tres semanas preguntarle a Mateo por la cadena."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí orden para la moto de Yani."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te avisa a vos; vos hablás con él."
+   },
+   {
+    "r": "Sí, podés cambiar o borrar compromisos y tareas por WhatsApp."
+   }
+  ]
+ }
+}

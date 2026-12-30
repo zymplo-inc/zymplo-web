@@ -1,0 +1,403 @@
+{
+ "id": "taller-de-confeccion",
+ "textos": {
+  "es": {
+   "persona": "quien tiene un taller de confección",
+   "titulo": "Entrega a tiempo y cobra cada tanda que sale de tu taller",
+   "bajada": "Para tu taller: fechas de entrega, telas compradas y lo que te deben las marcas, todo por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "La marca recibe y paga cuando quiere",
+     "texto": "Entregaste las remeras hace semanas, las costureras ya cobraron y a ti no te llegó nada."
+    },
+    {
+     "titulo": "Dos entregas el mismo día",
+     "texto": "Aceptaste el apuro de un cliente sin ver que ya tenías los uniformes para esa fecha."
+    },
+    {
+     "titulo": "Los avíos se van de las manos",
+     "texto": "Hilo, elástico, cierres: compras todo el tiempo y no sabes cuánto te costó cada encargo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién te debe por tandas",
+     "texto": "Mira lo pendiente y lo vencido. Te avisa a ti; tú reclamas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quién me debe de los uniformes",
+      "zymplo": "El colegio de Marta tiene saldo vencido. La marca de Leo vence pronto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Fechas de entrega",
+     "texto": "Agenda cada encargo y te lo recuerda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame la entrega de las camisas de Leo el martes",
+      "zymplo": "Agendado para el martes. Te recuerdo antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Seguimiento de producción",
+     "texto": "En camino: vas a poder ver en qué paso va cada tanda.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Cómo van los guardapolvos",
+      "zymplo": "Así se vería: cortados, en costura, faltan ojales."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Telas y avíos",
+     "texto": "Anota cada compra con un mensaje o la foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota la compra de cierres y elástico",
+      "zymplo": "Registrada. ¿Cuál es el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo de cada cobro",
+     "texto": "Para compartir por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el recibo del pago de Marta",
+      "zymplo": "Recibo listo para que lo compartas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Cómo va el taller",
+     "texto": "Resumen de ingresos y gastos para mirar o pasar a tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame los gastos del mes",
+      "zymplo": "Aquí va el resumen del mes, con ingresos y gastos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de telas",
+     "texto": "Vas a poder saber cuánta tela queda."
+    },
+    {
+     "titulo": "Fichas técnicas",
+     "texto": "Vas a poder guardar medidas y detalles de cada modelo."
+    },
+    {
+     "titulo": "Seguimiento por lote",
+     "texto": "Vas a poder rastrear de qué tela salió cada tanda."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva los cortes y talles de producción?",
+     "r": "Todavía no. Está en camino. Hoy quedan guardadas las fechas, compras y cobros."
+    },
+    {
+     "p": "¿Le avisa al cliente que está listo?",
+     "r": "No. Te recuerda a ti y tú le avisas."
+    },
+    {
+     "p": "¿Puedo mandar fotos de las facturas de tela?",
+     "r": "Sí, se anota el gasto desde la foto del comprobante."
+    }
+   ],
+   "cta": "Ordenar mi taller"
+  },
+  "pt": {
+   "persona": "quem tem uma confecção ou ateliê",
+   "titulo": "Entregue no prazo e receba cada lote que sai da oficina",
+   "bajada": "Pra sua facção ou ateliê: prazos de entrega, tecidos comprados e o que as marcas devem, tudo pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A marca recebe e paga quando quer",
+     "texto": "Você entregou as camisetas há semanas, as costureiras já receberam e você não viu nada."
+    },
+    {
+     "titulo": "Duas entregas no mesmo dia",
+     "texto": "Pegou a urgência de um cliente sem ver que os uniformes já eram pra essa data."
+    },
+    {
+     "titulo": "Aviamento que escorre",
+     "texto": "Linha, elástico, zíper: compra o tempo todo e não sabe quanto custou cada encomenda."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem deve por lote",
+     "texto": "Veja o pendente e o vencido. Ele avisa você; a cobrança é sua.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem está me devendo dos uniformes",
+      "zymplo": "A escola da Marta tem saldo vencido. A marca do Léo vence logo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Prazos de entrega",
+     "texto": "Agende cada encomenda e receba o lembrete.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda a entrega das camisas do Léo na terça",
+      "zymplo": "Agendado pra terça. Te lembro antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Acompanhamento da produção",
+     "texto": "Chegando: você vai poder ver em que etapa está cada lote.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Como estão os jalecos",
+      "zymplo": "Seria assim: cortados, na costura, faltam as casas de botão."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Tecidos e aviamentos",
+     "texto": "Anote cada compra por mensagem ou foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a compra de zíper e elástico",
+      "zymplo": "Registrada. Qual é o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo de cada pagamento",
+     "texto": "Pra compartilhar por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo do pagamento da Marta",
+      "zymplo": "Recibo pronto pra você compartilhar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Como vai a oficina",
+     "texto": "Resumo de entradas e gastos pra olhar ou passar pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra os gastos do mês",
+      "zymplo": "Aqui está o resumo do mês, com entradas e gastos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque de tecido",
+     "texto": "Você vai poder saber quanto tecido sobrou."
+    },
+    {
+     "titulo": "Ficha técnica",
+     "texto": "Você vai poder guardar medidas e detalhes de cada modelo."
+    },
+    {
+     "titulo": "Rastreio por lote",
+     "texto": "Você vai poder saber de qual tecido saiu cada lote."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele controla cortes e grade de produção?",
+     "r": "Ainda não. Está chegando. Hoje ficam prazos, compras e cobranças."
+    },
+    {
+     "p": "Avisa o cliente que está pronto?",
+     "r": "Não. Lembra você, e você avisa."
+    },
+    {
+     "p": "Posso mandar foto do comprovante de tecido?",
+     "r": "Pode, o gasto é anotado pela foto."
+    }
+   ],
+   "cta": "Organizar minha oficina"
+  },
+  "en": {
+   "persona": "someone who runs a garment workshop",
+   "titulo": "Deliver on time and get paid for every batch you sew",
+   "bajada": "For your workshop: delivery dates, fabric purchases and what brands owe you, all on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The brand receives and pays whenever",
+     "texto": "You delivered the shirts weeks ago, your sewers got paid and you haven't seen a thing."
+    },
+    {
+     "titulo": "Two deliveries on one day",
+     "texto": "You took a rush job without noticing the uniforms were due the same date."
+    },
+    {
+     "titulo": "Trims slip through your fingers",
+     "texto": "Thread, elastic, zippers: you buy constantly and can't tell what each order cost."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Who owes per batch",
+     "texto": "See what's pending and overdue. It alerts you; you follow up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me for the uniforms",
+      "zymplo": "Marta's school is overdue. Leo's brand is due soon."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Delivery dates",
+     "texto": "Schedule each order and get reminded.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Leo's shirt delivery on Tuesday",
+      "zymplo": "Set for Tuesday. I'll remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Production tracking",
+     "texto": "Coming soon: you'll be able to see which step each batch is at.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How are the lab coats going",
+      "zymplo": "This is how it would look: cut, being sewn, buttonholes pending."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Fabric and trims",
+     "texto": "Log each purchase by message or a photo of the slip.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note the zipper and elastic purchase",
+      "zymplo": "Recorded. What's the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "A receipt per payment",
+     "texto": "Share it by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a receipt for Marta's payment",
+      "zymplo": "Receipt ready to share."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "How the workshop is doing",
+     "texto": "Income and expense summary to review or pass to your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me this month's expenses",
+      "zymplo": "Here's the month's summary, with income and expenses."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Fabric stock",
+     "texto": "You'll be able to see how much fabric is left."
+    },
+    {
+     "titulo": "Spec sheets",
+     "texto": "You'll be able to keep measurements and details for each style."
+    },
+    {
+     "titulo": "Batch tracking",
+     "texto": "You'll be able to trace which fabric each batch came from."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it handle cuts and size runs?",
+     "r": "Not yet. It's on the way. Today it keeps dates, purchases and charges."
+    },
+    {
+     "p": "Does it tell the client it's ready?",
+     "r": "No. It reminds you and you tell them."
+    },
+    {
+     "p": "Can I send photos of fabric slips?",
+     "r": "Yes, the expense is logged from the photo."
+    }
+   ],
+   "cta": "Organize my workshop"
+  }
+ },
+ "voseo": {
+  "titulo": "Entregá a tiempo y cobrá cada tanda que sale de tu taller",
+  "dolores": [
+   {
+    "texto": "Entregaste las remeras hace semanas, las costureras ya cobraron y a vos no te llegó nada."
+   },
+   {},
+   {
+    "texto": "Hilo, elástico, cierres: comprás todo el tiempo y no sabés cuánto te costó cada encargo."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Mirá lo pendiente y lo vencido. Te avisa a vos; vos reclamás."
+   },
+   {
+    "ejemplo": {
+     "persona": "Agendame la entrega de las camisas de Leo el martes"
+    }
+   },
+   {},
+   {
+    "texto": "Anotá cada compra con un mensaje o la foto del comprobante.",
+    "ejemplo": {
+     "persona": "Anotá la compra de cierres y elástico"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé el recibo del pago de Marta"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame los gastos del mes"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "p": "¿Llevá los cortes y talles de producción?"
+   },
+   {
+    "r": "No. Te recuerda a vos y vos le avisás."
+   },
+   {
+    "r": "Sí, se anotá el gasto desde la foto del comprobante."
+   }
+  ]
+ }
+}

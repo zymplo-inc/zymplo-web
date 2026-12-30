@@ -1,0 +1,402 @@
+{
+ "id": "reparto-a-domicilio",
+ "textos": {
+  "es": {
+   "persona": "Repartidor o repartidora a domicilio",
+   "titulo": "Cada entrega anotada, cada cobro a la vista",
+   "bajada": "Para quien lleva pedidos puerta a puerta: sabes qué tienes que entregar, quién te debe y cuánto entró, sin papelitos en el bolsillo.",
+   "dolores": [
+    {
+     "titulo": "El pedido se pierde en el chat",
+     "texto": "Llega un mensaje mientras manejas, sigues de largo y esa entrega queda enterrada entre otros."
+    },
+    {
+     "titulo": "Cobras en la puerta y luego no cuadra",
+     "texto": "Uno paga, otro dice que transfiere y al final del día no sabes qué falta."
+    },
+    {
+     "titulo": "La nafta y el arreglo comen la ganancia",
+     "texto": "Los gastos se pagan al paso y nadie los suma, así que no sabes si la vuelta rindió."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "La vuelta del día en tu agenda",
+     "texto": "Dicta la entrega y queda con hora y dirección en tu agenda, con un recordatorio para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota: mañana a las diez, pedido de la señora Marta en calle Belgrano.",
+      "zymplo": "Anotado para mañana a las diez: pedido de Marta, calle Belgrano. Te aviso antes de salir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién quedó debiendo",
+     "texto": "Lo que se entregó sin cobrar queda a la vista y puedes mandar tú el mensaje de cobro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe de esta semana?",
+      "zymplo": "Te deben Marta y el kiosco de la esquina. ¿Preparo el mensaje de cobro para que lo mandes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Pedidos que entran a una bandeja compartida",
+     "texto": "Si reparten varios, los mensajes de los clientes llegan a un mismo lugar y se anota quién lo toma.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Entró un pedido de Pablo, lo tomo yo.",
+      "zymplo": "Listo, el pedido de Pablo quedó contigo y con una nota para el resto del equipo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente con sus datos",
+     "texto": "Dirección, teléfono y lo que suele pedir, a mano antes de salir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué sé de Marta?",
+      "zymplo": "Marta, calle Belgrano. Suele pedir los viernes y prefiere que toques el timbre de arriba."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entró y lo que salió",
+     "texto": "Cobros y gastos en un mismo lugar; desde una foto del ticket de nafta queda anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando la foto del ticket de combustible.",
+      "zymplo": "Leí el ticket. Lo anoto como gasto de combustible de hoy. ¿Está bien?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Estado de cada entrega, en camino",
+     "texto": "En camino: marcar salió, entregado o no estaba, y verlo de un vistazo.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "El pedido de Marta ya salió.",
+      "zymplo": "Marqué el pedido de Marta como en la calle. Cuando vuelvas, me dices si se entregó."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Orden de la vuelta en el mapa",
+     "texto": "En camino: ordenar las paradas para no cruzar la ciudad dos veces."
+    },
+    {
+     "titulo": "Pedidos desde un enlace",
+     "texto": "En camino: el cliente arma su pedido solo y te llega completo."
+    },
+    {
+     "titulo": "Saber por dónde va el reparto",
+     "texto": "En camino: ver la posición de cada repartidor."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve si trabajo solo con una moto?",
+     "r": "Sí. Hablas por WhatsApp, anotas entregas, cobros y gastos, y después miras el mes en la app."
+    },
+    {
+     "p": "¿Los clientes ven dónde voy?",
+     "r": "No. El seguimiento en mapa todavía no está; hoy organizas tus entregas y cobros."
+    },
+    {
+     "p": "¿Zymplo le reclama la plata al cliente?",
+     "r": "No le escribe solo. Te avisa a ti y tú mandas el mensaje de cobro cuando quieras."
+    }
+   ],
+   "cta": "Anotar mi primera entrega"
+  },
+  "pt": {
+   "persona": "Entregador ou entregadora",
+   "titulo": "Toda entrega anotada e todo recebimento à vista",
+   "bajada": "Pra quem leva pedido de porta em porta: você sabe o que entregar, quem ainda deve e quanto entrou, sem papelzinho no bolso.",
+   "dolores": [
+    {
+     "titulo": "O pedido some no meio do chat",
+     "texto": "A mensagem chega com você na rua e aquela entrega fica enterrada no meio de outras."
+    },
+    {
+     "titulo": "Cobra na porta e depois não fecha",
+     "texto": "Um paga, outro diz que vai transferir, e no fim do dia ninguém sabe o que falta."
+    },
+    {
+     "titulo": "Gasolina e conserto comem o lucro",
+     "texto": "Os gastos saem no caminho e ninguém soma, aí não dá pra saber se o dia rendeu."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "A rota do dia na sua agenda",
+     "texto": "Fale a entrega e ela fica com hora e endereço na sua agenda, com lembrete pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota: amanhã às dez, pedido da dona Marta na rua Belgrano.",
+      "zymplo": "Anotado pra amanhã às dez: pedido da Marta, rua Belgrano. Te aviso antes de sair."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem ficou devendo",
+     "texto": "O que foi entregue sem pagar fica à vista e você manda a cobrança quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá me devendo essa semana?",
+      "zymplo": "Marta e o mercadinho da esquina. Preparo a mensagem de cobrança pra você mandar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Pedidos numa caixa só",
+     "texto": "Se vocês são mais de um, as mensagens dos clientes chegam no mesmo lugar e fica marcado quem pegou.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Chegou pedido do Paulo, deixa comigo.",
+      "zymplo": "Pronto, o pedido do Paulo ficou com você e com uma nota pro resto da turma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente com seus dados",
+     "texto": "Endereço, contato e o que costuma pedir, na mão antes de sair.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que eu sei da Marta?",
+      "zymplo": "Marta, rua Belgrano. Costuma pedir às sextas e prefere o interfone de cima."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que entrou e o que saiu",
+     "texto": "Recebimentos e gastos juntos; a partir da foto do cupom do posto, o gasto já fica anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tô mandando a foto do cupom do combustível.",
+      "zymplo": "Li o cupom. Anoto como gasto de combustível de hoje. Pode ser?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Status de cada entrega, em breve",
+     "texto": "Em breve: marcar saiu, entregue ou ninguém em casa, e ver tudo de uma vez.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "O pedido da Marta já saiu.",
+      "zymplo": "Marquei o pedido da Marta como na rua. Quando voltar, me conta se entregou."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ordem da rota no mapa",
+     "texto": "Em breve: organizar as paradas pra não atravessar a cidade duas vezes."
+    },
+    {
+     "titulo": "Pedido por um link",
+     "texto": "Em breve: o cliente monta o pedido sozinho e ele chega completo pra você."
+    },
+    {
+     "titulo": "Saber onde está a entrega",
+     "texto": "Em breve: ver a posição de cada entregador."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra quem trabalha sozinho de moto?",
+     "r": "Serve. Você fala pelo WhatsApp, anota entregas, recebimentos e gastos, e depois olha o mês no app."
+    },
+    {
+     "p": "O cliente vê onde eu tô?",
+     "r": "Não. Acompanhar no mapa ainda não existe; hoje você organiza entregas e cobranças."
+    },
+    {
+     "p": "O Zymplo cobra o cliente sozinho?",
+     "r": "Não. Ele avisa você, e você manda a cobrança quando quiser."
+    }
+   ],
+   "cta": "Anotar minha primeira entrega"
+  },
+  "en": {
+   "persona": "Home delivery rider",
+   "titulo": "Every drop-off noted, every payment in sight",
+   "bajada": "For people who carry orders door to door: know what to deliver, who still owes you and what came in, with no scraps of paper.",
+   "dolores": [
+    {
+     "titulo": "The order gets buried in chat",
+     "texto": "A message lands while you are riding and that delivery sinks under everything else."
+    },
+    {
+     "titulo": "Cash at the door, mismatch at night",
+     "texto": "One pays, another says they will transfer, and by evening you cannot tell what is missing."
+    },
+    {
+     "titulo": "Fuel and repairs eat the margin",
+     "texto": "Costs are paid on the go and never added up, so you do not know if the round paid off."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Your day round in your calendar",
+     "texto": "Say the delivery out loud and it is saved with time and address, with a reminder for you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note this: tomorrow at ten, Mrs. Marta, Belgrano Street.",
+      "zymplo": "Saved for tomorrow at ten: Marta, Belgrano Street. I will remind you before you leave."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who still owes you",
+     "texto": "Anything dropped off unpaid stays visible, and you send the payment message when you want.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me this week?",
+      "zymplo": "Marta and the corner shop. Shall I draft the payment message for you to send?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Orders in one shared inbox",
+     "texto": "If several of you deliver, customer messages land in one place and it shows who took each one.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Paul just ordered, I will take it.",
+      "zymplo": "Done, Paul’s order is yours, with a note for the rest of the team."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Each customer with their details",
+     "texto": "Address, contact and usual order, at hand before you set off.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I know about Marta?",
+      "zymplo": "Marta, Belgrano Street. Usually orders on Fridays and prefers the top doorbell."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and money out",
+     "texto": "Payments and costs together; snap the fuel receipt and it is noted.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sending you a photo of the fuel receipt.",
+      "zymplo": "I read it. Shall I log it as today’s fuel cost?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Status for each drop-off, coming",
+     "texto": "Coming: mark it sent, delivered or nobody home, and see it all at a glance.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Marta’s order is on its way.",
+      "zymplo": "Marked Marta’s order as out. Tell me when it is delivered."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stops ordered on a map",
+     "texto": "Coming: put stops in order so you do not cross town twice."
+    },
+    {
+     "titulo": "Orders from a link",
+     "texto": "Coming: customers build their own order and it reaches you complete."
+    },
+    {
+     "titulo": "Know where deliveries are",
+     "texto": "Coming: see where each driver is."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Is it useful if I work alone on a motorbike?",
+     "r": "Yes. You talk on WhatsApp to note deliveries, payments and costs, then check the month in the app."
+    },
+    {
+     "p": "Can customers see where I am?",
+     "r": "No. Map tracking is not there yet; today you organise deliveries and payments."
+    },
+    {
+     "p": "Does Zymplo chase customers for money?",
+     "r": "It does not message them on its own. It alerts you, and you send the message."
+    }
+   ],
+   "cta": "Note my first delivery"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien lleva pedidos puerta a puerta: sabés qué tenés que entregar, quién te debe y cuánto entró, sin papelitos en el bolsillo.",
+  "dolores": [
+   {
+    "texto": "Llega un mensaje mientras manejás, seguís de largo y esa entrega queda enterrada entre otros."
+   },
+   {
+    "titulo": "Cobrás en la puerta y luego no cuadra",
+    "texto": "Uno paga, otro dice que transfiere y al final del día no sabés qué falta."
+   },
+   {
+    "texto": "Los gastos se pagan al paso y nadie los suma, así que no sabés si la vuelta rindió."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Dictá la entrega y queda con hora y dirección en tu agenda, con un recordatorio para vos.",
+    "ejemplo": {
+     "persona": "Anotá: mañana a las diez, pedido de la señora Marta en calle Belgrano."
+    }
+   },
+   {
+    "texto": "Lo que se entregó sin cobrar queda a la vista y podés mandar vos el mensaje de cobro."
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Listo, el pedido de Pablo quedó con vos y con una nota para el resto del equipo."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "Marqué el pedido de Marta como en la calle. Cuando vuelvas, me decís si se entregó."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Sí. Hablás por WhatsApp, anotás entregas, cobros y gastos, y después mirás el mes en la app."
+   },
+   {
+    "r": "No. El seguimiento en mapa todavía no está; hoy organizás tus entregas y cobros."
+   },
+   {
+    "r": "No le escribe solo. Te avisa a vos y vos mandás el mensaje de cobro cuando quieras."
+   }
+  ]
+ }
+}

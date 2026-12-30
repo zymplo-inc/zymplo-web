@@ -1,0 +1,396 @@
+{
+ "id": "lubricentro",
+ "textos": {
+  "es": {
+   "persona": "encargado de lubricentro",
+   "titulo": "Cambios de aceite que no se te pasan, auto por auto",
+   "bajada": "Para lubricentros: avisos para el próximo cambio, ventas de aceite y filtros anotadas y lo que entró en el mes a la vista.",
+   "dolores": [
+    {
+     "titulo": "El cliente se fue a otro lado",
+     "texto": "Le tocaba cambio hace rato y nadie lo llamó."
+    },
+    {
+     "titulo": "Qué aceite usó",
+     "texto": "Vuelve y no sabes si le pusiste mineral o sintético."
+    },
+    {
+     "titulo": "Bidones que no cuadran",
+     "texto": "Se venden litros sueltos y filtros sin anotar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "El próximo cambio, en tu teléfono",
+     "texto": "Zymplo te avisa a ti para que llames a tiempo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame en seis meses llamar a Rubén por el cambio de aceite.",
+      "zymplo": "En seis meses te aviso que llames a Rubén."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo registrado de cada cliente",
+     "texto": "Revisa cobros y compromisos, incluido lo que anotaste del aceite.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo de Rubén?",
+      "zymplo": "Cambio de aceite sintético y filtro, cobrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Aceite y filtros vendidos",
+     "texto": "Cada venta queda como ingreso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí un cambio completo con filtro de aire.",
+      "zymplo": "Anotado como ingreso: cambio completo y filtro de aire."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para flotas",
+     "texto": "Emite tu factura o nota según tu país, desde el chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la factura del cambio para Transportes Sosa.",
+      "zymplo": "Preparada con los datos de Sosa. ¿La confirmas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto dejó el mes",
+     "texto": "Registra compras y gastos y pregunta lo que entró.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "El resumen del mes está listo; el detalle de entradas y salidas está en la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock de litros y filtros, en camino",
+     "texto": "Pronto vas a saber qué aceite y qué filtro se está acabando.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Quedan filtros para la camioneta de Sosa?",
+      "zymplo": "Todavía no llevo stock; está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Mostrador de aceites",
+     "texto": "En camino: vender en mostrador con el detalle de cada producto."
+    },
+    {
+     "titulo": "Cotizar el service",
+     "texto": "En camino: presupuesto del service completo."
+    },
+    {
+     "titulo": "Orden de cada service",
+     "texto": "En camino: qué se hizo en cada vehículo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula solo cuándo toca el cambio?",
+     "r": "No. Tú le dices en cuánto tiempo avisarte y lo hace."
+    },
+    {
+     "p": "¿El aviso le llega al cliente?",
+     "r": "No, te llega a ti para que lo llames."
+    },
+    {
+     "p": "¿Puedo exportar lo que anoté?",
+     "r": "Sí, desde la app puedes exportar tus datos."
+    }
+   ],
+   "cta": "Anotar mis cambios de aceite"
+  },
+  "pt": {
+   "persona": "responsável pela troca de óleo",
+   "titulo": "Troca de óleo que não passa batida, carro por carro",
+   "bajada": "Para quem faz troca de óleo: lembre quem está perto da próxima, anote óleo e filtro vendidos e saiba o que entrou no mês.",
+   "dolores": [
+    {
+     "titulo": "Cliente foi pra concorrência",
+     "texto": "Já tava na hora da troca e ninguém ligou."
+    },
+    {
+     "titulo": "Que óleo foi mesmo?",
+     "texto": "Ele volta e você não sabe se colocou mineral ou sintético."
+    },
+    {
+     "titulo": "Tambor que não bate",
+     "texto": "Sai litro solto e filtro sem anotar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "A próxima troca no seu celular",
+     "texto": "O Zymplo te avisa pra ligar na hora certa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra daqui seis meses de ligar pro Rubens sobre o óleo.",
+      "zymplo": "Daqui seis meses eu te aviso pra ligar pro Rubens."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O registrado de cada cliente",
+     "texto": "Veja cobranças e compromissos, com o que você anotou do óleo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que eu tenho do Rubens?",
+      "zymplo": "Troca de óleo sintético e filtro, paga."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Óleo e filtro vendidos",
+     "texto": "Cada venda entra como receita.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi uma troca completa com filtro de ar.",
+      "zymplo": "Anotado como entrada: troca completa e filtro de ar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pra frota",
+     "texto": "Emita sua nota dependendo do seu país, pelo chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota da troca pra Transportes Souza.",
+      "zymplo": "Preparei com os dados da Souza. Confirma?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto o mês deixou",
+     "texto": "Registre compras e gastos e pergunte o que entrou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou esse mês?",
+      "zymplo": "O resumo do mês está pronto; o detalhe de entradas e saídas fica no app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque de óleo e filtro, em breve",
+     "texto": "Em breve você vai saber que óleo e filtro estão acabando.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Tem filtro pra caminhonete da Souza?",
+      "zymplo": "Ainda não controlo estoque; está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Balcão de óleo",
+     "texto": "Em breve: vender no balcão com cada produto detalhado."
+    },
+    {
+     "titulo": "Orçar a revisão",
+     "texto": "Em breve: orçamento da revisão completa."
+    },
+    {
+     "titulo": "Ordem de cada serviço",
+     "texto": "Em breve: o que foi feito em cada veículo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele calcula sozinho quando é a troca?",
+     "r": "Não. Você diz em quanto tempo quer o aviso."
+    },
+    {
+     "p": "O aviso vai pro cliente?",
+     "r": "Não, vem pra você ligar."
+    },
+    {
+     "p": "Posso exportar o que anotei?",
+     "r": "Pode, pelo app você exporta seus dados."
+    }
+   ],
+   "cta": "Anotar minhas trocas de óleo"
+  },
+  "en": {
+   "persona": "oil change attendant",
+   "titulo": "Oil changes that don't slip through, car by car",
+   "bajada": "For quick lube shops: remember who's due next, log oil and filter sales and know what came in this month.",
+   "dolores": [
+    {
+     "titulo": "They went elsewhere",
+     "texto": "Their change was overdue and nobody called."
+    },
+    {
+     "titulo": "Which oil was it?",
+     "texto": "They come back and you can't tell if you used conventional or synthetic."
+    },
+    {
+     "titulo": "Drums that don't add up",
+     "texto": "Loose quarts and filters go out unrecorded."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "The next change on your phone",
+     "texto": "Zymplo reminds you so you can call on time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me in six months to call Ruben about his oil.",
+      "zymplo": "In six months I'll remind you to call Ruben."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What's logged per customer",
+     "texto": "See charges and appointments, including your oil notes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Ruben?",
+      "zymplo": "Synthetic oil change and filter, paid."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Oil and filters sold",
+     "texto": "Each sale goes in as income.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sold a full change with an air filter.",
+      "zymplo": "Logged as income: full change and air filter."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices for fleets",
+     "texto": "Issue your invoice from chat, where available in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the invoice for Sosa Transport.",
+      "zymplo": "Ready with Sosa's details. Confirm?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the month left",
+     "texto": "Log purchases and expenses, then ask what came in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What came in this month?",
+      "zymplo": "Your monthly summary is ready; money in and out is in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Oil and filter stock, coming soon",
+     "texto": "Soon you'll know which oil and filters are running low.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Any filters left for the Sosa truck?",
+      "zymplo": "I don't track stock yet; it's on the way."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Oil counter",
+     "texto": "Coming soon: counter sales with each product listed."
+    },
+    {
+     "titulo": "Service quotes",
+     "texto": "Coming soon: quote a full service."
+    },
+    {
+     "titulo": "Service orders",
+     "texto": "Coming soon: what was done on each vehicle."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it figure out when a change is due?",
+     "r": "No. You tell it how long to wait before reminding you."
+    },
+    {
+     "p": "Does the customer get the reminder?",
+     "r": "No, you do, so you can call."
+    },
+    {
+     "p": "Can I export what I logged?",
+     "r": "Yes, you can export your data from the app."
+    }
+   ],
+   "cta": "Log my oil changes"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Vuelve y no sabés si le pusiste mineral o sintético."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Zymplo te avisa a vos para que llames a tiempo.",
+    "ejemplo": {
+     "persona": "Recordame en seis meses llamar a Rubén por el cambio de aceite."
+    }
+   },
+   {
+    "texto": "Revisá cobros y compromisos, incluido lo que anotaste del aceite."
+   },
+   {},
+   {
+    "texto": "Emití tu factura o nota según tu país, desde el chat.",
+    "ejemplo": {
+     "persona": "Hacé la factura del cambio para Transportes Sosa.",
+     "zymplo": "Preparada con los datos de Sosa. ¿La confirmás?"
+    }
+   },
+   {
+    "texto": "Registrá compras y gastos y preguntá lo que entró."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Vos le decís en cuánto tiempo avisarte y lo hace."
+   },
+   {
+    "r": "No, te llega a vos para que lo llames."
+   },
+   {
+    "r": "Sí, desde la app podés exportar tus datos."
+   }
+  ]
+ }
+}

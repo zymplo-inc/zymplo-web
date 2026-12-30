@@ -1,0 +1,427 @@
+{
+ "id": "elaboracion-de-jabones-cosmeticos-y-limpieza",
+ "textos": {
+  "es": {
+   "persona": "Artesano o artesana de jabones y cosméticos",
+   "titulo": "De la materia prima al frasco vendido, sin perder la cuenta",
+   "bajada": "Para quien fabrica jabones, cosméticos o productos de limpieza: insumos anotados, pedidos a revendedoras y cobros pendientes a la vista.",
+   "dolores": [
+    {
+     "titulo": "No sabes cuánto costó la tanda",
+     "texto": "Aceites, esencias y envases se compran en momentos distintos y el precio se pone a ojo."
+    },
+    {
+     "titulo": "Jabones curando sin fecha",
+     "texto": "Cada tanda espera su tiempo y se olvida cuándo salía a la venta."
+    },
+    {
+     "titulo": "Revendedoras que pagan después",
+     "texto": "Se entrega a consignación de palabra y cuesta saber quién debe."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Insumos comprados con fecha",
+     "texto": "Registra aceites, sosa, esencias y envases.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Compré aceite de coco y frascos de vidrio.",
+      "zymplo": "Anotada la compra de aceite de coco y frascos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores a mano",
+     "texto": "Quién vende cada insumo y lo que le debes.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Quién me vende las esencias?",
+      "zymplo": "La casa Jazmín. Su contacto está guardado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Ventas por tienda y feria",
+     "texto": "Cada venta registrada en ZyBiz.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Vendí veinte jabones en la feria.",
+      "zymplo": "Registrada la venta de veinte jabones."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Revendedoras y clientes",
+     "texto": "Ficha con lo que piden y cómo pagan.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda que Rocío revende los sábados.",
+      "zymplo": "Anotado en la ficha de Rocío."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cuentas pendientes",
+     "texto": "Quién debe, con mensaje que mandas tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe de la última entrega?",
+      "zymplo": "Te debe Rocío. ¿Preparo el mensaje de cobro?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de curado",
+     "texto": "Un recordatorio para ti en la fecha de cada tanda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame que los jabones de avena están listos en un mes.",
+      "zymplo": "Te aviso en un mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fórmulas y etiquetas guardadas",
+     "texto": "Fotos de tus hojas de receta y diseños.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la foto de la fórmula del jabón de avena.",
+      "zymplo": "Guardada en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Existencias de insumos, en camino",
+     "texto": "En camino: saber qué falta antes de producir.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuánto aceite me queda?",
+      "zymplo": "El control de existencias está en camino. Puedo mostrarte tu última compra."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "¿Calcula el costo de mi producto?",
+     "r": "No. Ves tus compras y ventas; el costo por unidad todavía no se calcula."
+    },
+    {
+     "p": "¿Cumple los registros sanitarios?",
+     "r": "No hace trámites de salud. Guarda tus papeles como documentos."
+    },
+    {
+     "p": "¿Sirve si vendo sólo en ferias?",
+     "r": "Sí. Anota ventas con un audio y anota lo que te deben."
+    }
+   ],
+   "cta": "Ordenar mi taller"
+  },
+  "pt": {
+   "persona": "Saboeira, artesão de cosméticos ou de limpeza",
+   "titulo": "Da matéria-prima ao pote vendido, sem perder a conta",
+   "bajada": "Pra quem faz sabonete, cosmético ou limpeza: insumo anotado, pedido de revendedora e pagamento pendente à vista.",
+   "dolores": [
+    {
+     "titulo": "Não sabe quanto custou o lote",
+     "texto": "Óleo, essência e embalagem são comprados em datas diferentes e o preço sai no chute."
+    },
+    {
+     "titulo": "Sabonete curando sem data",
+     "texto": "Cada lote espera o tempo dele e a data de vender é esquecida."
+    },
+    {
+     "titulo": "Revendedora que paga depois",
+     "texto": "Sai na palavra e fica difícil saber quem deve."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Insumo comprado com data",
+     "texto": "Registre óleo, soda, essência e embalagem.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Comprei óleo de coco e potes de vidro.",
+      "zymplo": "Compra de óleo de coco e potes anotada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores na mão",
+     "texto": "Quem vende cada insumo e o que você deve.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quem me vende essência?",
+      "zymplo": "A loja Jasmim. O contato tá salvo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Venda de feira e loja",
+     "texto": "Cada venda registrada no ZyBiz.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Vendi vinte sabonetes na feira.",
+      "zymplo": "Venda de vinte sabonetes registrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Revendedoras e clientes",
+     "texto": "Ficha com o que pedem e como pagam.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda que a Rocio revende aos sábados.",
+      "zymplo": "Anotado na ficha da Rocio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Contas pendentes",
+     "texto": "Quem deve, com mensagem que você manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem me deve da última entrega?",
+      "zymplo": "A Rocio. Preparo a mensagem de cobrança?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de cura",
+     "texto": "Lembrete pra você na data de cada lote.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra que o sabonete de aveia fica pronto em um mês.",
+      "zymplo": "Te aviso daqui a um mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fórmulas e rótulos guardados",
+     "texto": "Fotos das suas receitas e artes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a foto da fórmula do sabonete de aveia.",
+      "zymplo": "Guardada nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque de insumo, em breve",
+     "texto": "Em breve: saber o que falta antes de produzir.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quanto óleo ainda tenho?",
+      "zymplo": "O controle de estoque está a caminho. Posso mostrar sua última compra."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Calcula o custo do produto?",
+     "r": "Não. Você vê compras e vendas; custo por unidade ainda não sai."
+    },
+    {
+     "p": "Faz registro sanitário?",
+     "r": "Não faz trâmite de saúde. Guarde seus papéis como documentos."
+    },
+    {
+     "p": "Serve se vendo só em feira?",
+     "r": "Serve. Anote a venda por áudio e anote o que te devem."
+    }
+   ],
+   "cta": "Organizar meu ateliê"
+  },
+  "en": {
+   "persona": "Soap, cosmetics or cleaning product maker",
+   "titulo": "From raw material to sold jar, with nothing uncounted",
+   "bajada": "For small makers of soap, cosmetics or cleaners: supplies noted, reseller orders and unpaid balances in sight.",
+   "dolores": [
+    {
+     "titulo": "No idea what a batch cost",
+     "texto": "Oils, fragrances and jars are bought at different times and prices are guessed."
+    },
+    {
+     "titulo": "Soap curing without a date",
+     "texto": "Each batch waits its time and you forget when it could be sold."
+    },
+    {
+     "titulo": "Resellers who pay later",
+     "texto": "Stock goes out on trust and it is hard to know who owes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Supplies bought, dated",
+     "texto": "Record oils, lye, fragrances and packaging.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Bought coconut oil and glass jars.",
+      "zymplo": "Purchase of coconut oil and jars logged."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Suppliers at hand",
+     "texto": "Who sells each ingredient and what you owe them.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Who sells me the fragrances?",
+      "zymplo": "Jasmine House. Their contact is saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Market and shop sales",
+     "texto": "Every sale recorded in ZyBiz.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Sold twenty soaps at the market.",
+      "zymplo": "Sale of twenty soaps recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Resellers and customers",
+     "texto": "A record of what they order and how they pay.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Note that Rocio resells on Saturdays.",
+      "zymplo": "Saved on Rocio’s record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Open balances",
+     "texto": "Who owes, with a message you send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me from the last drop?",
+      "zymplo": "Rocio. Shall I draft the payment message?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Curing reminders",
+     "texto": "An alert to you on each batch date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me the oat soap is ready in a month.",
+      "zymplo": "I will remind you in a month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Formulas and labels kept",
+     "texto": "Photos of your recipe sheets and designs.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the photo of the oat soap formula.",
+      "zymplo": "Saved in your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Ingredient stock, coming",
+     "texto": "Coming: know what is missing before you make.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How much oil is left?",
+      "zymplo": "Stock control is coming. I can show your last purchase."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Does it work out product cost?",
+     "r": "No. You see purchases and sales; unit cost is not calculated yet."
+    },
+    {
+     "p": "Does it handle health registration?",
+     "r": "No health paperwork. Keep yours as documents."
+    },
+    {
+     "p": "Is it useful if I only sell at markets?",
+     "r": "Yes. Note sales by voice and note what you are owed."
+    }
+   ],
+   "cta": "Organise my workshop"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "titulo": "No sabés cuánto costó la tanda"
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Registrá aceites, sosa, esencias y envases."
+   },
+   {
+    "texto": "Quién vende cada insumo y lo que le debés."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá que Rocío revende los sábados."
+    }
+   },
+   {
+    "texto": "Quién debe, con mensaje que mandás vos."
+   },
+   {
+    "texto": "Un recordatorio para vos en la fecha de cada tanda.",
+    "ejemplo": {
+     "persona": "Recordame que los jabones de avena están listos en un mes."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá la foto de la fórmula del jabón de avena."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No hace trámites de salud. Guardá tus papeles como documentos."
+   },
+   {
+    "r": "Sí. Anotá ventas con un audio y anotá lo que te deben."
+   }
+  ]
+ }
+}

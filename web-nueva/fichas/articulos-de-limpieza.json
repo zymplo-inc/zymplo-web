@@ -1,0 +1,399 @@
+{
+ "id": "articulos-de-limpieza",
+ "textos": {
+  "es": {
+   "persona": "quien vende artículos de limpieza",
+   "titulo": "Que cada cliente que repone tenga su historia a mano",
+   "bajada": "Para quien vende productos de limpieza a casas y comercios: clientes, recibos y entregas, desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El mismo pedido, cada quincena",
+     "texto": "El bar vuelve por lavandina y detergente y tienes que hacer memoria de qué llevó."
+    },
+    {
+     "titulo": "Entregas sueltas por la zona",
+     "texto": "Bidones para uno, rollos para otro, y alguna entrega se pasa de día."
+    },
+    {
+     "titulo": "Lo que se vende suelto se esfuma",
+     "texto": "Fraccionas, cobras al momento y después cuesta saber cómo vino la semana."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente con su ficha",
+     "texto": "Buscas al comercio y ves sus cobros y trabajos anteriores.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame la ficha del bar La Esquina",
+      "zymplo": "Esta es la ficha del bar La Esquina, con sus cobros anteriores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo para compartir",
+     "texto": "Del cobro sale un recibo que mandas por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme el recibo del cobro de la peluquería de Vero",
+      "zymplo": "Aquí está el recibo. Compártelo cuando quieras."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas en tu agenda",
+     "texto": "Agendas la entrega y Zymplo te la recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame el martes los bidones para el gimnasio",
+      "zymplo": "Agendado. El martes te recuerdo los bidones del gimnasio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "La semana en claro",
+     "texto": "Resumen de lo que entró y salió.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo vino la semana?",
+      "zymplo": "Preparo el resumen de ingresos y gastos. El informe queda en la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "En camino: presupuestos",
+     "texto": "Vas a poder cotizarle a un consorcio desde el chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma presupuesto para el edificio Los Pinos",
+      "zymplo": "Cuando llegue esta función, te dejaré la cotización lista para compartir."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para comercios",
+     "texto": "Por WhatsApp, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El bar pide factura de la última compra",
+      "zymplo": "Vamos. Compruebo la disponibilidad en tu país y te pido los datos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: stock de bidones",
+     "texto": "Vas a poder saber qué producto se está acabando."
+    },
+    {
+     "titulo": "En camino: pedidos en línea",
+     "texto": "Tus clientes van a poder pedir su reposición solos."
+    },
+    {
+     "titulo": "En camino: catálogo web",
+     "texto": "Vas a poder compartir tus productos en un enlace."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Controla el stock?",
+     "r": "Todavía no. Está en camino."
+    },
+    {
+     "p": "¿Le avisa al cliente que le toca reponer?",
+     "r": "No. Puedes pedirle a Zymplo que te lo recuerde a ti y le escribes tú."
+    },
+    {
+     "p": "¿Toma pedidos de mis clientes?",
+     "r": "Hoy no. Los pedidos en línea están en camino."
+    }
+   ],
+   "cta": "Ordenar mis clientes"
+  },
+  "pt": {
+   "persona": "quem vende produtos de limpeza",
+   "titulo": "Cada cliente que repõe com a história na mão",
+   "bajada": "Pra quem vende produto de limpeza pra casa e comércio: clientes, recibos e entregas pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O mesmo pedido, toda quinzena",
+     "texto": "O bar volta por água sanitária e detergente e você puxa de memória o que ele levou."
+    },
+    {
+     "titulo": "Entregas espalhadas no bairro",
+     "texto": "Galão pra um, papel pra outro, e alguma entrega passa do dia."
+    },
+    {
+     "titulo": "O fracionado some",
+     "texto": "Você fraciona, recebe na hora e depois é difícil saber como foi a semana."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente com ficha",
+     "texto": "Você busca o comércio e vê recebimentos e trabalhos anteriores.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mostra a ficha do bar da Esquina",
+      "zymplo": "Essa é a ficha do bar da Esquina, com os recebimentos anteriores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo pra mandar",
+     "texto": "Do recebimento sai um recibo que você manda por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo do salão da Vera",
+      "zymplo": "Aqui está o recibo. É só compartilhar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas na agenda",
+     "texto": "Você agenda a entrega e o Zymplo te lembra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda terça os galões da academia",
+      "zymplo": "Agendado. Na terça eu te lembro dos galões da academia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "A semana às claras",
+     "texto": "Resumo do que entrou e saiu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como foi a semana?",
+      "zymplo": "Monto o resumo de entradas e gastos. O relatório fica no app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Chegando: orçamento",
+     "texto": "Você vai poder orçar pra um condomínio pelo chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta orçamento pro edifício Os Pinheiros",
+      "zymplo": "Quando essa função chegar, deixo o orçamento pronto pra mandar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pro comércio",
+     "texto": "Pelo WhatsApp, nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O bar pediu nota da última compra",
+      "zymplo": "Vamos. Vejo se está disponível no seu país e peço os dados."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: estoque de galões",
+     "texto": "Você vai poder saber o que está acabando."
+    },
+    {
+     "titulo": "Chegando: pedido online",
+     "texto": "Seu cliente vai poder pedir a reposição sozinho."
+    },
+    {
+     "titulo": "Chegando: catálogo web",
+     "texto": "Você vai poder mostrar seus produtos num link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele controla o estoque?",
+     "r": "Ainda não. Está chegando."
+    },
+    {
+     "p": "Ele avisa o cliente que está na hora de repor?",
+     "r": "Não. Ele pode te lembrar, e você manda a mensagem."
+    },
+    {
+     "p": "Ele recebe pedido dos meus clientes?",
+     "r": "Hoje não. Pedido online está chegando."
+    }
+   ],
+   "cta": "Organizar meus clientes"
+  },
+  "en": {
+   "persona": "cleaning supplies seller",
+   "titulo": "Every repeat buyer's history at your fingertips",
+   "bajada": "For people selling cleaning products to homes and shops: customers, receipts and deliveries, on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Same order, every two weeks",
+     "texto": "The bar comes back for bleach and detergent and you have to recall what it took."
+    },
+    {
+     "titulo": "Deliveries all over the area",
+     "texto": "Jugs for one, paper for another, and one delivery slips a day."
+    },
+    {
+     "titulo": "Refills vanish",
+     "texto": "You pour from bulk, get paid on the spot, and later it is hard to know how the week went."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "A card for each customer",
+     "texto": "Find the business and see past payments and jobs.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me the Corner Bar card",
+      "zymplo": "Here is the Corner Bar card with its past payments."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "A receipt to share",
+     "texto": "Each payment can become a receipt you send by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the receipt for Vera's salon payment",
+      "zymplo": "Here is the receipt. Share it whenever you like."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries in your calendar",
+     "texto": "Schedule a delivery and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule the gym jugs for Tuesday",
+      "zymplo": "Scheduled. On Tuesday I will remind you about the gym jugs."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The week made clear",
+     "texto": "A summary of money in and out.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did the week go?",
+      "zymplo": "Preparing income and expenses. The report stays in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Coming: quotes",
+     "texto": "You will be able to quote a building association from the chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build a quote for Pine Court building",
+      "zymplo": "When this arrives, I will leave the quote ready to share."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices for businesses",
+     "texto": "On WhatsApp, in countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The bar wants an invoice for its last purchase",
+      "zymplo": "Sure. I check availability in your country and ask for details."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: jug stock",
+     "texto": "You will be able to see what is running out."
+    },
+    {
+     "titulo": "Coming: online orders",
+     "texto": "Customers will be able to reorder on their own."
+    },
+    {
+     "titulo": "Coming: web catalog",
+     "texto": "You will be able to share your products with a link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track stock?",
+     "r": "Not yet. It is on the way."
+    },
+    {
+     "p": "Does it tell customers to reorder?",
+     "r": "No. It can remind you, and you write to them."
+    },
+    {
+     "p": "Does it take orders from my customers?",
+     "r": "Not today. Online orders are on the way."
+    }
+   ],
+   "cta": "Organize my customers"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "El bar vuelve por lavandina y detergente y tenés que hacer memoria de qué llevó."
+   },
+   {},
+   {
+    "texto": "Fraccionás, cobrás al momento y después cuesta saber cómo vino la semana."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Buscás al comercio y ves sus cobros y trabajos anteriores.",
+    "ejemplo": {
+     "persona": "Mostrame la ficha del bar La Esquina"
+    }
+   },
+   {
+    "texto": "Del cobro sale un recibo que mandás por WhatsApp o correo.",
+    "ejemplo": {
+     "persona": "Haceme el recibo del cobro de la peluquería de Vero",
+     "zymplo": "Aquí está el recibo. Compartilo cuando quieras."
+    }
+   },
+   {
+    "texto": "Agendás la entrega y Zymplo te la recuerda a vos.",
+    "ejemplo": {
+     "persona": "Agendame el martes los bidones para el gimnasio"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Armá presupuesto para el edificio Los Pinos"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Podés pedirle a Zymplo que te lo recuerde a vos y le escribís vos."
+   },
+   {}
+  ]
+ }
+}

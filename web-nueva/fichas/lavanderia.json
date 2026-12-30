@@ -1,0 +1,418 @@
+{
+ "id": "lavanderia",
+ "textos": {
+  "es": {
+   "persona": "lavandero o lavandera",
+   "titulo": "Sabe qué ropa hay que entregar hoy y quién falta pagar",
+   "bajada": "Para lavanderías de barrio: entregas, saldos, jabón y luz anotados por WhatsApp mientras las máquinas giran.",
+   "dolores": [
+    {
+     "titulo": "Bolsas parecidas, promesas distintas",
+     "texto": "A uno le dijiste hoy, a otro mañana. Con el mostrador lleno la promesa se mezcla."
+    },
+    {
+     "titulo": "Retiran y pagan después",
+     "texto": "El vecino de siempre lleva la ropa y dice que pasa luego. Al final del mes la lista es larga."
+    },
+    {
+     "titulo": "Gastos que se comen el día",
+     "texto": "Jabón, suavizante, luz, agua: si no los anotas, no sabes qué dejó el mes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto entró y cuánto se fue",
+     "texto": "Anota cobros y gastos por audio o foto y pregunta cómo va el mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "Te muestro lo que anotaste este mes: ingresos y gastos, separados por categoría."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de entregas",
+     "texto": "Zymplo te avisa a ti a la hora que pidas, para tener la ropa lista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame a las 5 que el acolchado de Lucía tiene que estar planchado",
+      "zymplo": "A las 5 te aviso: acolchado de Lucía planchado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo que quedó fiado",
+     "texto": "El saldo de cada cliente queda escrito y lo consultas en segundos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Julián se llevó las camisas y paga después",
+      "zymplo": "¿Anoto que Julián quedó debiendo el lavado de las camisas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Insumos registrados",
+     "texto": "Anota cada compra de jabón o bolsas apenas llega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Llegó el jabón en polvo y suavizante",
+      "zymplo": "Compra anotada: jabón en polvo y suavizante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo para quien lo pide",
+     "texto": "En la app armas el recibo de un cobro anotado y lo compartes con un enlace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo le doy recibo a Julián?",
+      "zymplo": "En la app puedes armarlo desde su cobro anotado y compartir el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Pronto, retiros y entregas a domicilio",
+     "texto": "Vas a poder seguir qué bolsa sale a domicilio y cuál se retira en el local.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué entregas a domicilio hay hoy?",
+      "zymplo": "Así se va a ver: la bolsa de Lucía sale a la tarde y la de Julián ya está lista para retirar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Pronto, caja del mostrador",
+     "texto": "Vas a poder cobrar en el mostrador y ver los movimientos del día juntos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cómo cerró la caja?",
+      "zymplo": "Así se va a ver: el cierre del día con cada prenda cobrada."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Control de insumos",
+     "texto": "Pronto vas a poder ver cuánto jabón y bolsas te quedan."
+    },
+    {
+     "titulo": "Turnos de quienes te ayudan",
+     "texto": "En camino: organizar quién plancha y quién atiende cada día."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo avisa al cliente que su ropa está lista?",
+     "r": "No. El aviso es para ti, y tú le escribes."
+    },
+    {
+     "p": "¿Se pueden poner etiquetas a las prendas?",
+     "r": "Hoy no. Lo que queda anotado son tus entregas, cobros y gastos."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribe por WhatsApp. No hace falta instalar nada para la primera consulta."
+    }
+   ],
+   "cta": "Ordenar mi lavandería por WhatsApp"
+  },
+  "pt": {
+   "persona": "dono ou dona de lavanderia",
+   "titulo": "Saiba qual roupa sai hoje e quem ainda não pagou",
+   "bajada": "Pra lavanderia de bairro: entregas, fiado, sabão e luz anotados pelo WhatsApp enquanto as máquinas rodam.",
+   "dolores": [
+    {
+     "titulo": "Sacolas iguais, prazos diferentes",
+     "texto": "Pra um você disse hoje, pra outro amanhã. Com o balcão cheio, o prazo se mistura."
+    },
+    {
+     "titulo": "Leva agora e paga depois",
+     "texto": "O vizinho de sempre leva a roupa e diz que passa depois. No fim do mês a lista está grande."
+    },
+    {
+     "titulo": "Gasto que come o dia",
+     "texto": "Sabão, amaciante, luz, água: sem anotar, você não sabe o que sobrou no mês."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto entrou e quanto saiu",
+     "texto": "Anote o que recebeu e gastou por áudio ou foto e pergunte como vai o mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou esse mês?",
+      "zymplo": "Te mostro o que você anotou no mês: entradas e gastos separados por categoria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de entrega",
+     "texto": "O Zymplo avisa você na hora que pedir, pra roupa estar pronta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra às 5 que o edredom da Luciana tem que estar passado",
+      "zymplo": "Às 5 eu te aviso: edredom da Luciana passado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O fiado anotado",
+     "texto": "O saldo de cada cliente fica escrito e você consulta rapidinho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Juliano levou as camisas e paga depois",
+      "zymplo": "Anoto que o Juliano ficou devendo a lavagem das camisas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Insumo registrado",
+     "texto": "Anote cada compra de sabão ou sacola assim que chega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Chegou sabão em pó e amaciante",
+      "zymplo": "Compra anotada: sabão em pó e amaciante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo pra quem pede",
+     "texto": "No app você monta o recibo de um pagamento anotado e compartilha o link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como dou recibo pro Juliano?",
+      "zymplo": "No app você monta a partir do pagamento anotado e compartilha o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Em breve, coleta e entrega em casa",
+     "texto": "Você vai poder acompanhar qual sacola sai pra entrega e qual é retirada no balcão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que entregas tem hoje?",
+      "zymplo": "Vai aparecer assim: a sacola da Luciana sai à tarde e a do Juliano já está pronta pra retirar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Em breve, caixa do balcão",
+     "texto": "Você vai poder receber no balcão e ver os movimentos do dia juntos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Como fechou o caixa?",
+      "zymplo": "Vai aparecer assim: o fechamento do dia com cada peça recebida."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Controle de insumos",
+     "texto": "Em breve você vai poder ver quanto sabão e sacola ainda tem."
+    },
+    {
+     "titulo": "Escala de quem te ajuda",
+     "texto": "Em breve: organizar quem passa e quem atende cada dia."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo avisa o cliente que a roupa está pronta?",
+     "r": "Não. O aviso é pra você, e você manda a mensagem."
+    },
+    {
+     "p": "Dá pra etiquetar as peças?",
+     "r": "Hoje não. O que fica anotado são suas entregas, recebimentos e gastos."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Manda mensagem no WhatsApp. Não precisa instalar nada pra primeira consulta."
+    }
+   ],
+   "cta": "Organizar minha lavanderia no zap"
+  },
+  "en": {
+   "persona": "laundry owner",
+   "titulo": "Know which load is due today and who hasn't paid",
+   "bajada": "For neighborhood laundries: due dates, tabs, soap and power noted on WhatsApp while the machines keep spinning.",
+   "dolores": [
+    {
+     "titulo": "Look-alike bags, different deadlines",
+     "texto": "One was promised today, another tomorrow. With a full counter the promises blur."
+    },
+    {
+     "titulo": "Take now, pay later",
+     "texto": "The regular from next door picks up and says they'll settle up. By month's end the list is long."
+    },
+    {
+     "titulo": "Costs that eat the day",
+     "texto": "Soap, softener, power, water: unless you note them, you don't know what the month left."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "What came in and what went out",
+     "texto": "Log takings and costs by voice or photo and ask how the month is going.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in this month?",
+      "zymplo": "Here's what you logged this month: income and expenses by category."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Deadline nudges",
+     "texto": "Zymplo reminds you at the time you choose, so the load is ready.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me at 5 that Lucy's duvet must be pressed",
+      "zymplo": "At 5 I'll remind you: Lucy's duvet pressed."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Tabs written down",
+     "texto": "Each customer's balance is saved and quick to check.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Julian took his shirts and will pay later",
+      "zymplo": "Shall I record that Julian owes for washing the shirts?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Supplies recorded",
+     "texto": "Note each soap or bag purchase as it arrives.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Powder soap and softener arrived",
+      "zymplo": "Purchase saved: powder soap and softener."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "A receipt for whoever asks",
+     "texto": "In the app, build a receipt for a logged payment and share it by link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How do I give Julian a receipt?",
+      "zymplo": "In the app, create it from his logged payment and share the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Coming soon, pickups and drop-offs",
+     "texto": "You'll be able to follow which bag goes out for delivery and which waits at the counter.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What deliveries are due today?",
+      "zymplo": "Here's how it will look: Lucy's bag goes out this afternoon and Julian's is ready for pickup."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Coming soon, counter checkout",
+     "texto": "You'll be able to take payment at the counter and see the day's movements together.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How did the till close?",
+      "zymplo": "Here's how it will look: the day's close with every item paid."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Supply tracking",
+     "texto": "Soon you'll be able to see how much soap and how many bags are left."
+    },
+    {
+     "titulo": "Shifts for your helpers",
+     "texto": "Coming soon: plan who presses and who serves each day."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo tell customers their clothes are ready?",
+     "r": "No. The nudge is for you, and you send the message."
+    },
+    {
+     "p": "Can I tag garments?",
+     "r": "Not today. What gets saved is your deadlines, payments and costs."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Message on WhatsApp. Nothing to install for your first question."
+    }
+   ],
+   "cta": "Organize my laundry on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé qué ropa hay que entregar hoy y quién falta pagar",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Jabón, suavizante, luz, agua: si no los anotás, no sabés qué dejó el mes."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá cobros y gastos por audio o foto y preguntá cómo va el mes."
+   },
+   {
+    "texto": "Zymplo te avisa a vos a la hora que pidas, para tener la ropa lista.",
+    "ejemplo": {
+     "persona": "Recordame a las 5 que el acolchado de Lucía tiene que estar planchado"
+    }
+   },
+   {
+    "texto": "El saldo de cada cliente queda escrito y lo consultás en segundos."
+   },
+   {
+    "texto": "Anotá cada compra de jabón o bolsas apenas llega."
+   },
+   {
+    "texto": "En la app armás el recibo de un cobro anotado y lo compartís con un enlace.",
+    "ejemplo": {
+     "zymplo": "En la app podés armarlo desde su cobro anotado y compartir el enlace."
+    }
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. El aviso es para vos, y vos le escribís."
+   },
+   {},
+   {
+    "r": "Escribí por WhatsApp. No hace falta instalar nada para la primera consulta."
+   }
+  ]
+ }
+}

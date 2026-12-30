@@ -1,0 +1,399 @@
+{
+ "id": "lomiteria",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una lomitería",
+   "titulo": "Los lomitos de la noche, contados y cobrados",
+   "bajada": "Para quien tiene una lomitería: lo vendido, la carne y el pan quedan anotados por audio sin frenar la plancha.",
+   "dolores": [
+    {
+     "titulo": "Noche llena, cuentas vacías",
+     "texto": "Salen lomitos sin parar y al cierre nadie sabe cuánto se vendió."
+    },
+    {
+     "titulo": "La carne que sube",
+     "texto": "Compras seguido y no sientes cuánto te está comiendo la ganancia."
+    },
+    {
+     "titulo": "El \"a qué hora cierran\" eterno",
+     "texto": "Los mismos mensajes llegan mientras armas sándwiches y algunos quedan sin respuesta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Ventas por audio",
+     "texto": "Anota lo cobrado al cerrar y consulta las ventas cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota lo vendido esta noche, te digo el importe",
+      "zymplo": "Registrado. Puedes preguntarme cuánto va en la semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Saber si la noche rindió",
+     "texto": "Entradas contra gastos del mes. Antes de anotar un cobro, Zymplo te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo vamos este mes?",
+      "zymplo": "Te muestro lo que entró y lo que salió."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Carne, pan y aderezos",
+     "texto": "Cada compra desde una foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la boleta del pan",
+      "zymplo": "Guardada como compra de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Sin soltar la espátula",
+     "texto": "Todo se hace con audios cortos en WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota gas y servilletas que compré",
+      "zymplo": "Anotado. Dime los importes si no están en la foto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar por Pix o enlace",
+     "texto": "Según tu país y la cuenta conectada, para pedidos grandes o los que pagan antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepárame el cobro del pedido de Javi",
+      "zymplo": "Listo con el importe que me dijiste. Aquí está el enlace para él."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Zy respondiendo a tus clientes",
+     "texto": "En camino: que Zy conteste horarios y preguntas repetidas mientras cocinas.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Un cliente pregunta si hay opción sin carne",
+      "zymplo": "En camino: Zy le respondería con lo que tú le indiques."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "En camino: que armen su lomito y lo envíen desde un enlace."
+    },
+    {
+     "titulo": "Delivery",
+     "texto": "En camino: seguir cada pedido hasta la puerta."
+    },
+    {
+     "titulo": "Caja del local",
+     "texto": "En camino: cobrar y registrar en el mismo paso."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo les contesta a mis clientes hoy?",
+     "r": "Todavía no. Está en camino; hoy te ayuda a ti."
+    },
+    {
+     "p": "¿Tengo que anotar cada lomito?",
+     "r": "No hace falta. Muchos anotan el total del turno."
+    },
+    {
+     "p": "¿Funciona con el local lleno?",
+     "r": "Sí, con un audio corto cuando tengas un respiro."
+    }
+   ],
+   "cta": "Ordenar mi lomitería"
+  },
+  "pt": {
+   "persona": "quem tem uma lanchonete",
+   "titulo": "Os lanches da noite, contados e recebidos",
+   "bajada": "Pra quem tem lanchonete: o que vendeu, a carne e o pão ficam anotados por áudio sem parar a chapa.",
+   "dolores": [
+    {
+     "titulo": "Noite cheia, conta vazia",
+     "texto": "Sai lanche sem parar e no fechamento ninguém sabe quanto vendeu."
+    },
+    {
+     "titulo": "A carne que sobe",
+     "texto": "Você compra toda hora e não percebe quanto está comendo o lucro."
+    },
+    {
+     "titulo": "O \"que horas fecha\" sem fim",
+     "texto": "As mesmas mensagens chegam enquanto você monta lanche e algumas ficam sem resposta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Vendas por áudio",
+     "texto": "Anote o que entrou no fechamento e consulte as vendas quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o que vendeu hoje à noite, te falo o valor",
+      "zymplo": "Registrado. Pode perguntar quanto está na semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Saber se a noite rendeu",
+     "texto": "Entradas contra gastos do mês. Antes de anotar um recebimento, o Zymplo pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como tá esse mês?",
+      "zymplo": "Te mostro o que entrou e o que saiu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Carne, pão e molhos",
+     "texto": "Cada compra com uma foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota do pão",
+      "zymplo": "Guardei como compra de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Sem largar a espátula",
+     "texto": "Tudo em áudios curtos no WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota gás e guardanapo que comprei",
+      "zymplo": "Anotado. Me diz os valores se não aparecem na foto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar por Pix ou link",
+     "texto": "Conforme seu país e a conta conectada, pra pedido grande ou quem paga antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a cobrança do pedido do Jonas",
+      "zymplo": "Pronto, com o valor que você me disse. Segue o link pra ele."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Zy respondendo seus clientes",
+     "texto": "Em breve: a Zy responder horários e perguntas repetidas enquanto você cozinha.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Um cliente pergunta se tem opção sem carne",
+      "zymplo": "Em breve: a Zy responderia com o que você orientar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos online",
+     "texto": "Em breve: o cliente montar o lanche e enviar por um link."
+    },
+    {
+     "titulo": "Delivery",
+     "texto": "Em breve: acompanhar cada pedido até a porta."
+    },
+    {
+     "titulo": "Caixa da loja",
+     "texto": "Em breve: cobrar e registrar num passo só."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo responde meus clientes hoje?",
+     "r": "Ainda não. Está a caminho; hoje ele ajuda você."
+    },
+    {
+     "p": "Preciso anotar cada lanche?",
+     "r": "Não precisa. Muita gente anota o total do turno."
+    },
+    {
+     "p": "Funciona com a casa lotada?",
+     "r": "Sim, um áudio curto quando der uma folga."
+    }
+   ],
+   "cta": "Organizar minha lanchonete"
+  },
+  "en": {
+   "persona": "sandwich shop owner",
+   "titulo": "Tonight's sandwiches, counted and paid for",
+   "bajada": "For sandwich shop owners: sales, meat and bread get noted by voice without stopping the grill.",
+   "dolores": [
+    {
+     "titulo": "Busy night, empty numbers",
+     "texto": "Sandwiches fly out and at closing nobody knows how much sold."
+    },
+    {
+     "titulo": "Meat keeps rising",
+     "texto": "You buy often and do not feel how much it eats into your profit."
+    },
+    {
+     "titulo": "The endless \"when do you close\"",
+     "texto": "The same messages arrive while you build sandwiches and some go unanswered."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Sales by voice",
+     "texto": "Note takings at closing and look up sales anytime.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note tonight's sales, here is the amount",
+      "zymplo": "Recorded. Ask me how the week is going."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "See if the night paid",
+     "texto": "Income against expenses for the month. Zymplo asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How are we doing this month?",
+      "zymplo": "Here is what came in and went out."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Meat, bread and sauces",
+     "texto": "Each purchase from a photo of the receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the bread receipt",
+      "zymplo": "Saved as today's purchase."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Without dropping the spatula",
+     "texto": "Everything by short voice notes on WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note the gas and napkins I bought",
+      "zymplo": "Noted. Tell me the amounts if they are not in the photo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Get paid by Pix or link",
+     "texto": "Depending on your country and connected account, for big orders or prepayers.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up the payment request for Jake's order",
+      "zymplo": "Ready with the amount you told me. Here is the link for him."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Zy answering your customers",
+     "texto": "Coming soon: Zy handles hours and repeat questions while you cook.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "A customer asks for a meat-free option",
+      "zymplo": "Coming soon: Zy would answer with what you tell it."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online orders",
+     "texto": "Coming soon: customers build their sandwich and send it from a link."
+    },
+    {
+     "titulo": "Delivery",
+     "texto": "Coming soon: follow every order to the door."
+    },
+    {
+     "titulo": "Shop checkout",
+     "texto": "Coming soon: charge and record in one step."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo reply to my customers today?",
+     "r": "Not yet. It is coming; today it helps you."
+    },
+    {
+     "p": "Do I have to note every sandwich?",
+     "r": "No need. Many note the shift total."
+    },
+    {
+     "p": "Does it work when the place is packed?",
+     "r": "Yes, a short voice note when you catch a breath."
+    }
+   ],
+   "cta": "Get my sandwich shop in order"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Comprás seguido y no sentís cuánto te está comiendo la ganancia."
+   },
+   {
+    "texto": "Los mismos mensajes llegan mientras armás sándwiches y algunos quedan sin respuesta."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá lo cobrado al cerrar y consultá las ventas cuando quieras.",
+    "ejemplo": {
+     "persona": "Anotá lo vendido esta noche, te digo el importe",
+     "zymplo": "Registrado. Podés preguntarme cuánto va en la semana."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Anotá gas y servilletas que compré",
+     "zymplo": "Anotado. Decime los importes si no están en la foto."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Preparame el cobro del pedido de Javi"
+    }
+   },
+   {
+    "texto": "En camino: que Zy conteste horarios y preguntas repetidas mientras cocinás.",
+    "ejemplo": {
+     "zymplo": "En camino: Zy le respondería con lo que vos le indiques."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Está en camino; hoy te ayuda a vos."
+   },
+   {},
+   {}
+  ]
+ }
+}

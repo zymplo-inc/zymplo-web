@@ -1,0 +1,381 @@
+{
+ "id": "venta-de-motos",
+ "textos": {
+  "es": {
+   "persona": "vendedor de motos",
+   "titulo": "Consultas de motos, saldos pendientes y recibos en orden",
+   "bajada": "Para locales de motos con muchas consultas y ventas con saldo: registra interesados, atiende en equipo y sigue lo que falta cobrar.",
+   "dolores": [
+    {
+     "titulo": "Chats por todos lados",
+     "texto": "Las consultas llegan al teléfono de cada vendedor y nadie sabe quién respondió."
+    },
+    {
+     "titulo": "Saldos que se estiran",
+     "texto": "Vendiste la moto con parte pendiente y cuesta seguirla."
+    },
+    {
+     "titulo": "Recibos a mano",
+     "texto": "El cliente pide comprobante de lo que pagó y hay que escribirlo en un talonario."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interesados y de dónde vienen",
+     "texto": "Anota quién preguntó por cada modelo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Franco, pregunta por una moto de baja cilindrada, vino por un amigo.",
+      "zymplo": "Franco quedó como interesado, origen recomendación."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Una bandeja para el equipo",
+     "texto": "Junta las conversaciones de los canales conectados y repártelas con historial.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Quién atiende a Franco?",
+      "zymplo": "La conversación de Franco está asignada a Belén, con todo el historial."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo pendiente de cada venta",
+     "texto": "Anota lo que falta y recibe aviso cuando vence.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorena quedó debiendo parte de su moto, paga el veinte.",
+      "zymplo": "¿Anoto el cobro pendiente de Lorena para el veinte? Responde sí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo para compartir",
+     "texto": "En la app armas el recibo de un cobro anotado y lo mandas con su enlace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorena pagó, quiero su recibo.",
+      "zymplo": "Marcado como pagado. En la app puedes armar el recibo y compartirlo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes en números claros",
+     "texto": "En la app ves lo que entró y salió.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerró el mes?",
+      "zymplo": "El resumen de entradas y salidas está en la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Unidades disponibles, en camino",
+     "texto": "Pronto vas a saber qué modelos y colores quedan.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Queda la moto roja?",
+      "zymplo": "Aún no llevo stock: está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Servicio posventa",
+     "texto": "En camino: órdenes para las revisiones de las motos vendidas."
+    },
+    {
+     "titulo": "Cuentas al día",
+     "texto": "En camino: el mes ordenado para tu contador."
+    },
+    {
+     "titulo": "Catálogo de motos",
+     "texto": "En camino: mostrar modelos en la web."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Arma la financiación en cuotas?",
+     "r": "No. Anota lo pendiente; las cuotas automáticas no están."
+    },
+    {
+     "p": "¿Sirve para varios vendedores?",
+     "r": "La bandeja de ZyChat permite repartir conversaciones en equipo."
+    },
+    {
+     "p": "¿Los recibos se hacen por WhatsApp?",
+     "r": "Se arman en la app sobre un cobro anotado y se comparten."
+    }
+   ],
+   "cta": "Ordenar mi local de motos"
+  },
+  "pt": {
+   "persona": "vendedor de motos",
+   "titulo": "Interessados, saldos em aberto e recibos da loja de motos",
+   "bajada": "Para loja de moto com muito contato e venda com saldo: registre interessados, atenda em equipe e acompanhe o que falta receber.",
+   "dolores": [
+    {
+     "titulo": "Conversa em todo canto",
+     "texto": "Cada vendedor recebe no próprio celular e ninguém sabe quem respondeu."
+    },
+    {
+     "titulo": "Saldo que se arrasta",
+     "texto": "Vendeu a moto com parte pendente e é difícil acompanhar."
+    },
+    {
+     "titulo": "Recibo na mão",
+     "texto": "O cliente pede comprovante do que pagou e vai de talão."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interessados e de onde vêm",
+     "texto": "Anote quem perguntou por cada modelo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o Franco, quer uma moto de baixa cilindrada, indicação de amigo.",
+      "zymplo": "Franco salvo como interessado, origem indicação."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Uma caixa pra equipe",
+     "texto": "Junte as conversas dos canais conectados e distribua com histórico.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Quem tá atendendo o Franco?",
+      "zymplo": "A conversa do Franco está com a Bianca, com todo o histórico."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo de cada venda",
+     "texto": "Anote o que falta e receba aviso no vencimento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Lorena ficou devendo parte da moto, paga dia vinte.",
+      "zymplo": "Anoto a cobrança da Lorena pro dia vinte? Responde sim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo pra compartilhar",
+     "texto": "No app você monta o recibo de uma cobrança anotada e manda o link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Lorena pagou, quero o recibo dela.",
+      "zymplo": "Marcado como pago. No app você monta o recibo e compartilha."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês sem enrolação",
+     "texto": "No app você vê o que entrou e saiu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como fechou o mês?",
+      "zymplo": "O resumo de entradas e saídas está no app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Unidades disponíveis, em breve",
+     "texto": "Em breve você vai saber quais modelos e cores restam.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ainda tem a moto vermelha?",
+      "zymplo": "Ainda não controlo estoque: está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pós-venda",
+     "texto": "Em breve: ordens pra revisão das motos vendidas."
+    },
+    {
+     "titulo": "Contas em dia",
+     "texto": "Em breve: o mês organizado pro contador."
+    },
+    {
+     "titulo": "Catálogo de motos",
+     "texto": "Em breve: mostrar os modelos na web."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele faz o financiamento em parcelas?",
+     "r": "Não. Anota o que falta; parcela automática não tem."
+    },
+    {
+     "p": "Serve pra mais de um vendedor?",
+     "r": "A caixa do ZyChat permite dividir as conversas na equipe."
+    },
+    {
+     "p": "O recibo sai pelo WhatsApp?",
+     "r": "Ele é montado no app sobre uma cobrança anotada e depois compartilhado."
+    }
+   ],
+   "cta": "Organizar minha loja de motos"
+  },
+  "en": {
+   "persona": "motorcycle dealer",
+   "titulo": "Leads, open balances and receipts for your bike dealership",
+   "bajada": "For motorcycle stores with lots of inquiries and balance sales: log leads, answer as a team and track what's still unpaid.",
+   "dolores": [
+    {
+     "titulo": "Chats everywhere",
+     "texto": "Each salesperson gets messages on their own phone and nobody knows who replied."
+    },
+    {
+     "titulo": "Dragging balances",
+     "texto": "You sold a bike with money still owed and it's hard to follow."
+    },
+    {
+     "titulo": "Handwritten receipts",
+     "texto": "The customer wants proof of payment and out comes the receipt book."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Leads and their source",
+     "texto": "Note who asked about which model.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Frank, wants a small-displacement bike, a friend sent him.",
+      "zymplo": "Frank saved as a lead, source referral."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "One inbox for the team",
+     "texto": "Bring connected channels together and assign chats with history.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Who's handling Frank?",
+      "zymplo": "Frank's chat is assigned to Bella, with the full history."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balance on each sale",
+     "texto": "Log what's left and get alerted when it's due.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorena still owes part of her bike, pays on the twentieth.",
+      "zymplo": "Log Lorena's payment for the twentieth? Reply yes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Shareable receipts",
+     "texto": "In the app, build a receipt from a logged charge and send its link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorena paid, I want her receipt.",
+      "zymplo": "Marked as paid. In the app you can create the receipt and share it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The month, plainly",
+     "texto": "The app shows what came in and went out.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did the month close?",
+      "zymplo": "The money in and out summary is in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Units available, coming soon",
+     "texto": "Soon you'll know which models and colors are left.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Is the red bike still here?",
+      "zymplo": "I don't track stock yet: it's coming."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "After-sales service",
+     "texto": "Coming soon: orders for checkups on sold bikes."
+    },
+    {
+     "titulo": "Books up to date",
+     "texto": "Coming soon: your month organized for the accountant."
+    },
+    {
+     "titulo": "Motorcycle catalog",
+     "texto": "Coming soon: show models online."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it run installment financing?",
+     "r": "No. It records what's owed; automatic installments aren't available."
+    },
+    {
+     "p": "Does it work with several salespeople?",
+     "r": "The ZyChat inbox lets you split chats across the team."
+    },
+    {
+     "p": "Can receipts be done on WhatsApp?",
+     "r": "They're built in the app from a logged charge, then shared."
+    }
+   ],
+   "cta": "Organize my motorcycle store"
+  }
+ },
+ "voseo": {
+  "bajada": "Para locales de motos con muchas consultas y ventas con saldo: registrá interesados, atendé en equipo y seguí lo que falta cobrar.",
+  "resuelve": [
+   {
+    "texto": "Anotá quién preguntó por cada modelo.",
+    "ejemplo": {
+     "persona": "Anotá a Franco, pregunta por una moto de baja cilindrada, vino por un amigo."
+    }
+   },
+   {
+    "texto": "Juntá las conversaciones de los canales conectados y repartilas con historial."
+   },
+   {
+    "texto": "Anotá lo que falta y recibí aviso cuando vence.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el cobro pendiente de Lorena para el veinte? Respondé sí."
+    }
+   },
+   {
+    "texto": "En la app armás el recibo de un cobro anotado y lo mandás con su enlace.",
+    "ejemplo": {
+     "zymplo": "Marcado como pagado. En la app podés armar el recibo y compartirlo."
+    }
+   },
+   {},
+   {}
+  ]
+ }
+}

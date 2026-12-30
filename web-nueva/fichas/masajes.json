@@ -1,0 +1,401 @@
+{
+ "id": "masajes",
+ "textos": {
+  "es": {
+   "persona": "Masajista",
+   "titulo": "Sesiones ordenadas para que tú te ocupes de las manos",
+   "bajada": "Para masajistas independientes: agenda con un audio, lo que cada cliente necesita cuidar y los paquetes cobrados sin confusiones.",
+   "dolores": [
+    {
+     "titulo": "No puedes contestar con las manos en aceite",
+     "texto": "Entran mensajes pidiendo turno en plena sesión y se contestan tarde."
+    },
+    {
+     "titulo": "Paquetes que se cuentan de memoria",
+     "texto": "Compraron varias sesiones y cuesta saber cuántas quedan."
+    },
+    {
+     "titulo": "El cuidado de cada cuerpo se olvida",
+     "texto": "Lesiones, presión preferida o zonas a evitar quedan sólo en tu cabeza."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Turnos dictados al terminar",
+     "texto": "Un audio y el turno queda en tu agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda a Paola el miércoles a las cuatro, descontracturante.",
+      "zymplo": "Anotado el miércoles a las cuatro: Paola, descontracturante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que hay que cuidar de cada persona",
+     "texto": "Notas de la última sesión en su historial.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tenía que cuidar con Paola?",
+      "zymplo": "La última vez anotaste molestia en el hombro izquierdo y presión suave."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso antes de salir a domicilio",
+     "texto": "Recordatorios para ti, con lo que hay que llevar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame llevar la camilla mañana a las tres.",
+      "zymplo": "Te aviso mañana a las tres."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro por adelantado con enlace",
+     "texto": "Según país y cuenta, envías el enlace de la sesión o del paquete.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz un enlace de pago para el paquete de Paola.",
+      "zymplo": "Listo. Mándaselo y te pregunto antes de darlo por cobrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto dejó la camilla",
+     "texto": "Entradas y gastos en aceites, toallas y traslado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "Te muestro lo cobrado y lo gastado del mes, con la meta si la pusiste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Que reserven solos, en camino",
+     "texto": "En camino: una página para que elijan horario libre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero que Paola reserve sin escribirme.",
+      "zymplo": "La reserva en línea viene en camino. Hoy tú me dictas y lo agendo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha de salud y contraindicaciones",
+     "texto": "En camino: registro ordenado de antecedentes antes de la primera sesión."
+    },
+    {
+     "titulo": "Premiar a quien vuelve",
+     "texto": "En camino: un reconocimiento para clientes frecuentes."
+    },
+    {
+     "titulo": "Opiniones de quienes se atienden",
+     "texto": "En camino: pedir y mostrar cómo les fue en la sesión."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Envía recordatorio al cliente?",
+     "r": "No. Te recuerda a ti; tú le escribes."
+    },
+    {
+     "p": "¿Descuenta las sesiones del paquete?",
+     "r": "No automáticamente. Puedes anotar las usadas en el historial del cliente."
+    },
+    {
+     "p": "¿Es privado lo que anoto?",
+     "r": "Es tu registro de trabajo. Anota sólo lo necesario y con permiso del cliente."
+    }
+   ],
+   "cta": "Agendar mi próxima sesión"
+  },
+  "pt": {
+   "persona": "Massoterapeuta",
+   "titulo": "Sessões em ordem pra você cuidar do toque",
+   "bajada": "Pra massagista autônomo: agenda por áudio, o que cada cliente precisa de cuidado e pacote cobrado sem confusão.",
+   "dolores": [
+    {
+     "titulo": "Com a mão no óleo não dá pra responder",
+     "texto": "Chega pedido de horário no meio da sessão e a resposta atrasa."
+    },
+    {
+     "titulo": "Pacote contado de cabeça",
+     "texto": "Compraram várias sessões e é difícil saber quantas faltam."
+    },
+    {
+     "titulo": "O cuidado de cada corpo escapa",
+     "texto": "Lesão, pressão preferida ou região sensível ficam só na sua memória."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Horário ditado no fim",
+     "texto": "Um áudio e o horário fica na sua agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda a Paola quarta às quatro, massagem relaxante.",
+      "zymplo": "Anotado quarta às quatro: Paola, relaxante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que cuidar em cada pessoa",
+     "texto": "Anotações da última sessão no histórico dela.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que eu precisava cuidar com a Paola?",
+      "zymplo": "Da última vez você anotou incômodo no ombro esquerdo e pressão leve."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso antes do atendimento em casa",
+     "texto": "Lembretes pra você, com o que levar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de levar a maca amanhã às três.",
+      "zymplo": "Te aviso amanhã às três."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pagamento antecipado por link",
+     "texto": "Conforme o país e a conta, você manda o link da sessão ou do pacote.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz um link pro pacote da Paola.",
+      "zymplo": "Pronto. Manda pra ela e eu pergunto antes de dar como pago."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto a maca rendeu",
+     "texto": "Entradas e gastos com óleo, toalha e deslocamento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou esse mês?",
+      "zymplo": "Mostro o recebido e o gasto do mês, e a meta se você definiu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reserva sozinho, em breve",
+     "texto": "Em breve: uma página pro cliente escolher horário livre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Queria que a Paola marcasse sem me escrever.",
+      "zymplo": "Reserva online está a caminho. Hoje você me fala e eu agendo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha de saúde e restrições",
+     "texto": "Em breve: registro organizado antes da primeira sessão."
+    },
+    {
+     "titulo": "Agrado pra quem volta",
+     "texto": "Em breve: um reconhecimento pra cliente fiel."
+    },
+    {
+     "titulo": "Avaliações de quem é atendido",
+     "texto": "Em breve: pedir e mostrar como foi a sessão."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele manda lembrete pro cliente?",
+     "r": "Não. Lembra você, e você escreve."
+    },
+    {
+     "p": "Desconta as sessões do pacote?",
+     "r": "Não sozinho. Você pode anotar as usadas no histórico do cliente."
+    },
+    {
+     "p": "O que anoto é privado?",
+     "r": "É seu registro de trabalho. Anote só o necessário e com permissão."
+    }
+   ],
+   "cta": "Marcar minha próxima sessão"
+  },
+  "en": {
+   "persona": "Massage therapist",
+   "titulo": "Sessions in order so your hands can focus",
+   "bajada": "For independent massage therapists: a calendar by voice, each client’s care notes and packages paid without mix-ups.",
+   "dolores": [
+    {
+     "titulo": "Oily hands cannot reply",
+     "texto": "Booking requests arrive mid-session and get answered late."
+    },
+    {
+     "titulo": "Packages counted from memory",
+     "texto": "Several sessions were bought and it is hard to know how many remain."
+    },
+    {
+     "titulo": "Each body’s needs slip away",
+     "texto": "Injuries, preferred pressure or areas to avoid live only in your head."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Bookings spoken after the session",
+     "texto": "One voice note and the slot is in your calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book Paola on Wednesday at four, deep tissue.",
+      "zymplo": "Saved for Wednesday at four: Paola, deep tissue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What to watch for each person",
+     "texto": "Notes from the last visit in their history.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I need to watch with Paola?",
+      "zymplo": "Last time you noted left shoulder pain and light pressure."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Reminders before home visits",
+     "texto": "Alerts to you, with what to take.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to take the table tomorrow at three.",
+      "zymplo": "I will remind you tomorrow at three."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Prepayment by link",
+     "texto": "Depending on country and account, send a link for a session or package.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a payment link for Paola’s package.",
+      "zymplo": "Ready. Send it, and I will ask before marking it paid."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the table earned",
+     "texto": "Takings and costs on oils, towels and travel.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in this month?",
+      "zymplo": "Here is collected against spent, and your goal if you set one."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Self-booking, coming",
+     "texto": "Coming: a page where clients pick a free time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want Paola to book without messaging me.",
+      "zymplo": "Online booking is coming. Today you tell me and I add it."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Health form and cautions",
+     "texto": "Coming: an orderly record before the first session."
+    },
+    {
+     "titulo": "Thanking returners",
+     "texto": "Coming: a reward for regular clients."
+    },
+    {
+     "titulo": "Session reviews",
+     "texto": "Coming: ask for and show how each session went."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it remind the client?",
+     "r": "No. It reminds you and you write to them."
+    },
+    {
+     "p": "Does it deduct package sessions?",
+     "r": "Not automatically. You can note used ones in the client history."
+    },
+    {
+     "p": "Is what I note private?",
+     "r": "It is your work record. Note only what is needed, with consent."
+    }
+   ],
+   "cta": "Book my next session"
+  }
+ },
+ "voseo": {
+  "titulo": "Sesiones ordenadas para que vos te ocupes de las manos",
+  "dolores": [
+   {
+    "titulo": "No podés contestar con las manos en aceite"
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Agendá a Paola el miércoles a las cuatro, descontracturante."
+    }
+   },
+   {},
+   {
+    "texto": "Recordatorios para vos, con lo que hay que llevar.",
+    "ejemplo": {
+     "persona": "Recordame llevar la camilla mañana a las tres."
+    }
+   },
+   {
+    "texto": "Según país y cuenta, enviás el enlace de la sesión o del paquete.",
+    "ejemplo": {
+     "persona": "Hacé un enlace de pago para el paquete de Paola.",
+     "zymplo": "Listo. Mandáselo y te pregunto antes de darlo por cobrado."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "La reserva en línea viene en camino. Hoy vos me dictás y lo agendo."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te recuerda a vos; vos le escribís."
+   },
+   {
+    "r": "No automáticamente. Podés anotar las usadas en el historial del cliente."
+   },
+   {
+    "r": "Es tu registro de trabajo. Anotá sólo lo necesario y con permiso del cliente."
+   }
+  ]
+ }
+}

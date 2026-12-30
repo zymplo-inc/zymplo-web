@@ -1,0 +1,418 @@
+{
+ "id": "transporte-escolar",
+ "textos": {
+  "es": {
+   "persona": "Transportista escolar",
+   "titulo": "Cada familia al día y ningún chico olvidado en la lista",
+   "bajada": "Para transportes escolares: cuotas del mes claras, datos de cada alumno a mano y avisos para ti sobre papeles y cambios de horario.",
+   "dolores": [
+    {
+     "titulo": "La cuota se cobra persiguiendo",
+     "texto": "Cada mes hay que revisar familia por familia y da pena insistir."
+    },
+    {
+     "titulo": "Cambios de último momento",
+     "texto": "Hoy no va, sale antes, lo retira la abuela; si no queda escrito, se olvida."
+    },
+    {
+     "titulo": "Los papeles del vehículo vencen",
+     "texto": "Habilitación, seguro y revisión mandan, y un vencimiento deja la camioneta afuera."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién pagó la cuota y quién no",
+     "texto": "Vista de pendientes y el mensaje de cobro lo mandas tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué familias no pagaron este mes?",
+      "zymplo": "Faltan los Benítez y los Duarte. ¿Preparo los mensajes para que los mandes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada alumno",
+     "texto": "Dirección, colegio y quién puede recibirlo, en la ficha de la familia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Tomás lo puede recibir su abuela Rosa.",
+      "zymplo": "Anotado en la ficha de la familia de Tomás."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos de vencimientos y cambios",
+     "texto": "Recordatorios para ti, el mismo día o antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame mañana que Lucía sale a las doce.",
+      "zymplo": "Te aviso mañana antes del mediodía."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contratos y autorizaciones guardados",
+     "texto": "Fotos de lo firmado, en un solo lugar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la autorización firmada de los Duarte.",
+      "zymplo": "Guardada con el nombre de la familia Duarte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Enlace para pagar la cuota",
+     "texto": "Según tu país y cuenta, las familias pagan desde el enlace que les mandas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme el enlace para la cuota de los Benítez.",
+      "zymplo": "Listo. Envíaselo y te pregunto antes de anotar el pago."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cuota que se repite, en camino",
+     "texto": "En camino: el cobro mensual armado sin hacerlo cada vez.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que la cuota de todos se cargue sola.",
+      "zymplo": "El cobro recurrente viene en camino. Hoy te recuerdo el día de cobro."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Ver la camioneta, en camino",
+     "texto": "En camino: última posición para tu tranquilidad y la de las familias.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "¿Por dónde va la camioneta de Hugo?",
+      "zymplo": "Cuando esté conectada te muestro su última posición."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Recorrido dibujado",
+     "texto": "En camino: ordenar las paradas según la dirección."
+    },
+    {
+     "titulo": "Service de la combi avisado",
+     "texto": "En camino: llevar qué toca revisar y cuándo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Las familias ven el recorrido en vivo?",
+     "r": "Todavía no. Hoy organizas alumnos, cuotas y papeles."
+    },
+    {
+     "p": "¿Envía recordatorios de pago a los padres?",
+     "r": "No solo. Te avisa a ti y tú decides mandar el mensaje."
+    },
+    {
+     "p": "¿Puedo cargar datos de niños con seguridad?",
+     "r": "Guarda sólo lo necesario para el servicio y con permiso de la familia."
+    }
+   ],
+   "cta": "Ordenar mis alumnos"
+  },
+  "pt": {
+   "persona": "Tio ou tia da van escolar",
+   "titulo": "Mensalidades em dia e nenhuma criança fora da lista",
+   "bajada": "Pra transporte escolar: mensalidade do mês clara, dados de cada aluno à mão e avisos pra você sobre documento e mudança de horário.",
+   "dolores": [
+    {
+     "titulo": "Mensalidade cobrada no cansaço",
+     "texto": "Todo mês é família por família e dá vergonha insistir."
+    },
+    {
+     "titulo": "Mudança de última hora",
+     "texto": "Hoje não vai, sai cedo, a vó que busca; se não fica escrito, escapa."
+    },
+    {
+     "titulo": "Documento da van vence",
+     "texto": "Autorização, seguro e vistoria mandam, e um vencimento tira a van da rua."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem pagou e quem não",
+     "texto": "Pendências à vista e a cobrança quem manda é você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais famílias não pagaram esse mês?",
+      "zymplo": "Faltam os Silva e os Rocha. Preparo as mensagens pra você mandar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada aluno",
+     "texto": "Endereço, escola e quem pode receber a criança, na ficha da família.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a vó Rosa pode receber o Tiago.",
+      "zymplo": "Anotado na ficha da família do Tiago."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos de vencimento e mudança",
+     "texto": "Lembretes pra você, no dia ou antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra amanhã que a Luísa sai meio-dia.",
+      "zymplo": "Te aviso amanhã antes do meio-dia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contratos e autorizações guardados",
+     "texto": "Fotos do que foi assinado, num lugar só.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a autorização assinada dos Rocha.",
+      "zymplo": "Guardada com o nome da família Rocha."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Link pra pagar a mensalidade",
+     "texto": "Conforme o país e a conta, a família paga pelo link que você mandar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o link da mensalidade dos Silva.",
+      "zymplo": "Pronto. Manda pra eles e pergunto antes de anotar o pagamento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade que repete, em breve",
+     "texto": "Em breve: cobrança mensal já montada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que a mensalidade entre sozinha.",
+      "zymplo": "Cobrança recorrente está a caminho. Hoje te lembro no dia de cobrar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Ver a van, a caminho",
+     "texto": "Em breve: última posição pra sua tranquilidade e das famílias.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Por onde anda a van do Hugo?",
+      "zymplo": "Quando ela estiver conectada, te mostro a última posição."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Rota desenhada",
+     "texto": "Em breve: ordenar as paradas pelo endereço."
+    },
+    {
+     "titulo": "Revisão da van em dia",
+     "texto": "Em breve: acompanhar o que revisar e quando."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Os pais veem a van ao vivo?",
+     "r": "Ainda não. Hoje você organiza alunos, mensalidades e documentos."
+    },
+    {
+     "p": "Ele cobra os pais sozinho?",
+     "r": "Não. Avisa você e é você quem decide mandar."
+    },
+    {
+     "p": "Posso guardar dados das crianças?",
+     "r": "Guarde só o necessário pro serviço e com permissão da família."
+    }
+   ],
+   "cta": "Organizar meus alunos"
+  },
+  "en": {
+   "persona": "School transport driver",
+   "titulo": "Families paid up and no child left off the list",
+   "bajada": "For school runs: monthly fees clear, each pupil’s details at hand and reminders to you about papers and schedule changes.",
+   "dolores": [
+    {
+     "titulo": "Chasing fees every month",
+     "texto": "You check family by family and feel awkward asking again."
+    },
+    {
+     "titulo": "Last-minute changes",
+     "texto": "Not going today, leaving early, grandma picks up; if unwritten, it is forgotten."
+    },
+    {
+     "titulo": "Vehicle papers expire",
+     "texto": "Permit, insurance and inspection rule, and one lapse parks the van."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Who paid and who did not",
+     "texto": "Pending fees in view, and you send the message.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which families have not paid this month?",
+      "zymplo": "The Benitez and Duarte families. Shall I draft the messages for you?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A record per pupil",
+     "texto": "Address, school and who may receive the child, on the family record.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that grandma Rosa may collect Tom.",
+      "zymplo": "Saved on Tom’s family record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Reminders for dates and changes",
+     "texto": "Alerts to you, the day of or before.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me tomorrow that Lucy leaves at noon.",
+      "zymplo": "I will remind you tomorrow before noon."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contracts and consents kept",
+     "texto": "Photos of signed papers in one place.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the Duarte family’s signed consent.",
+      "zymplo": "Saved under the Duarte family."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "A link to pay the fee",
+     "texto": "Depending on country and account, families pay from the link you send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the fee link for the Benitez family.",
+      "zymplo": "Ready. Send it to them and I will ask before logging the payment."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Repeating fee, coming",
+     "texto": "Coming: the monthly charge set up once.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want everyone’s fee to load by itself.",
+      "zymplo": "Recurring charges are coming. Today I remind you on billing day."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "See the van, coming",
+     "texto": "Coming: last position for your peace of mind and the families’.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Where is Hugo’s van?",
+      "zymplo": "Once connected I will show its last position."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "A drawn route",
+     "texto": "Coming: order stops by address."
+    },
+    {
+     "titulo": "Van servicing on track",
+     "texto": "Coming: keep what needs checking and when."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can parents follow the van live?",
+     "r": "Not yet. Today you organise pupils, fees and papers."
+    },
+    {
+     "p": "Does it chase parents by itself?",
+     "r": "No. It alerts you and you decide to send."
+    },
+    {
+     "p": "Can I store children’s details?",
+     "r": "Keep only what the service needs, with the family’s permission."
+    }
+   ],
+   "cta": "Organise my pupils"
+  }
+ },
+ "voseo": {
+  "bajada": "Para transportes escolares: cuotas del mes claras, datos de cada alumno a mano y avisos para vos sobre papeles y cambios de horario.",
+  "resuelve": [
+   {
+    "texto": "Vista de pendientes y el mensaje de cobro lo mandás vos."
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que a Tomás lo puede recibir su abuela Rosa."
+    }
+   },
+   {
+    "texto": "Recordatorios para vos, el mismo día o antes.",
+    "ejemplo": {
+     "persona": "Recordame mañana que Lucía sale a las doce."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá la autorización firmada de los Duarte."
+    }
+   },
+   {
+    "texto": "Según tu país y cuenta, las familias pagan desde el enlace que les mandás.",
+    "ejemplo": {
+     "persona": "Haceme el enlace para la cuota de los Benítez.",
+     "zymplo": "Listo. Enviáselo y te pregunto antes de anotar el pago."
+    }
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Hoy organizás alumnos, cuotas y papeles."
+   },
+   {
+    "r": "No solo. Te avisa a vos y vos decidís mandar el mensaje."
+   },
+   {
+    "r": "Guardá sólo lo necesario para el servicio y con permiso de la familia."
+   }
+  ]
+ }
+}

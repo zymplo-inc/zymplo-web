@@ -1,0 +1,476 @@
+{
+ "id": "salon-de-fiestas",
+ "textos": {
+  "es": {
+   "persona": "quien administra el salón de fiestas",
+   "titulo": "Las fechas de tu salón claras y las señas anotadas",
+   "bajada": "Para quien alquila un salón: qué día está tomado, quién consultó y quién debe el saldo, todo preguntando por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "La fecha prometida dos veces",
+     "texto": "Respondes una consulta de memoria y ese sábado ya estaba señado."
+    },
+    {
+     "titulo": "Consultas que se enfrían",
+     "texto": "Preguntaron por diciembre, les diste los datos y no volviste a escribir."
+    },
+    {
+     "titulo": "Saldo y garantía mezclados",
+     "texto": "Llega el evento y no sabes si la familia completó el pago."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Calendario de eventos",
+     "texto": "Anota cada reserva con horario de ingreso y salida.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda salón para el quince de Martina, sábado 8 de 20 a 4.",
+      "zymplo": "Quedó en tu agenda: sábado 8, de 20 a 4, quince de Martina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Consultas de fecha",
+     "texto": "Cada persona que pregunta queda anotada con su origen.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Germán, preguntó por un aniversario en junio, vio el cartel.",
+      "zymplo": "Germán quedó como interesado. Origen: el cartel."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Señas y saldos",
+     "texto": "Sabe qué evento tiene pendiente antes de abrir las puertas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién debe saldo este mes?",
+      "zymplo": "Pendiente: familia de Martina y Germán. ¿Quieres ver el detalle de cada uno?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que pasó con cada familia",
+     "texto": "Consulta los cobros y compromisos anotados con un cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo registrado de la familia de Martina?",
+      "zymplo": "Reserva del sábado 8 y un cobro pendiente del saldo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Reglamento y contratos",
+     "texto": "Guarda el contrato y el reglamento firmado que te manden.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el contrato de Germán.",
+      "zymplo": "Guardado con tus documentos: contrato de Germán."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para la casa",
+     "texto": "Te recuerda limpieza, matafuegos o la llave del portero.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el viernes a las 12 coordinar la limpieza.",
+      "zymplo": "Anotado, viernes 12 h: coordinar limpieza."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización del salón",
+     "texto": "Pronto vas a poder responder con horario, capacidad y extras en una propuesta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza el salón con vajilla para Germán.",
+      "zymplo": "Así se verá: alquiler, vajilla y horas extra por separado."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Fechas libres a la vista",
+     "texto": "En camino: que la gente consulte disponibilidad y pida el día.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero mostrar mis sábados libres.",
+      "zymplo": "Pronto vas a poder compartir un enlace con tus fechas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Contrato con firma",
+     "texto": "Vas a poder enviar el contrato y el reglamento para firmar a distancia."
+    },
+    {
+     "titulo": "Sillas y vajilla",
+     "texto": "En camino: saber qué queda disponible para cada fecha."
+    },
+    {
+     "titulo": "Más de un salón",
+     "texto": "Más adelante podrás separar fechas y cuentas por salón."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Muestra qué fechas tengo libres?",
+     "r": "Muestra lo que anotaste en tu agenda. La consulta pública de disponibilidad todavía no está."
+    },
+    {
+     "p": "¿Zymplo le cobra la seña a la familia?",
+     "r": "No. Anota lo que te pagan y lo que falta."
+    },
+    {
+     "p": "¿Puedo cargar las reservas que ya tenía?",
+     "r": "Sí, díctalas una por una por WhatsApp."
+    }
+   ],
+   "cta": "Ordenar las fechas del salón"
+  },
+  "pt": {
+   "persona": "quem cuida do salão de festas",
+   "titulo": "As datas do seu salão claras e os sinais anotados",
+   "bajada": "Pra quem aluga salão: que dia está ocupado, quem consultou e quem deve o restante, tudo perguntando no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A mesma data duas vezes",
+     "texto": "Você responde de cabeça e aquele sábado já tinha sinal."
+    },
+    {
+     "titulo": "Consulta que esfria",
+     "texto": "Perguntaram por dezembro, você passou as informações e não voltou a falar."
+    },
+    {
+     "titulo": "Restante e caução misturados",
+     "texto": "Chega a festa e você não sabe se a família completou o pagamento."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Calendário de festas",
+     "texto": "Anote cada reserva com hora de entrada e saída.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca o salão pros quinze anos da Martina, sábado 8 das 20h às 4h.",
+      "zymplo": "Está na sua agenda: sábado 8, das 20h às 4h, quinze anos da Martina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Pedidos de data",
+     "texto": "Quem perguntou fica anotado com a origem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o Germano, perguntou de um aniversário em junho, viu a faixa.",
+      "zymplo": "Germano guardado como interessado. Origem: a faixa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Sinal e restante",
+     "texto": "Saiba qual festa tem pendência antes de abrir o portão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem deve o restante este mês?",
+      "zymplo": "Pendente: família da Martina e Germano. Quer ver o detalhe de cada um?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que ficou com cada família",
+     "texto": "Consulte recebimentos e compromissos anotados de um cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho registrado da família da Martina?",
+      "zymplo": "Reserva do sábado 8 e o restante pendente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Regulamento e contratos",
+     "texto": "Guarde o contrato e o regulamento assinado que mandarem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o contrato do Germano.",
+      "zymplo": "Guardado nos seus documentos: contrato do Germano."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Cuidados com o espaço",
+     "texto": "Ele lembra você de limpeza, extintor ou chave do porteiro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra sexta às 12h de acertar a faxina.",
+      "zymplo": "Anotado, sexta 12h: acertar a faxina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento do salão",
+     "texto": "Em breve vai dar pra responder com horário, lotação e extras numa proposta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orça o salão com louça pro Germano.",
+      "zymplo": "Vai ficar assim: locação, louça e hora extra separadas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Datas livres à vista",
+     "texto": "Vem aí: o pessoal consultar e pedir o dia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero mostrar meus sábados livres.",
+      "zymplo": "Em breve você compartilha um link com as datas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Contrato assinado",
+     "texto": "Vai dar pra mandar contrato e regulamento pra assinar de longe."
+    },
+    {
+     "titulo": "Cadeiras e louça",
+     "texto": "Vem aí: saber o que sobra pra cada data."
+    },
+    {
+     "titulo": "Mais de um salão",
+     "texto": "Mais pra frente você vai separar datas e contas por espaço."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele mostra minhas datas livres?",
+     "r": "Mostra o que está na sua agenda. A consulta pública ainda não existe."
+    },
+    {
+     "p": "O Zymplo cobra o sinal da família?",
+     "r": "Não. Ele anota o que te pagam e o que falta."
+    },
+    {
+     "p": "Dá pra colocar as reservas que já tenho?",
+     "r": "Sim, mande uma por uma no WhatsApp."
+    }
+   ],
+   "cta": "Organizar as datas do salão"
+  },
+  "en": {
+   "persona": "venue manager",
+   "titulo": "Your venue dates clear and deposits recorded",
+   "bajada": "For people who hire out a party room: which day is taken, who enquired and who owes the balance, just by asking on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The same date twice",
+     "texto": "You answer from memory and that Saturday already had a deposit."
+    },
+    {
+     "titulo": "Enquiries that cool off",
+     "texto": "They asked about December, got the details and never heard back."
+    },
+    {
+     "titulo": "Balance and bond muddled",
+     "texto": "The event arrives and you're unsure the family paid in full."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Event calendar",
+     "texto": "Note each booking with entry and exit times.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book the room for Martina's fifteenth, Saturday the 8th, 8 pm to 4 am.",
+      "zymplo": "In your calendar: Saturday the 8th, 8 pm to 4 am, Martina's party."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Date enquiries",
+     "texto": "Everyone who asks is noted with where they came from.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Herman asked about a June anniversary, saw our sign.",
+      "zymplo": "Herman saved as an enquiry. Source: the sign."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Deposits and balances",
+     "texto": "Know which event has money pending before you open the doors.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes a balance this month?",
+      "zymplo": "Pending: Martina's family and Herman. Want the details for each?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What's on file per family",
+     "texto": "Check payments and commitments logged for a client.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have for Martina's family?",
+      "zymplo": "Saturday the 8th booking and a pending balance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Rules and contracts",
+     "texto": "Keep the contract and house rules they send back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Herman's contract.",
+      "zymplo": "Saved with your documents: Herman's contract."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Venue upkeep nudges",
+     "texto": "A reminder for cleaning, extinguishers or the doorman's key.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Friday at noon to arrange cleaning.",
+      "zymplo": "Noted, Friday noon: arrange cleaning."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Venue quotes",
+     "texto": "Soon you'll be able to reply with hours, capacity and extras in one proposal.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote the room with crockery for Herman.",
+      "zymplo": "This is how it will look: hire, crockery and extra hours listed apart."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Open dates on show",
+     "texto": "Coming soon: people checking availability and requesting a day.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want to show my free Saturdays.",
+      "zymplo": "Soon you'll be able to share a link with your dates."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Signed contract",
+     "texto": "You'll be able to send contract and rules for remote signature."
+    },
+    {
+     "titulo": "Chairs and crockery",
+     "texto": "Coming soon: know what's left for each date."
+    },
+    {
+     "titulo": "More than one venue",
+     "texto": "Later you'll split dates and accounts per venue."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it show my free dates?",
+     "r": "It shows what you've put in your calendar. A public availability page isn't here yet."
+    },
+    {
+     "p": "Does Zymplo collect the deposit from families?",
+     "r": "No. It records what they pay and what's left."
+    },
+    {
+     "p": "Can I add bookings I already have?",
+     "r": "Yes, send them one by one on WhatsApp."
+    }
+   ],
+   "cta": "Sort my venue dates"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Respondés una consulta de memoria y ese sábado ya estaba señado."
+   },
+   {},
+   {
+    "texto": "Llega el evento y no sabés si la familia completó el pago."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá cada reserva con horario de ingreso y salida.",
+    "ejemplo": {
+     "persona": "Agendá salón para el quince de Martina, sábado 8 de 20 a 4."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá a Germán, preguntó por un aniversario en junio, vio el cartel."
+    }
+   },
+   {
+    "texto": "Sabé qué evento tiene pendiente antes de abrir las puertas.",
+    "ejemplo": {
+     "zymplo": "Pendiente: familia de Martina y Germán. ¿Querés ver el detalle de cada uno?"
+    }
+   },
+   {
+    "texto": "Consultá los cobros y compromisos anotados con un cliente."
+   },
+   {
+    "texto": "Guardá el contrato y el reglamento firmado que te manden.",
+    "ejemplo": {
+     "persona": "Guardá el contrato de Germán."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Recordame el viernes a las 12 coordinar la limpieza."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cotizá el salón con vajilla para Germán."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Sí, dictalas una por una por WhatsApp."
+   }
+  ]
+ }
+}

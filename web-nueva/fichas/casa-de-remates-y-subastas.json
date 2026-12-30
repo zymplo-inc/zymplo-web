@@ -1,0 +1,465 @@
+{
+ "id": "casa-de-remates-y-subastas",
+ "textos": {
+  "es": {
+   "persona": "rematador",
+   "titulo": "Baja el martillo y las cuentas quedan claras",
+   "bajada": "Anota quién compró, quién falta pagar y qué gastaste en cada remate, por WhatsApp, apenas termina la puja.",
+   "dolores": [
+    {
+     "titulo": "Compradores que no retiran ni pagan",
+     "texto": "Adjudicaste varios lotes en la sala y después cuesta saber quién completó el pago."
+    },
+    {
+     "titulo": "Liquidar al dueño del bien",
+     "texto": "Cada consignante pregunta cuánto se vendió y qué gastos se descuentan."
+    },
+    {
+     "titulo": "Gastos del evento sueltos",
+     "texto": "Alquiler de sala, flete y fotos se pagan sueltos y se pierden los comprobantes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Lotes adjudicados sin pagar",
+     "texto": "Consulta lo pendiente y marca lo cobrado. Antes de anotar un cobro te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién falta pagar del remate del sábado?",
+      "zymplo": "Faltan Ramiro y Silvia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro a cada comprador",
+     "texto": "Sobre la deuda anotada se genera QR o enlace para que tú lo envíes. Depende del país y la cuenta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el cobro de Ramiro",
+      "zymplo": "Si tu cuenta está conectada, te paso el enlace para enviarlo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo al instante",
+     "texto": "Cuando lo pides, lo haces y se lo mandas al comprador por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo para Silvia",
+      "zymplo": "Listo. ¿Se lo envío?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos de cada remate",
+     "texto": "Registra sala, flete y fotos, o manda la foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pagué el flete de los muebles",
+      "zymplo": "Dime cuánto fue y lo anoto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interesados en tus remates",
+     "texto": "En la app, los que llegan desde tus anuncios quedan anotados como interesados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién consultó por el anuncio del remate?",
+      "zymplo": "Lo ves en la app, en interesados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Catálogo de lotes",
+     "texto": "Mostrar los lotes en la web está en camino.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Publica el catálogo del sábado",
+      "zymplo": "El catálogo está en camino. Por ahora puedo anotarte que lo armes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "comisiones_personal",
+     "titulo": "Comisiones del equipo",
+     "texto": "El reparto de comisiones está en camino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Calcula la comisión de mi ayudante",
+      "zymplo": "Las comisiones están en camino. Por ahora puedo anotar el pago como gasto."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Bienes en depósito",
+     "texto": "El control de lotes recibidos y entregados está en camino.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Qué lotes siguen en depósito?",
+      "zymplo": "El control de depósito está en camino. Por ahora puedo recordarte revisarlo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Contratos de consignación",
+     "texto": "En camino: firmar con quien te entrega bienes."
+    },
+    {
+     "titulo": "Consultas de postores",
+     "texto": "En camino: responder preguntas sobre los lotes."
+    },
+    {
+     "titulo": "Vidriera compartida",
+     "texto": "En camino: que más compradores encuentren tus bienes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para pujar en línea?",
+     "r": "No. No es una sala de pujas; sirve para anotar cobros, gastos y contactos."
+    },
+    {
+     "p": "¿Calcula la liquidación del consignante?",
+     "r": "No la calcula. Puedes anotar ventas, gastos y lo que falta pagar."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp el primer comprador pendiente del último remate."
+    }
+   ],
+   "cta": "Cuenta tu último remate por WhatsApp"
+  },
+  "pt": {
+   "persona": "leiloeiro",
+   "titulo": "Bateu o martelo, as contas ficam claras",
+   "bajada": "Anote quem arrematou, quem falta pagar e o que gastou em cada leilão, pelo WhatsApp, assim que termina.",
+   "dolores": [
+    {
+     "titulo": "Arrematante que não paga",
+     "texto": "Vários lotes saíram na sala e depois é difícil saber quem completou o pagamento."
+    },
+    {
+     "titulo": "Prestar contas ao comitente",
+     "texto": "Cada dono do bem quer saber quanto vendeu e o que será descontado."
+    },
+    {
+     "titulo": "Gasto do evento solto",
+     "texto": "Sala, frete e fotos são pagos à parte e o comprovante some."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Lotes arrematados sem pagar",
+     "texto": "Veja o pendente e marque o recebido. Antes de anotar um recebimento, ele pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem falta pagar do leilão de sábado?",
+      "zymplo": "Faltam o Ramiro e a Silvia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança de cada arrematante",
+     "texto": "Sobre a dívida anotada sai QR Pix ou link para você enviar. Depende do país e da conta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera a cobrança do Ramiro",
+      "zymplo": "Se a conta estiver conectada, te passo o link para mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo na hora",
+     "texto": "Quando você pede, faz e manda ao arrematante por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo para a Silvia",
+      "zymplo": "Pronto. Envio para ela?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos de cada leilão",
+     "texto": "Registre sala, frete e fotos, ou mande a foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paguei o frete dos móveis",
+      "zymplo": "Me diz quanto foi e eu anoto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interessados nos leilões",
+     "texto": "No app, quem chega pelos seus anúncios fica anotado como interessado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem perguntou pelo anúncio do leilão?",
+      "zymplo": "Você vê no app, em interessados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Catálogo de lotes",
+     "texto": "Mostrar os lotes na web está a caminho.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Publica o catálogo de sábado",
+      "zymplo": "O catálogo está a caminho. Por enquanto posso te lembrar de montar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "comisiones_personal",
+     "titulo": "Comissões da equipe",
+     "texto": "A divisão de comissões está a caminho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Calcula a comissão do meu ajudante",
+      "zymplo": "Comissões estão a caminho. Por enquanto posso anotar o pagamento como despesa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Bens no depósito",
+     "texto": "O controle de lotes recebidos e entregues está a caminho.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Que lotes continuam no depósito?",
+      "zymplo": "O controle de depósito está a caminho. Por enquanto posso te lembrar de conferir."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Contratos de consignação",
+     "texto": "A caminho: assinar com quem entrega os bens."
+    },
+    {
+     "titulo": "Dúvidas de interessados",
+     "texto": "A caminho: responder perguntas sobre os lotes."
+    },
+    {
+     "titulo": "Vitrine compartilhada",
+     "texto": "A caminho: mais compradores achando seus bens."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve para lances online?",
+     "r": "Não. Não é uma sala de lances; serve para anotar recebimentos, gastos e contatos."
+    },
+    {
+     "p": "Calcula o acerto do comitente?",
+     "r": "Não calcula. Você pode anotar vendas, despesas e o que falta pagar."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Mande no WhatsApp o primeiro arrematante pendente do último leilão."
+    }
+   ],
+   "cta": "Conte seu último leilão pelo WhatsApp"
+  },
+  "en": {
+   "persona": "auctioneer",
+   "titulo": "The hammer falls and the money stays clear",
+   "bajada": "Note who won each lot, who still has to pay and what the sale cost, on WhatsApp, right after bidding ends.",
+   "dolores": [
+    {
+     "titulo": "Winners who have not paid",
+     "texto": "Several lots went in the room and later it is hard to know who settled."
+    },
+    {
+     "titulo": "Settling with the consignor",
+     "texto": "Each owner wants to know what sold and what gets deducted."
+    },
+    {
+     "titulo": "Loose event costs",
+     "texto": "Hall, haulage and photos are paid separately and the receipts vanish."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Unpaid winning lots",
+     "texto": "See what is pending and mark what was collected. It asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who still has to pay from Saturday's sale?",
+      "zymplo": "Ramiro and Sylvia are still pending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Payment request per buyer",
+     "texto": "A QR or link is made from the recorded debt for you to send. It depends on country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Ramiro's payment request",
+      "zymplo": "If your account is connected, I will give you the link to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Receipt on the spot",
+     "texto": "When you ask, create it and send it to the buyer by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A receipt for Sylvia",
+      "zymplo": "Ready. Shall I send it?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Costs of each sale",
+     "texto": "Record hall, haulage and photos, or send a photo of the receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I paid for the furniture haulage",
+      "zymplo": "Tell me how much and I will log it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "People interested in your sales",
+     "texto": "In the app, those arriving from your ads are saved as interested contacts.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who asked about the auction ad?",
+      "zymplo": "You can see it in the app, under interested contacts."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Lot catalogue",
+     "texto": "Showing your lots online is on the way.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Publish Saturday's catalogue",
+      "zymplo": "The catalogue is on the way. For now I can remind you to prepare it."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "comisiones_personal",
+     "titulo": "Team commissions",
+     "texto": "Commission splits are on the way.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Work out my assistant's commission",
+      "zymplo": "Commissions are on the way. For now I can log the payment as an expense."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Goods in storage",
+     "texto": "Tracking lots received and handed over is on the way.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Which lots are still in storage?",
+      "zymplo": "Storage tracking is on the way. For now I can remind you to check."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Consignment agreements",
+     "texto": "On the way: signing with people who hand you goods."
+    },
+    {
+     "titulo": "Bidder questions",
+     "texto": "On the way: answering questions about lots."
+    },
+    {
+     "titulo": "Shared showcase",
+     "texto": "On the way: more buyers finding your goods."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can people bid online?",
+     "r": "No. It is not a bidding room; it notes payments, costs and contacts."
+    },
+    {
+     "p": "Does it work out the consignor settlement?",
+     "r": "It does not calculate it. You can note sales, costs and what is still owed."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send us on WhatsApp the first unpaid buyer from your last sale."
+    }
+   ],
+   "cta": "Tell us about your last sale on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Bajá el martillo y las cuentas quedan claras",
+  "bajada": "Anotá quién compró, quién falta pagar y qué gastaste en cada remate, por WhatsApp, apenas termina la puja.",
+  "resuelve": [
+   {
+    "texto": "Consultá lo pendiente y marcá lo cobrado. Antes de anotar un cobro te pregunta."
+   },
+   {
+    "texto": "Sobre la deuda anotada se genera QR o enlace para que vos lo envíes. Depende del país y la cuenta conectada.",
+    "ejemplo": {
+     "persona": "Generá el cobro de Ramiro"
+    }
+   },
+   {
+    "texto": "Cuando lo pedís, lo hacés y se lo mandás al comprador por WhatsApp o correo."
+   },
+   {
+    "texto": "Registrá sala, flete y fotos, o mandá la foto del comprobante.",
+    "ejemplo": {
+     "zymplo": "Decime cuánto fue y lo anoto."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Publicá el catálogo del sábado"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Calculá la comisión de mi ayudante"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No la calcula. Podés anotar ventas, gastos y lo que falta pagar."
+   },
+   {
+    "r": "Escribís por WhatsApp el primer comprador pendiente del último remate."
+   }
+  ],
+  "cta": "Contá tu último remate por WhatsApp"
+ }
+}

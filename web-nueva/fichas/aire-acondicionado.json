@@ -1,0 +1,438 @@
+{
+ "id": "aire-acondicionado",
+ "textos": {
+  "es": {
+   "persona": "técnico de aire acondicionado",
+   "titulo": "Temporada alta sin equipos olvidados",
+   "bajada": "Instalaciones, limpiezas y cargas de gas: anota la visita, quién te debe y cuándo volver, todo por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El calor llega de golpe",
+     "texto": "Todos quieren instalación la misma semana y los turnos se pisan."
+    },
+    {
+     "titulo": "El mantenimiento que se pierde",
+     "texto": "El equipo que limpiaste debería volver a revisarse, pero nadie lo anotó."
+    },
+    {
+     "titulo": "¿Qué le hice a este equipo?",
+     "texto": "Llaman porque no enfría y no recuerdas si le cargaste gas o cuánto cobraste."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "La visita anterior, a mano",
+     "texto": "Consultas lo cobrado y registrado del cliente antes de llegar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué le hice a Norma?",
+      "zymplo": "Te muestro sus cobros y lo que quedó anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso para volver",
+     "texto": "Te recuerdas a ti mismo revisar un equipo en la fecha que digas; tú contactas al cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame llamar a Norma en marzo por la limpieza",
+      "zymplo": "¿Qué día de marzo? Así te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "La semana de calor ordenada",
+     "texto": "Anotas cada instalación o limpieza con hora y preguntas qué tienes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Instalar split en lo de Iván el sábado a las 9",
+      "zymplo": "Anotado. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Orden del equipo, en camino",
+     "texto": "La orden de trabajo con estado por equipo todavía no está.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre una orden para el split de Iván",
+      "zymplo": "Las órdenes están en camino. Puedo anotarlo como tarea."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién falta pagar",
+     "texto": "Saldos pendientes y vencidos, y lo pagado marcado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe de instalaciones?",
+      "zymplo": "Te muestro los pendientes anotados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura al instalar",
+     "texto": "Emite tu factura o nota donde ya está habilitada, según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura la instalación de Iván",
+      "zymplo": "Si tu país está habilitado, confirmo los datos contigo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización en PDF, en camino",
+     "texto": "Para la oficina que quiere varios equipos: lo estamos preparando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el presupuesto de la oficina de Vera",
+      "zymplo": "El PDF está en camino. Te recuerdo enviarlo cuando quieras."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Plan preventivo",
+     "texto": "En camino: programar revisiones por equipo."
+    },
+    {
+     "titulo": "Recorrido del día",
+     "texto": "En camino: ordenar las visitas según la zona."
+    },
+    {
+     "titulo": "Gas y repuestos",
+     "texto": "En camino: llevar la cuenta de lo que queda en la camioneta."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Le avisa al cliente que toca la limpieza?",
+     "r": "No. Te avisa a ti y tú le escribes."
+    },
+    {
+     "p": "¿Lleva un registro por equipo?",
+     "r": "Todavía no por equipo. Sí ves el historial por cliente."
+    },
+    {
+     "p": "¿Se puede cargar desde un techo o terraza?",
+     "r": "Sí, mandas un audio por WhatsApp y queda anotado."
+    }
+   ],
+   "cta": "Prepara tu temporada por WhatsApp"
+  },
+  "pt": {
+   "persona": "técnico de ar condicionado",
+   "titulo": "Alta temporada sem aparelho esquecido",
+   "bajada": "Instalação, limpeza e carga de gás: anote a visita, quem deve e quando voltar, tudo pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O calor chega de repente",
+     "texto": "Todo mundo quer instalar na mesma semana e os horários se atropelam."
+    },
+    {
+     "titulo": "Manutenção que se perde",
+     "texto": "O aparelho que você limpou precisa de revisão, mas ninguém anotou."
+    },
+    {
+     "titulo": "O que fiz nesse aparelho?",
+     "texto": "Ligam porque não gela e você não lembra se carregou gás ou quanto cobrou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "A visita anterior à mão",
+     "texto": "Consulte o que foi cobrado e registrado do cliente antes de chegar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que fiz na Norma?",
+      "zymplo": "Te mostro as cobranças e o que ficou anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembrete para voltar",
+     "texto": "Você se lembra de revisar um aparelho na data que pedir; o contato com o cliente é seu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de ligar para a Norma em março por causa da limpeza",
+      "zymplo": "Que dia de março? Assim te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Semana quente organizada",
+     "texto": "Anote cada instalação ou limpeza com hora e pergunte o que tem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Instalar split no Ivan sábado às 9",
+      "zymplo": "Anotado. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordem do aparelho, a caminho",
+     "texto": "A ordem de serviço com status por aparelho ainda não está pronta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre uma ordem para o split do Ivan",
+      "zymplo": "As ordens estão a caminho. Posso anotar como tarefa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem falta pagar",
+     "texto": "Saldos pendentes e vencidos, e o que foi pago marcado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem me deve de instalação?",
+      "zymplo": "Te mostro os pendentes anotados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota na instalação",
+     "texto": "Emita sua nota onde já está habilitada, conforme o país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Emite a nota da instalação do Ivan",
+      "zymplo": "Se seu país estiver habilitado, confirmo os dados com você."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento em PDF, a caminho",
+     "texto": "Para o escritório que quer vários aparelhos: estamos preparando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento do escritório da Vera",
+      "zymplo": "O PDF está a caminho. Te lembro de enviar quando quiser."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Plano preventivo",
+     "texto": "A caminho: programar revisões por aparelho."
+    },
+    {
+     "titulo": "Rota do dia",
+     "texto": "A caminho: ordenar as visitas por região."
+    },
+    {
+     "titulo": "Gás e peças",
+     "texto": "A caminho: controlar o que ainda há no carro."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Avisa o cliente que é hora da limpeza?",
+     "r": "Não. O aviso é para você, e você escreve para ele."
+    },
+    {
+     "p": "Guarda um registro por aparelho?",
+     "r": "Ainda não por aparelho. Você vê o histórico por cliente."
+    },
+    {
+     "p": "Dá para registrar lá no telhado ou na sacada?",
+     "r": "Dá, mande um áudio no WhatsApp e fica anotado."
+    }
+   ],
+   "cta": "Prepare a temporada pelo WhatsApp"
+  },
+  "en": {
+   "persona": "AC technician",
+   "titulo": "Peak season with no unit forgotten",
+   "bajada": "Installs, cleanings and gas top-ups: log the visit, who owes you and when to return, all on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Heat hits all at once",
+     "texto": "Everyone wants an install the same week and slots collide."
+    },
+    {
+     "titulo": "Maintenance slips away",
+     "texto": "The unit you cleaned should be checked again, but nobody wrote it down."
+    },
+    {
+     "titulo": "What did I do here?",
+     "texto": "They call because it is not cooling and you forget if you topped up gas or what you charged."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Last visit at hand",
+     "texto": "Check what was charged and recorded for the client before you arrive.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I do for Norma?",
+      "zymplo": "Here are her charges and notes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Nudge to come back",
+     "texto": "Remind yourself to check a unit on the date you pick; contacting the client is up to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to call Norma in March about cleaning",
+      "zymplo": "Which day in March? I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Hot week in order",
+     "texto": "Log each install or cleaning with a time and ask what is on.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Install Ivan's split Saturday at 9",
+      "zymplo": "Logged. I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Unit work order, on the way",
+     "texto": "Work orders with status per unit are not available yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open an order for Ivan's split",
+      "zymplo": "Orders are on the way. I can add it as a task."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who still has to pay",
+     "texto": "Pending and overdue balances, with paid ones marked.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me for installs?",
+      "zymplo": "Here is what is pending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice on install",
+     "texto": "Issue your invoice where it is already enabled, depending on your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Ivan's installation",
+      "zymplo": "If your country is enabled, I will confirm the details with you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF quotes, on the way",
+     "texto": "For the office that wants several units: we are preparing it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote Vera's office",
+      "zymplo": "The PDF is on the way. I can remind you to send it."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Preventive plan",
+     "texto": "On the way: scheduling checks per unit."
+    },
+    {
+     "titulo": "Day route",
+     "texto": "On the way: ordering visits by area."
+    },
+    {
+     "titulo": "Gas and parts",
+     "texto": "On the way: tracking what is left in the van."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it tell the client cleaning is due?",
+     "r": "No. It reminds you, and you message them."
+    },
+    {
+     "p": "Is there a record per unit?",
+     "r": "Not per unit yet. You can see history per client."
+    },
+    {
+     "p": "Can I log from a rooftop or balcony?",
+     "r": "Yes, send a voice note on WhatsApp and it gets logged."
+    }
+   ],
+   "cta": "Get ready for the season on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Instalaciones, limpiezas y cargas de gas: anotá la visita, quién te debe y cuándo volver, todo por WhatsApp.",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Llaman porque no enfría y no recordás si le cargaste gas o cuánto cobraste."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Consultás lo cobrado y registrado del cliente antes de llegar."
+   },
+   {
+    "texto": "Te ponés un aviso para revisar un equipo en la fecha que digas; vos contactás al cliente.",
+    "ejemplo": {
+     "persona": "Recordame llamar a Norma en marzo por la limpieza"
+    }
+   },
+   {
+    "texto": "Anotás cada instalación o limpieza con hora y preguntás qué tenés."
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí una orden para el split de Iván"
+    }
+   },
+   {},
+   {
+    "texto": "Emitís tu factura o nota donde ya está habilitada, según tu país.",
+    "ejemplo": {
+     "persona": "Facturá la instalación de Iván",
+     "zymplo": "Si tu país está habilitado, confirmo los datos con vos."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé el presupuesto de la oficina de Vera"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te avisa a vos y vos le escribís."
+   },
+   {},
+   {
+    "r": "Sí, mandás un audio por WhatsApp y queda anotado."
+   }
+  ],
+  "cta": "Prepará tu temporada por WhatsApp"
+ }
+}

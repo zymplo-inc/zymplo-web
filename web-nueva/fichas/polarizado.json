@@ -1,0 +1,439 @@
+{
+ "id": "polarizado",
+ "textos": {
+  "es": {
+   "persona": "polarizador",
+   "titulo": "De la consulta al vidrio instalado, sin perder clientes",
+   "bajada": "Para instaladores de láminas: anota quién preguntó, ordena los turnos del galpón y recuerda quién te quedó debiendo.",
+   "dolores": [
+    {
+     "titulo": "Preguntan y desaparecen",
+     "texto": "Llegan consultas de precio por todos lados y no sabes a quién volver a escribir."
+    },
+    {
+     "titulo": "Láminas apuradas",
+     "texto": "Entran dos autos juntos y el pegado no queda como debe."
+    },
+    {
+     "titulo": "Lluvia y reprogramaciones",
+     "texto": "El día húmedo cambia todo y los turnos quedan mezclados."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quién preguntó y de dónde vino",
+     "texto": "Anota cada interesado, con la red o el amigo que lo mandó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Bruno, pregunta por lámina oscura, vino por Instagram.",
+      "zymplo": "Bruno quedó como interesado, origen Instagram."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Instalaciones sin choques",
+     "texto": "Pon cada auto con su horario y cámbialo si llueve.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pasa el auto de Bruno del miércoles al viernes a las 2 de la tarde.",
+      "zymplo": "Cambiado: viernes a las 2, auto de Bruno."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Señas y saldos",
+     "texto": "Registra lo que falta pagar de cada instalación.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Flor dejó seña y paga el resto cuando retire.",
+      "zymplo": "¿Anoto el saldo de Flor como pendiente? Responde sí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Volver a escribirle",
+     "texto": "Zymplo te avisa para que retomes la consulta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el lunes a las 11 responderle a Bruno.",
+      "zymplo": "Te aviso el lunes a las 11."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Rollos, herramientas y ganancia",
+     "texto": "Anota lo que gastas en láminas y lo que entra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré un rollo de lámina de seguridad.",
+      "zymplo": "Gasto anotado en materiales."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Precio por vehículo, en camino",
+     "texto": "Pronto vas a poder armar el presupuesto según vidrios y lámina.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el presupuesto para una camioneta doble cabina.",
+      "zymplo": "Cuando esté, vas a revisarlo antes de enviarlo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Turnos que se piden solos, en camino",
+     "texto": "Pronto tus clientes van a poder elegir horario.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Pueden elegir turno sin escribirme?",
+      "zymplo": "Aún no; cuando llegue, lo vas a ver en tu agenda."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Metros de rollo",
+     "texto": "En camino: cuánto queda de cada tono."
+    },
+    {
+     "titulo": "Opiniones",
+     "texto": "En camino: juntar la opinión de quien retira."
+    },
+    {
+     "titulo": "Comisión del instalador",
+     "texto": "En camino: la parte de tu ayudante."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Responde consultas por mí?",
+     "r": "No. Tú las contestas; Zymplo te ayuda a anotarlas y no olvidarlas."
+    },
+    {
+     "p": "¿Sirve para polarizado de casas y locales?",
+     "r": "Sí, puedes anotar esos trabajos en tu agenda y tus cobros igual."
+    },
+    {
+     "p": "¿Tengo que bajar una app para probar lo básico?",
+     "r": "No, se empieza por WhatsApp."
+    }
+   ],
+   "cta": "Ordenar mis instalaciones"
+  },
+  "pt": {
+   "persona": "aplicador de insulfilm",
+   "titulo": "Do orçamento pedido ao vidro pronto, sem perder cliente",
+   "bajada": "Para aplicador de película: anote quem perguntou, organize os horários do galpão e lembre quem ficou devendo.",
+   "dolores": [
+    {
+     "titulo": "Perguntam e somem",
+     "texto": "Chega pedido de preço de todo lado e você não sabe pra quem voltar."
+    },
+    {
+     "titulo": "Película com pressa",
+     "texto": "Dois carros juntos e a película não assenta direito."
+    },
+    {
+     "titulo": "Chuva e remarcação",
+     "texto": "Dia úmido bagunça tudo e os horários se misturam."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem perguntou e de onde veio",
+     "texto": "Anote cada interessado, com a rede ou o amigo que indicou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o Bruno, quer película escura, veio pelo Instagram.",
+      "zymplo": "Bruno salvo como interessado, origem Instagram."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Aplicações sem choque",
+     "texto": "Coloque cada carro num horário e mude se chover.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Passa o carro do Bruno de quarta pra sexta às 2 da tarde.",
+      "zymplo": "Mudado: sexta às 2, carro do Bruno."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Sinal e saldo",
+     "texto": "Registre o que falta de cada aplicação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Flor deu sinal e paga o resto quando buscar.",
+      "zymplo": "Anoto o saldo da Flor em aberto? Responde sim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Voltar a falar",
+     "texto": "O Zymplo te avisa pra retomar o contato.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra segunda às 11 de responder o Bruno.",
+      "zymplo": "Segunda às 11 eu te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Bobina, ferramenta e lucro",
+     "texto": "Anote o que gasta em película e o que entra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei uma bobina de película de segurança.",
+      "zymplo": "Gasto anotado em materiais."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Preço por veículo, em breve",
+     "texto": "Em breve você vai montar o orçamento pelos vidros e pela película.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o orçamento pra uma picape cabine dupla.",
+      "zymplo": "Quando chegar, você revisa antes de mandar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Cliente marca sozinho, em breve",
+     "texto": "Em breve seus clientes vão escolher o horário.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dá pra escolher horário sem me chamar?",
+      "zymplo": "Ainda não; quando chegar, aparece na sua agenda."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Metros de bobina",
+     "texto": "Em breve: quanto sobra de cada tonalidade."
+    },
+    {
+     "titulo": "Avaliações",
+     "texto": "Em breve: juntar a opinião de quem retira o carro."
+    },
+    {
+     "titulo": "Comissão do aplicador",
+     "texto": "Em breve: a parte do seu ajudante."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele responde os clientes por mim?",
+     "r": "Não. Você responde; o Zymplo ajuda a anotar e não esquecer."
+    },
+    {
+     "p": "Serve pra película em casa e loja?",
+     "r": "Serve, você anota esses serviços na agenda e nas cobranças do mesmo jeito."
+    },
+    {
+     "p": "Precisa baixar app pra começar?",
+     "r": "Pro básico não, é pelo WhatsApp."
+    }
+   ],
+   "cta": "Organizar minhas aplicações"
+  },
+  "en": {
+   "persona": "window tinter",
+   "titulo": "From price inquiry to finished glass, without losing leads",
+   "bajada": "For tint installers: note who asked, keep bay bookings in order and remember who still owes you.",
+   "dolores": [
+    {
+     "titulo": "They ask and vanish",
+     "texto": "Price questions come from everywhere and you can't tell who to follow up with."
+    },
+    {
+     "titulo": "Rushed film",
+     "texto": "Two cars at once and the film won't go on the way it should."
+    },
+    {
+     "titulo": "Rain reshuffles",
+     "texto": "A humid day throws everything off and bookings get jumbled."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Who asked and where they came from",
+     "texto": "Note each prospect, with the social app or friend who sent them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Bruno, wants dark film, came from Instagram.",
+      "zymplo": "Bruno saved as a lead, source Instagram."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Installs without clashes",
+     "texto": "Give each car a slot and move it if it rains.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Move Bruno's car from Wednesday to Friday at 2 pm.",
+      "zymplo": "Moved: Friday at 2, Bruno's car."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Deposits and balances",
+     "texto": "Log what's still owed on each install.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Flor paid a deposit and pays the rest at pickup.",
+      "zymplo": "Log Flor's balance as pending? Reply yes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Follow up",
+     "texto": "Zymplo reminds you to pick the conversation back up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Monday at 11 to reply to Bruno.",
+      "zymplo": "I'll remind you Monday at 11."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Rolls, tools and earnings",
+     "texto": "Log what you spend on film and what comes in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought a roll of safety film.",
+      "zymplo": "Expense logged under materials."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Per-vehicle pricing, coming soon",
+     "texto": "Soon you'll build a quote by windows and film type.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote a double-cab pickup.",
+      "zymplo": "Once it's here, you'll review it before sending."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Self-booking, coming soon",
+     "texto": "Soon customers will pick their own slot.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Can they pick a time without messaging me?",
+      "zymplo": "Not yet; once live, it'll show in your calendar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Film on the roll",
+     "texto": "Coming soon: how much of each shade is left."
+    },
+    {
+     "titulo": "Reviews",
+     "texto": "Coming soon: collect feedback at pickup."
+    },
+    {
+     "titulo": "Installer commission",
+     "texto": "Coming soon: your helper's share."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it answer leads for me?",
+     "r": "No. You reply; Zymplo helps you note them and not forget."
+    },
+    {
+     "p": "Can I use it for home or storefront tint?",
+     "r": "Yes, log those jobs in your calendar and payments the same way."
+    },
+    {
+     "p": "Do I need an app for the basics?",
+     "r": "No, you start on WhatsApp."
+    }
+   ],
+   "cta": "Organize my tint jobs"
+  }
+ },
+ "voseo": {
+  "bajada": "Para instaladores de láminas: anotá quién preguntó, ordená los turnos del galpón y recordá quién te quedó debiendo.",
+  "dolores": [
+   {
+    "texto": "Llegan consultas de precio por todos lados y no sabés a quién volver a escribir."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá cada interesado, con la red o el amigo que lo mandó.",
+    "ejemplo": {
+     "persona": "Anotá a Bruno, pregunta por lámina oscura, vino por Instagram."
+    }
+   },
+   {
+    "texto": "Poné cada auto con su horario y cambialo si llueve.",
+    "ejemplo": {
+     "persona": "Pasá el auto de Bruno del miércoles al viernes a las 2 de la tarde."
+    }
+   },
+   {
+    "texto": "Registrá lo que falta pagar de cada instalación.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el saldo de Flor como pendiente? Respondé sí."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Recordame el lunes a las 11 responderle a Bruno."
+    }
+   },
+   {
+    "texto": "Anotá lo que gastás en láminas y lo que entra."
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá el presupuesto para una camioneta doble cabina."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Vos las contestás; Zymplo te ayuda a anotarlas y no olvidarlas."
+   },
+   {
+    "r": "Sí, podés anotar esos trabajos en tu agenda y tus cobros igual."
+   },
+   {}
+  ]
+ }
+}

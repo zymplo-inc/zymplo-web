@@ -1,0 +1,442 @@
+{
+ "id": "agencia-de-viajes",
+ "textos": {
+  "es": {
+   "persona": "agente de viajes",
+   "titulo": "Cada viajero con sus fechas y sus pagos en orden",
+   "bajada": "Anota salidas, pendientes y saldos por WhatsApp mientras armas el próximo itinerario.",
+   "dolores": [
+    {
+     "titulo": "La fecha límite del pago",
+     "texto": "El operador pide el saldo mañana y el pasajero todavía no te lo mandó."
+    },
+    {
+     "titulo": "El pasaporte que nadie revisó",
+     "texto": "Documentos, visas y vacunas quedaron en una conversación vieja."
+    },
+    {
+     "titulo": "La consulta que se enfrió",
+     "texto": "Pidieron un precio para vacaciones, no respondiste a tiempo y compraron en otro lado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Pendientes de cada viaje",
+     "texto": "Pasaportes por pedir, seguros por confirmar y reservas por pagar, cada uno con fecha y aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota pedirle el pasaporte a Valentina antes del lunes",
+      "zymplo": "Anotado. Te aviso antes del lunes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos de pasajeros",
+     "texto": "Pregunta quién debe, qué está vencido y marca lo pagado. Antes de anotar un cobro, te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe del viaje de julio?",
+      "zymplo": "Figura pendiente el saldo de Gustavo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro del saldo para enviar",
+     "texto": "De una deuda anotada generas QR Pix o enlace de pago y lo envías tú, según tu país y la cuenta que conectes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el cobro del saldo de Gustavo",
+      "zymplo": "Con tu cuenta conectada lo preparo para que tú se lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Salidas y reuniones",
+     "texto": "Anota por texto o audio las salidas y citas, y recibe el aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que la familia de Elena sale el doce de agosto a las seis",
+      "zymplo": "Anotado para el doce de agosto. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que ya viajó cada cliente",
+     "texto": "Mira lo que se le cobró y lo registrado de cada pasajero antes de ofrecerle el próximo destino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo registrado de Elena?",
+      "zymplo": "Te muestro sus cobros y lo que anotaste de ella."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propuesta en PDF, en camino",
+     "texto": "Estamos preparando presupuestos de viaje en PDF. Todavía no está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma la propuesta del viaje a Cancún en PDF",
+      "zymplo": "Eso está en camino. Por ahora puedo anotarte que se la envíes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reservas en línea, en camino",
+     "texto": "Estamos preparando que tu cliente pueda reservar en línea. Todavía no está.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que Elena reserve sola",
+      "zymplo": "Eso está en camino. Por ahora tú anotas la reserva y yo te aviso."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Primeras respuestas al viajero",
+     "texto": "En camino: un asistente que atienda consultas mientras estás ocupado."
+    },
+    {
+     "titulo": "Comisiones de vendedores",
+     "texto": "En camino: ver lo que corresponde a cada persona del equipo."
+    },
+    {
+     "titulo": "Promos a tus viajeros",
+     "texto": "En camino: avisar salidas y promociones a quienes ya viajaron contigo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Emite pasajes o reserva hoteles?",
+     "r": "No. Sirve para tus fechas, pendientes, clientes y cobros."
+    },
+    {
+     "p": "¿Le recuerda el pago al pasajero?",
+     "r": "No. El aviso es para ti; tú le escribes cuando quieras."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp con las salidas que ya vendiste y lo que falta de cada una."
+    }
+   ],
+   "cta": "Anota tu próxima salida"
+  },
+  "pt": {
+   "persona": "agente de viagens",
+   "titulo": "Cada viajante com datas e pagamentos em ordem",
+   "bajada": "Anote embarques, pendências e saldos pelo WhatsApp enquanto monta o próximo roteiro.",
+   "dolores": [
+    {
+     "titulo": "O prazo do pagamento",
+     "texto": "A operadora quer o saldo amanhã e o passageiro ainda não mandou."
+    },
+    {
+     "titulo": "O passaporte que ninguém conferiu",
+     "texto": "Documentos, vistos e vacinas ficaram numa conversa antiga."
+    },
+    {
+     "titulo": "A consulta que esfriou",
+     "texto": "Pediram um preço para as férias, você demorou e compraram em outro lugar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Pendências de cada viagem",
+     "texto": "Passaporte a pedir, seguro a confirmar e reserva a pagar, cada um com data e aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota pedir o passaporte da Valentina antes de segunda",
+      "zymplo": "Anotado. Te aviso antes de segunda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos dos passageiros",
+     "texto": "Pergunte quem deve, o que venceu e marque o pago. Antes de anotar um recebimento, ele pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem me deve da viagem de julho?",
+      "zymplo": "Está pendente o saldo do Gustavo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança do saldo para enviar",
+     "texto": "De uma dívida anotada você gera QR Pix ou link e envia, conforme seu país e a conta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera a cobrança do saldo do Gustavo",
+      "zymplo": "Com sua conta conectada preparo para você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Embarques e reuniões",
+     "texto": "Anote por texto ou áudio os embarques e compromissos e receba o aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a família da Elena embarca dia doze de agosto às seis",
+      "zymplo": "Anotado para doze de agosto. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que cada cliente já viajou",
+     "texto": "Veja o que foi cobrado e registrado de cada passageiro antes de oferecer o próximo destino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho registrado da Elena?",
+      "zymplo": "Mostro os valores cobrados e o que você anotou dela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Proposta em PDF, a caminho",
+     "texto": "Estamos preparando orçamentos de viagem em PDF. Ainda não está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a proposta de Cancún em PDF",
+      "zymplo": "Isso está a caminho. Por ora posso anotar que você precisa enviar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reservas online, a caminho",
+     "texto": "Estamos preparando para o cliente reservar online. Ainda não tem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Deixa a Elena reservar sozinha",
+      "zymplo": "Isso está a caminho. Por enquanto você anota a reserva e eu te aviso."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Primeiras respostas ao viajante",
+     "texto": "A caminho: um assistente que atende consultas enquanto você está ocupado."
+    },
+    {
+     "titulo": "Comissões dos vendedores",
+     "texto": "A caminho: ver o que cabe a cada pessoa da equipe."
+    },
+    {
+     "titulo": "Promoções aos viajantes",
+     "texto": "A caminho: avisar saídas e promoções a quem já viajou com você."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Emite passagem ou reserva hotel?",
+     "r": "Não. Serve para suas datas, pendências, clientes e valores a receber."
+    },
+    {
+     "p": "Lembra o passageiro de pagar?",
+     "r": "Não. O aviso é para você; você gera a cobrança e manda quando quiser."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Escreva pelo WhatsApp com os embarques já vendidos e o que falta de cada um."
+    }
+   ],
+   "cta": "Anote seu próximo embarque"
+  },
+  "en": {
+   "persona": "travel agent",
+   "titulo": "Every traveller's dates and payments in order",
+   "bajada": "Note departures, to-dos and balances on WhatsApp while you put together the next itinerary.",
+   "dolores": [
+    {
+     "titulo": "The payment deadline",
+     "texto": "The operator wants the balance tomorrow and the traveller has not sent it."
+    },
+    {
+     "titulo": "The passport nobody checked",
+     "texto": "Documents, visas and vaccines are buried in an old chat."
+    },
+    {
+     "titulo": "The enquiry that went cold",
+     "texto": "They asked for a holiday price, you were slow, and they bought elsewhere."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "To-dos for every trip",
+     "texto": "Passports to request, insurance to confirm, bookings to pay, each dated with an alert.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note to get Valentina's passport before Monday",
+      "zymplo": "Noted. I will alert you before Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Traveller balances",
+     "texto": "Ask who owes, what is overdue, and mark what is paid. It asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me for the July trip?",
+      "zymplo": "Gustavo's balance is pending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Balance request to send",
+     "texto": "From a noted debt, generate a Pix QR or link and send it, depending on your country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Generate Gustavo's balance request",
+      "zymplo": "With your account connected I will prepare it for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Departures and meetings",
+     "texto": "Note departures and appointments by text or voice and get an alert beforehand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Elena's family leaves on August twelfth at six",
+      "zymplo": "Noted for August twelfth. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each client's past trips",
+     "texto": "See what each traveller was charged and what you recorded before suggesting the next destination.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Elena?",
+      "zymplo": "Here are her charges and your notes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF proposal, on the way",
+     "texto": "We are preparing PDF travel quotes. Not available yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build the Cancun proposal as a PDF",
+      "zymplo": "That is on the way. For now I can note that you need to send it."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Online booking, on the way",
+     "texto": "We are preparing online booking for your clients. Not there yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Let Elena book on her own",
+      "zymplo": "That is on the way. For now you note the booking and I alert you."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "First replies to travellers",
+     "texto": "On the way: an assistant that takes enquiries while you are busy."
+    },
+    {
+     "titulo": "Seller commissions",
+     "texto": "On the way: see what each team member is due."
+    },
+    {
+     "titulo": "Offers to past travellers",
+     "texto": "On the way: tell people who already travelled with you about departures and deals."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it issue tickets or book hotels?",
+     "r": "No. It handles your dates, to-dos, clients and money owed."
+    },
+    {
+     "p": "Does it remind travellers to pay?",
+     "r": "No. The alert is for you; you create the request and send it when you like."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Write on WhatsApp with the departures already sold and what is missing on each."
+    }
+   ],
+   "cta": "Note your next departure"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá salidas, pendientes y saldos por WhatsApp mientras armás el próximo itinerario.",
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Anotá pedirle el pasaporte a Valentina antes del lunes"
+    }
+   },
+   {
+    "texto": "Preguntá quién debe, qué está vencido y marcá lo pagado. Antes de anotar un cobro, te pregunta."
+   },
+   {
+    "texto": "De una deuda anotada generás QR Pix o enlace de pago y lo enviás vos, según tu país y la cuenta que conectes.",
+    "ejemplo": {
+     "persona": "Generá el cobro del saldo de Gustavo",
+     "zymplo": "Con tu cuenta conectada lo preparo para que vos se lo envíes."
+    }
+   },
+   {
+    "texto": "Anotá por texto o audio las salidas y citas, y recibí el aviso antes.",
+    "ejemplo": {
+     "persona": "Anotá que la familia de Elena sale el doce de agosto a las seis"
+    }
+   },
+   {
+    "texto": "Mirá lo que se le cobró y lo registrado de cada pasajero antes de ofrecerle el próximo destino."
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá la propuesta del viaje a Cancún en PDF"
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Eso está en camino. Por ahora vos anotás la reserva y yo te aviso."
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {},
+   {
+    "texto": "En camino: avisar salidas y promociones a quienes ya viajaron con vos."
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. El aviso es para vos; generás el cobro y se lo mandás cuando quieras."
+   },
+   {
+    "r": "Escribís por WhatsApp con las salidas que ya vendiste y lo que falta de cada una."
+   }
+  ],
+  "cta": "Anotá tu próxima salida"
+ }
+}

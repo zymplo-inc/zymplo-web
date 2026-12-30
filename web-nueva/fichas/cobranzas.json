@@ -1,0 +1,481 @@
+{
+ "id": "cobranzas",
+ "textos": {
+  "es": {
+   "persona": "cobrador",
+   "titulo": "Cada deuda y cada promesa de pago anotadas",
+   "bajada": "Lleva por WhatsApp quién debe, cuánto venció y a quién volver a llamar, con un mensaje o un audio en la calle.",
+   "dolores": [
+    {
+     "titulo": "Promesas que se evaporan",
+     "texto": "Te dijeron que pagaban el viernes, pasó el día y nadie volvió a preguntar."
+    },
+    {
+     "titulo": "Cartera en cuadernos",
+     "texto": "Saldos anotados en papel o en planillas que no abres desde el celular."
+    },
+    {
+     "titulo": "Cuentas que no cierran",
+     "texto": "Cobraste a varios en la jornada y al final no sabes qué marcar como pagado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Deudas al día",
+     "texto": "Pregunta quién debe, qué está vencido y marca lo pagado. Antes de anotar un cobro te consulta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué está vencido?",
+      "zymplo": "Tienes vencidos a Hugo y a Carmen. Gustavo vence pronto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Volver a llamar, sin olvidos",
+     "texto": "Ponte avisos para cada promesa de pago. Te llegan a ti, también con los vencidos de la mañana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame el viernes que Hugo prometió pagar",
+      "zymplo": "Te aviso el viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Deudas nuevas en el acto",
+     "texto": "Anota lo que cada persona quedó debiendo. No arma planes de cuotas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Carmen quedó debiendo por la compra de ayer",
+      "zymplo": "¿Cuánto quedó? Te confirmo antes de anotarlo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Antes de la visita",
+     "texto": "Revisa lo cobrado y lo registrado de la persona antes de hablar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué pasó con Gustavo?",
+      "zymplo": "Te muestro lo registrado de Gustavo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "El cobro listo para mandar",
+     "texto": "Sobre una deuda anotada se genera QR o enlace para que tú lo envíes. Depende del país y la cuenta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el cobro de Hugo",
+      "zymplo": "Si tu cuenta lo permite, te paso el enlace para que se lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes en números",
+     "texto": "Resumen de ingresos y gastos registrados. En la app, informes para exportar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumen del mes",
+      "zymplo": "Te paso ingresos y gastos según lo anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Avisos al deudor",
+     "texto": "Un asistente que hable con los clientes está en camino. Hoy les escribes tú.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Escríbele a Carmen que pague",
+      "zymplo": "Los mensajes al cliente están en camino. Por ahora puedo recordarte que le escribas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Ruta de cobro",
+     "texto": "Ordenar las visitas en un mapa está en camino.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Arma la ruta de mañana",
+      "zymplo": "Las rutas están en camino. Por ahora puedo anotarte cada visita con hora."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cuentas más completas",
+     "texto": "En camino. Hoy ves lo que entró, lo que salió y lo pendiente."
+    },
+    {
+     "titulo": "Conexión con otras herramientas",
+     "texto": "En camino: enlazar tus datos con otros programas."
+    },
+    {
+     "titulo": "Mensajes a tu cartera",
+     "texto": "En camino: preparar envíos a varios deudores y seguirlos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo le reclama al deudor?",
+     "r": "No. Te avisa a ti y tú hablas con la persona. Los mensajes al cliente están en camino."
+    },
+    {
+     "p": "¿Arma planes de cuotas?",
+     "r": "No. Anotas lo que cada uno debe y marcas lo que se paga."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp la primera deuda que quieras seguir."
+    }
+   ],
+   "cta": "Anota tu primera deuda por WhatsApp"
+  },
+  "pt": {
+   "persona": "cobrador",
+   "titulo": "Cada dívida e promessa de pagamento anotadas",
+   "bajada": "Acompanhe no WhatsApp quem deve, o que venceu e para quem ligar de novo, por mensagem ou áudio na rua.",
+   "dolores": [
+    {
+     "titulo": "Promessa que evapora",
+     "texto": "Disseram que pagavam na sexta, o dia passou e ninguém voltou a perguntar."
+    },
+    {
+     "titulo": "Carteira em caderno",
+     "texto": "Saldos no papel ou em planilhas que você não abre pelo celular."
+    },
+    {
+     "titulo": "Conta que não fecha",
+     "texto": "Recebeu de várias pessoas no dia e no fim não sabe o que dar como pago."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Dívidas em dia",
+     "texto": "Pergunte quem deve, o que venceu e marque o pago. Antes de anotar um recebimento, ele confirma.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que está vencido?",
+      "zymplo": "Vencidos: Hugo e Carmen. O do Gustavo vence em breve."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Ligar de novo sem esquecer",
+     "texto": "Crie avisos para cada promessa. Chegam para você, também com os vencidos pela manhã.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa sexta que o Hugo prometeu pagar",
+      "zymplo": "Te aviso na sexta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Dívida nova na hora",
+     "texto": "Anote o que cada pessoa ficou devendo. Não monta parcelamento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Carmen ficou devendo a compra de ontem",
+      "zymplo": "Quanto ficou? Confirmo com você antes de anotar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Antes da visita",
+     "texto": "Veja o que já foi cobrado e registrado da pessoa antes de falar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que houve com o Gustavo?",
+      "zymplo": "Te mostro o que está registrado do Gustavo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança pronta para enviar",
+     "texto": "Sobre uma dívida anotada sai QR Pix ou link para você mandar. Depende do país e da conta conectada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera a cobrança do Hugo",
+      "zymplo": "Se a sua conta permitir, te passo o link para você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês em números",
+     "texto": "Resumo de receitas e despesas registradas. No app, relatórios para exportar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumo do mês",
+      "zymplo": "Te mostro receitas e despesas pelo que está anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Avisos para o devedor",
+     "texto": "Um assistente que conversa com os clientes está a caminho. Hoje quem escreve é você.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Escreve para a Carmen pagar",
+      "zymplo": "Mensagens ao cliente estão a caminho. Por enquanto posso te lembrar de escrever."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Rota de cobrança",
+     "texto": "Organizar as visitas num mapa está a caminho.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Monta a rota de amanhã",
+      "zymplo": "Rotas estão a caminho. Por enquanto posso anotar cada visita com horário."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Contas mais completas",
+     "texto": "A caminho. Hoje você vê o que entrou, saiu e está pendente."
+    },
+    {
+     "titulo": "Ligação com outras ferramentas",
+     "texto": "A caminho: conectar seus dados com outros programas."
+    },
+    {
+     "titulo": "Mensagens para a carteira",
+     "texto": "A caminho: preparar envios a vários devedores e acompanhar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo cobra o devedor?",
+     "r": "Não. Ele avisa você e você fala com a pessoa. Mensagens ao cliente estão a caminho."
+    },
+    {
+     "p": "Monta parcelamento?",
+     "r": "Não. Você anota o que cada um deve e marca o que for pago."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Mande no WhatsApp a primeira dívida que quer acompanhar."
+    }
+   ],
+   "cta": "Anote a primeira dívida pelo WhatsApp"
+  },
+  "en": {
+   "persona": "debt collector",
+   "titulo": "Every debt and payment promise written down",
+   "bajada": "Track on WhatsApp who owes, what is overdue and who to call back, by message or voice note on the road.",
+   "dolores": [
+    {
+     "titulo": "Promises that vanish",
+     "texto": "They said they would pay Friday, the day went by and nobody asked again."
+    },
+    {
+     "titulo": "Accounts in notebooks",
+     "texto": "Balances on paper or in spreadsheets you never open on your phone."
+    },
+    {
+     "titulo": "Totals that do not match",
+     "texto": "You collected from several people today and cannot tell what to mark paid."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Debts up to date",
+     "texto": "Ask who owes, what is overdue and mark what is paid. It confirms before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is overdue?",
+      "zymplo": "Hugo and Carmen are overdue. Gustavo is due soon."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Call back, never forget",
+     "texto": "Set reminders for each promise. They come to you, including overdue ones in the morning.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Friday that Hugo promised to pay",
+      "zymplo": "I will remind you on Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "New debts on the spot",
+     "texto": "Note what each person still owes. It does not build instalment plans.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Carmen still owes for yesterday's purchase",
+      "zymplo": "How much is left? I will confirm before saving."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Before the visit",
+     "texto": "Check what was charged and recorded for the person before you talk.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What happened with Gustavo?",
+      "zymplo": "Here is what is recorded for Gustavo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Payment request ready",
+     "texto": "A QR or link is made from a recorded debt for you to send. It depends on country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Hugo's payment request",
+      "zymplo": "If your account allows it, I will give you the link to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The month in numbers",
+     "texto": "Summary of recorded income and expenses. Export reports from the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monthly summary",
+      "zymplo": "Here are income and expenses based on your records."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Messages to debtors",
+     "texto": "An assistant that talks to clients is on the way. Today you write to them.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tell Carmen to pay",
+      "zymplo": "Messages to clients are on the way. For now I can remind you to write."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Collection route",
+     "texto": "Ordering visits on a map is on the way.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Plan tomorrow's route",
+      "zymplo": "Routes are on the way. For now I can note each visit with a time."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Fuller accounts",
+     "texto": "On the way. Today you see money in, money out and what is pending."
+    },
+    {
+     "titulo": "Links to other tools",
+     "texto": "On the way: connecting your data with other programs."
+    },
+    {
+     "titulo": "Messages to your accounts",
+     "texto": "On the way: preparing and tracking messages to several debtors."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo chase the debtor?",
+     "r": "No. It reminds you and you talk to the person. Client messages are on the way."
+    },
+    {
+     "p": "Does it build instalment plans?",
+     "r": "No. You note what each person owes and mark what gets paid."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send us on WhatsApp the first debt you want to follow."
+    }
+   ],
+   "cta": "Log your first debt on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Llevá por WhatsApp quién debe, cuánto venció y a quién volver a llamar, con un mensaje o un audio en la calle.",
+  "dolores": [
+   {},
+   {
+    "texto": "Saldos anotados en papel o en planillas que no abrís desde el celular."
+   },
+   {
+    "texto": "Cobraste a varios en la jornada y al final no sabés qué marcar como pagado."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Preguntá quién debe, qué está vencido y marcá lo pagado. Antes de anotar un cobro te consulta.",
+    "ejemplo": {
+     "zymplo": "Tenés vencidos a Hugo y a Carmen. Gustavo vence pronto."
+    }
+   },
+   {
+    "texto": "Ponete avisos para cada promesa de pago. Te llegan a vos, también con los vencidos de la mañana.",
+    "ejemplo": {
+     "persona": "Avisame el viernes que Hugo prometió pagar"
+    }
+   },
+   {
+    "texto": "Anotá lo que cada persona quedó debiendo. No arma planes de cuotas."
+   },
+   {
+    "texto": "Revisá lo cobrado y lo registrado de la persona antes de hablar."
+   },
+   {
+    "texto": "Sobre una deuda anotada se genera QR o enlace para que vos lo envíes. Depende del país y la cuenta conectada.",
+    "ejemplo": {
+     "persona": "Generá el cobro de Hugo"
+    }
+   },
+   {},
+   {
+    "texto": "Un asistente que hable con los clientes está en camino. Hoy les escribís vos.",
+    "ejemplo": {
+     "persona": "Escribile a Carmen que pague"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá la ruta de mañana"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te avisa a vos y vos hablás con la persona. Los mensajes al cliente están en camino."
+   },
+   {
+    "r": "No. Anotás lo que cada uno debe y marcás lo que se paga."
+   },
+   {
+    "r": "Escribís por WhatsApp la primera deuda que quieras seguir."
+   }
+  ],
+  "cta": "Anotá tu primera deuda por WhatsApp"
+ }
+}

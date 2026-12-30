@@ -1,0 +1,405 @@
+{
+ "id": "mecanica",
+ "textos": {
+  "es": {
+   "persona": "mecánico",
+   "titulo": "Cada auto del taller, con su historia y su cobro anotados",
+   "bajada": "Para mecánicos que entregan vehículos, fían repuestos y ya no quieren buscar en papeles qué le hicieron a cada cliente.",
+   "dolores": [
+    {
+     "titulo": "¿Qué le cambiamos?",
+     "texto": "El cliente vuelve meses después y nadie recuerda si fue la correa o la bomba de agua."
+    },
+    {
+     "titulo": "Autos entregados sin pagar",
+     "texto": "\"La semana que viene te paso\" y el papelito se pierde entre las herramientas."
+    },
+    {
+     "titulo": "Turnos en la cabeza",
+     "texto": "Con las manos llenas de grasa anotas mal el día y se te juntan dos autos en el mismo elevador."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que ya se hizo con cada cliente",
+     "texto": "Pregunta por un cliente y ve los cobros y compromisos que registraste con él.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo anotado de Ramón, el de la camioneta?",
+      "zymplo": "Tienes anotado el cambio de correa, ya pagado, y un turno para revisar la dirección."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Tu semana de taller por audio",
+     "texto": "Di quién trae el auto y cuándo, y queda en tu agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda el Gol de Marta el jueves a las 9, ruido en el tren delantero.",
+      "zymplo": "Listo: jueves a las 9, Gol de Marta, ruido en el tren delantero."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién te debe la reparación",
+     "texto": "Anota lo que quedó pendiente; antes de guardarlo, te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pedro retiró el auto y paga el viernes la reparación del embrague.",
+      "zymplo": "¿Anoto un cobro pendiente a Pedro por el embrague para el viernes? Responde sí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no se te pase llamar",
+     "texto": "Zymplo te avisa a ti a la hora que pidas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame mañana a las 8 llamar a Luis porque llegó su radiador.",
+      "zymplo": "Anotado. Mañana a las 8 te aviso que llames a Luis por el radiador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entró y lo que se fue",
+     "texto": "Manda audio o foto del comprobante y queda el gasto o el ingreso del taller.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gasté en aceite y filtros para el taller, te mando la foto.",
+      "zymplo": "Guardado en gastos del taller, categoría insumos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuestos del taller, en camino",
+     "texto": "Pronto vas a poder armar el presupuesto de la reparación desde el chat y pasárselo al cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el presupuesto del tren delantero para Marta.",
+      "zymplo": "Cuando esté disponible, vas a verlo con repuestos y mano de obra para revisarlo antes de enviarlo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de repuestos",
+     "texto": "Pronto vas a poder saber qué repuestos quedan en el estante antes de pedir más."
+    },
+    {
+     "titulo": "Ficha de cada vehículo",
+     "texto": "En camino: datos técnicos de cada auto en un solo lugar."
+    },
+    {
+     "titulo": "Cuentas para el contador",
+     "texto": "En camino: ordenar lo del mes para pasárselo a tu contador."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Tengo que dejar de atender para cargar datos?",
+     "r": "No. Mandas un audio corto mientras sigues con el auto y Zymplo lo anota en tu lista."
+    },
+    {
+     "p": "¿Zymplo le reclama la plata a mis clientes?",
+     "r": "No. Te avisa a ti cuando hay cobros vencidos; tú decides cómo hablarle a cada uno."
+    },
+    {
+     "p": "¿Necesito instalar algo para empezar?",
+     "r": "No, se empieza escribiendo por WhatsApp. Algunas cosas, como el resumen del mes, están en la app."
+    }
+   ],
+   "cta": "Ordenar mi taller por WhatsApp"
+  },
+  "pt": {
+   "persona": "mecânico",
+   "titulo": "Cada carro da oficina com histórico e cobrança anotados",
+   "bajada": "Para o mecânico que entrega carro, deixa peça fiada e não quer mais caçar papel pra saber o que fez em cada cliente.",
+   "dolores": [
+    {
+     "titulo": "O que foi trocado mesmo?",
+     "texto": "O cliente volta meses depois e ninguém lembra se foi a correia ou a bomba d'água."
+    },
+    {
+     "titulo": "Carro entregue sem pagar",
+     "texto": "\"Semana que vem eu passo\" e o papelzinho some no meio das ferramentas."
+    },
+    {
+     "titulo": "Agenda na cabeça",
+     "texto": "Com a mão suja de graxa você anota errado e caem dois carros no mesmo elevador."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que já foi feito com cada cliente",
+     "texto": "Pergunte por um cliente e veja as cobranças e os compromissos que você registrou com ele.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que eu tenho anotado do Ramon, o da caminhonete?",
+      "zymplo": "Você tem a troca da correia, já paga, e um horário pra ver a direção."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Sua semana de oficina por áudio",
+     "texto": "Fale quem traz o carro e quando, e fica na sua agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca o Gol da Marta quinta às 9, barulho na suspensão da frente.",
+      "zymplo": "Pronto: quinta às 9, Gol da Marta, barulho na suspensão da frente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem te deve o serviço",
+     "texto": "Anote o que ficou em aberto; antes de salvar, ele pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Pedro pegou o carro e paga a embreagem na sexta.",
+      "zymplo": "Anoto uma cobrança em aberto do Pedro pela embreagem pra sexta? Responde sim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Não esqueça de ligar",
+     "texto": "O Zymplo te avisa na hora que você pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra amanhã às 8 de ligar pro Luís, chegou o radiador dele.",
+      "zymplo": "Anotado. Amanhã às 8 eu te aviso pra ligar pro Luís sobre o radiador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que entrou e o que saiu",
+     "texto": "Mande áudio ou foto do comprovante e o gasto ou a entrada da oficina fica registrado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei óleo e filtro pra oficina, segue a foto.",
+      "zymplo": "Salvo nos gastos da oficina, categoria insumos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento da oficina, em breve",
+     "texto": "Em breve você vai montar o orçamento do conserto pelo chat e mandar pro cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o orçamento da suspensão da Marta.",
+      "zymplo": "Quando estiver disponível, você vai ver peças e mão de obra pra revisar antes de enviar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque de peças",
+     "texto": "Em breve você vai saber o que tem na prateleira antes de pedir mais."
+    },
+    {
+     "titulo": "Ficha de cada veículo",
+     "texto": "Em breve: os dados técnicos de cada carro num lugar só."
+    },
+    {
+     "titulo": "Contas pro contador",
+     "texto": "Em breve: o mês organizado pra passar pro seu contador."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Tenho que parar o serviço pra ficar digitando?",
+     "r": "Não. Você manda um áudio curtinho enquanto mexe no carro e o Zymplo anota."
+    },
+    {
+     "p": "O Zymplo cobra meus clientes por mim?",
+     "r": "Não. Ele avisa você quando tem cobrança vencida; quem fala com o cliente é você."
+    },
+    {
+     "p": "Preciso instalar alguma coisa?",
+     "r": "Não, é só começar mandando mensagem no WhatsApp. Algumas coisas, como o resumo do mês, ficam no app."
+    }
+   ],
+   "cta": "Organizar minha oficina no WhatsApp"
+  },
+  "en": {
+   "persona": "mechanic",
+   "titulo": "Every car in your shop, with its history and payment on record",
+   "bajada": "For mechanics who hand back cars, let customers pay later and are done digging through paper to see what was done last time.",
+   "dolores": [
+    {
+     "titulo": "What did we replace?",
+     "texto": "The customer comes back months later and no one remembers if it was the belt or the water pump."
+    },
+    {
+     "titulo": "Cars gone, money not in",
+     "texto": "\"I'll settle next week\" and the note gets lost among the tools."
+    },
+    {
+     "titulo": "Bookings in your head",
+     "texto": "With greasy hands you jot the wrong day and two cars land on the same lift."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What you've done for each customer",
+     "texto": "Ask about a customer and see the charges and appointments you logged with them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Ray, the pickup guy?",
+      "zymplo": "You logged his belt change, already paid, and a visit to check the steering."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Your shop week by voice note",
+     "texto": "Say who is dropping off and when, and it lands in your calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put Marta's hatchback on Thursday at 9, front-end noise.",
+      "zymplo": "Done: Thursday at 9, Marta's hatchback, front-end noise."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who owes you for a repair",
+     "texto": "Log what's still unpaid; Zymplo checks with you before saving.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pete picked up the car and pays for the clutch on Friday.",
+      "zymplo": "Should I log Pete's clutch payment as due Friday? Reply yes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Don't forget that call",
+     "texto": "Zymplo reminds you at the time you choose.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me tomorrow at 8 to call Luis, his radiator came in.",
+      "zymplo": "Got it. Tomorrow at 8 I'll remind you to call Luis about the radiator."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and money out",
+     "texto": "Send a voice note or receipt photo and the shop expense or income is saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought oil and filters for the shop, here's the photo.",
+      "zymplo": "Saved under shop expenses, supplies."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Repair quotes, coming soon",
+     "texto": "Soon you'll be able to build a repair quote from chat and send it to the customer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put together the front-end quote for Marta.",
+      "zymplo": "Once it's available, you'll see parts and labor to check before sending."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Parts stock",
+     "texto": "Coming soon: know what's on the shelf before ordering more."
+    },
+    {
+     "titulo": "A sheet per vehicle",
+     "texto": "Coming soon: each car's technical details in one place."
+    },
+    {
+     "titulo": "Books for your accountant",
+     "texto": "Coming soon: the month tidied up to hand to your accountant."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Do I have to stop working to type things in?",
+     "r": "No. Send a quick voice note while you keep working and Zymplo writes it down."
+    },
+    {
+     "p": "Will Zymplo chase my customers for money?",
+     "r": "No. It tells you when a payment is overdue; you decide how to talk to them."
+    },
+    {
+     "p": "Do I need to install anything?",
+     "r": "No, you start by messaging on WhatsApp. Some things, like the monthly summary, live in the app."
+    }
+   ],
+   "cta": "Get my shop organized on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Con las manos llenas de grasa anotás mal el día y se te juntan dos autos en el mismo elevador."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Preguntá por un cliente y mirá los cobros y compromisos que registraste con él.",
+    "ejemplo": {
+     "zymplo": "Tenés anotado el cambio de correa, ya pagado, y un turno para revisar la dirección."
+    }
+   },
+   {
+    "texto": "Decí quién trae el auto y cuándo, y queda en tu agenda.",
+    "ejemplo": {
+     "persona": "Agendá el Gol de Marta el jueves a las 9, ruido en el tren delantero."
+    }
+   },
+   {
+    "texto": "Anotá lo que quedó pendiente; antes de guardarlo, te pregunta.",
+    "ejemplo": {
+     "zymplo": "¿Anoto un cobro pendiente a Pedro por el embrague para el viernes? Respondé sí."
+    }
+   },
+   {
+    "texto": "Zymplo te avisa a vos a la hora que pidas.",
+    "ejemplo": {
+     "persona": "Recordame mañana a las 8 llamar a Luis porque llegó su radiador."
+    }
+   },
+   {
+    "texto": "Mandá audio o foto del comprobante y queda el gasto o el ingreso del taller."
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá el presupuesto del tren delantero para Marta."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Mandás un audio corto mientras seguís con el auto y Zymplo lo anota en tu lista."
+   },
+   {
+    "r": "No. Te avisa a vos cuando hay cobros vencidos; vos decidís cómo hablarle a cada uno."
+   },
+   {}
+  ]
+ }
+}

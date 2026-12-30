@@ -1,0 +1,402 @@
+{
+ "id": "queseria-y-lacteos",
+ "textos": {
+  "es": {
+   "persona": "quien hace quesos",
+   "titulo": "Tus quesos a tiempo, tu leche anotada y tus cobros a la vista",
+   "bajada": "Para queserías y lácteos artesanales: la leche que compras, los volteos que no se olvidan y quién te debe, por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "La horma que esperaba volteo",
+     "texto": "Entre el ordeñe, la cuba y el reparto, se pasa el día de voltear o salar."
+    },
+    {
+     "titulo": "La leche de cada tambo",
+     "texto": "Entregas diarias de distintos productores y a fin de quincena nadie sabe bien cuánto toca."
+    },
+    {
+     "titulo": "Vendes a almacenes a plazo",
+     "texto": "Las hormas salen, el pago demora y el monto pendiente vive en tu memoria."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para la cámara",
+     "texto": "Recordatorios puntuales o repetidos para voltear, salar o limpiar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame voltear las hormas todos los lunes",
+      "zymplo": "Listo. Te aviso cada lunes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "La leche anotada",
+     "texto": "Cada compra por mensaje o foto del comprobante, para consultarla después.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota la compra de leche del tambo de Hugo",
+      "zymplo": "Anotada a Hugo con el importe que me dijiste. ¿Tienes el comprobante?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién debe y qué venció",
+     "texto": "Te avisa a ti de lo pendiente para que reclames tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué almacén está atrasado?",
+      "zymplo": "El almacén La Esquina está vencido. El de doña Nora vence pronto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Números para decidir",
+     "texto": "Resumen de ingresos y gastos para mirar en la app o pasar al contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto pesó la leche en los gastos del mes?",
+      "zymplo": "Te armo el resumen. La leche es tu gasto principal, seguida de la energía."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura donde está disponible",
+     "texto": "Factura o nota de tus ventas en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito factura para el restaurante El Patio",
+      "zymplo": "La preparo con el importe que me dijiste, si tu país la tiene. ¿Está bien el nombre?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada comprador con su ficha",
+     "texto": "Contactos e historial de restaurantes, ferias y almacenes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda al restaurante El Patio",
+      "zymplo": "Guardado en tus clientes."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: cada horma rastreada",
+     "texto": "Vas a poder saber de qué leche salió cada tanda y a quién llegó."
+    },
+    {
+     "titulo": "En camino: stock de la cámara",
+     "texto": "Vas a ver cuántas hormas tienes madurando y listas."
+    },
+    {
+     "titulo": "En camino: avisos de vencimiento",
+     "texto": "Vas a saber qué yogur o ricota está por vencer."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva la trazabilidad de mis lotes?",
+     "r": "Todavía no. Está en camino. Hoy te ayuda con tus compras de leche, cobros y recordatorios."
+    },
+    {
+     "p": "¿Me avisa cuando vence un producto?",
+     "r": "Puedes crear un recordatorio para esa fecha. El control automático de vencimientos está en camino."
+    },
+    {
+     "p": "¿Le avisa a mis compradores que ya salió el reparto?",
+     "r": "No. Los avisos son para ti; con tus compradores hablas tú."
+    }
+   ],
+   "cta": "Cuidar mi quesería"
+  },
+  "pt": {
+   "persona": "quem faz queijo",
+   "titulo": "Queijo virado na hora, leite anotado e recebimentos à vista",
+   "bajada": "Pra queijarias e laticínios artesanais: o leite que você compra, a virada que não escapa e quem te deve, pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A peça esperando virar",
+     "texto": "Entre ordenha, tanque e entrega, passa o dia de virar ou salgar."
+    },
+    {
+     "titulo": "O leite de cada produtor",
+     "texto": "Entregas diárias de vários sítios e no fim da quinzena ninguém sabe bem quanto é de cada um."
+    },
+    {
+     "titulo": "Venda pra mercado a prazo",
+     "texto": "As peças saem, o pagamento demora e o valor fica só na sua cabeça."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembretes pra câmara",
+     "texto": "Lembretes únicos ou repetidos pra virar, salgar ou limpar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de virar os queijos toda segunda",
+      "zymplo": "Pronto. Aviso você toda segunda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O leite anotado",
+     "texto": "Cada compra por mensagem ou foto do comprovante, pra consultar depois.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a compra de leite do sítio do Hugo",
+      "zymplo": "Anotada pro Hugo com o valor que você disse. Tem o comprovante?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem deve e o que venceu",
+     "texto": "Avisa você do que está pendente pra você cobrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Qual mercado está atrasado?",
+      "zymplo": "A mercearia da Esquina venceu. A da dona Nora vence logo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Números pra decidir",
+     "texto": "Resumo de entradas e gastos pra ver no app ou passar pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto o leite pesou nos gastos do mês?",
+      "zymplo": "Montei o resumo. O leite é seu maior gasto, seguido da energia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota onde está disponível",
+     "texto": "Nota fiscal das suas vendas nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso de nota pro restaurante O Pátio",
+      "zymplo": "Preparo com o valor que você disse, se seu país tiver. O nome está certo?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada comprador com sua ficha",
+     "texto": "Contato e histórico de restaurantes, feiras e mercados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o restaurante O Pátio",
+      "zymplo": "Salvo nos seus clientes."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: cada peça rastreada",
+     "texto": "Você vai saber de qual leite saiu cada leva e pra quem foi."
+    },
+    {
+     "titulo": "Chegando: estoque da câmara",
+     "texto": "Você vai ver quantas peças estão curando e prontas."
+    },
+    {
+     "titulo": "Chegando: aviso de validade",
+     "texto": "Você vai saber qual iogurte ou ricota está perto de vencer."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Faz a rastreabilidade dos meus lotes?",
+     "r": "Ainda não. Está a caminho. Hoje anota compras de leite, recebimentos e lembretes."
+    },
+    {
+     "p": "Avisa quando um produto vence?",
+     "r": "Você pode criar um lembrete pra essa data. O controle automático de validade está a caminho."
+    },
+    {
+     "p": "Avisa meus compradores que a entrega saiu?",
+     "r": "Não. Os avisos são pra você; com eles quem fala é você."
+    }
+   ],
+   "cta": "Cuidar da minha queijaria"
+  },
+  "en": {
+   "persona": "cheesemaker",
+   "titulo": "Cheese turned on time, milk logged, payments in sight",
+   "bajada": "For small cheese and dairy makers: the milk you buy, the turns you must not miss and who owes you, on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A wheel waiting to be turned",
+     "texto": "Between milking, vat and delivery, the turning or salting day slips by."
+    },
+    {
+     "titulo": "Milk from every farm",
+     "texto": "Daily deliveries from several farms and at pay time nobody is sure who is due what."
+    },
+    {
+     "titulo": "Shops that pay later",
+     "texto": "Wheels leave, payment lags and the pending amount lives in your head."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Alerts for the cellar",
+     "texto": "One-off or repeating reminders to turn, salt or clean.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to turn the wheels every Monday",
+      "zymplo": "Done. I will alert you every Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Milk on record",
+     "texto": "Each purchase by message or receipt photo, to look up later.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Log the milk bought from Hugo's farm",
+      "zymplo": "Logged under Hugo with the amount you told me. Got the receipt?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who owes and what is overdue",
+     "texto": "Tells you what is pending so you can ask.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which shop is late?",
+      "zymplo": "Corner Store is overdue. Nora's is due soon."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Numbers to decide with",
+     "texto": "Income and expense summary to view in the app or pass to your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much did milk weigh in this month's costs?",
+      "zymplo": "Here is the summary. Milk is your biggest cost, then power."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices where available",
+     "texto": "Invoice or tax receipt for your sales in the countries where it is offered.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need an invoice for Patio restaurant",
+      "zymplo": "I will prepare it with the amount you told me, if your country has it. Is the name right?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A file per buyer",
+     "texto": "Contacts and history for restaurants, markets and shops.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Patio restaurant",
+      "zymplo": "Saved in your customers."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: traceable wheels",
+     "texto": "You will know which milk made each batch and who got it."
+    },
+    {
+     "titulo": "Coming: cellar stock",
+     "texto": "You will see how many wheels are ageing and ready."
+    },
+    {
+     "titulo": "Coming: expiry alerts",
+     "texto": "You will know which yogurt or ricotta is close to expiring."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it trace my batches?",
+     "r": "Not yet. It is on the way. Today it logs milk purchases, payments and reminders."
+    },
+    {
+     "p": "Will it warn me when a product expires?",
+     "r": "You can set a reminder for that date. Automatic expiry tracking is on the way."
+    },
+    {
+     "p": "Does it tell buyers the delivery left?",
+     "r": "No. Alerts are for you; you talk to your buyers."
+    }
+   ],
+   "cta": "Look after my cheese"
+  }
+ },
+ "voseo": {
+  "bajada": "Para queserías y lácteos artesanales: la leche que comprás, los volteos que no se olvidan y quién te debe, por WhatsApp.",
+  "dolores": [
+   {},
+   {},
+   {
+    "titulo": "Vendés a almacenes a plazo"
+   }
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Recordame voltear las hormas todos los lunes"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá la compra de leche del tambo de Hugo",
+     "zymplo": "Anotada a Hugo con el importe que me dijiste. ¿Tenés el comprobante?"
+    }
+   },
+   {
+    "texto": "Te avisa a vos de lo pendiente para que reclames vos."
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá al restaurante El Patio"
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "Vas a ver cuántas hormas tenés madurando y listas."
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Podés crear un recordatorio para esa fecha. El control automático de vencimientos está en camino."
+   },
+   {
+    "r": "No. Los avisos son para vos; con tus compradores hablás vos."
+   }
+  ]
+ }
+}

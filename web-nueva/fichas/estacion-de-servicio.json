@@ -1,0 +1,432 @@
+{
+ "id": "estacion-de-servicio",
+ "textos": {
+  "es": {
+   "persona": "encargado de estación de servicio",
+   "titulo": "Cuentas de flotas, proveedores y pendientes de la estación",
+   "bajada": "Para encargados de estaciones: lo fiado a las flotas, las compras del minimercado, las tareas del turno y tus comprobantes.",
+   "dolores": [
+    {
+     "titulo": "Flotas a cuenta",
+     "texto": "Camiones y remises cargan toda la semana y al cierre nadie tiene la suma clara."
+    },
+    {
+     "titulo": "Pendientes entre turnos",
+     "texto": "El aviso del surtidor o del baño se pierde al cambiar el personal."
+    },
+    {
+     "titulo": "Compras del minimercado",
+     "texto": "Bebidas y lubricantes llegan y el remito queda en un cajón."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Cuentas de cada flota",
+     "texto": "Registra lo que cada cliente quedó debiendo y consulta el saldo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué debe Remises del Centro?",
+      "zymplo": "Remises del Centro tiene pendientes las cargas de la semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Mercadería recibida",
+     "texto": "Anota cada compra apenas llega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Llegaron los aceites y las bebidas.",
+      "zymplo": "Compra registrada: aceites y bebidas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Contactos de abastecimiento",
+     "texto": "Guarda a quién le pides cada cosa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Silvio, proveedor de lubricantes.",
+      "zymplo": "Silvio está en tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura a las flotas",
+     "texto": "Emite tu factura o nota según tu país cuando corresponda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la factura de la semana para Remises del Centro.",
+      "zymplo": "Datos listos. ¿Confirmas la emisión?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendientes del turno",
+     "texto": "Anota y borra tareas para que no se pierdan.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota revisar el pico del surtidor dos.",
+      "zymplo": "Tarea anotada: revisar el pico del surtidor dos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes de la estación",
+     "texto": "En la app ves lo que entró y salió.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo viene el mes?",
+      "zymplo": "El resumen de entradas y salidas está en la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "control_combustible",
+     "titulo": "Control de tanques, en camino",
+     "texto": "Pronto vas a poder seguir las existencias de combustible.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "¿Cuánto queda en el tanque de diésel?",
+      "zymplo": "Todavía no controlo tanques: está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Caja del minimercado",
+     "texto": "En camino: vender en el mostrador con detalle."
+    },
+    {
+     "titulo": "Stock de la tienda",
+     "texto": "En camino: saber qué falta reponer."
+    },
+    {
+     "titulo": "Premios a clientes",
+     "texto": "En camino: recompensar a quienes cargan seguido."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Reemplaza el controlador de los surtidores?",
+     "r": "No. Se ocupa de cuentas, compras, tareas y registros, no de los surtidores."
+    },
+    {
+     "p": "¿Lo usa todo el personal?",
+     "r": "Conviene empezar con la persona encargada, desde su WhatsApp."
+    },
+    {
+     "p": "¿Puedo exportar la información?",
+     "r": "Sí, desde la app puedes exportar tus datos."
+    }
+   ],
+   "cta": "Ordenar mi estación por WhatsApp"
+  },
+  "pt": {
+   "persona": "gerente de posto",
+   "titulo": "Contas de frota, fornecedores e pendências do posto",
+   "bajada": "Para quem cuida de posto: o fiado das frotas, as compras da loja de conveniência, as tarefas do turno e suas notas.",
+   "dolores": [
+    {
+     "titulo": "Frota na conta",
+     "texto": "Caminhão e táxi abastecem a semana toda e no fechamento ninguém tem a soma clara."
+    },
+    {
+     "titulo": "Recado entre turnos",
+     "texto": "O aviso da bomba ou do banheiro se perde na troca de pessoal."
+    },
+    {
+     "titulo": "Compra da conveniência",
+     "texto": "Bebida e lubrificante chegam e o romaneio fica na gaveta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Conta de cada frota",
+     "texto": "Registre o que cada cliente ficou devendo e consulte o saldo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que a Táxi Centro deve?",
+      "zymplo": "A Táxi Centro tem em aberto os abastecimentos da semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Mercadoria recebida",
+     "texto": "Anote cada compra assim que chegar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Chegaram os óleos e as bebidas.",
+      "zymplo": "Compra registrada: óleos e bebidas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Contatos de abastecimento",
+     "texto": "Guarde de quem você pede cada coisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Sílvio, fornecedor de lubrificante.",
+      "zymplo": "Sílvio está nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pras frotas",
+     "texto": "Emita sua nota dependendo do seu país quando for o caso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota da semana pra Táxi Centro.",
+      "zymplo": "Dados prontos. Confirma a emissão?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendências do turno",
+     "texto": "Anote e apague tarefas pra nada se perder.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota revisar o bico da bomba dois.",
+      "zymplo": "Tarefa anotada: revisar o bico da bomba dois."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês do posto",
+     "texto": "No app você vê o que entrou e saiu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como está o mês?",
+      "zymplo": "O resumo de entradas e saídas está no app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "control_combustible",
+     "titulo": "Controle de tanque, em breve",
+     "texto": "Em breve você vai acompanhar o estoque de combustível.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Quanto tem no tanque de diesel?",
+      "zymplo": "Ainda não controlo tanque: está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Caixa da conveniência",
+     "texto": "Em breve: vender no balcão com detalhe."
+    },
+    {
+     "titulo": "Estoque da loja",
+     "texto": "Em breve: saber o que falta repor."
+    },
+    {
+     "titulo": "Prêmios pro cliente",
+     "texto": "Em breve: recompensar quem abastece sempre."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele substitui o controle das bombas?",
+     "r": "Não. Cuida de contas, compras, tarefas e registros, não das bombas."
+    },
+    {
+     "p": "Toda a equipe usa?",
+     "r": "Vale começar com quem gerencia, pelo próprio WhatsApp."
+    },
+    {
+     "p": "Dá pra exportar as informações?",
+     "r": "Dá, pelo app você exporta seus dados."
+    }
+   ],
+   "cta": "Organizar meu posto no WhatsApp"
+  },
+  "en": {
+   "persona": "gas station manager",
+   "titulo": "Fleet accounts, suppliers and shift to-dos at the station",
+   "bajada": "For station managers: log fleet tabs, convenience store purchases, shift tasks and your invoices.",
+   "dolores": [
+    {
+     "titulo": "Fleets on account",
+     "texto": "Trucks and cabs fill up all week and at close nobody has a clear total."
+    },
+    {
+     "titulo": "Lost shift notes",
+     "texto": "A pump or restroom issue gets lost at handover."
+    },
+    {
+     "titulo": "Store deliveries",
+     "texto": "Drinks and lubricants arrive and the slip ends up in a drawer."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Each fleet's account",
+     "texto": "Record what each client owes and check the balance.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What does Downtown Cabs owe?",
+      "zymplo": "Downtown Cabs has this week's fill-ups open."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Goods received",
+     "texto": "Log each purchase as it arrives.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The oils and drinks are in.",
+      "zymplo": "Purchase logged: oils and drinks."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Supply contacts",
+     "texto": "Keep who you order each thing from.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Silvio, lubricant supplier.",
+      "zymplo": "Silvio is in your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices for fleets",
+     "texto": "Issue your invoice when needed, where available in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make this week's invoice for Downtown Cabs.",
+      "zymplo": "Details ready. Confirm issuing?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Shift to-dos",
+     "texto": "Add and clear tasks so nothing gets lost.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note: check the nozzle on pump two.",
+      "zymplo": "Task saved: check pump two nozzle."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The station's month",
+     "texto": "The app shows what came in and went out.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How's the month going?",
+      "zymplo": "The money in and out summary is in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "control_combustible",
+     "titulo": "Tank monitoring, coming soon",
+     "texto": "Soon you'll follow fuel levels.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "How much is left in the diesel tank?",
+      "zymplo": "I don't monitor tanks yet: it's on the way."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Store checkout",
+     "texto": "Coming soon: counter sales with details."
+    },
+    {
+     "titulo": "Store stock",
+     "texto": "Coming soon: know what to restock."
+    },
+    {
+     "titulo": "Customer rewards",
+     "texto": "Coming soon: reward frequent fill-ups."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it replace the pump controller?",
+     "r": "No. It handles accounts, purchases, tasks and records, not the pumps."
+    },
+    {
+     "p": "Does the whole crew use it?",
+     "r": "Best to start with the manager, from their own WhatsApp."
+    },
+    {
+     "p": "Can I export the information?",
+     "r": "Yes, you can export your data from the app."
+    }
+   ],
+   "cta": "Organize my station on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Registrá lo que cada cliente quedó debiendo y consultá el saldo."
+   },
+   {
+    "texto": "Anotá cada compra apenas llega."
+   },
+   {
+    "texto": "Guardá a quién le pedís cada cosa.",
+    "ejemplo": {
+     "persona": "Guardá a Silvio, proveedor de lubricantes."
+    }
+   },
+   {
+    "texto": "Emití tu factura o nota según tu país cuando corresponda.",
+    "ejemplo": {
+     "persona": "Hacé la factura de la semana para Remises del Centro.",
+     "zymplo": "Datos listos. ¿Confirmás la emisión?"
+    }
+   },
+   {
+    "texto": "Anotá y borrá tareas para que no se pierdan.",
+    "ejemplo": {
+     "persona": "Anotá revisar el pico del surtidor dos."
+    }
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Sí, desde la app podés exportar tus datos."
+   }
+  ]
+ },
+ "sin_nota": {
+  "en": [
+   [
+    "shift tasks and your invoices",
+    "and shift tasks"
+   ]
+  ]
+ }
+}

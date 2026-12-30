@@ -1,0 +1,468 @@
+{
+ "id": "laboratorio-de-protesis-dental",
+ "textos": {
+  "es": {
+   "persona": "protésica o protésico dental",
+   "titulo": "Cada trabajo con su fecha de entrega y su dentista al día",
+   "bajada": "Para laboratorios dentales: qué hay que entregar, qué dentista te debe, las compras de materiales y avisos para ti, por audio desde la mesa de trabajo.",
+   "dolores": [
+    {
+     "titulo": "Entregas que se amontonan",
+     "texto": "Coronas, placas y prótesis con fechas distintas y una sola memoria."
+    },
+    {
+     "titulo": "Cuenta por dentista",
+     "texto": "Cada odontólogo paga cuando quiere y hay que sumar trabajo por trabajo."
+    },
+    {
+     "titulo": "Manos llenas de yeso",
+     "texto": "Parar a escribir en la computadora no es opción."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Fechas de entrega dictadas",
+     "texto": "Manda un audio sin dejar el trabajo y queda la entrega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entregar la corona para el doctor Ríos el jueves a las 17",
+      "zymplo": "Anotada el jueves a las 17."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso un día antes",
+     "texto": "Zymplo te avisa a ti para terminar a tiempo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el miércoles la corona del doctor Ríos",
+      "zymplo": "Te aviso el miércoles."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cuenta de cada odontólogo",
+     "texto": "Anota trabajos sin pagar y marca cuando transfieran.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe este mes?",
+      "zymplo": "Te listo los pendientes por dentista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Materiales al día",
+     "texto": "Registra yeso, cera o resina al comprarlos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré resina y yeso",
+      "zymplo": "Compra registrada. ¿Agregas el monto?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Indicaciones y recetas de trabajo",
+     "texto": "Manda la foto de la orden del dentista y queda guardada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la orden del doctor Ríos",
+      "zymplo": "Guardada en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo para el consultorio",
+     "texto": "En la app armas el recibo del trabajo cobrado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo para el doctor Ríos",
+      "zymplo": "Ármalo desde el cobro en la app y compártelo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Órdenes de trabajo, en camino",
+     "texto": "Pronto vas a poder seguir cada trabajo por etapas.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿En qué etapa está la placa de la doctora Paz?",
+      "zymplo": "La placa de la doctora Paz está en terminación."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "trazabilidad_lotes",
+     "titulo": "Lotes de materiales, en camino",
+     "texto": "Vas a poder saber qué lote de material usó cada trabajo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Qué lote usé en la corona de Ríos?",
+      "zymplo": "Se usó el lote de resina recibido el mes pasado."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Materiales en depósito",
+     "texto": "En camino: saber cuánto queda antes de pedir."
+    },
+    {
+     "titulo": "Diseño digital",
+     "texto": "Pronto vas a poder enlazar tus diseños con cada trabajo."
+    },
+    {
+     "titulo": "Reparto a consultorios",
+     "texto": "En camino: ordenar las entregas del día."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Avisa al dentista que ya está listo?",
+     "r": "No. Te avisa a ti y tú decides cuándo mandarlo."
+    },
+    {
+     "p": "¿Sigue las etapas de cada trabajo?",
+     "r": "Todavía no; está en camino. Hoy anotas la entrega en la agenda."
+    },
+    {
+     "p": "¿Necesito dejar la mesa para usarlo?",
+     "r": "No, manda un audio desde el teléfono."
+    }
+   ],
+   "cta": "Ordena tus entregas por WhatsApp"
+  },
+  "pt": {
+   "persona": "protética ou protético dental",
+   "titulo": "Cada trabalho com data de entrega e o dentista em dia",
+   "bajada": "Pra laboratório de prótese: o que entregar, qual dentista deve, compra de material e avisos pra você, por áudio direto da bancada.",
+   "dolores": [
+    {
+     "titulo": "Entregas acumuladas",
+     "texto": "Coroa, placa e prótese com datas diferentes e uma memória só."
+    },
+    {
+     "titulo": "Conta por dentista",
+     "texto": "Cada um paga quando quer e você soma trabalho por trabalho."
+    },
+    {
+     "titulo": "Mão suja de gesso",
+     "texto": "Parar pra digitar no computador não dá."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Datas de entrega ditadas",
+     "texto": "Mande um áudio sem largar o trabalho e a entrega fica salva.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entregar a coroa do doutor Rios quinta às 17",
+      "zymplo": "Anotada quinta às 17."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso um dia antes",
+     "texto": "O Zymplo avisa você pra terminar a tempo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra quarta da coroa do doutor Rios",
+      "zymplo": "Quarta te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Conta de cada dentista",
+     "texto": "Anote trabalhos sem pagar e marque quando caírem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem me deve esse mês?",
+      "zymplo": "Te listo os pendentes por dentista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Material em dia",
+     "texto": "Registre gesso, cera ou resina na compra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei resina e gesso",
+      "zymplo": "Compra registrada. Quer colocar o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Pedidos do dentista guardados",
+     "texto": "Mande a foto da ficha de pedido e ela fica guardada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o pedido do doutor Rios",
+      "zymplo": "Guardado nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo pro consultório",
+     "texto": "No app você monta o recibo do trabalho pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo pro doutor Rios",
+      "zymplo": "Monte pelo pagamento no app e compartilhe."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordens de trabalho, em breve",
+     "texto": "Em breve você vai poder acompanhar cada trabalho por etapa.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Em que etapa está a placa da doutora Paz?",
+      "zymplo": "A placa da doutora Paz está no acabamento."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "trazabilidad_lotes",
+     "titulo": "Lote do material, em breve",
+     "texto": "Você vai poder saber qual lote cada trabalho usou.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Que lote usei na coroa do Rios?",
+      "zymplo": "Foi usado o lote de resina que chegou no mês passado."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Material no estoque",
+     "texto": "Em breve: saber quanto sobra antes de pedir."
+    },
+    {
+     "titulo": "Desenho digital",
+     "texto": "Em breve você vai poder ligar seus desenhos a cada trabalho."
+    },
+    {
+     "titulo": "Rota de entrega",
+     "texto": "Em breve: organizar as entregas do dia aos consultórios."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele avisa o dentista que está pronto?",
+     "r": "Não. Ele avisa você, e você decide quando enviar."
+    },
+    {
+     "p": "Ele acompanha as etapas do trabalho?",
+     "r": "Ainda não; está a caminho. Hoje você anota a entrega na agenda."
+    },
+    {
+     "p": "Preciso sair da bancada pra usar?",
+     "r": "Não, mande um áudio pelo celular."
+    }
+   ],
+   "cta": "Organizar minhas entregas no WhatsApp"
+  },
+  "en": {
+   "persona": "dental technician",
+   "titulo": "Every case with its due date and each dentist accounted for",
+   "bajada": "For dental labs: what is due, which dentist owes you, material buys and pings for you, by voice note right from the bench.",
+   "dolores": [
+    {
+     "titulo": "Cases piling up",
+     "texto": "Crowns, guards and dentures with different due dates and only one memory."
+    },
+    {
+     "titulo": "A tab per dentist",
+     "texto": "Each one pays on their own time and you add up case by case."
+    },
+    {
+     "titulo": "Plaster on your hands",
+     "texto": "Stopping to type at a computer is not an option."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Due dates by voice",
+     "texto": "Send a note without leaving the bench and the delivery is saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Deliver Dr. Rios's crown Thursday at 5 pm",
+      "zymplo": "Saved for Thursday at 5 pm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "A ping the day before",
+     "texto": "Zymplo pings you so you finish in time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Wednesday about Dr. Rios's crown",
+      "zymplo": "I will ping you Wednesday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Each dentist's account",
+     "texto": "Note unpaid cases and tick them when the transfer lands.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me this month?",
+      "zymplo": "Here are the pending items by dentist."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Materials on record",
+     "texto": "Log plaster, wax or resin when you buy it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought resin and plaster",
+      "zymplo": "Purchase logged. Add the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Dentists' work slips",
+     "texto": "Send a photo of the dentist's order and it is stored.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Keep Dr. Rios's order",
+      "zymplo": "Saved with your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Receipt for the dental office",
+     "texto": "In the app you create the receipt for a paid case.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Receipt for Dr. Rios",
+      "zymplo": "Create it from the payment in the app and share it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Work orders, coming soon",
+     "texto": "You'll be able to follow each case stage by stage.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "What stage is Dr. Paz's guard in?",
+      "zymplo": "Dr. Paz's guard is in finishing."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "trazabilidad_lotes",
+     "titulo": "Material batches, coming soon",
+     "texto": "You'll be able to tell which batch went into each case.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Which batch did I use on Rios's crown?",
+      "zymplo": "The resin batch received last month was used."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Material stock",
+     "texto": "Coming soon: know what is left before reordering."
+    },
+    {
+     "titulo": "Digital design",
+     "texto": "You'll be able to link your designs to each case."
+    },
+    {
+     "titulo": "Office delivery runs",
+     "texto": "Coming soon: organize the day's drop-offs."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it tell the dentist the case is ready?",
+     "r": "No. It pings you and you decide when to send it."
+    },
+    {
+     "p": "Does it follow each case's stages?",
+     "r": "Not yet; it is on the way. Today you note the delivery on the calendar."
+    },
+    {
+     "p": "Do I have to leave the bench to use it?",
+     "r": "No, send a voice note from your phone."
+    }
+   ],
+   "cta": "Organize my cases on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Para laboratorios dentales: qué hay que entregar, qué dentista te debe, las compras de materiales y avisos para vos, por audio desde la mesa de trabajo.",
+  "resuelve": [
+   {
+    "texto": "Mandá un audio sin dejar el trabajo y queda la entrega."
+   },
+   {
+    "texto": "Zymplo te avisa a vos para terminar a tiempo.",
+    "ejemplo": {
+     "persona": "Recordame el miércoles la corona del doctor Ríos"
+    }
+   },
+   {
+    "texto": "Anotá trabajos sin pagar y marcá cuando transfieran."
+   },
+   {
+    "texto": "Registrá yeso, cera o resina al comprarlos.",
+    "ejemplo": {
+     "zymplo": "Compra registrada. ¿Agregás el monto?"
+    }
+   },
+   {
+    "texto": "Mandá la foto de la orden del dentista y queda guardada.",
+    "ejemplo": {
+     "persona": "Guardá la orden del doctor Ríos"
+    }
+   },
+   {
+    "texto": "En la app armás el recibo del trabajo cobrado.",
+    "ejemplo": {
+     "zymplo": "Armalo desde el cobro en la app y compartilo."
+    }
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te avisa a vos y vos decidís cuándo mandarlo."
+   },
+   {
+    "r": "Todavía no; está en camino. Hoy anotás la entrega en la agenda."
+   },
+   {
+    "r": "No, mandá un audio desde el teléfono."
+   }
+  ],
+  "cta": "Ordená tus entregas por WhatsApp"
+ }
+}

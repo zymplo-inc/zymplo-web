@@ -1,0 +1,398 @@
+{
+ "id": "artes-marciales",
+ "textos": {
+  "es": {
+   "persona": "profesor o sensei de artes marciales",
+   "titulo": "Grados, cuotas y horarios de tu escuela marcial en orden",
+   "bajada": "Para quien enseña en su propia academia: sabes en qué grado va cada alumno, cuándo entrena y si está al día.",
+   "dolores": [
+    {
+     "titulo": "El examen de grado se arma a ciegas",
+     "texto": "Quién está listo, desde cuándo lleva su cinturón y qué técnica le falta se reconstruye de memoria."
+    },
+    {
+     "titulo": "Cuotas que se acumulan",
+     "texto": "El chico sigue entrenando, el padre promete pasar y nadie quiere trabar la clase por eso."
+    },
+    {
+     "titulo": "Clases de prueba perdidas",
+     "texto": "Alguien viene a probar, le gusta, y nadie le escribe después."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Grado e historia de cada alumno",
+     "texto": "Anotas cinturón, fecha del último examen y lo que falta pulir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Kevin pasó a cinturón verde, le falta afinar las patadas giratorias.",
+      "zymplo": "Guardado en el historial de Kevin con la fecha de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cuotas atrasadas",
+     "texto": "Zymplo te avisa de lo vencido y deja el mensaje para la familia, que mandas tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién debe cuota?",
+      "zymplo": "Kevin y Agustina. ¿Quieres que arme el mensaje para sus padres?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Horarios por categoría",
+     "texto": "Infantiles, adultos y competidores en una agenda clara.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Los competidores entrenan los viernes a las ocho.",
+      "zymplo": "Anotado cada viernes a las ocho."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Los de la clase de prueba",
+     "texto": "Queda quién vino a probar y cómo se enteró.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vino a probar un nene de siete, los trajo una vecina.",
+      "zymplo": "En interesados, por recomendación. ¿Te recuerdo escribirle a la mamá?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Datos de cada practicante",
+     "texto": "Contacto de emergencia, edad y cuidados de salud a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda que Agustina es asmática y el contacto es su papá.",
+      "zymplo": "Guardado en su ficha."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Uniformes y protecciones vendidos",
+     "texto": "Cada venta queda a nombre del alumno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Le vendí los guantes a Kevin, los paga con la cuota.",
+      "zymplo": "Anotado como venta pendiente de Kevin."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensualidad recurrente",
+     "texto": "En camino: que la cuota se genere cada mes sola.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra las cuotas del infantil automáticamente.",
+      "zymplo": "El cobro automático está en camino. Te aviso en la fecha."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Inscripción a clases en línea",
+     "texto": "En camino: que cada alumno reserve su lugar en la clase."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva los cinturones?",
+     "r": "Puedes anotar grado y fecha en la historia de cada alumno. Un seguimiento de graduación automático no hay."
+    },
+    {
+     "p": "¿Sirve para asistencia?",
+     "r": "El control de asistencia no está hoy. Sí quedan las clases en tu agenda."
+    },
+    {
+     "p": "¿Y si los que pagan son los padres?",
+     "r": "Se guarda su contacto en la ficha del chico y el mensaje de cobro se lo mandas a ellos."
+    }
+   ],
+   "cta": "Ordenar mi escuela"
+  },
+  "pt": {
+   "persona": "professor ou mestre de artes marciais",
+   "titulo": "Faixas, mensalidades e horários da sua academia de luta em dia",
+   "bajada": "Pra quem ensina no próprio tatame: você sabe a faixa de cada aluno, quando treina e se está em dia.",
+   "dolores": [
+    {
+     "titulo": "Exame de faixa no chute",
+     "texto": "Quem está pronto, há quanto tempo usa a faixa e o que falta ajustar sai da memória."
+    },
+    {
+     "titulo": "Mensalidade acumulando",
+     "texto": "O garoto continua treinando, o pai promete passar e ninguém quer travar a aula por isso."
+    },
+    {
+     "titulo": "Aula experimental perdida",
+     "texto": "Alguém vem testar, gosta, e ninguém chama depois."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Faixa e história de cada aluno",
+     "texto": "Você anota a faixa, a data do último exame e o que falta lapidar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Kevin passou pra faixa verde, falta melhorar o chute giratório.",
+      "zymplo": "Guardado no histórico do Kevin com a data de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Mensalidades atrasadas",
+     "texto": "O Zymplo te avisa do vencido e deixa a mensagem pra família, que você envia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá devendo mensalidade?",
+      "zymplo": "Kevin e Agustina. Quer que eu monte a mensagem pros pais?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Horário por categoria",
+     "texto": "Infantil, adulto e competição numa agenda clara.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A turma de competição treina sexta às oito.",
+      "zymplo": "Anotado toda sexta às oito."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem fez aula teste",
+     "texto": "Fica quem veio experimentar e como soube.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Veio um menino de sete anos testar, indicação da vizinha.",
+      "zymplo": "Nos interessados, por indicação. Te lembro de chamar a mãe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Dados de cada praticante",
+     "texto": "Contato de emergência, idade e cuidados de saúde à mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda que a Agustina tem asma e o contato é o pai.",
+      "zymplo": "Guardado na ficha dela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Kimono e proteção vendidos",
+     "texto": "Cada venda fica no nome do aluno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi a luva pro Kevin, paga junto com a mensalidade.",
+      "zymplo": "Anotado como venda em aberto do Kevin."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade recorrente",
+     "texto": "Em breve: a cobrança gerada sozinha todo mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra a mensalidade do infantil no automático.",
+      "zymplo": "A cobrança automática está a caminho. Te aviso na data."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Vaga na aula pela internet",
+     "texto": "Em breve: cada aluno reserva seu lugar no treino."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele controla faixas?",
+     "r": "Você anota faixa e data na história de cada aluno. Acompanhamento automático de graduação não há."
+    },
+    {
+     "p": "Serve pra presença?",
+     "r": "Controle de presença não existe hoje. As aulas ficam na sua agenda."
+    },
+    {
+     "p": "E quando quem paga são os pais?",
+     "r": "O contato deles fica na ficha do aluno e a mensagem de cobrança vai pra eles, enviada por você."
+    }
+   ],
+   "cta": "Organizar meu tatame"
+  },
+  "en": {
+   "persona": "martial arts instructor",
+   "titulo": "Belts, fees and class times for your martial arts school",
+   "bajada": "For instructors running their own dojo: know each student's grade, when they train and whether they are paid up.",
+   "dolores": [
+    {
+     "titulo": "Grading from memory",
+     "texto": "Who is ready, how long on this belt and what technique is missing gets pieced together."
+    },
+    {
+     "titulo": "Fees stacking up",
+     "texto": "The kid keeps training, the parent promises to drop by and nobody wants to stop class over it."
+    },
+    {
+     "titulo": "Trial classes lost",
+     "texto": "Someone tries a class, enjoys it, and nobody follows up."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Grade and history per student",
+     "texto": "Note belt, last grading date and what needs polish.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Kevin moved to green belt, spinning kicks need work.",
+      "zymplo": "Saved to Kevin's history with today's date."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Overdue fees",
+     "texto": "Zymplo flags what is late and drafts the family message, which you send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes fees?",
+      "zymplo": "Kevin and Agustina. Shall I draft a message to their parents?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Times by group",
+     "texto": "Kids, adults and competitors on one clear calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Competitors train Fridays at eight.",
+      "zymplo": "Noted every Friday at eight."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Trial visitors",
+     "texto": "Keep who came to try and how they heard of you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A seven year old tried a class, a neighbor brought them.",
+      "zymplo": "In leads, via referral. Remind you to message the mum?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Student details",
+     "texto": "Emergency contact, age and health cautions at hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save that Agustina has asthma and her contact is her dad.",
+      "zymplo": "Saved on her record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Uniforms and pads sold",
+     "texto": "Each sale sits under the student.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sold gloves to Kevin, he pays with the fee.",
+      "zymplo": "Noted as a pending sale for Kevin."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Recurring tuition",
+     "texto": "Coming: fees created by themselves each month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Charge the kids class fees automatically.",
+      "zymplo": "Automatic charging is coming. I'll alert you on the date."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online class booking",
+     "texto": "Coming: students save their own spot in class."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track belts?",
+     "r": "You can note grade and date in each student's history. There is no automatic grading tracker."
+    },
+    {
+     "p": "Does it take attendance?",
+     "r": "Attendance tracking is not there today. Classes do stay in your calendar."
+    },
+    {
+     "p": "What if parents are the ones paying?",
+     "r": "Their contact sits on the student record and you send them the payment message."
+    }
+   ],
+   "cta": "Put my dojo in order"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien enseña en su propia academia: sabés en qué grado va cada alumno, cuándo entrena y si está al día.",
+  "resuelve": [
+   {
+    "texto": "Anotás cinturón, fecha del último examen y lo que falta pulir."
+   },
+   {
+    "texto": "Zymplo te avisa de lo vencido y deja el mensaje para la familia, que mandás vos.",
+    "ejemplo": {
+     "zymplo": "Kevin y Agustina. ¿Querés que arme el mensaje para sus padres?"
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá que Agustina es asmática y el contacto es su papá."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cobrá las cuotas del infantil automáticamente."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Podés anotar grado y fecha en la historia de cada alumno. Un seguimiento de graduación automático no hay."
+   },
+   {},
+   {
+    "r": "Se guarda su contacto en la ficha del chico y el mensaje de cobro se lo mandás a ellos."
+   }
+  ]
+ }
+}

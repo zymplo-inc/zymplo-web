@@ -110,6 +110,7 @@ const PRIMER_NIVEL: Record<string, 'sin-prefijo' | 'igual' | 'no-va'> = {
   'sitemap.xml': 'no-va',
   // Los datos de las páginas de rubro: los lee `generar-rubros.ts` desde `web-nueva/`; no se publican.
   'rubros.json': 'no-va',
+  fichas: 'no-va',
   'robots.txt': 'no-va',
 };
 

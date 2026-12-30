@@ -1,0 +1,438 @@
+{
+ "id": "asistente-virtual",
+ "textos": {
+  "es": {
+   "persona": "asistente virtual",
+   "titulo": "Ordenas agendas ajenas. Ordena también la tuya",
+   "bajada": "Anota por WhatsApp lo que te pide cada cliente, cuándo vence y cuánto te tiene que pagar.",
+   "dolores": [
+    {
+     "titulo": "Pedidos que llegan a cualquier hora",
+     "texto": "Un audio de uno, un mensaje de otro, y algo se queda sin hacer."
+    },
+    {
+     "titulo": "Cada cliente paga en su fecha",
+     "texto": "Unos al empezar el mes, otros al terminar, y tú persiguiendo de memoria."
+    },
+    {
+     "titulo": "Horas de trabajo, cuentas sin hacer",
+     "texto": "Atiendes la administración de todos y la tuya queda para el domingo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Una ficha por cliente",
+     "texto": "Guarda contacto y datos de quien te contrata, sin mezclar uno con otro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Beatriz, prefiere que le escriban de mañana",
+      "zymplo": "Guardé a Beatriz con esa preferencia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pedidos convertidos en pendientes",
+     "texto": "Reenvías la idea en un audio y queda con fecha y aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Para Beatriz, pasajes revisados antes del jueves",
+      "zymplo": "Anotado como pendiente para el jueves."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Rutinas que se repiten",
+     "texto": "Avisos para ti cada día, semana o mes: publicar, ordenar correos, preparar informes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cada lunes enviar el resumen a Nicolás",
+      "zymplo": "Listo, cada lunes te lo recuerdo para que se lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién falta pagar este mes",
+     "texto": "Pregunta qué está pendiente o vencido y marca lo que ya entró.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién no me pagó?",
+      "zymplo": "Está pendiente Nicolás. Cuando entre, dime y lo marco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo para cada cliente",
+     "texto": "Haces el recibo y lo mandas por WhatsApp o correo cuando tú lo pides.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo para Beatriz por el paquete de horas",
+      "zymplo": "Preparé el recibo. Confirma y lo envío."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Abonos automáticos, en camino",
+     "texto": "Estamos preparando cobros que se repiten solos. Todavía no está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cóbrale el abono a Nicolás todos los meses",
+      "zymplo": "Eso está en camino. Por ahora puedo recordarte cobrarlo cada mes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propuesta en PDF, en camino",
+     "texto": "Estamos preparando propuestas de tus paquetes en PDF.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma una propuesta para un cliente nuevo",
+      "zymplo": "Los PDF de presupuesto están en camino. Por ahora anoto el pendiente."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Contratos firmados",
+     "texto": "En camino: enviar tu acuerdo de servicio para que lo firmen."
+    },
+    {
+     "titulo": "Respuestas a tus prospectos",
+     "texto": "En camino: un asistente que atienda consultas sobre tus servicios."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Maneja la agenda de mis clientes?",
+     "r": "No. Anotas todo en tu propia agenda y puedes poner el nombre del cliente en cada cosa."
+    },
+    {
+     "p": "¿Cronometra las horas por cliente?",
+     "r": "Todavía no. Puedes anotar tareas y cobros."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y dictas tus clientes y lo pendiente de cada uno."
+    }
+   ],
+   "cta": "Anota el primer pendiente"
+  },
+  "pt": {
+   "persona": "assistente virtual",
+   "titulo": "Você organiza a agenda dos outros. Organize a sua",
+   "bajada": "Anote pelo WhatsApp o que cada cliente pede, quando vence e quanto ele tem que pagar.",
+   "dolores": [
+    {
+     "titulo": "Pedido em qualquer horário",
+     "texto": "Um áudio de um, uma mensagem de outro, e alguma coisa fica sem fazer."
+    },
+    {
+     "titulo": "Cada cliente paga numa data",
+     "texto": "Uns no começo do mês, outros no fim, e você cobrando de cabeça."
+    },
+    {
+     "titulo": "Muito trabalho, contas por fazer",
+     "texto": "Cuida da rotina de todo mundo e a sua fica para o domingo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Um cadastro por cliente",
+     "texto": "Guarde contato e dados de quem te contrata, sem misturar um com outro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Beatriz, ela prefere mensagem de manhã",
+      "zymplo": "Guardei a Beatriz com essa preferência."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pedido vira pendência",
+     "texto": "Você fala num áudio e fica com data e aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Para a Beatriz, passagens conferidas até quinta",
+      "zymplo": "Anotado como pendência para quinta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Rotinas que se repetem",
+     "texto": "Avisos para você todo dia, semana ou mês: postar, limpar e-mails, preparar relatórios.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra toda segunda de mandar o resumo ao Nicolás",
+      "zymplo": "Pronto, toda segunda te lembro de enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem falta pagar no mês",
+     "texto": "Pergunte o que está pendente ou vencido e marque o que já entrou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem não me pagou?",
+      "zymplo": "O Nicolás está pendente. Quando cair, me avise que eu marco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo para cada cliente",
+     "texto": "Faça o recibo e mande por WhatsApp ou e-mail quando você pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo da Beatriz pelo pacote de horas",
+      "zymplo": "Preparei o recibo. Confirme que eu envio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cobrança automática, a caminho",
+     "texto": "Estamos preparando cobranças que se repetem sozinhas. Ainda não está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra a mensalidade do Nicolás todo mês",
+      "zymplo": "Isso está a caminho. Por ora posso te lembrar de cobrar todo mês."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Proposta em PDF, a caminho",
+     "texto": "Estamos preparando propostas dos seus pacotes em PDF.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta uma proposta para um cliente novo",
+      "zymplo": "Os orçamentos em PDF estão a caminho. Por ora anoto a pendência."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Contratos assinados",
+     "texto": "A caminho: enviar seu acordo de serviço para assinarem."
+    },
+    {
+     "titulo": "Respostas a quem quer contratar",
+     "texto": "A caminho: um assistente que atende dúvidas sobre seus serviços."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele gerencia a agenda dos meus clientes?",
+     "r": "Não. Você anota tudo na sua agenda e pode citar o cliente em cada item."
+    },
+    {
+     "p": "Cronometra as horas por cliente?",
+     "r": "Ainda não. Dá para anotar tarefas e valores a receber."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Escreva pelo WhatsApp e dite seus clientes e o que está pendente de cada um."
+    }
+   ],
+   "cta": "Anote a primeira pendência"
+  },
+  "en": {
+   "persona": "virtual assistant",
+   "titulo": "You keep others organised. Keep your own work tidy too",
+   "bajada": "Note on WhatsApp what each client asks for, when it is due and how much they owe you.",
+   "dolores": [
+    {
+     "titulo": "Requests at any hour",
+     "texto": "A voice note from one, a message from another, and something gets left undone."
+    },
+    {
+     "titulo": "Every client pays on a different date",
+     "texto": "Some early in the month, others late, and you chase from memory."
+    },
+    {
+     "titulo": "Busy all week, own books undone",
+     "texto": "You handle everyone's admin and yours waits until Sunday."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "One record per client",
+     "texto": "Save contact and details of who hires you, without mixing them up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Beatrice, she prefers morning messages",
+      "zymplo": "Saved Beatrice with that preference."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Requests become to-dos",
+     "texto": "Say it in a voice note and it gets a date and an alert.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "For Beatrice, flights checked before Thursday",
+      "zymplo": "Noted as a task for Thursday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Repeating routines",
+     "texto": "Alerts to you daily, weekly or monthly: posting, clearing email, preparing reports.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me every Monday to send Nicholas the summary",
+      "zymplo": "Done, every Monday I will remind you to send it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who still has to pay",
+     "texto": "Ask what is pending or overdue and mark what has arrived.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who has not paid me?",
+      "zymplo": "Nicholas is pending. Tell me when it arrives and I will mark it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "A receipt for each client",
+     "texto": "Make the receipt and send it by WhatsApp or email when you ask.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Receipt for Beatrice's hour package",
+      "zymplo": "Receipt ready. Confirm and I will send it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Auto billing, on the way",
+     "texto": "We are preparing charges that repeat on their own. Not available yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Charge Nicholas his retainer every month",
+      "zymplo": "That is on the way. For now I can remind you to charge it each month."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF proposal, on the way",
+     "texto": "We are preparing PDF proposals for your packages.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build a proposal for a new client",
+      "zymplo": "PDF quotes are on the way. For now I will note the task."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Signed agreements",
+     "texto": "On the way: send your service agreement for signature."
+    },
+    {
+     "titulo": "Replies to prospects",
+     "texto": "On the way: an assistant that answers questions about your services."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it manage my clients' calendars?",
+     "r": "No. You note everything in your own agenda and can name the client on each item."
+    },
+    {
+     "p": "Does it time hours per client?",
+     "r": "Not yet. You can note tasks and money owed."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Write on WhatsApp and dictate your clients and what is pending for each."
+    }
+   ],
+   "cta": "Note your first to-do"
+  }
+ },
+ "voseo": {
+  "titulo": "Ordenás agendas ajenas. Ordená también la tuya",
+  "bajada": "Anotá por WhatsApp lo que te pide cada cliente, cuándo vence y cuánto te tiene que pagar.",
+  "dolores": [
+   {},
+   {
+    "texto": "Unos al empezar el mes, otros al terminar, y vos persiguiendo de memoria."
+   },
+   {
+    "texto": "Atendés la administración de todos y la tuya queda para el domingo."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Guardá contacto y datos de quien te contrata, sin mezclar uno con otro.",
+    "ejemplo": {
+     "persona": "Guardá a Beatriz, prefiere que le escriban de mañana"
+    }
+   },
+   {
+    "texto": "Reenviás la idea en un audio y queda con fecha y aviso."
+   },
+   {
+    "texto": "Avisos para vos cada día, semana o mes: publicar, ordenar correos, preparar informes.",
+    "ejemplo": {
+     "persona": "Recordame cada lunes enviar el resumen a Nicolás"
+    }
+   },
+   {
+    "texto": "Preguntá qué está pendiente o vencido y marcá lo que ya entró.",
+    "ejemplo": {
+     "zymplo": "Está pendiente Nicolás. Cuando entre, decime y lo marco."
+    }
+   },
+   {
+    "texto": "Hacés el recibo y lo mandás por WhatsApp o correo cuando vos lo pedís.",
+    "ejemplo": {
+     "zymplo": "Preparé el recibo. Confirmá y lo envío."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cobrale el abono a Nicolás todos los meses"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá una propuesta para un cliente nuevo"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Anotás todo en tu propia agenda y podés poner el nombre del cliente en cada cosa."
+   },
+   {
+    "r": "Todavía no. Podés anotar tareas y cobros."
+   },
+   {
+    "r": "Escribís por WhatsApp y dictás tus clientes y lo pendiente de cada uno."
+   }
+  ],
+  "cta": "Anotá el primer pendiente"
+ }
+}

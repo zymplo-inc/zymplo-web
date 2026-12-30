@@ -1,0 +1,394 @@
+{
+ "id": "unas",
+ "textos": {
+  "es": {
+   "persona": "manicurista",
+   "titulo": "Tus turnos de uñas anotados sin tocar el celular con esmalte",
+   "bajada": "Para manicuristas: citas por audio, retoques que te avisan, gustos de cada clienta y lo que entró en el mes.",
+   "dolores": [
+    {
+     "titulo": "Esmalte fresco, mensaje nuevo",
+     "texto": "No puedes tocar el teléfono y la clienta que preguntó se va con otra."
+    },
+    {
+     "titulo": "El retoque que nadie agenda",
+     "texto": "La clienta vuelve tarde, con la uña levantada, o no vuelve."
+    },
+    {
+     "titulo": "Me falla y pierdo el hueco",
+     "texto": "Sin un registro claro, no sabes quién suele cancelar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Cita con un audio",
+     "texto": "Di nombre, servicio y hora y queda en tu agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Priscila, esmaltado semipermanente, viernes a las cuatro.",
+      "zymplo": "Agendado el viernes a las cuatro: semipermanente para Priscila."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de retoque",
+     "texto": "Te avisa a ti cuando toca invitar a la clienta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame en tres semanas para el retoque de Priscila.",
+      "zymplo": "Anotado. En tres semanas te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Diseños y alergias",
+     "texto": "El color, la forma y lo que le irritó quedan anotados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Priscila usa forma almendra y le irrita el primer ácido.",
+      "zymplo": "Guardado en el historial de Priscila."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Seña para cuidar el hueco",
+     "texto": "Según el país y la cuenta conectada, mandas un enlace de seña.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Enlace de seña para el turno del sábado de Mica.",
+      "zymplo": "Si tu cuenta lo permite, lo preparo para que se lo mandes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Esmaltes e insumos",
+     "texto": "Foto del comprobante y queda como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de geles y limas.",
+      "zymplo": "Anotada la compra de geles y limas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quién preguntó y de dónde",
+     "texto": "Para responder cuando se libere un horario.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Flor preguntó por Instagram, quiere acrílicas.",
+      "zymplo": "Anotada Flor como interesada en acrílicas, vino de Instagram."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Página para reservar",
+     "texto": "En camino: la clienta elige hora sola."
+    },
+    {
+     "titulo": "Tarjeta de clienta fiel",
+     "texto": "En camino: contar visitas y premiar."
+    },
+    {
+     "titulo": "Opiniones de las clientas",
+     "texto": "En camino: pedir y mostrar lo que opinan de cada diseño."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Trabajo en casa y sola, ¿es para mí?",
+     "r": "Sí. Está pensado para hablarle entre clienta y clienta."
+    },
+    {
+     "p": "¿Le recuerda el turno a la clienta?",
+     "r": "El aviso te llega a ti. El mensaje lo mandas tú."
+    },
+    {
+     "p": "¿Guarda fotos de diseños?",
+     "r": "Puedes guardar la foto como documento con el nombre de la clienta."
+    }
+   ],
+   "cta": "Ordenar mis citas por WhatsApp"
+  },
+  "pt": {
+   "persona": "manicure",
+   "titulo": "Seus horários de unha sem encostar no celular com esmalte",
+   "bajada": "Pra manicures: horário por áudio, aviso de manutenção, gosto de cada cliente e o que entrou no mês.",
+   "dolores": [
+    {
+     "titulo": "Esmalte molhado, mensagem chegando",
+     "texto": "Não dá pra pegar no celular e quem perguntou vai pra outra."
+    },
+    {
+     "titulo": "A manutenção que ninguém marca",
+     "texto": "A cliente volta tarde, com a unha levantada, ou não volta."
+    },
+    {
+     "titulo": "Furo que custa o horário",
+     "texto": "Sem registro, você não sabe quem costuma desmarcar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Horário por áudio",
+     "texto": "Fale nome, serviço e hora e fica na agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Priscila, esmaltação em gel, sexta às quatro.",
+      "zymplo": "Marcado sexta às quatro: gel da Priscila."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de manutenção",
+     "texto": "Avisa você quando é hora de chamar a cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa em três semanas da manutenção da Priscila.",
+      "zymplo": "Anotado. Em três semanas te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Desenhos e alergias",
+     "texto": "Cor, formato e o que irritou ficam anotados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Priscila faz formato amendoado e tem irritação com primer ácido.",
+      "zymplo": "Guardado no histórico da Priscila."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal pra garantir o horário",
+     "texto": "Conforme o país e a conta conectada, você manda um link de sinal.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Link de sinal do horário de sábado da Mica.",
+      "zymplo": "Se sua conta permitir, preparo pra você mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Esmaltes e material",
+     "texto": "Foto do comprovante e vira gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de gel e lixa.",
+      "zymplo": "Anotada a compra de gel e lixa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem perguntou e de onde",
+     "texto": "Pra responder quando abrir horário.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Flor perguntou pelo Instagram, quer acrílico.",
+      "zymplo": "Anotei a Flor como interessada em acrílico, veio do Instagram."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Página pra marcar",
+     "texto": "Em breve: a cliente escolhe o horário sozinha."
+    },
+    {
+     "titulo": "Cartão fidelidade",
+     "texto": "Em breve: contar visitas e premiar."
+    },
+    {
+     "titulo": "Avaliações das clientes de unhas",
+     "texto": "Em breve: pedir e mostrar o que acham de cada nail art."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Atendo em casa sozinha, é pra mim?",
+     "r": "É. Foi pensado pra falar com ele entre uma cliente e outra."
+    },
+    {
+     "p": "Ele lembra a cliente do horário?",
+     "r": "O aviso chega pra você. A mensagem você manda."
+    },
+    {
+     "p": "Guarda foto de desenho?",
+     "r": "Dá pra guardar a foto como documento com o nome da cliente."
+    }
+   ],
+   "cta": "Organizar meus horários pelo WhatsApp"
+  },
+  "en": {
+   "persona": "nail tech",
+   "titulo": "Nail bookings noted without smudging your phone",
+   "bajada": "For nail techs: bookings by voice, refill alerts, each client taste and what came in this month.",
+   "dolores": [
+    {
+     "titulo": "Wet polish, new message",
+     "texto": "You cannot touch the phone and whoever asked goes elsewhere."
+    },
+    {
+     "titulo": "The refill nobody books",
+     "texto": "She comes back late with lifting nails, or not at all."
+    },
+    {
+     "titulo": "No shows eat your day",
+     "texto": "Without notes you cannot tell who tends to cancel."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Book by voice",
+     "texto": "Say name, service and time and it is on your calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Priscila, gel polish, Friday at four.",
+      "zymplo": "Booked Friday at four: gel polish for Priscila."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Refill alert",
+     "texto": "It alerts you when it is time to invite her back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me in three weeks about Priscila refill.",
+      "zymplo": "Noted. In three weeks I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Designs and allergies",
+     "texto": "Color, shape and what irritated her stay noted.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Priscila likes almond shape and reacts to acid primer.",
+      "zymplo": "Saved to Priscila history."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposit to hold the slot",
+     "texto": "By country and connected account, send a deposit link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Deposit link for Mica Saturday slot.",
+      "zymplo": "If your account allows it, I will prepare it for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Polish and supplies",
+     "texto": "Snap the receipt and it is saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of gel and file purchase.",
+      "zymplo": "Gel and file purchase saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Who asked and where from",
+     "texto": "So you can reply when a slot opens.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Flor asked on Instagram, wants acrylics.",
+      "zymplo": "Flor saved as interested in acrylics, from Instagram."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "A booking page",
+     "texto": "Coming: clients pick times on their own."
+    },
+    {
+     "titulo": "Loyalty card",
+     "texto": "Coming: count visits and reward them."
+    },
+    {
+     "titulo": "Nail client reviews",
+     "texto": "Coming: ask for and show feedback on each design."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "I work from home alone, is it for me?",
+     "r": "Yes. It is built for talking between clients."
+    },
+    {
+     "p": "Does it remind my client?",
+     "r": "The alert reaches you. You send the message."
+    },
+    {
+     "p": "Can it keep design photos?",
+     "r": "You can save the photo as a document with the client name."
+    }
+   ],
+   "cta": "Organize my appointments on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "No podés tocar el teléfono y la clienta que preguntó se va con otra."
+   },
+   {},
+   {
+    "texto": "Sin un registro claro, no sabés quién suele cancelar."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Decí nombre, servicio y hora y queda en tu agenda."
+   },
+   {
+    "texto": "Te avisa a vos cuando toca invitar a la clienta.",
+    "ejemplo": {
+     "persona": "Avisame en tres semanas para el retoque de Priscila."
+    }
+   },
+   {},
+   {
+    "texto": "Según el país y la cuenta conectada, mandás un enlace de seña."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Anotá que Flor preguntó por Instagram, quiere acrílicas."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "El aviso te llega a vos. El mensaje lo mandás vos."
+   },
+   {
+    "r": "Podés guardar la foto como documento con el nombre de la clienta."
+   }
+  ]
+ }
+}

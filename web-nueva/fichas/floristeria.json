@@ -1,0 +1,397 @@
+{
+ "id": "floristeria",
+ "textos": {
+  "es": {
+   "persona": "florista",
+   "titulo": "Ningún ramo olvidado y cada seña y saldo a la vista",
+   "bajada": "Para floristerías: encargos en tu agenda, fechas de clientes que vuelven cada año y el dinero de cada pedido claro.",
+   "dolores": [
+    {
+     "titulo": "El pedido en una libreta",
+     "texto": "Entra por teléfono, por mensaje y en el mostrador. En fechas fuertes alguno se cae."
+    },
+    {
+     "titulo": "Cobrar de memoria",
+     "texto": "Dejó seña, falta el resto, paga al recibir. Con diez pedidos a la vez se mezcla."
+    },
+    {
+     "titulo": "El aniversario que nadie recordó",
+     "texto": "El cliente que compra cada año se va a otra tienda si no le escribes a tiempo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas en tu agenda",
+     "texto": "Un audio con día, hora y dirección, y el encargo queda agendado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ramo de rosas para Carla, sábado a la mañana, calle del parque.",
+      "zymplo": "Agendado el sábado a la mañana: ramo de rosas para Carla, calle del parque."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Seña por enlace",
+     "texto": "Según el país y la cuenta que conectes, mandas un enlace para que paguen.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero un enlace para la seña del arreglo de la boda.",
+      "zymplo": "Si tu cuenta conectada lo permite, armo el enlace y tú lo envías."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Fechas que vuelven cada año",
+     "texto": "Cumpleaños y aniversarios que se repiten, con aviso para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame cada año antes del aniversario del señor Paz.",
+      "zymplo": "Guardado. Cada año te aviso unos días antes del aniversario del señor Paz."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Gustos de cada cliente",
+     "texto": "Quién compra, para quién y qué flores prefiere.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "La señora Vera siempre quiere flores blancas.",
+      "zymplo": "Anotado en la ficha de Vera: prefiere flores blancas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Mayoristas de flor",
+     "texto": "Quién trae qué, y la compra de la madrugada registrada.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda al puesto de Nilo como proveedor de follaje.",
+      "zymplo": "Guardado el puesto de Nilo como proveedor de follaje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Recorrido de entregas",
+     "texto": "En camino: ordenar las direcciones del día en el mapa.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Ordena las entregas de mañana.",
+      "zymplo": "Las rutas en el mapa están en camino. Hoy te listo las entregas agendadas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos por enlace",
+     "texto": "En camino: el cliente elige el arreglo, la fecha y el mensaje de la tarjeta."
+    },
+    {
+     "titulo": "Seguimiento del repartidor",
+     "texto": "En camino: saber qué salió y qué ya se entregó."
+    },
+    {
+     "titulo": "Vender en un mercado en línea",
+     "texto": "En camino: mostrar los arreglos a quien busca flores."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Le avisa al cliente que ya sale su ramo?",
+     "r": "No solo. El mensaje lo mandas tú desde tu WhatsApp."
+    },
+    {
+     "p": "En fechas fuertes, ¿aguanta el ritmo?",
+     "r": "Un audio por encargo y queda en tu agenda. Revisa la lista del día antes de armar."
+    },
+    {
+     "p": "¿Puedo dar factura o nota?",
+     "r": "Solo donde está disponible según tu país. El recibo se hace en la app."
+    }
+   ],
+   "cta": "Ordenar mis encargos por WhatsApp"
+  },
+  "pt": {
+   "persona": "florista",
+   "titulo": "Nenhum buquê esquecido e cada sinal e saldo à vista",
+   "bajada": "Pra floriculturas: encomenda na agenda, data de cliente que volta todo ano e o dinheiro de cada pedido claro.",
+   "dolores": [
+    {
+     "titulo": "Pedido perdido no caderno",
+     "texto": "Chega por telefone, mensagem e no balcão. Em data forte, algum escapa."
+    },
+    {
+     "titulo": "Cobrar de cabeça",
+     "texto": "Deixou sinal, falta o resto, paga na entrega. Com dez pedidos juntos, mistura."
+    },
+    {
+     "titulo": "O aniversário que passou",
+     "texto": "O cliente de todo ano vai pra outra loja se você não chamar a tempo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas na sua agenda",
+     "texto": "Um áudio com dia, hora e endereço, e a encomenda fica marcada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Buquê de rosas pra Carla, sábado de manhã, rua do parque.",
+      "zymplo": "Marcado sábado de manhã: buquê de rosas pra Carla, rua do parque."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal por link",
+     "texto": "Conforme o país e a conta conectada, você manda um link pro pagamento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero um link pro sinal do arranjo do casamento.",
+      "zymplo": "Se sua conta conectada permitir, monto o link e você envia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Datas que voltam todo ano",
+     "texto": "Aniversários que se repetem, com aviso pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa todo ano antes do aniversário de casamento do seu Paz.",
+      "zymplo": "Guardado. Todo ano te aviso uns dias antes da data do seu Paz."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "O gosto de cada cliente",
+     "texto": "Quem compra, pra quem e que flor prefere.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "A dona Vera sempre quer flor branca.",
+      "zymplo": "Anotado na ficha da Vera: prefere flores brancas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores de flores",
+     "texto": "Quem traz o quê, e a compra da madrugada registrada.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda a banca do Nilo como fornecedor de folhagem.",
+      "zymplo": "Guardei a banca do Nilo como fornecedor de folhagem."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Rota das entregas",
+     "texto": "Em breve: organizar os endereços do dia no mapa.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Organiza as entregas de amanhã.",
+      "zymplo": "As rotas no mapa estão a caminho. Hoje te listo as entregas marcadas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos por link",
+     "texto": "Em breve: o cliente escolhe o arranjo, a data e o cartão."
+    },
+    {
+     "titulo": "Acompanhar o entregador",
+     "texto": "Em breve: saber o que saiu e o que já chegou."
+    },
+    {
+     "titulo": "Vender em um mercado online",
+     "texto": "Em breve: mostrar os arranjos a quem procura flores."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele avisa o cliente que o buquê saiu?",
+     "r": "Não sozinho. A mensagem quem manda é você, do seu WhatsApp."
+    },
+    {
+     "p": "Em data forte, dá conta?",
+     "r": "Um áudio por encomenda e fica na agenda. Confira a lista do dia antes de montar."
+    },
+    {
+     "p": "Posso emitir nota?",
+     "r": "Só onde está disponível no seu país. O recibo é feito no app."
+    }
+   ],
+   "cta": "Organizar minhas encomendas pelo WhatsApp"
+  },
+  "en": {
+   "persona": "florist",
+   "titulo": "No forgotten bouquet, every deposit and balance in sight",
+   "bajada": "For florists: orders on your calendar, yearly client dates remembered and the money for each order clear.",
+   "dolores": [
+    {
+     "titulo": "Orders in a notebook",
+     "texto": "They come by phone, message and at the counter. On big dates one slips."
+    },
+    {
+     "titulo": "Collecting from memory",
+     "texto": "Deposit left, balance due, pays on delivery. With ten orders at once it blurs."
+    },
+    {
+     "titulo": "The anniversary nobody recalled",
+     "texto": "The yearly buyer goes elsewhere if you do not reach out in time."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries on your calendar",
+     "texto": "One voice note with day, time and address, and the order is booked.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Rose bouquet for Carla, Saturday morning, Park Street.",
+      "zymplo": "Booked Saturday morning: rose bouquet for Carla, Park Street."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposits by link",
+     "texto": "Depending on country and connected account, you send a payment link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want a link for the wedding arrangement deposit.",
+      "zymplo": "If your connected account allows it, I create the link and you send it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Dates that come back yearly",
+     "texto": "Birthdays and anniversaries that repeat, with an alert for you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me every year before Mr. Paz anniversary.",
+      "zymplo": "Saved. Each year I will remind you a few days before Mr. Paz anniversary."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Each client taste",
+     "texto": "Who buys, for whom and which flowers they like.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Vera always wants white flowers.",
+      "zymplo": "Noted on Vera record: prefers white flowers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Flower wholesalers",
+     "texto": "Who supplies what, with the dawn market run on record.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Save the Nilo stall as foliage supplier.",
+      "zymplo": "Saved the Nilo stall as a foliage supplier."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Delivery rounds",
+     "texto": "Coming: order the day addresses on a map.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Put tomorrow deliveries in order.",
+      "zymplo": "Map routes are coming. Today I can list your booked deliveries."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Orders from a link",
+     "texto": "Coming: clients choose the arrangement, date and card note."
+    },
+    {
+     "titulo": "Follow your courier",
+     "texto": "Coming: know what left and what arrived."
+    },
+    {
+     "titulo": "Sell on an online marketplace",
+     "texto": "Coming: show arrangements to people looking for flowers."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it tell the client the bouquet left?",
+     "r": "Not by itself. You send the message from your own WhatsApp."
+    },
+    {
+     "p": "Can it keep up on peak days?",
+     "r": "One voice note per order puts it on your calendar. Check the day list before you start."
+    },
+    {
+     "p": "Can I issue an invoice?",
+     "r": "Only where it is available in your country. Receipts are made in the app."
+    }
+   ],
+   "cta": "Organize my orders on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "El cliente que compra cada año se va a otra tienda si no le escribís a tiempo."
+   }
+  ],
+  "resuelve": [
+   {},
+   {
+    "texto": "Según el país y la cuenta que conectes, mandás un enlace para que paguen.",
+    "ejemplo": {
+     "zymplo": "Si tu cuenta conectada lo permite, armo el enlace y vos lo enviás."
+    }
+   },
+   {
+    "texto": "Cumpleaños y aniversarios que se repiten, con aviso para vos.",
+    "ejemplo": {
+     "persona": "Avisame cada año antes del aniversario del señor Paz."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá al puesto de Nilo como proveedor de follaje."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Ordená las entregas de mañana."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No solo. El mensaje lo mandás vos desde tu WhatsApp."
+   },
+   {
+    "r": "Un audio por encargo y queda en tu agenda. Revisá la lista del día antes de armar."
+   },
+   {}
+  ]
+ }
+}

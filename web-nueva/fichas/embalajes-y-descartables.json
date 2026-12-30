@@ -1,0 +1,448 @@
+{
+ "id": "embalajes-y-descartables",
+ "textos": {
+  "es": {
+   "persona": "quien vende embalajes y descartables",
+   "titulo": "Que cada entrega de vasos y bolsas llegue el día prometido",
+   "bajada": "Para quien vende descartables y embalajes a comercios: entregas, clientes y facturas, desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El cliente se quedó sin vasos",
+     "texto": "La heladería llama apurada un sábado porque la entrega se te pasó."
+    },
+    {
+     "titulo": "Pedidos con medidas que se confunden",
+     "texto": "Bolsas de una medida, bandejas de otra, y todo llegó por audio."
+    },
+    {
+     "titulo": "Sube el costo y no lo ves",
+     "texto": "Compras al proveedor, vendes, y el margen queda en una cuenta mental."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas en la agenda",
+     "texto": "Las agendas por chat o audio y Zymplo te las recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame el jueves la entrega de bandejas para la panadería Ana",
+      "zymplo": "Agendado. El jueves te recuerdo la entrega de Ana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Comercios con ficha",
+     "texto": "Cada cliente con sus cobros y trabajos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame la ficha de la heladería Polo",
+      "zymplo": "Aquí está la ficha de la heladería Polo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lo que compraste al proveedor",
+     "texto": "Anotas la compra por mensaje o foto y la consultas después.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota la compra de film y bolsas, te mando la foto",
+      "zymplo": "Anotada a partir de la foto del comprobante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para comercios",
+     "texto": "En los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La pizzería pide factura",
+      "zymplo": "Vamos. Primero compruebo la disponibilidad en tu país."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes de un vistazo",
+     "texto": "Ingresos y gastos en un resumen, con informe en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerró el mes?",
+      "zymplo": "Preparo el resumen del mes. El informe queda en la app para tu contador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "En camino: presupuesto a medida",
+     "texto": "Vas a poder cotizar cantidades y medidas desde el chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma presupuesto de cajas para el restaurante Lima",
+      "zymplo": "Cuando llegue esta función, te dejaré la cotización para compartir."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "En camino: pedidos a fabricar",
+     "texto": "Vas a poder seguir los envases impresos que encargas.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cómo va el pedido de bolsas con logo?",
+      "zymplo": "Cuando llegue esta función, verás en qué paso está cada pedido."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: stock por medida",
+     "texto": "Vas a poder saber qué se está terminando."
+    },
+    {
+     "titulo": "En camino: pedidos en línea",
+     "texto": "Tus comercios van a poder pedir solos."
+    },
+    {
+     "titulo": "En camino: lotes",
+     "texto": "Vas a poder seguir de qué lote salió cada caja."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sabe cuántas bolsas quedan?",
+     "r": "Todavía no. El stock está en camino."
+    },
+    {
+     "p": "¿Le confirmo la entrega al cliente desde Zymplo?",
+     "r": "No. Zymplo te la recuerda a ti y tú le avisas."
+    },
+    {
+     "p": "¿Sirve para fabricantes de envases impresos?",
+     "r": "Hoy te ayuda con clientes, entregas y cobros. El seguimiento de la fabricación está en camino."
+    }
+   ],
+   "cta": "Ordenar mis entregas"
+  },
+  "pt": {
+   "persona": "quem vende embalagens e descartáveis",
+   "titulo": "Que a entrega de copos e sacolas chegue no dia",
+   "bajada": "Pra quem vende descartável e embalagem pro comércio: entregas, clientes e notas pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O cliente ficou sem copo",
+     "texto": "A sorveteria liga no sábado porque a entrega passou batida."
+    },
+    {
+     "titulo": "Pedido com medida trocada",
+     "texto": "Sacola de um tamanho, bandeja de outro, e tudo veio por áudio."
+    },
+    {
+     "titulo": "O custo sobe e ninguém vê",
+     "texto": "Compra do fornecedor, vende, e a margem fica na cabeça."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas na agenda",
+     "texto": "Você agenda por texto ou áudio e o Zymplo te lembra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda quinta a entrega de bandejas da padaria da Ana",
+      "zymplo": "Agendado. Na quinta eu te lembro da entrega da Ana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Comércios com ficha",
+     "texto": "Cada cliente com recebimentos e trabalhos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mostra a ficha da sorveteria Polo",
+      "zymplo": "Aqui está a ficha da sorveteria Polo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compra do fornecedor",
+     "texto": "Anota por mensagem ou foto e consulta depois.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a compra de filme e sacola, mando a foto",
+      "zymplo": "Anotada a partir da foto do comprovante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pro comércio",
+     "texto": "Nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A pizzaria pediu nota",
+      "zymplo": "Vamos. Primeiro vejo se está disponível no seu país."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês num olhar",
+     "texto": "Entradas e gastos num resumo, com relatório no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como fechou o mês?",
+      "zymplo": "Monto o resumo do mês. O relatório fica no app pro contador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Chegando: orçamento sob medida",
+     "texto": "Você vai poder orçar quantidade e tamanho pelo chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta orçamento de caixas pro restaurante Lima",
+      "zymplo": "Quando essa função chegar, deixo o orçamento pra mandar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Chegando: pedido em produção",
+     "texto": "Você vai poder acompanhar embalagem impressa encomendada.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Como está o pedido das sacolas com logo?",
+      "zymplo": "Quando essa função chegar, você vê em que etapa está cada pedido."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: estoque por medida",
+     "texto": "Você vai poder saber o que está acabando."
+    },
+    {
+     "titulo": "Chegando: pedido online",
+     "texto": "Seus clientes vão poder pedir sozinhos."
+    },
+    {
+     "titulo": "Chegando: lotes",
+     "texto": "Você vai poder saber de que lote saiu cada caixa."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele sabe quantas sacolas sobraram?",
+     "r": "Ainda não. Estoque está chegando."
+    },
+    {
+     "p": "Ele confirma a entrega com o cliente?",
+     "r": "Não. O Zymplo te lembra, e você avisa."
+    },
+    {
+     "p": "Serve pra quem encomenda embalagem impressa?",
+     "r": "Hoje ajuda com clientes, entregas e cobranças. Acompanhar a produção está chegando."
+    }
+   ],
+   "cta": "Organizar minhas entregas"
+  },
+  "en": {
+   "persona": "packaging supplies seller",
+   "titulo": "Get cups and bags delivered on the day you promised",
+   "bajada": "For sellers of disposables and packaging to shops: deliveries, customers and invoices on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The customer ran out of cups",
+     "texto": "The ice cream shop calls on Saturday because the delivery slipped."
+    },
+    {
+     "titulo": "Sizes get mixed up",
+     "texto": "One size of bags, another of trays, and it all came by voice note."
+    },
+    {
+     "titulo": "Costs creep up unnoticed",
+     "texto": "You buy from the supplier, sell, and the margin stays in your head."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries in the calendar",
+     "texto": "Schedule by text or voice and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Thursday's tray delivery for Ana's bakery",
+      "zymplo": "Scheduled. On Thursday I will remind you about Ana's delivery."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A card per shop",
+     "texto": "Every customer with payments and jobs.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me Polo ice cream's card",
+      "zymplo": "Here is Polo ice cream's card."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Supplier purchases",
+     "texto": "Note by message or photo and look it up later.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note the film and bag purchase, sending the photo",
+      "zymplo": "Saved from the receipt photo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices for shops",
+     "texto": "In countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The pizza place wants an invoice",
+      "zymplo": "Sure. First I check availability in your country."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The month at a glance",
+     "texto": "Income and expenses in one summary, with a report in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did the month close?",
+      "zymplo": "Preparing the month summary. The report is in the app for your accountant."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Coming: custom quotes",
+     "texto": "You will be able to quote quantities and sizes from the chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build a box quote for Lima restaurant",
+      "zymplo": "When this arrives, I will leave the quote ready to share."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Coming: production orders",
+     "texto": "You will be able to follow printed packaging you order.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How is the logo bag order going?",
+      "zymplo": "When this arrives, you will see what stage each order is at."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: stock by size",
+     "texto": "You will be able to see what is running out."
+    },
+    {
+     "titulo": "Coming: online orders",
+     "texto": "Your shops will be able to order by themselves."
+    },
+    {
+     "titulo": "Coming: batches",
+     "texto": "You will be able to tell which batch each box came from."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it know how many bags are left?",
+     "r": "Not yet. Stock is on the way."
+    },
+    {
+     "p": "Does it confirm delivery with the customer?",
+     "r": "No. Zymplo reminds you, and you tell them."
+    },
+    {
+     "p": "Is it useful if I order printed packaging?",
+     "r": "Today it helps with customers, deliveries and collections. Production tracking is on the way."
+    }
+   ],
+   "cta": "Organize my deliveries"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Comprás al proveedor, vendés, y el margen queda en una cuenta mental."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Las agendás por chat o audio y Zymplo te las recuerda a vos.",
+    "ejemplo": {
+     "persona": "Agendame el jueves la entrega de bandejas para la panadería Ana"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame la ficha de la heladería Polo"
+    }
+   },
+   {
+    "texto": "Anotás la compra por mensaje o foto y la consultás después.",
+    "ejemplo": {
+     "persona": "Anotá la compra de film y bolsas, te mando la foto"
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Armá presupuesto de cajas para el restaurante Lima"
+    }
+   },
+   {
+    "texto": "Vas a poder seguir los envases impresos que encargás.",
+    "ejemplo": {
+     "zymplo": "Cuando llegue esta función, vas a ver en qué paso está cada pedido."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Zymplo te la recuerda a vos y vos le avisás."
+   },
+   {}
+  ]
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "entregas, clientes y facturas",
+    "entregas y clientes"
+   ]
+  ],
+  "en": [
+   [
+    "deliveries, customers and invoices",
+    "deliveries and customers"
+   ]
+  ]
+ }
+}

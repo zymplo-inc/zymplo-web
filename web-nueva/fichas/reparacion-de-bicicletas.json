@@ -1,0 +1,403 @@
+{
+ "id": "reparacion-de-bicicletas",
+ "textos": {
+  "es": {
+   "persona": "mecánico de bicicletas",
+   "titulo": "Cada bici colgada en el taller, con su pendiente claro",
+   "bajada": "Para quienes reparan bicicletas y necesitan saber qué falta hacer, para quién es y cuánto queda por cobrar.",
+   "dolores": [
+    {
+     "titulo": "Ganchos llenos",
+     "texto": "Seis bicis colgadas y no recuerdas cuál era solo un freno y cuál service completo."
+    },
+    {
+     "titulo": "Promesas de \"está el jueves\"",
+     "texto": "El dueño pasa antes y la rueda sigue sin centrar."
+    },
+    {
+     "titulo": "Arreglos chicos gratis",
+     "texto": "Un ajuste \"al pasar\" que nunca se cobra ni se anota."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "La lista de lo que falta por bici",
+     "texto": "Anota por WhatsApp cada pendiente y bórralo al terminar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota centrar la rueda de la bici roja de Sofi.",
+      "zymplo": "Tarea anotada: centrar rueda, bici roja de Sofi."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué le registraste a cada ciclista",
+     "texto": "Consulta cobros y compromisos anotados con él.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo de Sofi?",
+      "zymplo": "Sofi: service completo cobrado y un retiro agendado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Llamar para que retire",
+     "texto": "Zymplo te avisa a ti a la hora que pidas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el jueves a las 5 de la tarde avisarle a Sofi.",
+      "zymplo": "El jueves a las 5 te lo recuerdo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Lo que quedó sin pagar",
+     "texto": "Anota el pendiente antes de que se olvide.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tomás se llevó la bici y paga el lunes el cambio de piñones.",
+      "zymplo": "¿Anoto el cobro pendiente de Tomás para el lunes? Responde sí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que gastas en piezas",
+     "texto": "Manda foto del ticket de cables, patines o cadenas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando el ticket de los patines de freno.",
+      "zymplo": "Gasto guardado en repuestos del taller."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ficha de ingreso, en camino",
+     "texto": "Pronto vas a poder abrir una orden con lo que trae cada bici y su estado.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Abre orden para la bici de Tomás.",
+      "zymplo": "Todavía no está disponible; pronto vas a seguir ahí cada etapa."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Repuestos del taller",
+     "texto": "En camino: saber cuántas cadenas y cables quedan."
+    },
+    {
+     "titulo": "Venta de accesorios",
+     "texto": "En camino: cobrar un accesorio en el mostrador."
+    },
+    {
+     "titulo": "Presupuesto del arreglo",
+     "texto": "En camino: detallar piezas y mano de obra."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para quien arregla en su casa?",
+     "r": "Sí, con tu WhatsApp alcanza para anotar tareas y cobros."
+    },
+    {
+     "p": "¿Le avisa al cliente que su bici está lista?",
+     "r": "No. Te avisa a ti y tú le escribes."
+    },
+    {
+     "p": "¿Hay que escribir mucho?",
+     "r": "No, puedes mandar audios cortos."
+    }
+   ],
+   "cta": "Ordenar mis bicis pendientes"
+  },
+  "pt": {
+   "persona": "mecânico de bicicletas",
+   "titulo": "Cada bike pendurada na oficina com a pendência clara",
+   "bajada": "Para quem conserta bicicleta e precisa saber o que falta fazer, de quem é e quanto falta receber.",
+   "dolores": [
+    {
+     "titulo": "Gancho cheio",
+     "texto": "Seis bikes penduradas e você não lembra qual era só freio e qual era revisão completa."
+    },
+    {
+     "titulo": "\"Quinta tá pronta\"",
+     "texto": "O dono passa antes e a roda ainda não foi alinhada."
+    },
+    {
+     "titulo": "Ajuste de graça",
+     "texto": "Um acerto \"de passagem\" que nunca é cobrado nem anotado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "A lista do que falta por bike",
+     "texto": "Anote pelo WhatsApp cada pendência e apague ao terminar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota alinhar a roda da bike vermelha da Sofia.",
+      "zymplo": "Tarefa anotada: alinhar roda, bike vermelha da Sofia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que você registrou de cada ciclista",
+     "texto": "Veja cobranças e compromissos anotados com ele.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tem da Sofia?",
+      "zymplo": "Sofia: revisão completa paga e uma retirada marcada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisar pra buscar",
+     "texto": "O Zymplo te avisa na hora que você pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra quinta às 5 da tarde de falar com a Sofia.",
+      "zymplo": "Quinta às 5 eu te lembro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "O que ficou sem pagar",
+     "texto": "Anote antes de esquecer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Tomás levou a bike e paga o cassete na segunda.",
+      "zymplo": "Anoto a cobrança do Tomás pra segunda? Responde sim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que você gasta em peça",
+     "texto": "Mande a foto do cupom de cabo, sapata ou corrente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segue o cupom das sapatas de freio.",
+      "zymplo": "Gasto salvo em peças da oficina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ficha de entrada, em breve",
+     "texto": "Em breve você vai abrir uma ordem com o que cada bike trouxe e o andamento.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Abre ordem pra bike do Tomás.",
+      "zymplo": "Ainda não está disponível; em breve você acompanha cada etapa ali."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Peças da oficina",
+     "texto": "Em breve: saber quantas correntes e cabos sobraram."
+    },
+    {
+     "titulo": "Venda de acessório",
+     "texto": "Em breve: cobrar um acessório no balcão."
+    },
+    {
+     "titulo": "Orçamento do conserto",
+     "texto": "Em breve: detalhar peças e mão de obra."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra quem conserta em casa?",
+     "r": "Serve, só o WhatsApp já dá pra anotar tarefa e cobrança."
+    },
+    {
+     "p": "Ele avisa o cliente que a bike tá pronta?",
+     "r": "Não. Avisa você, e você chama o cliente."
+    },
+    {
+     "p": "Tem que digitar muito?",
+     "r": "Não, dá pra mandar áudio curtinho."
+    }
+   ],
+   "cta": "Organizar minhas bikes"
+  },
+  "en": {
+   "persona": "bike repair mechanic",
+   "titulo": "Every bike on the hook, with its to-do clear",
+   "bajada": "For bike repairers who need to know what's left to do, whose it is and what's still unpaid.",
+   "dolores": [
+    {
+     "titulo": "Full hooks",
+     "texto": "Six bikes hanging and you can't recall which was just a brake and which a full tune-up."
+    },
+    {
+     "titulo": "\"Ready Thursday\"",
+     "texto": "The owner drops by early and the wheel still isn't true."
+    },
+    {
+     "titulo": "Free fixes",
+     "texto": "A quick adjustment \"in passing\" that never gets charged or noted."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Per-bike to-do list",
+     "texto": "Log each pending job on WhatsApp and clear it when done.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note: true the wheel on Sophie's red bike.",
+      "zymplo": "Task saved: true wheel, Sophie's red bike."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What you logged per rider",
+     "texto": "Check charges and appointments tied to them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Sophie?",
+      "zymplo": "Sophie: full tune-up paid and a pickup on the calendar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Call for pickup",
+     "texto": "Zymplo reminds you at the time you choose.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Thursday at 5 pm to tell Sophie.",
+      "zymplo": "I'll remind you Thursday at 5."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "What's still unpaid",
+     "texto": "Write it down before it slips.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tom took his bike and pays for the cassette Monday.",
+      "zymplo": "Log Tom's payment as due Monday? Reply yes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What you spend on parts",
+     "texto": "Snap the receipt for cables, pads or chains.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Here's the brake pad receipt.",
+      "zymplo": "Expense saved under shop parts."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Intake tickets, coming soon",
+     "texto": "Soon you'll open an order with what each bike came in with and its status.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Open an order for Tom's bike.",
+      "zymplo": "Not available yet; soon you'll follow each stage there."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Shop parts",
+     "texto": "Coming soon: know how many chains and cables you have."
+    },
+    {
+     "titulo": "Accessory sales",
+     "texto": "Coming soon: ring up an accessory at the counter."
+    },
+    {
+     "titulo": "Repair quotes",
+     "texto": "Coming soon: itemize parts and labor."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work if I repair at home?",
+     "r": "Yes, WhatsApp is enough to log tasks and payments."
+    },
+    {
+     "p": "Does it tell the customer the bike is ready?",
+     "r": "No. It reminds you, and you message them."
+    },
+    {
+     "p": "Is there much typing?",
+     "r": "No, short voice notes work."
+    }
+   ],
+   "cta": "Sort my pending bikes"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Seis bicis colgadas y no recordás cuál era solo un freno y cuál service completo."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá por WhatsApp cada pendiente y borralo al terminar.",
+    "ejemplo": {
+     "persona": "Anotá centrar la rueda de la bici roja de Sofi."
+    }
+   },
+   {
+    "texto": "Consultá cobros y compromisos anotados con él."
+   },
+   {
+    "texto": "Zymplo te avisa a vos a la hora que pidas.",
+    "ejemplo": {
+     "persona": "Recordame el jueves a las 5 de la tarde avisarle a Sofi."
+    }
+   },
+   {
+    "texto": "Anotá el pendiente antes de que se olvide.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el cobro pendiente de Tomás para el lunes? Respondé sí."
+    }
+   },
+   {
+    "titulo": "Lo que gastás en piezas",
+    "texto": "Mandá foto del ticket de cables, patines o cadenas."
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí orden para la bici de Tomás."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te avisa a vos y vos le escribís."
+   },
+   {
+    "r": "No, podés mandar audios cortos."
+   }
+  ]
+ }
+}

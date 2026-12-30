@@ -1,0 +1,444 @@
+{
+ "id": "cafeteria",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una cafetería",
+   "titulo": "Que cada café vendido se note a fin de mes",
+   "bajada": "Para quien tiene una cafetería: ventas del día, leche, granos y gastos ordenados desde el mismo WhatsApp de siempre.",
+   "dolores": [
+    {
+     "titulo": "Muchas ventas chicas, cero claridad",
+     "texto": "Un café, una medialuna, otro café: el día se va y no sabes cuánto dejó."
+    },
+    {
+     "titulo": "La leche que se vence",
+     "texto": "Compras de más por las dudas y parte termina en la pileta."
+    },
+    {
+     "titulo": "El cliente de cada mañana",
+     "texto": "Viene todos los días y no hay forma simple de premiarlo sin tarjetitas que se pierden."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "El día en un audio",
+     "texto": "Anota lo cobrado al cerrar o en cada turno y consulta las ventas después.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota lo vendido en el turno de la mañana",
+      "zymplo": "Registrado con el importe que me dijiste. ¿Cargas la tarde al cerrar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Granos, leche y vasos",
+     "texto": "Cada compra al proveedor queda como gasto desde una foto o un mensaje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré leche y café en grano, va la foto",
+      "zymplo": "Anotado como compra de hoy. La puedes consultar cuando quieras."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "fidelizacion",
+     "titulo": "Que vuelva el de siempre",
+     "texto": "En camino: vas a poder premiar al que viene seguido sin cartones ni sellos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuántas veces vino Sofía?",
+      "zymplo": "En camino: te mostraría sus visitas y si ya le toca un regalo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no se pase el pedido",
+     "texto": "Recordatorios que se repiten para pedir pan, leche o hacer el mantenimiento de la máquina.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame los lunes limpiar a fondo la cafetera",
+      "zymplo": "Cada lunes te lo recuerdo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Saber si el mes rinde",
+     "texto": "Ingresos contra gastos, sin planillas. Antes de anotar un cobro, Zymplo te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me quedó este mes?",
+      "zymplo": "Te muestro entradas y salidas del mes para que lo veas claro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura cuando la piden",
+     "texto": "Emite la factura o nota desde el chat, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Un cliente pide factura de su desayuno",
+      "zymplo": "Pásame sus datos y uso el importe que me dijiste. Si tu país está habilitado, la preparo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El resumen listo",
+     "texto": "Informes en la app para ti o para tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame cómo cerró la semana",
+      "zymplo": "Aquí va el resumen de ingresos y gastos de la semana."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Caja en el mostrador",
+     "texto": "En camino: cobrar y registrar la venta en un solo paso."
+    },
+    {
+     "titulo": "Control de insumos",
+     "texto": "En camino: saber cuánto café y leche quedan antes de pedir."
+    },
+    {
+     "titulo": "Tu carta en línea",
+     "texto": "En camino: mostrar lo que sirves con un enlace para compartir."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo tiene tarjeta de fidelidad?",
+     "r": "Todavía no. Premiar al cliente frecuente está en camino."
+    },
+    {
+     "p": "¿Puedo anotar venta por venta?",
+     "r": "Puedes, pero muchos anotan un total por turno en un audio. Tú eliges."
+    },
+    {
+     "p": "¿Descuenta los insumos solo?",
+     "r": "No. Las ventas se anotan, pero el stock todavía no se descuenta; está en camino."
+    }
+   ],
+   "cta": "Ordenar mi cafetería"
+  },
+  "pt": {
+   "persona": "quem tem uma cafeteria",
+   "titulo": "Faça cada cafezinho vendido aparecer no fim do mês",
+   "bajada": "Pra quem tem cafeteria: vendas do dia, leite, grãos e gastos em ordem, no mesmo WhatsApp de sempre.",
+   "dolores": [
+    {
+     "titulo": "Muita venda pequena, pouca clareza",
+     "texto": "Um café, um pão de queijo, outro café: o dia passa e você não sabe o que deixou."
+    },
+    {
+     "titulo": "Leite que vence",
+     "texto": "Compra a mais por garantia e uma parte vai pro ralo."
+    },
+    {
+     "titulo": "O cliente de toda manhã",
+     "texto": "Ele vem todo dia e não tem um jeito simples de agradar sem cartãozinho que some."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "O dia num áudio",
+     "texto": "Anote o que entrou no fechamento ou a cada turno e consulte as vendas depois.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o que vendeu no turno da manhã",
+      "zymplo": "Registrado com o valor que você me disse. Lança a tarde no fechamento?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Grão, leite e copo",
+     "texto": "Toda compra vira gasto, a partir de uma foto ou mensagem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei leite e café em grão, segue a foto",
+      "zymplo": "Anotei como compra de hoje. Dá pra consultar quando quiser."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "fidelizacion",
+     "titulo": "O de sempre voltando",
+     "texto": "Em breve: agradar quem vem sempre sem cartela nem carimbo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quantas vezes a Sofia veio?",
+      "zymplo": "Em breve: eu mostraria as visitas e se já é hora do mimo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pedido sem esquecer",
+     "texto": "Lembretes repetidos pra pedir pão, leite ou cuidar da máquina.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra toda segunda de limpar bem a cafeteira",
+      "zymplo": "Toda segunda eu te lembro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Saber se o mês rende",
+     "texto": "Entradas contra gastos, sem planilha. Antes de anotar um recebimento, o Zymplo pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto sobrou esse mês?",
+      "zymplo": "Te mostro entradas e saídas do mês pra ficar claro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota quando pedirem",
+     "texto": "Emita a nota pelo chat, nos países onde esse recurso está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Um cliente quer nota do café da manhã",
+      "zymplo": "Me passa os dados e uso o valor que você me disse. Se o seu país estiver liberado, eu preparo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Resumo pronto",
+     "texto": "Relatórios no app pra você ou pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra como fechou a semana",
+      "zymplo": "Aqui vai o resumo de entradas e gastos da semana."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Caixa no balcão",
+     "texto": "Em breve: receber e registrar a venda de uma vez só."
+    },
+    {
+     "titulo": "Controle de insumos",
+     "texto": "Em breve: saber quanto café e leite ainda tem antes de pedir."
+    },
+    {
+     "titulo": "Cardápio na internet",
+     "texto": "Em breve: mostrar o que você serve num link pra compartilhar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo tem cartão fidelidade?",
+     "r": "Ainda não. Premiar o cliente frequente está a caminho."
+    },
+    {
+     "p": "Preciso anotar venda por venda?",
+     "r": "Pode, mas muita gente anota um total por turno num áudio. Você escolhe."
+    },
+    {
+     "p": "Ele baixa os insumos sozinho?",
+     "r": "Não. A venda fica anotada, mas o estoque ainda não baixa; está a caminho."
+    }
+   ],
+   "cta": "Organizar minha cafeteria"
+  },
+  "en": {
+   "persona": "coffee shop owner",
+   "titulo": "Make every cup you sell show up at month end",
+   "bajada": "For coffee shop owners: daily sales, milk, beans and expenses in order, on the same WhatsApp you already use.",
+   "dolores": [
+    {
+     "titulo": "Lots of small sales, no clarity",
+     "texto": "A coffee, a pastry, another coffee: the day flies and you do not know what it left you."
+    },
+    {
+     "titulo": "Milk going past its date",
+     "texto": "You buy extra just in case and part of it goes down the drain."
+    },
+    {
+     "titulo": "The every-morning customer",
+     "texto": "They come daily and there is no easy way to reward them without cards that get lost."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "The day in one voice note",
+     "texto": "Note takings at closing or per shift and look up sales later.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note the morning shift sales",
+      "zymplo": "Recorded with the amount you told me. Adding the afternoon at closing?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Beans, milk and cups",
+     "texto": "Every supplier purchase is saved as an expense from a photo or message.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought milk and coffee beans, photo attached",
+      "zymplo": "Saved as a purchase for today. You can look it up anytime."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "fidelizacion",
+     "titulo": "Keep regulars coming back",
+     "texto": "Coming soon: reward frequent visitors without stamp cards.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How often has Sophie come in?",
+      "zymplo": "Coming soon: I would show her visits and whether a treat is due."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Never miss an order",
+     "texto": "Repeating reminders to order bread and milk or care for the machine.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Mondays to deep clean the coffee machine",
+      "zymplo": "I will remind you every Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "See if the month pays off",
+     "texto": "Income against expenses, no spreadsheets. Zymplo asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much did I keep this month?",
+      "zymplo": "Here are the month's money in and out so you can see it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices when asked",
+     "texto": "Issue the invoice from the chat, in countries where this is available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A customer wants an invoice for breakfast",
+      "zymplo": "Send me their details and I will use the amount you told me. If your country is enabled, I will prepare it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Summary ready",
+     "texto": "Reports in the app for you or your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me how the week closed",
+      "zymplo": "Here is the week's income and expenses."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Counter checkout",
+     "texto": "Coming soon: charge and record the sale in one step."
+    },
+    {
+     "titulo": "Supply tracking",
+     "texto": "Coming soon: know how much coffee and milk is left before ordering."
+    },
+    {
+     "titulo": "Your menu online",
+     "texto": "Coming soon: show what you serve with a link to share."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo have a loyalty card?",
+     "r": "Not yet. Rewarding frequent customers is coming."
+    },
+    {
+     "p": "Do I have to note every single sale?",
+     "r": "You can, but many people note one total per shift by voice. Your call."
+    },
+    {
+     "p": "Does it deduct supplies by itself?",
+     "r": "No. Sales are noted, but stock is not deducted yet; that is coming."
+    }
+   ],
+   "cta": "Get my coffee shop in order"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Un café, una medialuna, otro café: el día se va y no sabés cuánto dejó."
+   },
+   {
+    "texto": "Comprás de más por las dudas y parte termina en la pileta."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá lo cobrado al cerrar o en cada turno y consultá las ventas después.",
+    "ejemplo": {
+     "persona": "Anotá lo vendido en el turno de la mañana",
+     "zymplo": "Registrado con el importe que me dijiste. ¿Cargás la tarde al cerrar?"
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Anotado como compra de hoy. La podés consultar cuando quieras."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Recordame los lunes limpiar a fondo la cafetera"
+    }
+   },
+   {},
+   {
+    "texto": "Emití la factura o nota desde el chat, en los países donde está disponible.",
+    "ejemplo": {
+     "zymplo": "Pasame sus datos y uso el importe que me dijiste. Si tu país está habilitado, la preparo."
+    }
+   },
+   {
+    "texto": "Informes en la app para vos o para tu contador.",
+    "ejemplo": {
+     "persona": "Mostrame cómo cerró la semana"
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {},
+   {
+    "texto": "En camino: mostrar lo que servís con un enlace para compartir."
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Podés, pero muchos anotan un total por turno en un audio. Vos elegís."
+   },
+   {}
+  ]
+ }
+}

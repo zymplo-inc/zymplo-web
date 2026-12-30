@@ -1,0 +1,429 @@
+{
+ "id": "imprenta",
+ "textos": {
+  "es": {
+   "persona": "gráfico",
+   "titulo": "Tus entregas y saldos, claros antes de prender la máquina",
+   "bajada": "Anota pedidos con fecha de entrega, señas, saldos y compras de papel y tinta desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El trabajo prometido para hoy",
+     "texto": "Las tarjetas, los volantes y la lona salían todos el viernes, y te enteraste el viernes."
+    },
+    {
+     "titulo": "Saldos que se van con el paquete",
+     "texto": "Entregaste a cambio de «mañana paso» y ese mañana ya tiene varias semanas."
+    },
+    {
+     "titulo": "Margen que se come el insumo",
+     "texto": "Compras vinilo, papel y tinta sin anotar, y no sabes si el mes dejó algo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Cada entrega con fecha",
+     "texto": "Anota el pedido con su día y hora. Te avisa antes y puedes preguntar qué sale esta semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota entrega de los volantes de Camila el viernes a las diez",
+      "zymplo": "Anotado para el viernes a las diez. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo que quedó debiendo, anotado",
+     "texto": "Si se lleva el trabajo sin pagar todo, queda registrado a su nombre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pedro se llevó la lona y debe la mitad",
+      "zymplo": "¿Cuánto es esa mitad? Con el monto lo anoto a nombre de Pedro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "El cobro de la seña, listo para enviar",
+     "texto": "De una deuda anotada generas QR Pix o enlace de pago y lo envías tú. Depende de tu país y de la cuenta que conectes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el cobro de la seña de Camila",
+      "zymplo": "Con tu cuenta conectada te preparo el enlace para que se lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Papel, tinta y vinilo registrados",
+     "texto": "Anota cada compra, o manda foto del comprobante y queda como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mando la foto del comprobante de las tintas",
+      "zymplo": "Dejé anotado el gasto de las tintas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus proveedores a mano",
+     "texto": "Ten en la app la lista de quién te vende bobinas, papel y repuestos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde tengo al de las bobinas?",
+      "zymplo": "En la app, en tu lista de proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto en PDF, en camino",
+     "texto": "Estamos preparando presupuestos en PDF para mandar al cliente. Todavía no está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme el presupuesto de las tarjetas en PDF",
+      "zymplo": "Eso está en camino. Por ahora puedo anotarte que se lo debes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Órdenes de trabajo, en camino",
+     "texto": "Estamos preparando órdenes con detalle de cada pedido para el taller.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre una orden con medidas y material",
+      "zymplo": "Las órdenes de trabajo están en camino. Por ahora anoto la entrega con esos datos."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Tienda para pedir en línea",
+     "texto": "En camino: que el cliente elija productos y haga su pedido desde una tienda."
+    },
+    {
+     "titulo": "Stock de material",
+     "texto": "En camino: saber cuánto papel, vinilo y tinta queda."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula el precio por medida y material?",
+     "r": "Todavía no. Puedes anotar pedidos, cobros y gastos."
+    },
+    {
+     "p": "¿El cliente aprueba el arte desde aquí?",
+     "r": "No. Puedes ponerte un pendiente o un aviso para pedirle la aprobación."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y anotas los trabajos que tienes para entregar."
+    }
+   ],
+   "cta": "Anota tu próxima entrega"
+  },
+  "pt": {
+   "persona": "gráfico",
+   "titulo": "Entregas e saldos claros antes de ligar a máquina",
+   "bajada": "Anote pedidos com data de entrega, sinais, saldos e compras de papel e tinta pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O serviço prometido para hoje",
+     "texto": "Cartões, panfletos e lona saíam todos na sexta, e você só viu na sexta."
+    },
+    {
+     "titulo": "Saldo que vai embora com o pacote",
+     "texto": "Entregou com um «passo amanhã» e esse amanhã já faz semanas."
+    },
+    {
+     "titulo": "Margem comida pelo insumo",
+     "texto": "Compra vinil, papel e tinta sem anotar e não sabe se o mês deu lucro."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Cada entrega com data",
+     "texto": "Anote o pedido com dia e hora. Ele avisa antes e você pergunta o que sai na semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota entrega dos panfletos da Camila sexta às dez",
+      "zymplo": "Anotado para sexta às dez. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O que ficou devendo, anotado",
+     "texto": "Se levou o serviço sem pagar tudo, fica registrado no nome dele.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Pedro levou a lona e deve metade",
+      "zymplo": "Quanto é essa metade? Com o valor anoto no nome do Pedro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança do sinal pronta para enviar",
+     "texto": "De uma dívida anotada você gera QR Pix ou link de pagamento e envia. Depende do país e da conta que conectar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera a cobrança do sinal da Camila",
+      "zymplo": "Com sua conta conectada preparo o link para você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Papel, tinta e vinil registrados",
+     "texto": "Anote cada compra, ou mande foto do comprovante e fica como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mando a foto da nota das tintas",
+      "zymplo": "Deixei anotado o gasto das tintas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores à mão",
+     "texto": "Tenha no app a lista de quem vende bobinas, papel e peças.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde está o fornecedor das bobinas?",
+      "zymplo": "No app, na sua lista de fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento em PDF, a caminho",
+     "texto": "Estamos preparando orçamentos em PDF para mandar ao cliente. Ainda não está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o orçamento dos cartões em PDF",
+      "zymplo": "Isso está a caminho. Por enquanto posso anotar que você precisa enviar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordens de serviço, a caminho",
+     "texto": "Estamos preparando ordens com o detalhe de cada pedido para a produção.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre uma ordem com medidas e material",
+      "zymplo": "As ordens de serviço estão a caminho. Por ora anoto a entrega com esses dados."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Loja para pedir online",
+     "texto": "A caminho: o cliente escolher produtos e fazer o pedido numa loja."
+    },
+    {
+     "titulo": "Estoque de material",
+     "texto": "A caminho: saber quanto papel, vinil e tinta ainda tem."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula o preço por medida e material?",
+     "r": "Ainda não. Dá para anotar pedidos, valores a receber e gastos."
+    },
+    {
+     "p": "O cliente aprova a arte por aqui?",
+     "r": "Não. Você pode criar uma pendência ou um aviso para pedir a aprovação."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Escreva pelo WhatsApp e anote os serviços que tem para entregar."
+    }
+   ],
+   "cta": "Anote sua próxima entrega"
+  },
+  "en": {
+   "persona": "print shop owner",
+   "titulo": "Due dates and balances clear before the press starts",
+   "bajada": "Note orders with delivery dates, deposits, balances and paper and ink purchases on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The job promised for today",
+     "texto": "Cards, flyers and banner were all due Friday, and you noticed on Friday."
+    },
+    {
+     "titulo": "Balances that leave with the parcel",
+     "texto": "You handed it over on a promise of tomorrow, and that was weeks ago."
+    },
+    {
+     "titulo": "Margin eaten by supplies",
+     "texto": "You buy vinyl, paper and ink without noting it and cannot tell if the month paid off."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Every delivery dated",
+     "texto": "Note the order with day and time. You get an alert and can ask what goes out this week.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Camila's flyers for delivery Friday at ten",
+      "zymplo": "Noted for Friday at ten. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "What they still owe, noted",
+     "texto": "If a job leaves without full payment, it is recorded under the client's name.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pedro took the banner and owes half",
+      "zymplo": "How much is that half? With the amount I will note it under Pedro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposit request ready to send",
+     "texto": "From a noted debt, generate a Pix QR or payment link and send it yourself. Depends on your country and connected account.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Generate the deposit request for Camila",
+      "zymplo": "With your account connected I will prepare the link for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Paper, ink and vinyl recorded",
+     "texto": "Note each purchase, or send a photo of the receipt and it is logged as an expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Here is the photo of the ink receipt",
+      "zymplo": "I have logged the ink expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Suppliers at hand",
+     "texto": "Keep in the app the list of who sells you rolls, paper and parts.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where is my roll supplier?",
+      "zymplo": "In the app, on your supplier list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF quotes, on the way",
+     "texto": "We are preparing PDF quotes to send to clients. Not available yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a PDF quote for the cards",
+      "zymplo": "That is on the way. For now I can note that you owe it to them."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Job orders, on the way",
+     "texto": "We are preparing job orders with the details of each request for the workshop.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open an order with size and material",
+      "zymplo": "Job orders are on the way. For now I will note the delivery with those details."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online ordering store",
+     "texto": "On the way: clients pick products and place orders from a store."
+    },
+    {
+     "titulo": "Material stock",
+     "texto": "On the way: know how much paper, vinyl and ink is left."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it price by size and material?",
+     "r": "Not yet. You can note orders, money owed and expenses."
+    },
+    {
+     "p": "Can the client approve artwork here?",
+     "r": "No. You can set a task or an alert to ask for approval."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Write on WhatsApp and note the jobs you have to deliver."
+    }
+   ],
+   "cta": "Note your next delivery"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá pedidos con fecha de entrega, señas, saldos y compras de papel y tinta desde WhatsApp.",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Comprás vinilo, papel y tinta sin anotar, y no sabés si el mes dejó algo."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá el pedido con su día y hora. Te avisa antes y podés preguntar qué sale esta semana.",
+    "ejemplo": {
+     "persona": "Anotá entrega de los volantes de Camila el viernes a las diez"
+    }
+   },
+   {},
+   {
+    "texto": "De una deuda anotada generás QR Pix o enlace de pago y lo enviás vos. Depende de tu país y de la cuenta que conectes.",
+    "ejemplo": {
+     "persona": "Generá el cobro de la seña de Camila"
+    }
+   },
+   {
+    "texto": "Anotá cada compra, o mandá foto del comprobante y queda como gasto."
+   },
+   {
+    "texto": "Tené en la app la lista de quién te vende bobinas, papel y repuestos."
+   },
+   {
+    "ejemplo": {
+     "persona": "Haceme el presupuesto de las tarjetas en PDF",
+     "zymplo": "Eso está en camino. Por ahora puedo anotarte que se lo debés."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí una orden con medidas y material"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Podés anotar pedidos, cobros y gastos."
+   },
+   {
+    "p": "¿El cliente aprueba el arte desde acá?",
+    "r": "No. Podés ponerte un pendiente o un aviso para pedirle la aprobación."
+   },
+   {
+    "r": "Escribís por WhatsApp y anotás los trabajos que tenés para entregar."
+   }
+  ],
+  "cta": "Anotá tu próxima entrega"
+ }
+}

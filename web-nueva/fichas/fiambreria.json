@@ -1,0 +1,385 @@
+{
+ "id": "fiambreria",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una fiambrería",
+   "titulo": "Cada feta vendida y cada fiado, bien a la vista",
+   "bajada": "Para fiambrerías: fiado, compras de hormas y piezas, proveedores y cómo va el mes, hablando por WhatsApp detrás del mostrador.",
+   "dolores": [
+    {
+     "titulo": "Piezas abiertas que se secan",
+     "texto": "Jamón y queso empezados que duran poco y no sabes cuánto se perdió en recortes."
+    },
+    {
+     "titulo": "Muchos proveedores chicos",
+     "texto": "El de quesos, el de salames, el de pan, cada uno con su boleta y su día."
+    },
+    {
+     "titulo": "Clientes de cuenta corriente",
+     "texto": "Se llevan picadas para el fin de semana y abonan cuando pueden."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "La cuenta de cada vecino",
+     "texto": "Lo que debe y lo que va pagando, sin buscar en el cuaderno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que la señora Marta lleva una picada al fiado",
+      "zymplo": "Anotado en la cuenta de Marta con el importe que me dijiste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Lo cobrado del día",
+     "texto": "Dictas tus cobros y después los consultas. No descuenta stock.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobré el jamón cocido de Hernán",
+      "zymplo": "¿Lo anoto como cobro de Hernán?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus proveedores juntos",
+     "texto": "La lista de proveedores en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo al de los quesos?",
+      "zymplo": "En la app está tu lista de proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cada pieza que entra",
+     "texto": "Compra anotada desde la foto del comprobante o por mensaje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mando la boleta de las hormas de sardo",
+      "zymplo": "Anoto la compra a partir de la foto. ¿Es mercadería?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto queda al final",
+     "texto": "Ingresos y gastos del mes, con lo que tiraste anotado como gasto si quieres.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo va el mes?",
+      "zymplo": "Te muestro lo que entró, lo que salió y dónde gastaste más."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura donde haya",
+     "texto": "Factura o nota en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El bar de la esquina pide factura",
+      "zymplo": "La preparo con el importe que me dijiste, donde está disponible."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: balanza",
+     "texto": "Vas a poder vender por peso y que quede anotado."
+    },
+    {
+     "titulo": "En camino: stock",
+     "texto": "Vas a saber cuánto queda de cada pieza."
+    },
+    {
+     "titulo": "En camino: punto de venta",
+     "texto": "Vas a poder cobrar en el mostrador desde un solo lugar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Se conecta con mi balanza?",
+     "r": "Todavía no. Está en camino."
+    },
+    {
+     "p": "¿Me dice cuánto jamón queda?",
+     "r": "Aún no. El stock está en camino. Hoy quedan anotadas tus compras y cobros."
+    },
+    {
+     "p": "¿Les avisa a quienes me deben?",
+     "r": "No. Te muestra quién debe y tú decides cómo cobrarle."
+    }
+   ],
+   "cta": "Ordenar mi mostrador"
+  },
+  "pt": {
+   "persona": "quem tem uma loja de frios",
+   "titulo": "Cada fatia vendida e cada fiado bem à vista",
+   "bajada": "Pra lojas de frios e laticínios: fiado, compra de peças, fornecedores e o mês, falando no WhatsApp atrás do balcão.",
+   "dolores": [
+    {
+     "titulo": "Peça aberta que resseca",
+     "texto": "Presunto e queijo começados duram pouco e não dá pra saber quanto se perde em aparas."
+    },
+    {
+     "titulo": "Muito fornecedor pequeno",
+     "texto": "O dos queijos, o dos salames, o do pão, cada um com sua nota e seu dia."
+    },
+    {
+     "titulo": "Cliente de conta",
+     "texto": "Levam tábuas pro fim de semana e pagam quando dá."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "A conta de cada vizinho",
+     "texto": "O que deve e o que vai pagando, sem folhear caderno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a dona Marta levou uma tábua fiado",
+      "zymplo": "Anotado na conta da Marta com o valor que você disse."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "O que recebeu no dia",
+     "texto": "Você fala os recebimentos e consulta depois. Não baixa estoque.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recebi o presunto do Hernan",
+      "zymplo": "Anoto como recebimento do Hernan?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Seus fornecedores juntos",
+     "texto": "A lista de fornecedores no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo o dos queijos?",
+      "zymplo": "No app está sua lista de fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cada peça que entra",
+     "texto": "Compra anotada a partir da foto do comprovante ou por mensagem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vou mandar a nota das peças de parmesão",
+      "zymplo": "Anoto a compra a partir da foto. É mercadoria?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que sobra no fim",
+     "texto": "Entradas e gastos do mês, com o que jogou fora anotado como gasto se quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como está o mês?",
+      "zymplo": "Mostro o que entrou, o que saiu e onde gastou mais."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota onde houver",
+     "texto": "Nota fiscal nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O bar da esquina quer nota",
+      "zymplo": "Preparo com o valor que você disse, onde está disponível."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: balança",
+     "texto": "Você vai poder vender por quilo e ficar anotado."
+    },
+    {
+     "titulo": "Chegando: estoque",
+     "texto": "Você vai saber quanto resta de cada peça."
+    },
+    {
+     "titulo": "Chegando: ponto de venda",
+     "texto": "Você vai poder cobrar no balcão num lugar só."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Liga na minha balança?",
+     "r": "Ainda não. Está a caminho."
+    },
+    {
+     "p": "Diz quanto presunto sobrou?",
+     "r": "Ainda não. O estoque está a caminho. Hoje ficam anotadas compras e recebimentos."
+    },
+    {
+     "p": "Manda aviso pra quem me deve?",
+     "r": "Não. Mostra quem deve e você decide como cobrar."
+    }
+   ],
+   "cta": "Organizar meu balcão"
+  },
+  "en": {
+   "persona": "deli owner",
+   "titulo": "Every slice sold and every tab in plain view",
+   "bajada": "For cheese and cold cut shops: tabs, wheel and whole-piece purchases, suppliers and the month, by WhatsApp behind the counter.",
+   "dolores": [
+    {
+     "titulo": "Cut pieces drying out",
+     "texto": "Ham and cheese once started do not last and you cannot tell how much goes in trimmings."
+    },
+    {
+     "titulo": "Many small suppliers",
+     "texto": "The cheese man, the salami man, the bread man, each with a slip and a day."
+    },
+    {
+     "titulo": "Regulars on account",
+     "texto": "They take weekend platters and pay when they can."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Each neighbour's tab",
+     "texto": "What they owe and keep paying, no flipping notebooks.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Marta took a platter on tab",
+      "zymplo": "Added to Marta's account with the amount you told me."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Today's collections",
+     "texto": "Say what you were paid and look it up later. It does not deduct stock.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Got paid for Hernan's cooked ham",
+      "zymplo": "Shall I log it as payment from Hernan?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Suppliers together",
+     "texto": "Your supplier list in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see the cheese supplier?",
+      "zymplo": "Your supplier list is in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Every piece coming in",
+     "texto": "Log purchases from a receipt photo or a message.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sending the slip for the pecorino wheels",
+      "zymplo": "Logging the purchase from the photo. Is it goods?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What is left at the end",
+     "texto": "Month income and expenses, with what you threw away logged as a cost if you like.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How is the month going?",
+      "zymplo": "Here is what came in, went out and where you spent most."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices where offered",
+     "texto": "Invoice or tax receipt in the countries where it is available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The corner bar wants an invoice",
+      "zymplo": "I will prepare it with the amount you told me, where available."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: scales",
+     "texto": "You will be able to sell by weight and have it logged."
+    },
+    {
+     "titulo": "Coming: stock",
+     "texto": "You will know how much of each piece is left."
+    },
+    {
+     "titulo": "Coming: point of sale",
+     "texto": "You will be able to charge at the counter from one place."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it connect to my scale?",
+     "r": "Not yet. It is on the way."
+    },
+    {
+     "p": "Does it tell me how much ham is left?",
+     "r": "Not yet. Stock is coming. Today purchases and payments are logged."
+    },
+    {
+     "p": "Does it message people who owe me?",
+     "r": "No. It shows who owes and you decide how to collect."
+    }
+   ],
+   "cta": "Sort out my counter"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Jamón y queso empezados que duran poco y no sabés cuánto se perdió en recortes."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Anotá que la señora Marta lleva una picada al fiado"
+    }
+   },
+   {
+    "texto": "Dictás tus cobros y después los consultás. No descuenta stock."
+   },
+   {},
+   {},
+   {
+    "texto": "Ingresos y gastos del mes, con lo que tiraste anotado como gasto si querés."
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "No. Te muestra quién debe y vos decidís cómo cobrarle."
+   }
+  ]
+ }
+}

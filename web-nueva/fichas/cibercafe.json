@@ -1,0 +1,428 @@
+{
+ "id": "cibercafe",
+ "textos": {
+  "es": {
+   "persona": "encargado de cíber",
+   "titulo": "El fiado, los gastos y la caja de tu cíber, bien anotados",
+   "bajada": "Anota desde WhatsApp quién quedó debiendo horas o impresiones y cuánto gastaste para tener todo encendido.",
+   "dolores": [
+    {
+     "titulo": "«Mañana te pago las horas»",
+     "texto": "El chico del fondo, la señora de las fotocopias: el fiado chico se acumula y se olvida."
+    },
+    {
+     "titulo": "Luz, internet y tóner",
+     "texto": "Los gastos fijos llegan cada mes y no sabes si las máquinas los están pagando."
+    },
+    {
+     "titulo": "La máquina que pide arreglo",
+     "texto": "Un teclado roto o un equipo lento queda para después, hasta que un cliente se va."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado con nombre",
+     "texto": "Anota lo que cada cliente quedó debiendo por horas, impresiones o bebidas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Kevin quedó debiendo dos horas",
+      "zymplo": "¿Cuánto es? Con el monto lo anoto a nombre de Kevin."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entró y salió",
+     "texto": "Anota el cierre del día y mira el resumen del mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo viene el mes?",
+      "zymplo": "Te muestro lo que entró, lo que salió y el resumen."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pagos de luz e internet",
+     "texto": "Ponte un aviso mensual para las cuentas del local. Te llega a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame pagar internet cada mes el día diez",
+      "zymplo": "Listo, te aviso cada mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Papel, tóner y repuestos",
+     "texto": "Registra cada compra o manda foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del ticket del tóner",
+      "zymplo": "Anoté el gasto del tóner."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Arreglos pendientes",
+     "texto": "Lista con fecha y aviso: la máquina lenta, los auriculares, la impresora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota revisar la máquina cuatro el sábado",
+      "zymplo": "Anotado para el sábado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Mostrador de ventas, en camino",
+     "texto": "Estamos preparando el registro de ventas en mostrador. Todavía no está disponible.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Abre el punto de venta para cobrar impresiones",
+      "zymplo": "Eso está en camino. Por ahora puedo anotar lo que entró."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "control_acceso",
+     "titulo": "Control de máquinas, en camino",
+     "texto": "Estamos preparando el control de uso de los equipos. Todavía no está.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cierra la máquina dos cuando termine la hora",
+      "zymplo": "El control de máquinas está en camino. Por ahora puedo ponerte un aviso."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de insumos y bebidas",
+     "texto": "En camino: saber cuánto papel y cuántas bebidas quedan."
+    },
+    {
+     "titulo": "Reservar una máquina",
+     "texto": "En camino: que el cliente aparte su puesto."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Cuenta el tiempo de cada computadora?",
+     "r": "No. Está en camino; hoy anotas fiado, ventas del día y gastos."
+    },
+    {
+     "p": "¿Sirve para quien atiende solo?",
+     "r": "Se usa desde tu propio WhatsApp: anotas y preguntas por el chat."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y anotas quién te debe hoy."
+    }
+   ],
+   "cta": "Anota el primer fiado"
+  },
+  "pt": {
+   "persona": "dono de lan house",
+   "titulo": "Fiado, gastos e caixa da lan house bem anotados",
+   "bajada": "Anote pelo WhatsApp quem ficou devendo hora ou impressão e quanto gastou para manter tudo ligado.",
+   "dolores": [
+    {
+     "titulo": "«Amanhã pago as horas»",
+     "texto": "O menino do fundo, a senhora das cópias: o fiado pequeno acumula e some da cabeça."
+    },
+    {
+     "titulo": "Luz, internet e toner",
+     "texto": "As contas chegam todo mês e você não sabe se as máquinas estão se pagando."
+    },
+    {
+     "titulo": "A máquina pedindo conserto",
+     "texto": "Teclado quebrado ou computador lento ficam para depois, até o cliente ir embora."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado com nome",
+     "texto": "Anote o que cada cliente ficou devendo em horas, impressões ou bebidas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Kevin ficou devendo duas horas",
+      "zymplo": "Quanto é? Com o valor anoto no nome do Kevin."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que entrou e saiu",
+     "texto": "Anote o fechamento do dia e veja o resumo do mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como está o mês?",
+      "zymplo": "Mostro o que entrou, o que saiu e o resumo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Contas de luz e internet",
+     "texto": "Crie um aviso mensal para as contas do ponto. Ele chega para você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de pagar a internet todo mês no dia dez",
+      "zymplo": "Pronto, te aviso todo mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Papel, toner e peças",
+     "texto": "Registre cada compra ou mande foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto do cupom do toner",
+      "zymplo": "Anotei o gasto do toner."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Consertos pendentes",
+     "texto": "Lista com data e aviso: a máquina lenta, os fones, a impressora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota revisar a máquina quatro no sábado",
+      "zymplo": "Anotado para sábado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Vendas no balcão, a caminho",
+     "texto": "Estamos preparando o registro de vendas no balcão. Ainda não está disponível.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Abre o caixa de vendas para cobrar impressão",
+      "zymplo": "Isso está a caminho. Por ora posso anotar o que entrou."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "control_acceso",
+     "titulo": "Controle das máquinas, a caminho",
+     "texto": "Estamos preparando o controle de uso dos computadores. Ainda não tem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Trava a máquina dois quando acabar a hora",
+      "zymplo": "O controle das máquinas está a caminho. Por ora posso criar um aviso."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque de insumos e bebidas",
+     "texto": "A caminho: saber quanto papel e quantas bebidas restam."
+    },
+    {
+     "titulo": "Reservar máquina",
+     "texto": "A caminho: o cliente guardar o lugar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Conta o tempo de cada computador?",
+     "r": "Não. Está a caminho; hoje você anota fiado, entradas do dia e gastos."
+    },
+    {
+     "p": "Serve para quem atende sozinho?",
+     "r": "Você usa no próprio WhatsApp: anota e pergunta pelo chat."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Escreva pelo WhatsApp e anote quem te deve hoje."
+    }
+   ],
+   "cta": "Anote o primeiro fiado"
+  },
+  "en": {
+   "persona": "internet cafe owner",
+   "titulo": "Tabs, costs and takings at your internet cafe, noted",
+   "bajada": "Note on WhatsApp who owes for hours or printing and what you spent to keep everything running.",
+   "dolores": [
+    {
+     "titulo": "I will pay for the hours tomorrow",
+     "texto": "The lad at the back, the lady with copies: small tabs pile up and get forgotten."
+    },
+    {
+     "titulo": "Power, internet and toner",
+     "texto": "Bills arrive monthly and you cannot tell whether the machines cover them."
+    },
+    {
+     "titulo": "The machine that needs fixing",
+     "texto": "A broken keyboard or slow computer waits, until a customer walks out."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Tabs with a name",
+     "texto": "Note what each customer owes for hours, printing or drinks.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Kevin owes two hours",
+      "zymplo": "How much is it? With the amount I will note it under Kevin."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and out",
+     "texto": "Note the day's close and see the month summary.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How is the month going?",
+      "zymplo": "Here is what came in, what went out and the summary."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Power and internet bills",
+     "texto": "Set a monthly alert for the shop's bills. It comes to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to pay the internet on the tenth every month",
+      "zymplo": "Done, I will alert you every month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Paper, toner and parts",
+     "texto": "Record each purchase or send a photo of the receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the toner receipt",
+      "zymplo": "I logged the toner expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pending repairs",
+     "texto": "A dated list with alerts: the slow machine, the headsets, the printer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note to check machine four on Saturday",
+      "zymplo": "Noted for Saturday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Counter sales, on the way",
+     "texto": "We are preparing counter sales recording. Not available yet.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Open the till to charge for printing",
+      "zymplo": "That is on the way. For now I can note what came in."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "control_acceso",
+     "titulo": "Machine control, on the way",
+     "texto": "We are preparing control of computer use. Not there yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lock machine two when the hour ends",
+      "zymplo": "Machine control is on the way. For now I can set you an alert."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Supply and drink stock",
+     "texto": "On the way: know how much paper and how many drinks are left."
+    },
+    {
+     "titulo": "Booking a machine",
+     "texto": "On the way: customers hold their seat."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it time each computer?",
+     "r": "No. That is on the way; today you note tabs, daily takings and costs."
+    },
+    {
+     "p": "Does it suit someone working alone?",
+     "r": "You use it on your own WhatsApp: note things and ask in the chat."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Write on WhatsApp and note who owes you today."
+    }
+   ],
+   "cta": "Note your first tab"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá desde WhatsApp quién quedó debiendo horas o impresiones y cuánto gastaste para tener todo encendido.",
+  "dolores": [
+   {},
+   {
+    "texto": "Los gastos fijos llegan cada mes y no sabés si las máquinas los están pagando."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá lo que cada cliente quedó debiendo por horas, impresiones o bebidas."
+   },
+   {
+    "texto": "Anotá el cierre del día y mirá el resumen del mes."
+   },
+   {
+    "texto": "Ponete un aviso mensual para las cuentas del local. Te llega a vos.",
+    "ejemplo": {
+     "persona": "Recordame pagar internet cada mes el día diez"
+    }
+   },
+   {
+    "texto": "Registrá cada compra o mandá foto del comprobante."
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá revisar la máquina cuatro el sábado"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí el punto de venta para cobrar impresiones"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cerrá la máquina dos cuando termine la hora"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Está en camino; hoy anotás fiado, ventas del día y gastos."
+   },
+   {
+    "r": "Se usa desde tu propio WhatsApp: anotás y preguntás por el chat."
+   },
+   {
+    "r": "Escribís por WhatsApp y anotás quién te debe hoy."
+   }
+  ],
+  "cta": "Anotá el primer fiado"
+ }
+}

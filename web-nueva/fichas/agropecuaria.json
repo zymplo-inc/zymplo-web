@@ -1,0 +1,394 @@
+{
+ "id": "agropecuaria",
+ "textos": {
+  "es": {
+   "persona": "comerciante de insumos agropecuarios",
+   "titulo": "El mostrador del campo: ventas, fiado de cosecha y compras",
+   "bajada": "Para agropecuarias: lo vendido a cada productor, cuentas que se cobran en cosecha y proveedores sin enredos.",
+   "dolores": [
+    {
+     "titulo": "Fiado hasta la cosecha",
+     "texto": "El productor se lleva semilla hoy y paga en meses. Sin registro claro, discuten el saldo."
+    },
+    {
+     "titulo": "Muchos proveedores, muchos vencimientos",
+     "texto": "Laboratorio, fábrica de balanceado, ferretería. Cada uno cobra a su manera."
+    },
+    {
+     "titulo": "Pedidos que llegan del campo",
+     "texto": "El cliente encarga por audio desde la tranquera y después hay que acordarse."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Cuentas de cosecha claras",
+     "texto": "Cada retiro queda a nombre del productor, con lo que falta pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Don Ángel llevó semilla de avena, paga después de la cosecha.",
+      "zymplo": "¿Lo anoto en la cuenta de don Ángel? Confírmame."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada productor con su ficha",
+     "texto": "Campo, qué cría o siembra y qué compra habitualmente.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Anota que la familia Sosa tiene tambo.",
+      "zymplo": "Anotado en la ficha de la familia Sosa: tambo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Ventas registradas",
+     "texto": "Desde el navegador, con el comprador y lo que llevó.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Venta de alimento para terneros a la familia Sosa.",
+      "zymplo": "Venta registrada a la familia Sosa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores ordenados",
+     "texto": "Contacto y compras de cada laboratorio o fábrica.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda al molino del norte como proveedor de balanceado.",
+      "zymplo": "Guardado el molino del norte como proveedor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lo que entra al depósito",
+     "texto": "Foto del comprobante y la compra queda cargada.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Foto del comprobante de sales minerales.",
+      "zymplo": "Compra de sales minerales registrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cobrar al terminar la cosecha",
+     "texto": "Ves las cuentas abiertas y mandas el recordatorio amable.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién tiene saldo abierto?",
+      "zymplo": "Te listo las cuentas abiertas. ¿Preparo los mensajes para que los envíes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Existencias del depósito",
+     "texto": "En camino: saber cuántas bolsas quedan de cada producto.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántas bolsas de balanceado hay?",
+      "zymplo": "El control de existencias está en camino. Hoy ves las compras y ventas registradas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Venta suelta con balanza",
+     "texto": "En camino: pesar y cobrar sin copiar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula la deuda en sacos de grano?",
+     "r": "No. Anota la cuenta como tú la digas, sin conversiones."
+    },
+    {
+     "p": "¿Emite factura o nota?",
+     "r": "Solo donde está disponible según tu país. La receta agronómica queda por tu cuenta."
+    },
+    {
+     "p": "¿Puede usarlo mi vendedor?",
+     "r": "Los permisos para equipos están en camino. Hoy está pensado para el dueño."
+    }
+   ],
+   "cta": "Ordenar mi agropecuaria por WhatsApp"
+  },
+  "pt": {
+   "persona": "dono de agropecuária",
+   "titulo": "O balcão do campo: vendas, fiado de safra e compras",
+   "bajada": "Pra agropecuárias: o que cada produtor levou, conta que se paga na safra e fornecedor sem confusão.",
+   "dolores": [
+    {
+     "titulo": "Fiado até a safra",
+     "texto": "O produtor leva semente hoje e paga meses depois. Sem registro, vira discussão."
+    },
+    {
+     "titulo": "Muito fornecedor, muito vencimento",
+     "texto": "Laboratório, fábrica de ração, ferragem. Cada um cobra de um jeito."
+    },
+    {
+     "titulo": "Pedido que vem da roça",
+     "texto": "O cliente encomenda por áudio da porteira e depois tem que lembrar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Conta de safra clara",
+     "texto": "Cada retirada fica no nome do produtor, com o que falta pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O seu Ângelo levou semente de aveia, paga depois da colheita.",
+      "zymplo": "Anoto na conta do seu Ângelo? Me confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada produtor com sua ficha",
+     "texto": "Sítio, o que cria ou planta e o que costuma comprar.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Anota que a família Sosa mexe com leite.",
+      "zymplo": "Anotado na ficha da família Sosa: pecuária leiteira."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Vendas registradas",
+     "texto": "No navegador, com o comprador e o que levou.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Venda de ração de bezerro pra família Sosa.",
+      "zymplo": "Venda registrada pra família Sosa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores em ordem",
+     "texto": "Contato e compras de cada laboratório ou fábrica.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda o moinho do norte como fornecedor de ração.",
+      "zymplo": "Guardei o moinho do norte como fornecedor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O que entra no depósito",
+     "texto": "Foto da nota e a compra fica lançada.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Foto da nota de sal mineral.",
+      "zymplo": "Compra de sal mineral registrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cobrar depois da colheita",
+     "texto": "Você vê as contas abertas e manda o lembrete gentil.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá com saldo em aberto?",
+      "zymplo": "Te listo as contas abertas. Preparo as mensagens pra você enviar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque do depósito",
+     "texto": "Em breve: saber quantas sacas restam de cada item.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantas sacas de ração tem?",
+      "zymplo": "O controle de estoque está a caminho. Hoje você vê as compras e vendas registradas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Venda a granel com balança",
+     "texto": "Em breve: pesar e cobrar sem copiar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula dívida em sacas de grão?",
+     "r": "Não. Anota a conta do jeito que você falar, sem conversão."
+    },
+    {
+     "p": "Emite nota?",
+     "r": "Só onde está disponível no seu país. A receita agronômica continua com você."
+    },
+    {
+     "p": "Meu vendedor pode usar?",
+     "r": "Permissões pra equipe estão a caminho. Hoje é pensado pro dono."
+    }
+   ],
+   "cta": "Organizar minha agropecuária pelo WhatsApp"
+  },
+  "en": {
+   "persona": "feed store owner",
+   "titulo": "The farm counter: sales, harvest credit and purchases",
+   "bajada": "For feed and farm supply stores: what each grower took, harvest-time accounts and suppliers without tangles.",
+   "dolores": [
+    {
+     "titulo": "Credit until harvest",
+     "texto": "A grower takes seed now and pays in months. Without records, balances get disputed."
+    },
+    {
+     "titulo": "Many suppliers, many due dates",
+     "texto": "Lab, feed mill, hardware. Each one bills their own way."
+    },
+    {
+     "titulo": "Orders from the field",
+     "texto": "A customer asks by voice note from the gate and someone has to remember."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Clear harvest accounts",
+     "texto": "Every pickup is noted under the grower, with what is left to pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Angel took oat seed, pays after harvest.",
+      "zymplo": "Should I note it on Angel account? Please confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A record per grower",
+     "texto": "Farm, what they raise or plant and what they usually buy.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Note that the Sosa family runs a dairy.",
+      "zymplo": "Added to the Sosa family record: dairy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Sales on record",
+     "texto": "In the browser, with buyer and items.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Calf feed sold to the Sosa family.",
+      "zymplo": "Sale to the Sosa family recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Suppliers in order",
+     "texto": "Contacts and purchases for each lab or mill.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Save the north mill as feed supplier.",
+      "zymplo": "North mill saved as a supplier."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Stock coming in",
+     "texto": "Photograph the receipt and the purchase is logged.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Photo of the mineral salt receipt.",
+      "zymplo": "Mineral salt purchase logged."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Collect after harvest",
+     "texto": "See open accounts and send a friendly nudge.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who has an open balance?",
+      "zymplo": "Here are the open accounts. Shall I draft messages for you to send?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Storeroom stock",
+     "texto": "Coming: how many bags of each item remain.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many bags of feed are there?",
+      "zymplo": "Stock tracking is coming. Today you see recorded purchases and sales."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Loose sales by scale",
+     "texto": "Coming: weigh and charge without retyping."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it price debt in grain?",
+     "r": "No. It notes the account as you say it, with no conversion."
+    },
+    {
+     "p": "Does it issue invoices?",
+     "r": "Only where available in your country. Agronomic prescriptions stay with you."
+    },
+    {
+     "p": "Can my salesperson use it?",
+     "r": "Team permissions are coming. Today it is built for the owner."
+    }
+   ],
+   "cta": "Organize my farm store on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "zymplo": "¿Lo anoto en la cuenta de don Ángel? Confirmame."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que la familia Sosa tiene tambo."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá al molino del norte como proveedor de balanceado."
+    }
+   },
+   {},
+   {
+    "texto": "Ves las cuentas abiertas y mandás el recordatorio amable."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Anota la cuenta como vos la digas, sin conversiones."
+   },
+   {},
+   {}
+  ]
+ }
+}

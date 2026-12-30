@@ -1,0 +1,395 @@
+{
+ "id": "reciclaje",
+ "textos": {
+  "es": {
+   "persona": "reciclador",
+   "titulo": "Lo que compras y vendes de material, anotado en el patio",
+   "bajada": "Registra compras de cartón, plástico y metal, retiros y ventas desde WhatsApp, aun con las manos ocupadas.",
+   "dolores": [
+    {
+     "titulo": "El efectivo que sale todo el día",
+     "texto": "Pagas a quien trae latas y cartón y al cierre la caja no coincide con tu memoria."
+    },
+    {
+     "titulo": "El retiro que se olvidó",
+     "texto": "El comercio te pidió pasar el martes y terminó llamando a otro."
+    },
+    {
+     "titulo": "No saber si el fardo dejó algo",
+     "texto": "Vendes por camión, pero lo que pagaste por ese material quedó en papelitos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra en el momento",
+     "texto": "Dicta lo que pagaste por el material o manda foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré cartón a don Julio",
+      "zymplo": "¿Cuánto le pagaste? Con el monto lo dejo anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Tus ventas, a la vista",
+     "texto": "Consulta las ventas que ya quedaron registradas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué vendí esta semana?",
+      "zymplo": "Te muestro las ventas registradas de la semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Entradas contra salidas",
+     "texto": "Cuánto entró y salió y el resumen del mes, para saber si el material dejó margen.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró y salió este mes?",
+      "zymplo": "Te paso el resumen de lo anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Retiros con día y hora",
+     "texto": "Anota a quién pasar a buscar y te avisa antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota retiro en la ferretería de Rosa el martes a las ocho",
+      "zymplo": "Anotado para el martes a las ocho. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Quién te trae material",
+     "texto": "Ten en la app la lista de comercios y personas que te proveen.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo mis proveedores?",
+      "zymplo": "En la app, en la lista de proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock por material, en camino",
+     "texto": "Estamos preparando el control de cuánto hay de cada material. Todavía no está disponible.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuánto aluminio tengo en el galpón?",
+      "zymplo": "El control de stock está en camino. Por ahora anoto tus compras."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Leer la balanza",
+     "texto": "En camino: tomar el peso directo al comprar material."
+    },
+    {
+     "titulo": "Recorrido de retiros",
+     "texto": "En camino: ordenar las paradas del camión."
+    },
+    {
+     "titulo": "Cuentas para el contador",
+     "texto": "En camino: un detalle contable más completo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Pesa el material o se conecta a la balanza?",
+     "r": "No. Está en camino; hoy anotas lo que pagaste."
+    },
+    {
+     "p": "¿Lleva los kilos en depósito?",
+     "r": "Todavía no. El stock está en camino."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y dictas la primera compra del día."
+    }
+   ],
+   "cta": "Anota tu próxima compra de material"
+  },
+  "pt": {
+   "persona": "reciclador",
+   "titulo": "Compra e venda de material anotadas no pátio",
+   "bajada": "Registre compras de papelão, plástico e metal, coletas e vendas pelo WhatsApp, mesmo com as mãos ocupadas.",
+   "dolores": [
+    {
+     "titulo": "Dinheiro saindo o dia inteiro",
+     "texto": "Paga quem traz latinha e papelão e no fim o caixa não bate com a memória."
+    },
+    {
+     "titulo": "A coleta esquecida",
+     "texto": "O comércio pediu para passar terça e acabou chamando outro."
+    },
+    {
+     "titulo": "Não saber se o fardo deu lucro",
+     "texto": "Vende por caminhão, mas o que pagou pelo material ficou em papelzinho."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra na hora",
+     "texto": "Fale o que pagou pelo material ou mande foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei papelão do seu Júlio",
+      "zymplo": "Quanto pagou para ele? Com o valor deixo anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Suas vendas à vista",
+     "texto": "Consulte as vendas que já ficaram registradas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que vendi nesta semana?",
+      "zymplo": "Mostro as vendas registradas na semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Entradas contra saídas",
+     "texto": "Quanto entrou e saiu e o resumo do mês, para saber se o material deu margem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou e saiu neste mês?",
+      "zymplo": "Passo o resumo do que está anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Coletas com dia e hora",
+     "texto": "Anote onde buscar e receba o aviso antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota coleta na loja de ferragens da Rosa terça às oito",
+      "zymplo": "Anotado para terça às oito. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Quem te traz material",
+     "texto": "Tenha no app a lista de comércios e pessoas que fornecem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo meus fornecedores?",
+      "zymplo": "No app, na lista de fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque por material, a caminho",
+     "texto": "Estamos preparando o controle de quanto há de cada material. Ainda não está disponível.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quanto alumínio tenho no galpão?",
+      "zymplo": "O controle de estoque está a caminho. Por ora anoto suas compras."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ler a balança",
+     "texto": "A caminho: puxar o peso direto na compra do material."
+    },
+    {
+     "titulo": "Rota das coletas",
+     "texto": "A caminho: organizar as paradas do caminhão."
+    },
+    {
+     "titulo": "Contas para o contador",
+     "texto": "A caminho: um detalhe contábil mais completo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Pesa o material ou conecta na balança?",
+     "r": "Não. Está a caminho; hoje você anota o que pagou."
+    },
+    {
+     "p": "Controla os quilos no depósito?",
+     "r": "Ainda não. O estoque está a caminho."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Escreva pelo WhatsApp e dite a primeira compra do dia."
+    }
+   ],
+   "cta": "Anote sua próxima compra de material"
+  },
+  "en": {
+   "persona": "recycler",
+   "titulo": "Material bought and sold, noted right in the yard",
+   "bajada": "Record cardboard, plastic and metal purchases, pickups and sales on WhatsApp, even with your hands full.",
+   "dolores": [
+    {
+     "titulo": "Cash going out all day",
+     "texto": "You pay people bringing cans and cardboard and the till never matches your memory."
+    },
+    {
+     "titulo": "The forgotten pickup",
+     "texto": "A shop asked you to come Tuesday and ended up calling someone else."
+    },
+    {
+     "titulo": "Did the bale make money",
+     "texto": "You sell by the truckload, but what you paid for it is on scraps of paper."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Every purchase on the spot",
+     "texto": "Say what you paid for the material or send a photo of the receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought cardboard from Julio",
+      "zymplo": "How much did you pay him? With the amount I will note it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Recorded sales at hand",
+     "texto": "Check the sales already on record.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I sell this week?",
+      "zymplo": "Here are the sales recorded this week."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in against money out",
+     "texto": "What came in and went out and the month summary, to see if the material left a margin.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in and went out this month?",
+      "zymplo": "Here is the summary of what is noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Pickups with day and time",
+     "texto": "Note where to collect and get an alert beforehand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note a pickup at Rosa's hardware shop Tuesday at eight",
+      "zymplo": "Noted for Tuesday at eight. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Who brings you material",
+     "texto": "Keep in the app the list of shops and people who supply you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see my suppliers?",
+      "zymplo": "In the app, on the supplier list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock by material, on the way",
+     "texto": "We are preparing tracking of how much of each material you hold. Not available yet.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How much aluminium is in the shed?",
+      "zymplo": "Stock tracking is on the way. For now I note your purchases."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reading the scale",
+     "texto": "On the way: take the weight directly when buying material."
+    },
+    {
+     "titulo": "Pickup route",
+     "texto": "On the way: order the truck's stops."
+    },
+    {
+     "titulo": "Accounts for your accountant",
+     "texto": "On the way: fuller accounting detail."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it weigh material or connect to a scale?",
+     "r": "No. That is on the way; today you note what you paid."
+    },
+    {
+     "p": "Does it track kilos in storage?",
+     "r": "Not yet. Stock is on the way."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Write on WhatsApp and dictate the first purchase of the day."
+    }
+   ],
+   "cta": "Note your next material purchase"
+  }
+ },
+ "voseo": {
+  "titulo": "Lo que comprás y vendés de material, anotado en el patio",
+  "bajada": "Registrá compras de cartón, plástico y metal, retiros y ventas desde WhatsApp, aun con las manos ocupadas.",
+  "dolores": [
+   {
+    "texto": "Pagás a quien trae latas y cartón y al cierre la caja no coincide con tu memoria."
+   },
+   {},
+   {
+    "texto": "Vendés por camión, pero lo que pagaste por ese material quedó en papelitos."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Dictá lo que pagaste por el material o mandá foto del comprobante."
+   },
+   {
+    "texto": "Consultá las ventas que ya quedaron registradas."
+   },
+   {},
+   {
+    "texto": "Anotá a quién pasar a buscar y te avisa antes.",
+    "ejemplo": {
+     "persona": "Anotá retiro en la ferretería de Rosa el martes a las ocho"
+    }
+   },
+   {
+    "texto": "Tené en la app la lista de comercios y personas que te proveen."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Está en camino; hoy anotás lo que pagaste."
+   },
+   {},
+   {
+    "r": "Escribís por WhatsApp y dictás la primera compra del día."
+   }
+  ],
+  "cta": "Anotá tu próxima compra de material"
+ }
+}

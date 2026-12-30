@@ -1,0 +1,489 @@
+{
+ "id": "estampado-y-serigrafia",
+ "textos": {
+  "es": {
+   "persona": "estampador",
+   "titulo": "Camisetas a tiempo y el saldo bien anotado",
+   "bajada": "Pedidos de la semana, prendas y tintas compradas y quién te debe: lo anotas por WhatsApp entre una tirada y otra.",
+   "dolores": [
+    {
+     "titulo": "Pedidos perdidos en el chat",
+     "texto": "Talles, colores y diseño quedan repartidos en mensajes y aparece una prenda mal estampada."
+    },
+    {
+     "titulo": "Fecha del evento encima",
+     "texto": "El cliente necesita las camisetas para el sábado y todavía no sabes qué tirada va primero."
+    },
+    {
+     "titulo": "Entregas sin terminar de cobrar",
+     "texto": "Sale la bolsa con las prendas y el resto del pago queda en la palabra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo que quedó debiendo",
+     "texto": "Anota el saldo de cada entrega para que no dependa de tu memoria.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El club de Bruno quedó debiendo parte de las camisetas",
+      "zymplo": "¿Cuánto quedó pendiente? Antes de anotarlo te confirmo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "La tirada en su día",
+     "texto": "Carga la fecha de entrega y te avisa antes de que se te venga encima.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Las camisetas de Elena salen el viernes",
+      "zymplo": "Anotado para el viernes. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Prendas, tintas y mallas",
+     "texto": "Registra lo que compras o manda la foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré camisetas blancas y tinta negra",
+      "zymplo": "Dime cuánto fue y lo anoto como gasto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clubes, empresas y ferias",
+     "texto": "Guarda quién es cada cliente y encuéntralo cuando vuelve a pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Elena, de la escuela",
+      "zymplo": "Guardada. ¿Quieres sumar algún dato?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo de la seña",
+     "texto": "Lo haces y lo mandas por WhatsApp o correo cuando tú lo pides.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo para Bruno por la seña",
+      "zymplo": "Hecho. ¿Se lo mando por WhatsApp?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Órdenes del taller",
+     "texto": "El seguimiento por etapas y talles está en camino. Hoy puedes anotar el trabajo como pendiente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre la orden con talles para Elena",
+      "zymplo": "Las órdenes de trabajo están en camino. Por ahora puedo anotarlo como pendiente."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización en PDF",
+     "texto": "El presupuesto según cantidad y colores, en PDF, está en camino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza camisetas a dos colores",
+      "zymplo": "El presupuesto en PDF está en camino. Por ahora puedo recordarte que lo armes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Prendas en blanco",
+     "texto": "Estamos preparando el control de stock por talle y color.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Me quedan camisetas talle M?",
+      "zymplo": "El control de stock está en camino. Por ahora puedo anotarte que lo revises."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "En camino: que el cliente mande su pedido con talles sin idas y vueltas."
+    },
+    {
+     "titulo": "Tienda propia",
+     "texto": "En camino: vender tus diseños en la web."
+    },
+    {
+     "titulo": "Visto bueno del diseño",
+     "texto": "En camino: dejar firmado que el arte está aprobado."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para aprobar el arte con el cliente?",
+     "r": "Todavía no, está en camino. Por ahora lo confirmas en tu chat y anotas el pendiente."
+    },
+    {
+     "p": "¿Puedo cobrar la seña antes de imprimir?",
+     "r": "El cobro lo haces tú. Anotas la seña que te deben y el pago cuando llega."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp tu próximo pedido con la fecha de entrega."
+    }
+   ],
+   "cta": "Anota tu próximo pedido por WhatsApp"
+  },
+  "pt": {
+   "persona": "estampador",
+   "titulo": "Camisetas no prazo e saldo bem anotado",
+   "bajada": "Pedidos da semana, peças e tintas compradas e quem te deve: anote no WhatsApp entre uma tiragem e outra.",
+   "dolores": [
+    {
+     "titulo": "Pedido perdido na conversa",
+     "texto": "Tamanho, cor e arte ficam espalhados em mensagens e uma peça sai errada."
+    },
+    {
+     "titulo": "Evento em cima da hora",
+     "texto": "O cliente precisa das camisetas no sábado e você ainda não sabe o que roda primeiro."
+    },
+    {
+     "titulo": "Entrega sem acerto",
+     "texto": "A sacola sai com as peças e o restante fica só na palavra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O que ficou devendo",
+     "texto": "Anote o saldo de cada entrega para não depender da memória.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O clube do Bruno ficou devendo parte das camisetas",
+      "zymplo": "Quanto ficou pendente? Confirmo com você antes de anotar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "A tiragem no dia certo",
+     "texto": "Coloque a data de entrega e receba o aviso antes de apertar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "As camisetas da Helena saem na sexta",
+      "zymplo": "Anotado para sexta. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Peças, tintas e telas",
+     "texto": "Registre o que comprou ou mande a foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei camisetas brancas e tinta preta",
+      "zymplo": "Me diz quanto foi e anoto como despesa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clubes, firmas e feiras",
+     "texto": "Guarde quem é cada cliente e ache quando ele voltar a pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Helena, da escola",
+      "zymplo": "Salva. Quer acrescentar algum dado?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo do sinal",
+     "texto": "Você faz e manda por WhatsApp ou e-mail quando pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recibo para o Bruno pelo sinal",
+      "zymplo": "Feito. Mando pelo WhatsApp?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Ordens da oficina",
+     "texto": "O acompanhamento por etapa e tamanho está a caminho. Hoje dá para anotar o serviço como pendência.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre a ordem com os tamanhos da Helena",
+      "zymplo": "Ordens de serviço estão a caminho. Por enquanto posso anotar como pendência."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento em PDF",
+     "texto": "O orçamento por quantidade e cores, em PDF, está a caminho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orça camisetas em duas cores",
+      "zymplo": "O orçamento em PDF está a caminho. Por enquanto posso te lembrar de montar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Peças lisas",
+     "texto": "Estamos preparando o controle de estoque por tamanho e cor.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ainda tem camiseta tamanho M?",
+      "zymplo": "O controle de estoque está a caminho. Por enquanto posso te lembrar de conferir."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos online",
+     "texto": "A caminho: o cliente manda o pedido com tamanhos sem vai e vem."
+    },
+    {
+     "titulo": "Loja própria",
+     "texto": "A caminho: vender suas estampas na web."
+    },
+    {
+     "titulo": "Aprovação da arte",
+     "texto": "A caminho: deixar assinado que a arte foi aprovada."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve para o cliente aprovar a arte?",
+     "r": "Ainda não, está a caminho. Por enquanto confirme na sua conversa e anote a pendência."
+    },
+    {
+     "p": "Dá para cobrar o sinal antes de imprimir?",
+     "r": "Quem cobra é você. Anote o sinal que te devem e o pagamento quando chegar."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Escreva no WhatsApp seu próximo pedido com a data de entrega."
+    }
+   ],
+   "cta": "Anote o próximo pedido pelo WhatsApp"
+  },
+  "en": {
+   "persona": "screen printer",
+   "titulo": "Shirts out on time, balances written down",
+   "bajada": "This week's orders, blanks and inks bought, and who owes you: note it on WhatsApp between runs.",
+   "dolores": [
+    {
+     "titulo": "Orders buried in chats",
+     "texto": "Sizes, colours and artwork are scattered across messages and a shirt comes out wrong."
+    },
+    {
+     "titulo": "The event is close",
+     "texto": "The client needs the tees on Saturday and you still do not know which run goes first."
+    },
+    {
+     "titulo": "Delivered, not fully paid",
+     "texto": "The bag leaves with the garments and the rest of the money is just a promise."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "What they still owe",
+     "texto": "Note the balance of each delivery so it does not rely on your memory.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bruno's club still owes part of the shirts",
+      "zymplo": "How much is pending? I will confirm before saving it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Each run on its day",
+     "texto": "Add the delivery date and get a reminder before it gets tight.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Helen's tees go out on Friday",
+      "zymplo": "Noted for Friday. I will remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Blanks, inks and screens",
+     "texto": "Record what you buy or send a photo of the receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought white tees and black ink",
+      "zymplo": "Tell me how much and I will log it as an expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clubs, firms and fairs",
+     "texto": "Save each client and find them when they order again.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Helen, from the school",
+      "zymplo": "Saved. Want to add any details?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Deposit receipt",
+     "texto": "Create it and send it by WhatsApp or email when you ask.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A receipt for Bruno's deposit",
+      "zymplo": "Done. Shall I send it on WhatsApp?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pedidos_produccion",
+     "titulo": "Shop work orders",
+     "texto": "Tracking by stage and size is on the way. Today you can note the job as a task.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open an order with Helen's sizes",
+      "zymplo": "Work orders are on the way. For now I can note it as a task."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF quotes",
+     "texto": "PDF quotes by quantity and colours are on the way.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote two-colour tees",
+      "zymplo": "PDF quotes are on the way. For now I can remind you to prepare it."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Blank garments",
+     "texto": "We are preparing stock control by size and colour.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Do I still have medium tees?",
+      "zymplo": "Stock control is on the way. For now I can remind you to check."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online orders",
+     "texto": "On the way: clients send orders with sizes without the back and forth."
+    },
+    {
+     "titulo": "Your own shop",
+     "texto": "On the way: selling your designs online."
+    },
+    {
+     "titulo": "Artwork sign-off",
+     "texto": "On the way: a signed record that the art is approved."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can clients approve artwork there?",
+     "r": "Not yet, it is on the way. For now confirm it in your chat and note the task."
+    },
+    {
+     "p": "Can I take the deposit before printing?",
+     "r": "You do the collecting. Note the deposit owed and the payment when it arrives."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Message us on WhatsApp with your next order and its delivery date."
+    }
+   ],
+   "cta": "Log your next order on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Remeras a tiempo y el saldo bien anotado",
+  "bajada": "Pedidos de la semana, prendas y tintas compradas y quién te debe: lo anotás por WhatsApp entre una tirada y otra.",
+  "dolores": [
+   {},
+   {
+    "texto": "El cliente necesita las remeras para el sábado y todavía no sabés qué tirada va primero."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá el saldo de cada entrega para que no dependa de tu memoria.",
+    "ejemplo": {
+     "persona": "El club de Bruno quedó debiendo parte de las remeras"
+    }
+   },
+   {
+    "texto": "Cargá la fecha de entrega y te avisa antes de que se te venga encima.",
+    "ejemplo": {
+     "persona": "Las remeras de Elena salen el viernes"
+    }
+   },
+   {
+    "texto": "Registrá lo que comprás o mandá la foto del comprobante.",
+    "ejemplo": {
+     "persona": "Compré remeras blancas y tinta negra",
+     "zymplo": "Decime cuánto fue y lo anoto como gasto."
+    }
+   },
+   {
+    "texto": "Guardá quién es cada cliente y encontralo cuando vuelve a pedir.",
+    "ejemplo": {
+     "persona": "Guardá a Elena, de la escuela",
+     "zymplo": "Guardada. ¿Querés sumar algún dato?"
+    }
+   },
+   {
+    "texto": "Lo hacés y lo mandás por WhatsApp o correo cuando vos lo pedís."
+   },
+   {
+    "texto": "El seguimiento por etapas y talles está en camino. Hoy podés anotar el trabajo como pendiente.",
+    "ejemplo": {
+     "persona": "Abrí la orden con talles para Elena"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cotizá remeras a dos colores"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "¿Me quedan remeras talle M?"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no, está en camino. Por ahora lo confirmás en tu chat y anotás el pendiente."
+   },
+   {
+    "r": "Depende de tu país y de la cuenta que conectes. Se genera sobre una deuda anotada y vos lo enviás."
+   },
+   {
+    "r": "Escribís por WhatsApp tu próximo pedido con la fecha de entrega."
+   }
+  ],
+  "cta": "Anotá tu próximo pedido por WhatsApp"
+ }
+}

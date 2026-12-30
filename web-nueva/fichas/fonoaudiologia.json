@@ -1,0 +1,450 @@
+{
+ "id": "fonoaudiologia",
+ "textos": {
+  "es": {
+   "persona": "fonoaudióloga o fonoaudiólogo",
+   "titulo": "Sesiones de cada semana y pagos de las familias, claros",
+   "bajada": "Para quien atiende niñas, niños y adultos: horarios fijos, qué debe cada familia y sus recibos, sin cargar datos en una computadora.",
+   "dolores": [
+    {
+     "titulo": "Horarios atados a la escuela",
+     "texto": "Cambia la hora del colegio y hay que reacomodar toda la tarde."
+    },
+    {
+     "titulo": "Cada familia paga distinto",
+     "texto": "Unas por sesión, otras a fin de mes, y tú buscando transferencias."
+    },
+    {
+     "titulo": "Material que se compra solo",
+     "texto": "Tarjetas, juegos y libros salen de tu bolsillo sin control."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "La tarde que se rearma",
+     "texto": "Cambia un horario fijo por audio sin desarmar el resto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pasa a Tomás de las 16 a las 17 los martes",
+      "zymplo": "Listo, Tomás pasa a los martes a las 17."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Qué familia falta",
+     "texto": "Pregunta quién debe y marca lo que entra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién falta pagar este mes?",
+      "zymplo": "Te muestro los cobros pendientes que anotaste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Informes y autorizaciones guardados",
+     "texto": "Manda el archivo por WhatsApp y queda en tus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la autorización de la mamá de Mía",
+      "zymplo": "Guardada en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo para la familia",
+     "texto": "En la app armas el recibo del cobro anotado y compartes su enlace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito el recibo de la mamá de Mía",
+      "zymplo": "Ábrelo desde el cobro en la app y compártelo con el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Material por preparar",
+     "texto": "Anota lo que tienes que armar antes de cada sesión.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota imprimir las tarjetas de la letra r para el jueves",
+      "zymplo": "Tarea anotada para el jueves."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ejercicios_domiciliarios",
+     "titulo": "Actividades para casa, en camino",
+     "texto": "Pronto vas a poder armar la práctica de la semana para compartirla con la familia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma la práctica de Tomás",
+      "zymplo": "Práctica lista con tus actividades. Revísala y compártela."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Seguimiento por persona, en camino",
+     "texto": "Vas a poder llevar el registro de avances en una ficha privada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre la ficha de Mía",
+      "zymplo": "Ficha de Mía: tus notas por fecha."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Consultas de nuevas familias",
+     "texto": "Pronto Zymplo va a poder contestar horarios y edades que atiendes."
+    },
+    {
+     "titulo": "Sesiones a distancia",
+     "texto": "En camino: el enlace de la videollamada junto a cada horario."
+    },
+    {
+     "titulo": "Pedido de horario",
+     "texto": "Pronto las familias van a poder pedir un hueco libre."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Guarda información del tratamiento?",
+     "r": "Zymplo ordena tu trabajo. No le mandes diagnósticos; los informes que guardes quedan como documentos."
+    },
+    {
+     "p": "¿Puedo cambiar un horario fijo sin borrar todo?",
+     "r": "Sí, dile cuál se mueve y queda actualizado."
+    },
+    {
+     "p": "¿Le escribe a las familias?",
+     "r": "No. Solo te avisa y te muestra lo pendiente."
+    }
+   ],
+   "cta": "Ordena tu semana por WhatsApp"
+  },
+  "pt": {
+   "persona": "fonoaudióloga ou fonoaudiólogo",
+   "titulo": "Sessões da semana e pagamentos das famílias, sem confusão",
+   "bajada": "Pra quem atende crianças e adultos: horários fixos, o que cada família deve e os recibos, sem precisar digitar no computador.",
+   "dolores": [
+    {
+     "titulo": "Horário amarrado à escola",
+     "texto": "Muda o turno da aula e a tarde inteira precisa ser remanejada."
+    },
+    {
+     "titulo": "Cada família paga de um jeito",
+     "texto": "Umas por sessão, outras no fim do mês, e você caçando pagamento."
+    },
+    {
+     "titulo": "Material que sai do seu bolso",
+     "texto": "Cartela, jogo e livro vão sendo comprados sem controle."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "A tarde remontada",
+     "texto": "Mude um horário fixo por áudio sem mexer no resto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Passa o Tomás das 16 pras 17 nas terças",
+      "zymplo": "Pronto, o Tomás vai pra terça às 17."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Qual família falta",
+     "texto": "Pergunte quem deve e marque o que entrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem falta pagar esse mês?",
+      "zymplo": "Te mostro os valores pendentes que você anotou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Relatórios e autorizações guardados",
+     "texto": "Mande o arquivo pelo WhatsApp e ele fica nos seus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a autorização da mãe da Mia",
+      "zymplo": "Guardada nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo pra família",
+     "texto": "No app você monta o recibo do pagamento anotado e compartilha o link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso do recibo da mãe da Mia",
+      "zymplo": "Abra pelo pagamento no app e compartilhe o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Material pra preparar",
+     "texto": "Anote o que precisa montar antes de cada sessão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota imprimir as cartelas do som do r pra quinta",
+      "zymplo": "Tarefa anotada pra quinta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ejercicios_domiciliarios",
+     "titulo": "Atividades pra casa, em breve",
+     "texto": "Em breve você vai poder montar o treino da semana e compartilhar com a família.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o treino do Tomás",
+      "zymplo": "Treino pronto com suas atividades. Confere e compartilha."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Evolução por pessoa, em breve",
+     "texto": "Você vai poder registrar avanços numa ficha privada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abre a ficha da Mia",
+      "zymplo": "Ficha da Mia: suas anotações por data."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Perguntas de famílias novas",
+     "texto": "Em breve o Zymplo vai poder responder horários e idades que você atende."
+    },
+    {
+     "titulo": "Sessão à distância",
+     "texto": "Em breve: o link da chamada junto de cada horário."
+    },
+    {
+     "titulo": "Pedido de horário",
+     "texto": "Em breve as famílias vão poder pedir uma vaga livre."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele guarda informação do tratamento?",
+     "r": "O Zymplo organiza seu trabalho. Não mande diagnóstico; o relatório que você salvar fica como documento."
+    },
+    {
+     "p": "Dá pra mudar um horário fixo sem apagar tudo?",
+     "r": "Dá, diga qual muda e ele atualiza."
+    },
+    {
+     "p": "Ele escreve pras famílias?",
+     "r": "Não. Só avisa você e mostra o que está pendente."
+    }
+   ],
+   "cta": "Organizar minha semana no WhatsApp"
+  },
+  "en": {
+   "persona": "speech therapist",
+   "titulo": "Weekly sessions and family payments, sorted",
+   "bajada": "For therapists seeing children and adults: fixed slots, what each family owes and their receipts, without typing at a desk.",
+   "dolores": [
+    {
+     "titulo": "Slots tied to school hours",
+     "texto": "The school schedule changes and your whole afternoon must be reshuffled."
+    },
+    {
+     "titulo": "Every family pays differently",
+     "texto": "Some per session, others at month end, and you hunt for transfers."
+    },
+    {
+     "titulo": "Materials from your own pocket",
+     "texto": "Cards, games and books get bought with no record."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Rebuild the afternoon",
+     "texto": "Move one fixed slot by voice without breaking the rest.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Move Tommy from 4 to 5 pm on Tuesdays",
+      "zymplo": "Done, Tommy is now Tuesdays at 5 pm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Which family is pending",
+     "texto": "Ask who owes and tick off what arrives.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who has not paid this month?",
+      "zymplo": "Here are the pending payments you noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Reports and consents stored",
+     "texto": "Send the file by WhatsApp and it stays with your documents.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Keep Mia's mom's consent form",
+      "zymplo": "Saved with your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "A receipt for the family",
+     "texto": "In the app you create the receipt for a noted payment and share its link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need the receipt for Mia's mom",
+      "zymplo": "Open it from the payment in the app and share the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Materials to prepare",
+     "texto": "Note what to put together before each session.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note to print the r sound cards for Thursday",
+      "zymplo": "Task saved for Thursday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ejercicios_domiciliarios",
+     "titulo": "Home practice, coming soon",
+     "texto": "You'll be able to put together the week's practice and share it with the family.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build Tommy's practice",
+      "zymplo": "Practice ready with your activities. Check it and share it."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "historia_clinica",
+     "titulo": "Progress per person, coming soon",
+     "texto": "You'll be able to log progress in a private file.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Open Mia's file",
+      "zymplo": "Mia's file: your notes by date."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Questions from new families",
+     "texto": "Coming soon, Zymplo will answer about hours and the ages you see."
+    },
+    {
+     "titulo": "Remote sessions",
+     "texto": "Coming soon: the video link next to each slot."
+    },
+    {
+     "titulo": "Slot requests",
+     "texto": "Coming soon, families will be able to ask for an open time."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it keep treatment information?",
+     "r": "Zymplo organizes your work. Do not send diagnoses; a report you save is stored as a document."
+    },
+    {
+     "p": "Can I change a fixed slot without deleting everything?",
+     "r": "Yes, say which one moves and it updates."
+    },
+    {
+     "p": "Does it message families?",
+     "r": "No. It only pings you and shows what is pending."
+    }
+   ],
+   "cta": "Organize my week on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Unas por sesión, otras a fin de mes, y vos buscando transferencias."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Cambiá un horario fijo por audio sin desarmar el resto.",
+    "ejemplo": {
+     "persona": "Pasá a Tomás de las 16 a las 17 los martes"
+    }
+   },
+   {
+    "texto": "Preguntá quién debe y marcá lo que entra."
+   },
+   {
+    "texto": "Mandá el archivo por WhatsApp y queda en tus documentos.",
+    "ejemplo": {
+     "persona": "Guardá la autorización de la mamá de Mía"
+    }
+   },
+   {
+    "texto": "En la app armás el recibo del cobro anotado y compartís su enlace.",
+    "ejemplo": {
+     "zymplo": "Abrilo desde el cobro en la app y compartilo con el enlace."
+    }
+   },
+   {
+    "texto": "Anotá lo que tenés que armar antes de cada sesión.",
+    "ejemplo": {
+     "persona": "Anotá imprimir las tarjetas de la letra r para el jueves"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá la práctica de Tomás",
+     "zymplo": "Práctica lista con tus actividades. Revisala y compartila."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí la ficha de Mía"
+    }
+   }
+  ],
+  "viene": [
+   {
+    "texto": "Pronto Zymplo va a poder contestar horarios y edades que atendés."
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Sí, decile cuál se mueve y queda actualizado."
+   },
+   {}
+  ],
+  "cta": "Ordená tu semana por WhatsApp"
+ }
+}

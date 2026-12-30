@@ -1,0 +1,471 @@
+{
+ "id": "bicicleteria",
+ "textos": {
+  "es": {
+   "persona": "bicicletero",
+   "titulo": "Tu local de bicis: ventas, compras y proveedores en orden",
+   "bajada": "Para bicicleterías que venden bicis, cascos y repuestos: registra lo que entra y sale sin frenar la atención del mostrador.",
+   "dolores": [
+    {
+     "titulo": "Ventas sin anotar",
+     "texto": "Cámaras, luces y candados salen rápido y al final del día no cierra la cuenta."
+    },
+    {
+     "titulo": "Proveedores mezclados",
+     "texto": "Uno trae cuadros, otro cubiertas y sus números andan en cualquier chat."
+    },
+    {
+     "titulo": "Temporada alta",
+     "texto": "En vacaciones se vende todo y no sabes qué reponer primero."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Lo vendido, sumado al instante",
+     "texto": "Di qué vendiste y queda como ingreso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí una bici rodado veintinueve y un casco.",
+      "zymplo": "Ingreso anotado: bici rodado veintinueve y casco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Mercadería que llega",
+     "texto": "Registra cada pedido recibido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Llegó el pedido de cámaras y cubiertas.",
+      "zymplo": "Compra registrada: cámaras y cubiertas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus distribuidores juntos",
+     "texto": "Guarda a quién le compras cada cosa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda al proveedor de cascos, se llama Fernando.",
+      "zymplo": "Fernando quedó entre tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ciclistas que vuelven",
+     "texto": "Arma tu lista de clientes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Julieta, compró bici de ruta.",
+      "zymplo": "Julieta ya está en tu lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas y visitas",
+     "texto": "Anota cuándo se entrega un armado o viene un proveedor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda el jueves a las 3 de la tarde la visita de Fernando.",
+      "zymplo": "Jueves a las 3, visita de Fernando."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cómo viene la temporada",
+     "texto": "Junta ingresos y gastos y pregunta por el mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "Ya está el resumen del mes con lo que entró y salió."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock por modelo, en camino",
+     "texto": "Pronto vas a saber qué rodados y talles quedan.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Quedan cascos talle chico?",
+      "zymplo": "Todavía no llevo stock: está en camino."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Caja del mostrador, en camino",
+     "texto": "Pronto vas a poder cerrar la venta con todos los productos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Cobra casco y luz en una sola venta.",
+      "zymplo": "Aún no: cuando esté, vas a armar la venta completa."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Armado a pedido",
+     "texto": "En camino: cotizar una bici a medida."
+    },
+    {
+     "titulo": "Cuentas para el contador",
+     "texto": "En camino: tu mes ordenado."
+    },
+    {
+     "titulo": "Taller del local",
+     "texto": "En camino: seguir las bicis que entran a reparación."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve si tengo un solo local chico?",
+     "r": "Sí, se usa desde tu WhatsApp mientras atiendes."
+    },
+    {
+     "p": "¿Procesa pagos con tarjeta?",
+     "r": "No. Solo anota lo que vendiste."
+    },
+    {
+     "p": "¿Dónde veo el resumen?",
+     "r": "En la app, con lo que entró y salió en el mes."
+    }
+   ],
+   "cta": "Ordenar mi bicicletería"
+  },
+  "pt": {
+   "persona": "dono de bicicletaria",
+   "titulo": "Sua loja de bike: venda, compra e fornecedor em ordem",
+   "bajada": "Para bicicletarias que vendem bike, capacete e peça: registre o que entra e sai sem parar de atender no balcão.",
+   "dolores": [
+    {
+     "titulo": "Venda sem anotar",
+     "texto": "Câmara, farol e cadeado saem rápido e no fim do dia a conta não fecha."
+    },
+    {
+     "titulo": "Fornecedor misturado",
+     "texto": "Um traz quadro, outro pneu, e os contatos ficam em qualquer conversa."
+    },
+    {
+     "titulo": "Alta temporada",
+     "texto": "Nas férias vende tudo e você não sabe o que repor primeiro."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "O vendido somado na hora",
+     "texto": "Fale o que vendeu e entra como receita.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi uma bike aro vinte e nove e um capacete.",
+      "zymplo": "Entrada anotada: bike aro vinte e nove e capacete."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Mercadoria que chega",
+     "texto": "Registre cada pedido recebido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Chegou o pedido de câmara e pneu.",
+      "zymplo": "Compra registrada: câmaras e pneus."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Seus distribuidores juntos",
+     "texto": "Guarde de quem você compra cada coisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o fornecedor de capacete, o Fernando.",
+      "zymplo": "Fernando guardado nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ciclista que volta",
+     "texto": "Monte sua lista de clientes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloca a Julieta, comprou bike de estrada.",
+      "zymplo": "A Julieta já está na lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas e visitas",
+     "texto": "Anote a entrega de uma montagem ou a visita do fornecedor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca quinta às 3 da tarde a visita do Fernando.",
+      "zymplo": "Quinta às 3, visita do Fernando."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Como vai a temporada",
+     "texto": "Junte entradas e gastos e pergunte pelo mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou esse mês?",
+      "zymplo": "O resumo do mês já tem o que entrou e saiu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque por modelo, em breve",
+     "texto": "Em breve você vai saber quais aros e tamanhos restam.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Tem capacete tamanho pequeno?",
+      "zymplo": "Ainda não controlo estoque: está a caminho."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Caixa do balcão, em breve",
+     "texto": "Em breve você vai fechar a venda com todos os itens.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Fecha capacete e farol numa venda só.",
+      "zymplo": "Ainda não: quando chegar, você monta a venda completa."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Montagem sob pedido",
+     "texto": "Em breve: orçar uma bike sob medida."
+    },
+    {
+     "titulo": "Contas pro contador",
+     "texto": "Em breve: seu mês organizado."
+    },
+    {
+     "titulo": "Oficina da loja",
+     "texto": "Em breve: acompanhar as bikes em conserto."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra loja pequena?",
+     "r": "Serve, é pelo seu WhatsApp enquanto você atende."
+    },
+    {
+     "p": "Ele passa cartão?",
+     "r": "Não. Só anota o que você vendeu."
+    },
+    {
+     "p": "Onde vejo o resumo?",
+     "r": "No app, com o que entrou e saiu no mês."
+    }
+   ],
+   "cta": "Organizar minha bicicletaria"
+  },
+  "en": {
+   "persona": "bike shop owner",
+   "titulo": "Your bike store: sales, purchases and suppliers in order",
+   "bajada": "For shops selling bikes, helmets and parts: log what comes in and goes out without pausing counter service.",
+   "dolores": [
+    {
+     "titulo": "Unlogged sales",
+     "texto": "Tubes, lights and locks fly out and the day doesn't add up."
+    },
+    {
+     "titulo": "Scattered suppliers",
+     "texto": "One brings frames, another tires, and their contacts are buried in chats."
+    },
+    {
+     "titulo": "Peak season",
+     "texto": "Holidays clear the shelves and you don't know what to restock first."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Sales added on the spot",
+     "texto": "Say what you sold and it's logged as income.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sold a twenty-nine inch bike and a helmet.",
+      "zymplo": "Income logged: twenty-nine inch bike and helmet."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Stock arriving",
+     "texto": "Record each delivery.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The tube and tire order arrived.",
+      "zymplo": "Purchase logged: tubes and tires."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Your distributors together",
+     "texto": "Keep who you buy each thing from.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Fernando, my helmet supplier.",
+      "zymplo": "Fernando is saved with your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Riders who return",
+     "texto": "Build your customer list.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Julieta, bought a road bike.",
+      "zymplo": "Julieta is on your list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries and visits",
+     "texto": "Note a build handover or a supplier visit.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put Fernando's visit Thursday at 3 pm.",
+      "zymplo": "Thursday at 3, Fernando's visit."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "How the season is going",
+     "texto": "Gather income and expenses and ask about the month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What came in this month?",
+      "zymplo": "Your month summary shows money in and out."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock by model, coming soon",
+     "texto": "Soon you'll know which wheel sizes and fits are left.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Any small helmets left?",
+      "zymplo": "I don't track stock yet: it's coming."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Counter checkout, coming soon",
+     "texto": "Soon you'll close one sale with every item.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ring up helmet and light together.",
+      "zymplo": "Not yet: once live, you'll build the full sale."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Custom builds",
+     "texto": "Coming soon: quote a made-to-order bike."
+    },
+    {
+     "titulo": "Books for your accountant",
+     "texto": "Coming soon: your month tidied."
+    },
+    {
+     "titulo": "In-store repairs",
+     "texto": "Coming soon: follow bikes in the workshop."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Is it useful for a small store?",
+     "r": "Yes, it works from your WhatsApp while you serve."
+    },
+    {
+     "p": "Does it process card payments?",
+     "r": "No. It only records what you sold."
+    },
+    {
+     "p": "Where do I see the summary?",
+     "r": "In the app, with money in and out for the month."
+    }
+   ],
+   "cta": "Organize my bike store"
+  }
+ },
+ "voseo": {
+  "bajada": "Para bicicleterías que venden bicis, cascos y repuestos: registrá lo que entra y sale sin frenar la atención del mostrador.",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "En vacaciones se vende todo y no sabés qué reponer primero."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Decí qué vendiste y queda como ingreso."
+   },
+   {
+    "texto": "Registrá cada pedido recibido."
+   },
+   {
+    "texto": "Guardá a quién le comprás cada cosa.",
+    "ejemplo": {
+     "persona": "Guardá al proveedor de cascos, se llama Fernando."
+    }
+   },
+   {
+    "texto": "Armá tu lista de clientes.",
+    "ejemplo": {
+     "persona": "Agregá a Julieta, compró bici de ruta."
+    }
+   },
+   {
+    "texto": "Anotá cuándo se entrega un armado o viene un proveedor.",
+    "ejemplo": {
+     "persona": "Agendá el jueves a las 3 de la tarde la visita de Fernando."
+    }
+   },
+   {
+    "texto": "Juntá ingresos y gastos y preguntá por el mes."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cobrá casco y luz en una sola venta."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Sí, se usa desde tu WhatsApp mientras atendés."
+   },
+   {},
+   {}
+  ]
+ }
+}

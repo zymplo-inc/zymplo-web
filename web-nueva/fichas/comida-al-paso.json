@@ -1,0 +1,393 @@
+{
+ "id": "comida-al-paso",
+ "textos": {
+  "es": {
+   "persona": "quien vende comida al paso",
+   "titulo": "Vende en la calle y sabe qué te quedó hoy",
+   "bajada": "Para quien vende comida en carrito o food truck: ventas, gastos y cobros desde el celular, sin cuadernos.",
+   "dolores": [
+    {
+     "titulo": "Efectivo en el bolsillo",
+     "texto": "Se mezcla lo vendido con el vuelto y la plata de la casa."
+    },
+    {
+     "titulo": "Gastos del día sin rastro",
+     "texto": "Pan, gas, hielo y servilletas se pagan y se olvidan."
+    },
+    {
+     "titulo": "Cada feria, otra esquina",
+     "texto": "No sabes si el lugar de ayer dejó más que el de hoy."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Las ventas al bajar el toldo",
+     "texto": "Un audio al cerrar y consultas lo vendido cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota lo vendido en la plaza, te paso el importe",
+      "zymplo": "Registrado como venta de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro por Pix o enlace",
+     "texto": "Según tu país y la cuenta conectada, creas el cobro y lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Crea un cobro para los panchos del grupo de Fede",
+      "zymplo": "Listo con el importe que me dijiste. Aquí va el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras de la mañana",
+     "texto": "Foto del ticket o un audio y queda como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré pan y gas, va la foto",
+      "zymplo": "Anotada como compra de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que ganaste de verdad",
+     "texto": "Ingresos menos gastos del día o del mes. Antes de anotar un cobro, Zymplo te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me quedó esta semana?",
+      "zymplo": "Te muestro lo que entró y lo que salió."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Ferias y eventos",
+     "texto": "Agenda la feria y Zymplo te avisa a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame la feria del parque el sábado",
+      "zymplo": "Agendado. Te aviso el viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Tu carta para compartir",
+     "texto": "En camino: una página con tus comidas y dónde estás.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero mandar mi menú",
+      "zymplo": "En camino: tendrías un enlace para compartir."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "En camino: que pidan antes de llegar al carrito."
+    },
+    {
+     "titulo": "Stock",
+     "texto": "En camino: saber cuánto pan y salsa queda."
+    },
+    {
+     "titulo": "Cobro en el carrito",
+     "texto": "En camino: cobrar y registrar la venta en el acto."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Necesito local o computadora?",
+     "r": "No. Con WhatsApp en tu celular alcanza."
+    },
+    {
+     "p": "¿Funciona sin señal en la calle?",
+     "r": "Para escribirle necesitas conexión; anota al recuperarla."
+    },
+    {
+     "p": "¿Descuenta el pan que vendo?",
+     "r": "No todavía. El stock está en camino."
+    }
+   ],
+   "cta": "Ordenar mi puesto"
+  },
+  "pt": {
+   "persona": "quem vende comida de rua",
+   "titulo": "Venda na rua e saiba o que sobrou hoje",
+   "bajada": "Pra quem vende em carrinho ou food truck: vendas, gastos e cobranças pelo celular, sem caderno.",
+   "dolores": [
+    {
+     "titulo": "Dinheiro no bolso",
+     "texto": "O que vendeu se mistura com o troco e com o dinheiro de casa."
+    },
+    {
+     "titulo": "Gasto do dia sem rastro",
+     "texto": "Pão, gás, gelo e guardanapo são pagos e esquecidos."
+    },
+    {
+     "titulo": "Cada feira, outra esquina",
+     "texto": "Você não sabe se o ponto de ontem deu mais que o de hoje."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Vendas ao baixar o toldo",
+     "texto": "Um áudio no fechamento e você consulta o que vendeu quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o que vendeu na praça, te passo o valor",
+      "zymplo": "Registrado como venda de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por Pix ou link",
+     "texto": "Conforme seu país e a conta conectada, crie a cobrança e compartilhe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz uma cobrança dos cachorros-quentes da turma do Fábio",
+      "zymplo": "Pronto, com o valor que você me disse. Segue o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras da manhã",
+     "texto": "Foto do cupom ou um áudio e vira gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei pão e gás, segue a foto",
+      "zymplo": "Anotei como compra de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que você ganhou mesmo",
+     "texto": "Entradas menos gastos do dia ou do mês. Antes de anotar um recebimento, o Zymplo pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto sobrou essa semana?",
+      "zymplo": "Te mostro o que entrou e o que saiu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Feiras e eventos",
+     "texto": "Agende a feira e o Zymplo avisa você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda a feira do parque no sábado",
+      "zymplo": "Agendado. Te aviso na sexta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Seu cardápio pra compartilhar",
+     "texto": "Em breve: uma página com suas comidas e onde você está.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero mandar meu cardápio",
+      "zymplo": "Em breve: você teria um link pra compartilhar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos online",
+     "texto": "Em breve: o cliente pedir antes de chegar no carrinho."
+    },
+    {
+     "titulo": "Estoque",
+     "texto": "Em breve: saber quanto pão e molho ainda tem."
+    },
+    {
+     "titulo": "Cobrança no carrinho",
+     "texto": "Em breve: receber e registrar a venda na hora."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Preciso de loja ou computador?",
+     "r": "Não. O WhatsApp no celular já basta."
+    },
+    {
+     "p": "Funciona sem sinal na rua?",
+     "r": "Pra mandar mensagem precisa de conexão; anote quando voltar."
+    },
+    {
+     "p": "Ele baixa o pão vendido?",
+     "r": "Ainda não. O estoque está a caminho."
+    }
+   ],
+   "cta": "Organizar meu ponto"
+  },
+  "en": {
+   "persona": "street food vendor",
+   "titulo": "Sell on the street and know what you kept today",
+   "bajada": "For cart and food truck vendors: sales, expenses and payment requests from your phone, no notebook.",
+   "dolores": [
+    {
+     "titulo": "Cash in your pocket",
+     "texto": "Takings mix with change and household money."
+    },
+    {
+     "titulo": "Daily costs without a trace",
+     "texto": "Buns, gas, ice and napkins get paid and forgotten."
+    },
+    {
+     "titulo": "Each fair, another corner",
+     "texto": "You cannot tell if yesterday's spot beat today's."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Sales when the awning comes down",
+     "texto": "One voice note at closing and you can look up sales anytime.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note what sold at the square, here is the amount",
+      "zymplo": "Recorded as today's sale."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pix or pay link",
+     "texto": "Depending on your country and connected account, create the request and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create a request for the hot dogs for Freddie's group",
+      "zymplo": "Ready with the amount you told me. Here is the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Morning shopping",
+     "texto": "Photo of the receipt or a voice note and it becomes an expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought buns and gas, photo attached",
+      "zymplo": "Saved as today's purchase."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What you really earned",
+     "texto": "Money in minus expenses for the day or month. Zymplo asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much did I keep this week?",
+      "zymplo": "Here is what came in and went out."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Fairs and events",
+     "texto": "Schedule the fair and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule the park fair on Saturday",
+      "zymplo": "Scheduled. I will remind you Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "A menu to share",
+     "texto": "Coming soon: a page with your food and where you are.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want to send my menu",
+      "zymplo": "Coming soon: you would have a link to share."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online orders",
+     "texto": "Coming soon: customers order before reaching the cart."
+    },
+    {
+     "titulo": "Stock",
+     "texto": "Coming soon: know how many buns and sauces are left."
+    },
+    {
+     "titulo": "Checkout at the cart",
+     "texto": "Coming soon: charge and record the sale on the spot."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Do I need a shop or computer?",
+     "r": "No. WhatsApp on your phone is enough."
+    },
+    {
+     "p": "Does it work with no signal outdoors?",
+     "r": "You need a connection to message; note things once you are back online."
+    },
+    {
+     "p": "Does it deduct the buns I sell?",
+     "r": "Not yet. Stock is coming."
+    }
+   ],
+   "cta": "Get my stall in order"
+  }
+ },
+ "voseo": {
+  "titulo": "Vendé en la calle y sabé qué te quedó hoy",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "No sabés si el lugar de ayer dejó más que el de hoy."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Un audio al cerrar y consultás lo vendido cuando quieras.",
+    "ejemplo": {
+     "persona": "Anotá lo vendido en la plaza, te paso el importe"
+    }
+   },
+   {
+    "texto": "Según tu país y la cuenta conectada, creás el cobro y lo compartís.",
+    "ejemplo": {
+     "persona": "Creá un cobro para los panchos del grupo de Fede"
+    }
+   },
+   {},
+   {},
+   {
+    "texto": "Agendá la feria y Zymplo te avisa a vos.",
+    "ejemplo": {
+     "persona": "Agendame la feria del parque el sábado"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Para escribirle necesitás conexión; anotá al recuperarla."
+   },
+   {}
+  ]
+ }
+}

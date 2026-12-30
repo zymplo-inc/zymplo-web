@@ -1,0 +1,436 @@
+{
+ "id": "muebles-a-medida",
+ "textos": {
+  "es": {
+   "persona": "fabricante de muebles a medida",
+   "titulo": "Cada proyecto a medida, con su fecha, su pago y su pendiente",
+   "bajada": "Visitas para medir, placas por pedir, entregas y saldos de tus proyectos, anotados por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Un detalle olvidado frena el montaje",
+     "texto": "Faltó pedir un canto o una corredera y la cocina queda a medias."
+    },
+    {
+     "titulo": "Proyectos largos, cobros en partes",
+     "texto": "Anticipo, avance y saldo: con varios clientes a la vez se cruzan."
+    },
+    {
+     "titulo": "El margen que se evapora",
+     "texto": "Placas, herrajes, flete y colocación. Sin anotarlos, ganas menos de lo que crees."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propuesta en PDF",
+     "texto": "En camino: enviar el presupuesto del proyecto en un documento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara la propuesta del vestidor de Paula",
+      "zymplo": "El PDF está en camino. Por ahora anoto la tarea y el nombre de Paula."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pasos del proyecto como tareas",
+     "texto": "Aprobar diseño, pedir placas, cortar, colocar: cada uno con fecha y aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: pedir correderas para Paula el lunes",
+      "zymplo": "Anotada para el lunes. Te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Qué cuota falta",
+     "texto": "Mira lo pendiente por cliente y marca lo que entró.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué me falta cobrar de Paula?",
+      "zymplo": "Te muestro su saldo pendiente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores de placas y herrajes",
+     "texto": "La lista de proveedores, en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo al de las correderas?",
+      "zymplo": "En la app, en tu lista de proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo de cada pago",
+     "texto": "Pide el recibo del anticipo y envíalo por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el recibo del anticipo de Paula",
+      "zymplo": "Recibo listo. ¿Cómo se lo envío?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Medición y colocación",
+     "texto": "Agenda la visita para medir y el día del montaje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sábado a las diez, medir la cocina de Iván",
+      "zymplo": "Agendado el sábado a las diez. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que dejó el mes",
+     "texto": "Pide el resumen de lo que entró y salió según lo anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumen del mes",
+      "zymplo": "Te paso ingresos y gastos registrados."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha técnica del mueble",
+     "texto": "En camino: medidas, materiales y herrajes de cada pieza en un lugar."
+    },
+    {
+     "titulo": "Placas disponibles",
+     "texto": "Estamos preparando el control de placas y retazos."
+    },
+    {
+     "titulo": "Medidas del ambiente",
+     "texto": "En camino: registrar lo que mides en la visita."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Diseña en tres dimensiones o hace el despiece?",
+     "r": "No. Te ayuda con fechas, pendientes y plata."
+    },
+    {
+     "p": "¿El cliente ve el avance?",
+     "r": "Todavía no. Eso lo ves tú y se lo cuentas."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y anotas el próximo paso de un proyecto."
+    }
+   ],
+   "cta": "Anota el próximo paso de tu proyecto"
+  },
+  "pt": {
+   "persona": "marceneiro de planejados",
+   "titulo": "Cada projeto sob medida com prazo, pagamento e pendência",
+   "bajada": "Visitas de medição, chapas a pedir, montagens e saldos dos seus projetos, anotados no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Um detalhe esquecido trava a montagem",
+     "texto": "Faltou pedir uma fita de borda ou corrediça e a cozinha fica pela metade."
+    },
+    {
+     "titulo": "Projeto longo, pagamento em partes",
+     "texto": "Entrada, parcela e saldo: com vários clientes ao mesmo tempo, embola."
+    },
+    {
+     "titulo": "A margem que evapora",
+     "texto": "Chapa, ferragem, frete e montagem. Sem anotar, você ganha menos do que pensa."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Proposta em PDF",
+     "texto": "A caminho: enviar o orçamento do projeto em um documento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara a proposta do closet da Paula",
+      "zymplo": "O PDF está a caminho. Por enquanto anoto a tarefa e o nome da Paula."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Etapas do projeto como tarefas",
+     "texto": "Aprovar projeto, pedir chapa, cortar, montar: cada uma com data e aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: pedir corrediças da Paula segunda",
+      "zymplo": "Anotada para segunda. Te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Qual parcela falta",
+     "texto": "Veja o pendente por cliente e marque o que entrou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que falta receber da Paula?",
+      "zymplo": "Mostro o saldo pendente dela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores de chapa e ferragem",
+     "texto": "A lista de fornecedores, no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo o das corrediças?",
+      "zymplo": "No app, na sua lista de fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo de cada pagamento",
+     "texto": "Peça o recibo da entrada e envie por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo da entrada da Paula",
+      "zymplo": "Recibo pronto. Como envio?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Medição e montagem",
+     "texto": "Marque a visita para medir e o dia da montagem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sábado às dez, medir a cozinha do Ivan",
+      "zymplo": "Marcado sábado às dez. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que o mês deixou",
+     "texto": "Peça o resumo do que entrou e saiu pelo que foi anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumo do mês",
+      "zymplo": "Te passo receitas e gastos registrados."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha técnica do móvel",
+     "texto": "A caminho: medidas, materiais e ferragens de cada peça num lugar."
+    },
+    {
+     "titulo": "Chapas disponíveis",
+     "texto": "Estamos preparando o controle de chapas e retalhos."
+    },
+    {
+     "titulo": "Medidas do ambiente",
+     "texto": "A caminho: registrar o que você mede na visita."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Faz projeto em três dimensões ou plano de corte?",
+     "r": "Não. Ajuda com datas, pendências e dinheiro."
+    },
+    {
+     "p": "O cliente acompanha o andamento?",
+     "r": "Ainda não. Você vê e conta para ele."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande mensagem no WhatsApp e anote o próximo passo de um projeto."
+    }
+   ],
+   "cta": "Anote o próximo passo do seu projeto"
+  },
+  "en": {
+   "persona": "custom furniture maker",
+   "titulo": "Every custom project with its date, payment and to-do",
+   "bajada": "Measuring visits, boards to order, fittings and balances for your projects, noted on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "One missed detail stalls the fitting",
+     "texto": "Nobody ordered an edge strip or a runner and the kitchen is half done."
+    },
+    {
+     "titulo": "Long projects, staged payments",
+     "texto": "Deposit, progress and balance get crossed with several clients at once."
+    },
+    {
+     "titulo": "Margin that evaporates",
+     "texto": "Boards, hardware, freight and fitting. Unrecorded, you earn less than you think."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Proposal as PDF",
+     "texto": "On the way: send the project quote as a document.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepare the closet proposal for Paula",
+      "zymplo": "PDF is on the way. For now I note the task and Paula's name."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Project steps as tasks",
+     "texto": "Approve design, order boards, cut, fit: each with date and alert.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: order Paula's drawer runners Monday",
+      "zymplo": "Noted for Monday. I will alert you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Which instalment is left",
+     "texto": "See what is pending per client and mark what came in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is Paula still to pay?",
+      "zymplo": "Here is her open balance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Board and hardware suppliers",
+     "texto": "Your supplier list, in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where is the drawer runner supplier?",
+      "zymplo": "In the app, in your supplier list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "A receipt for each payment",
+     "texto": "Ask for the deposit receipt and send it by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Paula's deposit receipt",
+      "zymplo": "Receipt ready. How should I send it?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Measuring and fitting",
+     "texto": "Book the measuring visit and the fitting day.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Saturday at ten, measure Ivan's kitchen",
+      "zymplo": "Booked Saturday at ten. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the month left",
+     "texto": "Ask for a summary of money in and out from your notes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Month summary",
+      "zymplo": "Here are your recorded income and expenses."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Technical sheet per piece",
+     "texto": "On the way: sizes, materials and hardware for each item in one place."
+    },
+    {
+     "titulo": "Boards on hand",
+     "texto": "We are preparing tracking for boards and offcuts."
+    },
+    {
+     "titulo": "Room sizes",
+     "texto": "On the way: record what you measure on the visit."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it do 3D design or cut lists?",
+     "r": "No. It helps with dates, to-dos and money."
+    },
+    {
+     "p": "Can the client follow progress?",
+     "r": "Not yet. You see it and tell them."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message and note the next step of a project."
+    }
+   ],
+   "cta": "Note your project's next step"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Placas, herrajes, flete y colocación. Sin anotarlos, ganás menos de lo que creés."
+   }
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Prepará la propuesta del vestidor de Paula"
+    }
+   },
+   {},
+   {
+    "texto": "Mirá lo pendiente por cliente y marcá lo que entró."
+   },
+   {},
+   {
+    "texto": "Pedí el recibo del anticipo y envialo por WhatsApp o correo.",
+    "ejemplo": {
+     "persona": "Hacé el recibo del anticipo de Paula"
+    }
+   },
+   {
+    "texto": "Agendá la visita para medir y el día del montaje."
+   },
+   {
+    "texto": "Pedí el resumen de lo que entró y salió según lo anotado."
+   }
+  ],
+  "viene": [
+   {},
+   {},
+   {
+    "texto": "En camino: registrar lo que medís en la visita."
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Todavía no. Eso lo ves vos y se lo contás."
+   },
+   {
+    "r": "Escribís por WhatsApp y anotás el próximo paso de un proyecto."
+   }
+  ],
+  "cta": "Anotá el próximo paso de tu proyecto"
+ }
+}

@@ -1,0 +1,429 @@
+{
+ "id": "adultos-mayores",
+ "textos": {
+  "es": {
+   "persona": "cuidador o cuidadora de adultos mayores",
+   "titulo": "Cada visita, indicación y pago de tu cuidado, bien anotados",
+   "bajada": "Para quien acompaña a personas mayores en su casa: menos memoria que forzar y más calma para la familia y para ti.",
+   "dolores": [
+    {
+     "titulo": "Indicaciones por todos lados",
+     "texto": "Un hijo manda un audio, otro escribe, y la hora del remedio queda en la duda."
+    },
+    {
+     "titulo": "Cambios de turno",
+     "texto": "Una visita se mueve, hay dos casas el mismo día y alguien se queda sin atención."
+    },
+    {
+     "titulo": "Pagos entre hermanos",
+     "texto": "Uno paga una parte, otro después, y nadie sabe bien qué horas ya están saldadas."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que hay que saber de cada persona",
+     "texto": "Rutina, comidas, movilidad y contactos, según lo que anotes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que don Alberto camina con bastón y cena temprano.",
+      "zymplo": "Guardado en la historia de don Alberto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos a tu teléfono",
+     "texto": "La pastilla, la cita médica o la visita te llegan como recordatorio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame la pastilla de don Alberto a las ocho de la noche, todos los días.",
+      "zymplo": "Te aviso a las ocho cada día. Revisa siempre la receta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Turnos en tu agenda",
+     "texto": "Cada casa con su horario y los cambios dichos en un audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cambia la visita de doña Norma al jueves por la tarde.",
+      "zymplo": "Cambiada al jueves por la tarde. No se cruza con otra."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papeles de la familia",
+     "texto": "Recetas, indicaciones y el contacto del médico guardados juntos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la foto de la receta nueva de doña Norma.",
+      "zymplo": "Guardada con sus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gastos y horas cobradas",
+     "texto": "Lo que compraste para la casa y lo que ya te pagaron.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré pañales para doña Norma, va el comprobante.",
+      "zymplo": "Gasto anotado. ¿Lo reembolsa la familia?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro por enlace",
+     "texto": "Según el país y la cuenta, la familia paga desde un enlace que le envías.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma un enlace para la hija de don Alberto.",
+      "zymplo": "Con tu cuenta conectada te lo dejo listo para enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Turnos entre varias cuidadoras",
+     "texto": "En camino: repartir horas y relevos de un equipo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién releva a la noche?",
+      "zymplo": "El reparto de turnos en equipo está en camino. Hoy guardo tu agenda."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Registro de salud",
+     "texto": "En camino: un historial ordenado de signos y observaciones."
+    },
+    {
+     "titulo": "Llegada a la casa",
+     "texto": "En camino: saber dónde está quien va a la visita."
+    },
+    {
+     "titulo": "Pedido de visitas en línea",
+     "texto": "En camino: que la familia pida un horario de cuidado."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve como historia clínica?",
+     "r": "No. Guarda tus notas; no es un registro médico ni reemplaza la indicación del profesional."
+    },
+    {
+     "p": "¿La familia ve lo que anoto?",
+     "r": "Solo lo que les envíes tú."
+    },
+    {
+     "p": "¿Me avisa a la hora del remedio?",
+     "r": "Sí, a tu teléfono. Verifica siempre la receta vigente."
+    }
+   ],
+   "cta": "Ordenar mis visitas"
+  },
+  "pt": {
+   "persona": "cuidador ou cuidadora de idosos",
+   "titulo": "Cada visita, orientação e pagamento do cuidado bem anotados",
+   "bajada": "Pra quem acompanha idosos em casa: menos coisa na cabeça e mais tranquilidade pra família e pra você.",
+   "dolores": [
+    {
+     "titulo": "Orientação por todo lado",
+     "texto": "Um filho manda áudio, outro escreve, e a hora do remédio vira dúvida."
+    },
+    {
+     "titulo": "Troca de horário",
+     "texto": "Uma visita muda, caem duas casas no mesmo dia e alguém fica sem atenção."
+    },
+    {
+     "titulo": "Pagamento entre irmãos",
+     "texto": "Um paga parte, outro depois, e ninguém sabe quais horas já foram quitadas."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que importa de cada pessoa",
+     "texto": "Rotina, comida, locomoção e contatos, do jeito que você anotar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que o seu Alberto usa bengala e janta cedo.",
+      "zymplo": "Guardado no histórico do seu Alberto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso no seu celular",
+     "texto": "O remédio, a consulta ou a visita chegam como lembrete.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra do comprimido do seu Alberto às oito da noite, todo dia.",
+      "zymplo": "Te aviso às oito todo dia. Confira sempre a receita."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Horários na agenda",
+     "texto": "Cada casa com seu horário e as trocas ditas num áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muda a visita da dona Norma pra quinta à tarde.",
+      "zymplo": "Mudei pra quinta à tarde. Não bate com outra."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papéis da família",
+     "texto": "Receitas, orientações e o contato do médico guardados juntos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a foto da receita nova da dona Norma.",
+      "zymplo": "Guardada nos documentos dela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gastos e horas pagas",
+     "texto": "O que você comprou pra casa e o que já recebeu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei fralda pra dona Norma, segue o comprovante.",
+      "zymplo": "Despesa anotada. A família reembolsa?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por link",
+     "texto": "Conforme o país e a conta, a família paga por um link que você envia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta um link pra filha do seu Alberto.",
+      "zymplo": "Com sua conta conectada, deixo pronto pra enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Plantão entre cuidadoras",
+     "texto": "Em breve: dividir horas e revezamento de uma equipe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem assume à noite?",
+      "zymplo": "A escala em equipe está a caminho. Hoje guardo a sua agenda."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Registro de saúde",
+     "texto": "Em breve: um histórico organizado de sinais e observações."
+    },
+    {
+     "titulo": "Chegada na casa",
+     "texto": "Em breve: saber onde está quem vai fazer a visita."
+    },
+    {
+     "titulo": "Pedido de visita online",
+     "texto": "Em breve: a família pede um horário de cuidado."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve como prontuário?",
+     "r": "Não. Guarda suas anotações; não é registro médico nem substitui a orientação do profissional."
+    },
+    {
+     "p": "A família vê o que eu anoto?",
+     "r": "Só o que você mesmo enviar."
+    },
+    {
+     "p": "Ele me avisa na hora do remédio?",
+     "r": "Avisa no seu celular. Confira sempre a receita que está valendo."
+    }
+   ],
+   "cta": "Organizar minhas visitas"
+  },
+  "en": {
+   "persona": "elder caregiver",
+   "titulo": "Every visit, instruction and payment in your care work, noted",
+   "bajada": "For people supporting older adults at home: less to hold in your head and more calm for the family and you.",
+   "dolores": [
+    {
+     "titulo": "Instructions from all sides",
+     "texto": "One son sends a voice note, a daughter types, and the pill time becomes a doubt."
+    },
+    {
+     "titulo": "Shifting visits",
+     "texto": "A visit moves, two homes land on one day and someone is left waiting."
+    },
+    {
+     "titulo": "Siblings splitting pay",
+     "texto": "One pays part, another later, and nobody is sure which hours are settled."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What matters about each person",
+     "texto": "Routine, meals, mobility and contacts, as you note them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Mr. Alberto uses a cane and eats early.",
+      "zymplo": "Saved in Mr. Alberto's history."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Alerts on your phone",
+     "texto": "The pill, the doctor visit or the shift reach you as reminders.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me of Mr. Alberto's pill at eight every evening.",
+      "zymplo": "I'll alert you at eight daily. Always check the prescription."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Shifts in your calendar",
+     "texto": "Each home with its time, changes spoken in a voice note.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Move Mrs. Norma's visit to Thursday afternoon.",
+      "zymplo": "Moved to Thursday afternoon. No overlap."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Family paperwork",
+     "texto": "Prescriptions, instructions and the doctor's contact kept together.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the photo of Mrs. Norma's new prescription.",
+      "zymplo": "Saved with her documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Costs and paid hours",
+     "texto": "What you bought for the home and what you have received.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought pads for Mrs. Norma, here is the slip.",
+      "zymplo": "Expense logged. Is the family reimbursing?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Payment link",
+     "texto": "Depending on country and account, the family pays from a link you send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a link for Mr. Alberto's daughter.",
+      "zymplo": "With your account connected, it is ready to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Team handovers",
+     "texto": "Coming: split hours and relief across several carers.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who takes over tonight?",
+      "zymplo": "Team shift planning is coming. Today I keep your calendar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Health log",
+     "texto": "Coming: a tidy record of signs and observations."
+    },
+    {
+     "titulo": "Arrival at the home",
+     "texto": "Coming: see where the person doing the visit is."
+    },
+    {
+     "titulo": "Online visit requests",
+     "texto": "Coming: families request a care slot."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Is it a medical record?",
+     "r": "No. It keeps your notes; it is not a clinical record nor a substitute for professional advice."
+    },
+    {
+     "p": "Can the family see my notes?",
+     "r": "Only what you send them."
+    },
+    {
+     "p": "Will it remind me at pill time?",
+     "r": "Yes, on your phone. Always check the current prescription."
+    }
+   ],
+   "cta": "Organize my visits"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien acompaña a personas mayores en su casa: menos memoria que forzar y más calma para la familia y para vos.",
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Anotá que don Alberto camina con bastón y cena temprano."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Recordame la pastilla de don Alberto a las ocho de la noche, todos los días.",
+     "zymplo": "Te aviso a las ocho cada día. Revisá siempre la receta."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cambiá la visita de doña Norma al jueves por la tarde."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá la foto de la receta nueva de doña Norma."
+    }
+   },
+   {},
+   {
+    "texto": "Según el país y la cuenta, la familia paga desde un enlace que le enviás.",
+    "ejemplo": {
+     "persona": "Armá un enlace para la hija de don Alberto."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Solo lo que les envíes vos."
+   },
+   {
+    "r": "Sí, a tu teléfono. Verificá siempre la receta vigente."
+   }
+  ]
+ }
+}

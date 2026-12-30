@@ -1,0 +1,453 @@
+{
+ "id": "salon-de-juegos-y-parque-de-diversiones",
+ "textos": {
+  "es": {
+   "persona": "quien administra el salón de juegos",
+   "titulo": "Cumpleaños, mantenimiento y números del salón claros",
+   "bajada": "Para quien maneja juegos, pelotero o parque: los cumpleaños reservados, las revisiones pendientes y lo que entró en el mes.",
+   "dolores": [
+    {
+     "titulo": "Cumpleaños superpuestos",
+     "texto": "Dos familias quieren el mismo turno del sábado y solo una está anotada."
+    },
+    {
+     "titulo": "Juegos que fallan sin aviso",
+     "texto": "La pista o la máquina se traba y la revisión se postergó."
+    },
+    {
+     "titulo": "Ingresos sin foto completa",
+     "texto": "Entradas, fiestas y kiosco se suman a mano al final del mes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "reportes",
+     "titulo": "El mes del salón",
+     "texto": "En la app, entradas y salidas para ver qué meses rinden.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerré el mes pasado?",
+      "zymplo": "En la app está el resumen de lo que entró y salió."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Fiestas reservadas",
+     "texto": "Cada cumpleaños con horario y cantidad de chicos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda cumple de Thiago, sábado de 15 a 18, veinte chicos.",
+      "zymplo": "Anotado: sábado 15 a 18 h, cumple de Thiago, veinte chicos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Revisiones a tiempo",
+     "texto": "Te avisa a ti para revisar red, máquinas o matafuegos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cada lunes revisar la red del pelotero.",
+      "zymplo": "Anotado: cada lunes te aviso para revisar la red."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "La familia que vuelve",
+     "texto": "Consulta cobros y compromisos anotados de cada una.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo de la mamá de Thiago?",
+      "zymplo": "La fiesta del sábado y el saldo pendiente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Arreglos del local",
+     "texto": "Las reparaciones y reposiciones en una lista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: cambiar la luz de la máquina de baile.",
+      "zymplo": "Tarea anotada: luz de la máquina de baile."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gastos de luz y repuestos",
+     "texto": "Manda la foto del comprobante y queda con categoría.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando la boleta de la luz.",
+      "zymplo": "Recibida. ¿La cargo como gasto de energía?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Turnos de fiesta por enlace",
+     "texto": "Pronto las familias van a poder pedir su horario.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero que reserven cumpleaños desde el enlace.",
+      "zymplo": "Así se verá: turnos libres y pedido para que confirmes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Entradas y kiosco",
+     "texto": "En camino: registrar la venta de fichas y bebidas en la caja.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quiero vender fichas en caja.",
+      "zymplo": "Pronto vas a poder cobrarlas y dejarlas registradas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Premio a los habituales",
+     "texto": "Vas a poder premiar a las familias que vuelven."
+    },
+    {
+     "titulo": "Condiciones del cumpleaños",
+     "texto": "En camino: firmar autorización y horarios antes de la fiesta."
+    },
+    {
+     "titulo": "Abonos mensuales",
+     "texto": "Más adelante podrás manejar pases que se repiten."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Vende fichas o entradas?",
+     "r": "Hoy no. Puedes anotar lo vendido como ingreso; la caja está en camino."
+    },
+    {
+     "p": "¿Sabe cuántos turnos libres me quedan?",
+     "r": "Muestra lo que anotaste en tu agenda, pero no calcula cupos."
+    },
+    {
+     "p": "¿Necesito computadora?",
+     "r": "No, empiezas escribiendo por WhatsApp desde el celular."
+    }
+   ],
+   "cta": "Ordenar mi salón de juegos"
+  },
+  "pt": {
+   "persona": "quem cuida do salão de jogos",
+   "titulo": "Aniversários, manutenção e números do salão claros",
+   "bajada": "Pra quem toca brinquedoteca, fliperama ou parque: festas reservadas, revisões pendentes e o que entrou no mês.",
+   "dolores": [
+    {
+     "titulo": "Aniversários no mesmo horário",
+     "texto": "Duas famílias querem o mesmo turno de sábado e só uma está anotada."
+    },
+    {
+     "titulo": "Brinquedo que quebra sem aviso",
+     "texto": "A máquina trava e a revisão foi ficando pra depois."
+    },
+    {
+     "titulo": "Caixa do mês no escuro",
+     "texto": "Entrada, festa e lanchonete são somadas à mão no fim."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "reportes",
+     "titulo": "O mês do salão",
+     "texto": "No app, entradas e saídas pra ver quais meses rendem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como fechei o mês passado?",
+      "zymplo": "No app está o resumo do que entrou e saiu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Festas reservadas",
+     "texto": "Cada aniversário com horário e número de crianças.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca aniversário do Thiago, sábado das 15h às 18h, vinte crianças.",
+      "zymplo": "Anotado: sábado 15h às 18h, festa do Thiago, vinte crianças."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Revisão em dia",
+     "texto": "Ele te avisa pra conferir rede, máquinas ou extintor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra toda segunda de revisar a rede da piscina de bolinhas.",
+      "zymplo": "Anotado: toda segunda eu te aviso de revisar a rede."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "A família que volta",
+     "texto": "Consulte recebimentos e compromissos anotados de cada uma.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho da mãe do Thiago?",
+      "zymplo": "A festa de sábado e o restante pendente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Consertos do espaço",
+     "texto": "Reparo e reposição numa lista só.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: trocar a luz da máquina de dança.",
+      "zymplo": "Tarefa anotada: luz da máquina de dança."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Luz e peças",
+     "texto": "Mande a foto do comprovante e fica com categoria.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vou mandar a conta de luz.",
+      "zymplo": "Recebi. Lanço como gasto de energia?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Festa reservada por link",
+     "texto": "Em breve as famílias vão poder pedir o horário.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que reservem aniversário pelo link.",
+      "zymplo": "Vai ficar assim: horários livres e pedido pra você confirmar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Ingresso e lanchonete",
+     "texto": "Vem aí: registrar ficha e bebida no caixa.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quero vender ficha no caixa.",
+      "zymplo": "Em breve você cobra e já fica registrado."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Mimo pros frequentes",
+     "texto": "Vai dar pra premiar famílias que voltam."
+    },
+    {
+     "titulo": "Termo do aniversário",
+     "texto": "Vem aí: assinar autorização e horário antes da festa."
+    },
+    {
+     "titulo": "Passes mensais",
+     "texto": "Mais pra frente você vai cuidar de passes que se repetem."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele vende ficha ou ingresso?",
+     "r": "Hoje não. Você anota o que vendeu como entrada; o caixa vem aí."
+    },
+    {
+     "p": "Ele sabe quantos horários sobram?",
+     "r": "Mostra o que está na sua agenda, mas não calcula lotação."
+    },
+    {
+     "p": "Preciso de computador?",
+     "r": "Não, você começa mandando no WhatsApp pelo celular."
+    }
+   ],
+   "cta": "Organizar meu salão de jogos"
+  },
+  "en": {
+   "persona": "arcade and play park manager",
+   "titulo": "Party bookings, upkeep and your monthly numbers",
+   "bajada": "For people running arcades, soft play or small parks: booked birthdays, pending checks and what the month brought in.",
+   "dolores": [
+    {
+     "titulo": "Overlapping birthdays",
+     "texto": "Two families want the same Saturday slot and only one is written down."
+    },
+    {
+     "titulo": "Rides that fail without warning",
+     "texto": "A machine jams and the check kept getting postponed."
+    },
+    {
+     "titulo": "A hazy monthly picture",
+     "texto": "Entry, parties and snack bar get added up by hand."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "reportes",
+     "titulo": "The venue's month",
+     "texto": "In the app, income and spending to see which months pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did last month close?",
+      "zymplo": "The app has the summary of money in and out."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Booked parties",
+     "texto": "Each birthday with time slot and number of kids.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book Tiago's party, Saturday 3 to 6, twenty kids.",
+      "zymplo": "Noted: Saturday 3 to 6 pm, Tiago's party, twenty kids."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Checks on time",
+     "texto": "A nudge for you to inspect netting, machines or extinguishers.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me every Monday to check the ball pit net.",
+      "zymplo": "Set: every Monday I'll remind you about the net."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Returning families",
+     "texto": "Look up payments and commitments noted for each.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have for Tiago's mum?",
+      "zymplo": "Saturday's party and a pending balance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Repairs list",
+     "texto": "Fixes and restocks in one list.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: replace the light on the dance machine.",
+      "zymplo": "Task added: dance machine light."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Power and parts",
+     "texto": "Send a receipt photo and it's filed by category.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sending you the electricity bill.",
+      "zymplo": "Got it. Log it as energy?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Party slots by link",
+     "texto": "Soon families will be able to request a time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want birthdays booked from a link.",
+      "zymplo": "This is how it will look: open slots and requests for you to confirm."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Entry and snack bar",
+     "texto": "Coming soon: ring up tokens and drinks at the till.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "I want to sell tokens at the till.",
+      "zymplo": "Soon you'll charge and have it recorded."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Perks for regulars",
+     "texto": "You'll be able to reward returning families."
+    },
+    {
+     "titulo": "Party terms",
+     "texto": "Coming soon: consent and timings signed before the party."
+    },
+    {
+     "titulo": "Monthly passes",
+     "texto": "Later you'll manage repeating passes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it sell tokens or tickets?",
+     "r": "Not today. You can log sales as income; checkout is coming soon."
+    },
+    {
+     "p": "Does it know how many slots are left?",
+     "r": "It shows what's in your calendar but doesn't count capacity."
+    },
+    {
+     "p": "Do I need a computer?",
+     "r": "No, start by messaging on WhatsApp from your phone."
+    }
+   ],
+   "cta": "Sort my play park"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {
+    "ejemplo": {
+     "persona": "Agendá cumple de Thiago, sábado de 15 a 18, veinte chicos."
+    }
+   },
+   {
+    "texto": "Te avisa a vos para revisar red, máquinas o matafuegos.",
+    "ejemplo": {
+     "persona": "Recordame cada lunes revisar la red del pelotero."
+    }
+   },
+   {
+    "texto": "Consultá cobros y compromisos anotados de cada una."
+   },
+   {},
+   {
+    "texto": "Mandá la foto del comprobante y queda con categoría."
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Hoy no. Podés anotar lo vendido como ingreso; la caja está en camino."
+   },
+   {},
+   {
+    "r": "No, empezás escribiendo por WhatsApp desde el celular."
+   }
+  ]
+ }
+}

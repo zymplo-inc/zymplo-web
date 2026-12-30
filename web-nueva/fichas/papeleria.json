@@ -1,0 +1,431 @@
+{
+ "id": "papeleria",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una papelería",
+   "titulo": "Listas escolares y fiados sin perder el hilo",
+   "bajada": "Para papelerías de barrio: facturas, lo que te deben y los encargos, anotado por WhatsApp entre cliente y cliente.",
+   "dolores": [
+    {
+     "titulo": "Febrero no da respiro",
+     "texto": "Las listas escolares llegan todas juntas y lo que hay que encargar se pierde entre audios."
+    },
+    {
+     "titulo": "El fiado de la escuela",
+     "texto": "La maestra lleva cartulinas y paga \"a fin de mes\", y el cuaderno ya no se entiende."
+    },
+    {
+     "titulo": "La factura que frena la fila",
+     "texto": "Una oficina pide factura justo cuando hay tres chicos esperando fotocopias."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura sin frenar el mostrador",
+     "texto": "La pides por WhatsApp, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz factura a la oficina del contador Ruiz",
+      "zymplo": "Voy con la factura del contador Ruiz. Primero compruebo la disponibilidad en tu país."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "El fiado con nombre",
+     "texto": "Anotas lo que lleva cada uno y lo que va pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que la profe Lucía lleva cartulinas y marcadores, el importe que me dijiste",
+      "zymplo": "Anotado a nombre de la profe Lucía. Cuando pague, me dices y lo descuento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "En camino: presupuesto de la lista",
+     "texto": "Vas a poder armar la cotización de una lista escolar desde el chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma presupuesto de la lista de cuarto grado",
+      "zymplo": "Cuando llegue esta función, te dejaré la cotización lista para que la compartas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Todo por audio",
+     "texto": "Con las manos ocupadas, mandas un audio y queda anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que compré resmas al mayorista, el importe que me dijiste",
+      "zymplo": "Anoto la compra de resmas con el importe que me dijiste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Encargos que vuelven a tu memoria",
+     "texto": "Recordatorios para ti, también repetidos cada lunes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cada lunes revisar qué pedir de cuadernos",
+      "zymplo": "Listo. Cada lunes te recuerdo revisar el pedido de cuadernos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "La temporada en números",
+     "texto": "Un resumen de ingresos y gastos, y el informe en la app para tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pásame el resumen de este mes",
+      "zymplo": "Aquí va: preparo ingresos y gastos del mes. El informe queda en la app."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: cobro en mostrador",
+     "texto": "Vas a poder cerrar la venta rápida desde Zymplo."
+    },
+    {
+     "titulo": "En camino: stock de útiles",
+     "texto": "Vas a poder saber qué se está terminando."
+    },
+    {
+     "titulo": "En camino: cierre de caja",
+     "texto": "Vas a poder cuadrar la caja al terminar el día."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Descuenta lapiceras del stock?",
+     "r": "Todavía no. El stock está en camino. Hoy registra ventas, compras y fiados."
+    },
+    {
+     "p": "¿Le cobra solo a quien me debe?",
+     "r": "No. Te dice quién te debe y tú decides cómo pedirlo."
+    },
+    {
+     "p": "¿Sirve en el medio del apuro?",
+     "r": "Sí. Mandas un audio corto y sigues atendiendo."
+    }
+   ],
+   "cta": "Anotar lo de mi papelería"
+  },
+  "pt": {
+   "persona": "quem tem uma papelaria",
+   "titulo": "Lista escolar e fiado sem perder o fio",
+   "bajada": "Pra papelaria de bairro: nota, quem te deve e as encomendas, tudo anotado no WhatsApp entre um cliente e outro.",
+   "dolores": [
+    {
+     "titulo": "A volta às aulas não dá trégua",
+     "texto": "As listas chegam todas juntas e o que precisa pedir some no meio dos áudios."
+    },
+    {
+     "titulo": "O fiado da escola",
+     "texto": "A professora leva cartolina e paga \"no fim do mês\", e o caderninho já não dá pra entender."
+    },
+    {
+     "titulo": "A nota que trava a fila",
+     "texto": "Um escritório pede nota bem na hora que tem três crianças esperando xerox."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota sem parar o balcão",
+     "texto": "Você pede pelo WhatsApp, nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz nota pro escritório do contador Ruiz",
+      "zymplo": "Vou fazer a nota do contador Ruiz. Primeiro vejo se está disponível no seu país."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado com nome",
+     "texto": "Anota o que cada um leva e o que vai pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a prof Lúcia levou cartolina e canetão, o valor que te falei",
+      "zymplo": "Anotado no nome da prof Lúcia. Quando ela pagar, me avisa que eu desconto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Chegando: orçamento da lista",
+     "texto": "Você vai poder montar o orçamento da lista escolar pelo chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o orçamento da lista do quarto ano",
+      "zymplo": "Quando essa função chegar, deixo o orçamento pronto pra você mandar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Tudo por áudio",
+     "texto": "Com a mão ocupada, você manda áudio e fica anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que comprei resma no atacado, o valor que te falei",
+      "zymplo": "Anoto a compra das resmas com o valor que você falou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembrete que não falha",
+     "texto": "Lembretes pra você, inclusive repetidos toda segunda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra toda segunda de ver o pedido de cadernos",
+      "zymplo": "Fechado. Toda segunda eu te lembro do pedido de cadernos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "A temporada em números",
+     "texto": "Resumo de entradas e gastos, e o relatório no app pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me passa o resumo desse mês",
+      "zymplo": "Vou montar entradas e gastos do mês. O relatório fica no app."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: venda no balcão",
+     "texto": "Você vai poder fechar a venda rápida pelo Zymplo."
+    },
+    {
+     "titulo": "Chegando: estoque de material",
+     "texto": "Você vai poder saber o que está acabando."
+    },
+    {
+     "titulo": "Chegando: fechamento de caixa",
+     "texto": "Você vai poder bater o caixa no fim do dia."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele baixa as canetas do estoque?",
+     "r": "Ainda não. Estoque está chegando. Hoje anota vendas, compras e fiado."
+    },
+    {
+     "p": "Ele cobra sozinho quem me deve?",
+     "r": "Não. Ele diz quem te deve e você decide como pedir."
+    },
+    {
+     "p": "Funciona na correria?",
+     "r": "Funciona. Manda um áudio curto e continua atendendo."
+    }
+   ],
+   "cta": "Anotar as contas da papelaria"
+  },
+  "en": {
+   "persona": "stationery shop owner",
+   "titulo": "School lists and tabs without losing track",
+   "bajada": "For neighborhood stationery shops: invoices, who owes you and orders, noted on WhatsApp between customers.",
+   "dolores": [
+    {
+     "titulo": "Back to school never stops",
+     "texto": "School lists arrive all at once and what to reorder gets lost among voice notes."
+    },
+    {
+     "titulo": "The school tab",
+     "texto": "The teacher takes poster board and pays \"at month end\", and your notebook is unreadable."
+    },
+    {
+     "titulo": "The invoice that stalls the line",
+     "texto": "An office wants an invoice just as three kids wait for photocopies."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice without stopping the counter",
+     "texto": "Ask on WhatsApp, in countries where it is available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make an invoice for accountant Ruiz's office",
+      "zymplo": "On it. First I check availability in your country."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Tabs with names",
+     "texto": "Note what each person takes and what they pay back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that teacher Lucia took poster board and markers, the amount I told you",
+      "zymplo": "Saved under teacher Lucia. Tell me when she pays and I will take it off."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Coming: list quotes",
+     "texto": "You will be able to build a school list quote from the chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build a quote for the fourth grade list",
+      "zymplo": "When this arrives, I will leave the quote ready for you to share."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "All by voice",
+     "texto": "Hands busy? Send a voice note and it gets written down.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that I bought paper reams from the wholesaler, the amount I told you",
+      "zymplo": "I am noting the ream purchase with the amount you told me."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Reminders that stick",
+     "texto": "Reminders for you, including every Monday.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me every Monday to check the notebook order",
+      "zymplo": "Done. Every Monday I will remind you about the notebook order."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The season in numbers",
+     "texto": "Income and expense summary, plus a report in the app for your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send me this month's summary",
+      "zymplo": "Preparing income and expenses for the month. The report stays in the app."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: counter checkout",
+     "texto": "You will be able to close quick sales with Zymplo."
+    },
+    {
+     "titulo": "Coming: supply stock",
+     "texto": "You will be able to see what is running out."
+    },
+    {
+     "titulo": "Coming: cash closing",
+     "texto": "You will be able to balance the drawer at day end."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it deduct pens from stock?",
+     "r": "Not yet. Stock is on the way. Today it records sales, purchases and tabs."
+    },
+    {
+     "p": "Does it chase people who owe me?",
+     "r": "No. It tells you who owes and you decide how to ask."
+    },
+    {
+     "p": "Does it work in a rush?",
+     "r": "Yes. Send a short voice note and keep serving."
+    }
+   ],
+   "cta": "Track my stationery shop"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "La pedís por WhatsApp, en los países donde está disponible.",
+    "ejemplo": {
+     "persona": "Hacé factura a la oficina del contador Ruiz"
+    }
+   },
+   {
+    "texto": "Anotás lo que lleva cada uno y lo que va pagando.",
+    "ejemplo": {
+     "persona": "Anotá que la profe Lucía lleva cartulinas y marcadores, el importe que me dijiste",
+     "zymplo": "Anotado a nombre de la profe Lucía. Cuando pague, me decís y lo descuento."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá presupuesto de la lista de cuarto grado"
+    }
+   },
+   {
+    "texto": "Con las manos ocupadas, mandás un audio y queda anotado.",
+    "ejemplo": {
+     "persona": "Anotá que compré resmas al mayorista, el importe que me dijiste"
+    }
+   },
+   {
+    "texto": "Recordatorios para vos, también repetidos cada lunes.",
+    "ejemplo": {
+     "persona": "Recordame cada lunes revisar qué pedir de cuadernos"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Pasame el resumen de este mes"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te dice quién te debe y vos decidís cómo pedirlo."
+   },
+   {
+    "r": "Sí. Mandás un audio corto y seguís atendiendo."
+   }
+  ]
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "facturas, lo que te deben",
+    "lo que te deben"
+   ],
+   [
+    "La factura que frena la fila",
+    "El pedido que frena la fila"
+   ],
+   [
+    "pide factura justo",
+    "hace un pedido largo justo"
+   ]
+  ],
+  "en": [
+   [
+    "invoices, who owes you",
+    "who owes you"
+   ],
+   [
+    "The invoice that stalls",
+    "The order that stalls"
+   ],
+   [
+    "wants an invoice just",
+    "places a big order just"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,408 @@
+{
+ "id": "regalos",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una tienda de regalos",
+   "titulo": "Cierra cada fecha especial sabiendo cuánto vendiste",
+   "bajada": "Para tu tienda de regalos: ventas, encargos pagos, fiados y clientes anotados por WhatsApp, incluso en plena fecha fuerte.",
+   "dolores": [
+    {
+     "titulo": "En fecha fuerte no anotas nada",
+     "texto": "Día de la madre, fila en el mostrador y las ventas quedan en la cabeza hasta la noche."
+    },
+    {
+     "titulo": "El regalo apartado que nadie pagó",
+     "texto": "Separaste la canasta para alguien, pasó la fecha y no sabes si la va a buscar ni si dejó algo."
+    },
+    {
+     "titulo": "La clienta de siempre que se te pierde",
+     "texto": "Sabes que compra para el cumpleaños de su hija, pero no tienes dónde guardarlo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Ventas al vuelo",
+     "texto": "Cuenta lo que vendiste con un audio entre cliente y cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí una taza pintada y una caja de bombones",
+      "zymplo": "Anoto las dos ventas. ¿Qué importe pongo en cada una?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus clientes con nombre",
+     "texto": "Guarda quién compra y qué le gusta en su ficha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Lucía prefiere velas aromáticas",
+      "zymplo": "Guardado en la ficha de Lucía."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar la seña a distancia",
+     "texto": "Crea un cobro por Pix o enlace según tu país y la cuenta conectada, y compártelo tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el cobro de la seña de Paola",
+      "zymplo": "Listo el cobro de Paola, con el importe que me dijiste. Compártelo cuando quieras."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo que quedaron debiendo",
+     "texto": "Cada deuda con su nombre y lo que ya pagaron.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Andrés llevó el portarretrato y paga después",
+      "zymplo": "Anoto a Andrés. ¿Cuál es el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Cómo te fue en la fecha",
+     "texto": "Resumen de lo que entró y salió, para mirar o pasar a tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dime cómo me fue esta semana",
+      "zymplo": "Aquí va tu resumen de ingresos y gastos de la semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura cuando te la piden",
+     "texto": "Factura o nota desde el chat, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme la factura para la oficina de Rita",
+      "zymplo": "Reviso los datos de Rita contigo antes de emitirla."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock",
+     "texto": "Vas a poder ver qué se está por terminar antes de la fecha."
+    },
+    {
+     "titulo": "Tienda en internet",
+     "texto": "Vas a poder mostrar y vender tus regalos en línea."
+    },
+    {
+     "titulo": "Tarjetas de regalo",
+     "texto": "Vas a poder vender un saldo para que elijan después."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Me avisa cuando viene el cumpleaños de una clienta?",
+     "r": "Puedes pedirle un recordatorio con la fecha y te avisa a ti. A la clienta no le escribe."
+    },
+    {
+     "p": "¿Controla el stock?",
+     "r": "Todavía no. Está en camino."
+    },
+    {
+     "p": "¿Tengo que escribir todo?",
+     "r": "No. Puedes mandar un audio y listo."
+    }
+   ],
+   "cta": "Ordenar mis ventas"
+  },
+  "pt": {
+   "persona": "quem tem uma loja de presentes",
+   "titulo": "Feche cada data especial sabendo quanto você vendeu",
+   "bajada": "Pra sua loja de presentes: vendas, encomendas pagas, fiado e clientes anotados pelo WhatsApp, até no dia mais cheio.",
+   "dolores": [
+    {
+     "titulo": "Na data forte nada é anotado",
+     "texto": "Dia das mães, fila no balcão e as vendas ficam na cabeça até a noite."
+    },
+    {
+     "titulo": "O presente separado que ninguém pagou",
+     "texto": "Você guardou a cesta pra alguém, a data passou e não sabe se vem buscar nem se deu sinal."
+    },
+    {
+     "titulo": "A cliente fiel que você deixa escapar",
+     "texto": "Sabe que ela compra no aniversário da filha, mas não tem onde guardar isso."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Venda anotada na correria",
+     "texto": "Conta o que vendeu num áudio entre um cliente e outro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi uma caneca pintada e uma caixa de bombom",
+      "zymplo": "Anoto as duas vendas. Que valor coloco em cada uma?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Seus clientes pelo nome",
+     "texto": "Guarde quem compra e do que gosta na ficha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Lúcia prefere vela aromática",
+      "zymplo": "Guardado na ficha da Lúcia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal cobrado à distância",
+     "texto": "Gera um Pix ou link conforme seu país e a conta conectada, e você manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a cobrança do sinal da Paula",
+      "zymplo": "Cobrança da Paula pronta, com o valor que você disse. Manda quando quiser."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O que ficou pra pagar",
+     "texto": "Cada dívida com o nome e o que já foi pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O André levou o porta-retrato e paga depois",
+      "zymplo": "Anoto o André. Qual é o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Como foi a data",
+     "texto": "Resumo do que entrou e saiu, pra olhar ou passar pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me diz como foi essa semana",
+      "zymplo": "Aqui está seu resumo de entradas e gastos da semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota quando pedem",
+     "texto": "Nota pelo chat, nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota pro escritório da Rita",
+      "zymplo": "Confiro os dados da Rita com você antes de emitir."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque",
+     "texto": "Você vai poder ver o que está acabando antes da data."
+    },
+    {
+     "titulo": "Loja na internet",
+     "texto": "Você vai poder mostrar e vender seus presentes on-line."
+    },
+    {
+     "titulo": "Cartão-presente",
+     "texto": "Você vai poder vender um saldo pra pessoa escolher depois."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele avisa quando é aniversário de uma cliente?",
+     "r": "Você pode pedir um lembrete com a data e ele avisa você. Pra cliente ele não escreve."
+    },
+    {
+     "p": "Controla o estoque?",
+     "r": "Ainda não. Está chegando."
+    },
+    {
+     "p": "Preciso digitar tudo?",
+     "r": "Não. Pode mandar um áudio."
+    }
+   ],
+   "cta": "Organizar minhas vendas"
+  },
+  "en": {
+   "persona": "someone who runs a gift shop",
+   "titulo": "Get through every holiday rush knowing what you sold",
+   "bajada": "For your gift shop: sales, deposits, tabs and customers noted over WhatsApp, even on your busiest day.",
+   "dolores": [
+    {
+     "titulo": "On the big days nothing gets written down",
+     "texto": "Mother's Day, a line at the counter, and sales stay in your head until night."
+    },
+    {
+     "titulo": "The gift set aside that nobody paid for",
+     "texto": "You kept a basket for someone, the date passed, and you don't know if they left a deposit."
+    },
+    {
+     "titulo": "The regular you let slip",
+     "texto": "You know she buys for her daughter's birthday, but there's nowhere to keep that."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Sales on the fly",
+     "texto": "Say what you sold in a voice note between customers.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I sold a painted mug and a box of chocolates",
+      "zymplo": "I'll note both sales. What amount for each one?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Customers by name",
+     "texto": "Keep who buys and what they like on their card.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Lucy prefers scented candles",
+      "zymplo": "Saved on Lucy's card."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Take a deposit remotely",
+     "texto": "Create a Pix or payment link, depending on your country and connected account, and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up the deposit charge for Paula",
+      "zymplo": "Paula's charge is ready with the amount you told me. Share it when you like."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "What's still owed",
+     "texto": "Every debt with a name and what's been paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Andrew took the photo frame and pays later",
+      "zymplo": "Adding Andrew. What's the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "How the holiday went",
+     "texto": "A summary of money in and out, to review or pass to your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tell me how this week went",
+      "zymplo": "Here's your income and expense summary for the week."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "An invoice when asked",
+     "texto": "Invoices from the chat, in the countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the invoice for Rita's office",
+      "zymplo": "I'll check Rita's details with you before issuing."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock",
+     "texto": "You'll be able to see what's running out before the date."
+    },
+    {
+     "titulo": "Online shop",
+     "texto": "You'll be able to show and sell your gifts online."
+    },
+    {
+     "titulo": "Gift cards",
+     "texto": "You'll be able to sell credit they can spend later."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it tell me when a customer's birthday is coming?",
+     "r": "Ask for a reminder with the date and it alerts you. It doesn't message the customer."
+    },
+    {
+     "p": "Does it track stock?",
+     "r": "Not yet. It's on the way."
+    },
+    {
+     "p": "Do I have to type everything?",
+     "r": "No. Just send a voice note."
+    }
+   ],
+   "cta": "Organize my sales"
+  }
+ },
+ "voseo": {
+  "titulo": "Cerrá cada fecha especial sabiendo cuánto vendiste",
+  "dolores": [
+   {
+    "titulo": "En fecha fuerte no anotás nada"
+   },
+   {
+    "texto": "Separaste la canasta para alguien, pasó la fecha y no sabés si la va a buscar ni si dejó algo."
+   },
+   {
+    "texto": "Sabés que compra para el cumpleaños de su hija, pero no tenés dónde guardarlo."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Contá lo que vendiste con un audio entre cliente y cliente."
+   },
+   {
+    "texto": "Guardá quién compra y qué le gusta en su ficha.",
+    "ejemplo": {
+     "persona": "Anotá que Lucía prefiere velas aromáticas"
+    }
+   },
+   {
+    "texto": "Creá un cobro por Pix o enlace según tu país y la cuenta conectada, y compartilo vos.",
+    "ejemplo": {
+     "persona": "Armá el cobro de la seña de Paola",
+     "zymplo": "Listo el cobro de Paola, con el importe que me dijiste. Compartilo cuando quieras."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Decime cómo me fue esta semana"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Haceme la factura para la oficina de Rita",
+     "zymplo": "Reviso los datos de Rita con vos antes de emitirla."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Podés pedirle un recordatorio con la fecha y te avisa a vos. A la clienta no le escribí."
+   },
+   {
+    "p": "¿Controlá el stock?"
+   },
+   {
+    "r": "No. Podés mandar un audio y listo."
+   }
+  ]
+ }
+}

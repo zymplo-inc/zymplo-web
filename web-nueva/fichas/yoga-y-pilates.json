@@ -1,0 +1,399 @@
+{
+ "id": "yoga-y-pilates",
+ "textos": {
+  "es": {
+   "persona": "instructor o instructora de yoga y pilates",
+   "titulo": "Tu estudio en calma: horarios, alumnos y pagos a la vista",
+   "bajada": "Para quien guía grupos chicos o sesiones privadas: menos mensajes que ordenar y más aire para la práctica.",
+   "dolores": [
+    {
+     "titulo": "Cupos por mensaje",
+     "texto": "Uno avisa que falta, otro quiere recuperar, y armas la lista mirando conversaciones viejas."
+    },
+    {
+     "titulo": "Paquetes difusos",
+     "texto": "Quién compró cuántas clases y cuáles faltan cobrar queda en un cuaderno que no siempre está."
+    },
+    {
+     "titulo": "Alumnos que dejan de venir",
+     "texto": "Pasan semanas y recién notas que alguien no volvió ni respondió."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Clases y sesiones privadas",
+     "texto": "El horario fijo del grupo y las particulares conviven en tu agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sesión privada de pilates con Inés, jueves a las nueve.",
+      "zymplo": "Anotada el jueves a las nueve. No choca con tus grupos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pago por enlace",
+     "texto": "Según el país y la cuenta que conectes, envías el enlace antes o después de la clase.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero cobrarle a Inés su paquete con un enlace.",
+      "zymplo": "Te lo preparo con tu cuenta conectada y lo marcas cuando entre."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cuidados de cada alumno",
+     "texto": "Lesiones, embarazo o preferencias anotados para adaptar la práctica.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Gloria tiene una molestia lumbar.",
+      "zymplo": "Guardado en la ficha de Gloria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que deja el mes",
+     "texto": "Alquiler del salón, velas, limpieza: foto y listo, junto a lo cobrado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando el recibo del alquiler de la sala.",
+      "zymplo": "Gasto anotado. ¿Es de este mes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no se te pase nadie",
+     "texto": "Pones un aviso para escribir a quien falta hace tiempo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame escribirle a Gloria la semana que viene si no volvió.",
+      "zymplo": "Queda el recordatorio para la semana que viene."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Membresía mensual",
+     "texto": "En camino: el cobro que se renueva cada mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Renueva la membresía de Gloria sola.",
+      "zymplo": "La renovación automática está en camino. Hoy te aviso y preparo el mensaje."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva de tu lugar",
+     "texto": "En camino: cada alumno aparta o libera su cupo desde un enlace."
+    },
+    {
+     "titulo": "Premio por constancia",
+     "texto": "En camino: reconocer a quienes vienen siempre."
+    },
+    {
+     "titulo": "Registro de ingreso",
+     "texto": "En camino: saber quién entró a cada clase."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva el cupo de cada clase?",
+     "r": "Hoy no hay reserva de lugares. Tu agenda guarda las clases; los cupos en línea están en camino."
+    },
+    {
+     "p": "¿Le escribe a mis alumnos sin preguntarme?",
+     "r": "No. Los avisos te llegan a ti y los mensajes los mandas tú."
+    },
+    {
+     "p": "¿Sirve si alquilo la sala por hora?",
+     "r": "Sí. Anotas el alquiler como gasto y ves lo que queda de tus clases."
+    }
+   ],
+   "cta": "Ordenar mi estudio con calma"
+  },
+  "pt": {
+   "persona": "instrutor ou instrutora de yoga e pilates",
+   "titulo": "Seu estúdio em paz: horários, alunos e pagamentos à vista",
+   "bajada": "Pra quem conduz turminhas ou sessões particulares: menos mensagem pra organizar e mais respiro pra prática.",
+   "dolores": [
+    {
+     "titulo": "Vaga por mensagem",
+     "texto": "Um avisa que falta, outro quer repor, e você monta a lista olhando conversa antiga."
+    },
+    {
+     "titulo": "Pacote nebuloso",
+     "texto": "Quem comprou quantas aulas e o que falta receber fica num caderno que nem sempre está por perto."
+    },
+    {
+     "titulo": "Aluno que vai sumindo",
+     "texto": "Passam semanas até você perceber que alguém não voltou nem respondeu."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Turma e particular juntas",
+     "texto": "O horário fixo do grupo e as sessões privadas convivem na agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sessão particular de pilates com a Inês, quinta às nove.",
+      "zymplo": "Anotada quinta às nove. Não bate com suas turmas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pagamento por link",
+     "texto": "Conforme o país e a conta conectada, você manda o link antes ou depois da aula.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero cobrar o pacote da Inês por link.",
+      "zymplo": "Preparo com sua conta conectada e você marca quando cair."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cuidados de cada aluno",
+     "texto": "Lesão, gestação ou preferência anotadas pra adaptar a prática.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Glória tá com incômodo na lombar.",
+      "zymplo": "Guardei na ficha da Glória."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que o mês deixa",
+     "texto": "Aluguel da sala, vela, limpeza: foto e pronto, ao lado do recebido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mandando o recibo do aluguel da sala.",
+      "zymplo": "Gasto anotado. É deste mês?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Ninguém fica pra trás",
+     "texto": "Você cria um lembrete pra chamar quem anda sumido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de chamar a Glória semana que vem se ela não voltar.",
+      "zymplo": "Lembrete criado pra semana que vem."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Plano mensal",
+     "texto": "Em breve: a cobrança renovando a cada mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Renova o plano da Glória sozinho.",
+      "zymplo": "A renovação automática está a caminho. Hoje eu aviso você e preparo a mensagem."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva de lugar",
+     "texto": "Em breve: cada aluno garante ou libera a vaga por um link."
+    },
+    {
+     "titulo": "Mimo pela constância",
+     "texto": "Em breve: reconhecer quem vem sempre."
+    },
+    {
+     "titulo": "Registro de entrada",
+     "texto": "Em breve: saber quem esteve em cada aula."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla vaga por turma?",
+     "r": "Hoje não há reserva de lugar. Sua agenda guarda as aulas; vaga online está a caminho."
+    },
+    {
+     "p": "Ele escreve pros meus alunos sem perguntar?",
+     "r": "Não. Os avisos chegam pra você e quem manda as mensagens é você."
+    },
+    {
+     "p": "Serve se alugo sala por hora?",
+     "r": "Serve. Anota o aluguel como gasto e vê quanto sobra das aulas."
+    }
+   ],
+   "cta": "Organizar meu estúdio"
+  },
+  "en": {
+   "persona": "yoga and pilates teacher",
+   "titulo": "A calm studio: classes, students and payments in view",
+   "bajada": "For teachers of small groups or private sessions: fewer messages to untangle and more room to breathe.",
+   "dolores": [
+    {
+     "titulo": "Spots by message",
+     "texto": "One skips, another wants a make up, and you rebuild the list from old chats."
+    },
+    {
+     "titulo": "Hazy class packs",
+     "texto": "Who bought how many and who still owes lives in a notebook that is not always around."
+    },
+    {
+     "titulo": "Quiet drop offs",
+     "texto": "Weeks pass before you notice someone has not come back or replied."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Groups and privates together",
+     "texto": "The fixed class and one to one sessions share your calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Private pilates with Ines, Thursday at nine.",
+      "zymplo": "Noted Thursday at nine. It does not clash with your groups."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pay by link",
+     "texto": "Depending on country and connected account, send it before or after class.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want to charge Ines her pack by link.",
+      "zymplo": "I'll prepare it with your connected account and you mark it when it lands."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Each student's care notes",
+     "texto": "Injuries, pregnancy or preferences noted so you can adapt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Gloria has a sore lower back.",
+      "zymplo": "Saved on Gloria's record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What the month leaves",
+     "texto": "Room hire, candles, cleaning: snap it, next to what came in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sending the room rental slip.",
+      "zymplo": "Expense logged. Is it for this month?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Nobody slips away",
+     "texto": "Set a reminder to reach out to anyone who has been missing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to message Gloria next week if she hasn't returned.",
+      "zymplo": "Reminder set for next week."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Monthly membership",
+     "texto": "Coming: a charge that renews each month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Renew Gloria's membership by itself.",
+      "zymplo": "Automatic renewal is coming. Today I alert you and draft the message."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Hold your own spot",
+     "texto": "Coming: students book or release a place from a link."
+    },
+    {
+     "titulo": "A thank you for regulars",
+     "texto": "Coming: a way to reward those who keep showing up."
+    },
+    {
+     "titulo": "Check in record",
+     "texto": "Coming: see who attended each class."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it manage class capacity?",
+     "r": "Not today. Your calendar holds the classes; online spots are coming."
+    },
+    {
+     "p": "Will it message my students without asking?",
+     "r": "No. Alerts come to you and you send the messages."
+    },
+    {
+     "p": "I rent a room by the hour, does it help?",
+     "r": "Yes. Log the rent as a cost and see what your classes leave."
+    }
+   ],
+   "cta": "Bring calm to my studio"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Uno avisa que falta, otro quiere recuperar, y armás la lista mirando conversaciones viejas."
+   },
+   {},
+   {
+    "texto": "Pasan semanas y recién notás que alguien no volvió ni respondió."
+   }
+  ],
+  "resuelve": [
+   {},
+   {
+    "texto": "Según el país y la cuenta que conectes, enviás el enlace antes o después de la clase.",
+    "ejemplo": {
+     "zymplo": "Te lo preparo con tu cuenta conectada y lo marcás cuando entre."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que Gloria tiene una molestia lumbar."
+    }
+   },
+   {},
+   {
+    "texto": "Ponés un aviso para escribir a quien falta hace tiempo.",
+    "ejemplo": {
+     "persona": "Recordame escribirle a Gloria la semana que viene si no volvió."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Renová la membresía de Gloria sola."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Los avisos te llegan a vos y los mensajes los mandás vos."
+   },
+   {
+    "r": "Sí. Anotás el alquiler como gasto y ves lo que queda de tus clases."
+   }
+  ]
+ }
+}

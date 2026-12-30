@@ -1,0 +1,396 @@
+{
+ "id": "arreglos-del-hogar",
+ "textos": {
+  "es": {
+   "persona": "el que hace arreglos en casas",
+   "titulo": "Que ningún arreglo pendiente se te pierda entre una casa y otra",
+   "bajada": "Para quien arregla canillas, puertas y enchufes: anotas la visita por audio y sabes qué casa sigue y quién te debe.",
+   "dolores": [
+    {
+     "titulo": "Pedidos en la escalera",
+     "texto": "Estás arriba de una escalera y te piden otro arreglo por mensaje. A la noche ya no recuerdas cuál era."
+    },
+    {
+     "titulo": "Material de tu bolsillo",
+     "texto": "Compras tornillos, silicona o un flexible para una casa y después olvidas sumarlo al cobro."
+    },
+    {
+     "titulo": "El saldo de la semana",
+     "texto": "La señora paga una parte hoy y el resto el viernes. Si no queda escrito, terminas dudando."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Las visitas del día en tu agenda",
+     "texto": "Manda un audio con la casa, la hora y el arreglo. Si cambia, lo mueves igual de rápido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame mañana a las 9 lo de la canilla en casa de Marta",
+      "zymplo": "Listo, mañana a las 9: canilla en casa de Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "El material, anotado al salir de la ferretería",
+     "texto": "Registra cada compra apenas la haces, con el nombre del trabajo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré silicona y un flexible para lo de Marta",
+      "zymplo": "Anoté la compra: silicona y flexible, para el trabajo de Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo que quedó para después",
+     "texto": "Anota el saldo de cada casa y pregúntalo cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me quedó debiendo Don Luis?",
+      "zymplo": "Don Luis tiene un saldo pendiente por el arreglo de la persiana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Un aviso para volver",
+     "texto": "Zymplo te avisa a la hora que pidas, para llamar o pasar a terminar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el jueves llamar a Paola por la puerta",
+      "zymplo": "Perfecto, el jueves te aviso: llamar a Paola por la puerta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Las casas que ya conoces",
+     "texto": "Tu lista de clientes queda armada y no en el fondo de los chats.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Rubén, vecino de Marta",
+      "zymplo": "Rubén quedó en tu lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Pronto, el presupuesto desde la visita",
+     "texto": "Vas a poder dictar mano de obra y materiales y armar el presupuesto para mandar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Presupuesto para Rubén: cambiar la cerradura y ajustar dos puertas",
+      "zymplo": "Así se va a ver: presupuesto para Rubén con cerradura y ajuste de puertas, para que lo revises."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Opiniones de tus clientes",
+     "texto": "Pronto vas a poder pedir y juntar la opinión de las casas donde ya trabajaste."
+    },
+    {
+     "titulo": "Que te encuentren para un arreglo",
+     "texto": "En camino: un lugar donde quien necesita un arreglo pueda dar con tu trabajo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Tengo que instalar algo para probar?",
+     "r": "No para la primera consulta: escribes por WhatsApp. Algunas cosas, como el resumen del mes, están en la app."
+    },
+    {
+     "p": "¿Zymplo le cobra a mi cliente?",
+     "r": "No. Lo que cobras queda anotado y antes de anotarlo te pregunta. El cobro lo haces tú."
+    },
+    {
+     "p": "¿Puedo anotar con las manos sucias?",
+     "r": "Sí, manda un audio corto y queda escrito."
+    }
+   ],
+   "cta": "Ordenar mis arreglos por WhatsApp"
+  },
+  "pt": {
+   "persona": "marido de aluguel",
+   "titulo": "Nenhum conserto pendente se perde entre uma casa e outra",
+   "bajada": "Pra quem arruma torneira, porta e tomada: anote a visita por áudio e saiba qual casa é a próxima e quem ainda te deve.",
+   "dolores": [
+    {
+     "titulo": "Pedido em cima da escada",
+     "texto": "Você está na escada e chega mais um pedido no zap. De noite já não lembra qual era."
+    },
+    {
+     "titulo": "Material do seu bolso",
+     "texto": "Comprou parafuso, silicone ou um flexível pra uma casa e depois esqueceu de somar no serviço."
+    },
+    {
+     "titulo": "O resto pra sexta",
+     "texto": "A dona paga uma parte hoje e o resto depois. Sem anotar, fica a dúvida."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "As visitas do dia na sua agenda",
+     "texto": "Mande um áudio com a casa, a hora e o conserto. Se mudar, você muda do mesmo jeito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca amanhã às 9 a torneira na casa da Marta",
+      "zymplo": "Marcado: amanhã às 9, torneira na casa da Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Material anotado na saída da loja",
+     "texto": "Registre cada compra na hora, com o nome do serviço.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei silicone e um flexível pro serviço da Marta",
+      "zymplo": "Compra anotada: silicone e flexível, serviço da Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O que ficou pra depois",
+     "texto": "Anote o saldo de cada casa e pergunte quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto o seu Luiz ficou devendo?",
+      "zymplo": "O seu Luiz tem saldo pendente do conserto da persiana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Um aviso pra voltar",
+     "texto": "O Zymplo te avisa na hora que você pedir, pra ligar ou passar pra terminar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra quinta de ligar pra Paola sobre a porta",
+      "zymplo": "Beleza, quinta eu te aviso: ligar pra Paola sobre a porta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "As casas que você já conhece",
+     "texto": "Sua lista de clientes fica montada, não perdida no meio das conversas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Adiciona o Rubens, vizinho da Marta",
+      "zymplo": "Rubens está na sua lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Em breve, orçamento direto da visita",
+     "texto": "Você vai poder ditar mão de obra e material e montar o orçamento pra mandar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orçamento pro Rubens: trocar fechadura e ajustar duas portas",
+      "zymplo": "Vai aparecer assim: orçamento do Rubens com fechadura e ajuste das portas, pra você conferir."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Avaliações de quem te chamou",
+     "texto": "Em breve você vai poder pedir e juntar a opinião das casas onde já trabalhou."
+    },
+    {
+     "titulo": "Ser achado pra um conserto",
+     "texto": "Em breve: um lugar onde quem precisa de um conserto possa chegar ao seu trabalho."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Preciso instalar alguma coisa pra começar?",
+     "r": "Não pra primeira consulta: é só mandar mensagem no WhatsApp. Algumas coisas, como o resumo do mês, ficam no app."
+    },
+    {
+     "p": "O Zymplo cobra meu cliente?",
+     "r": "Não. O que você recebe fica anotado, e antes de anotar ele pergunta. Quem cobra é você."
+    },
+    {
+     "p": "Dá pra anotar com a mão suja?",
+     "r": "Dá. Mande um áudio curto e fica registrado."
+    }
+   ],
+   "cta": "Organizar meus bicos pelo WhatsApp"
+  },
+  "en": {
+   "persona": "handyman",
+   "titulo": "No pending fix slips away between one house and the next",
+   "bajada": "For people who fix taps, doors and sockets: log visits by voice note and know which house is next and who still owes you.",
+   "dolores": [
+    {
+     "titulo": "Requests while you're on the ladder",
+     "texto": "You're up a ladder and another job lands in your chat. By night you can't recall which house it was."
+    },
+    {
+     "titulo": "Parts from your own pocket",
+     "texto": "You buy screws, sealant or a hose for one house and forget to add it to the bill."
+    },
+    {
+     "titulo": "The rest on Friday",
+     "texto": "Someone pays part today and the rest later. If it isn't written down, you end up guessing."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Your day's visits in your calendar",
+     "texto": "Send a voice note with the house, the time and the job. If it moves, change it just as fast.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book tomorrow at 9, the leaky tap at Martha's",
+      "zymplo": "Done: tomorrow at 9, leaky tap at Martha's."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Parts logged as you leave the store",
+     "texto": "Record each purchase right away, with the job it belongs to.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought sealant and a hose for Martha's job",
+      "zymplo": "Purchase saved: sealant and hose, Martha's job."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "What's left to pay",
+     "texto": "Note each household's balance and ask for it whenever you like.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much does Louis still owe me?",
+      "zymplo": "Louis has a balance pending for the blind repair."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "A nudge to go back",
+     "texto": "Zymplo reminds you at the time you choose, to call or drop by and finish.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Thursday to call Paula about the door",
+      "zymplo": "Sure, on Thursday I'll remind you: call Paula about the door."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "The houses you already know",
+     "texto": "Your client list is in one place, not buried in old chats.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Ruben, Martha's neighbor",
+      "zymplo": "Ruben is now on your client list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Coming soon, quotes straight from the visit",
+     "texto": "You'll be able to dictate labor and parts and put together a quote to send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote for Ruben: replace the lock and adjust two doors",
+      "zymplo": "Here's how it will look: Ruben's quote with the lock and door adjustments, ready for you to check."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Feedback from your households",
+     "texto": "Soon you'll be able to ask for and collect reviews from homes you've worked in."
+    },
+    {
+     "titulo": "Get found for a fix",
+     "texto": "Coming soon: a place where people who need a repair can find your work."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Do I need to install anything to start?",
+     "r": "Not for your first question: just message on WhatsApp. Some things, like the monthly summary, live in the app."
+    },
+    {
+     "p": "Does Zymplo charge my client?",
+     "r": "No. It records what you collect, and asks before saving it. Collecting is up to you."
+    },
+    {
+     "p": "Can I log things with dirty hands?",
+     "r": "Yes, send a short voice note and it's written down."
+    }
+   ],
+   "cta": "Sort my fix-it jobs on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien arregla canillas, puertas y enchufes: anotás la visita por audio y sabés qué casa sigue y quién te debe.",
+  "dolores": [
+   {
+    "texto": "Estás arriba de una escalera y te piden otro arreglo por mensaje. A la noche ya no recordás cuál era."
+   },
+   {
+    "texto": "Comprás tornillos, silicona o un flexible para una casa y después olvidás sumarlo al cobro."
+   },
+   {
+    "texto": "La señora paga una parte hoy y el resto el viernes. Si no queda escrito, terminás dudando."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Mandá un audio con la casa, la hora y el arreglo. Si cambia, lo movés igual de rápido.",
+    "ejemplo": {
+     "persona": "Agendame mañana a las 9 lo de la canilla en casa de Marta"
+    }
+   },
+   {
+    "texto": "Registrá cada compra apenas la hacés, con el nombre del trabajo."
+   },
+   {
+    "texto": "Anotá el saldo de cada casa y preguntalo cuando quieras."
+   },
+   {
+    "ejemplo": {
+     "persona": "Recordame el jueves llamar a Paola por la puerta"
+    }
+   },
+   {
+    "titulo": "Las casas que ya conocés",
+    "ejemplo": {
+     "persona": "Agregá a Rubén, vecino de Marta"
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Así se va a ver: presupuesto para Rubén con cerradura y ajuste de puertas, para que lo revisés."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No para la primera consulta: escribís por WhatsApp. Algunas cosas, como el resumen del mes, están en la app."
+   },
+   {
+    "r": "No. Lo que cobrás queda anotado y antes de anotarlo te pregunta. El cobro lo hacés vos."
+   },
+   {
+    "r": "Sí, mandá un audio corto y queda escrito."
+   }
+  ]
+ }
+}

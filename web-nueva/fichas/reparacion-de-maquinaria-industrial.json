@@ -1,0 +1,432 @@
+{
+ "id": "reparacion-de-maquinaria-industrial",
+ "textos": {
+  "es": {
+   "persona": "mecánico o mecánica de maquinaria",
+   "titulo": "Sabe qué máquina está parada, qué pieza falta y qué planta sigue",
+   "bajada": "Para quien repara máquinas en plantas y talleres: visitas, piezas, informes guardados y cobros por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "La máquina parada no espera",
+     "texto": "Cada hora cuenta para la planta y te llaman mientras estás en otra."
+    },
+    {
+     "titulo": "Piezas que se piden afuera",
+     "texto": "Rodamientos, correas y sellos vienen de distintos proveedores, con plazos distintos."
+    },
+    {
+     "titulo": "Informes perdidos",
+     "texto": "La foto de la falla y el reporte quedan en chats que nadie encuentra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Guardias y visitas a planta",
+     "texto": "Anota cada intervención con la máquina y muévela si hay urgencia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota el lunes a las 8 revisar el compresor de la planta de Hugo",
+      "zymplo": "Anotado: lunes a las 8, compresor de la planta de Hugo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Quién vende cada pieza",
+     "texto": "Tus contactos de rodamientos, sellos y correas, a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Rodamientos Delta como proveedor",
+      "zymplo": "Rodamientos Delta quedó entre tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Informes y fotos de la falla",
+     "texto": "Manda el archivo por WhatsApp y queda guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la foto del eje dañado de la planta de Hugo",
+      "zymplo": "Guardada en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo registrado por planta",
+     "texto": "Pregunta qué visitas y cobros figuran antes de entrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo de la planta de Hugo?",
+      "zymplo": "La revisión del compresor del lunes y un cobro pendiente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Piezas compradas para cada arreglo",
+     "texto": "Registra lo que pusiste en cada máquina.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré dos rodamientos y un sello para el compresor de Hugo",
+      "zymplo": "Compra anotada: rodamientos y sello, compresor de Hugo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Pronto, mantenimiento programado",
+     "texto": "Vas a poder planear revisiones periódicas por máquina.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Revisión mensual de la prensa de Sandra",
+      "zymplo": "Así se va a ver: plan de la prensa con su próxima fecha."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Pronto, la orden de cada intervención",
+     "texto": "Vas a poder registrar falla, trabajo hecho y piezas usadas.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Orden para la prensa de Sandra: cambio de correa",
+      "zymplo": "Así se va a ver: orden con falla, trabajo y piezas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Repuestos en el taller",
+     "texto": "Pronto vas a poder ver qué piezas tienes a mano."
+    },
+    {
+     "titulo": "Presupuesto de la reparación",
+     "texto": "En camino: armar piezas y horas para que la planta apruebe."
+    },
+    {
+     "titulo": "Respuestas a consultas",
+     "texto": "Pronto vas a poder responder las preguntas frecuentes de tus clientes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula horas de máquina o mantenimiento solo?",
+     "r": "No. El mantenimiento programado está en camino; hoy puedes repetir visitas en la agenda."
+    },
+    {
+     "p": "¿Se puede usar para la guardia?",
+     "r": "Puedes anotar y recibir avisos. No asigna personal."
+    },
+    {
+     "p": "¿Puedo exportar mis datos?",
+     "r": "Sí, desde la app."
+    }
+   ],
+   "cta": "Ordenar mis máquinas por WhatsApp"
+  },
+  "pt": {
+   "persona": "mecânico ou mecânica de máquinas",
+   "titulo": "Saiba qual máquina parou, que peça falta e qual planta vem agora",
+   "bajada": "Pra quem conserta máquina em fábrica e oficina: visitas, peças, relatórios guardados e recebimentos no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Máquina parada não espera",
+     "texto": "Cada hora pesa na fábrica e ligam enquanto você está em outra."
+    },
+    {
+     "titulo": "Peça encomendada fora",
+     "texto": "Rolamento, correia e retentor vêm de fornecedores diferentes, com prazos diferentes."
+    },
+    {
+     "titulo": "Relatório sumido",
+     "texto": "Foto da falha e laudo ficam em conversa que ninguém acha."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Plantão e visita na fábrica",
+     "texto": "Anote cada intervenção com a máquina e mude se surgir urgência.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca segunda às 8 ver o compressor da fábrica do Hugo",
+      "zymplo": "Marcado: segunda às 8, compressor da fábrica do Hugo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Quem vende cada peça",
+     "texto": "Seus contatos de rolamento, retentor e correia, à mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Rolamentos Delta como fornecedor",
+      "zymplo": "Rolamentos Delta está nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Relatório e foto da falha",
+     "texto": "Mande o arquivo pelo WhatsApp e fica guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a foto do eixo danificado da fábrica do Hugo",
+      "zymplo": "Guardada nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O registrado por fábrica",
+     "texto": "Antes de entrar, pergunte visitas e pagamentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tem da fábrica do Hugo?",
+      "zymplo": "A revisão do compressor de segunda e um pagamento pendente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Peça comprada pra cada conserto",
+     "texto": "Registre o que colocou em cada máquina.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei dois rolamentos e um retentor pro compressor do Hugo",
+      "zymplo": "Compra anotada: rolamentos e retentor, compressor do Hugo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Em breve, manutenção programada",
+     "texto": "Você vai poder planejar revisões periódicas por máquina.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Revisão mensal da prensa da Sandra",
+      "zymplo": "Vai aparecer assim: plano da prensa com a próxima data."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Em breve, a ordem de cada intervenção",
+     "texto": "Você vai poder registrar falha, serviço feito e peças usadas.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ordem da prensa da Sandra: troca de correia",
+      "zymplo": "Vai aparecer assim: ordem com falha, serviço e peças."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Peça na oficina",
+     "texto": "Em breve você vai poder ver o que tem à mão."
+    },
+    {
+     "titulo": "Orçamento do conserto",
+     "texto": "Em breve: montar peças e horas pra fábrica aprovar."
+    },
+    {
+     "titulo": "Respostas às dúvidas",
+     "texto": "Em breve você vai poder responder perguntas comuns dos clientes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula horas de máquina ou manutenção sozinho?",
+     "r": "Não. A manutenção programada está a caminho; hoje você repete visitas na agenda."
+    },
+    {
+     "p": "Serve pro plantão?",
+     "r": "Você anota e recebe aviso. Ele não distribui pessoal."
+    },
+    {
+     "p": "Posso exportar meus dados?",
+     "r": "Pode, pelo app."
+    }
+   ],
+   "cta": "Organizar minhas máquinas no zap"
+  },
+  "en": {
+   "persona": "industrial machine mechanic",
+   "titulo": "Know which machine is down, which part is due and which plant is next",
+   "bajada": "For machinery repair in plants and shops: visits, parts, saved reports and payments on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A stopped machine won't wait",
+     "texto": "Every hour matters to the plant and they call while you're at another."
+    },
+    {
+     "titulo": "Parts ordered elsewhere",
+     "texto": "Bearings, belts and seals come from different suppliers on different timelines."
+    },
+    {
+     "titulo": "Lost reports",
+     "texto": "Fault photos and notes end up in chats nobody can find."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Call-outs and plant visits",
+     "texto": "Add each job with the machine and move it if something urgent comes up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Monday at 8, check the compressor at Hugo's plant",
+      "zymplo": "Added: Monday at 8, compressor at Hugo's plant."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Who sells each part",
+     "texto": "Your bearing, seal and belt contacts close at hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Delta Bearings as a supplier",
+      "zymplo": "Delta Bearings is now among your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Reports and fault photos",
+     "texto": "Send the file on WhatsApp and it's saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the photo of the damaged shaft at Hugo's plant",
+      "zymplo": "Saved in your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What's on record per plant",
+     "texto": "Before walking in, ask about visits and payments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Hugo's plant?",
+      "zymplo": "Monday's compressor check and a pending payment."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Parts bought for each repair",
+     "texto": "Record what went into each machine.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought two bearings and a seal for Hugo's compressor",
+      "zymplo": "Purchase saved: bearings and seal, Hugo's compressor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Coming soon, planned maintenance",
+     "texto": "You'll be able to schedule periodic checks per machine.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monthly check for Sandra's press",
+      "zymplo": "Here's how it will look: the press plan with its next date."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Coming soon, a work order per job",
+     "texto": "You'll be able to record fault, work done and parts used.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Order for Sandra's press: belt change",
+      "zymplo": "Here's how it will look: an order with fault, work and parts."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Parts in the shop",
+     "texto": "Soon you'll be able to see what you have on hand."
+    },
+    {
+     "titulo": "Repair quotes",
+     "texto": "Coming soon: put together parts and hours for the plant to approve."
+    },
+    {
+     "titulo": "Replies to questions",
+     "texto": "Soon you'll be able to answer your clients' common questions."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track machine hours or maintenance on its own?",
+     "r": "No. Planned maintenance is on the way; today you can repeat visits in the calendar."
+    },
+    {
+     "p": "Does it help with on-call?",
+     "r": "You can note things and get reminders. It doesn't assign staff."
+    },
+    {
+     "p": "Can I export my data?",
+     "r": "Yes, from the app."
+    }
+   ],
+   "cta": "Organize my machine jobs on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé qué máquina está parada, qué pieza falta y qué planta sigue",
+  "resuelve": [
+   {
+    "texto": "Anotá cada intervención con la máquina y movela si hay urgencia.",
+    "ejemplo": {
+     "persona": "Anotá el lunes a las 8 revisar el compresor de la planta de Hugo"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá a Rodamientos Delta como proveedor"
+    }
+   },
+   {
+    "texto": "Mandá el archivo por WhatsApp y queda guardado.",
+    "ejemplo": {
+     "persona": "Guardá la foto del eje dañado de la planta de Hugo"
+    }
+   },
+   {
+    "texto": "Preguntá qué visitas y cobros figuran antes de entrar."
+   },
+   {
+    "texto": "Registrá lo que pusiste en cada máquina."
+   },
+   {},
+   {}
+  ],
+  "viene": [
+   {
+    "texto": "Pronto vas a poder ver qué piezas tenés a mano."
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. El mantenimiento programado está en camino; hoy podés repetir visitas en la agenda."
+   },
+   {
+    "r": "Podés anotar y recibir avisos. No asigna personal."
+   },
+   {}
+  ]
+ }
+}

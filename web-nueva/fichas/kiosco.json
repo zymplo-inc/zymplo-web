@@ -1,0 +1,400 @@
+{
+ "id": "kiosco",
+ "textos": {
+  "es": {
+   "persona": "quien atiende un kiosco",
+   "titulo": "Cierra tu kiosco sabiendo qué entró y quién te debe",
+   "bajada": "Para kiosqueros: ventas, fiado y gastos dictados al WhatsApp desde la ventanilla, sin cuaderno ni papelitos.",
+   "dolores": [
+    {
+     "titulo": "Mil ventas chicas",
+     "texto": "Un alfajor, una recarga, unos cigarrillos, y al final del turno la cuenta no cierra."
+    },
+    {
+     "titulo": "El fiado del barrio",
+     "texto": "El chico de la esquina se lleva la merienda y promete traer después."
+    },
+    {
+     "titulo": "Gastos que salen de la caja",
+     "texto": "Pagas al repartidor con lo que hay a mano y esa salida no queda en ningún lado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Ventas al vuelo",
+     "texto": "Dictas lo que cobraste y después lo consultas. No descuenta stock.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí un combo de golosinas a Lucía, pagó",
+      "zymplo": "¿Lo anoto como cobro con el importe que me dijiste?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado sin papelitos",
+     "texto": "Cuánto debe cada uno y cuánto va pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Nico se llevó una gaseosa fiada",
+      "zymplo": "Anotado en la cuenta de Nico."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entra y lo que sale",
+     "texto": "Los gastos también cuentan, y se anotan desde una foto si tienes el comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pagué al repartidor de helados, va la foto",
+      "zymplo": "Anoto la salida a partir de la foto. ¿La pongo como mercadería?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro por Pix o enlace",
+     "texto": "Según tu país y la cuenta conectada: creas el cobro y tú lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme un cobro para la señora Alba",
+      "zymplo": "Lo creo con el importe que me dijiste y te paso el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no se pase el pedido",
+     "texto": "Recordatorios para ti, también repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame pedir cigarrillos los martes",
+      "zymplo": "Hecho. Te aviso cada martes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "También en la app",
+     "texto": "Además del chat, tienes una app para mirar tus datos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Puedo ver mis cuentas en el teléfono?",
+      "zymplo": "Sí. Además del chat hay una app."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: stock",
+     "texto": "Vas a poder saber cuánto queda de cada golosina y bebida."
+    },
+    {
+     "titulo": "En camino: caja",
+     "texto": "Vas a poder abrir y cerrar tu caja por turno."
+    },
+    {
+     "titulo": "En camino: punto de venta",
+     "texto": "Vas a poder cobrar en la ventanilla desde un solo lugar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Descuenta el stock cuando vendo?",
+     "r": "No todavía. El stock está en camino. Hoy quedan anotadas tus ventas."
+    },
+    {
+     "p": "¿Cierra mi caja por turno?",
+     "r": "Todavía no. Está en camino. Puedes pedir el resumen de ingresos y gastos."
+    },
+    {
+     "p": "¿Le avisa al que me debe?",
+     "r": "No. Los recordatorios son para ti."
+    }
+   ],
+   "cta": "Cuidar mi kiosco"
+  },
+  "pt": {
+   "persona": "quem tem um quiosque",
+   "titulo": "Feche o quiosque sabendo o que entrou e quem deve",
+   "bajada": "Pra quem tem quiosque: vendas, fiado e gastos ditados no WhatsApp direto do balcãozinho, sem caderno nem papelzinho.",
+   "dolores": [
+    {
+     "titulo": "Mil vendas miúdas",
+     "texto": "Um doce, uma recarga, um maço, e no fim do turno a conta não fecha."
+    },
+    {
+     "titulo": "O fiado do bairro",
+     "texto": "A molecada leva o lanche e promete pagar depois."
+    },
+    {
+     "titulo": "Gasto que sai do caixa",
+     "texto": "Você paga o entregador com o que tem na mão e isso não fica em lugar nenhum."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Venda na correria",
+     "texto": "Você fala o que recebeu e depois consulta. Não baixa estoque.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi um combo de doces pra Lucia, pagou",
+      "zymplo": "Anoto como recebimento no valor que você disse?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado sem papelzinho",
+     "texto": "Quanto cada um deve e quanto já pagou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que o Nico levou um refri fiado",
+      "zymplo": "Anotado na conta do Nico."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que entra e o que sai",
+     "texto": "Os gastos também contam, e são anotados a partir de uma foto se tiver o comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paguei o entregador de sorvete, vai a foto",
+      "zymplo": "Anoto a saída a partir da foto. Coloco como mercadoria?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por Pix ou link",
+     "texto": "Conforme seu país e conta conectada: você cria a cobrança e compartilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz uma cobrança pra dona Alba",
+      "zymplo": "Crio com o valor que você disse e te passo o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pedido que não passa",
+     "texto": "Lembretes pra você, inclusive repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de pedir cigarro toda terça",
+      "zymplo": "Feito. Aviso você toda terça."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "Também no app",
+     "texto": "Além da conversa, tem um app pra ver seus dados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dá pra ver minhas contas no celular?",
+      "zymplo": "Dá sim. Além da conversa tem um app."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: estoque",
+     "texto": "Você vai poder saber quanto resta de cada doce e bebida."
+    },
+    {
+     "titulo": "Chegando: caixa",
+     "texto": "Você vai poder abrir e fechar o caixa por turno."
+    },
+    {
+     "titulo": "Chegando: ponto de venda",
+     "texto": "Você vai poder cobrar no balcão num lugar só."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Baixa o estoque quando vendo?",
+     "r": "Ainda não. O estoque está a caminho. Hoje ficam anotadas as vendas."
+    },
+    {
+     "p": "Fecha meu caixa por turno?",
+     "r": "Ainda não. Está a caminho. Você pode pedir o resumo de entradas e gastos."
+    },
+    {
+     "p": "Manda lembrete pra quem me deve?",
+     "r": "Não. Os lembretes são pra você."
+    }
+   ],
+   "cta": "Cuidar do meu quiosque"
+  },
+  "en": {
+   "persona": "kiosk owner",
+   "titulo": "Close your kiosk knowing what came in and who owes",
+   "bajada": "For kiosk owners: sales, tabs and expenses spoken into WhatsApp right from the window, no notebook or scraps.",
+   "dolores": [
+    {
+     "titulo": "A thousand tiny sales",
+     "texto": "A candy bar, a top-up, a pack, and at shift end the numbers do not match."
+    },
+    {
+     "titulo": "Neighbourhood tabs",
+     "texto": "Kids grab a snack and promise to bring the money later."
+    },
+    {
+     "titulo": "Cash that walks out",
+     "texto": "You pay the delivery guy with what is at hand and it is recorded nowhere."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Sales on the fly",
+     "texto": "Say what you were paid and look it up later. It does not deduct stock.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sold a candy bundle to Lucia, she paid",
+      "zymplo": "Shall I record it with the amount you told me?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Tabs without scraps",
+     "texto": "What each owes and how much they have paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Nico took a soda on tab",
+      "zymplo": "Added to Nico's tab."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and out",
+     "texto": "Expenses count too, and can be logged from a photo if you have the receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paid the ice cream delivery, here is the photo",
+      "zymplo": "Logging the expense from the photo. File it as goods?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pix or payment links",
+     "texto": "By country and connected account: you create the charge and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a charge for Alba",
+      "zymplo": "I will create it with the amount you told me and send you the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Never miss a restock",
+     "texto": "Reminders for you, repeating too.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to order cigarettes on Tuesdays",
+      "zymplo": "Done. I will alert you every Tuesday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "There is an app too",
+     "texto": "Besides the chat, an app lets you see your data.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Can I see my accounts on my phone?",
+      "zymplo": "Yes. Besides the chat there is an app."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: stock",
+     "texto": "You will know how much of each snack and drink is left."
+    },
+    {
+     "titulo": "Coming: cash drawer",
+     "texto": "You will be able to open and close it per shift."
+    },
+    {
+     "titulo": "Coming: point of sale",
+     "texto": "You will be able to charge at the window from one place."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it deduct stock when I sell?",
+     "r": "Not yet. Stock is on the way. Today your sales are logged."
+    },
+    {
+     "p": "Does it close my drawer by shift?",
+     "r": "Not yet. It is on the way. You can ask for the income and expense summary."
+    },
+    {
+     "p": "Does it remind people who owe me?",
+     "r": "No. Reminders are for you."
+    }
+   ],
+   "cta": "Look after my kiosk"
+  }
+ },
+ "voseo": {
+  "titulo": "Cerrá tu kiosco sabiendo qué entró y quién te debe",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Pagás al repartidor con lo que hay a mano y esa salida no queda en ningún lado."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Dictás lo que cobraste y después lo consultás. No descuenta stock."
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que Nico se llevó una gaseosa fiada"
+    }
+   },
+   {
+    "texto": "Los gastos también cuentan, con foto si tenés el comprobante."
+   },
+   {
+    "texto": "Según tu país y la cuenta conectada: creás el cobro y vos lo compartís.",
+    "ejemplo": {
+     "persona": "Haceme un cobro para la señora Alba"
+    }
+   },
+   {
+    "texto": "Recordatorios para vos, también repetidos.",
+    "ejemplo": {
+     "persona": "Recordame pedir cigarrillos los martes"
+    }
+   },
+   {
+    "texto": "Además del chat, tenés una app para mirar tus datos."
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Todavía no. Está en camino. Podés pedir el resumen de ingresos y gastos."
+   },
+   {
+    "r": "No. Los recordatorios son para vos."
+   }
+  ]
+ }
+}

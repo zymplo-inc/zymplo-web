@@ -1,0 +1,398 @@
+{
+ "id": "iluminacion-y-lamparas",
+ "textos": {
+  "es": {
+   "persona": "quien vende iluminación",
+   "titulo": "Que la obra no se enfríe entre la pregunta y la venta",
+   "bajada": "Para tu local de iluminación: clientes, visitas, cobros y recibos ordenados desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El presupuesto que tardó en salir",
+     "texto": "El arquitecto pidió precios de varias luminarias, tardaste en armarlo y compró en otro lado."
+    },
+    {
+     "titulo": "Visitas a obra que se olvidan",
+     "texto": "Quedaste en pasar a ver dónde van los colgantes y el día se te llenó."
+    },
+    {
+     "titulo": "Señas de lámparas a medida",
+     "texto": "Encargaste una pieza especial y no queda claro cuánto dejó el cliente."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuestos rápidos",
+     "texto": "En camino: vas a poder armarlos desde el chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el presupuesto de los colgantes para Inés",
+      "zymplo": "Así se vería: presupuesto de Inés con los colgantes, para revisar antes de enviarlo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes y arquitectos",
+     "texto": "Ficha de cada uno con sus cobros y trabajos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Inés, arquitecta, obra del centro",
+      "zymplo": "Ficha de Inés creada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas e instalaciones",
+     "texto": "Zymplo te recuerda a ti cada cita.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame la visita a la casa de Raúl el miércoles",
+      "zymplo": "Agendada para el miércoles. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo de cada seña",
+     "texto": "Para compartir por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el recibo de la seña de Raúl",
+      "zymplo": "Recibo listo para compartir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro a distancia",
+     "texto": "Crea un cobro por Pix o enlace según tu país y la cuenta conectada, y compártelo tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el cobro del saldo de Inés",
+      "zymplo": "Cobro creado con el importe que me dijiste. Compártelo con Inés."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Cómo va el local",
+     "texto": "Resumen de ingresos y gastos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame el mes",
+      "zymplo": "Aquí va tu resumen del mes."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock",
+     "texto": "Vas a poder ver qué modelos y repuestos quedan."
+    },
+    {
+     "titulo": "Catálogo en internet",
+     "texto": "Vas a poder compartir tus lámparas en una página."
+    },
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "Vas a poder recibir pedidos por internet."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Ya arma presupuestos?",
+     "r": "Todavía no. Está en camino. Hoy sí hace recibos de los cobros."
+    },
+    {
+     "p": "¿Le escribe al cliente para confirmar la visita?",
+     "r": "No. Te recuerda a ti."
+    },
+    {
+     "p": "¿Sirve para ventas con instalación?",
+     "r": "Sí, para agendar la fecha, guardar el cliente y anotar lo cobrado."
+    }
+   ],
+   "cta": "Iluminar mis cuentas"
+  },
+  "pt": {
+   "persona": "quem vende iluminação",
+   "titulo": "Que a obra não esfrie entre a consulta e a venda",
+   "bajada": "Pra sua loja de iluminação: clientes, visitas, cobranças e recibos em ordem pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O orçamento que demorou",
+     "texto": "O arquiteto pediu preço de várias luminárias, você demorou e ele comprou em outro lugar."
+    },
+    {
+     "titulo": "Visita na obra esquecida",
+     "texto": "Ficou de passar pra ver onde vão os pendentes e o dia lotou."
+    },
+    {
+     "titulo": "Sinal de peça sob medida",
+     "texto": "Você encomendou uma peça especial e não ficou claro quanto o cliente deixou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamentos rápidos",
+     "texto": "Chegando: você vai poder montar pelo chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o orçamento dos pendentes pra Inês",
+      "zymplo": "Seria assim: orçamento da Inês com os pendentes, pra conferir antes de mandar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes e arquitetos",
+     "texto": "Ficha de cada um com cobranças e serviços.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cadastra a Inês, arquiteta, obra do centro",
+      "zymplo": "Ficha da Inês criada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas e instalações",
+     "texto": "O Zymplo lembra você de cada compromisso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda a visita na casa do Raul na quarta",
+      "zymplo": "Agendada pra quarta. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo de cada sinal",
+     "texto": "Pra compartilhar por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo do sinal do Raul",
+      "zymplo": "Recibo pronto pra compartilhar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança à distância",
+     "texto": "Gera Pix ou link conforme seu país e a conta conectada, e você manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a cobrança do saldo da Inês",
+      "zymplo": "Cobrança criada com o valor que você disse. Manda pra Inês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Como vai a loja",
+     "texto": "Resumo de entradas e gastos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra o mês",
+      "zymplo": "Aqui está seu resumo do mês."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque",
+     "texto": "Você vai poder ver quais modelos e peças sobraram."
+    },
+    {
+     "titulo": "Catálogo na internet",
+     "texto": "Você vai poder compartilhar suas luminárias numa página."
+    },
+    {
+     "titulo": "Pedidos on-line",
+     "texto": "Você vai poder receber pedidos pela internet."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Já faz orçamento?",
+     "r": "Ainda não. Está chegando. Hoje ele faz o recibo dos pagamentos."
+    },
+    {
+     "p": "Ele confirma a visita com o cliente?",
+     "r": "Não. Ele lembra você."
+    },
+    {
+     "p": "Serve pra venda com instalação?",
+     "r": "Serve pra agendar a data, guardar o cliente e anotar o recebido."
+    }
+   ],
+   "cta": "Iluminar minhas contas"
+  },
+  "en": {
+   "persona": "someone who sells lighting",
+   "titulo": "Don't let the job go cold between the question and the sale",
+   "bajada": "For your lighting store: clients, site visits, charges and receipts kept in order from WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The quote that took too long",
+     "texto": "The architect asked for prices on several fixtures, you were slow and they bought elsewhere."
+    },
+    {
+     "titulo": "Forgotten site visits",
+     "texto": "You agreed to see where the pendants go and the day filled up."
+    },
+    {
+     "titulo": "Deposits on custom lamps",
+     "texto": "You ordered a special piece and it's unclear how much the client left."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Fast quotes",
+     "texto": "Coming soon: you'll be able to build them from the chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put together the pendant quote for Ines",
+      "zymplo": "This is how it would look: Ines's quote with the pendants, to check before sending."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clients and architects",
+     "texto": "A card for each with payments and jobs.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Ines, architect, downtown project",
+      "zymplo": "Ines's card is created."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visits and installs",
+     "texto": "Zymplo reminds you of every appointment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule the visit to Raul's house Wednesday",
+      "zymplo": "Set for Wednesday. I'll remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "A receipt per deposit",
+     "texto": "Share it by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a receipt for Raul's deposit",
+      "zymplo": "Receipt ready to share."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Remote charges",
+     "texto": "Create a Pix or payment link, depending on your country and connected account, and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up the balance charge for Ines",
+      "zymplo": "Charge created with the amount you told me. Share it with Ines."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "How the store is doing",
+     "texto": "Income and expense summary.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me the month",
+      "zymplo": "Here's your monthly summary."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock",
+     "texto": "You'll be able to see which models and parts are left."
+    },
+    {
+     "titulo": "Online catalog",
+     "texto": "You'll be able to share your lamps on a page."
+    },
+    {
+     "titulo": "Online orders",
+     "texto": "You'll be able to take orders online."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can it make quotes already?",
+     "r": "Not yet. It's on the way. Today it makes payment receipts."
+    },
+    {
+     "p": "Does it confirm the visit with the client?",
+     "r": "No. It reminds you."
+    },
+    {
+     "p": "Does it suit sales with installation?",
+     "r": "Yes, to schedule the date, keep the client and note what's paid."
+    }
+   ],
+   "cta": "Light up my accounts"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Armá el presupuesto de los colgantes para Inés"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá a Inés, arquitecta, obra del centro"
+    }
+   },
+   {
+    "texto": "Zymplo te recuerda a vos cada cita.",
+    "ejemplo": {
+     "persona": "Agendame la visita a la casa de Raúl el miércoles"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé el recibo de la seña de Raúl"
+    }
+   },
+   {
+    "texto": "Creá un cobro por Pix o enlace según tu país y la cuenta conectada, y compartilo vos.",
+    "ejemplo": {
+     "persona": "Armá el cobro del saldo de Inés",
+     "zymplo": "Cobro creado con el importe que me dijiste. Compartilo con Inés."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame el mes"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "p": "¿Le escribí al cliente para confirmar la visita?",
+    "r": "No. Te recuerda a vos."
+   },
+   {}
+  ]
+ }
+}

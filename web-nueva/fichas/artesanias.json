@@ -1,0 +1,473 @@
+{
+ "id": "artesanias",
+ "textos": {
+  "es": {
+   "persona": "artesana o artesano",
+   "titulo": "Encargos, materiales y ventas de tu taller claros",
+   "bajada": "Para quien hace cosas con las manos: lo que te encargaron, lo que gastaste en material y lo que vendiste en la feria.",
+   "dolores": [
+    {
+     "titulo": "El encargo sin fecha",
+     "texto": "Te piden recuerdos para un bautismo por audio y olvidas cuándo eran."
+    },
+    {
+     "titulo": "Material sin costo",
+     "texto": "Hilo, barro, madera: compras de a poco y no sabes cuánto te cuesta cada pieza."
+    },
+    {
+     "titulo": "Ventas de feria al aire",
+     "texto": "Vendes todo el sábado y el lunes no recuerdas qué salió."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Ventas de la feria",
+     "texto": "Anota lo vendido como ingreso, pieza por pieza o al cierre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí tres mates tallados en la feria.",
+      "zymplo": "Anoto la venta como ingreso: tres mates tallados. ¿Confirmas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Encargos en curso",
+     "texto": "Cada pedido es una tarea que puedes cambiar o borrar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: terminar los souvenirs de Paz para el sábado.",
+      "zymplo": "Tarea anotada: souvenirs de Paz."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Materia prima",
+     "texto": "Registra cuero, lana o pintura apenas compras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré cuero y tinta para los llaveros.",
+      "zymplo": "Compra registrada: cuero y tinta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Encargos con saldo",
+     "texto": "Sabe quién dejó seña y falta completar al retirar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe de los encargos?",
+      "zymplo": "Pendiente: Paz, saldo de los souvenirs."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Compradores que vuelven",
+     "texto": "Guarda a quienes te encargan seguido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a la tienda de Inés como cliente.",
+      "zymplo": "La tienda de Inés está en tus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes del taller",
+     "texto": "En la app, lo que entró y lo que gastaste, para ver qué conviene.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerré el mes?",
+      "zymplo": "En la app tienes el resumen de entradas y salidas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tienda_online",
+     "titulo": "Tu vidriera en línea",
+     "texto": "Pronto vas a poder vender tus piezas desde un enlace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero mostrar y vender mis bolsos.",
+      "zymplo": "Así se verá: fotos, detalle y pedido desde tu página."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Piezas listas",
+     "texto": "En camino: saber cuántas tienes para la próxima feria.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántas velas me quedan?",
+      "zymplo": "Pronto vas a poder consultarlo desde acá."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Encargos por formulario",
+     "texto": "Pronto tus clientes podrán pedir colores y medidas."
+    },
+    {
+     "titulo": "Catálogo para mandar",
+     "texto": "En camino: un enlace con tus colecciones."
+    },
+    {
+     "titulo": "Costo por pieza",
+     "texto": "Más adelante vas a poder anotar qué material lleva cada una."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula el costo de cada pieza?",
+     "r": "Todavía no. Hoy registra tus compras y tus ventas."
+    },
+    {
+     "p": "¿Sirve en la feria con poca señal?",
+     "r": "Anota cuando tengas señal; los mensajes de WhatsApp salen después."
+    },
+    {
+     "p": "¿Tengo que armar una lista de productos antes?",
+     "r": "No, empiezas contando tu primera venta o compra."
+    }
+   ],
+   "cta": "Ordenar mi taller"
+  },
+  "pt": {
+   "persona": "artesã ou artesão",
+   "titulo": "Encomendas, material e vendas do seu ateliê claros",
+   "bajada": "Pra quem faz coisa com as mãos: o que encomendaram, o que foi em material e o que vendeu na feira.",
+   "dolores": [
+    {
+     "titulo": "Encomenda sem data",
+     "texto": "Pedem lembrancinhas de batizado por áudio e você esquece pra quando era."
+    },
+    {
+     "titulo": "Material sem custo",
+     "texto": "Linha, argila, madeira: você compra aos poucos e não sabe quanto sai cada peça."
+    },
+    {
+     "titulo": "Venda de feira no ar",
+     "texto": "Vende o sábado inteiro e na segunda não lembra o que saiu."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Vendas na feira",
+     "texto": "Anote o que vendeu como entrada, peça a peça ou no fim do dia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi três cuias entalhadas na feira.",
+      "zymplo": "Anoto a venda como entrada: três cuias entalhadas. Confirma?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Encomendas na bancada",
+     "texto": "Cada pedido vira tarefa que você muda ou apaga.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: terminar as lembrancinhas da Paz pra sábado.",
+      "zymplo": "Tarefa anotada: lembrancinhas da Paz."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Matéria-prima",
+     "texto": "Registre couro, lã ou tinta assim que comprar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei couro e tinta pros chaveiros.",
+      "zymplo": "Compra registrada: couro e tinta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Encomenda com restante",
+     "texto": "Saiba quem deu sinal e falta acertar na retirada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá devendo encomenda?",
+      "zymplo": "Pendente: Paz, restante das lembrancinhas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Quem compra de novo",
+     "texto": "Guarde quem encomenda com frequência.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a loja da Inês como cliente.",
+      "zymplo": "A loja da Inês está nos seus clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês do ateliê",
+     "texto": "No app, o que entrou e o que gastou, pra ver o que compensa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como fechei o mês?",
+      "zymplo": "No app você vê o resumo de entradas e saídas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tienda_online",
+     "titulo": "Sua vitrine na internet",
+     "texto": "Em breve vai dar pra vender as peças por um link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero mostrar e vender minhas bolsas.",
+      "zymplo": "Vai ficar assim: fotos, descrição e pedido pela sua página."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Peças prontas",
+     "texto": "Vem aí: saber quantas tem pra próxima feira.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantas velas sobraram?",
+      "zymplo": "Em breve você consulta por aqui."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Encomenda por formulário",
+     "texto": "Em breve vão poder pedir cor e medida."
+    },
+    {
+     "titulo": "Catálogo pra enviar",
+     "texto": "Vem aí: um link com suas coleções."
+    },
+    {
+     "titulo": "Custo por peça",
+     "texto": "Mais pra frente você anota o material de cada uma."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele calcula o custo de cada peça?",
+     "r": "Ainda não. Hoje registra suas compras e suas vendas."
+    },
+    {
+     "p": "E na feira com sinal fraco?",
+     "r": "Anote quando o sinal voltar; a mensagem sai depois."
+    },
+    {
+     "p": "Preciso cadastrar os produtos antes?",
+     "r": "Não, comece contando a primeira venda ou compra."
+    }
+   ],
+   "cta": "Organizar meu ateliê"
+  },
+  "en": {
+   "persona": "craft maker",
+   "titulo": "Orders, materials and sales from your workshop",
+   "bajada": "For people who make things by hand: what was commissioned, what materials cost and what sold at the market.",
+   "dolores": [
+    {
+     "titulo": "Orders with no date",
+     "texto": "Someone asks for christening favours by voice note and you forget when."
+    },
+    {
+     "titulo": "Materials with no cost",
+     "texto": "Yarn, clay, wood: bought bit by bit, so you can't tell what a piece costs."
+    },
+    {
+     "titulo": "Market sales in thin air",
+     "texto": "You sell all Saturday and by Monday can't recall what went."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Market sales",
+     "texto": "Record what sold as income, piece by piece or at closing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sold three carved gourd cups at the market.",
+      "zymplo": "Recording the sale as income: three carved cups. Confirm?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Orders on the bench",
+     "texto": "Each commission is a task you can change or delete.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: finish Peace's party favours by Saturday.",
+      "zymplo": "Task added: Peace's favours."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Raw materials",
+     "texto": "Log leather, wool or paint as you buy.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought leather and dye for the keyrings.",
+      "zymplo": "Purchase logged: leather and dye."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Orders with a balance",
+     "texto": "Know who paid a deposit and owes the rest at pickup.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes on orders?",
+      "zymplo": "Pending: Peace, favours balance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Returning buyers",
+     "texto": "Keep those who order often.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Ines's shop as a client.",
+      "zymplo": "Ines's shop is in your clients."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The workshop month",
+     "texto": "In the app, income and spending to see what's worth making.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did the month end?",
+      "zymplo": "The app shows your income and costs."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tienda_online",
+     "titulo": "An online shopfront",
+     "texto": "Soon you'll be able to sell pieces from a link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want to show and sell my bags.",
+      "zymplo": "This is how it will look: photos, details and orders on your page."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Finished stock",
+     "texto": "Coming soon: know how many you have for the next fair.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many candles are left?",
+      "zymplo": "Soon you'll check that here."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Custom order form",
+     "texto": "Soon buyers will be able to pick colours and sizes."
+    },
+    {
+     "titulo": "A catalogue to share",
+     "texto": "Coming soon: a link with your collections."
+    },
+    {
+     "titulo": "Cost per piece",
+     "texto": "Later you'll note what goes into each item."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work out the cost of each piece?",
+     "r": "Not yet. Today it records your purchases and sales."
+    },
+    {
+     "p": "What if signal is weak at the market?",
+     "r": "Note it when the signal returns; the message goes then."
+    },
+    {
+     "p": "Do I need a product list first?",
+     "r": "No, just tell it your first sale or purchase."
+    }
+   ],
+   "cta": "Organise my workshop"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Te piden recuerdos para un bautismo por audio y olvidás cuándo eran."
+   },
+   {
+    "texto": "Hilo, barro, madera: compras de a poco y no sabés cuánto te cuesta cada pieza."
+   },
+   {
+    "texto": "Vendés todo el sábado y el lunes no recordás qué salió."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá lo vendido como ingreso, pieza por pieza o al cierre.",
+    "ejemplo": {
+     "zymplo": "Anoto la venta como ingreso: tres mates tallados. ¿Confirmás?"
+    }
+   },
+   {
+    "texto": "Cada pedido es una tarea que podés cambiar o borrar."
+   },
+   {
+    "texto": "Registrá cuero, lana o pintura apenas comprás."
+   },
+   {
+    "texto": "Sabé quién dejó seña y falta completar al retirar."
+   },
+   {
+    "texto": "Guardá a quienes te encargan seguido.",
+    "ejemplo": {
+     "persona": "Guardá a la tienda de Inés como cliente."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "En la app tenés el resumen de entradas y salidas."
+    }
+   },
+   {},
+   {
+    "texto": "En camino: saber cuántas tenés para la próxima feria."
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Anotá cuando tengas señal; los mensajes de WhatsApp salen después."
+   },
+   {
+    "r": "No, empezás contando tu primera venta o compra."
+   }
+  ]
+ }
+}

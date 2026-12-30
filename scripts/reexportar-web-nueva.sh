@@ -24,8 +24,11 @@ fi
 )
 }
 exportar ""
+# Las fichas por rubro no salen de la fuente: se guardan y vuelven.
+[ ! -d "$RAIZ/web-nueva/fichas" ] || mv "$RAIZ/web-nueva/fichas" "$COPIA/fichas-guardadas"
 rm -rf "$RAIZ/web-nueva"
 cp -R "$COPIA/out" "$RAIZ/web-nueva"
+[ ! -d "$COPIA/fichas-guardadas" ] || mv "$COPIA/fichas-guardadas" "$RAIZ/web-nueva/fichas"
 rm -rf "$COPIA"
 # De la de voseo sólo entran su es/ y los archivos de _next/ que la común no trae. La copia temporal queda en $COPIA.
 exportar vos

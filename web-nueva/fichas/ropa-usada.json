@@ -1,0 +1,385 @@
+{
+ "id": "ropa-usada",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una tienda de ropa usada",
+   "titulo": "Sabe qué prenda es de quién y cuánto te dejó el mes",
+   "bajada": "Para tu tienda de ropa usada: lo que compras, lo que vendes, fiados y cobros por WhatsApp, sin cuaderno.",
+   "dolores": [
+    {
+     "titulo": "La ropa de consignación que se mezcla",
+     "texto": "Se vendió una campera y no recuerdas si era tuya o de la señora que la dejó."
+    },
+    {
+     "titulo": "Compras fardos y no sabes si ganaste",
+     "texto": "Pagas un lote, vendes de a una prenda y nunca haces la cuenta completa."
+    },
+    {
+     "titulo": "Prendas apartadas que no vuelven",
+     "texto": "Te piden por mensaje que la guardes, pasan los días y nadie pasa ni paga."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Lo que te cuesta cada lote",
+     "texto": "Anota el fardo o la bolsa que compraste, por mensaje o desde la foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota el fardo de camperas que traje hoy",
+      "zymplo": "Lo dejo como compra. ¿Cuál fue el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Cada venta registrada",
+     "texto": "Cuenta lo que salió y mira después las ventas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí un vestido floreado a Sofía",
+      "zymplo": "Anoto la venta a Sofía. ¿Qué importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "consignacion",
+     "titulo": "Consignación ordenada",
+     "texto": "En camino: vas a poder marcar de quién es cada prenda y qué le toca.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Esta campera es de Norma, en consignación",
+      "zymplo": "Así se vería: campera de Norma, a la venta. Cuando salga, te muestro lo suyo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado con nombre",
+     "texto": "Quién quedó debiendo y lo que va pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Julieta llevó dos blusas y paga el sábado",
+      "zymplo": "Anoto la deuda de Julieta. ¿Cuál es el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro antes de guardar",
+     "texto": "Crea un cobro por Pix o enlace según tu país y la cuenta conectada, y compártelo tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el cobro del vestido que aparta Brenda",
+      "zymplo": "Listo, con el importe que me dijiste. Compártelo con Brenda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Qué queda colgado",
+     "texto": "En camino: vas a poder preguntar qué prendas siguen sin venderse.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Qué tengo de invierno",
+      "zymplo": "Así se vería: te muestro las camperas y buzos que siguen a la venta."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Tienda en internet",
+     "texto": "Vas a poder mostrar tus prendas en línea."
+    },
+    {
+     "titulo": "Etiquetas",
+     "texto": "Vas a poder etiquetar cada prenda para no confundirlas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Separa lo de consignación hoy?",
+     "r": "Todavía no. Está en camino. Hoy puedes anotar ventas, compras y deudas."
+    },
+    {
+     "p": "¿Necesito una computadora?",
+     "r": "No. Se usa por WhatsApp y también hay app."
+    },
+    {
+     "p": "¿Le recuerda a la clienta que pase a buscar?",
+     "r": "No. Te puede recordar a ti para que le escribas."
+    }
+   ],
+   "cta": "Ordenar mi local"
+  },
+  "pt": {
+   "persona": "quem tem um brechó",
+   "titulo": "Saiba de quem é cada peça e quanto o mês deixou",
+   "bajada": "Pro seu brechó: o que você compra, o que vende, fiado e cobrança pelo WhatsApp, sem caderno.",
+   "dolores": [
+    {
+     "titulo": "A peça consignada que se mistura",
+     "texto": "Vendeu uma jaqueta e você não lembra se era sua ou da moça que deixou."
+    },
+    {
+     "titulo": "Compra fardo e não sabe se lucrou",
+     "texto": "Paga um lote, vende de peça em peça e nunca fecha a conta."
+    },
+    {
+     "titulo": "Peça separada que ninguém busca",
+     "texto": "Pedem por mensagem pra guardar, passam os dias e nada de pagar nem buscar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Quanto custou cada lote",
+     "texto": "Anote o fardo ou a sacola que comprou, por mensagem ou foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o fardo de jaquetas que trouxe hoje",
+      "zymplo": "Deixo como compra. Qual foi o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Cada venda registrada",
+     "texto": "Conta o que saiu e consulta as vendas depois.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi um vestido florido pra Sofia",
+      "zymplo": "Anoto a venda pra Sofia. Qual valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "consignacion",
+     "titulo": "Consignação em ordem",
+     "texto": "Chegando: você vai poder marcar de quem é cada peça e a parte dela.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Essa jaqueta é da Neusa, em consignação",
+      "zymplo": "Seria assim: jaqueta da Neusa, à venda. Quando sair, te mostro a parte dela."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Fiado com nome",
+     "texto": "Quem ficou devendo e o que vai pagando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Juliana levou duas blusas e paga sábado",
+      "zymplo": "Anoto a dívida da Juliana. Qual é o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar antes de guardar",
+     "texto": "Gera Pix ou link conforme seu país e a conta conectada, e você manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a cobrança do vestido que a Brenda separou",
+      "zymplo": "Pronto, com o valor que você disse. Manda pra Brenda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "O que ainda está na arara",
+     "texto": "Chegando: você vai poder perguntar quais peças não saíram.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "O que tenho de inverno",
+      "zymplo": "Seria assim: te mostro as jaquetas e moletons que seguem à venda."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Loja na internet",
+     "texto": "Você vai poder mostrar suas peças on-line."
+    },
+    {
+     "titulo": "Etiquetas",
+     "texto": "Você vai poder etiquetar cada peça pra não confundir."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Hoje já separa consignação?",
+     "r": "Ainda não. Está chegando. Hoje dá pra anotar vendas, compras e dívidas."
+    },
+    {
+     "p": "Preciso de computador?",
+     "r": "Não. É pelo WhatsApp e também tem app."
+    },
+    {
+     "p": "Ele lembra a cliente de buscar?",
+     "r": "Não. Ele pode lembrar você pra falar com ela."
+    }
+   ],
+   "cta": "Organizar meu brechó"
+  },
+  "en": {
+   "persona": "someone who runs a thrift store",
+   "titulo": "Know whose each piece is and what the month left you",
+   "bajada": "For your thrift store: what you buy, what you sell, tabs and charges over WhatsApp, no notebook needed.",
+   "dolores": [
+    {
+     "titulo": "Consignment pieces that get mixed up",
+     "texto": "A jacket sold and you can't recall if it was yours or the lady's who dropped it off."
+    },
+    {
+     "titulo": "You buy bales and can't tell if you won",
+     "texto": "You pay for a lot, sell one piece at a time, and never do the full math."
+    },
+    {
+     "titulo": "Held items that never leave",
+     "texto": "Someone asks you to keep it, days go by, and nobody pays or picks it up."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "What each lot cost",
+     "texto": "Note the bale or bag you bought, by message or a photo of the slip.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note the jacket bale I brought in today",
+      "zymplo": "I'll record it as a purchase. What was the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Every sale recorded",
+     "texto": "Say what left and check your sales later.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I sold a floral dress to Sophie",
+      "zymplo": "Noting the sale to Sophie. What amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "consignacion",
+     "titulo": "Consignment in order",
+     "texto": "Coming soon: you'll be able to mark whose each piece is and their share.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "This jacket is Norma's, on consignment",
+      "zymplo": "This is how it would look: Norma's jacket, on sale. When it sells, I show her share."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Tabs with names",
+     "texto": "Who owes and what they're paying back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Julie took two blouses and pays Saturday",
+      "zymplo": "Adding Julie's debt. What's the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Charge before holding",
+     "texto": "Create a Pix or payment link, depending on your country and connected account, and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up the charge for the dress Brenda is holding",
+      "zymplo": "Done, with the amount you told me. Share it with Brenda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "What's still on the rack",
+     "texto": "Coming soon: you'll be able to ask which pieces haven't sold.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "What winter stuff do I have",
+      "zymplo": "This is how it would look: I list the jackets and hoodies still for sale."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online shop",
+     "texto": "You'll be able to show your pieces online."
+    },
+    {
+     "titulo": "Labels",
+     "texto": "You'll be able to tag each piece so they don't get mixed."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it separate consignment today?",
+     "r": "Not yet. It's on the way. Today you can note sales, purchases and debts."
+    },
+    {
+     "p": "Do I need a computer?",
+     "r": "No. It works on WhatsApp and there's an app too."
+    },
+    {
+     "p": "Does it remind the shopper to pick up?",
+     "r": "No. It can remind you to message them."
+    }
+   ],
+   "cta": "Organize my shop"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé qué prenda es de quién y cuánto te dejó el mes",
+  "bajada": "Para tu tienda de ropa usada: lo que comprás, lo que vendés, fiados y cobros por WhatsApp, sin cuaderno.",
+  "dolores": [
+   {
+    "texto": "Se vendió una campera y no recordás si era tuya o de la señora que la dejó."
+   },
+   {
+    "titulo": "Comprás fardos y no sabés si ganaste",
+    "texto": "Pagás un lote, vendés de a una prenda y nunca hacés la cuenta completa."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá el fardo o la bolsa que compraste, por mensaje o desde la foto del comprobante.",
+    "ejemplo": {
+     "persona": "Anotá el fardo de camperas que traje hoy"
+    }
+   },
+   {
+    "texto": "Contá lo que salió y mirá después las ventas."
+   },
+   {},
+   {},
+   {
+    "texto": "Creá un cobro por Pix o enlace según tu país y la cuenta conectada, y compartilo vos.",
+    "ejemplo": {
+     "persona": "Armá el cobro del vestido que aparta Brenda",
+     "zymplo": "Listo, con el importe que me dijiste. Compartilo con Brenda."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Está en camino. Hoy podés anotar ventas, compras y deudas."
+   },
+   {},
+   {
+    "r": "No. Te puede recordar a vos para que le escribas."
+   }
+  ]
+ }
+}

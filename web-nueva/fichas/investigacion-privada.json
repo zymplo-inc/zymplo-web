@@ -1,0 +1,453 @@
+{
+ "id": "investigacion-privada",
+ "textos": {
+  "es": {
+   "persona": "investigador privado",
+   "titulo": "Tú sigues el caso. Las cuentas quedan anotadas.",
+   "bajada": "Citas, clientes, gastos de cada encargo y saldos pendientes, anotados por WhatsApp con texto o audio.",
+   "dolores": [
+    {
+     "titulo": "Gastos de calle que se pierden",
+     "texto": "Combustible, estacionamiento, copias. Si no anotas en el momento, al cerrar el caso ya no recuerdas."
+    },
+    {
+     "titulo": "El saldo después del informe",
+     "texto": "Cobraste el anticipo, entregaste el informe y el resto queda flotando."
+    },
+    {
+     "titulo": "Citas en horas raras",
+     "texto": "Una reunión con el cliente, una guardia temprano, una entrega. Todo en la cabeza cansa."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Guardias y reuniones con aviso",
+     "texto": "Anota la cita o la salida con día y hora. Te avisa antes y puedes preguntar qué tienes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota reunión con Laura el jueves a las diez",
+      "zymplo": "Anotado para el jueves a las diez. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente con sus datos",
+     "texto": "Guarda quién te encargó qué y búscalo desde el chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Marcos, encargo de localización",
+      "zymplo": "Listo, Marcos quedó guardado con esa nota."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "El gasto del encargo, al momento",
+     "texto": "Registra combustible, peajes o copias apenas pagas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gasté en combustible para el caso de Laura",
+      "zymplo": "¿Quieres que lo anote como gasto de hoy con esa referencia?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién debe el resto",
+     "texto": "Mira qué está pendiente o vencido y marca lo que ya entró.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe?",
+      "zymplo": "Laura y Marcos tienen saldo pendiente. ¿Quieres ver el detalle?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo del anticipo",
+     "texto": "Pide el recibo y se le manda al cliente por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el recibo del anticipo de Marcos y mándaselo",
+      "zymplo": "Recibo armado. ¿Se lo mando por WhatsApp o por correo?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato firmado del encargo",
+     "texto": "Estamos preparando la firma de contratos, para dejar el encargo por escrito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero que Laura firme el contrato",
+      "zymplo": "La firma de contratos está en camino. Por ahora puedo recordarte pedírsela."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto del caso en PDF",
+     "texto": "En camino: armar el presupuesto de una investigación y enviarlo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma un presupuesto para un caso nuevo",
+      "zymplo": "Eso está en camino. Por ahora puedo anotar al cliente y la tarea."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Respuestas a quien consulta",
+     "texto": "En camino: un asistente que reciba las primeras consultas de tus interesados."
+    },
+    {
+     "titulo": "Conexión con otras herramientas",
+     "texto": "Estamos preparando más conexiones con lo que ya usas."
+    },
+    {
+     "titulo": "Opiniones de tus clientes",
+     "texto": "En camino: pedir y reunir opiniones al cerrar un encargo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo busca personas o datos?",
+     "r": "No. Te ayuda con la agenda, los clientes y la plata de tu trabajo. La investigación la haces tú."
+    },
+    {
+     "p": "¿Guarda las fotos y pruebas del caso?",
+     "r": "No. Guarda tus pruebas como ya lo haces. Aquí van citas, cobros y gastos."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y anotas tu próxima cita."
+    }
+   ],
+   "cta": "Escribe por WhatsApp y anota tu próxima cita"
+  },
+  "pt": {
+   "persona": "detetive particular",
+   "titulo": "Você cuida do caso. As contas ficam anotadas.",
+   "bajada": "Encontros, clientes, gastos de cada serviço e valores em aberto, anotados no WhatsApp por texto ou áudio.",
+   "dolores": [
+    {
+     "titulo": "Gasto de rua que some",
+     "texto": "Combustível, estacionamento, cópia. Se não anota na hora, no fim do caso já esqueceu."
+    },
+    {
+     "titulo": "O saldo depois do relatório",
+     "texto": "Recebeu a entrada, entregou o relatório e o restante fica no ar."
+    },
+    {
+     "titulo": "Compromisso em horário estranho",
+     "texto": "Reunião com cliente, campana cedo, entrega. Guardar tudo de cabeça cansa."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Campanas e reuniões com aviso",
+     "texto": "Anote o compromisso com dia e hora. Você recebe o aviso antes e pode perguntar o que tem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota reunião com Laura quinta às dez",
+      "zymplo": "Anotado para quinta às dez. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente com seus dados",
+     "texto": "Guarde quem contratou o quê e ache pela conversa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Marcos, serviço de localização",
+      "zymplo": "Pronto, Marcos salvo com essa observação."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O gasto do serviço na hora",
+     "texto": "Registre combustível, pedágio ou cópia assim que pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gastei em combustível no caso da Laura",
+      "zymplo": "Quer que eu anote como gasto de hoje com essa referência?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem deve o restante",
+     "texto": "Veja o que está pendente ou vencido e marque o que já entrou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem está me devendo?",
+      "zymplo": "Laura e Marcos têm valor em aberto. Quer ver o detalhe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Recibo da entrada",
+     "texto": "Peça o recibo e ele vai para o cliente por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo da entrada do Marcos e manda",
+      "zymplo": "Recibo pronto. Mando por WhatsApp ou e-mail?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato do serviço assinado",
+     "texto": "Estamos preparando a assinatura de contratos, para deixar o combinado por escrito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que a Laura assine o contrato",
+      "zymplo": "A assinatura de contratos está a caminho. Por enquanto posso te lembrar de pedir."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento do caso em PDF",
+     "texto": "A caminho: montar o orçamento de uma investigação e enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta um orçamento para um caso novo",
+      "zymplo": "Isso está a caminho. Por enquanto posso anotar o cliente e a tarefa."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Resposta a quem consulta",
+     "texto": "A caminho: um assistente para receber o primeiro contato dos interessados."
+    },
+    {
+     "titulo": "Ligação com outras ferramentas",
+     "texto": "Estamos preparando mais conexões com o que você já usa."
+    },
+    {
+     "titulo": "Avaliação dos clientes",
+     "texto": "A caminho: pedir e reunir opiniões ao encerrar um serviço."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo pesquisa pessoas ou dados?",
+     "r": "Não. Ele ajuda com agenda, clientes e o dinheiro do seu trabalho. A investigação é com você."
+    },
+    {
+     "p": "Ele guarda as fotos e provas do caso?",
+     "r": "Não. Guarde suas provas como já faz. Aqui ficam compromissos, cobranças e gastos."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mande uma mensagem no WhatsApp e anote seu próximo compromisso."
+    }
+   ],
+   "cta": "Chame no WhatsApp e anote o próximo compromisso"
+  },
+  "en": {
+   "persona": "private investigator",
+   "titulo": "You work the case. The money side stays written down.",
+   "bajada": "Meetings, clients, case expenses and open balances, noted on WhatsApp by text or voice.",
+   "dolores": [
+    {
+     "titulo": "Field costs slip away",
+     "texto": "Fuel, parking, copies. If you do not note them right then, they are gone by the end of the case."
+    },
+    {
+     "titulo": "The balance after the report",
+     "texto": "You took the deposit, delivered the report, and the rest just hangs there."
+    },
+    {
+     "titulo": "Odd-hour appointments",
+     "texto": "A client meeting, an early stakeout, a handover. Keeping it all in your head is tiring."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Stakeouts and meetings with alerts",
+     "texto": "Note it with day and time. You get a heads-up and can ask what is on.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note a meeting with Laura Thursday at ten",
+      "zymplo": "Noted for Thursday at ten. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Every client with details",
+     "texto": "Save who hired you for what and find it from the chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Marcos, locating job",
+      "zymplo": "Done, Marcos is saved with that note."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Case expenses on the spot",
+     "texto": "Log fuel, tolls or copies as soon as you pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I spent on fuel for the Laura case",
+      "zymplo": "Shall I log it as an expense today with that reference?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who still owes the rest",
+     "texto": "See what is pending or overdue and mark what came in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me?",
+      "zymplo": "Laura and Marcos have open balances. Want the details?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recibos",
+     "titulo": "Receipt for the deposit",
+     "texto": "Ask for a receipt and it goes to the client by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the deposit receipt for Marcos and send it",
+      "zymplo": "Receipt ready. By WhatsApp or email?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Signed engagement contract",
+     "texto": "We are preparing contract signing, to put the job in writing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want Laura to sign the contract",
+      "zymplo": "Contract signing is on the way. For now I can remind you to ask her."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Case quote as PDF",
+     "texto": "On the way: build the quote for an investigation and send it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build a quote for a new case",
+      "zymplo": "That is on the way. For now I can note the client and the task."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Replies to people asking",
+     "texto": "On the way: an assistant to take first enquiries from interested people."
+    },
+    {
+     "titulo": "Links with other tools",
+     "texto": "We are preparing more connections with what you already use."
+    },
+    {
+     "titulo": "Client reviews",
+     "texto": "On the way: ask for and collect reviews when a job closes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo search for people or records?",
+     "r": "No. It helps with your calendar, clients and money. The investigating is yours."
+    },
+    {
+     "p": "Does it store case photos and evidence?",
+     "r": "No. Keep evidence the way you already do. Here go meetings, payments and expenses."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message and note your next appointment."
+    }
+   ],
+   "cta": "Message us on WhatsApp and note your next meeting"
+  }
+ },
+ "voseo": {
+  "titulo": "Vos seguís el caso. Las cuentas quedan anotadas.",
+  "dolores": [
+   {
+    "texto": "Combustible, estacionamiento, copias. Si no anotás en el momento, al cerrar el caso ya no recordás."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá la cita o la salida con día y hora. Te avisa antes y podés preguntar qué tenés.",
+    "ejemplo": {
+     "persona": "Anotá reunión con Laura el jueves a las diez"
+    }
+   },
+   {
+    "texto": "Guardá quién te encargó qué y buscalo desde el chat.",
+    "ejemplo": {
+     "persona": "Guardá a Marcos, encargo de localización"
+    }
+   },
+   {
+    "texto": "Registrá combustible, peajes o copias apenas pagás.",
+    "ejemplo": {
+     "zymplo": "¿Querés que lo anote como gasto de hoy con esa referencia?"
+    }
+   },
+   {
+    "texto": "Mirá qué está pendiente o vencido y marcá lo que ya entró.",
+    "ejemplo": {
+     "zymplo": "Laura y Marcos tienen saldo pendiente. ¿Querés ver el detalle?"
+    }
+   },
+   {
+    "texto": "Pedí el recibo y se le manda al cliente por WhatsApp o correo.",
+    "ejemplo": {
+     "persona": "Hacé el recibo del anticipo de Marcos y mandáselo"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Armá un presupuesto para un caso nuevo"
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "Estamos preparando más conexiones con lo que ya usás."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te ayuda con la agenda, los clientes y la plata de tu trabajo. La investigación la hacés vos."
+   },
+   {
+    "r": "No. Guardá tus pruebas como ya lo hacés. Aquí van citas, cobros y gastos."
+   },
+   {
+    "r": "Escribís por WhatsApp y anotás tu próxima cita."
+   }
+  ],
+  "cta": "Escribí por WhatsApp y anotá tu próxima cita"
+ }
+}

@@ -1,0 +1,427 @@
+{
+ "id": "tapiceria",
+ "textos": {
+  "es": {
+   "persona": "tapicero o tapicera",
+   "titulo": "Sabe qué sillón está en el taller, qué tela falta y qué se entrega",
+   "bajada": "Para quien retapiza sillones y sillas: señas, telas, goma espuma, plazos y saldos anotados por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "La tela que no aparece",
+     "texto": "La clienta eligió un chenille y el proveedor tarda. Hay que saber qué pediste."
+    },
+    {
+     "titulo": "Entregas prometidas",
+     "texto": "Dijiste que estaba para el cumpleaños y el calendario de la cabeza se llena."
+    },
+    {
+     "titulo": "Seña que alcanza para poco",
+     "texto": "La seña paga la goma espuma y el resto queda para el final."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Telas, espuma y tachas",
+     "texto": "Registra cada compra con el nombre del mueble.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré tela chenille y goma espuma para el sillón de Gladys",
+      "zymplo": "Compra anotada: tela y espuma, sillón de Gladys."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Retiro y entrega",
+     "texto": "Anota cuándo vas por el mueble y cuándo lo devuelves.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame el sábado a las 10 retirar las sillas de Esteban",
+      "zymplo": "Anotado: sábado a las 10, retiro de las sillas de Esteban."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Seña y saldo",
+     "texto": "Anota lo que falta y márcalo cuando pague.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gladys me debe el saldo al entregar",
+      "zymplo": "¿Anoto el cobro pendiente de Gladys por el saldo del sillón?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Quien vuelve por otro mueble",
+     "texto": "Tus clientes quedan en una lista, para escribirles cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Esteban, el de las sillas del comedor",
+      "zymplo": "Esteban quedó en tu lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus telas y materiales",
+     "texto": "Guarda a quién le pides cada cosa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Telas Centro como proveedor",
+      "zymplo": "Telas Centro quedó entre tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fotos y muestras",
+     "texto": "Manda la foto de la muestra elegida y queda en tus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la foto de la tela que eligió Gladys",
+      "zymplo": "Guardada en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Pronto, presupuesto del retapizado",
+     "texto": "Vas a poder sumar metros de tela, espuma y mano de obra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Presupuesto para Esteban: seis sillas con tela lavable",
+      "zymplo": "Así se va a ver: sillas, tela y mano de obra, para que lo revises."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Pronto, acuerdo firmado",
+     "texto": "Vas a poder dejar la tela y el plazo aprobados por escrito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Acuerdo del sillón de Gladys con la tela elegida",
+      "zymplo": "Así se va a ver: acuerdo con tela y plazo para firmar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "¿Guarda la foto de la tela elegida?",
+     "r": "Sí, como documento. Buscarla por cliente todavía no está."
+    },
+    {
+     "p": "¿Le recuerda a la clienta que pague?",
+     "r": "No. El aviso es para ti."
+    },
+    {
+     "p": "¿Puedo anotar la seña por audio?",
+     "r": "Sí, y antes de anotar el cobro Zymplo te pregunta."
+    }
+   ],
+   "cta": "Ordenar mi tapicería por WhatsApp"
+  },
+  "pt": {
+   "persona": "estofador ou estofadora",
+   "titulo": "Saiba qual sofá está na oficina, que tecido falta e o que entrega",
+   "bajada": "Pra quem reforma sofá e cadeira: sinal, tecido, espuma, prazo e saldo anotados pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Tecido que não chega",
+     "texto": "A cliente escolheu um chenille e o fornecedor demora. Precisa saber o que pediu."
+    },
+    {
+     "titulo": "Entrega prometida",
+     "texto": "Você disse que ficava pronto pro aniversário e a agenda da cabeça lota."
+    },
+    {
+     "titulo": "Sinal que rende pouco",
+     "texto": "O sinal paga a espuma e o resto fica pro fim."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Tecido, espuma e tachinha",
+     "texto": "Registre cada compra com o nome do móvel.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei chenille e espuma pro sofá da Glória",
+      "zymplo": "Compra anotada: tecido e espuma, sofá da Glória."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Buscar e devolver",
+     "texto": "Anote quando vai pegar o móvel e quando devolve.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca sábado às 10 buscar as cadeiras do Estevão",
+      "zymplo": "Marcado: sábado às 10, buscar as cadeiras do Estevão."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Sinal e restante",
+     "texto": "Anote o que falta e marque quando pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Glória paga o resto na entrega",
+      "zymplo": "Anoto o pagamento pendente da Glória, o restante do sofá?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Quem volta com outro móvel",
+     "texto": "Seus clientes numa lista, pra você chamar quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Adiciona o Estevão, o das cadeiras da sala",
+      "zymplo": "Estevão está na sua lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Seus tecidos e materiais",
+     "texto": "Guarde de quem você pede cada coisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Tecidos Centro como fornecedor",
+      "zymplo": "Tecidos Centro está nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Foto e amostra",
+     "texto": "Mande a foto da amostra escolhida e fica nos seus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a foto do tecido que a Glória escolheu",
+      "zymplo": "Guardada nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Em breve, orçamento da reforma",
+     "texto": "Você vai poder somar metro de tecido, espuma e mão de obra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orçamento pro Estevão: seis cadeiras com tecido lavável",
+      "zymplo": "Vai aparecer assim: cadeiras, tecido e mão de obra pra você conferir."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Em breve, combinado assinado",
+     "texto": "Você vai poder deixar tecido e prazo aprovados por escrito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Combinado do sofá da Glória com o tecido escolhido",
+      "zymplo": "Vai aparecer assim: combinado com tecido e prazo pra assinar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Guarda a foto do tecido?",
+     "r": "Guarda como documento. Buscar por cliente ainda não dá."
+    },
+    {
+     "p": "Lembra a cliente de pagar?",
+     "r": "Não. O aviso é pra você."
+    },
+    {
+     "p": "Posso anotar o sinal por áudio?",
+     "r": "Pode, e antes de anotar o pagamento o Zymplo pergunta."
+    }
+   ],
+   "cta": "Organizar minha estofaria no zap"
+  },
+  "en": {
+   "persona": "upholsterer",
+   "titulo": "Know which sofa is in the shop, which fabric is due and what's next",
+   "bajada": "For re-covering sofas and chairs: deposits, fabric, foam, deadlines and balances noted on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Fabric that doesn't show up",
+     "texto": "The client picked a chenille and the supplier is slow. You need to know what you ordered."
+    },
+    {
+     "titulo": "Promised deliveries",
+     "texto": "You said it'd be ready for the birthday and your mental calendar is full."
+    },
+    {
+     "titulo": "A deposit that only goes so far",
+     "texto": "It covers the foam, and the rest waits until the end."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Fabric, foam and tacks",
+     "texto": "Record each purchase with the piece's name.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought chenille and foam for Gladys's sofa",
+      "zymplo": "Purchase saved: fabric and foam, Gladys's sofa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Pickup and return",
+     "texto": "Note when you collect the piece and when you bring it back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Saturday at 10 to pick up Stephen's chairs",
+      "zymplo": "Added: Saturday at 10, pick up Stephen's chairs."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Deposit and balance",
+     "texto": "Log what's left and mark it when paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gladys pays the rest on delivery",
+      "zymplo": "Shall I record Gladys's pending balance for the sofa?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Who returns with another piece",
+     "texto": "Your clients in one list, so you can reach out when you like.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Stephen, the dining chairs man",
+      "zymplo": "Stephen is on your client list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Your fabric and material sellers",
+     "texto": "Save who you order each thing from.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Central Fabrics as a supplier",
+      "zymplo": "Central Fabrics is now among your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Photos and swatches",
+     "texto": "Send the chosen swatch photo and it goes into your documents.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the photo of the fabric Gladys chose",
+      "zymplo": "Saved in your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Coming soon, re-cover quotes",
+     "texto": "You'll be able to add fabric length, foam and labor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote for Stephen: six chairs in washable fabric",
+      "zymplo": "Here's how it will look: chairs, fabric and labor for you to check."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Coming soon, a signed agreement",
+     "texto": "You'll be able to get fabric and deadline approved in writing.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agreement for Gladys's sofa with the chosen fabric",
+      "zymplo": "Here's how it will look: an agreement with fabric and deadline to sign."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Does it keep the fabric photo?",
+     "r": "As a document, yes. Searching by client isn't there yet."
+    },
+    {
+     "p": "Does it remind my client to pay?",
+     "r": "No. The reminder is for you."
+    },
+    {
+     "p": "Can I log the deposit by voice?",
+     "r": "Yes, and Zymplo asks before recording a payment."
+    }
+   ],
+   "cta": "Organize my upholstery on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé qué sillón está en el taller, qué tela falta y qué se entrega",
+  "resuelve": [
+   {
+    "texto": "Registrá cada compra con el nombre del mueble."
+   },
+   {
+    "texto": "Anotá cuándo vas por el mueble y cuándo lo devolvés.",
+    "ejemplo": {
+     "persona": "Agendame el sábado a las 10 retirar las sillas de Esteban"
+    }
+   },
+   {
+    "texto": "Anotá lo que falta y marcalo cuando pague."
+   },
+   {
+    "ejemplo": {
+     "persona": "Agregá a Esteban, el de las sillas del comedor"
+    }
+   },
+   {
+    "texto": "Guardá a quién le pedís cada cosa.",
+    "ejemplo": {
+     "persona": "Guardá a Telas Centro como proveedor"
+    }
+   },
+   {
+    "texto": "Mandá la foto de la muestra elegida y queda en tus documentos.",
+    "ejemplo": {
+     "persona": "Guardá la foto de la tela que eligió Gladys"
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Así se va a ver: sillas, tela y mano de obra, para que lo revisés."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. El aviso es para vos."
+   },
+   {}
+  ]
+ }
+}

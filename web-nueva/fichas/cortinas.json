@@ -1,0 +1,439 @@
+{
+ "id": "cortinas",
+ "textos": {
+  "es": {
+   "persona": "instalador o instaladora de cortinas y persianas",
+   "titulo": "Medición, confección e instalación: sigue cada obra sin perderte",
+   "bajada": "Para quien mide, confecciona e instala cortinas y persianas: visitas, señas, telas y saldos por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Medidas en la palma",
+     "texto": "Tomaste las medidas en la casa y después no encuentras el papel."
+    },
+    {
+     "titulo": "Seña y esperas",
+     "texto": "La tela se encarga con la seña y la instalación queda para semanas después."
+    },
+    {
+     "titulo": "Instalaciones que dependen de otros",
+     "texto": "El pintor no terminó y hay que correr la visita."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Mediciones e instalaciones",
+     "texto": "Anota cada paso y muévelo si la obra no está lista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota el martes a las 10 medir el living de Carolina",
+      "zymplo": "Anotado: martes a las 10, medir el living de Carolina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente y su ambiente",
+     "texto": "Tu lista a mano para el próximo cuarto que pidan.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Federico, que quiere persianas en el dormitorio",
+      "zymplo": "Federico quedó en tu lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Telas, rieles y lo cobrado",
+     "texto": "Manda la foto de la compra o el audio de la seña y mira el mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré rieles y tela blackout",
+      "zymplo": "Gasto registrado en materiales."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Seña y contraentrega",
+     "texto": "Anota lo pendiente al instalar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Carolina paga el resto cuando instale",
+      "zymplo": "¿Anoto el saldo pendiente de Carolina para el día de la instalación?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu factura o nota de la obra",
+     "texto": "Según tu país, la emites desde Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la factura de Federico",
+      "zymplo": "Según tu país, preparo la factura de Federico para que la revises."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Pronto, presupuesto con medidas",
+     "texto": "Vas a poder armar tela, riel e instalación para que el cliente apruebe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Presupuesto para Carolina: cortina roller del living",
+      "zymplo": "Así se va a ver: tela, riel e instalación para revisar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "mediciones",
+     "titulo": "Pronto, las medidas guardadas",
+     "texto": "Vas a poder anotar ancho y alto de cada ventana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda las medidas del living de Carolina",
+      "zymplo": "Así se va a ver: medidas por ventana en el trabajo de Carolina."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Aprobación firmada",
+     "texto": "Pronto vas a poder dejar tela, color y precio aprobados por escrito."
+    },
+    {
+     "titulo": "Rieles y accesorios",
+     "texto": "En camino: ver cuántos rieles y soportes quedan."
+    },
+    {
+     "titulo": "Tus modelos en línea",
+     "texto": "Pronto vas a poder mostrar telas y modelos para que consulten."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula los metros de tela?",
+     "r": "No. Zymplo anota tus compromisos y tu plata; el cálculo lo haces tú."
+    },
+    {
+     "p": "¿Guarda las medidas de cada ventana?",
+     "r": "Todavía no; está en camino. Puedes mandar la foto del apunte como documento."
+    },
+    {
+     "p": "¿Le confirma la visita al cliente?",
+     "r": "No. El aviso es para ti."
+    }
+   ],
+   "cta": "Ordenar mis instalaciones por WhatsApp"
+  },
+  "pt": {
+   "persona": "instalador ou instaladora de cortinas e persianas",
+   "titulo": "Medição, confecção e instalação: cada serviço no lugar",
+   "bajada": "Pra quem mede, confecciona e instala cortina e persiana: visitas, sinal, tecido e saldo anotados pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Medida na palma da mão",
+     "texto": "Você mediu a casa e depois não acha o papel."
+    },
+    {
+     "titulo": "Sinal e espera",
+     "texto": "O tecido é encomendado com o sinal e a instalação fica pra semanas depois."
+    },
+    {
+     "titulo": "Instalação que depende dos outros",
+     "texto": "O pintor não terminou e precisa remarcar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Medição e instalação",
+     "texto": "Anote cada etapa e mude se a obra não estiver pronta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca terça às 10 medir a sala da Carolina",
+      "zymplo": "Marcado: terça às 10, medir a sala da Carolina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente e seu ambiente",
+     "texto": "Sua lista à mão pro próximo cômodo que pedirem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Adiciona o Frederico, que quer persiana no quarto",
+      "zymplo": "Frederico está na sua lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Tecido, trilho e recebimento",
+     "texto": "Mande a foto da compra ou o áudio do sinal e veja o mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei trilho e tecido blackout",
+      "zymplo": "Gasto registrado em material."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Sinal e entrega",
+     "texto": "Anote o pendente na instalação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Carolina paga o resto quando instalar",
+      "zymplo": "Anoto o saldo pendente da Carolina pro dia da instalação?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota do serviço",
+     "texto": "Dependendo do seu país, você emite pelo Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota do Frederico",
+      "zymplo": "Dependendo do seu país, preparo a nota do Frederico pra você conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Em breve, orçamento com medidas",
+     "texto": "Você vai poder montar tecido, trilho e instalação pro cliente aprovar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orçamento da Carolina: cortina rolô na sala",
+      "zymplo": "Vai aparecer assim: tecido, trilho e instalação pra conferir."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "mediciones",
+     "titulo": "Em breve, as medidas guardadas",
+     "texto": "Você vai poder anotar largura e altura de cada janela.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda as medidas da sala da Carolina",
+      "zymplo": "Vai aparecer assim: medidas por janela no serviço da Carolina."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Aprovação assinada",
+     "texto": "Em breve você vai poder deixar tecido, cor e valor aprovados por escrito."
+    },
+    {
+     "titulo": "Trilho e acessório",
+     "texto": "Em breve: ver quantos trilhos e suportes restam."
+    },
+    {
+     "titulo": "Seus modelos na internet",
+     "texto": "Em breve você vai poder mostrar tecidos e modelos pra consultarem."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula o metro de tecido?",
+     "r": "Não. O Zymplo anota compromissos e dinheiro; o cálculo é com você."
+    },
+    {
+     "p": "Guarda as medidas das janelas?",
+     "r": "Ainda não; está a caminho. Dá pra mandar a foto do papel como documento."
+    },
+    {
+     "p": "Confirma a visita com o cliente?",
+     "r": "Não. O aviso é pra você."
+    }
+   ],
+   "cta": "Organizar minhas instalações no zap"
+  },
+  "en": {
+   "persona": "curtain and blind fitter",
+   "titulo": "Measure, make, install: keep every job on track",
+   "bajada": "For people who measure, sew and fit curtains and blinds: visits, deposits, fabric and balances on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Measurements on your palm",
+     "texto": "You measured at the house and later can't find the note."
+    },
+    {
+     "titulo": "Deposits and waiting",
+     "texto": "Fabric is ordered with the deposit and fitting happens weeks later."
+    },
+    {
+     "titulo": "Fittings that depend on others",
+     "texto": "The painter isn't done and the visit has to move."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Measuring and fitting",
+     "texto": "Add each step and move it if the site isn't ready.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Tuesday at 10 to measure Caroline's living room",
+      "zymplo": "Added: Tuesday at 10, measure Caroline's living room."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Each client and room",
+     "texto": "Your list handy for the next room they want.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Frederick, who wants blinds in the bedroom",
+      "zymplo": "Frederick is on your client list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Fabric, rails and takings",
+     "texto": "Send a photo of the purchase or say the deposit and check the month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought rails and blackout fabric",
+      "zymplo": "Expense saved under materials."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Deposit and on fitting",
+     "texto": "Log what's due when you install.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Caroline pays the rest when I fit it",
+      "zymplo": "Shall I record Caroline's pending balance for fitting day?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your invoice for the job",
+     "texto": "Where available in your country, issue it from Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Frederick's invoice",
+      "zymplo": "Where available in your country, I'll prepare Frederick's invoice for you to check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Coming soon, quotes with sizes",
+     "texto": "You'll be able to put together fabric, rail and fitting for approval.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote for Caroline: roller blind in the living room",
+      "zymplo": "Here's how it will look: fabric, rail and fitting to review."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "mediciones",
+     "titulo": "Coming soon, saved measurements",
+     "texto": "You'll be able to note width and height of each window.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the sizes of Caroline's living room",
+      "zymplo": "Here's how it will look: sizes per window in Caroline's job."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Signed approval",
+     "texto": "Soon you'll be able to get fabric, color and price approved in writing."
+    },
+    {
+     "titulo": "Rails and fittings",
+     "texto": "Coming soon: see how many rails and brackets are left."
+    },
+    {
+     "titulo": "Your models online",
+     "texto": "Soon you'll be able to show fabrics and styles for people to ask about."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work out fabric length?",
+     "r": "No. Zymplo records appointments and money; the math is yours."
+    },
+    {
+     "p": "Does it keep window sizes?",
+     "r": "Not yet; it's on the way. You can send a photo of your note as a document."
+    },
+    {
+     "p": "Does it confirm the visit with the client?",
+     "r": "No. The reminder is for you."
+    }
+   ],
+   "cta": "Organize my fittings on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Medición, confección e instalación: seguí cada obra sin perderte",
+  "dolores": [
+   {
+    "texto": "Tomaste las medidas en la casa y después no encontrás el papel."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá cada paso y movelo si la obra no está lista.",
+    "ejemplo": {
+     "persona": "Anotá el martes a las 10 medir el living de Carolina"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Agregá a Federico, que quiere persianas en el dormitorio"
+    }
+   },
+   {
+    "texto": "Mandá la foto de la compra o el audio de la seña y mirá el mes."
+   },
+   {
+    "texto": "Anotá lo pendiente al instalar."
+   },
+   {
+    "texto": "Según tu país, la emitís desde Zymplo.",
+    "ejemplo": {
+     "persona": "Hacé la factura de Federico",
+     "zymplo": "Según tu país, preparo la factura de Federico para que la revisés."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá las medidas del living de Carolina"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Zymplo anota tus compromisos y tu plata; el cálculo lo hacés vos."
+   },
+   {
+    "r": "Todavía no; está en camino. Podés mandar la foto del apunte como documento."
+   },
+   {
+    "r": "No. El aviso es para vos."
+   }
+  ]
+ }
+}

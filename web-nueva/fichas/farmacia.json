@@ -1,0 +1,477 @@
+{
+ "id": "farmacia",
+ "textos": {
+  "es": {
+   "persona": "farmacéutica o farmacéutico de barrio",
+   "titulo": "Sabe cuánto entra, cuánto sale y quién te debe",
+   "bajada": "Para la farmacia de barrio: fiado de clientes conocidos, compras a droguerías, gastos y ventas del día, anotados sin salir del mostrador.",
+   "dolores": [
+    {
+     "titulo": "El fiado del barrio",
+     "texto": "Vecinos de siempre que pasan a fin de mes, anotados en una libreta que se moja."
+    },
+    {
+     "titulo": "Droguerías y vencimientos de pago",
+     "texto": "Varias cuentas, cada una con su fecha, y alguna se pasa."
+    },
+    {
+     "titulo": "Ventas sin resumen",
+     "texto": "Cierras tarde y no sabes cómo fue el día frente a la semana pasada."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "La libreta, en el teléfono",
+     "texto": "Anota lo que cada vecino quedó debiendo y consulta su saldo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Don Pablo quedó debiendo, anótalo",
+      "zymplo": "¿Anoto en la cuenta de Pablo? Dime el monto y confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Droguerías y laboratorios",
+     "texto": "Guarda cada proveedor con su contacto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Droguería Sur",
+      "zymplo": "Guardada Droguería Sur en tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Fechas de pago",
+     "texto": "Zymplo te avisa antes de que venza una cuenta, si se lo pides.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el 10 pagar a Droguería Sur",
+      "zymplo": "Te aviso el día 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Lo vendido, como ingreso",
+     "texto": "Di el total del turno y queda registrado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cierre de la tarde, anota lo vendido",
+      "zymplo": "Dime el total y confirma para guardarlo como ingreso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gastos desde una foto",
+     "texto": "Manda la foto del comprobante del proveedor y queda categorizada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(foto de comprobante de Droguería Sur)",
+      "zymplo": "La leí. ¿Guardo el gasto como mercadería?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes de la farmacia",
+     "texto": "En la app ves cuánto entró y salió.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo viene el mes?",
+      "zymplo": "El resumen está en la app, con entradas y salidas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock y faltantes, en camino",
+     "texto": "Pronto vas a poder saber qué está por acabarse antes de que lo pidan.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Qué me falta reponer?",
+      "zymplo": "Están bajos el protector solar y los pañales."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Venta en mostrador, en camino",
+     "texto": "Vas a poder cobrar en el mostrador y que todo quede registrado.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Cobra dos cajas de curitas y un jabón",
+      "zymplo": "Venta armada. ¿Confirmas?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Más de un local",
+     "texto": "En camino: cada farmacia por separado y la suma de todas."
+    },
+    {
+     "titulo": "Envíos a domicilio",
+     "texto": "Pronto vas a poder ordenar los pedidos para llevar."
+    },
+    {
+     "titulo": "Clientes frecuentes",
+     "texto": "En camino: premiar a quien vuelve siempre."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Guarda lo que compra cada vecino por salud?",
+     "r": "No lo necesitas: anota montos y nombres, sin datos de salud ni recetas."
+    },
+    {
+     "p": "¿Controla el stock hoy?",
+     "r": "No todavía; el inventario está en camino."
+    },
+    {
+     "p": "¿Le reclama el fiado al cliente?",
+     "r": "No. Te muestra el saldo y tú decides cuándo hablarlo."
+    }
+   ],
+   "cta": "Lleva tu fiado por WhatsApp"
+  },
+  "pt": {
+   "persona": "farmacêutica ou farmacêutico de bairro",
+   "titulo": "Saiba quanto entra, quanto sai e quem está devendo",
+   "bajada": "Pra farmácia de bairro: fiado de cliente conhecido, compra de distribuidora, gastos e vendas do dia, anotados sem sair do balcão.",
+   "dolores": [
+    {
+     "titulo": "O fiado do bairro",
+     "texto": "Vizinho de sempre que acerta no fim do mês, anotado num caderninho."
+    },
+    {
+     "titulo": "Distribuidoras e contas",
+     "texto": "Várias contas, cada uma com sua data, e alguma passa."
+    },
+    {
+     "titulo": "Venda sem resumo",
+     "texto": "Você fecha tarde e não sabe como foi o dia comparado à semana passada."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O caderninho no celular",
+     "texto": "Anote o que cada vizinho ficou devendo e consulte o saldo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Seu Paulo ficou devendo, anota aí",
+      "zymplo": "Anoto na conta do Paulo? Me fala o valor e confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Distribuidoras e laboratórios",
+     "texto": "Guarde cada fornecedor com o contato.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cadastra a Distribuidora Sul",
+      "zymplo": "Distribuidora Sul salva nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Datas de pagamento",
+     "texto": "O Zymplo avisa você antes da conta vencer, se pedir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra dia 10 de pagar a Distribuidora Sul",
+      "zymplo": "Dia 10 eu te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "O vendido vira entrada",
+     "texto": "Fale o total do turno e fica registrado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Fechamento da tarde, anota o que vendi",
+      "zymplo": "Me fala o total e confirma pra salvar como entrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gasto por foto",
+     "texto": "Mande a foto da nota do fornecedor e ela entra na categoria.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(foto da nota da Distribuidora Sul)",
+      "zymplo": "Li a nota. Guardo como gasto de mercadoria?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês da farmácia",
+     "texto": "No app você vê quanto entrou e saiu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como está o mês?",
+      "zymplo": "O resumo está no app, com entradas e saídas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque e faltas, em breve",
+     "texto": "Em breve você vai poder saber o que está acabando antes de pedirem.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "O que preciso repor?",
+      "zymplo": "Protetor solar e fralda estão baixos."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Venda no balcão, em breve",
+     "texto": "Você vai poder passar a venda no balcão e deixar tudo registrado.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Passa duas caixas de curativo e um sabonete",
+      "zymplo": "Venda montada. Confirma?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Mais de uma loja",
+     "texto": "Em breve: cada farmácia separada e a soma de todas."
+    },
+    {
+     "titulo": "Entrega em casa",
+     "texto": "Em breve você vai poder organizar os pedidos pra levar."
+    },
+    {
+     "titulo": "Cliente fiel",
+     "texto": "Em breve: dar um agrado pra quem volta sempre."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele guarda o que cada vizinho toma?",
+     "r": "Não precisa: anote valor e nome, sem dado de saúde nem receita."
+    },
+    {
+     "p": "Ele controla estoque hoje?",
+     "r": "Ainda não; o estoque está a caminho."
+    },
+    {
+     "p": "Ele cobra o fiado do cliente?",
+     "r": "Não. Mostra o saldo e você decide quando falar."
+    }
+   ],
+   "cta": "Controlar meu fiado no WhatsApp"
+  },
+  "en": {
+   "persona": "neighborhood pharmacist",
+   "titulo": "Know what comes in, what goes out and who owes you",
+   "bajada": "For the neighborhood pharmacy: tabs for regulars, wholesaler buys, expenses and daily sales, noted without leaving the counter.",
+   "dolores": [
+    {
+     "titulo": "The neighborhood tab",
+     "texto": "Longtime neighbors settle at month end, written in a soggy notebook."
+    },
+    {
+     "titulo": "Wholesaler due dates",
+     "texto": "Several accounts, each with its own date, and one slips."
+    },
+    {
+     "titulo": "Sales with no summary",
+     "texto": "You close late and cannot tell how the day compared with last week."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "The notebook on your phone",
+     "texto": "Note what each neighbor owes and check their balance.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paul still owes me, write it down",
+      "zymplo": "Add to Paul's tab? Tell me the amount and confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Wholesalers and labs",
+     "texto": "Keep every supplier with their contact.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add South Wholesale",
+      "zymplo": "South Wholesale saved with your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Payment dates",
+     "texto": "Zymplo pings you before a bill is due, if you ask.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me on the 10th to pay South Wholesale",
+      "zymplo": "I will ping you on the 10th."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Sales recorded as income",
+     "texto": "Say the shift total and it is saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Afternoon close, record what I sold",
+      "zymplo": "Tell me the total and confirm to save it as income."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Expenses from a photo",
+     "texto": "Snap the supplier bill and it gets categorized.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(photo of the South Wholesale bill)",
+      "zymplo": "I read it. Save the expense as merchandise?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The pharmacy's month",
+     "texto": "In the app you see what came in and went out.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How is the month going?",
+      "zymplo": "The summary is in the app, with money in and out."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock and gaps, coming soon",
+     "texto": "You'll be able to know what is running low before someone asks for it.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "What do I need to restock?",
+      "zymplo": "Sunscreen and diapers are running low."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Counter sales, coming soon",
+     "texto": "You'll be able to ring up at the counter and keep it all recorded.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ring up two boxes of bandages and a soap",
+      "zymplo": "Sale built. Confirm?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "More than one shop",
+     "texto": "Coming soon: each pharmacy on its own and all together."
+    },
+    {
+     "titulo": "Home delivery",
+     "texto": "You'll be able to organize orders going out."
+    },
+    {
+     "titulo": "Loyal regulars",
+     "texto": "Coming soon: reward the people who keep coming back."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it keep what each neighbor takes for their health?",
+     "r": "You do not need that: note names and amounts, no health data or prescriptions."
+    },
+    {
+     "p": "Does it track stock today?",
+     "r": "Not yet; inventory is on the way."
+    },
+    {
+     "p": "Does it chase the tab for me?",
+     "r": "No. It shows the balance and you choose when to bring it up."
+    }
+   ],
+   "cta": "Keep my tabs on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé cuánto entra, cuánto sale y quién te debe",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Cerrás tarde y no sabés cómo fue el día frente a la semana pasada."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá lo que cada vecino quedó debiendo y consultá su saldo.",
+    "ejemplo": {
+     "zymplo": "¿Anoto en la cuenta de Pablo? Decime el monto y confirmá."
+    }
+   },
+   {
+    "texto": "Guardá cada proveedor con su contacto.",
+    "ejemplo": {
+     "persona": "Agregá a Droguería Sur"
+    }
+   },
+   {
+    "texto": "Zymplo te avisa antes de que venza una cuenta, si se lo pedís.",
+    "ejemplo": {
+     "persona": "Recordame el 10 pagar a Droguería Sur"
+    }
+   },
+   {
+    "texto": "Decí el total del turno y queda registrado.",
+    "ejemplo": {
+     "persona": "Cierre de la tarde, anotá lo vendido",
+     "zymplo": "Decime el total y confirmá para guardarlo como ingreso."
+    }
+   },
+   {
+    "texto": "Mandá la foto del comprobante del proveedor y queda categorizada."
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cobrá dos cajas de curitas y un jabón",
+     "zymplo": "Venta armada. ¿Confirmás?"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No lo necesitás: anotá montos y nombres, sin datos de salud ni recetas."
+   },
+   {},
+   {
+    "r": "No. Te muestra el saldo y vos decidís cuándo hablarlo."
+   }
+  ],
+  "cta": "Llevá tu fiado por WhatsApp"
+ }
+}

@@ -1,0 +1,395 @@
+{
+ "id": "idiomas",
+ "textos": {
+  "es": {
+   "persona": "profesor de idiomas o quien lleva una escuela chica",
+   "titulo": "Grupos, particulares y cobros de tus clases de idiomas en orden",
+   "bajada": "Para quien enseña idiomas solo o con un grupo chico: sabes quién estudia qué, cuándo y si está al día.",
+   "dolores": [
+    {
+     "titulo": "Niveles y horarios mezclados",
+     "texto": "Un grupo de principiantes, dos particulares de conversación y un cambio de último momento."
+    },
+    {
+     "titulo": "Preguntan y se enfrían",
+     "texto": "Alguien pide información para empezar, respondes entre clase y clase y después se pierde el hilo."
+    },
+    {
+     "titulo": "La mensualidad atrasada",
+     "texto": "Entre materiales, grupos y mitades de mes, cuesta saber quién pagó este."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cada alumno con su nivel",
+     "texto": "Nivel, grupo, contacto y lo que quiere lograr, a mano antes de cada clase.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Bruno, nivel intermedio, quiere preparar una entrevista en inglés.",
+      "zymplo": "Guardado. Bruno, intermedio, objetivo: entrevista en inglés."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Grupos y particulares en tu agenda",
+     "texto": "Un audio por cada horario y las clases que se repiten quedan fijas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Grupo de principiantes los lunes a las siete de la tarde.",
+      "zymplo": "Anotado cada lunes a las siete. Tenías libre ese horario."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Los que preguntaron",
+     "texto": "Queda quién preguntó y de dónde vino, para volver a escribirle antes del próximo grupo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Laura preguntó por portugués, vino por una recomendación.",
+      "zymplo": "La sumé a tus interesados: Laura, portugués, por recomendación. ¿Te recuerdo escribirle?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro con un enlace",
+     "texto": "Según el país y la cuenta que conectes, mandas un enlace para que paguen.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero un enlace para la mensualidad de Bruno.",
+      "zymplo": "Si tu cuenta está conectada, te lo armo para que se lo envíes. Cuando pague, lo marcamos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensualidades automáticas",
+     "texto": "En camino: que el cobro de cada mes se repita sin armarlo de nuevo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Repite la mensualidad del grupo de los lunes.",
+      "zymplo": "Eso viene en camino. Hoy te recuerdo la fecha y te preparo los mensajes para que los envíes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes de tus clases",
+     "texto": "En la app ves lo que entró y lo que gastaste en libros, copias o sala.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes?",
+      "zymplo": "Te muestro lo que anotaste como cobrado y tus gastos. El detalle está en los reportes de la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Condiciones firmadas",
+     "texto": "En camino: las reglas de cancelación y reposición aceptadas por cada alumno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que Bruno firme las condiciones del curso.",
+      "zymplo": "La firma está en camino. Ya puedes guardar el documento de condiciones con tus archivos."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Clase de prueba con reserva en línea",
+     "texto": "En camino: que un interesado elija su primera clase desde un enlace."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve si tengo varios grupos?",
+     "r": "Sí. Cada grupo queda con su horario en tu agenda y cada alumno con su ficha y sus pagos."
+    },
+    {
+     "p": "¿Mis profesores pueden usarlo cada uno?",
+     "r": "Hoy está pensado para quien dirige. El trabajo repartido entre varios todavía está en camino."
+    },
+    {
+     "p": "¿Puedo seguir usando mi videollamada de siempre?",
+     "r": "Claro. Zymplo no reemplaza tu aula en línea; ordena horarios, alumnos y pagos."
+    }
+   ],
+   "cta": "Ordenar mis grupos de idiomas"
+  },
+  "pt": {
+   "persona": "professor de idiomas ou quem toca uma escola pequena",
+   "titulo": "Turmas, particulares e mensalidades do seu curso em ordem",
+   "bajada": "Pra quem ensina idiomas sozinho ou numa escola pequena: você sabe quem estuda o quê, quando e se está em dia.",
+   "dolores": [
+    {
+     "titulo": "Níveis e horários embolados",
+     "texto": "Uma turma de iniciantes, duas particulares de conversação e uma troca de última hora."
+    },
+    {
+     "titulo": "Pergunta e esfria",
+     "texto": "Alguém pede informação pra começar, você responde entre uma aula e outra e o fio se perde."
+    },
+    {
+     "titulo": "Mensalidade atrasada",
+     "texto": "Entre material, turma e quem entrou no meio do mês, fica difícil saber quem pagou este."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Cada aluno com seu nível",
+     "texto": "Nível, turma, contato e o que ele quer alcançar, à mão antes da aula.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Bruno, intermediário, quer se preparar pra uma entrevista em inglês.",
+      "zymplo": "Salvo. Bruno, intermediário, objetivo: entrevista em inglês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Turmas e particulares na agenda",
+     "texto": "Um áudio pra cada horário e as aulas que se repetem ficam fixas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Turma de iniciantes segunda às sete da noite.",
+      "zymplo": "Anotado toda segunda às sete. Esse horário estava livre."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem perguntou",
+     "texto": "Fica registrado quem pediu informação e de onde veio, pra chamar antes da próxima turma.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Laura perguntou sobre português, veio por indicação.",
+      "zymplo": "Coloquei nos interessados: Laura, português, por indicação. Quer lembrete pra chamar ela?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por link",
+     "texto": "Conforme o país e a conta que você conectar, você manda um link pra pagarem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero um link da mensalidade do Bruno.",
+      "zymplo": "Com sua conta conectada, eu monto pra você enviar. Quando pagar, a gente marca."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade automática",
+     "texto": "Em breve: a cobrança de cada mês repetindo sem montar de novo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Repete a mensalidade da turma de segunda.",
+      "zymplo": "Isso está a caminho. Hoje eu te lembro da data e preparo as mensagens pra você mandar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês do seu curso",
+     "texto": "No app você vê o que entrou e o que gastou com livro, cópia ou sala.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou este mês?",
+      "zymplo": "Te mostro o que você anotou como recebido e seus gastos. O detalhe está nos relatórios do app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Condições assinadas",
+     "texto": "Em breve: regras de cancelamento e reposição aceitas por cada aluno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que o Bruno assine as condições do curso.",
+      "zymplo": "A assinatura está a caminho. Você já pode guardar o documento das condições nos seus arquivos."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Aula experimental com reserva online",
+     "texto": "Em breve: o interessado escolhe a primeira aula por um link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve se eu tenho várias turmas?",
+     "r": "Serve. Cada turma fica com o horário na sua agenda e cada aluno com a ficha e os pagamentos."
+    },
+    {
+     "p": "Cada professor meu pode usar?",
+     "r": "Hoje foi pensado pra quem coordena. Dividir o trabalho entre várias pessoas ainda está a caminho."
+    },
+    {
+     "p": "Posso continuar com minha chamada de vídeo?",
+     "r": "Pode. O Zymplo não substitui sua sala online; ele organiza horários, alunos e pagamentos."
+    }
+   ],
+   "cta": "Organizar minhas turmas"
+  },
+  "en": {
+   "persona": "language teacher or small school owner",
+   "titulo": "Groups, one-to-ones and fees for your language classes, in order",
+   "bajada": "For people teaching languages alone or in a small school: know who studies what, when, and whether they are paid up.",
+   "dolores": [
+    {
+     "titulo": "Levels and times in a tangle",
+     "texto": "A beginners group, two conversation one-to-ones and a last minute change."
+    },
+    {
+     "titulo": "Enquiries go cold",
+     "texto": "Someone asks about starting, you answer between classes and then lose the thread."
+    },
+    {
+     "titulo": "Late monthly fees",
+     "texto": "With materials, groups and mid month joiners, it is hard to tell who paid this one."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Every student with a level",
+     "texto": "Level, group, contact and goal, at hand before each class.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Bruno, intermediate, preparing for a job interview in English.",
+      "zymplo": "Saved. Bruno, intermediate, goal: job interview in English."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Groups and one-to-ones booked",
+     "texto": "One voice note per slot and repeating classes stay fixed.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Beginners group Mondays at seven in the evening.",
+      "zymplo": "Noted every Monday at seven. That slot was free."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "People who asked",
+     "texto": "Keep who enquired and where they came from, to write again before the next group.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Laura asked about Portuguese, she came by referral.",
+      "zymplo": "Added to your leads: Laura, Portuguese, referral. Want a reminder to message her?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Payment link",
+     "texto": "Depending on your country and connected account, send a link so they can pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want a link for Bruno's monthly fee.",
+      "zymplo": "With your account connected, I'll build it for you to send. When he pays, we mark it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Fees that repeat",
+     "texto": "Coming: each month's charge repeating without building it again.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Repeat the fee for the Monday group.",
+      "zymplo": "That is coming. Today I remind you of the date and draft the messages for you to send."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Your teaching month",
+     "texto": "In the app, see what came in and what went on books, copies or room hire.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in this month?",
+      "zymplo": "Here is what you noted as received and your costs. The detail is in the app reports."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Signed terms",
+     "texto": "Coming: cancellation and make up rules accepted by each student.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want Bruno to sign the course terms.",
+      "zymplo": "Signing is coming. You can already keep the terms document with your files."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Trial class booked online",
+     "texto": "Coming: an interested person picks a first class from a link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work with several groups?",
+     "r": "Yes. Each group has its slot in your calendar and each student a record with payments."
+    },
+    {
+     "p": "Can each of my teachers use it?",
+     "r": "Today it is built for the person running things. Sharing the work across a team is still coming."
+    },
+    {
+     "p": "Can I keep my usual video call?",
+     "r": "Sure. Zymplo does not replace your online room; it sorts out times, students and payments."
+    }
+   ],
+   "cta": "Sort out my language groups"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien enseña idiomas solo o con un grupo chico: sabés quién estudia qué, cuándo y si está al día.",
+  "dolores": [
+   {},
+   {
+    "texto": "Alguien pide información para empezar, respondés entre clase y clase y después se pierde el hilo."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Guardá a Bruno, nivel intermedio, quiere preparar una entrevista en inglés."
+    }
+   },
+   {},
+   {},
+   {
+    "texto": "Según el país y la cuenta que conectes, mandás un enlace para que paguen."
+   },
+   {
+    "ejemplo": {
+     "persona": "Repetí la mensualidad del grupo de los lunes."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "La firma está en camino. Ya podés guardar el documento de condiciones con tus archivos."
+    }
+   }
+  ]
+ }
+}

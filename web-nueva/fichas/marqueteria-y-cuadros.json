@@ -1,0 +1,475 @@
+{
+ "id": "marqueteria-y-cuadros",
+ "textos": {
+  "es": {
+   "persona": "enmarcadora o enmarcador",
+   "titulo": "Cuadros encargados, entregas y saldos en orden",
+   "bajada": "Para el taller de marcos: cada encargo con su cliente, las molduras compradas y lo que falta cobrar al retirar.",
+   "dolores": [
+    {
+     "titulo": "El cuadro sin dueño a mano",
+     "texto": "Hay marcos listos en el estante y no sabes a quién avisar."
+    },
+    {
+     "titulo": "Seña y saldo al retiro",
+     "texto": "El cliente vuelve a buscar y tienes que reconstruir cuánto dejó."
+    },
+    {
+     "titulo": "Varillas compradas sin registro",
+     "texto": "Pides moldura y vidrio por separado y el costo se pierde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes del taller",
+     "texto": "Cada persona con sus datos, sin fichas de papel.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Ramón, trae un diploma para enmarcar.",
+      "zymplo": "Ramón quedó en tu lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Trabajos en la mesa",
+     "texto": "Anota cada encargo con medidas y marco elegido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: enmarcar el diploma de Ramón, moldura dorada, para el viernes.",
+      "zymplo": "Tarea anotada: diploma de Ramón, moldura dorada, viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Varillas, vidrio y paspartú",
+     "texto": "Registra cada pedido al proveedor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré varillas negras y vidrio antirreflejo.",
+      "zymplo": "Compra registrada: varillas negras y vidrio antirreflejo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Quién te surte",
+     "texto": "Guarda al de molduras y al vidriero.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda Molduras del Sur como proveedor.",
+      "zymplo": "Molduras del Sur guardado en tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo al retirar",
+     "texto": "Pregunta qué clientes deben antes de entregar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Ramón tiene saldo?",
+      "zymplo": "Sí, queda pendiente el resto del diploma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisar que está listo",
+     "texto": "Te recuerda a ti llamar a quien no pasó a retirar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame mañana llamar a Ramón por su cuadro.",
+      "zymplo": "Anotado: mañana te aviso para llamar a Ramón."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización por medida",
+     "texto": "Pronto vas a poder calcular marco, vidrio y paspartú y enviar la cuenta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza un marco para una foto grande de Celia.",
+      "zymplo": "Así se verá: medidas, materiales y total para aprobar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Varillas disponibles",
+     "texto": "En camino: saber cuántos metros quedan de cada moldura.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Queda moldura dorada?",
+      "zymplo": "Pronto vas a poder consultarlo desde acá."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Caja del taller",
+     "texto": "Vas a poder vender marcos listos y láminas con su registro."
+    },
+    {
+     "titulo": "Cuentas para el contador",
+     "texto": "En camino: preparar tus movimientos para quien te lleva las cuentas."
+    },
+    {
+     "titulo": "Cuidado de máquinas",
+     "texto": "Más adelante podrás llevar las revisiones de la ingletadora."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula el precio del marco por medidas?",
+     "r": "Todavía no. Hoy guarda encargos, compras y cobros."
+    },
+    {
+     "p": "¿Avisa al cliente que su cuadro está listo?",
+     "r": "No. Te recuerda a ti y el mensaje lo mandas tú."
+    },
+    {
+     "p": "¿Sirve para un taller chico?",
+     "r": "Sí, empiezas anotando tu próximo encargo por WhatsApp."
+    }
+   ],
+   "cta": "Ordenar mis encargos de marcos"
+  },
+  "pt": {
+   "persona": "molduradora ou moldureiro",
+   "titulo": "Quadros encomendados, entregas e saldos em ordem",
+   "bajada": "Pra oficina de molduras: cada pedido com seu cliente, as barras compradas e o que falta receber na retirada.",
+   "dolores": [
+    {
+     "titulo": "Quadro sem dono à mão",
+     "texto": "Tem moldura pronta na prateleira e você não sabe quem avisar."
+    },
+    {
+     "titulo": "Sinal e restante na retirada",
+     "texto": "O cliente volta pra buscar e você precisa reconstruir quanto ele deu."
+    },
+    {
+     "titulo": "Material sem registro",
+     "texto": "Barra e vidro vêm separados e o custo se perde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Clientes da oficina",
+     "texto": "Cada pessoa com os dados, sem ficha de papel.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Ramon, trouxe um diploma pra emoldurar.",
+      "zymplo": "Ramon entrou na sua lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Trabalhos na bancada",
+     "texto": "Anote cada pedido com medida e moldura escolhida.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: emoldurar o diploma do Ramon, moldura dourada, pra sexta.",
+      "zymplo": "Tarefa anotada: diploma do Ramon, moldura dourada, sexta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Barra, vidro e passe-partout",
+     "texto": "Registre cada pedido ao fornecedor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei barra preta e vidro antirreflexo.",
+      "zymplo": "Compra registrada: barra preta e vidro antirreflexo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Quem te abastece",
+     "texto": "Guarde o das molduras e o vidraceiro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Molduras do Sul como fornecedor.",
+      "zymplo": "Molduras do Sul está nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Restante na retirada",
+     "texto": "Pergunte quem deve antes de entregar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Ramon tá devendo?",
+      "zymplo": "Sim, falta o restante do diploma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisar que ficou pronto",
+     "texto": "Ele lembra você de ligar pra quem não veio buscar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra amanhã de ligar pro Ramon sobre o quadro.",
+      "zymplo": "Anotado: amanhã eu aviso pra ligar pro Ramon."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento por medida",
+     "texto": "Em breve vai dar pra calcular moldura, vidro e passe-partout e enviar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orça moldura pra uma foto grande da Célia.",
+      "zymplo": "Vai ficar assim: medidas, materiais e total pra aprovar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Barras disponíveis",
+     "texto": "Vem aí: saber quantos metros sobram de cada moldura.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ainda tem moldura dourada?",
+      "zymplo": "Em breve você consulta por aqui."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Caixa da oficina",
+     "texto": "Vai dar pra vender quadro pronto e gravura com registro."
+    },
+    {
+     "titulo": "Contas pro contador",
+     "texto": "Vem aí: preparar seus lançamentos pra quem cuida da contabilidade."
+    },
+    {
+     "titulo": "Cuidado com as máquinas",
+     "texto": "Mais pra frente você acompanha a revisão da serra."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele calcula o preço pela medida?",
+     "r": "Ainda não. Hoje guarda pedidos, compras e recebimentos."
+    },
+    {
+     "p": "Ele avisa o cliente que ficou pronto?",
+     "r": "Não. Ele lembra você, e a mensagem é sua."
+    },
+    {
+     "p": "Serve pra oficina pequena?",
+     "r": "Sim, comece anotando o próximo pedido no WhatsApp."
+    }
+   ],
+   "cta": "Organizar meus quadros"
+  },
+  "en": {
+   "persona": "picture framer",
+   "titulo": "Framing orders, pickups and balances in order",
+   "bajada": "For the frame workshop: each order with its client, moulding bought and what's due when they collect.",
+   "dolores": [
+    {
+     "titulo": "Finished frames, no contact",
+     "texto": "Pieces wait on the shelf and you don't know who to call."
+    },
+    {
+     "titulo": "Deposit and balance at pickup",
+     "texto": "The client returns and you have to rebuild what they paid."
+    },
+    {
+     "titulo": "Materials unrecorded",
+     "texto": "Moulding and glass arrive separately and the cost gets lost."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Workshop clients",
+     "texto": "Each person's details without paper cards.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Ray, he brought a diploma to frame.",
+      "zymplo": "Ray is on your client list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Jobs on the bench",
+     "texto": "Note each order with size and chosen moulding.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: frame Ray's diploma, gold moulding, by Friday.",
+      "zymplo": "Task added: Ray's diploma, gold moulding, Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Moulding, glass and mounts",
+     "texto": "Record every supplier order.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought black moulding and anti-glare glass.",
+      "zymplo": "Purchase recorded: black moulding and anti-glare glass."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Who supplies you",
+     "texto": "Keep the moulding firm and the glazier.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Southern Mouldings as supplier.",
+      "zymplo": "Southern Mouldings added to your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balance on collection",
+     "texto": "Ask who owes before handing over.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Does Ray owe anything?",
+      "zymplo": "Yes, the rest of the diploma is pending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Call when it's ready",
+     "texto": "A nudge for you to phone people who haven't collected.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me tomorrow to ring Ray about his frame.",
+      "zymplo": "Noted: tomorrow I'll remind you to call Ray."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Quotes by size",
+     "texto": "Soon you'll be able to work out moulding, glass and mount and send it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote a frame for Celia's large photo.",
+      "zymplo": "This is how it will look: sizes, materials and total to approve."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Moulding on hand",
+     "texto": "Coming soon: know how many metres of each profile are left.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Any gold moulding left?",
+      "zymplo": "Soon you'll check here."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Workshop till",
+     "texto": "You'll be able to sell ready frames and prints with a record."
+    },
+    {
+     "titulo": "Books for your accountant",
+     "texto": "Coming soon: get your entries ready for whoever does your accounts."
+    },
+    {
+     "titulo": "Machine care",
+     "texto": "Later you'll track mitre saw servicing."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it price frames by size?",
+     "r": "Not yet. Today it holds orders, purchases and payments."
+    },
+    {
+     "p": "Does it tell clients their frame is ready?",
+     "r": "No. It reminds you, and you send the message."
+    },
+    {
+     "p": "Is it useful for a small shop?",
+     "r": "Yes, start by noting your next order on WhatsApp."
+    }
+   ],
+   "cta": "Organise my framing orders"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Hay marcos listos en el estante y no sabés a quién avisar."
+   },
+   {
+    "texto": "El cliente vuelve a buscar y tenés que reconstruir cuánto dejó."
+   },
+   {
+    "texto": "Pedís moldura y vidrio por separado y el costo se pierde."
+   }
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Guardá a Ramón, trae un diploma para enmarcar."
+    }
+   },
+   {
+    "texto": "Anotá cada encargo con medidas y marco elegido."
+   },
+   {
+    "texto": "Registrá cada pedido al proveedor."
+   },
+   {
+    "texto": "Guardá al de molduras y al vidriero.",
+    "ejemplo": {
+     "persona": "Guardá Molduras del Sur como proveedor."
+    }
+   },
+   {
+    "texto": "Preguntá qué clientes deben antes de entregar."
+   },
+   {
+    "texto": "Te recuerda a vos llamar a quien no pasó a retirar.",
+    "ejemplo": {
+     "persona": "Recordame mañana llamar a Ramón por su cuadro."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cotizá un marco para una foto grande de Celia."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te recuerda a vos y el mensaje lo mandás vos."
+   },
+   {
+    "r": "Sí, empezás anotando tu próximo encargo por WhatsApp."
+   }
+  ]
+ }
+}

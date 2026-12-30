@@ -1,0 +1,435 @@
+{
+ "id": "hospedaje",
+ "textos": {
+  "es": {
+   "persona": "posadero",
+   "titulo": "Llegadas, señas y saldos de tu posada bajo control",
+   "bajada": "Anota quién llega, quién dejó seña y qué falta cobrar, desde WhatsApp y sin soltar el mostrador.",
+   "dolores": [
+    {
+     "titulo": "La habitación prometida dos veces",
+     "texto": "Una reserva llegó por mensaje y otra por teléfono, y las dos quedaron para el sábado."
+    },
+    {
+     "titulo": "El huésped que se va sin saldar",
+     "texto": "Dejó la seña, consumió algo más y en el apuro de la salida nadie revisó."
+    },
+    {
+     "titulo": "Desayuno, lavandería y arreglos",
+     "texto": "Compras a diario y a fin de mes no sabes cuánto costó tener la casa abierta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entradas y salidas del día",
+     "texto": "Anota cada llegada con fecha y hora, recibe el aviso antes y pregunta qué hay esta semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Marcos llega el viernes a las tres, habitación del fondo",
+      "zymplo": "Anotado para el viernes a las tres. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo antes de la salida",
+     "texto": "Pregunta quién debe, cuánto está pendiente y marca lo pagado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Marcos quedó debiendo algo?",
+      "zymplo": "Tiene saldo pendiente. Cuando pague, dime y lo marco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lo que consume la casa",
+     "texto": "Registra pan, limpieza y arreglos; desde la foto del comprobante queda anotado el gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra del desayuno",
+      "zymplo": "Anoté el gasto del desayuno."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura de la estadía",
+     "texto": "Prepara y emite tu factura o nota electrónica donde ya está habilitada, según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El huésped pide factura",
+      "zymplo": "Si en tu país ya está habilitada, la preparo para que la confirmes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Cómo cerró el mes",
+     "texto": "Resumen de ingresos y gastos registrados, con informes y exportación desde la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumen del mes",
+      "zymplo": "Te muestro ingresos y gastos registrados del mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reservas en línea, en camino",
+     "texto": "Estamos preparando que el huésped reserve por su cuenta. Todavía no está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que la gente reserve habitación sola",
+      "zymplo": "Eso está en camino. Por ahora anoto las llegadas que me digas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Responder huéspedes, en camino",
+     "texto": "Estamos preparando un asistente para contestar consultas de disponibilidad y horarios.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Contesta tú a quien pregunta por el fin de semana",
+      "zymplo": "Eso está en camino. Por ahora puedo recordarte responderle."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Opiniones de huéspedes",
+     "texto": "En camino: pedir y seguir las reseñas de quienes se alojaron."
+    },
+    {
+     "titulo": "Vitrina de habitaciones",
+     "texto": "En camino: mostrar tus habitaciones con fotos."
+    },
+    {
+     "titulo": "Consumos en el mostrador",
+     "texto": "En camino: registrar bebidas y extras al momento."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sincroniza calendarios de los portales de reserva?",
+     "r": "No. Tú anotas cada llegada."
+    },
+    {
+     "p": "¿Muestra qué habitaciones están libres?",
+     "r": "No hay mapa de habitaciones. Puedes preguntar qué tienes anotado cada día."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y cargas las llegadas que ya tienes confirmadas."
+    }
+   ],
+   "cta": "Anota tu próxima llegada"
+  },
+  "pt": {
+   "persona": "dono de pousada",
+   "titulo": "Chegadas, sinais e saldos da pousada em ordem",
+   "bajada": "Anote quem chega, quem deu sinal e o que falta receber, pelo WhatsApp e sem largar o balcão.",
+   "dolores": [
+    {
+     "titulo": "O quarto prometido duas vezes",
+     "texto": "Uma reserva veio por mensagem, outra por telefone, e as duas caíram no sábado."
+    },
+    {
+     "titulo": "O hóspede que sai sem acertar",
+     "texto": "Deu o sinal, consumiu mais e na correria da saída ninguém conferiu."
+    },
+    {
+     "titulo": "Café, lavanderia e consertos",
+     "texto": "Compra todo dia e no fim do mês não sabe quanto custou manter a casa aberta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entradas e saídas do dia",
+     "texto": "Anote cada chegada com data e hora, receba o aviso antes e pergunte o que tem na semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que o Marcos chega sexta às três, quarto dos fundos",
+      "zymplo": "Anotado para sexta às três. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo antes da saída",
+     "texto": "Pergunte quem deve, quanto está pendente e marque o pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Marcos ficou devendo?",
+      "zymplo": "Tem saldo pendente. Quando pagar, me avise que eu marco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O que a casa consome",
+     "texto": "Registre pão, limpeza e consertos; a partir da foto do comprovante o gasto fica anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra do café da manhã",
+      "zymplo": "Anotei o gasto do café da manhã."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota da hospedagem",
+     "texto": "Prepare e emita sua nota fiscal onde já está habilitada, conforme seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O hóspede pediu nota",
+      "zymplo": "Se já está habilitada no seu país, preparo para você confirmar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Como fechou o mês",
+     "texto": "Resumo de entradas e gastos registrados, com relatórios e exportação pelo app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumo do mês",
+      "zymplo": "Mostro as entradas e os gastos registrados no mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reservas online, a caminho",
+     "texto": "Estamos preparando para o hóspede reservar sozinho. Ainda não está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Deixa o pessoal reservar quarto sozinho",
+      "zymplo": "Isso está a caminho. Por ora anoto as chegadas que você me disser."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Atender hóspedes, a caminho",
+     "texto": "Estamos preparando um assistente para responder sobre vagas e horários.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Responde você quem pergunta do fim de semana",
+      "zymplo": "Isso está a caminho. Por enquanto posso te lembrar de responder."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Avaliações de hóspedes",
+     "texto": "A caminho: pedir e acompanhar avaliações de quem se hospedou."
+    },
+    {
+     "titulo": "Vitrine de quartos",
+     "texto": "A caminho: mostrar seus quartos com fotos."
+    },
+    {
+     "titulo": "Consumo no balcão",
+     "texto": "A caminho: registrar bebidas e extras na hora."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Sincroniza calendários dos sites de reserva?",
+     "r": "Não. Você anota cada chegada."
+    },
+    {
+     "p": "Mostra quais quartos estão livres?",
+     "r": "Não há mapa de quartos. Dá para perguntar o que está anotado em cada dia."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Escreva pelo WhatsApp e registre as chegadas já confirmadas."
+    }
+   ],
+   "cta": "Anote sua próxima chegada"
+  },
+  "en": {
+   "persona": "innkeeper",
+   "titulo": "Arrivals, deposits and balances at your inn, sorted",
+   "bajada": "Note who is arriving, who paid a deposit and what is still due, on WhatsApp, without leaving the desk.",
+   "dolores": [
+    {
+     "titulo": "The room promised twice",
+     "texto": "One booking came by message, another by phone, and both landed on Saturday."
+    },
+    {
+     "titulo": "The guest who leaves owing",
+     "texto": "They paid a deposit, used extras, and in the rush of checkout nobody looked."
+    },
+    {
+     "titulo": "Breakfast, laundry and repairs",
+     "texto": "You buy daily and at month end cannot tell what it cost to stay open."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Arrivals and departures",
+     "texto": "Note each arrival with date and time, get an alert before, and ask what is on this week.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Marcos arrives Friday at three, back room",
+      "zymplo": "Noted for Friday at three. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balance before checkout",
+     "texto": "Ask who owes, how much is pending, and mark what is paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Does Marcos still owe anything?",
+      "zymplo": "He has a pending balance. Tell me when he pays and I will mark it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "What the house uses",
+     "texto": "Record bread, cleaning and repairs; a photo of the receipt logs the expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the breakfast shopping",
+      "zymplo": "I logged the breakfast expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice for the stay",
+     "texto": "Prepare and issue your e-invoice where already enabled, depending on your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The guest asks for an invoice",
+      "zymplo": "If it is enabled in your country, I will prepare it for you to confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "How the month closed",
+     "texto": "Summary of recorded income and expenses, with reports and export from the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Month summary",
+      "zymplo": "Here are the recorded income and expenses for the month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Online booking, on the way",
+     "texto": "We are preparing for guests to book on their own. Not available yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Let people book rooms themselves",
+      "zymplo": "That is on the way. For now I note the arrivals you tell me."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Guest replies, on the way",
+     "texto": "We are preparing an assistant to answer questions on availability and times.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "You answer whoever asks about the weekend",
+      "zymplo": "That is on the way. For now I can remind you to reply."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Guest reviews",
+     "texto": "On the way: ask for and follow reviews from people who stayed."
+    },
+    {
+     "titulo": "Room showcase",
+     "texto": "On the way: show your rooms with photos."
+    },
+    {
+     "titulo": "Extras at the desk",
+     "texto": "On the way: record drinks and extras on the spot."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it sync booking site calendars?",
+     "r": "No. You note each arrival."
+    },
+    {
+     "p": "Does it show which rooms are free?",
+     "r": "There is no room chart. You can ask what is noted for each day."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Write on WhatsApp and enter the arrivals already confirmed."
+    }
+   ],
+   "cta": "Note your next arrival"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá quién llega, quién dejó seña y qué falta cobrar, desde WhatsApp y sin soltar el mostrador.",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Comprás a diario y a fin de mes no sabés cuánto costó tener la casa abierta."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá cada llegada con fecha y hora, recibí el aviso antes y preguntá qué hay esta semana.",
+    "ejemplo": {
+     "persona": "Anotá que Marcos llega el viernes a las tres, habitación del fondo"
+    }
+   },
+   {
+    "texto": "Preguntá quién debe, cuánto está pendiente y marcá lo pagado.",
+    "ejemplo": {
+     "zymplo": "Tiene saldo pendiente. Cuando pague, decime y lo marco."
+    }
+   },
+   {
+    "texto": "Registrá pan, limpieza y arreglos; desde la foto del comprobante queda anotado el gasto."
+   },
+   {
+    "texto": "Prepará y emití tu factura o nota electrónica donde ya está habilitada, según tu país."
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Contestá vos a quien pregunta por el fin de semana"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Vos anotás cada llegada."
+   },
+   {
+    "r": "No hay mapa de habitaciones. Podés preguntar qué tenés anotado cada día."
+   },
+   {
+    "r": "Escribís por WhatsApp y cargás las llegadas que ya tenés confirmadas."
+   }
+  ],
+  "cta": "Anotá tu próxima llegada"
+ }
+}

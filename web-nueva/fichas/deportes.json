@@ -1,0 +1,420 @@
+{
+ "id": "deportes",
+ "textos": {
+  "es": {
+   "persona": "quien vende artículos deportivos",
+   "titulo": "Que ningún equipo del barrio se lleve las camisetas sin pagar",
+   "bajada": "Para tu casa de deportes: quién debe, ventas a clubes, facturas y resumen del mes, todo desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El pedido del equipo a medio pagar",
+     "texto": "El delegado pagó una parte, los jugadores iban a completar y la cuenta quedó en la nada."
+    },
+    {
+     "titulo": "Talles que se agotan sin que te enteres",
+     "texto": "Llega alguien por botines de su número y recién ahí descubres que no quedaban."
+    },
+    {
+     "titulo": "Cuentas de clubes repartidas en chats",
+     "texto": "Cada profe te pide por un lado y tienes que releer todo para saber qué le entregaste."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Lo vencido a la vista",
+     "texto": "Te dice quién te debe y qué está vencido. El mensaje al deudor lo mandas tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quién me debe de los equipos",
+      "zymplo": "Tienen saldo el equipo de Mauro y el club de Elena. Lo de Mauro ya venció."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada club y cliente",
+     "texto": "Delegados, profes y clientes con su historia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Mauro, delegado del equipo de fútbol",
+      "zymplo": "Ficha de Mauro creada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Talles y modelos",
+     "texto": "En camino: vas a poder preguntar qué talles quedan.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quedan botines talle cuarenta y dos",
+      "zymplo": "Así se vería: te quedan dos pares de ese talle. ¿Aparto uno?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para el club",
+     "texto": "Factura o nota desde el chat, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme la factura de las pelotas para el club de Elena",
+      "zymplo": "Te muestro los datos del club antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes en claro",
+     "texto": "Cuánto entró y cuánto salió, en un resumen.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame cómo cerró el mes",
+      "zymplo": "Aquí tienes ingresos y gastos del mes, listos para tu contador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Todo por WhatsApp",
+     "texto": "Manda un audio desde el local o desde la cancha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí unas canilleras a Iván",
+      "zymplo": "Anoto la venta a Iván. ¿Qué importe fue?"
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Punto de venta",
+     "texto": "Vas a poder cobrar en el mostrador y dejarlo registrado de una."
+    },
+    {
+     "titulo": "Tienda en internet",
+     "texto": "Vas a poder mostrar tus modelos en línea."
+    },
+    {
+     "titulo": "Alquileres",
+     "texto": "Vas a poder controlar lo que prestas y cuándo vuelve."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Le escribe al delegado para cobrar?",
+     "r": "No. Te avisa a ti quién debe y tú decides cómo escribirle."
+    },
+    {
+     "p": "¿Me dice qué talles quedan?",
+     "r": "Todavía no. El control de stock está en camino."
+    },
+    {
+     "p": "¿Sirve para anotar pagos por partes?",
+     "r": "Sí. Se anota la deuda y cada pago que van haciendo."
+    }
+   ],
+   "cta": "Cuidar mis cobros"
+  },
+  "pt": {
+   "persona": "quem vende artigos esportivos",
+   "titulo": "Que nenhum time do bairro leve as camisas sem pagar",
+   "bajada": "Pra sua loja de esportes: quem deve, vendas pra clubes, notas e resumo do mês, tudo pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O pedido do time pago pela metade",
+     "texto": "O responsável pagou uma parte, os jogadores iam completar e a conta ficou no ar."
+    },
+    {
+     "titulo": "Numeração que acaba sem você saber",
+     "texto": "A pessoa vem atrás da chuteira no número dela e só aí você vê que não tinha mais."
+    },
+    {
+     "titulo": "Contas de clubes espalhadas em conversas",
+     "texto": "Cada professor pede por um canto e você relê tudo pra saber o que entregou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "O vencido à vista",
+     "texto": "Diz quem te deve e o que venceu. A mensagem pro devedor é você quem manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem está me devendo dos times",
+      "zymplo": "O time do Mauro e o clube da Helena têm saldo. O do Mauro já venceu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada clube e cliente",
+     "texto": "Responsáveis, professores e clientes com histórico.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o Mauro, responsável pelo time de futebol",
+      "zymplo": "Ficha do Mauro criada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Numeração e modelos",
+     "texto": "Chegando: você vai poder perguntar quais números sobraram.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ainda tem chuteira quarenta e dois",
+      "zymplo": "Seria assim: restam dois pares desse número. Separo um?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pro clube",
+     "texto": "Nota pelo chat, nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota das bolas pro clube da Helena",
+      "zymplo": "Te mostro os dados do clube antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês às claras",
+     "texto": "Quanto entrou e quanto saiu, num resumo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra como fechou o mês",
+      "zymplo": "Aqui estão entradas e gastos do mês, prontos pro contador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "Tudo pelo WhatsApp",
+     "texto": "Mande um áudio da loja ou da quadra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi uma caneleira pro Ivan",
+      "zymplo": "Anoto a venda pro Ivan. Qual foi o valor?"
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ponto de venda",
+     "texto": "Você vai poder cobrar no balcão e já deixar registrado."
+    },
+    {
+     "titulo": "Loja na internet",
+     "texto": "Você vai poder mostrar seus modelos on-line."
+    },
+    {
+     "titulo": "Aluguéis",
+     "texto": "Você vai poder controlar o que empresta e quando volta."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele cobra o responsável do time?",
+     "r": "Não. Ele avisa você quem deve e você decide como falar."
+    },
+    {
+     "p": "Diz quais números sobraram?",
+     "r": "Ainda não. O controle de estoque está chegando."
+    },
+    {
+     "p": "Dá pra anotar pagamento em partes?",
+     "r": "Dá. Fica a dívida e cada pagamento que entrar."
+    }
+   ],
+   "cta": "Cuidar das cobranças"
+  },
+  "en": {
+   "persona": "someone who sells sporting goods",
+   "titulo": "No local team walks off with the jerseys unpaid",
+   "bajada": "For your sports store: who owes, club sales, invoices and a monthly summary, all from WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The half-paid team order",
+     "texto": "The captain paid part, the players were going to cover the rest, and the balance faded away."
+    },
+    {
+     "titulo": "Sizes that run out unnoticed",
+     "texto": "Someone comes for boots in their size and only then you find there are none left."
+    },
+    {
+     "titulo": "Club orders scattered across chats",
+     "texto": "Each coach asks through a different place and you reread everything to see what you delivered."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Overdue at a glance",
+     "texto": "See who owes and what's overdue. You send the message to them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me from the teams",
+      "zymplo": "Mauro's team and Helen's club have balances. Mauro's is overdue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A card for each club and customer",
+     "texto": "Captains, coaches and shoppers with their history.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Mauro, captain of the soccer team",
+      "zymplo": "Mauro's card is created."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Sizes and models",
+     "texto": "Coming soon: you'll be able to ask which sizes are left.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Any size nine boots left",
+      "zymplo": "This is how it would look: two pairs left in that size. Set one aside?"
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice the club",
+     "texto": "Invoices from the chat, in the countries where available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the ball invoice for Helen's club",
+      "zymplo": "I'll show you the club details before issuing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "A clear month",
+     "texto": "Money in and money out, in one summary.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me how the month closed",
+      "zymplo": "Here's the month's income and expenses, ready for your accountant."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "whatsapp",
+     "titulo": "All on WhatsApp",
+     "texto": "Send a voice note from the store or the pitch.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I sold shin guards to Ivan",
+      "zymplo": "Noting the sale to Ivan. What was the amount?"
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Point of sale",
+     "texto": "You'll be able to ring up at the counter and have it recorded."
+    },
+    {
+     "titulo": "Online shop",
+     "texto": "You'll be able to show your models online."
+    },
+    {
+     "titulo": "Rentals",
+     "texto": "You'll be able to track what you lend out and when it returns."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it chase the team captain?",
+     "r": "No. It tells you who owes and you decide how to reach out."
+    },
+    {
+     "p": "Does it say which sizes are left?",
+     "r": "Not yet. Stock tracking is on the way."
+    },
+    {
+     "p": "Can I record part payments?",
+     "r": "Yes. The debt and each payment are kept."
+    }
+   ],
+   "cta": "Watch my collections"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Llega alguien por botines de su número y recién ahí descubrís que no quedaban."
+   },
+   {
+    "texto": "Cada profe te pide por un lado y tenés que releer todo para saber qué le entregaste."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Te dice quién te debe y qué está vencido. El mensaje al deudor lo mandás vos."
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá a Mauro, delegado del equipo de fútbol"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Haceme la factura de las pelotas para el club de Elena"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame cómo cerró el mes",
+     "zymplo": "Aquí tenés ingresos y gastos del mes, listos para tu contador."
+    }
+   },
+   {
+    "texto": "Mandá un audio desde el local o desde la cancha."
+   }
+  ],
+  "viene": [
+   {},
+   {},
+   {
+    "texto": "Vas a poder controlar lo que prestás y cuándo vuelve."
+   }
+  ],
+  "preguntas": [
+   {
+    "p": "¿Le escribí al delegado para cobrar?",
+    "r": "No. Te avisa a vos quién debe y vos decidís cómo escribirle."
+   },
+   {},
+   {
+    "r": "Sí. Se anotá la deuda y cada pago que van haciendo."
+   }
+  ]
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "ventas a clubes, facturas y",
+    "ventas a clubes y"
+   ]
+  ],
+  "en": [
+   [
+    "club sales, invoices and",
+    "club sales and"
+   ]
+  ]
+ }
+}

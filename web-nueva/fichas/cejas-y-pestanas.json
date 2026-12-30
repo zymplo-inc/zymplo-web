@@ -1,0 +1,428 @@
+{
+ "id": "cejas-y-pestanas",
+ "textos": {
+  "es": {
+   "persona": "Lashista o diseñadora de cejas",
+   "titulo": "El mapa de cada clienta y su retoque, sin buscar",
+   "bajada": "Para quien hace pestañas y cejas: qué curva, qué largo, qué tono y cuándo vuelve, todo a un audio de distancia.",
+   "dolores": [
+    {
+     "titulo": "¿Qué curva le puse?",
+     "texto": "Cada retoque empieza preguntando lo mismo y confiando en la memoria."
+    },
+    {
+     "titulo": "El retoque se enfría",
+     "texto": "Pasan las semanas, la clienta no agenda y el trabajo se cae."
+    },
+    {
+     "titulo": "Faltas que dejan la camilla vacía",
+     "texto": "Dos horas reservadas para alguien que no llega."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Diseño guardado por clienta",
+     "texto": "Curva, largo, tono de henna y sensibilidad anotados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota para Sofi: curva C, efecto rímel, se le irrita con pegamento fuerte.",
+      "zymplo": "Guardado en el historial de Sofi."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Retoques en tu agenda",
+     "texto": "Un audio al terminar y el próximo queda puesto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sofi vuelve en tres semanas, jueves a las cinco.",
+      "zymplo": "Anotado el jueves a las cinco: retoque de Sofi."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Seña con enlace",
+     "texto": "Según país y cuenta, pides la seña para asegurar el horario.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera la seña para Valen.",
+      "zymplo": "Enlace listo. Envíaselo; te pregunto antes de anotarlo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Quién quedó a deber",
+     "texto": "Pagos pendientes a la vista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me quedó debiendo?",
+      "zymplo": "Te deben Valen el volumen y Romi las cejas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Insumos que compraste",
+     "texto": "Adhesivo, pestañas y henna con fecha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré adhesivo nuevo hoy.",
+      "zymplo": "Anotado. Puedes pedirme que te recuerde revisar la fecha de apertura."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Consentimientos guardados",
+     "texto": "Foto de lo firmado antes del primer servicio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el consentimiento firmado de Romi.",
+      "zymplo": "Guardado en tus documentos a nombre de Romi."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reserva desde tu enlace, en camino",
+     "texto": "En camino: la clienta elige horario sola.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que Valen reserve sin preguntarme.",
+      "zymplo": "La reserva en línea viene en camino. Hoy me dictas el turno."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Premio por volver",
+     "texto": "En camino: que el retoque número tanto tenga recompensa."
+    },
+    {
+     "titulo": "Ficha de sensibilidad completa",
+     "texto": "En camino: registro formal de alergias y antecedentes."
+    },
+    {
+     "titulo": "Opiniones de las clientas",
+     "texto": "En camino: pedir y mostrar lo que opinan tras el diseño."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Avisa a la clienta que toca retoque?",
+     "r": "No solo. Te avisa a ti y le escribes con tu estilo."
+    },
+    {
+     "p": "¿Puedo guardar fotos del antes y después?",
+     "r": "Guarda fotos como documentos, con permiso de la clienta."
+    },
+    {
+     "p": "¿Sirve si trabajo en casa?",
+     "r": "Sí. Funciona por WhatsApp, desde donde atiendas."
+    }
+   ],
+   "cta": "Guardar mi primera clienta"
+  },
+  "pt": {
+   "persona": "Lash designer ou designer de sobrancelhas",
+   "titulo": "O mapa de cada cliente e a manutenção, sem caçar",
+   "bajada": "Pra quem faz cílios e sobrancelhas: qual curvatura, comprimento, tom e quando volta, tudo a um áudio de distância.",
+   "dolores": [
+    {
+     "titulo": "Que curvatura usei nela?",
+     "texto": "Cada manutenção começa perguntando o mesmo e confiando na memória."
+    },
+    {
+     "titulo": "A manutenção esfria",
+     "texto": "Passam semanas, a cliente não marca e o trabalho se perde."
+    },
+    {
+     "titulo": "Falta deixa a maca vazia",
+     "texto": "Duas horas reservadas pra quem não aparece."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Design guardado por cliente",
+     "texto": "Curvatura, comprimento, tom de henna e sensibilidade anotados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota da Sofi: curva C, efeito rímel, irrita com cola forte.",
+      "zymplo": "Guardado no histórico da Sofi."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Manutenção na agenda",
+     "texto": "Um áudio no fim e a próxima já fica marcada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Sofi volta em três semanas, quinta às cinco.",
+      "zymplo": "Anotado quinta às cinco: manutenção da Sofi."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal por link",
+     "texto": "Conforme o país e a conta, você pede o sinal pra segurar o horário.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera o sinal da Valen.",
+      "zymplo": "Link pronto. Manda pra ela; pergunto antes de anotar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Quem ficou devendo",
+     "texto": "Pagamentos pendentes à vista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem me ficou devendo?",
+      "zymplo": "A Valen do volume e a Romi da sobrancelha."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Material que você comprou",
+     "texto": "Cola, fios e henna com data.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei cola nova hoje.",
+      "zymplo": "Anotado. Posso te lembrar de conferir a data de abertura."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Termos guardados",
+     "texto": "Foto do assinado antes do primeiro atendimento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o termo assinado da Romi.",
+      "zymplo": "Guardado nos seus documentos no nome da Romi."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reserva por link, a caminho",
+     "texto": "Em breve: a cliente escolhe o horário sozinha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Queria que a Valen marcasse sem perguntar.",
+      "zymplo": "Reserva online está a caminho. Hoje você me fala o horário."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Mimo pra quem volta",
+     "texto": "Em breve: recompensa nas manutenções frequentes."
+    },
+    {
+     "titulo": "Ficha completa de sensibilidade",
+     "texto": "Em breve: registro formal de alergias e histórico."
+    },
+    {
+     "titulo": "Avaliações das clientes",
+     "texto": "Em breve: pedir e mostrar a opinião depois do design."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele avisa a cliente da manutenção?",
+     "r": "Não sozinho. Avisa você, e você escreve do seu jeito."
+    },
+    {
+     "p": "Posso guardar fotos de antes e depois?",
+     "r": "Guarde como documento, com autorização da cliente."
+    },
+    {
+     "p": "Serve pra quem atende em casa?",
+     "r": "Serve. Funciona pelo WhatsApp, de onde você atender."
+    }
+   ],
+   "cta": "Guardar minha primeira cliente"
+  },
+  "en": {
+   "persona": "Lash artist or brow designer",
+   "titulo": "Every client’s map and refill, without digging",
+   "bajada": "For lash and brow artists: which curl, length, tint and when they return, all one voice note away.",
+   "dolores": [
+    {
+     "titulo": "Which curl did I use?",
+     "texto": "Each refill starts with the same question and trusting memory."
+    },
+    {
+     "titulo": "Refills go cold",
+     "texto": "Weeks pass, the client does not book and the work fades."
+    },
+    {
+     "titulo": "No-shows leave the bed empty",
+     "texto": "Two hours held for someone who never arrives."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Design kept per client",
+     "texto": "Curl, length, henna shade and sensitivity noted.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note for Sofi: C curl, mascara look, irritated by strong glue.",
+      "zymplo": "Saved in Sofi’s history."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Refills in your calendar",
+     "texto": "A voice note after the visit sets the next one.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sofi comes back in three weeks, Thursday at five.",
+      "zymplo": "Saved for Thursday at five: Sofi’s refill."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposit by link",
+     "texto": "Depending on country and account, request a deposit to hold the time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the deposit link for Val.",
+      "zymplo": "Link ready. Send it; I ask before logging it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Who still owes",
+     "texto": "Pending payments in view.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who still owes me?",
+      "zymplo": "Val for volume and Romi for brows."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Supplies you bought",
+     "texto": "Glue, lashes and henna with dates.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought new glue today.",
+      "zymplo": "Logged. I can remind you to check the opening date."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Consents kept",
+     "texto": "Photo of the signed form before the first service.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Romi’s signed consent.",
+      "zymplo": "Saved in your documents under Romi."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Booking by link, coming",
+     "texto": "Coming: the client picks a time alone.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want Val to book without asking me.",
+      "zymplo": "Online booking is coming. Today you tell me the slot."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reward for returning",
+     "texto": "Coming: perks for regular refills."
+    },
+    {
+     "titulo": "Full sensitivity record",
+     "texto": "Coming: a formal record of allergies and history."
+    },
+    {
+     "titulo": "Client reviews",
+     "texto": "Coming: ask for and show feedback after each set."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it tell the client a refill is due?",
+     "r": "Not on its own. It tells you and you write in your style."
+    },
+    {
+     "p": "Can I keep before and after photos?",
+     "r": "Keep them as documents, with the client’s permission."
+    },
+    {
+     "p": "Does it work if I see clients at home?",
+     "r": "Yes. It works over WhatsApp wherever you work."
+    }
+   ],
+   "cta": "Save my first client"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Anotá para Sofi: curva C, efecto rímel, se le irrita con pegamento fuerte."
+    }
+   },
+   {},
+   {
+    "texto": "Según país y cuenta, pedís la seña para asegurar el horario.",
+    "ejemplo": {
+     "persona": "Generá la seña para Valen.",
+     "zymplo": "Enlace listo. Enviáselo; te pregunto antes de anotarlo."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "Anotado. Podés pedirme que te recuerde revisar la fecha de apertura."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá el consentimiento firmado de Romi."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "La reserva en línea viene en camino. Hoy me dictás el turno."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No solo. Te avisa a vos y le escribís con tu estilo."
+   },
+   {
+    "r": "Guardá fotos como documentos, con permiso de la clienta."
+   },
+   {}
+  ]
+ }
+}

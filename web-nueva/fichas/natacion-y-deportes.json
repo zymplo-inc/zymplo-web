@@ -1,0 +1,411 @@
+{
+ "id": "natacion-y-deportes",
+ "textos": {
+  "es": {
+   "persona": "profesor de natación o de deportes",
+   "titulo": "Niveles, grupos y pagos de tus clases en el agua o la cancha",
+   "bajada": "Para quien enseña natación u otro deporte: el nivel de cada alumno, los grupos y lo cobrado, sin hojas mojadas.",
+   "dolores": [
+    {
+     "titulo": "Papel en el borde de la pileta",
+     "texto": "La lista se moja, el nivel de cada chico se anota donde se puede y después no se lee."
+    },
+    {
+     "titulo": "Recuperar clases",
+     "texto": "Una gripe, lluvia o cloro de más, y quedan clases por reponer que nadie lleva."
+    },
+    {
+     "titulo": "Pago por temporada",
+     "texto": "Unos pagan el mes, otros la temporada y algunos solo una prueba. Cerrar cuentas lleva una tarde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Familias y alumnos",
+     "texto": "Cada chico con su adulto de contacto, edad y grupo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Lautaro, seis años, grupo inicial, avisa la mamá.",
+      "zymplo": "Guardado Lautaro, grupo inicial, contacto de la mamá."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que ya logra",
+     "texto": "Anotas avances para saber cuándo pasa de nivel.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lautaro ya flota de espalda solo.",
+      "zymplo": "Anotado en su historial. Gran avance para el grupo inicial."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Horarios por andarivel o cancha",
+     "texto": "Grupos fijos y recuperaciones en tu agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuperación de Lautaro el sábado a las once.",
+      "zymplo": "Anotada el sábado a las once."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Enlace para el pago",
+     "texto": "Según el país y la cuenta conectada, la familia paga desde el enlace que le mandas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el enlace de la temporada para la mamá de Lautaro.",
+      "zymplo": "Con tu cuenta conectada te lo dejo para que lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Aptos y permisos guardados",
+     "texto": "El certificado médico o la autorización en un archivo que se encuentra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el apto médico de Lautaro.",
+      "zymplo": "Guardado con sus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Resumen de la temporada",
+     "texto": "En la app, lo cobrado y lo gastado mes a mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo cerró este mes?",
+      "zymplo": "Te muestro lo cobrado y los gastos que anotaste; el detalle está en la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cuota automática",
+     "texto": "En camino: el cobro mensual que se repite solo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra la cuota de cada familia cada mes.",
+      "zymplo": "Eso está en camino. Hoy te recuerdo la fecha."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Recuperaciones que elige la familia",
+     "texto": "En camino: reservar un lugar libre desde un enlace."
+    },
+    {
+     "titulo": "Ingreso al predio",
+     "texto": "En camino: saber quién entra y si está habilitado."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para clubes con muchos equipos?",
+     "r": "Está pensado para quien enseña o lleva una escuela chica. El trabajo entre varios está en camino."
+    },
+    {
+     "p": "¿Puedo anotar niveles de natación?",
+     "r": "Sí, como notas en el historial de cada alumno."
+    },
+    {
+     "p": "¿Las familias ven los avances?",
+     "r": "No entran a tus registros; si quieres contarles, les escribes tú."
+    }
+   ],
+   "cta": "Ordenar mis grupos"
+  },
+  "pt": {
+   "persona": "professor de natação ou de esportes",
+   "titulo": "Níveis, turmas e pagamentos das aulas na água ou na quadra",
+   "bajada": "Pra quem ensina natação ou outro esporte: nível de cada aluno, turmas e recebimentos sem folha molhada.",
+   "dolores": [
+    {
+     "titulo": "Papel na beira da piscina",
+     "texto": "A lista molha, o nível de cada criança vai onde dá e depois ninguém lê."
+    },
+    {
+     "titulo": "Repor aula",
+     "texto": "Gripe, chuva ou água fora do ponto, e sobram reposições que ninguém controla."
+    },
+    {
+     "titulo": "Pagamento por temporada",
+     "texto": "Uns pagam o mês, outros a temporada e alguns só o teste. Fechar conta toma uma tarde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Famílias e alunos",
+     "texto": "Cada criança com o adulto de contato, idade e turma.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Lautaro, seis anos, turma inicial, contato é a mãe.",
+      "zymplo": "Lautaro salvo na turma inicial, com a mãe de contato."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que ele já consegue",
+     "texto": "Você anota o avanço pra saber quando mudar de nível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Lautaro já boia de costas sozinho.",
+      "zymplo": "Anotado no histórico. Grande passo na turma inicial."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Horário por raia ou quadra",
+     "texto": "Turmas fixas e reposições na agenda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Reposição do Lautaro sábado às onze.",
+      "zymplo": "Marcada sábado às onze."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Link pra pagar",
+     "texto": "Conforme o país e a conta conectada, a família paga pelo link que você manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o link da temporada pra mãe do Lautaro.",
+      "zymplo": "Com sua conta conectada, deixo pronto pra enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Atestados e autorizações",
+     "texto": "Atestado médico ou termo num arquivo fácil de achar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o atestado do Lautaro.",
+      "zymplo": "Guardado nos documentos dele."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Resumo da temporada",
+     "texto": "No app, o recebido e o gasto mês a mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como fechou o mês?",
+      "zymplo": "Te mostro recebimentos e gastos anotados; o detalhe está no app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade automática",
+     "texto": "Em breve: a cobrança mensal se repetindo sozinha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra a mensalidade de cada família todo mês.",
+      "zymplo": "Isso está a caminho. Hoje eu te lembro da data."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reposição escolhida pela família",
+     "texto": "Em breve: reservar vaga livre por um link."
+    },
+    {
+     "titulo": "Entrada no clube",
+     "texto": "Em breve: saber quem entra e se está liberado."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra clube com muitas equipes?",
+     "r": "Foi pensado pra quem ensina ou toca uma escola pequena. Trabalho em equipe está a caminho."
+    },
+    {
+     "p": "Dá pra anotar nível de natação?",
+     "r": "Dá, como nota no histórico de cada aluno."
+    },
+    {
+     "p": "A família vê a evolução?",
+     "r": "Ela não entra nos seus registros; se quiser contar, você manda."
+    }
+   ],
+   "cta": "Organizar minhas turmas"
+  },
+  "en": {
+   "persona": "swim or sports coach",
+   "titulo": "Levels, groups and payments for pool and pitch lessons",
+   "bajada": "For swim and sports coaches: each learner's level, the groups and the money, with no soggy sheets.",
+   "dolores": [
+    {
+     "titulo": "Paper by the poolside",
+     "texto": "The list gets wet, levels go wherever they fit and later nobody can read them."
+    },
+    {
+     "titulo": "Make up sessions",
+     "texto": "Flu, rain or a cloudy pool leaves classes to repeat that nobody tracks."
+    },
+    {
+     "titulo": "Season payments",
+     "texto": "Some pay monthly, some the season, some just a trial. Closing accounts eats an afternoon."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "clientes",
+     "titulo": "Families and learners",
+     "texto": "Each child with contact adult, age and group.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Lautaro, six, beginners, his mum is the contact.",
+      "zymplo": "Lautaro saved in beginners, mum as contact."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What they can do now",
+     "texto": "Jot progress to know when to move up a level.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lautaro can float on his back alone.",
+      "zymplo": "Noted in his history. A big step for beginners."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Lane or court times",
+     "texto": "Fixed groups and make ups on your calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make up for Lautaro Saturday at eleven.",
+      "zymplo": "Booked Saturday at eleven."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Payment link",
+     "texto": "Depending on country and connected account, families pay from the link you send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build the season link for Lautaro's mum.",
+      "zymplo": "With your account connected, it is ready for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Medical notes and consents",
+     "texto": "Certificates and permissions in files you can find.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Lautaro's medical clearance.",
+      "zymplo": "Saved with his documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Season summary",
+     "texto": "In the app, money in and out month by month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did this month close?",
+      "zymplo": "Here are payments and costs you noted; details are in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Automatic fees",
+     "texto": "Coming: a monthly charge that repeats by itself.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Charge every family monthly.",
+      "zymplo": "That is coming. Today I remind you of the date."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Families pick make ups",
+     "texto": "Coming: book a free spot from a link."
+    },
+    {
+     "titulo": "Venue entry",
+     "texto": "Coming: know who comes in and whether they are cleared."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it suit clubs with many teams?",
+     "r": "It is built for coaches and small schools. Team working is coming."
+    },
+    {
+     "p": "Can I record swim levels?",
+     "r": "Yes, as notes on each learner's history."
+    },
+    {
+     "p": "Do families see progress?",
+     "r": "They do not enter your records; if you want to tell them, you message them."
+    }
+   ],
+   "cta": "Sort out my groups"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Guardá a Lautaro, seis años, grupo inicial, avisa la mamá."
+    }
+   },
+   {
+    "texto": "Anotás avances para saber cuándo pasa de nivel."
+   },
+   {},
+   {
+    "texto": "Según el país y la cuenta conectada, la familia paga desde el enlace que le mandás.",
+    "ejemplo": {
+     "persona": "Armá el enlace de la temporada para la mamá de Lautaro."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá el apto médico de Lautaro."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cobrá la cuota de cada familia cada mes."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "No entran a tus registros; si querés contarles, les escribís vos."
+   }
+  ]
+ }
+}

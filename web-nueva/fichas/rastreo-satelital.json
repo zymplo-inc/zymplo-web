@@ -1,0 +1,409 @@
+{
+ "id": "rastreo-satelital",
+ "textos": {
+  "es": {
+   "persona": "Instalador o proveedor de rastreo de vehículos",
+   "titulo": "Clientes de rastreo atendidos, instalados y al día",
+   "bajada": "Para quien instala y monitorea equipos en vehículos: consultas, visitas, abonos pendientes y soporte sin depender de la memoria.",
+   "dolores": [
+    {
+     "titulo": "El abono se atrasa en silencio",
+     "texto": "El cliente sigue usando el equipo y nadie nota que hace meses no paga."
+    },
+    {
+     "titulo": "Soporte a cualquier hora",
+     "texto": "Escriben porque el vehículo no aparece y la consulta se mezcla con las ventas nuevas."
+    },
+    {
+     "titulo": "Instalaciones que se corren",
+     "texto": "El auto no está, el técnico va igual y la agenda del día se arma de nuevo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interesados que no se pierden",
+     "texto": "Quién preguntó por rastreo y de qué canal llegó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a la constructora, preguntó por rastrear sus camionetas, vino por recomendación.",
+      "zymplo": "Anotada la constructora como interesada, origen: recomendación."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente con sus vehículos anotados",
+     "texto": "Contactos, patentes en la ficha y lo que se conversó.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Qué autos tiene la constructora?",
+      "zymplo": "En su ficha figuran tres camionetas y el contacto de compras."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Abonos vencidos a la vista",
+     "texto": "Te avisamos a ti y el mensaje de cobro lo mandas cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién está atrasado con el abono?",
+      "zymplo": "La remisería y un particular. ¿Preparo el mensaje para que lo envíes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Instalaciones y revisiones recordadas",
+     "texto": "Fechas de visita y control de equipos con aviso para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame revisar el equipo de la constructora el jueves.",
+      "zymplo": "Listo, te aviso el jueves por la mañana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Posiciones y alertas, en camino",
+     "texto": "En camino: ver en ZyMAP la última posición y los eventos de equipos compatibles.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "¿Dónde está la camioneta blanca?",
+      "zymplo": "Cuando el equipo esté conectado te muestro su última posición y la hora."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Consultas en una bandeja",
+     "texto": "Soporte y ventas llegan al mismo lugar y se sabe quién contesta.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Alguien atendió al señor que no ve su auto?",
+      "zymplo": "Lo tomó Julián. Dejó nota: pidió la ubicación del equipo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Service del vehículo, en camino",
+     "texto": "En camino: avisos por fecha o recorrido para tus clientes de flota.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Avisa cuando toque service a las camionetas.",
+      "zymplo": "Los planes de mantenimiento vienen en camino. Hoy te lo recuerdo en la fecha que elijas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Recorridos en el mapa",
+     "texto": "En camino: revisar por dónde pasó cada unidad."
+    },
+    {
+     "titulo": "Control de quién maneja",
+     "texto": "En camino: registrar accesos y autorizaciones."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo reemplaza mi rastreador?",
+     "r": "No. Hoy organiza tus clientes y cobros; el mapa de ZyMAP viene en camino."
+    },
+    {
+     "p": "¿Qué equipos funcionan?",
+     "r": "Hay que verlo caso por caso. Escríbenos con los modelos que usas."
+    },
+    {
+     "p": "¿El cliente recibe avisos automáticos de deuda?",
+     "r": "No. Tú decides y mandas cada mensaje."
+    }
+   ],
+   "cta": "Ordenar mis clientes"
+  },
+  "pt": {
+   "persona": "Instalador ou empresa de rastreamento veicular",
+   "titulo": "Cliente de rastreamento atendido, instalado e em dia",
+   "bajada": "Pra quem instala e monitora rastreador: consultas, visitas, mensalidades atrasadas e suporte sem depender da memória.",
+   "dolores": [
+    {
+     "titulo": "A mensalidade atrasa sem ninguém ver",
+     "texto": "O cliente segue usando o aparelho e ninguém nota que faz meses que não paga."
+    },
+    {
+     "titulo": "Suporte a qualquer hora",
+     "texto": "Escrevem porque o carro sumiu do mapa e a dúvida se mistura com venda nova."
+    },
+    {
+     "titulo": "Instalação que muda de hora",
+     "texto": "O carro não tá lá, o técnico vai mesmo assim e o dia se refaz."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interessado que não some",
+     "texto": "Quem perguntou por rastreador e por onde chegou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a construtora, quer rastrear as caminhonetes, veio por indicação.",
+      "zymplo": "Construtora anotada como interessada, origem: indicação."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente com os veículos anotados",
+     "texto": "Contatos, placas na ficha e o que foi conversado.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Quais carros a construtora tem?",
+      "zymplo": "Na ficha aparecem três caminhonetes e o contato de compras."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Mensalidade vencida à vista",
+     "texto": "A gente avisa você, e a cobrança vai quando você quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá atrasado na mensalidade?",
+      "zymplo": "A frota de carros com motorista e um particular. Preparo a mensagem pra você enviar?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Instalação e revisão lembradas",
+     "texto": "Datas de visita e checagem de aparelho com aviso pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de revisar o aparelho da construtora na quinta.",
+      "zymplo": "Feito, te aviso na quinta de manhã."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Posição e alerta, a caminho",
+     "texto": "Em breve: ver no ZyMAP a última posição e os eventos dos aparelhos compatíveis.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Onde tá a caminhonete branca?",
+      "zymplo": "Quando o aparelho estiver conectado, mostro a última posição e o horário."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Dúvidas numa caixa só",
+     "texto": "Suporte e venda chegam no mesmo lugar e fica claro quem responde.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Alguém atendeu o senhor que não acha o carro?",
+      "zymplo": "O Julião pegou. Deixou nota: pediu a localização do aparelho."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Revisão do veículo, em breve",
+     "texto": "Em breve: aviso por data ou rodagem pros clientes de frota.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Avisa quando as caminhonetes precisarem de revisão.",
+      "zymplo": "Plano de manutenção está a caminho. Hoje te lembro na data que você escolher."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Trajetos no mapa",
+     "texto": "Em breve: ver por onde cada carro passou."
+    },
+    {
+     "titulo": "Controle de quem dirige",
+     "texto": "Em breve: registrar acessos e autorizações."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo substitui meu rastreador?",
+     "r": "Não. Hoje ele organiza clientes e cobranças; o mapa do ZyMAP está a caminho."
+    },
+    {
+     "p": "Que aparelhos funcionam?",
+     "r": "Tem que ver caso a caso. Manda os modelos que você usa."
+    },
+    {
+     "p": "O cliente recebe cobrança automática?",
+     "r": "Não. Você decide e envia cada mensagem."
+    }
+   ],
+   "cta": "Organizar meus clientes"
+  },
+  "en": {
+   "persona": "Vehicle tracking installer or provider",
+   "titulo": "Tracking clients served, fitted and paid up",
+   "bajada": "For people who fit and monitor vehicle trackers: enquiries, visits, overdue fees and support without relying on memory.",
+   "dolores": [
+    {
+     "titulo": "Fees slip quietly",
+     "texto": "The client keeps using the unit and nobody notices months of unpaid fees."
+    },
+    {
+     "titulo": "Support at any hour",
+     "texto": "They write because the car vanished from the map and it mixes with new sales."
+    },
+    {
+     "titulo": "Installations that move",
+     "texto": "The car is not there, the fitter goes anyway and the day is rebuilt."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Enquiries that do not vanish",
+     "texto": "Who asked about tracking and where they came from.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note the builder, wants to track their pick-ups, came by referral.",
+      "zymplo": "Saved the builder as an enquiry, source: referral."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Each client with their vehicles noted",
+     "texto": "Contacts, plates on file and what was discussed.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Which cars does the builder have?",
+      "zymplo": "Their record shows three pick-ups and the purchasing contact."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Overdue fees in sight",
+     "texto": "We alert you, and you send the payment message when you choose.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who is behind on the monthly fee?",
+      "zymplo": "The car hire outfit and a private owner. Shall I draft the message for you?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Fittings and checks remembered",
+     "texto": "Visit dates and unit checks with reminders to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to check the builder’s unit on Thursday.",
+      "zymplo": "Done, I will remind you Thursday morning."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Positions and alerts, coming",
+     "texto": "Coming: see the last position and events of compatible units in ZyMAP.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Where is the white pick-up?",
+      "zymplo": "Once the unit is connected I will show its last position and time."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Queries in a shared inbox",
+     "texto": "Support and sales land together and it is clear who replies.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Did anyone help the man who cannot see his car?",
+      "zymplo": "Julian took it. His note: asked for the unit’s location."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mantenimiento",
+     "titulo": "Vehicle servicing, coming",
+     "texto": "Coming: alerts by date or distance for fleet clients.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Alert me when the pick-ups need servicing.",
+      "zymplo": "Maintenance plans are coming. Today I can remind you on a date you choose."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Journeys on a map",
+     "texto": "Coming: review where each vehicle went."
+    },
+    {
+     "titulo": "Driver access control",
+     "texto": "Coming: record access and authorisations."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo replace my tracker?",
+     "r": "No. Today it organises clients and payments; the ZyMAP map is coming."
+    },
+    {
+     "p": "Which devices work?",
+     "r": "It depends. Send us the models you use."
+    },
+    {
+     "p": "Do clients get automatic payment notices?",
+     "r": "No. You decide and send each message."
+    }
+   ],
+   "cta": "Organise my clients"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Anotá a la constructora, preguntó por rastrear sus camionetas, vino por recomendación."
+    }
+   },
+   {},
+   {
+    "texto": "Te avisamos a vos y el mensaje de cobro lo mandás cuando quieras."
+   },
+   {
+    "texto": "Fechas de visita y control de equipos con aviso para vos.",
+    "ejemplo": {
+     "persona": "Recordame revisar el equipo de la constructora el jueves."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Avisá cuando toque service a las camionetas."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Hay que verlo caso por caso. Escribinos con los modelos que usás."
+   },
+   {
+    "r": "No. Vos decidís y mandás cada mensaje."
+   }
+  ]
+ }
+}

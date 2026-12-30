@@ -1,0 +1,434 @@
+{
+ "id": "editorial-y-publicaciones",
+ "textos": {
+  "es": {
+   "persona": "editor",
+   "titulo": "Tu editorial al día, desde el WhatsApp",
+   "bajada": "Anota ventas, cobros de librerías y entregas de imprenta escribiendo o con un audio, sin perder el hilo entre un título y otro.",
+   "dolores": [
+    {
+     "titulo": "Librerías que pagan tarde",
+     "texto": "Dejaste libros hace meses y ya no sabes qué librería te debe y cuál ya te pagó."
+    },
+    {
+     "titulo": "Fechas que se pisan",
+     "texto": "Correcciones, tapa, imprenta y presentación: un atraso en una etapa te corre todo el lanzamiento."
+    },
+    {
+     "titulo": "Cuentas por título difusas",
+     "texto": "Pagas papel, imprenta y traducción en momentos distintos y al cierre no sabes cuánto se fue."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Qué librería te debe",
+     "texto": "Consultas lo pendiente y lo vencido, y marcas lo que ya entró. Antes de anotar un cobro te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe libros?",
+      "zymplo": "Tienes pendiente a la librería de Marta y a la de Julio. La de Marta está vencida."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Cada etapa del libro en tu lista",
+     "texto": "Anota corrección, maqueta, tapa e imprenta con fecha y te avisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mandar pruebas a la autora Lucía el viernes",
+      "zymplo": "Listo, quedó en tus pendientes para el viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos de imprenta y papel",
+     "texto": "Registra cada gasto apenas lo haces, o manda la foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pagué la imprenta de la novela de Pablo",
+      "zymplo": "¿Cuánto fue? Lo anoto como gasto de imprenta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Imprentas y colaboradores a mano",
+     "texto": "Ten en la app la lista de imprentas, correctores, traductores e ilustradores.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo mis imprentas?",
+      "zymplo": "En la app, en la lista de proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Cómo cerró el mes",
+     "texto": "Resumen de ingresos y gastos registrados. En la app sacas el informe y lo exportas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumen de este mes",
+      "zymplo": "Te paso lo que entró y lo que salió según lo que anotaste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Ejemplares y consignaciones",
+     "texto": "Estamos preparando el control de libros en depósito y en librerías. Todavía no está disponible.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántos libros quedan de la novela?",
+      "zymplo": "El control de ejemplares está en camino. Por ahora puedo anotarte que los cuentes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contratos con autores",
+     "texto": "La firma de contratos está en camino. Hoy puedes anotar el vencimiento como pendiente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que la autora firme el contrato desde el teléfono",
+      "zymplo": "La firma está en camino. Por ahora puedo recordarte que se lo mandes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "En camino: que librerías y lectores puedan pedir tus títulos."
+    },
+    {
+     "titulo": "Cuentas más completas",
+     "texto": "En camino. Hoy ves entradas, salidas y gastos registrados."
+    },
+    {
+     "titulo": "Catálogo de títulos",
+     "texto": "En camino: una vidriera con tus libros."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula regalías de autores?",
+     "r": "No. Puedes anotar el pago al autor como gasto y ponerte un aviso para la fecha."
+    },
+    {
+     "p": "¿Lleva el control de consignaciones?",
+     "r": "Todavía no, está en camino. Hoy anotas lo que cada librería te debe."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y cuentas tu primera venta, gasto o fecha de entrega."
+    }
+   ],
+   "cta": "Escríbenos y ordena tu próximo lanzamiento"
+  },
+  "pt": {
+   "persona": "editor",
+   "titulo": "Sua editora em dia, pelo WhatsApp",
+   "bajada": "Anote vendas, cobranças de livrarias e prazos de gráfica por texto ou áudio, sem se perder entre um título e outro.",
+   "dolores": [
+    {
+     "titulo": "Livraria que paga atrasado",
+     "texto": "Você deixou livros há meses e já não sabe qual livraria deve e qual já acertou."
+    },
+    {
+     "titulo": "Prazos que atropelam",
+     "texto": "Revisão, capa, gráfica e lançamento: um atraso numa etapa empurra tudo."
+    },
+    {
+     "titulo": "Custo por título no escuro",
+     "texto": "Papel, gráfica e tradução saem em datas diferentes e no fim você não sabe quanto foi."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Qual livraria está devendo",
+     "texto": "Você vê o pendente e o vencido e marca o que já entrou. Antes de anotar um recebimento, ele pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem está me devendo livro?",
+      "zymplo": "Está pendente a livraria da Marta e a do Júlio. A da Marta já venceu."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Cada etapa do livro na lista",
+     "texto": "Anote revisão, diagramação, capa e gráfica com data e receba o aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mandar as provas para a autora Lúcia na sexta",
+      "zymplo": "Pronto, ficou nas suas pendências para sexta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gastos de gráfica e papel",
+     "texto": "Registre cada gasto na hora ou mande a foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paguei a gráfica do romance do Paulo",
+      "zymplo": "Quanto foi? Anoto como gasto de gráfica."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Gráficas e parceiros à mão",
+     "texto": "Deixe no app a lista de gráficas, revisores, tradutores e ilustradores.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo minhas gráficas?",
+      "zymplo": "No app, na lista de fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Como fechou o mês",
+     "texto": "Resumo de receitas e despesas registradas. No app você gera o relatório e exporta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Resumo deste mês",
+      "zymplo": "Te mostro o que entrou e o que saiu pelo que você anotou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Exemplares e consignação",
+     "texto": "Estamos preparando o controle de livros no depósito e nas livrarias. Ainda não está disponível.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantos livros sobraram do romance?",
+      "zymplo": "O controle de exemplares está a caminho. Por enquanto posso te lembrar de contar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contratos com autores",
+     "texto": "A assinatura de contratos está a caminho. Hoje você anota o vencimento como pendência.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que a autora assine o contrato pelo celular",
+      "zymplo": "A assinatura está a caminho. Por enquanto posso te lembrar de enviar o contrato."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos online",
+     "texto": "A caminho: livrarias e leitores pedindo seus títulos."
+    },
+    {
+     "titulo": "Contas mais completas",
+     "texto": "A caminho. Hoje você vê entradas, saídas e despesas registradas."
+    },
+    {
+     "titulo": "Catálogo de títulos",
+     "texto": "A caminho: uma vitrine com seus livros."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula direitos autorais?",
+     "r": "Não. Você pode anotar o pagamento ao autor como despesa e criar um aviso para a data."
+    },
+    {
+     "p": "Controla consignação?",
+     "r": "Ainda não, está a caminho. Hoje você anota o que cada livraria deve."
+    },
+    {
+     "p": "Como começo?",
+     "r": "É só escrever no WhatsApp e contar sua primeira venda, despesa ou prazo."
+    }
+   ],
+   "cta": "Fale com a gente e organize o próximo lançamento"
+  },
+  "en": {
+   "persona": "publisher",
+   "titulo": "Your publishing house on track, over WhatsApp",
+   "bajada": "Log sales, bookshop balances and print deadlines by text or voice note, without losing the thread between titles.",
+   "dolores": [
+    {
+     "titulo": "Bookshops that pay late",
+     "texto": "You dropped off books months ago and no longer know who still owes you."
+    },
+    {
+     "titulo": "Deadlines that collide",
+     "texto": "Editing, cover, printer and launch: one late step pushes everything back."
+    },
+    {
+     "titulo": "Blurry cost per title",
+     "texto": "Paper, printing and translation are paid on different days, and at the end you cannot tell the total."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Which bookshop owes you",
+     "texto": "See what is pending or overdue and mark what came in. It asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who still owes me for books?",
+      "zymplo": "Marta's bookshop and Julio's bookshop are pending. Marta's is overdue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Every book stage on your list",
+     "texto": "Note editing, layout, cover and printing with a date and get a reminder.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send proofs to the author Lucy on Friday",
+      "zymplo": "Done, it is on your list for Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Printing and paper costs",
+     "texto": "Record each expense as it happens, or send a photo of the receipt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I paid the printer for Paul's novel",
+      "zymplo": "How much was it? I will log it as a printing expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Printers and freelancers at hand",
+     "texto": "Keep your printers, proofreaders, translators and illustrators listed in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where are my printers?",
+      "zymplo": "In the app, under suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "How the month closed",
+     "texto": "A summary of recorded income and expenses. Export reports from the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "This month's summary",
+      "zymplo": "Here is what came in and went out, based on what you recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Copies and consignment",
+     "texto": "We are preparing tracking for books in storage and in shops. It is not available yet.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many copies of the novel are left?",
+      "zymplo": "Copy tracking is on the way. For now I can remind you to count them."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Author contracts",
+     "texto": "Contract signing is on the way. Today you can note the due date as a task.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Let the author sign the contract on her phone",
+      "zymplo": "Signing is on the way. For now I can remind you to send it to her."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online orders",
+     "texto": "On the way: bookshops and readers ordering your titles."
+    },
+    {
+     "titulo": "Fuller accounts",
+     "texto": "On the way. Today you see money in, money out and recorded expenses."
+    },
+    {
+     "titulo": "Title catalogue",
+     "texto": "On the way: a showcase for your books."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it calculate royalties?",
+     "r": "No. You can log the author payment as an expense and set yourself a reminder."
+    },
+    {
+     "p": "Does it track consignment?",
+     "r": "Not yet, it is on the way. Today you note what each bookshop owes."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Message us on WhatsApp with your first sale, expense or deadline."
+    }
+   ],
+   "cta": "Message us and plan your next launch"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá ventas, cobros de librerías y entregas de imprenta escribiendo o con un audio, sin perder el hilo entre un título y otro.",
+  "dolores": [
+   {
+    "texto": "Dejaste libros hace meses y ya no sabés qué librería te debe y cuál ya te pagó."
+   },
+   {},
+   {
+    "texto": "Pagás papel, imprenta y traducción en momentos distintos y al cierre no sabés cuánto se fue."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Consultás lo pendiente y lo vencido, y marcás lo que ya entró. Antes de anotar un cobro te pregunta.",
+    "ejemplo": {
+     "zymplo": "Tenés pendiente a la librería de Marta y a la de Julio. La de Marta está vencida."
+    }
+   },
+   {
+    "texto": "Anotá corrección, maqueta, tapa e imprenta con fecha y te avisa."
+   },
+   {
+    "texto": "Registrá cada gasto apenas lo hacés, o mandá la foto del comprobante."
+   },
+   {
+    "texto": "Tené en la app la lista de imprentas, correctores, traductores e ilustradores."
+   },
+   {
+    "texto": "Resumen de ingresos y gastos registrados. En la app sacás el informe y lo exportás."
+   },
+   {},
+   {
+    "texto": "La firma de contratos está en camino. Hoy podés anotar el vencimiento como pendiente."
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Podés anotar el pago al autor como gasto y ponerte un aviso para la fecha."
+   },
+   {
+    "r": "Todavía no, está en camino. Hoy anotás lo que cada librería te debe."
+   },
+   {
+    "r": "Escribís por WhatsApp y contás tu primera venta, gasto o fecha de entrega."
+   }
+  ],
+  "cta": "Escribinos y ordená tu próximo lanzamiento"
+ }
+}

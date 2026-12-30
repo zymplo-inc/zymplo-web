@@ -1,0 +1,417 @@
+{
+ "id": "guardamuebles-y-depositos",
+ "textos": {
+  "es": {
+   "persona": "Dueño o dueña de guardamuebles",
+   "titulo": "Sabes qué box está ocupado y quién debe el mes",
+   "bajada": "Para depósitos y guardamuebles: consultas, contratos guardados, mensualidades pendientes y cada cliente con su box anotado.",
+   "dolores": [
+    {
+     "titulo": "El atraso se descubre tarde",
+     "texto": "El box sigue ocupado, nadie pagó hace meses y la deuda ya creció."
+    },
+    {
+     "titulo": "Preguntan por tamaño y se enfrían",
+     "texto": "La consulta llega fuera de horario y queda sin seguimiento."
+    },
+    {
+     "titulo": "Contrato en una carpeta perdida",
+     "texto": "Cuando hay que mostrar las condiciones, hay que revolver todo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interesados por espacio",
+     "texto": "Quién preguntó, qué tamaño y de dónde llegó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preguntó Elena por un box mediano, vio el cartel.",
+      "zymplo": "Anotada Elena: box mediano, origen: cartel."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Mensualidades vencidas",
+     "texto": "Te avisamos a ti y el mensaje de cobro lo mandas cuando decidas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién debe este mes?",
+      "zymplo": "Deben el box del señor Sosa y el de la librería. ¿Preparo los mensajes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Enlace para pagar",
+     "texto": "Según país y cuenta, mandas el enlace al inquilino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el enlace de cobro para Sosa.",
+      "zymplo": "Listo. Envíalo; te pregunto antes de anotar el pago."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada inquilino con su box",
+     "texto": "Número de espacio, contacto y observaciones.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda que la librería tiene el box del fondo.",
+      "zymplo": "Anotado en la ficha de la librería."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contratos y fotos de ingreso",
+     "texto": "Todo junto para responder reclamos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda las fotos de lo que dejó Elena.",
+      "zymplo": "Guardadas en tus documentos a nombre de Elena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cobro mensual repetido, en camino",
+     "texto": "En camino: la cuota armada una sola vez.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que la mensualidad de Sosa se cargue sola.",
+      "zymplo": "Los cobros recurrentes vienen en camino. Hoy te recuerdo la fecha."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Firma del contrato a distancia, en camino",
+     "texto": "En camino: el inquilino firma desde su teléfono.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda el contrato a Elena para firmar.",
+      "zymplo": "La firma en línea está en camino. Por ahora guarda la foto del contrato firmado."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reservar un espacio en línea",
+     "texto": "En camino: el interesado elige tamaño y deja sus datos."
+    },
+    {
+     "titulo": "Llamadas de clientes en un lugar",
+     "texto": "En camino: atender y dejar registro de quién llamó."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para abrir el portón o bloquear al moroso?",
+     "r": "No. No controla accesos; te avisa a ti de los atrasos."
+    },
+    {
+     "p": "¿Cuenta cuántos box quedan?",
+     "r": "No hay control de existencias de espacios. Anota el box en la ficha del inquilino."
+    },
+    {
+     "p": "¿Envía el aviso de deuda solo?",
+     "r": "No. Tú lo mandas."
+    }
+   ],
+   "cta": "Ordenar mi depósito"
+  },
+  "pt": {
+   "persona": "Dono ou dona de guarda-móveis",
+   "titulo": "Saiba qual box está ocupado e quem deve o mês",
+   "bajada": "Pra depósitos e guarda-móveis: consultas, contratos guardados, mensalidades em aberto e cada cliente com seu box anotado.",
+   "dolores": [
+    {
+     "titulo": "O atraso aparece tarde",
+     "texto": "O box segue ocupado, ninguém paga há meses e a dívida cresceu."
+    },
+    {
+     "titulo": "Perguntam o tamanho e somem",
+     "texto": "A consulta chega fora do horário e fica sem retorno."
+    },
+    {
+     "titulo": "Contrato numa pasta perdida",
+     "texto": "Na hora de mostrar as condições, é revirar tudo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interessados por espaço",
+     "texto": "Quem perguntou, que tamanho e de onde veio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Elena perguntou de um box médio, viu a placa.",
+      "zymplo": "Anotada a Elena: box médio, origem: placa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Mensalidades vencidas",
+     "texto": "A gente avisa você e a cobrança quem manda é você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem deve este mês?",
+      "zymplo": "O box do seu Sosa e o da livraria. Preparo as mensagens?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Link pra pagar",
+     "texto": "Conforme o país e a conta, você manda o link ao inquilino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera o link de cobrança do seu Sosa.",
+      "zymplo": "Pronto. Envia pra ele; pergunto antes de anotar o pagamento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada inquilino com seu box",
+     "texto": "Número do espaço, contato e observações.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Guarda que a livraria tem o box do fundo.",
+      "zymplo": "Anotado na ficha da livraria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contratos e fotos de entrada",
+     "texto": "Tudo junto pra responder reclamação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda as fotos do que a Elena deixou.",
+      "zymplo": "Guardadas nos seus documentos no nome da Elena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade que repete, em breve",
+     "texto": "Em breve: a cobrança montada uma vez só.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que a mensalidade do Sosa entre sozinha.",
+      "zymplo": "Cobrança recorrente está a caminho. Hoje te lembro a data."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Assinar contrato à distância, em breve",
+     "texto": "Em breve: o inquilino assina pelo celular.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o contrato pra Elena assinar.",
+      "zymplo": "A assinatura online está a caminho. Por enquanto guarde a foto do contrato assinado."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva de espaço online",
+     "texto": "Em breve: o interessado escolhe o tamanho e deixa os dados."
+    },
+    {
+     "titulo": "Ligações de clientes num só lugar",
+     "texto": "Em breve: atender e registrar quem ligou."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele abre o portão ou bloqueia quem deve?",
+     "r": "Não. Não controla acesso; avisa você dos atrasos."
+    },
+    {
+     "p": "Conta quantos boxes sobram?",
+     "r": "Não há controle de vagas. Anote o box na ficha do inquilino."
+    },
+    {
+     "p": "Manda o aviso de dívida sozinho?",
+     "r": "Não. Você envia."
+    }
+   ],
+   "cta": "Organizar meu depósito"
+  },
+  "en": {
+   "persona": "Self storage owner",
+   "titulo": "Know which unit is taken and who owes this month",
+   "bajada": "For storage businesses: enquiries, contracts kept, monthly fees outstanding and each client with their unit noted.",
+   "dolores": [
+    {
+     "titulo": "Arrears show up late",
+     "texto": "The unit is still full, nobody has paid for months and the debt has grown."
+    },
+    {
+     "titulo": "Size enquiries that cool off",
+     "texto": "The question arrives out of hours and nobody follows up."
+    },
+    {
+     "titulo": "Contracts in a lost folder",
+     "texto": "When terms must be shown, everything gets turned over."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Enquiries by space",
+     "texto": "Who asked, which size and where from.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Elena asked about a medium unit, saw the sign.",
+      "zymplo": "Saved Elena: medium unit, source: sign."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Overdue monthly fees",
+     "texto": "We alert you, and you send the request when you decide.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes this month?",
+      "zymplo": "Mr. Sosa’s unit and the bookshop’s. Shall I draft the messages?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "A link to pay",
+     "texto": "Depending on country and account, send the tenant a link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a payment link for Sosa.",
+      "zymplo": "Ready. Send it; I ask before logging the payment."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Each tenant with their unit",
+     "texto": "Space number, contact and remarks.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Note that the bookshop has the back unit.",
+      "zymplo": "Saved on the bookshop’s record."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contracts and intake photos",
+     "texto": "All together to answer claims.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the photos of what Elena left.",
+      "zymplo": "Saved in your documents under Elena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Repeating monthly charge, coming",
+     "texto": "Coming: set the fee up once.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want Sosa’s fee to load by itself.",
+      "zymplo": "Recurring charges are coming. Today I remind you of the date."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Remote contract signing, coming",
+     "texto": "Coming: the tenant signs on their phone.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send Elena the contract to sign.",
+      "zymplo": "Online signing is coming. For now keep a photo of the signed one."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online space booking",
+     "texto": "Coming: prospects pick a size and leave details."
+    },
+    {
+     "titulo": "Client calls in one place",
+     "texto": "Coming: answer and keep a record of who called."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it open the gate or lock out debtors?",
+     "r": "No. It does not control access; it alerts you about arrears."
+    },
+    {
+     "p": "Does it count free units?",
+     "r": "No vacancy control. Note the unit on the tenant record."
+    },
+    {
+     "p": "Does it send debt notices itself?",
+     "r": "No. You send them."
+    }
+   ],
+   "cta": "Organise my storage"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabés qué box está ocupado y quién debe el mes",
+  "resuelve": [
+   {},
+   {
+    "texto": "Te avisamos a vos y el mensaje de cobro lo mandás cuando decidas."
+   },
+   {
+    "texto": "Según país y cuenta, mandás el enlace al inquilino.",
+    "ejemplo": {
+     "persona": "Generá el enlace de cobro para Sosa.",
+     "zymplo": "Listo. Envialo; te pregunto antes de anotar el pago."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá que la librería tiene el box del fondo."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá las fotos de lo que dejó Elena."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Mandá el contrato a Elena para firmar."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. No controla accesos; te avisa a vos de los atrasos."
+   },
+   {
+    "r": "No hay control de existencias de espacios. Anotá el box en la ficha del inquilino."
+   },
+   {
+    "r": "No. Vos lo mandás."
+   }
+  ]
+ }
+}

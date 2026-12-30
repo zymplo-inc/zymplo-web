@@ -1,0 +1,440 @@
+{
+ "id": "animacion",
+ "textos": {
+  "es": {
+   "persona": "animadora o animador de fiestas",
+   "titulo": "Cumpleaños agendados y señas que no se pierden",
+   "bajada": "Para payasitos, magos y animadoras: cada cumple con hora y dirección, lo que dejaron de seña y lo que falta, desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Tres cumples el mismo sábado",
+     "texto": "Entre el pinta caritas y el viaje, una hora mal anotada te deja llegando tarde."
+    },
+    {
+     "titulo": "La mamá que confirmó por audio",
+     "texto": "Buscas la dirección en el chat justo cuando ya estás en camino."
+    },
+    {
+     "titulo": "Saldo al soplar las velitas",
+     "texto": "Te vas apurado a la siguiente fiesta y queda el resto sin anotar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Cumples con hora y dirección",
+     "texto": "Dicta la fiesta mientras la mamá todavía está en la llamada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda cumple de Benja, domingo a las 16, calle Las Rosas, tema dinosaurios.",
+      "zymplo": "Anotado: domingo 16 h, cumple de Benja, Las Rosas, dinosaurios."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Llevar lo que corresponde",
+     "texto": "Te avisa a ti que prepares globos, disfraz o parlante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el sábado a las 9 cargar el disfraz de pirata.",
+      "zymplo": "Listo. El sábado a las 9 te aviso: disfraz de pirata."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Señas y saldos",
+     "texto": "Anota lo que falta y revisa después del fin de semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué familias me quedaron debiendo?",
+      "zymplo": "Pendiente: mamá de Benja, saldo del domingo. Papá de Lola, saldo del sábado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Familias que vuelven",
+     "texto": "Guarda a cada familia para acordarte de ella cuando cumpla el hermanito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a la mamá de Lola como clienta.",
+      "zymplo": "Guardada: mamá de Lola, en tu lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gastos de materiales",
+     "texto": "Globos, pinturas y premios anotados desde la foto del ticket.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré globos y pinturas, mando el ticket.",
+      "zymplo": "¿Lo cargo como gasto de materiales?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Fechas pedidas solas",
+     "texto": "Pronto las familias van a poder pedir su horario desde un enlace.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero que puedan ver mis sábados libres.",
+      "zymplo": "Así se verá: un enlace donde piden fecha y tú confirmas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Condiciones firmadas",
+     "texto": "En camino: contrato con horario, duración y seña antes de la fiesta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda las condiciones a la mamá de Benja.",
+      "zymplo": "Pronto vas a poder mandarlas para firma desde acá."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Paquetes cotizados",
+     "texto": "Vas a poder armar la propuesta por duración y personajes."
+    },
+    {
+     "titulo": "Quién anima cada fiesta",
+     "texto": "En camino: anotar a qué ayudante le toca cada cumple."
+    },
+    {
+     "titulo": "Más familias",
+     "texto": "Más adelante podrás aparecer donde buscan animación."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Puedo anotar la fiesta mientras manejo?",
+     "r": "Manda un audio cuando pares. Zymplo lo pasa a tu agenda."
+    },
+    {
+     "p": "¿Zymplo les recuerda a las mamás la hora?",
+     "r": "No, los avisos son para ti. El mensaje a la familia lo mandas tú."
+    },
+    {
+     "p": "¿Sirve si cobro la seña en efectivo?",
+     "r": "Sí, la anotas como recibida después de confirmar."
+    }
+   ],
+   "cta": "Ordenar mis cumples"
+  },
+  "pt": {
+   "persona": "animadora ou animador de festas",
+   "titulo": "Aniversários na agenda e sinal que não se perde",
+   "bajada": "Pra recreador, mágico e palhaço: cada festa com hora e endereço, o sinal que entrou e o que falta, pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Três festas no mesmo sábado",
+     "texto": "Entre pintura de rosto e trânsito, um horário errado te faz chegar atrasado."
+    },
+    {
+     "titulo": "A mãe confirmou por áudio",
+     "texto": "Você caça o endereço no chat já a caminho da festa."
+    },
+    {
+     "titulo": "Acerto na hora do parabéns",
+     "texto": "Você corre pra próxima e o restante fica sem anotar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Festa com hora e endereço",
+     "texto": "Fale a festa enquanto a mãe ainda está na ligação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca aniversário do Benício, domingo às 16h, rua das Rosas, tema dinossauro.",
+      "zymplo": "Anotado: domingo 16h, festa do Benício, rua das Rosas, dinossauro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Não esquecer a fantasia",
+     "texto": "Ele te avisa pra separar balões, figurino ou caixa de som.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra sábado às 9h de colocar a fantasia de pirata no carro.",
+      "zymplo": "Combinado, sábado às 9h eu aviso: fantasia de pirata."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Sinal e restante",
+     "texto": "Anote o que falta e confira depois do fim de semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais famílias ficaram devendo?",
+      "zymplo": "Pendente: mãe do Benício, restante de domingo. Pai da Lola, restante de sábado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Famílias que chamam de novo",
+     "texto": "Guarde cada família pra lembrar dela no aniversário do irmãozinho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a mãe da Lola como cliente.",
+      "zymplo": "Salva: mãe da Lola, na sua lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gasto com material",
+     "texto": "Balão, tinta e brinde a partir da foto do cupom.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei balão e tinta, vou mandar o cupom.",
+      "zymplo": "Lanço como gasto de material?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Famílias pedindo data",
+     "texto": "Em breve vão poder pedir o horário por um link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que vejam meus sábados livres.",
+      "zymplo": "Vai ficar assim: um link onde pedem a data e você confirma."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Combinado assinado",
+     "texto": "Vem aí: contrato com horário, duração e sinal antes da festa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda as condições pra mãe do Benício.",
+      "zymplo": "Em breve dá pra enviar pra assinar por aqui."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pacotes orçados",
+     "texto": "Você vai montar a proposta por duração e personagens."
+    },
+    {
+     "titulo": "Quem anima cada festa",
+     "texto": "Vem aí: anotar qual ajudante vai em cada aniversário."
+    },
+    {
+     "titulo": "Mais famílias",
+     "texto": "Mais pra frente você vai poder aparecer pra quem procura recreação."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Dá pra anotar a festa no trânsito?",
+     "r": "Mande um áudio quando parar o carro. Ele vai pra sua agenda."
+    },
+    {
+     "p": "O Zymplo lembra a mãe do horário?",
+     "r": "Não, os avisos são pra você. A mensagem pra família é sua."
+    },
+    {
+     "p": "E se o sinal for em dinheiro?",
+     "r": "Sem problema, você anota como recebido depois de confirmar."
+    }
+   ],
+   "cta": "Organizar minhas festinhas"
+  },
+  "en": {
+   "persona": "party entertainer",
+   "titulo": "Birthday bookings and deposits that don't slip",
+   "bajada": "For clowns, magicians and kids' entertainers: each party's time and address, deposit taken and balance due, on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Three parties one Saturday",
+     "texto": "Between face painting and traffic, one wrong time and you're late."
+    },
+    {
+     "titulo": "A parent confirmed by voice note",
+     "texto": "You hunt for the address in the chat when you're already on the road."
+    },
+    {
+     "titulo": "Payment at cake time",
+     "texto": "You rush to the next party and the balance never gets noted."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Parties with time and address",
+     "texto": "Say the booking while the parent is still on the line.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book Ben's birthday, Sunday 4 pm, Rose Street, dinosaur theme.",
+      "zymplo": "Noted: Sunday 4 pm, Ben's party, Rose Street, dinosaurs."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Bring the right kit",
+     "texto": "A heads-up for you to pack balloons, costume or speaker.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Saturday at 9 to load the pirate costume.",
+      "zymplo": "Done. Saturday at 9: pirate costume."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Deposits and balances",
+     "texto": "Note what's left and check after the weekend.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which families still owe?",
+      "zymplo": "Pending: Ben's mum, Sunday balance. Lola's dad, Saturday balance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Families who book again",
+     "texto": "Keep each family so you remember them when the little brother turns five.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Lola's mum as a client.",
+      "zymplo": "Saved: Lola's mum, on your client list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Supply costs",
+     "texto": "Balloons, paints and prizes logged from a receipt photo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought balloons and paint, sending the receipt.",
+      "zymplo": "Log it as supplies?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Families requesting dates",
+     "texto": "Soon they'll be able to ask for a slot from a link.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I want people to see my free Saturdays.",
+      "zymplo": "This is how it will look: a link where they request and you confirm."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Terms signed",
+     "texto": "Coming soon: contract with time, length and deposit before the party.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send Ben's mum the terms.",
+      "zymplo": "Soon you'll be able to send them for signature here."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Package quotes",
+     "texto": "You'll be able to build offers by length and characters."
+    },
+    {
+     "titulo": "Who runs each party",
+     "texto": "Coming soon: note which helper covers each birthday."
+    },
+    {
+     "titulo": "More families",
+     "texto": "Later you'll be able to appear where parents search for entertainment."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I log a booking while travelling?",
+     "r": "Send a voice note once you stop. It goes into your calendar."
+    },
+    {
+     "p": "Does Zymplo remind parents of the time?",
+     "r": "No, reminders are for you. You send the family message."
+    },
+    {
+     "p": "What if the deposit is cash?",
+     "r": "Fine, record it as received after confirming."
+    }
+   ],
+   "cta": "Sort my party bookings"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Buscás la dirección en el chat justo cuando ya estás en camino."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Dictá la fiesta mientras la mamá todavía está en la llamada.",
+    "ejemplo": {
+     "persona": "Agendá cumple de Benja, domingo a las 16, calle Las Rosas, tema dinosaurios."
+    }
+   },
+   {
+    "texto": "Te avisa a vos que prepares globos, disfraz o parlante.",
+    "ejemplo": {
+     "persona": "Recordame el sábado a las 9 cargar el disfraz de pirata."
+    }
+   },
+   {
+    "texto": "Anotá lo que falta y revisá después del fin de semana."
+   },
+   {
+    "texto": "Guardá a cada familia para acordarte de ella cuando cumpla el hermanito.",
+    "ejemplo": {
+     "persona": "Guardá a la mamá de Lola como clienta."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "zymplo": "Así se verá: un enlace donde piden fecha y vos confirmás."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mandá las condiciones a la mamá de Benja."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Mandá un audio cuando pares. Zymplo lo pasa a tu agenda."
+   },
+   {
+    "r": "No, los avisos son para vos. El mensaje a la familia lo mandás vos."
+   },
+   {
+    "r": "Sí, la anotás como recibida después de confirmar."
+   }
+  ]
+ }
+}

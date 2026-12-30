@@ -1,0 +1,447 @@
+{
+ "id": "dj-y-sonido",
+ "textos": {
+  "es": {
+   "persona": "DJ o sonidista",
+   "titulo": "Cada fiesta con fecha, lugar y saldo anotados",
+   "bajada": "Para quien pone música y monta equipos: las fechas del fin de semana, las señas y lo que falta cobrar, todo desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Dos fiestas la misma noche",
+     "texto": "Te escriben mientras estás mezclando y dices que sí sin mirar qué había."
+    },
+    {
+     "titulo": "Cobrar a la madrugada",
+     "texto": "Desarmas cansado, queda un saldo y el lunes ya no recuerdas cuánto faltaba."
+    },
+    {
+     "titulo": "Pedidos de temas perdidos",
+     "texto": "El tema del vals y el horario de llegada quedaron en un audio de hace un mes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Fechas y horarios de montaje",
+     "texto": "Anota la fiesta con la hora de armado y el salón.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda el quince de Valentina, sábado 21, armo a las 18 en el club.",
+      "zymplo": "Anotado: sábado 21, armado 18 h, quince de Valentina en el club."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Consultas por fiestas",
+     "texto": "Guarda quién preguntó y de dónde llegó, para saber qué te trae trabajo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Rocío, preguntó por un casamiento, me vio en Instagram.",
+      "zymplo": "Anotada Rocío como interesada en casamiento. Origen: Instagram."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos pendientes",
+     "texto": "Antes de salir a la próxima fiesta sabes quién quedó debiendo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe todavía?",
+      "zymplo": "Pendiente: familia de Valentina, saldo del quince. Martín, saldo del casamiento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos antes de la fiesta",
+     "texto": "Te avisa a ti para confirmar el vals o cargar la furgoneta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el viernes a las 10 llamar a los novios por la lista de temas.",
+      "zymplo": "Listo, el viernes a las 10 te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Listas y preparativos",
+     "texto": "Los temas pedidos y el chequeo de cables en una lista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: descargar las canciones que pidió Rocío.",
+      "zymplo": "Tarea anotada: descargar canciones de Rocío."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propuesta por horas y equipos",
+     "texto": "Pronto vas a poder cotizar horas, luces y sonido en un mensaje prolijo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza cinco horas con luces para el casamiento de Rocío.",
+      "zymplo": "Así se verá: horas, luces y traslado separados, para que lo apruebes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato con hora de cierre",
+     "texto": "En camino: firmar horarios, extensión y seña antes del evento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda el contrato a los novios.",
+      "zymplo": "Pronto vas a poder enviarlo para firma y ver el estado."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Consulta de fechas libres",
+     "texto": "Más adelante podrán pedir tu fecha desde un enlace."
+    },
+    {
+     "titulo": "Tus paquetes a la vista",
+     "texto": "En camino: una página con lo que ofreces para quien pregunta."
+    },
+    {
+     "titulo": "Lista de temas del cliente",
+     "texto": "Pronto los novios podrán completar sus pedidos en un formulario."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve si trabajo solo los fines de semana?",
+     "r": "Sí. Anota las fiestas cuando las cierres y pregunta por saldos cuando quieras."
+    },
+    {
+     "p": "¿El recibo se lo manda solo al cliente?",
+     "r": "No. El recibo lo armas en la app sobre un cobro anotado y lo compartes tú."
+    },
+    {
+     "p": "¿Tengo que descargar algo para empezar?",
+     "r": "No, para la primera consulta basta escribir por WhatsApp."
+    }
+   ],
+   "cta": "Ordenar mis fiestas"
+  },
+  "pt": {
+   "persona": "DJ ou técnico de som",
+   "titulo": "Cada festa com data, local e saldo anotados",
+   "bajada": "Pra quem toca e monta o som: datas do fim de semana, sinais e o que falta receber, tudo pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Duas festas na mesma noite",
+     "texto": "Chamam enquanto você mixa e você diz sim sem olhar o que já tinha."
+    },
+    {
+     "titulo": "Acerto de madrugada",
+     "texto": "Você desmonta cansado, fica um saldo e na segunda não lembra quanto faltava."
+    },
+    {
+     "titulo": "Pedido de música sumido",
+     "texto": "A música da valsa e o horário de chegada ficaram num áudio do mês passado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Datas e hora de montagem",
+     "texto": "Anote a festa com o horário de montar e o salão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca os quinze anos da Valentina, sábado 21, monto às 18h no clube.",
+      "zymplo": "Anotado: sábado 21, montagem 18h, quinze anos da Valentina no clube."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Gente que pediu data",
+     "texto": "Guarde quem perguntou e de onde veio, pra saber o que traz trabalho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Raíssa, perguntou de casamento, me viu no Instagram.",
+      "zymplo": "Anotada a Raíssa como interessada em casamento. Origem: Instagram."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos em aberto",
+     "texto": "Antes da próxima festa você sabe quem ficou devendo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem ainda tá me devendo?",
+      "zymplo": "Pendente: família da Valentina, saldo dos quinze. Martim, saldo do casamento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso antes do evento",
+     "texto": "Ele avisa você pra confirmar a valsa ou carregar a van.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra sexta às 10h de ligar pros noivos sobre as músicas.",
+      "zymplo": "Fechado, sexta às 10h eu te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Playlist e preparação",
+     "texto": "Músicas pedidas e conferência dos cabos numa lista só.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: baixar as músicas que a Raíssa pediu.",
+      "zymplo": "Tarefa anotada: baixar as músicas da Raíssa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento por hora e equipamento",
+     "texto": "Em breve vai dar pra orçar horas, luz e som numa mensagem caprichada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orça cinco horas com iluminação pro casamento da Raíssa.",
+      "zymplo": "Vai ficar assim: horas, luz e deslocamento separados, pra você aprovar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato com hora de encerrar",
+     "texto": "Vem aí: assinar horário, hora extra e sinal antes do evento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o contrato pros noivos.",
+      "zymplo": "Em breve dá pra enviar pra assinatura e acompanhar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Consulta de datas livres",
+     "texto": "Mais pra frente vão poder pedir sua data por um link."
+    },
+    {
+     "titulo": "Seus pacotes à vista",
+     "texto": "Vem aí: uma página com o que você oferece pra quem pergunta."
+    },
+    {
+     "titulo": "Lista de músicas do cliente",
+     "texto": "Em breve os noivos vão poder preencher os pedidos num formulário."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve se eu só toco fim de semana?",
+     "r": "Sim. Anote as festas quando fechar e pergunte pelos saldos quando quiser."
+    },
+    {
+     "p": "O recibo vai sozinho pro cliente?",
+     "r": "Não. Você monta no app em cima de um valor anotado e compartilha."
+    },
+    {
+     "p": "Preciso baixar alguma coisa pra começar?",
+     "r": "Não, pra primeira conversa basta mandar no WhatsApp."
+    }
+   ],
+   "cta": "Organizar minhas festas"
+  },
+  "en": {
+   "persona": "DJ or sound tech",
+   "titulo": "Every party with its date, venue and balance",
+   "bajada": "For people who play and rig the sound: weekend dates, deposits and money still owed, all from WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Two parties, one night",
+     "texto": "A message lands mid-set and you say yes without checking."
+    },
+    {
+     "titulo": "Settling up at dawn",
+     "texto": "You pack out exhausted, a balance is left and by Monday you forget how much."
+    },
+    {
+     "titulo": "Lost song requests",
+     "texto": "The first dance track and arrival time sit in a month-old voice note."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Dates and load-in times",
+     "texto": "Note the party with setup time and venue.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book Valentina's sweet fifteen, Saturday the 21st, load-in 6 pm at the club.",
+      "zymplo": "Noted: Saturday the 21st, load-in 6 pm, Valentina's party at the club."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Booking enquiries",
+     "texto": "Keep who asked and where they found you, so you know what brings work.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Rosie asked about a wedding, saw me on Instagram.",
+      "zymplo": "Rosie saved as a wedding enquiry. Source: Instagram."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Open balances",
+     "texto": "Before the next gig you know who still owes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who still owes me?",
+      "zymplo": "Pending: Valentina's family, party balance. Martin, wedding balance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pre-event nudges",
+     "texto": "A heads-up for you to confirm the first dance or load the van.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Friday at 10 to call the couple about their songs.",
+      "zymplo": "Sure, Friday at 10 I'll remind you."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Playlist and prep",
+     "texto": "Requested tracks and cable checks in one list.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: download the songs Rosie asked for.",
+      "zymplo": "Task added: download Rosie's songs."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Quotes by hours and gear",
+     "texto": "Soon you'll be able to price hours, lights and sound in one tidy message.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote five hours with lighting for Rosie's wedding.",
+      "zymplo": "This is how it will look: hours, lights and travel listed apart for your approval."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contract with a finish time",
+     "texto": "Coming soon: sign timing, overtime and deposit before the event.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send the couple the contract.",
+      "zymplo": "Soon you'll be able to send it for signature and track it."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Open-date requests",
+     "texto": "Later, people will be able to ask for your date from a link."
+    },
+    {
+     "titulo": "Your packages on show",
+     "texto": "Coming soon: a page with what you offer for anyone who asks."
+    },
+    {
+     "titulo": "Client song list",
+     "texto": "Soon couples will be able to fill in their requests in a form."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Is it useful if I only work weekends?",
+     "r": "Yes. Note parties as you close them and ask about balances any time."
+    },
+    {
+     "p": "Does the receipt go to the client by itself?",
+     "r": "No. You build it in the app from a recorded payment and share it yourself."
+    },
+    {
+     "p": "Do I have to download anything to start?",
+     "r": "No, a WhatsApp message is enough for your first question."
+    }
+   ],
+   "cta": "Line up my gigs"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Te escriben mientras estás mezclando y decís que sí sin mirar qué había."
+   },
+   {
+    "texto": "Desarmás cansado, queda un saldo y el lunes ya no recordás cuánto faltaba."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá la fiesta con la hora de armado y el salón.",
+    "ejemplo": {
+     "persona": "Agendá el quince de Valentina, sábado 21, armo a las 18 en el club."
+    }
+   },
+   {
+    "texto": "Guardá quién preguntó y de dónde llegó, para saber qué te trae trabajo.",
+    "ejemplo": {
+     "persona": "Anotá a Rocío, preguntó por un casamiento, me vio en Instagram."
+    }
+   },
+   {
+    "texto": "Antes de salir a la próxima fiesta sabés quién quedó debiendo."
+   },
+   {
+    "texto": "Te avisa a vos para confirmar el vals o cargar la furgoneta.",
+    "ejemplo": {
+     "persona": "Recordame el viernes a las 10 llamar a los novios por la lista de temas."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cotizá cinco horas con luces para el casamiento de Rocío."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mandá el contrato a los novios."
+    }
+   }
+  ],
+  "viene": [
+   {},
+   {
+    "texto": "En camino: una página con lo que ofrecés para quien pregunta."
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Sí. Anotá las fiestas cuando las cierres y preguntá por saldos cuando quieras."
+   },
+   {
+    "r": "No. El recibo lo armás en la app sobre un cobro anotado y lo compartís vos."
+   },
+   {}
+  ]
+ }
+}

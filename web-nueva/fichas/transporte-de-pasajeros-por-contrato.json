@@ -1,0 +1,439 @@
+{
+ "id": "transporte-de-pasajeros-por-contrato",
+ "textos": {
+  "es": {
+   "persona": "Operador de transporte contratado",
+   "titulo": "Contratos de traslado sin dobles reservas ni olvidos",
+   "bajada": "Para charters, combis y traslados de personal o turismo: fechas tomadas, choferes con su tarea, facturas y saldos claros.",
+   "dolores": [
+    {
+     "titulo": "Un fin de semana vendido dos veces",
+     "texto": "El mismo vehículo queda prometido a dos grupos y uno se entera tarde."
+    },
+    {
+     "titulo": "Cotizaciones que se enfrían",
+     "texto": "Se pide precio para un evento, se contesta tarde y el cliente contrata otro."
+    },
+    {
+     "titulo": "El saldo del contrato se demora",
+     "texto": "Seña cobrada, servicio hecho y la empresa paga cuando quiere."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Calendario de servicios",
+     "texto": "Cada traslado con fecha, hora y punto de encuentro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Domingo, grupo del colegio al parque, salida a las ocho.",
+      "zymplo": "Anotado domingo a las ocho: grupo del colegio al parque."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Consultas sin respuesta a la vista",
+     "texto": "Quién preguntó, para qué fecha y de dónde llegó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a la agencia Sol, pregunta por un traslado de boda.",
+      "zymplo": "Anotada la agencia Sol: traslado de boda. ¿Te recuerdo responder?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Cada chofer con su encargo",
+     "texto": "Asigna la tarea y mira si quedó pendiente.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Crea tarea para Néstor: lavar la combi antes del domingo.",
+      "zymplo": "Tarea creada para Néstor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu factura o nota del servicio",
+     "texto": "Donde esté disponible, emites al cliente que contrató.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura el traslado de personal de la fábrica.",
+      "zymplo": "La preparo con sus datos; confirma antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos de contratos",
+     "texto": "Ves lo pendiente y mandas el mensaje cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué falta cobrar de la fábrica?",
+      "zymplo": "Queda el saldo del servicio del viernes. ¿Preparo el mensaje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contratos y seguros guardados",
+     "texto": "Fotos de lo firmado y pólizas, a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la póliza de la combi grande.",
+      "zymplo": "Guardada en tus documentos como póliza de la combi grande."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización por escrito, en camino",
+     "texto": "En camino: armar el presupuesto con recorrido y horas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Presupuesto para la boda del sábado.",
+      "zymplo": "El presupuesto en documento viene en camino. Te dejo un borrador de texto para copiar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Recorrido en el mapa",
+     "texto": "En camino: calcular el trayecto antes de cotizar."
+    },
+    {
+     "titulo": "Unidades en vivo",
+     "texto": "En camino: saber por dónde va cada vehículo."
+    },
+    {
+     "titulo": "Service programado",
+     "texto": "En camino: avisos de revisión por unidad."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Evita dos reservas el mismo día?",
+     "r": "Ves tu agenda al anotar; revisar cada vehículo aparte todavía es tarea tuya."
+    },
+    {
+     "p": "¿Cumple los registros que exige la autoridad?",
+     "r": "No genera registros de autoridad. Cuida tus documentos y emite donde está disponible."
+    },
+    {
+     "p": "¿Los pasajeros reciben aviso de recogida?",
+     "r": "No en forma automática. Lo mandas tú."
+    }
+   ],
+   "cta": "Ordenar mis traslados"
+  },
+  "pt": {
+   "persona": "Operador de fretamento de passageiros",
+   "titulo": "Contratos de fretamento sem reserva dobrada nem esquecimento",
+   "bajada": "Pra vans e ônibus fretados: datas ocupadas, motorista com sua tarefa, nota e saldo de cada contrato claros.",
+   "dolores": [
+    {
+     "titulo": "Fim de semana vendido duas vezes",
+     "texto": "O mesmo carro fica prometido pra dois grupos e um descobre tarde."
+    },
+    {
+     "titulo": "Orçamento que esfria",
+     "texto": "Pedem preço pra um evento, a resposta demora e o cliente fecha com outro."
+    },
+    {
+     "titulo": "Saldo do contrato atrasa",
+     "texto": "Sinal pago, serviço feito e a firma paga quando quer."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Agenda dos serviços",
+     "texto": "Cada viagem com data, hora e ponto de encontro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Domingo, turma da escola pro parque, saída às oito.",
+      "zymplo": "Anotado domingo às oito: turma da escola pro parque."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Pedidos de preço à vista",
+     "texto": "Quem perguntou, pra que data e de onde veio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a agência Sol, quer transporte pra casamento.",
+      "zymplo": "Agência Sol anotada: transporte de casamento. Lembro você de responder?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Cada motorista com sua tarefa",
+     "texto": "Passe a tarefa e veja o que ficou pendente.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Cria tarefa pro Nestor: lavar a van antes de domingo.",
+      "zymplo": "Tarefa criada pro Nestor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota do serviço",
+     "texto": "Onde estiver disponível, você emite pra quem contratou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota do transporte de funcionários da fábrica.",
+      "zymplo": "Preparo com os dados; confirma antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos dos contratos",
+     "texto": "Veja o que falta e mande a mensagem quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que falta receber da fábrica?",
+      "zymplo": "Falta o saldo do serviço de sexta. Preparo a mensagem?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contratos e seguros guardados",
+     "texto": "Fotos do assinado e apólices na mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a apólice da van grande.",
+      "zymplo": "Guardada nos seus documentos como apólice da van grande."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento por escrito, em breve",
+     "texto": "Em breve: montar o orçamento com trajeto e horas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orçamento pro casamento de sábado.",
+      "zymplo": "O orçamento em documento está a caminho. Deixo um texto pra copiar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Trajeto no mapa",
+     "texto": "Em breve: calcular o caminho antes de cotar."
+    },
+    {
+     "titulo": "Carros ao vivo",
+     "texto": "Em breve: ver por onde cada um anda."
+    },
+    {
+     "titulo": "Manutenção programada",
+     "texto": "Em breve: aviso de revisão por carro."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Evita duas reservas no mesmo dia?",
+     "r": "Você vê a agenda ao anotar; conferir carro por carro ainda é com você."
+    },
+    {
+     "p": "Atende as exigências da fiscalização?",
+     "r": "Não gera registros de órgão. Guarda seus documentos e emite onde há suporte."
+    },
+    {
+     "p": "O passageiro recebe aviso de embarque?",
+     "r": "Não automaticamente. Você envia."
+    }
+   ],
+   "cta": "Organizar meus fretamentos"
+  },
+  "en": {
+   "persona": "Contracted passenger transport operator",
+   "titulo": "Charter contracts without double bookings or slip-ups",
+   "bajada": "For charters, minibuses and staff or tour transfers: taken dates, drivers with tasks, invoices and balances clear.",
+   "dolores": [
+    {
+     "titulo": "A weekend sold twice",
+     "texto": "One vehicle is promised to two groups and someone finds out late."
+    },
+    {
+     "titulo": "Quotes that go cold",
+     "texto": "A price is asked for an event, the reply is slow and they book elsewhere."
+    },
+    {
+     "titulo": "Contract balance drags",
+     "texto": "Deposit in, job done, and the company pays when it likes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "A service calendar",
+     "texto": "Each trip with date, time and meeting point.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sunday, school group to the park, leaving at eight.",
+      "zymplo": "Saved for Sunday at eight: school group to the park."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Price requests in view",
+     "texto": "Who asked, for which date and from where.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Sol agency, asking about wedding transport.",
+      "zymplo": "Saved Sol agency: wedding transport. Remind you to reply?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Every driver has a task",
+     "texto": "Assign it and see what is still open.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Create a task for Nestor: wash the minibus before Sunday.",
+      "zymplo": "Task created for Nestor."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your invoice or note for the job",
+     "texto": "Where available, issue it to the client who booked.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice the factory staff transfer.",
+      "zymplo": "I will prepare it with their details; confirm before issuing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Contract balances",
+     "texto": "See what is due and send the message when you wish.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is still due from the factory?",
+      "zymplo": "The balance for Friday’s service. Shall I draft the message?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contracts and insurance kept",
+     "texto": "Signed papers and policies at hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the large minibus policy.",
+      "zymplo": "Saved in your documents as the large minibus policy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Written quotes, coming",
+     "texto": "Coming: build a quote with route and hours.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote for Saturday’s wedding.",
+      "zymplo": "Quote documents are coming. Here is draft text to copy."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Route on a map",
+     "texto": "Coming: work out the journey before quoting."
+    },
+    {
+     "titulo": "Vehicles live",
+     "texto": "Coming: see where each one is."
+    },
+    {
+     "titulo": "Scheduled servicing",
+     "texto": "Coming: maintenance alerts per vehicle."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it prevent double booking?",
+     "r": "You see your calendar while noting; checking each vehicle is still yours."
+    },
+    {
+     "p": "Does it meet authority records?",
+     "r": "It does not produce authority records. It keeps papers and issues where supported."
+    },
+    {
+     "p": "Do passengers get pick-up notices?",
+     "r": "Not automatically. You send them."
+    }
+   ],
+   "cta": "Organise my charters"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {
+    "ejemplo": {
+     "persona": "Anotá a la agencia Sol, pregunta por un traslado de boda."
+    }
+   },
+   {
+    "texto": "Asigná la tarea y mirá si quedó pendiente.",
+    "ejemplo": {
+     "persona": "Creá tarea para Néstor: lavar la combi antes del domingo."
+    }
+   },
+   {
+    "texto": "Donde esté disponible, emitís al cliente que contrató.",
+    "ejemplo": {
+     "persona": "Facturá el traslado de personal de la fábrica.",
+     "zymplo": "La preparo con sus datos; confirmá antes de emitir."
+    }
+   },
+   {
+    "texto": "Ves lo pendiente y mandás el mensaje cuando quieras."
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá la póliza de la combi grande."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "No en forma automática. Lo mandás vos."
+   }
+  ]
+ },
+ "sin_nota": {
+  "es": [
+   [
+    "su tarea, facturas y saldos",
+    "su tarea y saldos"
+   ]
+  ],
+  "en": [
+   [
+    "drivers with tasks, invoices and balances",
+    "drivers with tasks and balances"
+   ]
+  ]
+ }
+}

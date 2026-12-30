@@ -1,0 +1,441 @@
+{
+ "id": "restaurante",
+ "textos": {
+  "es": {
+   "persona": "quien tiene un restaurante",
+   "titulo": "Cierra la noche sabiendo qué dejó tu restaurante",
+   "bajada": "Para quien tiene un restaurante: compras, cobros y reservas anotadas quedan en tu WhatsApp, sin cuadernos sueltos.",
+   "dolores": [
+    {
+     "titulo": "La caja llena engaña",
+     "texto": "Entró mucho el sábado, pero entre carne, gas y verduras no queda claro cuánto fue tuyo."
+    },
+    {
+     "titulo": "Boletas en el delantal",
+     "texto": "La compra del mercado se paga apurado y el comprobante se moja, se pierde o nunca llega a las cuentas."
+    },
+    {
+     "titulo": "La mesa grande que nadie recordó",
+     "texto": "Te avisaron un cumpleaños por teléfono y te enteras cuando ya están en la puerta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pedidos sin audios perdidos",
+     "texto": "En camino: vas a poder recibir pedidos en línea y verlos en orden, sin buscarlos entre audios.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Llegó un pedido para la mesa del fondo",
+      "zymplo": "En camino: el pedido quedaría en la lista, con la mesa y la hora."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entró y lo que salió",
+     "texto": "Anota cada ingreso y gasto del local y pregunta cómo viene el mes. Antes de registrar un cobro, Zymplo te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo venimos este mes en el local?",
+      "zymplo": "Te muestro lo que entró, lo que salió y en qué se fue más."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras del día al instante",
+     "texto": "Saca foto al comprobante del mercado o cuéntalo en un audio y queda registrado como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la boleta de las verduras",
+      "zymplo": "Listo, quedó anotada como compra de hoy. ¿La quieres en insumos de cocina?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "La factura desde el chat",
+     "texto": "Emite la factura o nota de una mesa o un evento, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito la factura del almuerzo de la oficina de Pablo",
+      "zymplo": "Revisemos los datos y el importe que me dijiste. Si tu país está habilitado, la preparo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro por enlace o Pix",
+     "texto": "Según tu país y la cuenta conectada, creas el cobro de una seña o un evento y tú lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepárame un cobro para la seña de la cena de Lucía",
+      "zymplo": "Cobro creado con el importe que me dijiste. Aquí está el enlace para que se lo pases."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Reservas que no se olvidan",
+     "texto": "Anota la mesa grande o el evento y Zymplo te lo recuerda a ti antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota mesa para doce el viernes a la noche, cumple de Martín",
+      "zymplo": "Anotado para el viernes. Te lo recuerdo ese día por la tarde."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes en un resumen",
+     "texto": "Mira ingresos y gastos en la app o pásalos a tu contador sin juntar papeles.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame el resumen del mes para mi contadora",
+      "zymplo": "Aquí tienes ingresos y gastos del mes. En la app puedes verlo y compartirlo."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de cocina",
+     "texto": "En camino: vas a saber qué insumos quedan antes de que falte algo en pleno servicio."
+    },
+    {
+     "titulo": "Caja del mostrador",
+     "texto": "En camino: cobrar en el local y que la venta quede registrada en el mismo paso."
+    },
+    {
+     "titulo": "Pedidos a domicilio",
+     "texto": "En camino: seguir cada entrega desde que sale de la cocina hasta que llega."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo toma los pedidos de mis clientes?",
+     "r": "Todavía no. Hoy te ayuda a ti con compras, cobros, reservas anotadas y números. Los pedidos en línea están en camino."
+    },
+    {
+     "p": "¿Lleva el stock de la cocina?",
+     "r": "Todavía no. Puedes anotar las compras que haces; el control de stock está en camino."
+    },
+    {
+     "p": "¿Tengo que aprender un programa?",
+     "r": "No. Escribes o mandas un audio por WhatsApp, como a cualquier persona de tu equipo."
+    }
+   ],
+   "cta": "Ordenar mi restaurante"
+  },
+  "pt": {
+   "persona": "quem tem um restaurante",
+   "titulo": "Feche a noite sabendo o que o restaurante deixou",
+   "bajada": "Pra quem tem restaurante: compras, cobranças e reservas anotadas ficam no seu WhatsApp, sem caderninho solto.",
+   "dolores": [
+    {
+     "titulo": "Caixa cheio engana",
+     "texto": "Entrou bastante no sábado, mas entre carne, gás e hortifruti não dá pra saber o que sobrou de verdade."
+    },
+    {
+     "titulo": "Nota no bolso do avental",
+     "texto": "A compra da feira é paga na correria e o comprovante molha, some ou nunca é anotado."
+    },
+    {
+     "titulo": "A mesa grande esquecida",
+     "texto": "Ligaram marcando um aniversário e você só lembra quando a turma já está na porta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pedidos sem áudio perdido",
+     "texto": "Em breve: você vai poder receber pedidos online e ver tudo em ordem, sem caçar no meio dos áudios.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Chegou um pedido pra mesa do fundo",
+      "zymplo": "Em breve: o pedido ficaria na lista, com a mesa e o horário."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que entrou e o que saiu",
+     "texto": "Anote cada entrada e gasto da casa e pergunte como vai o mês. Antes de registrar um recebimento, o Zymplo confere com você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como a gente tá esse mês?",
+      "zymplo": "Te mostro o que entrou, o que saiu e onde foi mais dinheiro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compra do dia na hora",
+     "texto": "Tire foto do comprovante da feira ou conte num áudio e fica registrado como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota das verduras",
+      "zymplo": "Pronto, anotei como compra de hoje. Coloco em insumos da cozinha?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota fiscal pelo chat",
+     "texto": "Emita a nota de uma mesa ou de um evento, nos países onde esse recurso está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso da nota do almoço do escritório do Paulo",
+      "zymplo": "Vamos conferir os dados e o valor que você me disse. Se o seu país estiver liberado, eu preparo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por Pix ou link",
+     "texto": "Conforme seu país e a conta conectada, crie a cobrança do sinal de um evento e você mesmo envia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz uma cobrança do sinal do jantar da Lúcia",
+      "zymplo": "Cobrança criada com o valor que você me disse. Segue o link pra você mandar pra ela."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Reserva que não se perde",
+     "texto": "Anote a mesa grande ou o evento e o Zymplo lembra você antes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota mesa pra doze na sexta à noite, niver do Marcos",
+      "zymplo": "Anotado pra sexta. Te lembro nesse dia à tarde."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês num resumo",
+     "texto": "Veja entradas e gastos no app ou passe pro contador sem juntar papel.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra o resumo do mês pra contadora",
+      "zymplo": "Aqui estão as entradas e os gastos do mês. No app você vê e compartilha."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque da cozinha",
+     "texto": "Em breve: saber o que ainda tem antes de faltar no meio do serviço."
+    },
+    {
+     "titulo": "Caixa no balcão",
+     "texto": "Em breve: cobrar na casa e a venda já ficar registrada no mesmo passo."
+    },
+    {
+     "titulo": "Entrega em casa",
+     "texto": "Em breve: acompanhar cada entrega desde a saída da cozinha até chegar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo recebe os pedidos dos meus clientes?",
+     "r": "Ainda não. Hoje ele ajuda você com compras, cobranças, reservas anotadas e números. Pedidos online estão a caminho."
+    },
+    {
+     "p": "Ele controla o estoque da cozinha?",
+     "r": "Ainda não. Dá pra anotar as compras que você faz; o controle de estoque está a caminho."
+    },
+    {
+     "p": "Preciso aprender um programa?",
+     "r": "Não. Você escreve ou manda áudio no WhatsApp, como faz com alguém da equipe."
+    }
+   ],
+   "cta": "Organizar meu restaurante"
+  },
+  "en": {
+   "persona": "restaurant owner",
+   "titulo": "Close the night knowing what your restaurant made",
+   "bajada": "For restaurant owners: purchases, payment requests and noted bookings live in your WhatsApp, not in loose notebooks.",
+   "dolores": [
+    {
+     "titulo": "A full till can fool you",
+     "texto": "Saturday was busy, but after meat, gas and produce it is unclear what you actually kept."
+    },
+    {
+     "titulo": "Receipts in the apron",
+     "texto": "Market runs are paid in a hurry and the receipt gets wet, lost or never written down."
+    },
+    {
+     "titulo": "The big table nobody remembered",
+     "texto": "Someone called about a birthday and you find out when they are at the door."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Orders without lost voice notes",
+     "texto": "Coming soon: you will be able to take online orders and see them in order, without digging through audios.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "An order came in for the back table",
+      "zymplo": "Coming soon: it would go on the list with the table and time."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and money out",
+     "texto": "Note every sale and expense and ask how the month is going. Zymplo asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How are we doing this month?",
+      "zymplo": "Here is what came in, what went out and where most of it went."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Daily purchases right away",
+     "texto": "Snap the market receipt or say it in a voice note and it is saved as an expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the vegetable receipt",
+      "zymplo": "Done, saved as a purchase for today. File it under kitchen supplies?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices from the chat",
+     "texto": "Issue the invoice for a table or an event, in countries where this is available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need the invoice for Paul's office lunch",
+      "zymplo": "Let's check the details and the amount you told me. If your country is enabled, I will prepare it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pay links or Pix",
+     "texto": "Depending on your country and connected account, create a deposit request for an event and share it yourself.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a payment request for Lucy's dinner deposit",
+      "zymplo": "Created with the amount you told me. Here is the link for you to send her."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Bookings you will not forget",
+     "texto": "Note the big table or event and Zymplo reminds you beforehand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note a table for twelve Friday night, Mark's birthday",
+      "zymplo": "Noted for Friday. I will remind you that afternoon."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The month at a glance",
+     "texto": "See income and expenses in the app or pass them to your accountant without gathering paper.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me this month's summary for my accountant",
+      "zymplo": "Here are the month's income and expenses. You can view and share them in the app."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Kitchen stock",
+     "texto": "Coming soon: know what is left before something runs out mid-service."
+    },
+    {
+     "titulo": "Counter checkout",
+     "texto": "Coming soon: charge in the house and have the sale recorded in the same step."
+    },
+    {
+     "titulo": "Home delivery",
+     "texto": "Coming soon: follow each order from the kitchen to the door."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo take my customers' orders?",
+     "r": "Not yet. Today it helps you with purchases, payment requests, noted bookings and numbers. Online orders are coming."
+    },
+    {
+     "p": "Does it track kitchen stock?",
+     "r": "Not yet. You can note the purchases you make; stock tracking is coming."
+    },
+    {
+     "p": "Do I need to learn an app first?",
+     "r": "No. You type or send a voice note on WhatsApp, just like with someone on your team."
+    }
+   ],
+   "cta": "Get my restaurant in order"
+  }
+ },
+ "voseo": {
+  "titulo": "Cerrá la noche sabiendo qué dejó tu restaurante",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Te avisaron un cumpleaños por teléfono y te enterás cuando ya están en la puerta."
+   }
+  ],
+  "resuelve": [
+   {},
+   {
+    "texto": "Anotá cada ingreso y gasto del local y preguntá cómo viene el mes. Antes de registrar un cobro, Zymplo te pregunta."
+   },
+   {
+    "texto": "Sacá foto al comprobante del mercado o contalo en un audio y queda registrado como gasto.",
+    "ejemplo": {
+     "zymplo": "Listo, quedó anotada como compra de hoy. ¿La querés en insumos de cocina?"
+    }
+   },
+   {
+    "texto": "Emití la factura o nota de una mesa o un evento, en los países donde está disponible."
+   },
+   {
+    "texto": "Según tu país y la cuenta conectada, creás el cobro de una seña o un evento y vos lo compartís.",
+    "ejemplo": {
+     "persona": "Preparame un cobro para la seña de la cena de Lucía"
+    }
+   },
+   {
+    "texto": "Anotá la mesa grande o el evento y Zymplo te lo recuerda a vos antes.",
+    "ejemplo": {
+     "persona": "Anotá mesa para doce el viernes a la noche, cumple de Martín"
+    }
+   },
+   {
+    "texto": "Mirá ingresos y gastos en la app o pasalos a tu contador sin juntar papeles.",
+    "ejemplo": {
+     "persona": "Mostrame el resumen del mes para mi contadora",
+     "zymplo": "Aquí tenés ingresos y gastos del mes. En la app podés verlo y compartirlo."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Hoy te ayuda a vos con compras, cobros, reservas anotadas y números. Los pedidos en línea están en camino."
+   },
+   {
+    "r": "Todavía no. Podés anotar las compras que hacés; el control de stock está en camino."
+   },
+   {
+    "r": "No. Escribís o mandás un audio por WhatsApp, como a cualquier persona de tu equipo."
+   }
+  ]
+ }
+}

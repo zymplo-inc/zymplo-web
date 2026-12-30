@@ -1,0 +1,472 @@
+{
+ "id": "organizacion-de-eventos",
+ "textos": {
+  "es": {
+   "persona": "organizadora u organizador de eventos",
+   "titulo": "Contratos, proveedores y pendientes de cada evento",
+   "bajada": "Para quien coordina bodas y fiestas de otros: documentos guardados, proveedores a mano y pendientes que no se caen.",
+   "dolores": [
+    {
+     "titulo": "Contratos en diez chats",
+     "texto": "El del salón, el del catering y el de la música están cada uno en una conversación distinta."
+    },
+    {
+     "titulo": "El pendiente que se escapa",
+     "texto": "Degustación, prueba de sonido, alquiler de sillas: todo depende de tu memoria."
+    },
+    {
+     "titulo": "Parejas que consultan y desaparecen",
+     "texto": "Contestaste rápido y nunca anotaste para volver a escribirles."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Carpeta de contratos",
+     "texto": "Manda cada contrato o menú por WhatsApp y queda guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el contrato del salón para la boda de Ana y Luis.",
+      "zymplo": "Guardado en tus documentos: contrato del salón, Ana y Luis."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Lista de pendientes",
+     "texto": "Cada detalle del cronograma se vuelve una tarea.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: confirmar la torta de Ana y Luis.",
+      "zymplo": "Anotada: confirmar torta, Ana y Luis."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores a mano",
+     "texto": "Guarda florista, fotógrafo y mobiliario para encontrarlos al instante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Fiorella como proveedora de flores.",
+      "zymplo": "Guardada Fiorella en tus proveedores, rubro flores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Consultas de parejas",
+     "texto": "Anota quién preguntó y si vino por recomendación o redes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Camila y Rodrigo, consultan para mayo, los recomendó Ana.",
+      "zymplo": "Guardados como interesados. Origen: recomendación de Ana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos del cronograma",
+     "texto": "Te avisa a ti cuándo llamar al salón o pedir el segundo pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el lunes a las 9 llamar al catering por el menú.",
+      "zymplo": "Lunes 9 h: llamar al catering. Anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Resumen del mes",
+     "texto": "En la app, lo que entró y salió para saber qué eventos sostienen tu trabajo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo viene mi mes?",
+      "zymplo": "En la app tienes el resumen de entradas y salidas del mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propuesta integral",
+     "texto": "Pronto vas a poder armar la cotización con honorarios y servicios de terceros.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma la propuesta para Camila y Rodrigo.",
+      "zymplo": "Así se verá: tus honorarios y cada servicio en líneas separadas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Firma de la pareja",
+     "texto": "En camino: enviar el acuerdo de organización para firmar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda el contrato a Camila.",
+      "zymplo": "Pronto vas a poder hacerlo y ver si firmó."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Primera reunión",
+     "texto": "Más adelante podrán pedir su reunión desde un enlace."
+    },
+    {
+     "titulo": "Opinión después del evento",
+     "texto": "Pronto vas a poder pedir a la pareja que te cuente cómo lo vivió."
+    },
+    {
+     "titulo": "Mensajes a interesados",
+     "texto": "En camino: avisar de fechas libres a quienes preguntaron."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Guarda contratos o también los firma?",
+     "r": "Hoy guarda los documentos que mandas. La firma está en camino."
+    },
+    {
+     "p": "¿Mis clientes ven la lista de pendientes?",
+     "r": "No. Es tuya, para organizar tu trabajo."
+    },
+    {
+     "p": "¿Cómo empiezo con un evento ya cerrado?",
+     "r": "Manda por WhatsApp la fecha, el contrato y las primeras tareas."
+    }
+   ],
+   "cta": "Ordenar mis eventos"
+  },
+  "pt": {
+   "persona": "cerimonialista ou produtora de eventos",
+   "titulo": "Contratos, fornecedores e pendências de cada evento",
+   "bajada": "Pra quem cuida do casamento e da festa dos outros: documentos guardados, fornecedores à mão e pendência que não cai no esquecimento.",
+   "dolores": [
+    {
+     "titulo": "Contrato em dez conversas",
+     "texto": "O do salão, o do buffet e o da banda estão cada um num chat."
+    },
+    {
+     "titulo": "A pendência que escapa",
+     "texto": "Degustação, passagem de som, aluguel de cadeira: tudo depende da sua memória."
+    },
+    {
+     "titulo": "Noivos que somem",
+     "texto": "Você respondeu rápido e nunca anotou pra chamar de novo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Pasta de contratos",
+     "texto": "Mande cada contrato ou cardápio pelo WhatsApp e fica guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o contrato do salão do casamento da Ana e do Luís.",
+      "zymplo": "Guardado nos seus documentos: contrato do salão, Ana e Luís."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Lista de pendências",
+     "texto": "Cada item do cronograma vira tarefa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: confirmar o bolo da Ana e do Luís.",
+      "zymplo": "Anotada: confirmar bolo, Ana e Luís."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores à mão",
+     "texto": "Guarde florista, fotógrafo e mobiliário pra achar na hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Fiorella como fornecedora de flores.",
+      "zymplo": "Fiorella salva nos seus fornecedores, flores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Noivos interessados",
+     "texto": "Anote quem perguntou e se veio por indicação ou rede social.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Camila e o Rodrigo, querem pra maio, indicação da Ana.",
+      "zymplo": "Guardados como interessados. Origem: indicação da Ana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Alertas do cronograma",
+     "texto": "Ele avisa você quando ligar pro salão ou cobrar a segunda parcela.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra segunda às 9h de ligar pro buffet sobre o cardápio.",
+      "zymplo": "Segunda 9h: ligar pro buffet. Anotado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Resumo do mês",
+     "texto": "No app, o que entrou e saiu pra ver quais eventos sustentam o trabalho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como tá meu mês?",
+      "zymplo": "No app você vê o resumo de entradas e saídas do mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Proposta completa",
+     "texto": "Em breve vai dar pra montar o orçamento com sua assessoria e os terceiros.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a proposta pra Camila e o Rodrigo.",
+      "zymplo": "Vai ficar assim: sua assessoria e cada serviço em linhas separadas."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Assinatura do casal",
+     "texto": "Vem aí: enviar o contrato da assessoria pra assinar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o contrato pra Camila.",
+      "zymplo": "Em breve dá pra fazer isso e ver se ela assinou."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Primeira reunião",
+     "texto": "Mais pra frente vão poder pedir a reunião por um link."
+    },
+    {
+     "titulo": "Opinião pós-evento",
+     "texto": "Em breve você vai pedir ao casal que conte como foi."
+    },
+    {
+     "titulo": "Mensagem pra interessados",
+     "texto": "Vem aí: avisar datas livres a quem já perguntou."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele só guarda contrato ou também assina?",
+     "r": "Hoje guarda os documentos que você manda. A assinatura vem aí."
+    },
+    {
+     "p": "Os clientes veem minha lista de tarefas?",
+     "r": "Não. Ela é sua, pra organizar o trabalho."
+    },
+    {
+     "p": "Como começo com um evento já fechado?",
+     "r": "Mande no WhatsApp a data, o contrato e as primeiras tarefas."
+    }
+   ],
+   "cta": "Organizar meus eventos"
+  },
+  "en": {
+   "persona": "event planner",
+   "titulo": "Contracts, vendors and to-dos for every event",
+   "bajada": "For people who run other people's weddings and parties: documents kept, vendors at hand and tasks that don't drop.",
+   "dolores": [
+    {
+     "titulo": "Contracts across ten chats",
+     "texto": "Venue, caterer and band each live in a different conversation."
+    },
+    {
+     "titulo": "The task that slips",
+     "texto": "Tasting, soundcheck, chair hire: it all rests on your memory."
+    },
+    {
+     "titulo": "Couples who go quiet",
+     "texto": "You replied fast and never noted to follow up."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "A contract drawer",
+     "texto": "Send each contract or menu on WhatsApp and it is kept.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the venue contract for Anna and Luke's wedding.",
+      "zymplo": "Saved to your documents: venue contract, Anna and Luke."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Running to-do list",
+     "texto": "Every timeline item becomes a task.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: confirm the cake for Anna and Luke.",
+      "zymplo": "Added: confirm cake, Anna and Luke."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Vendors at hand",
+     "texto": "Keep florist, photographer and furniture hire ready to find.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Fiona as flower supplier.",
+      "zymplo": "Fiona saved to your suppliers, flowers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Couple enquiries",
+     "texto": "Note who asked and whether it was a referral or social media.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Camila and Rod, thinking May, referred by Anna.",
+      "zymplo": "Saved as enquiries. Source: Anna's referral."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Timeline nudges",
+     "texto": "A heads-up for you to call the venue or ask for the second payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Monday at 9 to call the caterer about the menu.",
+      "zymplo": "Monday 9 am: call the caterer. Noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Month at a glance",
+     "texto": "In the app, money in and out to see which events carry your work.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How is my month looking?",
+      "zymplo": "The app shows your income and costs for the month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Full proposal",
+     "texto": "Soon you'll be able to build quotes with your fee and third-party services.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Draft the proposal for Camila and Rod.",
+      "zymplo": "This is how it will look: your fee and each service on separate lines."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "The couple's signature",
+     "texto": "Coming soon: send your planning agreement to be signed.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send Camila the contract.",
+      "zymplo": "Soon you'll be able to and see whether she signed."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "First meeting",
+     "texto": "Later, couples will be able to request a meeting from a link."
+    },
+    {
+     "titulo": "Post-event feedback",
+     "texto": "Soon you'll ask the couple how it went."
+    },
+    {
+     "titulo": "Messages to enquirers",
+     "texto": "Coming soon: tell people who asked about open dates."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it sign contracts or just store them?",
+     "r": "Today it keeps the documents you send. Signing is coming soon."
+    },
+    {
+     "p": "Can clients see my task list?",
+     "r": "No. It's yours, to run your work."
+    },
+    {
+     "p": "How do I start with an event already booked?",
+     "r": "Send the date, contract and first tasks on WhatsApp."
+    }
+   ],
+   "cta": "Get my events in order"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Mandá cada contrato o menú por WhatsApp y queda guardado.",
+    "ejemplo": {
+     "persona": "Guardá el contrato del salón para la boda de Ana y Luis."
+    }
+   },
+   {},
+   {
+    "texto": "Guardá florista, fotógrafo y mobiliario para encontrarlos al instante.",
+    "ejemplo": {
+     "persona": "Guardá a Fiorella como proveedora de flores."
+    }
+   },
+   {
+    "texto": "Anotá quién preguntó y si vino por recomendación o redes.",
+    "ejemplo": {
+     "persona": "Anotá a Camila y Rodrigo, consultan para mayo, los recomendó Ana."
+    }
+   },
+   {
+    "texto": "Te avisa a vos cuándo llamar al salón o pedir el segundo pago.",
+    "ejemplo": {
+     "persona": "Recordame el lunes a las 9 llamar al catering por el menú."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "En la app tenés el resumen de entradas y salidas del mes."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá la propuesta para Camila y Rodrigo."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mandá el contrato a Camila."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Hoy guarda los documentos que mandás. La firma está en camino."
+   },
+   {},
+   {
+    "r": "Mandá por WhatsApp la fecha, el contrato y las primeras tareas."
+   }
+  ]
+ }
+}

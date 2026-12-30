@@ -1,0 +1,404 @@
+{
+ "id": "tejeduria-e-hilados",
+ "textos": {
+  "es": {
+   "persona": "quien teje o hila",
+   "titulo": "Que el hilo comprado no se coma lo que ganas tejiendo",
+   "bajada": "Para tejedurías e hilanderías chicas: compras de fibra, entregas, gastos y recordatorios por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El precio de la fibra se te escapa",
+     "texto": "Compras lana o algodón en varias tandas y no sabes cuánto pesa eso en cada prenda."
+    },
+    {
+     "titulo": "El telar parado por un repuesto",
+     "texto": "La revisión de la máquina se posterga hasta que falla en medio de un encargo."
+    },
+    {
+     "titulo": "Entregas que se cruzan",
+     "texto": "Mantas para una feria y telas para un taller, y las dos para la misma semana."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Fibra y tintes",
+     "texto": "Anota cada compra, por mensaje o foto del comprobante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que compré conos de algodón",
+      "zymplo": "Lo anoto como compra. ¿Cuál es el importe?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas agendadas",
+     "texto": "Zymplo te recuerda a ti lo que prometiste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame las mantas de Flor para el jueves",
+      "zymplo": "Agendado para el jueves."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Cuidado de las máquinas",
+     "texto": "Recordatorios para ti, también repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame aceitar el telar todos los lunes",
+      "zymplo": "Hecho. Cada lunes te lo recuerdo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Entradas y salidas",
+     "texto": "Cuánto entró y cuánto salió, con gasto por foto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cuánto salió en hilado este mes",
+      "zymplo": "Te muestro los gastos del mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo de cada pago",
+     "texto": "Compártelo por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el recibo de lo que pagó Gustavo",
+      "zymplo": "Recibo de Gustavo listo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El panorama del mes",
+     "texto": "Resumen para mirar o pasar a tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame el resumen del mes",
+      "zymplo": "Aquí va tu resumen de ingresos y gastos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos de producción",
+     "texto": "Vas a poder seguir cada encargo desde el hilo hasta la entrega."
+    },
+    {
+     "titulo": "Stock de hilado",
+     "texto": "Vas a poder saber cuántos conos quedan."
+    },
+    {
+     "titulo": "Mantenimiento",
+     "texto": "Vas a poder llevar la historia de arreglos de cada máquina."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula el rendimiento del hilo?",
+     "r": "No. Hoy anotas lo que compras y lo que vendes."
+    },
+    {
+     "p": "¿Me dice cuántos conos quedan?",
+     "r": "Todavía no. El stock está en camino."
+    },
+    {
+     "p": "¿Sirve con las manos ocupadas?",
+     "r": "Sí. Mandas un audio y sigues tejiendo."
+    }
+   ],
+   "cta": "Ordenar mis hilos"
+  },
+  "pt": {
+   "persona": "quem tece ou fia",
+   "titulo": "Que o fio comprado não coma o que você ganha tecendo",
+   "bajada": "Pra pequenas tecelagens e fiações: compras de fibra, entregas, gastos e lembretes pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O preço da fibra escapa",
+     "texto": "Compra lã ou algodão em várias levas e não sabe quanto isso pesa em cada peça."
+    },
+    {
+     "titulo": "O tear parado por uma peça",
+     "texto": "A revisão da máquina é adiada até quebrar no meio de uma encomenda."
+    },
+    {
+     "titulo": "Entregas que se cruzam",
+     "texto": "Mantas pra uma feira e tecidos pra uma confecção, tudo na mesma semana."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Fibra e corante",
+     "texto": "Anote cada compra, por mensagem ou foto do comprovante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que comprei cones de algodão",
+      "zymplo": "Anoto como compra. Qual é o valor?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas na agenda",
+     "texto": "O Zymplo lembra você do que prometeu.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda as mantas da Flor pra quinta",
+      "zymplo": "Agendado pra quinta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Cuidado com as máquinas",
+     "texto": "Lembretes pra você, inclusive repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de lubrificar o tear toda segunda",
+      "zymplo": "Feito. Toda segunda eu te lembro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Entradas e saídas",
+     "texto": "Quanto entrou e quanto saiu, com gasto por foto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto saiu em fio esse mês",
+      "zymplo": "Te mostro os gastos do mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo de cada pagamento",
+     "texto": "Compartilhe por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo do que o Gustavo pagou",
+      "zymplo": "Recibo do Gustavo pronto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O panorama do mês",
+     "texto": "Resumo pra olhar ou passar pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra o resumo do mês",
+      "zymplo": "Aqui está seu resumo de entradas e gastos."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos de produção",
+     "texto": "Você vai poder acompanhar cada encomenda do fio à entrega."
+    },
+    {
+     "titulo": "Estoque de fio",
+     "texto": "Você vai poder saber quantos cones sobraram."
+    },
+    {
+     "titulo": "Manutenção",
+     "texto": "Você vai poder guardar o histórico de consertos de cada máquina."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Calcula o rendimento do fio?",
+     "r": "Não. Hoje você anota o que compra e o que vende."
+    },
+    {
+     "p": "Diz quantos cones sobraram?",
+     "r": "Ainda não. O estoque está chegando."
+    },
+    {
+     "p": "Serve com as mãos ocupadas?",
+     "r": "Serve. Manda um áudio e segue tecendo."
+    }
+   ],
+   "cta": "Organizar meus fios"
+  },
+  "en": {
+   "persona": "a weaver or spinner",
+   "titulo": "Don't let the yarn you buy eat what you earn weaving",
+   "bajada": "For small weaving and spinning shops: fiber purchases, deliveries, expenses and reminders on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Fiber costs slip away",
+     "texto": "You buy wool or cotton in several rounds and can't tell what it weighs on each piece."
+    },
+    {
+     "titulo": "The loom stopped for a part",
+     "texto": "Upkeep gets put off until the machine fails in the middle of an order."
+    },
+    {
+     "titulo": "Deliveries that collide",
+     "texto": "Blankets for a fair and cloth for a workshop, both due the same week."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Fiber and dyes",
+     "texto": "Log each purchase, by message or a photo of the slip.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that I bought cotton cones",
+      "zymplo": "Logged as a purchase. What's the amount?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries scheduled",
+     "texto": "Zymplo reminds you of what you promised.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Flora's blankets for Thursday",
+      "zymplo": "Set for Thursday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Machine care",
+     "texto": "Reminders for you, repeating ones too.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to oil the loom every Monday",
+      "zymplo": "Done. I'll remind you every Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and out",
+     "texto": "What came in and went out, with expenses from a photo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much went on yarn this month",
+      "zymplo": "Here are this month's expenses."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "A receipt per payment",
+     "texto": "Share it by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a receipt for what Gus paid",
+      "zymplo": "Gus's receipt is ready."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The monthly picture",
+     "texto": "A summary to review or pass to your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me the month's summary",
+      "zymplo": "Here's your income and expense summary."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Production orders",
+     "texto": "You'll be able to follow each order from yarn to delivery."
+    },
+    {
+     "titulo": "Yarn stock",
+     "texto": "You'll be able to see how many cones are left."
+    },
+    {
+     "titulo": "Maintenance",
+     "texto": "You'll be able to keep each machine's repair history."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work out yarn yield?",
+     "r": "No. Today you log what you buy and sell."
+    },
+    {
+     "p": "Does it say how many cones are left?",
+     "r": "Not yet. Stock is on the way."
+    },
+    {
+     "p": "Can I use it with busy hands?",
+     "r": "Yes. Send a voice note and keep weaving."
+    }
+   ],
+   "cta": "Organize my yarn"
+  }
+ },
+ "voseo": {
+  "titulo": "Que el hilo comprado no se coma lo que ganás tejiendo",
+  "dolores": [
+   {
+    "texto": "Comprás lana o algodón en varias tandas y no sabés cuánto pesa eso en cada prenda."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá cada compra, por mensaje o foto del comprobante.",
+    "ejemplo": {
+     "persona": "Anotá que compré conos de algodón"
+    }
+   },
+   {
+    "texto": "Zymplo te recuerda a vos lo que prometiste.",
+    "ejemplo": {
+     "persona": "Agendame las mantas de Flor para el jueves"
+    }
+   },
+   {
+    "texto": "Recordatorios para vos, también repetidos.",
+    "ejemplo": {
+     "persona": "Recordame aceitar el telar todos los lunes"
+    }
+   },
+   {},
+   {
+    "texto": "Compartilo por WhatsApp o correo.",
+    "ejemplo": {
+     "persona": "Hacé el recibo de lo que pagó Gustavo"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame el resumen del mes"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Hoy anotás lo que comprás y lo que vendés."
+   },
+   {},
+   {
+    "r": "Sí. Mandás un audio y seguís tejiendo."
+   }
+  ]
+ }
+}

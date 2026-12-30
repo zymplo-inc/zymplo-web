@@ -1,0 +1,377 @@
+{
+ "id": "apicultura",
+ "textos": {
+  "es": {
+   "persona": "apicultor",
+   "titulo": "Cada apiario con sus fechas y cada frasco de miel cobrado",
+   "bajada": "Para apicultores: avisos de revisión y cura, pedidos de miel anotados y gastos claros, hablando desde el campo.",
+   "dolores": [
+    {
+     "titulo": "Con guantes no se escribe",
+     "texto": "La colmena está abierta, las manos pegajosas. Lo que viste se olvida camino a casa."
+    },
+    {
+     "titulo": "La cura llega tarde",
+     "texto": "El tratamiento de varroa y la alimentación tienen su momento. Con varios apiarios es fácil saltarse uno."
+    },
+    {
+     "titulo": "La miel se va de a poco",
+     "texto": "Un frasco aquí, un balde allá, algunos pagan luego. Al final de la temporada no cierra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Revisiones que no se pasan",
+     "texto": "Cura, alimentación, cambio de reina. Dices cuándo y te avisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame revisar el apiario del monte en diez días.",
+      "zymplo": "Listo. En diez días te aviso para revisar el apiario del monte."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Venta de miel anotada",
+     "texto": "Frascos, baldes o cera: dictas la venta y queda registrada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí un balde de miel a la panadería, ya pagó.",
+      "zymplo": "¿Confirmo el cobro de la panadería por el balde de miel?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fotos y papeles guardados",
+     "texto": "Análisis de miel, permisos del campo, fotos de un cuadro dudoso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda esta foto: cuadro raro en la colmena del fondo.",
+      "zymplo": "Guardada con la nota del cuadro raro de la colmena del fondo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interesados en tu miel",
+     "texto": "Quién preguntó en la feria o por WhatsApp, para avisarle cuando coseches.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Marta preguntó por miel en la feria.",
+      "zymplo": "Anotada Marta como interesada, vino de la feria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cera, frascos y azúcar",
+     "texto": "Foto del comprobante y el gasto queda sumado a la temporada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de frascos y tapas.",
+      "zymplo": "Anotada la compra de frascos y tapas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cobrar sin incomodidad",
+     "texto": "Ves quién debe y sale el mensaje listo para que lo mandes tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe miel?",
+      "zymplo": "Falta la feria verde y don Beto. Te dejo el mensaje listo para que lo mandes."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Producción por colmena",
+     "texto": "En camino: anotar kilos y estado de cada caja para comparar."
+    },
+    {
+     "titulo": "Peso de la miel anotado solo",
+     "texto": "En camino: tomar el peso de la balanza al cosechar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Tiene ficha de cada colmena?",
+     "r": "No todavía. Hoy puedes guardar fotos y avisos con el nombre de la colmena."
+    },
+    {
+     "p": "En el monte no hay señal, ¿qué hago?",
+     "r": "Anota cuando vuelvas a tener conexión. Con un solo audio puedes contar toda la recorrida."
+    },
+    {
+     "p": "Soy pequeño, ¿vale la pena?",
+     "r": "Sirve igual con pocas colmenas: avisos, ventas y gastos, todo desde WhatsApp."
+    }
+   ],
+   "cta": "Ordenar mis colmenas por WhatsApp"
+  },
+  "pt": {
+   "persona": "apicultor",
+   "titulo": "Cada apiário com suas datas e cada pote de mel recebido",
+   "bajada": "Pra apicultores: aviso de revisão e tratamento, pedido de mel anotado e gasto claro, falando do campo.",
+   "dolores": [
+    {
+     "titulo": "De luva ninguém escreve",
+     "texto": "A colmeia aberta, a mão grudando. O que você viu se perde no caminho de casa."
+    },
+    {
+     "titulo": "O tratamento atrasa",
+     "texto": "Varroa e alimentação têm hora certa. Com vários apiários é fácil pular um."
+    },
+    {
+     "titulo": "O mel sai aos poucos",
+     "texto": "Um pote aqui, um balde ali, uns pagam depois. No fim da safra a conta não fecha."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Revisão sem esquecer",
+     "texto": "Tratamento, alimentação, troca de rainha. Você diz quando e ele avisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de revisar o apiário da mata em dez dias.",
+      "zymplo": "Feito. Em dez dias te aviso pra revisar o apiário da mata."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Venda de mel anotada",
+     "texto": "Pote, balde ou cera: você dita a venda e fica registrada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi um balde de mel pra padaria, já pagou.",
+      "zymplo": "Confirmo o recebimento da padaria pelo balde de mel?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Fotos e papéis guardados",
+     "texto": "Análise do mel, autorização do sítio, foto de um quadro suspeito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda essa foto: quadro estranho na colmeia do fundo.",
+      "zymplo": "Guardei com a observação do quadro estranho da colmeia do fundo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Interessados no seu mel",
+     "texto": "Quem perguntou na feira ou no WhatsApp, pra você avisar na colheita.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Marta perguntou de mel na feira.",
+      "zymplo": "Anotei a Marta como interessada, veio da feira."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cera, potes e açúcar",
+     "texto": "Foto do comprovante e o gasto entra na conta da safra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de potes e tampas.",
+      "zymplo": "Anotada a compra de potes e tampas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cobrar sem constrangimento",
+     "texto": "Você vê quem deve e a mensagem sai pronta pra você mandar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá me devendo mel?",
+      "zymplo": "Falta a feira verde e o seu Beto. Deixo a mensagem pronta pra você mandar."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Produção por colmeia",
+     "texto": "Em breve: anotar quilos e estado de cada caixa pra comparar."
+    },
+    {
+     "titulo": "Peso do mel direto da balança",
+     "texto": "Em breve: puxar o peso na hora da colheita."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Tem ficha de cada colmeia?",
+     "r": "Ainda não. Hoje dá pra guardar fotos e lembretes com o nome da colmeia."
+    },
+    {
+     "p": "No mato não pega sinal, e aí?",
+     "r": "Anota quando a conexão voltar. Num áudio só dá pra contar a volta toda."
+    },
+    {
+     "p": "Sou pequeno, vale a pena?",
+     "r": "Serve mesmo com poucas colmeias: lembretes, vendas e gastos, tudo pelo WhatsApp."
+    }
+   ],
+   "cta": "Organizar minhas colmeias pelo WhatsApp"
+  },
+  "en": {
+   "persona": "beekeeper",
+   "titulo": "Every apiary on schedule and every jar of honey paid",
+   "bajada": "For beekeepers: inspection and treatment reminders, honey orders noted and clear expenses, by voice from the field.",
+   "dolores": [
+    {
+     "titulo": "No writing with gloves on",
+     "texto": "The hive is open and your hands are sticky. What you saw is gone by the drive home."
+    },
+    {
+     "titulo": "Treatments run late",
+     "texto": "Mite treatment and feeding have their moment. With several apiaries one gets skipped."
+    },
+    {
+     "titulo": "Honey leaves in small lots",
+     "texto": "A jar here, a bucket there, some pay later. At season end it does not add up."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Inspections that do not slip",
+     "texto": "Treatment, feeding, requeening. Say when and you get the alert.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to inspect the woodland apiary in ten days.",
+      "zymplo": "Done. In ten days I will remind you to inspect the woodland apiary."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Honey sales on record",
+     "texto": "Jars, buckets or wax: say the sale and it is recorded.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I sold a bucket of honey to the bakery, already paid.",
+      "zymplo": "Shall I confirm the payment from the bakery for the honey bucket?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Photos and papers kept",
+     "texto": "Honey tests, land permits, a photo of a doubtful frame.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save this photo: odd frame in the back hive.",
+      "zymplo": "Saved with a note about the odd frame in the back hive."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "People asking for your honey",
+     "texto": "Who asked at the market or on WhatsApp, so you can tell them at harvest.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Marta asked about honey at the market.",
+      "zymplo": "Marta saved as an interested buyer, from the market."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Wax, jars and sugar",
+     "texto": "Photograph the receipt and the cost counts toward the season.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the jars and lids purchase.",
+      "zymplo": "Jars and lids purchase saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Collect without the awkwardness",
+     "texto": "See who owes and get a message ready for you to send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me for honey?",
+      "zymplo": "The green market and Beto are pending. I have a message ready for you to send."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Yield per hive",
+     "texto": "Coming: log weight and condition of each box to compare."
+    },
+    {
+     "titulo": "Honey weight from the scale",
+     "texto": "Coming: pick up the weight at harvest time."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Is there a record per hive?",
+     "r": "Not yet. Today you can save photos and reminders with the hive name."
+    },
+    {
+     "p": "No signal out in the bush, then what?",
+     "r": "Log it once you are back online. One voice note can cover the whole round."
+    },
+    {
+     "p": "I am small, is it worth it?",
+     "r": "It works with just a few hives: reminders, sales and expenses, all on WhatsApp."
+    }
+   ],
+   "cta": "Organize my hives on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Cura, alimentación, cambio de reina. Decís cuándo y te avisa.",
+    "ejemplo": {
+     "persona": "Recordame revisar el apiario del monte en diez días."
+    }
+   },
+   {
+    "texto": "Frascos, baldes o cera: dictás la venta y queda registrada."
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá esta foto: cuadro raro en la colmena del fondo."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá que Marta preguntó por miel en la feria."
+    }
+   },
+   {},
+   {
+    "texto": "Ves quién debe y sale el mensaje listo para que lo mandes vos."
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No todavía. Hoy podés guardar fotos y avisos con el nombre de la colmena."
+   },
+   {
+    "r": "Anotá cuando vuelvas a tener conexión. Con un solo audio podés contar toda la recorrida."
+   },
+   {}
+  ]
+ }
+}

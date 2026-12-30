@@ -1,0 +1,438 @@
+{
+ "id": "seguridad",
+ "textos": {
+  "es": {
+   "persona": "vigilante",
+   "titulo": "Guardias cubiertas y servicios cobrados, sin perder el hilo",
+   "bajada": "Anota servicios, eventos y cobros a cada cliente por WhatsApp, incluso después de una noche de turno.",
+   "dolores": [
+    {
+     "titulo": "El servicio que se cruzó",
+     "texto": "Aceptaste cubrir un evento sin ver que ya tenías el turno del depósito esa misma noche."
+    },
+    {
+     "titulo": "El mes trabajado y sin cobrar",
+     "texto": "El consorcio o la tienda se atrasa y tú sigues pagando uniformes y traslados."
+    },
+    {
+     "titulo": "Papeles que vencen",
+     "texto": "Credenciales, permisos y contratos con fecha que nadie mira hasta que te los piden."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Qué cliente está atrasado",
+     "texto": "Pregunta quién te debe, cuánto está vencido y marca lo que ya pagaron. Cada mañana puede avisarte de los vencidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué clientes me deben?",
+      "zymplo": "El depósito de Raúl está vencido. Te lo dejo señalado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Tus turnos y eventos anotados",
+     "texto": "Di el servicio con fecha y hora, recibe el aviso antes y pregunta qué tienes esta semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota cubrir el casamiento de Ana el sábado a las ocho de la noche",
+      "zymplo": "Anotado para el sábado a las ocho. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimientos sin sorpresas",
+     "texto": "Ponte avisos para renovar credenciales, permisos o revisar equipos. Te llegan a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame cada mes revisar las linternas y los radios",
+      "zymplo": "Listo, te lo recuerdo cada mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "La factura del servicio",
+     "texto": "Prepara y emite tu factura electrónica donde ya está habilitada, según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara la factura del servicio del consorcio",
+      "zymplo": "Si en tu país ya está habilitada, la preparo para que la confirmes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Uniformes y traslados registrados",
+     "texto": "Anota lo que gastas en equipo, uniformes y combustible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré dos radios para el turno de noche",
+      "zymplo": "¿Cuánto pagaste? Con el monto lo dejo como gasto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Turnos del equipo, en camino",
+     "texto": "Estamos preparando la organización de turnos de tus guardias. Todavía no está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma los turnos de los muchachos para la semana",
+      "zymplo": "Eso está en camino. Por ahora puedo anotarte los servicios."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Ubicación de rondas, en camino",
+     "texto": "Estamos preparando el seguimiento por ubicación. Todavía no está disponible.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "¿Dónde anda el de la ronda?",
+      "zymplo": "El seguimiento está en camino. Por ahora puedo recordarte llamarlo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pago del personal",
+     "texto": "En camino: calcular lo que corresponde a cada guardia."
+    },
+    {
+     "titulo": "Trabajar sin señal",
+     "texto": "En camino: registrar en el puesto aunque falle la conexión."
+    },
+    {
+     "titulo": "Propuestas en PDF",
+     "texto": "En camino: enviar la propuesta de un servicio en PDF."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Controla las rondas de los guardias?",
+     "r": "Todavía no. Puedes anotar servicios, ponerte avisos y llevar los cobros."
+    },
+    {
+     "p": "¿Sirve para hacer informes de novedades al cliente?",
+     "r": "No. Hay resumen de ingresos y gastos registrados, no informes de rondas."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y cargas los servicios que ya tienes comprometidos."
+    }
+   ],
+   "cta": "Anota tu próximo servicio"
+  },
+  "pt": {
+   "persona": "vigilante",
+   "titulo": "Postos cobertos e serviços pagos sem perder o fio",
+   "bajada": "Anote serviços, eventos e valores de cada cliente pelo WhatsApp, mesmo depois de uma noite de plantão.",
+   "dolores": [
+    {
+     "titulo": "O serviço que bateu",
+     "texto": "Fechou um evento sem ver que já tinha o plantão do galpão na mesma noite."
+    },
+    {
+     "titulo": "Mês trabalhado e não recebido",
+     "texto": "O condomínio ou a loja atrasa e você segue pagando uniforme e transporte."
+    },
+    {
+     "titulo": "Documento que vence",
+     "texto": "Credencial, autorização e contrato com data que ninguém olha até alguém pedir."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Qual cliente está atrasado",
+     "texto": "Pergunte quem te deve, o que venceu e marque o que já pagaram. Toda manhã ele pode avisar dos vencidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais clientes me devem?",
+      "zymplo": "O galpão do Raul está vencido. Deixei marcado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Plantões e eventos anotados",
+     "texto": "Fale o serviço com data e hora, receba o aviso antes e pergunte o que tem na semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota cobrir o casamento da Ana sábado às oito da noite",
+      "zymplo": "Anotado para sábado às oito. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Vencimentos sem susto",
+     "texto": "Crie avisos para renovar credencial, autorização ou revisar equipamento. Chegam para você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra todo mês de revisar as lanternas e os rádios",
+      "zymplo": "Pronto, te lembro todo mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "A nota do serviço",
+     "texto": "Prepare e emita sua nota fiscal onde já está habilitada, conforme seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara a nota do serviço do condomínio",
+      "zymplo": "Se já está habilitada no seu país, preparo para você confirmar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Uniforme e transporte registrados",
+     "texto": "Anote o que gasta com equipamento, uniforme e combustível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei dois rádios para o plantão da noite",
+      "zymplo": "Quanto pagou? Com o valor deixo como gasto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Escala da equipe, a caminho",
+     "texto": "Estamos preparando a escala dos seus vigilantes. Ainda não está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a escala da rapaziada para a semana",
+      "zymplo": "Isso está a caminho. Por enquanto posso anotar os serviços."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Localização das rondas, a caminho",
+     "texto": "Estamos preparando o acompanhamento por localização. Ainda não está disponível.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Onde está o da ronda?",
+      "zymplo": "O acompanhamento está a caminho. Por ora posso te lembrar de ligar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pagamento do pessoal",
+     "texto": "A caminho: calcular o que cabe a cada vigilante."
+    },
+    {
+     "titulo": "Trabalhar sem sinal",
+     "texto": "A caminho: registrar no posto mesmo quando a conexão falhar."
+    },
+    {
+     "titulo": "Propostas em PDF",
+     "texto": "A caminho: enviar a proposta de um serviço em PDF."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla as rondas dos vigilantes?",
+     "r": "Ainda não. Dá para anotar serviços, criar avisos e acompanhar os recebimentos."
+    },
+    {
+     "p": "Serve para relatório de ocorrências ao cliente?",
+     "r": "Não. Há resumo de entradas e gastos registrados, não relatório de rondas."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Escreva pelo WhatsApp e registre os serviços já combinados."
+    }
+   ],
+   "cta": "Anote seu próximo serviço"
+  },
+  "en": {
+   "persona": "security guard",
+   "titulo": "Keep shifts covered and jobs paid without losing track",
+   "bajada": "Note jobs, events and what each client owes on WhatsApp, even after a night on duty.",
+   "dolores": [
+    {
+     "titulo": "The double booking",
+     "texto": "You took an event without seeing you already had the warehouse shift that night."
+    },
+    {
+     "titulo": "A month worked and unpaid",
+     "texto": "The building or shop pays late while you keep covering uniforms and travel."
+    },
+    {
+     "titulo": "Paperwork that expires",
+     "texto": "Badges, permits and contracts with dates nobody checks until someone asks."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Which client is late",
+     "texto": "Ask who owes you, what is overdue, and mark what is paid. Each morning it can alert you to late ones.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which clients owe me?",
+      "zymplo": "Raul's warehouse is overdue. I have flagged it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Shifts and events noted",
+     "texto": "Say the job with date and time, get an alert before, and ask what you have this week.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Ana's wedding cover Saturday at eight at night",
+      "zymplo": "Noted for Saturday at eight. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "No surprise expiries",
+     "texto": "Set alerts to renew badges and permits or check gear. They come to you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me every month to check torches and radios",
+      "zymplo": "Done, I will remind you every month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "The invoice for the job",
+     "texto": "Prepare and issue your e-invoice where already enabled, depending on your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepare the invoice for the building job",
+      "zymplo": "If it is enabled in your country, I will prepare it for you to confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Uniforms and travel recorded",
+     "texto": "Note what you spend on gear, uniforms and fuel.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought two radios for the night shift",
+      "zymplo": "How much did you pay? With the amount I will log the expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Team rota, on the way",
+     "texto": "We are preparing shift planning for your guards. Not available yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build the lads' rota for the week",
+      "zymplo": "That is on the way. For now I can note your jobs."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Patrol location, on the way",
+     "texto": "We are preparing location tracking. Not available yet.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Where is the patrol guard?",
+      "zymplo": "Tracking is on the way. For now I can remind you to call him."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Staff pay",
+     "texto": "On the way: work out what each guard is due."
+    },
+    {
+     "titulo": "Working without signal",
+     "texto": "On the way: record at the post even when the connection drops."
+    },
+    {
+     "titulo": "PDF proposals",
+     "texto": "On the way: send a service proposal as a PDF."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it check guard patrols?",
+     "r": "Not yet. You can note jobs, set alerts and follow payments."
+    },
+    {
+     "p": "Can it produce incident reports for clients?",
+     "r": "No. There is a summary of recorded income and expenses, not patrol reports."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Write on WhatsApp and enter the jobs you have already agreed."
+    }
+   ],
+   "cta": "Note your next job"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá servicios, eventos y cobros a cada cliente por WhatsApp, incluso después de una noche de turno.",
+  "dolores": [
+   {},
+   {
+    "texto": "El consorcio o la tienda se atrasa y vos seguís pagando uniformes y traslados."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Preguntá quién te debe, cuánto está vencido y marcá lo que ya pagaron. Cada mañana puede avisarte de los vencidos."
+   },
+   {
+    "texto": "Decí el servicio con fecha y hora, recibí el aviso antes y preguntá qué tenés esta semana.",
+    "ejemplo": {
+     "persona": "Anotá cubrir el casamiento de Ana el sábado a las ocho de la noche"
+    }
+   },
+   {
+    "texto": "Ponete avisos para renovar credenciales, permisos o revisar equipos. Te llegan a vos.",
+    "ejemplo": {
+     "persona": "Recordame cada mes revisar las linternas y los radios"
+    }
+   },
+   {
+    "texto": "Prepará y emití tu factura electrónica donde ya está habilitada, según tu país.",
+    "ejemplo": {
+     "persona": "Prepará la factura del servicio del consorcio"
+    }
+   },
+   {
+    "texto": "Anotá lo que gastás en equipo, uniformes y combustible."
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá los turnos de los muchachos para la semana"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Podés anotar servicios, ponerte avisos y llevar los cobros."
+   },
+   {},
+   {
+    "r": "Escribís por WhatsApp y cargás los servicios que ya tenés comprometidos."
+   }
+  ],
+  "cta": "Anotá tu próximo servicio"
+ }
+}

@@ -25,6 +25,10 @@
  *      cargas `.txt` (se exigen todas), y la página de cada uno nombra el grupo como lo nombra el directorio de la portada de
  *      su portal, también en las variantes por país.
  *
+ *  10. las fichas (`web-nueva/fichas/`) no dan como «hoy» nada sin respaldo, traen los tres idiomas, no pasan de 70 letras de
+ *      título ni 160 de bajada y no dicen palabras prohibidas; y la página de cada rubro con ficha es la de su ficha.
+ *
+ * Prueba de rotura de las fichas: `FICHAS_DIR=<copia rota> tsx scripts/check-rubros.ts` tiene que salir 1.
  * Prueba de rotura: `RUBROS_QUITAR=<id> tsx scripts/check-rubros.ts` borra ese rubro de lo que se mide y tiene que salir 1;
  * `RUBROS_SOBRAN=<id>` suma uno que no está en el CSV y también tiene que salir 1; `RUBROS_ROMPER=<id>` hace que su enlace
  * vaya a la portada, y también tiene que salir 1.
@@ -33,6 +37,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { PORTALES, RAICES, carpetaDeRubro } from './portales-rubros';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
+import { leerFichas, revisarFichas } from './fichas-de-rubro';
 import { GRUPO_DE_COMERCIO, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
 
 // Un archivo que no está, que es una carpeta o que el disco no deja leer sale con el mensaje del control, no con la traza de Node.
@@ -362,6 +367,48 @@ for (const p of PORTALES) {
 }
 if (!revisadas) problemas.push('no se revisó ninguna página de rubro');
 for (const [que, donde] of fallas) problemas.push(`${donde.length} páginas: ${que} (${donde.slice(0, 3).join(', ')})`);
+
+// 10 · Las fichas y sus páginas.
+const fichas = leerFichas();
+problemas.push(...revisarFichas(fichas, new Set(idsEsperados)));
+let conFicha = 0;
+const sinSuFicha: string[] = [];
+for (const p of PORTALES) {
+  for (const id of idsEsperados) {
+    const archivo = join(DIST, carpetaDeRubro(p, id), 'index.html');
+    if (!existsSync(archivo)) continue;
+    const tiene = readFileSync(archivo, 'utf8').includes(`data-rubro="${id}" data-ficha=""`);
+    if (tiene !== fichas.has(id)) sinSuFicha.push(carpetaDeRubro(p, id));
+    else if (tiene) conFicha++;
+  }
+}
+if (!fichas.size && !process.env.FICHAS_DIR) problemas.push('no hay ninguna ficha: se publicarían las páginas de antes');
+
+// 11 · Lo publicado de cada rubro, mirado en `dist/`: fuera de `br/` no se nombra Pix (la <template> que sólo lee quien está en
+// Brasil no cuenta), y la página con ficha trae su canónica, sus tres idiomas y cada «en camino» con su rótulo.
+const conPix: string[] = [];
+const rotas: string[] = [];
+let fueraDeBr = 0;
+for (const archivo of readdirSync(DIST, { recursive: true, encoding: 'utf8' })) {
+  const ruta = archivo.split('\\').join('/');
+  if (!/(^|\/)rubros\/[^/]+\/index\.html$/.test(ruta)) continue;
+  const html = readFileSync(join(DIST, ruta), 'utf8');
+  if (!ruta.startsWith('br/')) {
+    fueraDeBr++;
+    if (/\bpix\b/i.test(html.replace(/<template data-ru-pais="br"[\s\S]*?<\/template>/g, ''))) conPix.push(ruta);
+  }
+  if (!html.includes('data-ficha=""')) continue;
+  const canonica = html.match(/<link rel="canonical" href="https:\/\/([^/"]+)\/([^"]*)"/);
+  const idiomas = [...html.matchAll(/<link rel="alternate" hreflang="(\w+)"/g)].map((m) => m[1]).join(' ');
+  const propio = canonica && /(^|\/)rubros\//.test(canonica[2]) && ruta.endsWith(`${canonica[2]}index.html`);
+  const sinRotulo = (html.match(/fi-camino" data-estado="en_camino"/g)?.length ?? 0) !== (html.match(/data-estado="en_camino"><div><p class="fi-meta"><span>[^<]*<\/span><span class="fi-estado">(En camino|A caminho|On the way)</g)?.length ?? 0);
+  if (!propio || idiomas !== 'es pt en' || sinRotulo) rotas.push(ruta);
+}
+if (conPix.length) problemas.push(`${conPix.length} de ${fueraDeBr} páginas de rubro fuera de br/ nombran Pix (${conPix.slice(0, 3).join(', ')})`);
+if (rotas.length) problemas.push(`${rotas.length} páginas con ficha sin su canónica, sus tres idiomas o el rótulo «en camino» (${rotas.slice(0, 3).join(', ')})`);
+resumen.push(`páginas fuera de br con Pix: ${conPix.length} de ${fueraDeBr}`);
+if (sinSuFicha.length) problemas.push(`${sinSuFicha.length} páginas no coinciden con las fichas (${sinSuFicha.slice(0, 3).join(', ')})`);
+resumen.push(`rubros con ficha: ${fichas.size} de ${idsEsperados.length} (${conFicha} páginas) · sin ficha: ${idsEsperados.length - fichas.size}`);
 
 if (problemas.length) {
   console.error('❌ check-rubros: los rubros publicados no son los del CSV, no llegan a su página o la cifra no es la suya');

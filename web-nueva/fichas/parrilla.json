@@ -1,0 +1,428 @@
+{
+ "id": "parrilla",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una parrilla",
+   "titulo": "Que la carne y el carbón no se coman tu ganancia",
+   "bajada": "Para quien tiene una parrilla: compras, proveedores, reservas anotadas y cuentas del mes por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "La carne define el margen",
+     "texto": "Cada semana cambia de precio y no sabes cuánto te dejó realmente el mes."
+    },
+    {
+     "titulo": "Carbón y leña a ojo",
+     "texto": "Pides tarde y el domingo te quedas corto."
+    },
+    {
+     "titulo": "El domingo de las mesas largas",
+     "texto": "Familias enteras reservan de palabra y alguien se superpone."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra de carne",
+     "texto": "Foto de la boleta del frigorífico y queda como gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la boleta de las costillas",
+      "zymplo": "Anotada como compra de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores juntos",
+     "texto": "Tu lista de carnicero, leña y verdura en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde tengo los datos del señor de la leña?",
+      "zymplo": "En la app, en tu lista de proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Cortes que quedan",
+     "texto": "En camino: consultar el stock de la cámara antes del fin de semana.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuánto vacío queda?",
+      "zymplo": "En camino: te diría lo que hay y qué conviene pedir."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Reservas anotadas",
+     "texto": "Cuenta la mesa en un audio y Zymplo te lo recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota mesa para quince el domingo, familia Ríos",
+      "zymplo": "Anotado. Te aviso el sábado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "La cuenta del mes",
+     "texto": "Entradas y gastos. Antes de registrar un cobro, Zymplo te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto gasté en carne y carbón este mes?",
+      "zymplo": "Te muestro los gastos del mes y el total de entradas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Cuentas de confianza",
+     "texto": "Lo que el vecino o la empresa queda debiendo, con sus pagos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que la mesa de Héctor queda a cuenta",
+      "zymplo": "Quedó en su cuenta con el importe que me dijiste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para la empresa",
+     "texto": "En los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La oficina pide factura del asado",
+      "zymplo": "Pásame sus datos y el importe que me dijiste. Si tu país está habilitado, la emito."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Caja del salón",
+     "texto": "En camino: cobrar cada mesa y registrar la venta."
+    },
+    {
+     "titulo": "Reservas en línea",
+     "texto": "En camino: que reserven su mesa sin llamar."
+    },
+    {
+     "titulo": "Ficha de cada corte",
+     "texto": "En camino: saber qué lleva cada plato y cuánto cuesta servirlo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Controla el stock de carne?",
+     "r": "Todavía no. Puedes anotar las compras y el stock está en camino."
+    },
+    {
+     "p": "¿Los clientes pueden reservar solos?",
+     "r": "Todavía no. Hoy anotas tú la reserva y te la recordamos."
+    },
+    {
+     "p": "¿Sirve para el mozo también?",
+     "r": "Hoy está pensado para quien lleva el negocio."
+    }
+   ],
+   "cta": "Ordenar mi parrilla"
+  },
+  "pt": {
+   "persona": "quem tem uma churrascaria",
+   "titulo": "Que a carne e o carvão não comam o seu lucro",
+   "bajada": "Pra quem tem churrascaria: compras, fornecedores, reservas anotadas e contas do mês no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A carne manda na margem",
+     "texto": "Toda semana muda o preço e você não sabe quanto o mês deixou de verdade."
+    },
+    {
+     "titulo": "Carvão e lenha no olho",
+     "texto": "Pede tarde e no domingo fica curto."
+    },
+    {
+     "titulo": "Domingo de mesa grande",
+     "texto": "Famílias inteiras reservam de boca e alguma coisa bate."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Toda compra de carne",
+     "texto": "Foto da nota do frigorífico e vira gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota da costela",
+      "zymplo": "Anotei como compra de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores juntos",
+     "texto": "Sua lista de açougue, lenha e hortifruti no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde estão os dados do moço da lenha?",
+      "zymplo": "No app, na sua lista de fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Cortes que restam",
+     "texto": "Em breve: consultar o estoque da câmara antes do fim de semana.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quanta fraldinha ainda tem?",
+      "zymplo": "Em breve: eu diria o que tem e o que vale pedir."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Reservas anotadas",
+     "texto": "Conte a mesa num áudio e o Zymplo lembra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota mesa pra quinze no domingo, família Rios",
+      "zymplo": "Anotado. Te aviso no sábado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "A conta do mês",
+     "texto": "Entradas e gastos. Antes de registrar um recebimento, o Zymplo pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto gastei em carne e carvão esse mês?",
+      "zymplo": "Te mostro os gastos do mês e o total que entrou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Contas de confiança",
+     "texto": "O que o vizinho ou a empresa fica devendo, com os pagamentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a mesa do Heitor fica na conta",
+      "zymplo": "Ficou na conta dele com o valor que você me disse."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pra empresa",
+     "texto": "Nos países onde o recurso está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O escritório pede nota do churrasco",
+      "zymplo": "Me passa os dados e o valor que você me disse. Se o seu país estiver liberado, eu emito."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Caixa do salão",
+     "texto": "Em breve: cobrar cada mesa e registrar a venda."
+    },
+    {
+     "titulo": "Reserva online",
+     "texto": "Em breve: o cliente reservar mesa sem ligar."
+    },
+    {
+     "titulo": "Ficha de cada corte",
+     "texto": "Em breve: saber o que vai em cada prato e quanto custa servir."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla o estoque de carne?",
+     "r": "Ainda não. Dá pra anotar as compras; o estoque está a caminho."
+    },
+    {
+     "p": "O cliente consegue reservar sozinho?",
+     "r": "Ainda não. Hoje você anota a reserva e o Zymplo te lembra."
+    },
+    {
+     "p": "Serve pro garçom também?",
+     "r": "Hoje é pensado pra quem cuida do negócio."
+    }
+   ],
+   "cta": "Organizar minha churrascaria"
+  },
+  "en": {
+   "persona": "steakhouse owner",
+   "titulo": "Keep meat and charcoal from eating your profit",
+   "bajada": "For steakhouse owners: purchases, suppliers, noted bookings and the month's numbers on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Meat rules the margin",
+     "texto": "The price changes every week and you cannot tell what the month really left."
+    },
+    {
+     "titulo": "Charcoal and wood by eye",
+     "texto": "You order late and run short on Sunday."
+    },
+    {
+     "titulo": "Sunday's long tables",
+     "texto": "Whole families book by word of mouth and something overlaps."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Every meat purchase",
+     "texto": "Photo of the supplier slip and it becomes an expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the ribs receipt",
+      "zymplo": "Saved as today's purchase."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Suppliers together",
+     "texto": "Your butcher, firewood and produce contacts in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where are the firewood man's details?",
+      "zymplo": "In the app, on your supplier list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Cuts left over",
+     "texto": "Coming soon: check cold room stock before the weekend.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How much flank is left?",
+      "zymplo": "Coming soon: I would tell you what there is and what to order."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Bookings noted",
+     "texto": "Say the table in a voice note and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note a table of fifteen Sunday, the Rivers family",
+      "zymplo": "Noted. I will remind you Saturday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "The month's tally",
+     "texto": "Income and expenses. Zymplo asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much went on meat and charcoal this month?",
+      "zymplo": "Here are the month's expenses and total income."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Trusted tabs",
+     "texto": "What a neighbor or company still owes, with their payments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put Hector's table on his tab",
+      "zymplo": "Added to his account with the amount you told me."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice for a company",
+     "texto": "In countries where this is available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The office wants an invoice for the barbecue",
+      "zymplo": "Send me their details and the amount you told me. If your country is enabled, I will issue it."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Dining room checkout",
+     "texto": "Coming soon: charge each table and record the sale."
+    },
+    {
+     "titulo": "Online bookings",
+     "texto": "Coming soon: guests reserve without calling."
+    },
+    {
+     "titulo": "A sheet per cut",
+     "texto": "Coming soon: know what goes into each dish and what it costs to serve."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track meat stock?",
+     "r": "Not yet. You can note purchases; stock is coming."
+    },
+    {
+     "p": "Can guests book on their own?",
+     "r": "Not yet. Today you note the booking and Zymplo reminds you."
+    },
+    {
+     "p": "Is it for waiters too?",
+     "r": "Today it is designed for whoever runs the business."
+    }
+   ],
+   "cta": "Get my steakhouse in order"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Cada semana cambia de precio y no sabés cuánto te dejó realmente el mes."
+   },
+   {
+    "texto": "Pedís tarde y el domingo te quedás corto."
+   },
+   {}
+  ],
+  "resuelve": [
+   {},
+   {},
+   {},
+   {
+    "texto": "Contá la mesa en un audio y Zymplo te lo recuerda a vos.",
+    "ejemplo": {
+     "persona": "Anotá mesa para quince el domingo, familia Ríos"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Anotá que la mesa de Héctor queda a cuenta"
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Pasame sus datos y el importe que me dijiste. Si tu país está habilitado, la emito."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. Podés anotar las compras y el stock está en camino."
+   },
+   {
+    "r": "Todavía no. Hoy anotás vos la reserva y te la recordamos."
+   },
+   {}
+  ]
+ }
+}

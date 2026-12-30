@@ -1,0 +1,444 @@
+{
+ "id": "seguros",
+ "textos": {
+  "es": {
+   "persona": "agente de seguros",
+   "titulo": "Las renovaciones de tu cartera, con aviso antes de vencer",
+   "bajada": "Anota pólizas por vencer, asegurados y comisiones desde WhatsApp y llega a cada renovación a tiempo.",
+   "dolores": [
+    {
+     "titulo": "La póliza que venció sin que la vieras",
+     "texto": "El asegurado se entera cuando tiene el choque, y el que queda mal eres tú."
+    },
+    {
+     "titulo": "Datos del asegurado en cualquier lado",
+     "texto": "Vehículo, fecha y aseguradora repartidos entre chats, carpetas y una libreta."
+    },
+    {
+     "titulo": "Comisiones que no sabes si llegaron",
+     "texto": "Entra dinero de varias compañías y a fin de mes no queda claro qué falta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de cada vencimiento",
+     "texto": "Pídete un aviso con la fecha de renovación. Te llega a ti, con tiempo para llamar al asegurado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame el primero de marzo que vence la póliza del auto de Javier",
+      "zymplo": "Listo, te aviso el primero de marzo para que lo llames."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "La cartera a un mensaje",
+     "texto": "Guarda los datos de cada asegurado y búscalos cuando te llama apurado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Busca a Paola Ferreira",
+      "zymplo": "Aquí están los datos que guardaste de Paola."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Trámites pendientes en orden",
+     "texto": "Fotos del vehículo, firma que falta, reclamo por seguir: cada cosa con fecha y aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota pedirle las fotos del auto a Diego antes del viernes",
+      "zymplo": "Anotado como pendiente para el viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Reuniones y peritajes a la vista",
+     "texto": "Anotas con texto o audio y recibes el aviso antes de cada cita.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo esta semana?",
+      "zymplo": "Reunión con Laura el martes y peritaje el jueves. Te aviso antes de cada uno."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entró de comisiones",
+     "texto": "Anota lo que entra y sale y mira el resumen del mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entró la comisión de la póliza de Javier",
+      "zymplo": "¿De cuánto fue? Con el monto lo dejo anotado como ingreso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotizaciones en PDF, en camino",
+     "texto": "Estamos preparando el envío de cotizaciones en PDF. Todavía no está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma la cotización en PDF para Laura",
+      "zymplo": "Eso está en camino. Por ahora puedo anotarte la tarea de enviársela."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Atender asegurados, en camino",
+     "texto": "Estamos preparando un asistente para responder consultas de tus asegurados.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Responde tú a los que preguntan por cobertura",
+      "zymplo": "Eso está en camino. Por ahora puedo anotarte a quién responder."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Campañas a tu cartera",
+     "texto": "En camino: mensajes para ofrecer otro ramo a quienes ya son tus asegurados."
+    },
+    {
+     "titulo": "Firma de propuestas",
+     "texto": "En camino: que el asegurado firme sin tener que verse en persona."
+    },
+    {
+     "titulo": "Comisiones de tu equipo",
+     "texto": "En camino: repartir y controlar lo que corresponde a cada productor."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Cotiza en las aseguradoras?",
+     "r": "No. Hoy te ayuda con fechas, clientes, pendientes y dinero. La cotización en PDF está en camino."
+    },
+    {
+     "p": "¿Le avisa al asegurado que vence su póliza?",
+     "r": "No. El aviso te llega a ti y tú lo llamas o le escribes."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y dictas los primeros vencimientos con su fecha."
+    }
+   ],
+   "cta": "Anota tu próximo vencimiento"
+  },
+  "pt": {
+   "persona": "corretor de seguros",
+   "titulo": "Renovações da carteira com aviso antes de vencer",
+   "bajada": "Anote apólices a vencer, segurados e comissões pelo WhatsApp e chegue a cada renovação a tempo.",
+   "dolores": [
+    {
+     "titulo": "A apólice que venceu sem você ver",
+     "texto": "O segurado descobre quando bate o carro, e quem fica mal é você."
+    },
+    {
+     "titulo": "Dados do segurado espalhados",
+     "texto": "Veículo, data e seguradora divididos entre conversas, pastas e um caderninho."
+    },
+    {
+     "titulo": "Comissão que não se sabe se caiu",
+     "texto": "Entra dinheiro de várias companhias e no fim do mês não fica claro o que falta."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso de cada vencimento",
+     "texto": "Peça um aviso na data da renovação. Ele chega para você, com tempo de ligar para o segurado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa dia primeiro de março que vence o seguro do carro do Javier",
+      "zymplo": "Pronto, te aviso dia primeiro de março para você ligar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A carteira a uma mensagem",
+     "texto": "Guarde os dados de cada segurado e encontre na hora em que ele liga apressado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Procura a Paula Ferreira",
+      "zymplo": "Aqui estão os dados que você guardou da Paula."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendências em ordem",
+     "texto": "Fotos do veículo, assinatura faltando, sinistro para acompanhar: cada coisa com data e aviso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota pedir as fotos do carro ao Diego até sexta",
+      "zymplo": "Anotado como pendência para sexta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Reuniões e vistorias à vista",
+     "texto": "Anote por texto ou áudio e receba o aviso antes de cada compromisso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho nesta semana?",
+      "zymplo": "Reunião com a Laura na terça e vistoria na quinta. Te aviso antes de cada uma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto entrou de comissão",
+     "texto": "Anote o que entra e sai e veja o resumo do mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Caiu a comissão da apólice do Javier",
+      "zymplo": "De quanto foi? Com o valor eu deixo como entrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotação em PDF, a caminho",
+     "texto": "Estamos preparando o envio de cotações em PDF. Ainda não está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a cotação em PDF para a Laura",
+      "zymplo": "Isso está a caminho. Por enquanto posso anotar a tarefa de enviar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Atendimento ao segurado, a caminho",
+     "texto": "Estamos preparando um assistente para responder dúvidas dos seus segurados.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Responde você quem perguntar sobre cobertura",
+      "zymplo": "Isso está a caminho. Por enquanto posso anotar quem responder."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Campanhas para a carteira",
+     "texto": "A caminho: mensagens para oferecer outro ramo a quem já é seu segurado."
+    },
+    {
+     "titulo": "Assinatura de propostas",
+     "texto": "A caminho: o segurado assinar sem precisar encontrar você."
+    },
+    {
+     "titulo": "Comissões da equipe",
+     "texto": "A caminho: dividir e conferir o que cabe a cada produtor."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Faz cotação nas seguradoras?",
+     "r": "Não. Hoje ajuda com datas, clientes, pendências e dinheiro. A cotação em PDF está a caminho."
+    },
+    {
+     "p": "Avisa o segurado que a apólice vai vencer?",
+     "r": "Não. O aviso chega para você e você liga ou escreve."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Escreva pelo WhatsApp e dite os primeiros vencimentos com a data."
+    }
+   ],
+   "cta": "Anote seu próximo vencimento"
+  },
+  "en": {
+   "persona": "insurance agent",
+   "titulo": "Get alerted before each policy in your book expires",
+   "bajada": "Note expiring policies, policyholders and commissions on WhatsApp and reach every renewal in time.",
+   "dolores": [
+    {
+     "titulo": "The policy that lapsed unnoticed",
+     "texto": "The client finds out after the crash, and you are the one who looks bad."
+    },
+    {
+     "titulo": "Client details everywhere",
+     "texto": "Car, date and insurer split across chats, folders and a notebook."
+    },
+    {
+     "titulo": "Commissions you cannot confirm",
+     "texto": "Money comes from several insurers and at month end it is unclear what is missing."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "An alert for each expiry",
+     "texto": "Ask for an alert on the renewal date. It comes to you, with time to call the client.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Alert me on the first of March that Javier's car policy expires",
+      "zymplo": "Done, I will alert you on the first of March to call him."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your book one message away",
+     "texto": "Save each policyholder's details and find them when they call in a hurry.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Find Paula Ferreira",
+      "zymplo": "Here are the details you saved for Paula."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pending paperwork in order",
+     "texto": "Car photos, missing signature, claim to follow: each with a date and an alert.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note to ask Diego for the car photos before Friday",
+      "zymplo": "Noted as a task for Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Meetings and inspections in view",
+     "texto": "Note them by text or voice and get an alert before each one.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have this week?",
+      "zymplo": "Meeting with Laura on Tuesday and an inspection on Thursday. I will alert you before each."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Commissions received",
+     "texto": "Note money in and out and see the month's summary.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The commission for Javier's policy came in",
+      "zymplo": "How much was it? With the amount I will record it as income."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF quotes, on the way",
+     "texto": "We are preparing PDF quote sending. It is not available yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build a PDF quote for Laura",
+      "zymplo": "That is on the way. For now I can note the task of sending it."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Client replies, on the way",
+     "texto": "We are preparing an assistant to answer your policyholders' questions.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "You reply to whoever asks about coverage",
+      "zymplo": "That is on the way. For now I can note who you need to answer."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Campaigns to your book",
+     "texto": "On the way: messages offering another line of cover to your current clients."
+    },
+    {
+     "titulo": "Proposal signing",
+     "texto": "On the way: clients sign without needing to meet you."
+    },
+    {
+     "titulo": "Team commissions",
+     "texto": "On the way: split and check what each producer is due."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it quote with insurers?",
+     "r": "No. Today it helps with dates, clients, tasks and money. PDF quotes are on the way."
+    },
+    {
+     "p": "Does it tell the client the policy is expiring?",
+     "r": "No. The alert comes to you and you call or write."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Write on WhatsApp and dictate your first expiries with their dates."
+    }
+   ],
+   "cta": "Note your next expiry"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá pólizas por vencer, asegurados y comisiones desde WhatsApp y llegá a cada renovación a tiempo.",
+  "dolores": [
+   {
+    "texto": "El asegurado se entera cuando tiene el choque, y el que queda mal sos vos."
+   },
+   {},
+   {
+    "titulo": "Comisiones que no sabés si llegaron"
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Pedite un aviso con la fecha de renovación. Te llega a vos, con tiempo para llamar al asegurado.",
+    "ejemplo": {
+     "persona": "Avisame el primero de marzo que vence la póliza del auto de Javier"
+    }
+   },
+   {
+    "texto": "Guardá los datos de cada asegurado y buscalos cuando te llama apurado.",
+    "ejemplo": {
+     "persona": "Buscá a Paola Ferreira",
+     "zymplo": "Acá están los datos que guardaste de Paola."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá pedirle las fotos del auto a Diego antes del viernes"
+    }
+   },
+   {
+    "texto": "Anotás con texto o audio y recibís el aviso antes de cada cita."
+   },
+   {
+    "texto": "Anotá lo que entra y sale y mirá el resumen del mes."
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá la cotización en PDF para Laura"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Respondé vos a los que preguntan por cobertura"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. El aviso te llega a vos y vos lo llamás o le escribís."
+   },
+   {
+    "r": "Escribís por WhatsApp y dictás los primeros vencimientos con su fecha."
+   }
+  ],
+  "cta": "Anotá tu próximo vencimiento"
+ }
+}

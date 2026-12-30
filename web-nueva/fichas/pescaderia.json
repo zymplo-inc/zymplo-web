@@ -1,0 +1,389 @@
+{
+ "id": "pescaderia",
+ "textos": {
+  "es": {
+   "persona": "pescadero",
+   "titulo": "Del puerto al mostrador con las cuentas al día",
+   "bajada": "Para pescaderías: cada compra de pescado anotada, los encargos de Semana Santa y del viernes, y tus cobros, por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Producto que no espera",
+     "texto": "El pescado que no sale hoy pierde valor mañana y cuesta calcular cuánto se fue."
+    },
+    {
+     "titulo": "Encargos de último momento",
+     "texto": "Piden surubí para el viernes y pacú para una fiesta, y se pisan los días."
+    },
+    {
+     "titulo": "Proveedores variables",
+     "texto": "Cada llegada trae otro precio y otro comprobante, a veces escrito a mano."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "La llegada anotada",
+     "texto": "Foto del comprobante o mensaje, apenas baja la mercadería.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Llegó surubí y boga de don Ramón, va la foto",
+      "zymplo": "Anoto la compra a partir de la foto, con el importe que me dijiste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Encargos del viernes",
+     "texto": "Agendas y Zymplo te recuerda a ti antes del día.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame dos pacús de Mirta para el viernes",
+      "zymplo": "Agendado. Te lo recuerdo a ti el jueves."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Lo que cobraste",
+     "texto": "Dictas cada venta cobrada y la consultas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobré la boga del restaurante Río",
+      "zymplo": "¿Lo anoto como cobro del restaurante Río?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro del encargo",
+     "texto": "Según tu país y cuenta conectada: creas el cobro y tú lo compartes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme un cobro para Mirta",
+      "zymplo": "Lo creo con el importe que me dijiste y te paso el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto rindió la semana",
+     "texto": "Lo que entró contra lo que gastaste en pescado y hielo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo quedó la semana santa?",
+      "zymplo": "Te muestro ingresos y gastos de esos días."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Restaurantes y vecinos",
+     "texto": "Cada comprador con su ficha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el contacto del restaurante Río",
+      "zymplo": "Guardado."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: stock",
+     "texto": "Vas a saber qué queda en la cámara y en la exhibidora."
+    },
+    {
+     "titulo": "En camino: balanza",
+     "texto": "Vas a poder vender por peso y que quede registrado."
+    },
+    {
+     "titulo": "En camino: pedidos en línea",
+     "texto": "Tus clientes van a poder encargar antes de pasar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Me avisa cuál pescado está por vencer?",
+     "r": "No. Puedes crear un recordatorio para ti. El stock está en camino."
+    },
+    {
+     "p": "¿Mis clientes pueden pedir por ahí?",
+     "r": "Todavía no. Los pedidos en línea están en camino. Hoy anotas tú los encargos."
+    },
+    {
+     "p": "¿Hace factura?",
+     "r": "Factura o nota en los países donde está disponible."
+    }
+   ],
+   "cta": "Anotar mi pesca del día"
+  },
+  "pt": {
+   "persona": "peixeiro",
+   "titulo": "Do porto ao balcão com as contas em dia",
+   "bajada": "Pra peixarias: cada compra de peixe anotada, as encomendas da sexta e da Semana Santa e seus recebimentos, no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Produto que não espera",
+     "texto": "Peixe que não sai hoje vale menos amanhã e é difícil saber quanto se perdeu."
+    },
+    {
+     "titulo": "Encomenda em cima da hora",
+     "texto": "Pedem peixe inteiro pra sexta e postas pra festa, e os dias se atropelam."
+    },
+    {
+     "titulo": "Fornecedor varia",
+     "texto": "Cada chegada tem outro preço e outro papel, às vezes escrito à mão."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "A chegada anotada",
+     "texto": "Foto do comprovante ou mensagem, assim que a mercadoria desce.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Chegou tainha e corvina do seu Ramon, vai a foto",
+      "zymplo": "Anoto a compra a partir da foto e o valor que você disse."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Encomendas da sexta",
+     "texto": "Você agenda e o Zymplo lembra você antes do dia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda dois robalos da Mirta pra sexta",
+      "zymplo": "Agendado. Lembro você na quinta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "O que recebeu",
+     "texto": "Você fala cada venda recebida e consulta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recebi a corvina do restaurante Rio",
+      "zymplo": "Anoto como recebimento do restaurante Rio?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança da encomenda",
+     "texto": "Conforme país e conta conectada: você cria a cobrança e compartilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz uma cobrança pra Mirta",
+      "zymplo": "Crio com o valor que você disse e te passo o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto a semana rendeu",
+     "texto": "O que entrou contra o que gastou em peixe e gelo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como ficou a Semana Santa?",
+      "zymplo": "Mostro entradas e gastos desses dias."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Restaurantes e vizinhos",
+     "texto": "Cada comprador com sua ficha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o contato do restaurante Rio",
+      "zymplo": "Salvo."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: estoque",
+     "texto": "Você vai saber o que resta na câmara e no balcão."
+    },
+    {
+     "titulo": "Chegando: balança",
+     "texto": "Você vai poder vender por quilo e ficar registrado."
+    },
+    {
+     "titulo": "Chegando: pedidos online",
+     "texto": "Seus clientes vão poder encomendar antes de passar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Avisa qual peixe está pra vencer?",
+     "r": "Não. Dá pra criar um lembrete pra você. O estoque está a caminho."
+    },
+    {
+     "p": "Meus clientes podem pedir por ali?",
+     "r": "Ainda não. Os pedidos online estão a caminho. Hoje você anota as encomendas."
+    },
+    {
+     "p": "Faz nota fiscal?",
+     "r": "Nota fiscal nos países onde está disponível."
+    }
+   ],
+   "cta": "Anotar meu peixe do dia"
+  },
+  "en": {
+   "persona": "fishmonger",
+   "titulo": "From dock to counter with your accounts up to date",
+   "bajada": "For fish shops: every fish purchase logged, Friday and Easter orders and your payments, all on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Product that will not wait",
+     "texto": "Fish that does not sell today loses value tomorrow and the loss is hard to count."
+    },
+    {
+     "titulo": "Last-minute orders",
+     "texto": "Whole fish for Friday and steaks for a party, and the days collide."
+    },
+    {
+     "titulo": "Changing suppliers",
+     "texto": "Each arrival brings another price and another slip, sometimes handwritten."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "compras",
+     "titulo": "Arrivals on record",
+     "texto": "Receipt photo or message as soon as goods land.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bream and sea bass arrived from Ramon, photo coming",
+      "zymplo": "Logging the purchase from the photo and the amount you told me."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Friday orders",
+     "texto": "Schedule them and Zymplo reminds you ahead.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Mirta's two sea bass for Friday",
+      "zymplo": "Booked. I will remind you Thursday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "What you were paid",
+     "texto": "Say each paid sale and look it up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I got paid for River restaurant's bream",
+      "zymplo": "Shall I log it as payment from River restaurant?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Charge for an order",
+     "texto": "By country and connected account: you create the charge and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a charge for Mirta",
+      "zymplo": "I will create it with the amount you told me and send you the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "How the week did",
+     "texto": "What came in against what you spent on fish and ice.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did Easter week end?",
+      "zymplo": "Here are income and expenses for those days."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Restaurants and neighbours",
+     "texto": "A file for every buyer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save River restaurant",
+      "zymplo": "Saved."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: stock",
+     "texto": "You will know what is left in the cold room and display."
+    },
+    {
+     "titulo": "Coming: scales",
+     "texto": "You will be able to sell by weight with it recorded."
+    },
+    {
+     "titulo": "Coming: online orders",
+     "texto": "Customers will be able to order before dropping by."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it warn which fish is expiring?",
+     "r": "No. You can set a reminder for yourself. Stock is on the way."
+    },
+    {
+     "p": "Can customers order there?",
+     "r": "Not yet. Online orders are on the way. Today you note orders."
+    },
+    {
+     "p": "Does it invoice?",
+     "r": "Invoice or tax receipt in the countries where it is available."
+    }
+   ],
+   "cta": "Log today's catch"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {
+    "texto": "Agendás y Zymplo te recuerda a vos antes del día.",
+    "ejemplo": {
+     "persona": "Agendame dos pacús de Mirta para el viernes",
+     "zymplo": "Agendado. Te lo recuerdo a vos el jueves."
+    }
+   },
+   {
+    "texto": "Dictás cada venta cobrada y la consultás."
+   },
+   {
+    "texto": "Según tu país y cuenta conectada: creás el cobro y vos lo compartís.",
+    "ejemplo": {
+     "persona": "Haceme un cobro para Mirta"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá el contacto del restaurante Río"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Podés crear un recordatorio para vos. El stock está en camino."
+   },
+   {
+    "r": "Todavía no. Los pedidos en línea están en camino. Hoy anotás vos los encargos."
+   },
+   {}
+  ]
+ }
+}

@@ -1,0 +1,465 @@
+{
+ "id": "calzado",
+ "textos": {
+  "es": {
+   "persona": "zapatero o zapatera",
+   "titulo": "Sabe qué par sale hoy y cuál quedó sin retirar en el estante",
+   "bajada": "Para quien arregla zapatos, botas y carteras: pares recibidos, plazos, cueros y cobros anotados desde el mostrador.",
+   "dolores": [
+    {
+     "titulo": "Pares sin dueño a la vista",
+     "texto": "Bolsas en el estante con un nombre borroso. Cuesta saber cuál es cuál."
+    },
+    {
+     "titulo": "Suelas que hay que reponer",
+     "texto": "Falta goma justo cuando entra el par urgente."
+    },
+    {
+     "titulo": "Cobros chiquitos del día",
+     "texto": "Un taco, una costura, una cremallera: si no se anota, no se ve cuánto entró."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Cada arreglo, anotado al cobrar",
+     "texto": "Di lo que cobraste y queda como ingreso del día.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobré el cambio de tapitas de Irene",
+      "zymplo": "Anotado como ingreso: tapitas de Irene."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Los pares en fila",
+     "texto": "Anota el par que entra y márcalo hecho al terminar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota poner suela a las botas de Mauro",
+      "zymplo": "Tarea anotada: suela para las botas de Mauro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Antes de la fecha prometida",
+     "texto": "Zymplo te avisa a ti para no llegar tarde.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el jueves las botas de Mauro",
+      "zymplo": "El jueves te aviso: botas de Mauro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Goma, cuero y pegamento",
+     "texto": "Registra lo que trajiste del mayorista.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré planchas de goma y pegamento",
+      "zymplo": "Compra anotada: planchas de goma y pegamento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "El mes del taller",
+     "texto": "Pregunta cuánto entró y en qué se fue.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró este mes en el taller?",
+      "zymplo": "Te muestro ingresos y gastos anotados del mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para quien la pide",
+     "texto": "Según tu país, la emites desde Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la factura de Irene",
+      "zymplo": "Según tu país, preparo la factura de Irene para que la revises."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "etiquetas",
+     "titulo": "Pronto, etiqueta para cada par",
+     "texto": "Vas a poder imprimir un nombre y fecha para pegar en la bolsa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Etiqueta para las botas de Mauro",
+      "zymplo": "Así se va a ver: etiqueta con nombre, fecha y arreglo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Pronto, la ficha de cada calzado",
+     "texto": "Vas a poder guardar material, color y arreglo hecho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ficha de la cartera de Irene, cuero marrón",
+      "zymplo": "Así se va a ver: ficha de la cartera con material y color."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Suelas y herrajes en stock",
+     "texto": "Pronto vas a poder saber cuánto material queda."
+    },
+    {
+     "titulo": "Venta de cordones y cremas",
+     "texto": "En camino: cobrar productos del mostrador junto con el arreglo."
+    },
+    {
+     "titulo": "Orden por par",
+     "texto": "Pronto vas a poder anotar cada entrada con su trabajo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Le avisa al cliente que retire?",
+     "r": "No. El aviso es para ti."
+    },
+    {
+     "p": "¿Sirve con el mostrador lleno?",
+     "r": "Sí, manda un audio corto y queda anotado."
+    },
+    {
+     "p": "¿Hay que instalar algo?",
+     "r": "Para la primera consulta no: escribes por WhatsApp."
+    }
+   ],
+   "cta": "Ordenar mi zapatería por WhatsApp"
+  },
+  "pt": {
+   "persona": "sapateiro ou sapateira",
+   "titulo": "Saiba qual par sai hoje e qual ficou esquecido na prateleira",
+   "bajada": "Pra quem conserta sapato, bota e bolsa: pares recebidos, prazo, couro e recebimentos anotados direto do balcão.",
+   "dolores": [
+    {
+     "titulo": "Par sem dono à vista",
+     "texto": "Sacolas na prateleira com nome apagado. Qual é de quem?"
+    },
+    {
+     "titulo": "Sola que acaba",
+     "texto": "Falta borracha justo quando chega o par urgente."
+    },
+    {
+     "titulo": "Recebimentos miúdos",
+     "texto": "Um salto, uma costura, um zíper: sem anotar, você não vê quanto entrou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Cada conserto na hora de receber",
+     "texto": "Diga o que recebeu e vira entrada do dia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recebi a troca de salto da Irene",
+      "zymplo": "Anotado como entrada: salto da Irene."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Os pares na fila",
+     "texto": "Anote o par que entra e marque quando terminar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota colocar sola na bota do Mauro",
+      "zymplo": "Tarefa anotada: sola na bota do Mauro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Antes do prazo",
+     "texto": "O Zymplo avisa você pra não atrasar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra quinta da bota do Mauro",
+      "zymplo": "Quinta eu te aviso: bota do Mauro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Borracha, couro e cola",
+     "texto": "Registre o que trouxe do atacado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei placa de borracha e cola",
+      "zymplo": "Compra anotada: borracha e cola."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O mês da sapataria",
+     "texto": "Pergunte quanto entrou e no que foi.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou esse mês?",
+      "zymplo": "Te mostro entradas e gastos anotados no mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pra quem pede",
+     "texto": "Dependendo do seu país, você emite pelo Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota da Irene",
+      "zymplo": "Dependendo do seu país, preparo a nota da Irene pra você conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "etiquetas",
+     "titulo": "Em breve, etiqueta em cada par",
+     "texto": "Você vai poder imprimir nome e data pra colar na sacola.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Etiqueta da bota do Mauro",
+      "zymplo": "Vai aparecer assim: etiqueta com nome, data e conserto."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Em breve, a ficha de cada calçado",
+     "texto": "Você vai poder guardar material, cor e conserto feito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ficha da bolsa da Irene, couro marrom",
+      "zymplo": "Vai aparecer assim: ficha com material e cor."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Sola e ferragem em estoque",
+     "texto": "Em breve você vai poder saber quanto material resta."
+    },
+    {
+     "titulo": "Venda de cadarço e graxa",
+     "texto": "Em breve: receber produtos do balcão junto com o conserto."
+    },
+    {
+     "titulo": "Ordem por par",
+     "texto": "Em breve você vai poder anotar cada entrada com o serviço."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Avisa o cliente pra retirar?",
+     "r": "Não. O aviso é pra você."
+    },
+    {
+     "p": "Dá pra usar com o balcão cheio?",
+     "r": "Dá, mande um áudio curto e fica anotado."
+    },
+    {
+     "p": "Precisa instalar algo?",
+     "r": "Pra primeira consulta não: é só mandar mensagem no WhatsApp."
+    }
+   ],
+   "cta": "Organizar minha sapataria no zap"
+  },
+  "en": {
+   "persona": "cobbler",
+   "titulo": "Know which pair leaves today and which is still on the shelf",
+   "bajada": "For shoe, boot and bag repair: pairs taken in, deadlines, leather and payments noted right from the counter.",
+   "dolores": [
+    {
+     "titulo": "Pairs with no clear owner",
+     "texto": "Bags on the shelf with a smudged name. Whose is whose?"
+    },
+    {
+     "titulo": "Soles that run out",
+     "texto": "You're out of rubber just when the urgent pair arrives."
+    },
+    {
+     "titulo": "Tiny takings",
+     "texto": "A heel, a stitch, a zip: unless written down, you don't see what came in."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "ventas",
+     "titulo": "Every repair noted when paid",
+     "texto": "Say what you took in and it's logged as the day's income.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I got paid for Irene's heel tips",
+      "zymplo": "Saved as income: Irene's heel tips."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pairs in the queue",
+     "texto": "Note each pair coming in and tick it off when done.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note to resole Mauro's boots",
+      "zymplo": "Task saved: resole Mauro's boots."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Before the promised date",
+     "texto": "Zymplo reminds you so you're not late.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Thursday about Mauro's boots",
+      "zymplo": "On Thursday I'll remind you: Mauro's boots."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Rubber, leather and glue",
+     "texto": "Record what you brought back from the wholesaler.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought rubber sheets and glue",
+      "zymplo": "Purchase saved: rubber sheets and glue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "The shop's month",
+     "texto": "Ask how much came in and where it went.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much did the shop take in this month?",
+      "zymplo": "Here are the month's logged income and expenses."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "An invoice on request",
+     "texto": "Where available in your country, issue it from Zymplo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Irene's invoice",
+      "zymplo": "Where available in your country, I'll prepare Irene's invoice for you to check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "etiquetas",
+     "titulo": "Coming soon, a tag per pair",
+     "texto": "You'll be able to print name and date to stick on the bag.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tag for Mauro's boots",
+      "zymplo": "Here's how it will look: a tag with name, date and repair."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Coming soon, a card per item",
+     "texto": "You'll be able to save material, color and work done.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Card for Irene's brown leather bag",
+      "zymplo": "Here's how it will look: a card with material and color."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Soles and hardware in stock",
+     "texto": "Soon you'll be able to see how much material is left."
+    },
+    {
+     "titulo": "Lace and polish sales",
+     "texto": "Coming soon: take payment for counter goods along with the repair."
+    },
+    {
+     "titulo": "An order per pair",
+     "texto": "Soon you'll be able to log each drop-off with its work."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it tell customers to pick up?",
+     "r": "No. The reminder is for you."
+    },
+    {
+     "p": "Will it work with a full counter?",
+     "r": "Yes, send a short voice note and it's saved."
+    },
+    {
+     "p": "Do I need to install something?",
+     "r": "Not for your first question: just message on WhatsApp."
+    }
+   ],
+   "cta": "Organize my shoe shop on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé qué par sale hoy y cuál quedó sin retirar en el estante",
+  "resuelve": [
+   {
+    "texto": "Decí lo que cobraste y queda como ingreso del día."
+   },
+   {
+    "texto": "Anotá el par que entra y marcalo hecho al terminar.",
+    "ejemplo": {
+     "persona": "Anotá poner suela a las botas de Mauro"
+    }
+   },
+   {
+    "texto": "Zymplo te avisa a vos para no llegar tarde.",
+    "ejemplo": {
+     "persona": "Recordame el jueves las botas de Mauro"
+    }
+   },
+   {
+    "texto": "Registrá lo que trajiste del mayorista."
+   },
+   {
+    "texto": "Preguntá cuánto entró y en qué se fue."
+   },
+   {
+    "texto": "Según tu país, la emitís desde Zymplo.",
+    "ejemplo": {
+     "persona": "Hacé la factura de Irene",
+     "zymplo": "Según tu país, preparo la factura de Irene para que la revisés."
+    }
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. El aviso es para vos."
+   },
+   {
+    "r": "Sí, mandá un audio corto y queda anotado."
+   },
+   {
+    "r": "Para la primera consulta no: escribís por WhatsApp."
+   }
+  ]
+ }
+}

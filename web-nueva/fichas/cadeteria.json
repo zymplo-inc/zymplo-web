@@ -1,0 +1,414 @@
+{
+ "id": "cadeteria",
+ "textos": {
+  "es": {
+   "persona": "Dueño o dueña de cadetería",
+   "titulo": "Envíos ordenados aunque el teléfono no pare",
+   "bajada": "Para cadeterías y mensajerías: los pedidos de envío entran a un lugar, cada cadete sabe qué le toca y el mes se cierra sin adivinar.",
+   "dolores": [
+    {
+     "titulo": "En hora pico todo entra junto",
+     "texto": "Trámites, paquetes y retiros llegan a la vez y alguno queda sin contestar."
+    },
+    {
+     "titulo": "No se sabe quién lleva qué",
+     "texto": "El cadete está en la calle, el cliente pregunta y tienes que llamar para averiguarlo."
+    },
+    {
+     "titulo": "Las cuentas de empresas se juntan",
+     "texto": "Varios envíos de un mismo cliente quedan sueltos y a fin de mes cuesta armar lo que corresponde."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Una bandeja para todos los pedidos",
+     "texto": "El equipo contesta desde el mismo lugar y nadie responde dos veces.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Quién está contestando a la inmobiliaria?",
+      "zymplo": "La tiene Lucía. Quedó una nota: retiro de llaves a la tarde."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Retiros programados",
+     "texto": "Los envíos fijos y los de mañana quedan en tu agenda con aviso para ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Todos los lunes, retiro de sobres en el estudio contable.",
+      "zymplo": "Quedó como compromiso de cada lunes. Te recuerdo antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu factura o nota al cliente",
+     "texto": "Donde esté disponible en tu país, emites desde la app o pidiéndolo por chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme la nota del mes para la inmobiliaria.",
+      "zymplo": "Preparo la nota con sus datos. Revísala y confirma antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Cada encargo con responsable",
+     "texto": "Crea la tarea, asígnala y mira qué sigue pendiente.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Crea tarea para Diego: llevar documentos al banco.",
+      "zymplo": "Tarea creada para Diego. Queda pendiente hasta que la cierre."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes en números",
+     "texto": "Cuánto entró, en qué se gastó y qué clientes pesan más, en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo vino el mes?",
+      "zymplo": "Te muestro lo que entró y lo que salió este mes. El detalle está en tus reportes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Cada envío con su estado, en camino",
+     "texto": "En camino: retirado, en la calle, entregado, para no llamar al cadete.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "¿El paquete de la óptica llegó?",
+      "zymplo": "Cuando esté el estado de envíos te lo digo acá mismo."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Saber dónde anda cada cadete, en camino",
+     "texto": "En camino: la última posición de cada moto en ZyMAP.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "¿Quién está cerca del centro?",
+      "zymplo": "Cuando las motos estén conectadas te muestro la última posición de cada una."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Recorrido ordenado por mapa",
+     "texto": "En camino: juntar retiros cercanos en una sola salida."
+    },
+    {
+     "titulo": "Pedidos sin llamar",
+     "texto": "En camino: el cliente carga origen y destino desde un enlace."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Cuántos cadetes puedo tener?",
+     "r": "El equipo puede contestar y tomar tareas desde ZyChat. Cuéntanos cuántos son y te orientamos."
+    },
+    {
+     "p": "¿Hay una app para el cadete con mapa?",
+     "r": "Todavía no. El mapa y el seguimiento vienen en camino."
+    },
+    {
+     "p": "¿Puedo seguir usando mi número?",
+     "r": "Lo vemos al configurar la bandeja; escríbenos y te contamos qué hace falta."
+    }
+   ],
+   "cta": "Ordenar mi cadetería"
+  },
+  "pt": {
+   "persona": "Dono ou dona de empresa de motoboys",
+   "titulo": "Corridas organizadas mesmo com o celular apitando",
+   "bajada": "Pra empresas de motoboy: os pedidos chegam num lugar só, cada motoboy sabe o que é dele e o mês fecha sem chute.",
+   "dolores": [
+    {
+     "titulo": "No pico chega tudo junto",
+     "texto": "Documento, pacote e retirada chegam ao mesmo tempo e algum fica sem resposta."
+    },
+    {
+     "titulo": "Ninguém sabe quem leva o quê",
+     "texto": "O motoboy tá na rua, o cliente pergunta e você precisa ligar pra descobrir."
+    },
+    {
+     "titulo": "Conta de firma vira bagunça",
+     "texto": "Várias corridas do mesmo cliente ficam soltas e no fim do mês é difícil fechar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Uma caixa pra todos os pedidos",
+     "texto": "A equipe responde do mesmo lugar e ninguém responde duas vezes.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Quem tá atendendo a imobiliária?",
+      "zymplo": "Tá com a Lúcia. Tem uma nota: buscar chaves à tarde."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Retiradas programadas",
+     "texto": "As corridas fixas e as de amanhã ficam na sua agenda, com aviso pra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Toda segunda, retirada de envelopes no escritório de contabilidade.",
+      "zymplo": "Ficou como compromisso de toda segunda. Te lembro antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota pro cliente",
+     "texto": "Onde estiver disponível no seu país, você emite pelo app ou pedindo no chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota do mês pra imobiliária.",
+      "zymplo": "Montei a nota com os dados dela. Confere e confirma antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Cada serviço com responsável",
+     "texto": "Crie a tarefa, passe pra alguém e veja o que ainda falta.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Cria tarefa pro Diego: levar documentos no banco.",
+      "zymplo": "Tarefa criada pro Diego. Fica pendente até ele concluir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês em números",
+     "texto": "Quanto entrou, com o que se gastou e quais clientes pesam mais, no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como foi o mês?",
+      "zymplo": "Aqui está o que entrou e saiu neste mês. O detalhe fica nos relatórios."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Status de cada corrida, a caminho",
+     "texto": "Em breve: retirado, na rua, entregue, sem precisar ligar pro motoboy.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "O pacote da ótica chegou?",
+      "zymplo": "Quando o status de corridas estiver pronto, te respondo aqui."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Saber onde cada motoboy tá, em breve",
+     "texto": "Em breve: a última posição de cada moto no ZyMAP.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Quem tá perto do centro?",
+      "zymplo": "Com as motos conectadas, te mostro a última posição de cada uma."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Rota agrupada no mapa",
+     "texto": "Em breve: juntar retiradas próximas numa saída só."
+    },
+    {
+     "titulo": "Pedido sem ligação",
+     "texto": "Em breve: o cliente informa origem e destino por um link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Quantos motoboys posso ter?",
+     "r": "A equipe pode responder e assumir tarefas no ZyChat. Conta quantos são e a gente orienta."
+    },
+    {
+     "p": "Tem app com mapa pro motoboy?",
+     "r": "Ainda não. Mapa e rastreio estão a caminho."
+    },
+    {
+     "p": "Dá pra manter meu número?",
+     "r": "A gente vê isso na hora de configurar a caixa; chama que explicamos o que precisa."
+    }
+   ],
+   "cta": "Organizar minhas corridas"
+  },
+  "en": {
+   "persona": "Courier service owner",
+   "titulo": "Jobs stay in order even when the phone will not stop",
+   "bajada": "For courier services: job requests land in one place, every rider knows what is theirs and the month closes without guesswork.",
+   "dolores": [
+    {
+     "titulo": "Rush hour brings it all at once",
+     "texto": "Errands, parcels and pick-ups arrive together and one goes unanswered."
+    },
+    {
+     "titulo": "Nobody knows who has what",
+     "texto": "The rider is out, the client asks and you have to call to find out."
+    },
+    {
+     "titulo": "Company accounts pile up",
+     "texto": "Many jobs for one client stay scattered and month end takes forever to tally."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "One inbox for every request",
+     "texto": "The team replies from the same place and nobody answers twice.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Who is handling the estate agency?",
+      "zymplo": "Lucia has it. Her note says: key pick-up this afternoon."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Scheduled pick-ups",
+     "texto": "Fixed runs and tomorrow’s jobs sit in your calendar with a reminder for you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Every Monday, envelope pick-up at the accounting office.",
+      "zymplo": "Set as a weekly Monday job. I will remind you ahead."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your invoice or note to the client",
+     "texto": "Where available in your country, issue it from the app or by asking in chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make this month’s note for the estate agency.",
+      "zymplo": "I filled it with their details. Check it and confirm before issuing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Every errand has an owner",
+     "texto": "Create a task, assign it and see what is still open.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Create a task for Diego: take documents to the bank.",
+      "zymplo": "Task created for Diego. It stays open until he closes it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The month in numbers",
+     "texto": "What came in, where money went and which clients matter most, in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did the month go?",
+      "zymplo": "Here is what came in and went out this month. Details are in your reports."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Status per job, coming",
+     "texto": "Coming: picked up, on the road, delivered, without calling the rider.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Did the optician’s parcel arrive?",
+      "zymplo": "Once job status is ready I will tell you right here."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "seguimiento_gps",
+     "titulo": "Where each rider is, coming",
+     "texto": "Coming: last position of each bike in ZyMAP.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Who is near downtown?",
+      "zymplo": "Once bikes are connected I will show each one’s last position."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Runs grouped on a map",
+     "texto": "Coming: bundle nearby pick-ups into one trip."
+    },
+    {
+     "titulo": "Requests without a phone call",
+     "texto": "Coming: clients enter pick-up and drop-off through a link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "How many riders can I have?",
+     "r": "Your team can reply and take tasks in ZyChat. Tell us the size and we will guide you."
+    },
+    {
+     "p": "Is there a rider app with a map?",
+     "r": "Not yet. Maps and tracking are coming."
+    },
+    {
+     "p": "Can I keep my number?",
+     "r": "We check that when setting up the inbox; write to us and we will explain what is needed."
+    }
+   ],
+   "cta": "Organise my courier jobs"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "El cadete está en la calle, el cliente pregunta y tenés que llamar para averiguarlo."
+   },
+   {}
+  ],
+  "resuelve": [
+   {},
+   {
+    "texto": "Los envíos fijos y los de mañana quedan en tu agenda con aviso para vos."
+   },
+   {
+    "texto": "Donde esté disponible en tu país, emitís desde la app o pidiéndolo por chat.",
+    "ejemplo": {
+     "persona": "Haceme la nota del mes para la inmobiliaria.",
+     "zymplo": "Preparo la nota con sus datos. Revisala y confirmá antes de emitir."
+    }
+   },
+   {
+    "texto": "Creá la tarea, asignala y mirá qué sigue pendiente.",
+    "ejemplo": {
+     "persona": "Creá tarea para Diego: llevar documentos al banco."
+    }
+   },
+   {},
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "El equipo puede contestar y tomar tareas desde ZyChat. Contanos cuántos son y te orientamos."
+   },
+   {},
+   {
+    "r": "Lo vemos al configurar la bandeja; escribinos y te contamos qué hace falta."
+   }
+  ]
+ }
+}

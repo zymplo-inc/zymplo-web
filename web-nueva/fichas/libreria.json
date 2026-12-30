@@ -1,0 +1,402 @@
+{
+ "id": "libreria",
+ "textos": {
+  "es": {
+   "persona": "librero o librera",
+   "titulo": "Que ningún libro encargado se quede sin avisar",
+   "bajada": "Para quien tiene una librería: encargos, clientes de siempre y ventas del día, todo anotado por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El encargo que se olvidó",
+     "texto": "Te piden un título, lo anotas en un papelito y cuando llega la caja nadie recuerda quién lo quería."
+    },
+    {
+     "titulo": "La temporada escolar te tapa",
+     "texto": "Listas, mochilas y lecturas obligatorias a la vez, y lo que se vendió queda en la memoria."
+    },
+    {
+     "titulo": "No sabes si el mes cerró bien",
+     "texto": "Entra plata, pagas a la distribuidora y la cuenta real queda para después."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que te acuerdes a tiempo",
+     "texto": "Pides un recordatorio por chat o audio y Zymplo te lo trae el día que dijiste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el viernes avisar a Marta que llegó su novela",
+      "zymplo": "Listo. El viernes te lo recuerdo a ti para que le avises a Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus lectores con ficha",
+     "texto": "Cada cliente tiene su ficha con sus cobros, y la buscas por el nombre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame la ficha de Don Ernesto",
+      "zymplo": "Aquí está la ficha de Don Ernesto, con lo que le fuiste cobrando."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "La venta queda anotada",
+     "texto": "Dices qué cobraste y después lo consultas cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que cobré un atlas y dos cuadernos, el importe que me dijiste",
+      "zymplo": "Antes de anotarlo: ¿confirmo ese cobro con el importe que me dijiste?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "La factura desde el chat",
+     "texto": "Pides la factura por WhatsApp, en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito factura para el colegio San Martín",
+      "zymplo": "Vamos con la factura. Primero compruebo si está disponible en tu país y te pido los datos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes a la vista",
+     "texto": "Un resumen de lo que entró y lo que salió, y el informe en la app para tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo vino este mes?",
+      "zymplo": "Te preparo el resumen de ingresos y gastos del mes. En la app lo puedes pasar a tu contador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "En camino: saber qué queda",
+     "texto": "Vas a poder preguntar por un título y saber si está en el estante.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Me queda algún ejemplar del diccionario escolar?",
+      "zymplo": "Cuando llegue esta función, te diré cuántos quedan y cuándo conviene reponer."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: tu librería en internet",
+     "texto": "Vas a poder mostrar tus libros para que te encuentren fuera del horario."
+    },
+    {
+     "titulo": "En camino: cobro en mostrador",
+     "texto": "Vas a poder cerrar la venta en el mostrador desde Zymplo."
+    },
+    {
+     "titulo": "En camino: encargos en línea",
+     "texto": "Tus lectores van a poder encargar un título sin tener que pasar antes."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Controla el stock de mis libros?",
+     "r": "Todavía no. Está en camino. Hoy registra ventas y compras, pero no descuenta ejemplares."
+    },
+    {
+     "p": "¿Le avisa al cliente cuando llega su libro?",
+     "r": "No. Te lo recuerda a ti, y tú le escribes."
+    },
+    {
+     "p": "¿Necesito una computadora?",
+     "r": "No. Todo se hace por WhatsApp, y además hay app."
+    }
+   ],
+   "cta": "Ordenar mi librería"
+  },
+  "pt": {
+   "persona": "livreiro ou livreira",
+   "titulo": "Que nenhuma encomenda de livro fique sem aviso",
+   "bajada": "Pra quem tem livraria: encomendas, clientes da casa e vendas do dia, tudo anotado pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A encomenda esquecida",
+     "texto": "Pedem um título, você anota num papelzinho e quando a caixa chega ninguém lembra de quem era."
+    },
+    {
+     "titulo": "A volta às aulas atropela",
+     "texto": "Lista escolar, mochila e leitura obrigatória ao mesmo tempo, e a venda fica na memória."
+    },
+    {
+     "titulo": "Não saber se o mês fechou bem",
+     "texto": "Entra dinheiro, sai pra distribuidora, e a conta de verdade fica pra depois."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembrar na hora certa",
+     "texto": "Você pede um lembrete por texto ou áudio e o Zymplo te chama no dia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra sexta de avisar a Marta que o romance chegou",
+      "zymplo": "Fechado. Na sexta eu te lembro pra você avisar a Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Leitores com ficha",
+     "texto": "Cada cliente tem sua ficha com os recebimentos, e você acha pelo nome.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Mostra a ficha do Seu Ernesto",
+      "zymplo": "Aqui está a ficha do Seu Ernesto, com o que você já recebeu dele."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "A venda fica anotada",
+     "texto": "Você fala o que recebeu e consulta quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que recebi um atlas e dois cadernos, o valor que te falei",
+      "zymplo": "Antes de anotar: confirmo esse recebimento com o valor que você falou?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pelo chat",
+     "texto": "Você pede a nota pelo WhatsApp, nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso de nota pro Colégio São Martinho",
+      "zymplo": "Vamos lá. Primeiro vejo se está disponível no seu país e peço os dados."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês na sua mão",
+     "texto": "Resumo do que entrou e saiu, e o relatório no app pro seu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como foi esse mês?",
+      "zymplo": "Vou montar o resumo de entradas e gastos. No app dá pra passar pro contador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Chegando: saber o que sobrou",
+     "texto": "Você vai poder perguntar por um título e saber se está na estante.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ainda tem o dicionário escolar?",
+      "zymplo": "Quando essa função chegar, vou dizer quantos sobraram e quando repor."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: sua livraria na internet",
+     "texto": "Você vai poder mostrar seus livros pra ser achado fora do horário."
+    },
+    {
+     "titulo": "Chegando: venda no balcão",
+     "texto": "Você vai poder fechar a venda no balcão pelo Zymplo."
+    },
+    {
+     "titulo": "Chegando: encomenda online",
+     "texto": "Seus leitores vão poder encomendar um título sem passar antes na loja."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele controla o estoque dos livros?",
+     "r": "Ainda não. Está chegando. Hoje anota vendas e compras, mas não baixa exemplar."
+    },
+    {
+     "p": "Ele avisa o cliente quando o livro chega?",
+     "r": "Não. Ele lembra você, e você manda a mensagem."
+    },
+    {
+     "p": "Precisa de computador?",
+     "r": "Não. É tudo pelo WhatsApp, e ainda tem app."
+    }
+   ],
+   "cta": "Organizar minha livraria"
+  },
+  "en": {
+   "persona": "bookseller",
+   "titulo": "Never leave a book order waiting unannounced",
+   "bajada": "For bookstore owners: special orders, regulars and daily sales, all written down over WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The forgotten order",
+     "texto": "Someone asks for a title, you jot it on a scrap, and when the box arrives nobody remembers who wanted it."
+    },
+    {
+     "titulo": "Back to school swamps you",
+     "texto": "School lists, bags and required reading at once, and sales live only in your head."
+    },
+    {
+     "titulo": "Unsure how the month went",
+     "texto": "Money comes in, the distributor gets paid, and the real picture waits for later."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Reminded on time",
+     "texto": "Ask for a reminder by text or voice and Zymplo brings it back that day.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Friday to tell Marta her novel arrived",
+      "zymplo": "Done. I will remind you on Friday so you can tell Marta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A card for each reader",
+     "texto": "Every customer has a card with their payments, found by name.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me Mr Ernesto's card",
+      "zymplo": "Here is Mr Ernesto's card, with what you have collected from him."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Sales written down",
+     "texto": "Say what you collected and look it up whenever you like.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that I was paid for an atlas and two notebooks, the amount I told you",
+      "zymplo": "Before saving: should I record that payment with the amount you told me?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices from the chat",
+     "texto": "Ask for an invoice on WhatsApp, in countries where it is available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need an invoice for Saint Martin school",
+      "zymplo": "Sure. First I check it is available in your country, then I ask for the details."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The month at a glance",
+     "texto": "A summary of money in and out, plus a report in the app for your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How did this month go?",
+      "zymplo": "I will put together income and expenses for the month. You can pass it to your accountant from the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Coming: know what is left",
+     "texto": "You will be able to ask about a title and know if it is on the shelf.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Do I still have the school dictionary?",
+      "zymplo": "When this arrives, I will tell you how many are left and when to restock."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: your store online",
+     "texto": "You will be able to show your books and be found after hours."
+    },
+    {
+     "titulo": "Coming: counter checkout",
+     "texto": "You will be able to close the sale at the counter with Zymplo."
+    },
+    {
+     "titulo": "Coming: online orders",
+     "texto": "Readers will be able to order a title without stopping by first."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track my book stock?",
+     "r": "Not yet. It is on the way. Today it records sales and purchases but does not deduct copies."
+    },
+    {
+     "p": "Does it tell the customer the book arrived?",
+     "r": "No. It reminds you, and you send the message."
+    },
+    {
+     "p": "Do I need a computer?",
+     "r": "No. Everything works on WhatsApp, and there is an app too."
+    }
+   ],
+   "cta": "Organize my bookstore"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Te piden un título, lo anotás en un papelito y cuando llega la caja nadie recuerda quién lo quería."
+   },
+   {},
+   {
+    "titulo": "No sabés si el mes cerró bien",
+    "texto": "Entra plata, pagás a la distribuidora y la cuenta real queda para después."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Pedís un recordatorio por chat o audio y Zymplo te lo trae el día que dijiste.",
+    "ejemplo": {
+     "persona": "Recordame el viernes avisar a Marta que llegó su novela",
+     "zymplo": "Listo. El viernes te lo recuerdo a vos para que le avises a Marta."
+    }
+   },
+   {
+    "texto": "Cada cliente tiene su ficha con sus cobros, y la buscás por el nombre.",
+    "ejemplo": {
+     "persona": "Mostrame la ficha de Don Ernesto"
+    }
+   },
+   {
+    "texto": "Decís qué cobraste y después lo consultás cuando quieras.",
+    "ejemplo": {
+     "persona": "Anotá que cobré un atlas y dos cuadernos, el importe que me dijiste"
+    }
+   },
+   {
+    "texto": "Pedís la factura por WhatsApp, en los países donde está disponible."
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Te preparo el resumen de ingresos y gastos del mes. En la app lo podés pasar a tu contador."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Te lo recuerda a vos, y vos le escribís."
+   },
+   {}
+  ]
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "id": "limpieza",
+ "textos": {
+  "es": {
+   "persona": "personal de limpieza",
+   "titulo": "Sabe qué casa toca hoy y cuál todavía te debe la limpieza",
+   "bajada": "Para quien limpia casas u oficinas: días fijos, llaves, insumos y pagos anotados por WhatsApp, sin cuaderno.",
+   "dolores": [
+    {
+     "titulo": "Días fijos que se cruzan",
+     "texto": "Los martes una casa, los jueves otra, y alguien pide cambiar. Armar la semana de memoria cansa."
+    },
+    {
+     "titulo": "Pago a fin de mes",
+     "texto": "Algunas casas pagan por día y otras juntan todo. Es fácil perder la cuenta de las jornadas."
+    },
+    {
+     "titulo": "Productos que se acaban",
+     "texto": "Desengrasante, trapos, bolsas: lo pones tú y no queda claro cuánto se fue en eso."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Tus días fijos, que se repiten solos",
+     "texto": "Anota la limpieza de cada semana una sola vez y cámbiala cuando haga falta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota limpieza en lo de Carmen todos los martes a las 8",
+      "zymplo": "Anotado: cada martes a las 8, limpieza en lo de Carmen."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Las jornadas que faltan pagar",
+     "texto": "Queda escrito lo que cada casa todavía debe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La oficina de Pablo quedó debiendo las dos limpiezas de esta semana",
+      "zymplo": "¿Anoto el saldo pendiente de la oficina de Pablo por dos limpiezas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entra y lo que se va en productos",
+     "texto": "Manda la foto del ticket o un audio y queda en su categoría.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gasté en desengrasante y bolsas",
+      "zymplo": "Gasto registrado en productos de limpieza."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Llaves y detalles que no se olvidan",
+     "texto": "Pide un aviso para devolver una llave o llevar un producto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el lunes llevar la aspiradora a lo de Sofía",
+      "zymplo": "El lunes te aviso: aspiradora para lo de Sofía."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Contratos y comprobantes a mano",
+     "texto": "Manda el archivo por WhatsApp y queda guardado en tus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el acuerdo de limpieza de la oficina",
+      "zymplo": "Guardado en tus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Pronto, el orden de las casas del día",
+     "texto": "Vas a poder ver tus direcciones ordenadas para ir de una limpieza a la otra.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "¿En qué orden voy mañana?",
+      "zymplo": "Así se va a ver: primero Carmen, después la oficina de Pablo y al final Sofía."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "¿Las casas reciben mensajes de Zymplo?",
+     "r": "No. Los avisos son solo para ti; con tus clientes hablas como siempre."
+    },
+    {
+     "p": "¿Sirve si trabajo sola o solo?",
+     "r": "Sí, es para tu agenda y tus cuentas. No organiza turnos de un equipo."
+    },
+    {
+     "p": "¿Puedo sacar mis datos?",
+     "r": "Sí, puedes exportarlos cuando quieras."
+    }
+   ],
+   "cta": "Ordenar mis limpiezas por WhatsApp"
+  },
+  "pt": {
+   "persona": "profissional de limpeza",
+   "titulo": "Saiba qual casa é hoje e quem ainda está devendo a faxina",
+   "bajada": "Pra quem faz faxina em casa ou escritório: dias fixos, chaves, produtos e pagamentos anotados pelo WhatsApp, sem caderninho.",
+   "dolores": [
+    {
+     "titulo": "Dias fixos que se embolam",
+     "texto": "Terça numa casa, quinta em outra, e alguém pede pra trocar. Montar a semana de cabeça cansa."
+    },
+    {
+     "titulo": "Pagamento no fim do mês",
+     "texto": "Umas casas pagam na hora, outras juntam tudo. É fácil se perder nas diárias."
+    },
+    {
+     "titulo": "Produto que acaba",
+     "texto": "Desengordurante, pano, saco de lixo: sai do seu bolso e ninguém sabe quanto foi."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Seus dias fixos se repetindo sozinhos",
+     "texto": "Anote a faxina de toda semana uma vez só e mude quando precisar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca faxina na casa da Carmem toda terça às 8",
+      "zymplo": "Marcado: toda terça às 8, faxina na casa da Carmem."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "As diárias que faltam pagar",
+     "texto": "Fica escrito quanto cada casa ainda deve.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O escritório do Paulo ficou devendo as duas faxinas da semana",
+      "zymplo": "Anoto o saldo pendente do escritório do Paulo, referente a duas faxinas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "O que entra e o que vai em produto",
+     "texto": "Mande a foto da notinha ou um áudio e cai na categoria certa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gastei com desengordurante e saco de lixo",
+      "zymplo": "Gasto registrado em produtos de limpeza."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Chave e detalhe que não escapam",
+     "texto": "Peça um aviso pra devolver uma chave ou levar um produto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra segunda de levar o aspirador na casa da Sofia",
+      "zymplo": "Segunda eu te aviso: aspirador pra casa da Sofia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Combinados e comprovantes guardados",
+     "texto": "Mande o arquivo pelo WhatsApp e ele fica nos seus documentos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda o acordo da faxina do escritório",
+      "zymplo": "Guardado nos seus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Em breve, a ordem das casas do dia",
+     "texto": "Você vai poder ver os endereços organizados pra ir de uma faxina à outra.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "Em que ordem eu vou amanhã?",
+      "zymplo": "Vai aparecer assim: primeiro a Carmem, depois o escritório do Paulo e por último a Sofia."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "As casas recebem mensagem do Zymplo?",
+     "r": "Não. O aviso é só pra você; com seus clientes você fala como sempre."
+    },
+    {
+     "p": "Serve pra quem trabalha sozinha ou sozinho?",
+     "r": "Serve. É pra sua agenda e suas contas. Ele não monta escala de equipe."
+    },
+    {
+     "p": "Posso tirar meus dados?",
+     "r": "Pode, dá pra exportar quando quiser."
+    }
+   ],
+   "cta": "Organizar minhas faxinas no zap"
+  },
+  "en": {
+   "persona": "cleaner",
+   "titulo": "Know which home is today and who still owes you for cleaning",
+   "bajada": "For people who clean homes or offices: regular days, keys, supplies and pay noted on WhatsApp, no paper notebook.",
+   "dolores": [
+    {
+     "titulo": "Regular days that collide",
+     "texto": "Tuesdays one home, Thursdays another, then someone asks to swap. Holding the week in your head is tiring."
+    },
+    {
+     "titulo": "Pay at month's end",
+     "texto": "Some homes pay each visit, others save it up. It's easy to lose count of the days."
+    },
+    {
+     "titulo": "Supplies that run out",
+     "texto": "Degreaser, cloths, bin bags: you pay for them and lose track of how much went there."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Regular days that repeat on their own",
+     "texto": "Add your weekly clean once and change it whenever you need.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add cleaning at Carmen's every Tuesday at 8",
+      "zymplo": "Added: every Tuesday at 8, cleaning at Carmen's."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "The days still unpaid",
+     "texto": "What each home still owes is written down.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Paul's office still owes me for this week's two cleans",
+      "zymplo": "Shall I record a pending balance for Paul's office, two cleans?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What comes in and what goes on supplies",
+     "texto": "Send a photo of the receipt or a voice note and it lands in its category.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I spent money on degreaser and bin bags",
+      "zymplo": "Expense saved under cleaning supplies."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Keys and details you won't forget",
+     "texto": "Ask for a nudge to return a key or bring a product.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Monday to take the vacuum to Sophie's",
+      "zymplo": "On Monday I'll remind you: vacuum for Sophie's."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Agreements and receipts kept",
+     "texto": "Send the file on WhatsApp and it's saved in your documents.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the office cleaning agreement",
+      "zymplo": "Saved in your documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "rutas_mapa",
+     "titulo": "Coming soon, the order of your homes",
+     "texto": "You'll be able to see your addresses lined up to get from one clean to the next.",
+     "herramienta": "ZyMAP",
+     "ejemplo": {
+      "persona": "What order do I go tomorrow?",
+      "zymplo": "Here's how it will look: Carmen first, then Paul's office, Sophie last."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [],
+   "preguntas": [
+    {
+     "p": "Do my households get messages from Zymplo?",
+     "r": "No. Reminders go only to you; you talk to clients as usual."
+    },
+    {
+     "p": "Is it for someone working alone?",
+     "r": "Yes, it covers your own calendar and money. It doesn't schedule a team."
+    },
+    {
+     "p": "Can I take my data out?",
+     "r": "Yes, you can export it whenever you like."
+    }
+   ],
+   "cta": "Organize my cleaning days on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé qué casa toca hoy y cuál todavía te debe la limpieza",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Desengrasante, trapos, bolsas: lo ponés vos y no queda claro cuánto se fue en eso."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá la limpieza de cada semana una sola vez y cambiala cuando haga falta.",
+    "ejemplo": {
+     "persona": "Anotá limpieza en lo de Carmen todos los martes a las 8"
+    }
+   },
+   {},
+   {
+    "texto": "Mandá la foto del ticket o un audio y queda en su categoría."
+   },
+   {
+    "texto": "Pedí un aviso para devolver una llave o llevar un producto.",
+    "ejemplo": {
+     "persona": "Recordame el lunes llevar la aspiradora a lo de Sofía"
+    }
+   },
+   {
+    "texto": "Mandá el archivo por WhatsApp y queda guardado en tus documentos.",
+    "ejemplo": {
+     "persona": "Guardá el acuerdo de limpieza de la oficina"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Los avisos son solo para vos; con tus clientes hablás como siempre."
+   },
+   {},
+   {
+    "r": "Sí, podés exportarlos cuando quieras."
+   }
+  ]
+ }
+}

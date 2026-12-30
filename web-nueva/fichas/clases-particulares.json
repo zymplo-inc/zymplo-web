@@ -1,0 +1,406 @@
+{
+ "id": "clases-particulares",
+ "textos": {
+  "es": {
+   "persona": "profesor o profesora particular",
+   "titulo": "Tus clases ordenadas y sin olvidar quién te debe",
+   "bajada": "Para quien enseña por su cuenta: cada clase anotada, cada pago claro y menos horas de cuentas el fin de semana.",
+   "dolores": [
+    {
+     "titulo": "Clases que se cruzan",
+     "texto": "Un alumno cambia de día por mensaje, otro pide una extra y terminas con dos a la misma hora."
+    },
+    {
+     "titulo": "Cuentas de memoria",
+     "texto": "Cinco clases dadas, tres pagadas, una adelantada. A fin de mes nadie se acuerda bien."
+    },
+    {
+     "titulo": "Cobrar incomoda",
+     "texto": "Recordarle el pago a una familia da pena y se va dejando para la semana que viene."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Agenda la clase con un audio",
+     "texto": "Dices día, hora y alumno, y queda en tu agenda, también si se repite cada semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota clase de matemática con Sofía, martes y jueves a las cinco.",
+      "zymplo": "Listo. Sofía, martes y jueves a las cinco, cada semana, en tu agenda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Zymplo te avisa antes",
+     "texto": "El aviso te llega a ti, para preparar el material o salir a tiempo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame llevar las guías de fracciones antes de la clase de Sofía.",
+      "zymplo": "Hecho. Te aviso antes de la clase para que lleves las guías."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Clases dadas sin pagar",
+     "texto": "Lo que queda pendiente se anota a nombre de cada alumno y lo consultas cuando quieras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La mamá de Tomás me paga la clase de hoy más adelante.",
+      "zymplo": "Anotado como pendiente de Tomás. Cuando pague, me dices y lo marco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saber quién te debe",
+     "texto": "Preguntas y ves la lista. El mensaje de cobro sale listo y lo mandas tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe clases?",
+      "zymplo": "Te deben Tomás y Camila. ¿Te preparo el mensaje para mandarle a la familia de Tomás?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "El recorrido de cada alumno",
+     "texto": "Fechas, pagos y notas en un solo lugar, para retomar donde quedaron.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame lo de Camila.",
+      "zymplo": "Camila: tus clases anotadas, lo que pagó, lo pendiente y tu nota de que le cuesta la redacción."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cuotas que se cobran solas",
+     "texto": "En camino: la mensualidad que se repite sin que la armes cada vez.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cóbrale a Camila la mensualidad todos los meses.",
+      "zymplo": "El cobro que se repite solo está en camino. Por ahora te recuerdo el día y te dejo el mensaje listo."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Que el alumno elija su horario",
+     "texto": "En camino: un enlace con tus huecos libres para que reserven sin ir y venir de mensajes."
+    },
+    {
+     "titulo": "Pago a quienes dan clase",
+     "texto": "En camino: calcular lo que toca a cada profesor del grupo."
+    },
+    {
+     "titulo": "Opiniones de las familias",
+     "texto": "En camino: pedir y mostrar lo que opinan de las clases."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Mis alumnos tienen que instalar algo?",
+     "r": "No. Todo lo anotas tú por WhatsApp o en la app; a ellos solo les llega lo que tú les mandes."
+    },
+    {
+     "p": "¿Le escribe solo a las familias para cobrar?",
+     "r": "No. Zymplo te avisa a ti y te deja el mensaje preparado; tú decides si lo mandas y cuándo."
+    },
+    {
+     "p": "Doy clases en casa y también en línea, ¿sirve?",
+     "r": "Sí. En cada clase puedes anotar dónde es o pegar el enlace que usas para la videollamada."
+    }
+   ],
+   "cta": "Quiero ordenar mis clases"
+  },
+  "pt": {
+   "persona": "professor ou professora particular",
+   "titulo": "Suas aulas em ordem e sem esquecer quem ficou devendo",
+   "bajada": "Pra quem dá aula por conta própria: cada aula anotada, cada pagamento claro e menos conta no fim de semana.",
+   "dolores": [
+    {
+     "titulo": "Aula em cima de aula",
+     "texto": "Um aluno muda o dia por mensagem, outro pede reforço e você acaba com dois no mesmo horário."
+    },
+    {
+     "titulo": "Conta de cabeça",
+     "texto": "Cinco aulas dadas, três pagas, uma adiantada. No fim do mês ninguém lembra direito."
+    },
+    {
+     "titulo": "Cobrar dá vergonha",
+     "texto": "Lembrar a família do pagamento é chato e vai ficando pra semana que vem."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Marque a aula com um áudio",
+     "texto": "Você fala dia, hora e aluno, e fica na sua agenda, mesmo se repete toda semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota aula de matemática com a Sofia, terça e quinta às cinco.",
+      "zymplo": "Pronto. Sofia, terça e quinta às cinco, toda semana, na sua agenda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "O Zymplo te avisa antes",
+     "texto": "O aviso chega pra você, pra separar o material ou sair a tempo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra de levar as folhas de fração antes da aula da Sofia.",
+      "zymplo": "Combinado. Te aviso antes da aula pra levar as folhas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Aula dada e não paga",
+     "texto": "O que fica em aberto é anotado no nome de cada aluno e você consulta quando quiser.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A mãe do Tomás vai pagar a aula de hoje depois.",
+      "zymplo": "Anotei como pendente do Tomás. Quando pagar, me fala que eu marco."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saber quem te deve",
+     "texto": "Você pergunta e vê a lista. A mensagem de cobrança sai pronta e quem manda é você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá me devendo aula?",
+      "zymplo": "Tomás e Camila. Quer que eu prepare a mensagem pra família do Tomás?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "A história de cada aluno",
+     "texto": "Datas, pagamentos e anotações num lugar só, pra retomar de onde parou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra a Camila.",
+      "zymplo": "Camila: aulas anotadas, o que pagou, o que falta e sua nota de que ela trava na redação."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade que se cobra sozinha",
+     "texto": "Em breve: a mensalidade que repete sem você montar toda vez.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra a mensalidade da Camila todo mês.",
+      "zymplo": "A cobrança automática está a caminho. Por enquanto te lembro no dia e deixo a mensagem pronta."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "O aluno escolhendo o horário",
+     "texto": "Em breve: um link com seus horários livres pra reservar sem vai e vem de mensagem."
+    },
+    {
+     "titulo": "Pagamento de quem dá aula",
+     "texto": "Em breve: calcular quanto cabe a cada professor."
+    },
+    {
+     "titulo": "Avaliações das famílias",
+     "texto": "Em breve: pedir e mostrar o que acham das aulas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Meus alunos precisam instalar alguma coisa?",
+     "r": "Não. Você anota tudo pelo WhatsApp ou no app; eles só recebem o que você mandar."
+    },
+    {
+     "p": "Ele cobra as famílias sozinho?",
+     "r": "Não. O Zymplo avisa você e deixa a mensagem pronta; você decide se manda e quando."
+    },
+    {
+     "p": "Dou aula em casa e online, serve?",
+     "r": "Serve. Em cada aula dá pra anotar o local ou colar o link da chamada de vídeo que você usa."
+    }
+   ],
+   "cta": "Quero organizar minhas aulas"
+  },
+  "en": {
+   "persona": "private tutor",
+   "titulo": "Keep your lessons in order and know who still owes you",
+   "bajada": "For tutors working on their own: every lesson noted, every payment clear and fewer weekend hours doing sums.",
+   "dolores": [
+    {
+     "titulo": "Lessons that collide",
+     "texto": "One student moves a day by message, another asks for an extra and you end up double booked."
+    },
+    {
+     "titulo": "Sums from memory",
+     "texto": "Five lessons taught, three paid, one in advance. By month end nobody is quite sure."
+    },
+    {
+     "titulo": "Asking for money is awkward",
+     "texto": "Reminding a family to pay feels uncomfortable, so it keeps slipping to next week."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Book a lesson with a voice note",
+     "texto": "Say day, time and student, and it lands in your calendar, weekly repeats included.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note math with Sofia, Tuesdays and Thursdays at five.",
+      "zymplo": "Done. Sofia, Tuesdays and Thursdays at five, every week, in your calendar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Zymplo reminds you first",
+     "texto": "The reminder comes to you, so you can pack the material or leave on time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me to bring the fraction sheets before Sofia's lesson.",
+      "zymplo": "Will do. I'll tell you before the lesson so you take the sheets."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lessons taught, not yet paid",
+     "texto": "What is pending gets noted under each student, ready to check whenever you like.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tom's mum will pay today's lesson later.",
+      "zymplo": "Noted as pending for Tom. Tell me when she pays and I'll mark it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "See who owes you",
+     "texto": "Just ask for the list. The payment message comes ready and you are the one who sends it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me for lessons?",
+      "zymplo": "Tom and Camila. Shall I draft the message for Tom's family?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each student's story",
+     "texto": "Dates, payments and notes in one place, so you pick up where you left off.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me Camila.",
+      "zymplo": "Camila: lessons noted, what she paid, what is pending and your note that essays are hard for her."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Monthly fees on repeat",
+     "texto": "Coming: a monthly fee that repeats without setting it up each time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Charge Camila her fee every month.",
+      "zymplo": "Automatic repeat charges are coming. For now I'll remind you on the day with the message ready."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Students pick their slot",
+     "texto": "Coming: a link with your open times so they book without endless messages."
+    },
+    {
+     "titulo": "Tutor pay sorted",
+     "texto": "Coming: work out what each tutor is owed."
+    },
+    {
+     "titulo": "Family reviews",
+     "texto": "Coming: ask for and show feedback on lessons."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Do my students need to install anything?",
+     "r": "No. You note everything on WhatsApp or in the app; they only get what you send them."
+    },
+    {
+     "p": "Does it chase families on its own?",
+     "r": "No. Zymplo alerts you and prepares the message; you decide whether and when to send it."
+    },
+    {
+     "p": "I teach at home and online, does it fit?",
+     "r": "Yes. On each lesson you can note the place or paste the video call link you use."
+    }
+   ],
+   "cta": "Organize my lessons"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Un alumno cambia de día por mensaje, otro pide una extra y terminás con dos a la misma hora."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Decís día, hora y alumno, y queda en tu agenda, también si se repite cada semana.",
+    "ejemplo": {
+     "persona": "Anotá clase de matemática con Sofía, martes y jueves a las cinco."
+    }
+   },
+   {
+    "texto": "El aviso te llega a vos, para preparar el material o salir a tiempo.",
+    "ejemplo": {
+     "persona": "Recordame llevar las guías de fracciones antes de la clase de Sofía."
+    }
+   },
+   {
+    "texto": "Lo que queda pendiente se anota a nombre de cada alumno y lo consultás cuando quieras.",
+    "ejemplo": {
+     "zymplo": "Anotado como pendiente de Tomás. Cuando pague, me decís y lo marco."
+    }
+   },
+   {
+    "texto": "Preguntás y ves la lista. El mensaje de cobro sale listo y lo mandás vos."
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame lo de Camila."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cobrale a Camila la mensualidad todos los meses."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Todo lo anotás vos por WhatsApp o en la app; a ellos solo les llega lo que vos les mandes."
+   },
+   {
+    "r": "No. Zymplo te avisa a vos y te deja el mensaje preparado; vos decidís si lo mandás y cuándo."
+   },
+   {
+    "r": "Sí. En cada clase podés anotar dónde es o pegar el enlace que usás para la videollamada."
+   }
+  ]
+ }
+}

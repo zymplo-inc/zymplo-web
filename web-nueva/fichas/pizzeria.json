@@ -1,0 +1,429 @@
+{
+ "id": "pizzeria",
+ "textos": {
+  "es": {
+   "persona": "pizzero",
+   "titulo": "Que el viernes de pizza no te deje sin cuentas",
+   "bajada": "Para quien tiene una pizzería: ventas, muzzarella, harina y cobros ordenados por WhatsApp, incluso en hora pico.",
+   "dolores": [
+    {
+     "titulo": "El teléfono suena y el horno arde",
+     "texto": "Pedidos anotados en la caja de cartón, con la dirección borroneada de harina."
+    },
+    {
+     "titulo": "El queso se come el margen",
+     "texto": "La muzzarella sube y no sabes cuánto queda de cada pizza vendida."
+    },
+    {
+     "titulo": "El repartidor y la plata",
+     "texto": "Sale con varios pedidos y al volver no está claro qué se cobró."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pedidos en línea",
+     "texto": "En camino: recibir pedidos desde un enlace, con el sabor y la dirección escritos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entró un pedido de una grande de jamón",
+      "zymplo": "En camino: aparecería en tu lista con dirección y hora."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Reparto a la vista",
+     "texto": "En camino: seguir cada entrega desde el horno hasta la puerta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué pedidos salieron con Nico?",
+      "zymplo": "En camino: te mostraría lo que lleva y lo que falta entregar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Cierre de la noche",
+     "texto": "Anota lo cobrado al bajar la persiana y consulta las ventas después.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota lo cobrado hoy, te paso el importe",
+      "zymplo": "Registrado. ¿Quieres ver cómo vino la semana?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Muzzarella y harina",
+     "texto": "Cada compra al proveedor queda como gasto desde una foto o un audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la boleta del queso",
+      "zymplo": "Anotada como compra de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro por Pix o enlace",
+     "texto": "Según tu país y la cuenta conectada, para encargos grandes o cuentas pendientes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Crea el cobro del pedido del cumpleaños de Tomás",
+      "zymplo": "Listo con el importe que me dijiste. Aquí está el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Para no olvidar la masa",
+     "texto": "Recordatorios repetidos para preparar masa o pagar al proveedor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame los viernes hacer la masa temprano",
+      "zymplo": "Cada viernes te lo recuerdo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes en números",
+     "texto": "Ingresos y gastos para saber si la pizza deja.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame el resumen del mes",
+      "zymplo": "Aquí va: lo que entró y lo que salió."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Caja en el local",
+     "texto": "En camino: cobrar en el mostrador y registrar la venta en el acto."
+    },
+    {
+     "titulo": "Stock de la cocina",
+     "texto": "En camino: saber cuánto queso y harina quedan antes del fin de semana."
+    },
+    {
+     "titulo": "Cliente fiel",
+     "texto": "En camino: premiar al que pide todas las semanas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo toma los pedidos por mí?",
+     "r": "Todavía no. Los pedidos en línea y el reparto están en camino."
+    },
+    {
+     "p": "¿Descuenta el queso usado?",
+     "r": "No todavía. Puedes anotar las compras; el stock está en camino."
+    },
+    {
+     "p": "¿Qué hace hoy?",
+     "r": "Guarda ventas y compras, crea cobros, te recuerda cosas y arma informes."
+    }
+   ],
+   "cta": "Ordenar mi pizzería"
+  },
+  "pt": {
+   "persona": "pizzaiolo",
+   "titulo": "Que a sexta de pizza não te deixe sem as contas",
+   "bajada": "Pra quem tem pizzaria: vendas, muçarela, farinha e cobranças em ordem no WhatsApp, até no horário de pico.",
+   "dolores": [
+    {
+     "titulo": "Telefone tocando e forno quente",
+     "texto": "Pedido anotado na tampa da caixa, com o endereço borrado de farinha."
+    },
+    {
+     "titulo": "O queijo come a margem",
+     "texto": "A muçarela sobe e você não sabe quanto sobra em cada pizza."
+    },
+    {
+     "titulo": "O motoboy e o dinheiro",
+     "texto": "Sai com vários pedidos e na volta não fica claro o que foi pago."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pedidos online",
+     "texto": "Em breve: receber pedidos por um link, com sabor e endereço escritos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entrou um pedido de uma grande de presunto",
+      "zymplo": "Em breve: apareceria na sua lista com endereço e horário."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Entrega à vista",
+     "texto": "Em breve: acompanhar cada entrega do forno até a porta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quais pedidos saíram com o Nico?",
+      "zymplo": "Em breve: eu mostraria o que ele levou e o que falta entregar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Fechamento da noite",
+     "texto": "Anote o que entrou ao baixar a porta e consulte as vendas depois.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o que entrou hoje, te passo o valor",
+      "zymplo": "Registrado. Quer ver como foi a semana?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Muçarela e farinha",
+     "texto": "Cada compra do fornecedor vira gasto a partir de uma foto ou áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota do queijo",
+      "zymplo": "Anotei como compra de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por Pix ou link",
+     "texto": "Conforme seu país e a conta conectada, pra encomenda grande ou conta aberta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a cobrança do pedido do aniversário do Tomás",
+      "zymplo": "Pronto, com o valor que você me disse. Segue o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pra não esquecer a massa",
+     "texto": "Lembretes repetidos pra preparar massa ou pagar fornecedor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra toda sexta de fazer a massa cedo",
+      "zymplo": "Toda sexta eu te lembro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês em números",
+     "texto": "Entradas e gastos pra saber se a pizza compensa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra o resumo do mês",
+      "zymplo": "Aqui vai: o que entrou e o que saiu."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Caixa na casa",
+     "texto": "Em breve: cobrar no balcão e registrar a venda na hora."
+    },
+    {
+     "titulo": "Estoque da cozinha",
+     "texto": "Em breve: saber quanto queijo e farinha tem antes do fim de semana."
+    },
+    {
+     "titulo": "Cliente fiel",
+     "texto": "Em breve: agradar quem pede toda semana."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo pega os pedidos por mim?",
+     "r": "Ainda não. Pedidos online e entregas estão a caminho."
+    },
+    {
+     "p": "Ele baixa o queijo usado?",
+     "r": "Ainda não. Dá pra anotar as compras; o estoque está a caminho."
+    },
+    {
+     "p": "O que ele faz hoje?",
+     "r": "Guarda vendas e compras, cria cobranças, lembra você e monta relatórios."
+    }
+   ],
+   "cta": "Organizar minha pizzaria"
+  },
+  "en": {
+   "persona": "pizza shop owner",
+   "titulo": "Keep Friday pizza rush from wrecking your numbers",
+   "bajada": "For pizza shop owners: sales, mozzarella, flour and payments in order on WhatsApp, even at peak time.",
+   "dolores": [
+    {
+     "titulo": "Phone ringing, oven blazing",
+     "texto": "Orders scribbled on a box lid with the address smudged in flour."
+    },
+    {
+     "titulo": "Cheese eats the margin",
+     "texto": "Mozzarella goes up and you cannot tell what each pizza leaves."
+    },
+    {
+     "titulo": "The rider and the cash",
+     "texto": "He leaves with several orders and on return it is unclear what was paid."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Online orders",
+     "texto": "Coming soon: take orders from a link, with flavor and address written down.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "An order came in for a large ham pizza",
+      "zymplo": "Coming soon: it would show in your list with address and time."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Deliveries in view",
+     "texto": "Coming soon: follow each delivery from oven to door.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which orders left with Nick?",
+      "zymplo": "Coming soon: I would show what he took and what is left to drop."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Closing the night",
+     "texto": "Note takings when you pull the shutter and look up sales later.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note today's takings, here is the amount",
+      "zymplo": "Recorded. Want to see how the week went?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Mozzarella and flour",
+     "texto": "Each supplier purchase becomes an expense by photo or voice.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the cheese receipt",
+      "zymplo": "Saved as today's purchase."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Pix or pay link",
+     "texto": "Depending on your country and connected account, for big orders or open tabs.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create the request for Thomas's birthday order",
+      "zymplo": "Ready with the amount you told me. Here is the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Never forget the dough",
+     "texto": "Repeating reminders to prep dough or pay the supplier.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Fridays to make dough early",
+      "zymplo": "I will remind you every Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The month in numbers",
+     "texto": "Income and expenses to see if pizza pays.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me the month's summary",
+      "zymplo": "Here it is: what came in and went out."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "In-house checkout",
+     "texto": "Coming soon: charge at the counter and record the sale on the spot."
+    },
+    {
+     "titulo": "Kitchen stock",
+     "texto": "Coming soon: know how much cheese and flour is left before the weekend."
+    },
+    {
+     "titulo": "Loyal customers",
+     "texto": "Coming soon: reward the weekly regulars."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo take orders for me?",
+     "r": "Not yet. Online orders and delivery are coming."
+    },
+    {
+     "p": "Does it deduct the cheese used?",
+     "r": "Not yet. You can note purchases; stock is coming."
+    },
+    {
+     "p": "What does it do today?",
+     "r": "Keeps sales and purchases, creates payment requests, reminds you and builds reports."
+    }
+   ],
+   "cta": "Get my pizza shop in order"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "La muzzarella sube y no sabés cuánto queda de cada pizza vendida."
+   },
+   {}
+  ],
+  "resuelve": [
+   {},
+   {},
+   {
+    "texto": "Anotá lo cobrado al bajar la persiana y consultá las ventas después.",
+    "ejemplo": {
+     "persona": "Anotá lo cobrado hoy, te paso el importe",
+     "zymplo": "Registrado. ¿Querés ver cómo vino la semana?"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Creá el cobro del pedido del cumpleaños de Tomás"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Recordame los viernes hacer la masa temprano"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame el resumen del mes"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No todavía. Podés anotar las compras; el stock está en camino."
+   },
+   {}
+  ]
+ }
+}

@@ -1,0 +1,397 @@
+{
+ "id": "maquinas-expendedoras",
+ "textos": {
+  "es": {
+   "persona": "quien opera máquinas expendedoras",
+   "titulo": "Que ninguna máquina quede sin visita por olvido",
+   "bajada": "Para quien tiene máquinas expendedoras: visitas, compras y lo que entra, anotado por WhatsApp desde la calle.",
+   "dolores": [
+    {
+     "titulo": "La máquina vacía que nadie miró",
+     "texto": "Pasan los días, el local llama y ya se perdieron ventas."
+    },
+    {
+     "titulo": "Efectivo de cada parada",
+     "texto": "Recoges en varios puntos y al final no sabes cuál rinde y cuál no."
+    },
+    {
+     "titulo": "La compra de reposición se mezcla",
+     "texto": "Bebidas, café y vasos pagados en distintos lugares, con tickets en el bolsillo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "reportes",
+     "titulo": "Lo que entra y lo que sale",
+     "texto": "Un resumen de ingresos y gastos, y el informe en la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró y salió este mes?",
+      "zymplo": "Te preparo el resumen del mes. El informe queda en la app para mirarlo o pasarlo a tu contador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "La visita no se olvida",
+     "texto": "Recordatorios para ti, también repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame todos los lunes pasar por la máquina del gimnasio",
+      "zymplo": "Listo. Cada lunes te recuerdo la máquina del gimnasio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra desde una foto",
+     "texto": "Anotas la compra o el gasto por mensaje o foto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota la compra de vasos y café, va la foto",
+      "zymplo": "Anotada a partir de la foto del comprobante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "Todo en el celular",
+     "texto": "App además del chat, para mirar en el camino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo lo anotado?",
+      "zymplo": "En la app, además de aquí en el chat."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar a un local",
+     "texto": "Cobro por Pix o enlace según tu país y la cuenta conectada. Lo compartes tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Crea un cobro para la clínica Sur, el importe que me dijiste",
+      "zymplo": "Creo el cobro. Después tú lo compartes con ellos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "En camino: qué falta en cada máquina",
+     "texto": "Vas a poder saber qué producto reponer antes de salir.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Qué le falta a la máquina de la terminal?",
+      "zymplo": "Cuando llegue esta función, te diré qué cargar en cada máquina."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "En camino: recorrido del día",
+     "texto": "Vas a poder ordenar las paradas según dónde estés."
+    },
+    {
+     "titulo": "En camino: ventas por máquina",
+     "texto": "Vas a poder ver lo vendido en cada punto."
+    },
+    {
+     "titulo": "En camino: mantenimiento",
+     "texto": "Vas a poder llevar las revisiones de cada equipo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Se conecta con mis máquinas?",
+     "r": "No. Hoy anotas tú lo que entra, lo que compras y las visitas."
+    },
+    {
+     "p": "¿Sabe cuándo se vacía una?",
+     "r": "Todavía no. El stock está en camino. Hoy puedes pedir recordatorios."
+    },
+    {
+     "p": "¿Sirve si manejo solo una zona?",
+     "r": "Sí. Puedes empezar con pocas máquinas y anotar desde el chat."
+    }
+   ],
+   "cta": "Ordenar mis máquinas"
+  },
+  "pt": {
+   "persona": "quem opera máquinas de venda",
+   "titulo": "Que nenhuma máquina fique sem visita por esquecimento",
+   "bajada": "Pra quem tem máquinas de venda: visitas, compras e o que entra, anotado no WhatsApp direto da rua.",
+   "dolores": [
+    {
+     "titulo": "A máquina vazia que ninguém viu",
+     "texto": "Passam os dias, o ponto liga e as vendas já foram."
+    },
+    {
+     "titulo": "Dinheiro de cada parada",
+     "texto": "Recolhe em vários pontos e no fim não sabe qual rende e qual não."
+    },
+    {
+     "titulo": "A compra de reposição se mistura",
+     "texto": "Bebida, café e copo pagos em lugares diferentes, com cupom no bolso."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "reportes",
+     "titulo": "O que entra e o que sai",
+     "texto": "Resumo de entradas e gastos, e relatório no app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou e saiu esse mês?",
+      "zymplo": "Monto o resumo do mês. O relatório fica no app pra olhar ou passar pro contador."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "A visita não passa",
+     "texto": "Lembretes pra você, inclusive repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra toda segunda de passar na máquina da academia",
+      "zymplo": "Fechado. Toda segunda eu te lembro da máquina da academia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra a partir de uma foto",
+     "texto": "Anota a compra ou o gasto por mensagem ou foto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a compra de copo e café, segue a foto",
+      "zymplo": "Anotada a partir da foto do comprovante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "Tudo no celular",
+     "texto": "App além do chat, pra olhar no caminho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo o que anotei?",
+      "zymplo": "No app, além de aqui no chat."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar um ponto",
+     "texto": "Cobrança por Pix ou link conforme seu país e a conta conectada. Você compartilha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cria uma cobrança pra clínica Sul, o valor que te falei",
+      "zymplo": "Crio a cobrança. Depois você manda pra eles."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Chegando: o que falta em cada máquina",
+     "texto": "Você vai poder saber o que repor antes de sair.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "O que falta na máquina da rodoviária?",
+      "zymplo": "Quando essa função chegar, digo o que carregar em cada máquina."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Chegando: rota do dia",
+     "texto": "Você vai poder ordenar as paradas conforme onde estiver."
+    },
+    {
+     "titulo": "Chegando: vendas por máquina",
+     "texto": "Você vai poder ver o que vendeu em cada ponto."
+    },
+    {
+     "titulo": "Chegando: manutenção",
+     "texto": "Você vai poder acompanhar as revisões de cada equipamento."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele se conecta nas minhas máquinas?",
+     "r": "Não. Hoje você anota o que entra, o que compra e as visitas."
+    },
+    {
+     "p": "Ele sabe quando uma esvazia?",
+     "r": "Ainda não. Estoque está chegando. Hoje dá pra pedir lembrete."
+    },
+    {
+     "p": "Serve pra quem atende um bairro só?",
+     "r": "Serve. Dá pra começar com poucas máquinas e anotar pelo chat."
+    }
+   ],
+   "cta": "Organizar minhas máquinas"
+  },
+  "en": {
+   "persona": "vending machine operator",
+   "titulo": "Never miss a machine visit because you forgot",
+   "bajada": "For vending machine owners: visits, purchases and money in, noted on WhatsApp right from the street.",
+   "dolores": [
+    {
+     "titulo": "The empty machine nobody saw",
+     "texto": "Days pass, the site calls and the sales are already gone."
+    },
+    {
+     "titulo": "Cash from each stop",
+     "texto": "You collect from several spots and cannot tell which earns and which does not."
+    },
+    {
+     "titulo": "Restocking purchases blur",
+     "texto": "Drinks, coffee and cups bought in different places, receipts in your pocket."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "reportes",
+     "titulo": "Money in and out",
+     "texto": "A summary of income and expenses, plus a report in the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in and went out this month?",
+      "zymplo": "Preparing the month summary. The report is in the app to view or pass to your accountant."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Visits not missed",
+     "texto": "Reminders for you, repeating ones too.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me every Monday to stop at the gym machine",
+      "zymplo": "Done. Every Monday I will remind you about the gym machine."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Every purchase from a photo",
+     "texto": "Note a purchase or expense by message or photo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note the cup and coffee purchase, here is the photo",
+      "zymplo": "Saved from the receipt photo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "app_movil",
+     "titulo": "All on your phone",
+     "texto": "An app besides the chat to check on the road.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see what I noted?",
+      "zymplo": "In the app, as well as here in the chat."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Charge a site",
+     "texto": "Pix or payment link depending on your country and connected account. You share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create a charge for South Clinic, the amount I told you",
+      "zymplo": "Charge created. Then you send it to them."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Coming: what each machine needs",
+     "texto": "You will be able to know what to restock before leaving.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "What is missing at the bus station machine?",
+      "zymplo": "When this arrives, I will tell you what to load into each machine."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Coming: today's route",
+     "texto": "You will be able to order stops by where you are."
+    },
+    {
+     "titulo": "Coming: sales per machine",
+     "texto": "You will be able to see what each spot sold."
+    },
+    {
+     "titulo": "Coming: maintenance",
+     "texto": "You will be able to keep each unit's checks."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it connect to my machines?",
+     "r": "No. Today you note money in, purchases and visits."
+    },
+    {
+     "p": "Does it know when one runs out?",
+     "r": "Not yet. Stock is on the way. Today you can ask for reminders."
+    },
+    {
+     "p": "Does it work for a single neighborhood?",
+     "r": "Yes. Start with a few machines and note from the chat."
+    }
+   ],
+   "cta": "Organize my machines"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Recogés en varios puntos y al final no sabés cuál rinde y cuál no."
+   },
+   {}
+  ],
+  "resuelve": [
+   {},
+   {
+    "texto": "Recordatorios para vos, también repetidos.",
+    "ejemplo": {
+     "persona": "Recordame todos los lunes pasar por la máquina del gimnasio"
+    }
+   },
+   {
+    "texto": "Anotás la compra o el gasto por mensaje o foto.",
+    "ejemplo": {
+     "persona": "Anotá la compra de vasos y café, va la foto"
+    }
+   },
+   {},
+   {
+    "texto": "Cobro por Pix o enlace según tu país y la cuenta conectada. Lo compartís vos.",
+    "ejemplo": {
+     "persona": "Creá un cobro para la clínica Sur, el importe que me dijiste",
+     "zymplo": "Creo el cobro. Después vos lo compartís con ellos."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Hoy anotás vos lo que entra, lo que comprás y las visitas."
+   },
+   {
+    "r": "Todavía no. El stock está en camino. Hoy podés pedir recordatorios."
+   },
+   {
+    "r": "Sí. Podés empezar con pocas máquinas y anotar desde el chat."
+   }
+  ]
+ }
+}

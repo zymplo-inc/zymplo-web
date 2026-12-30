@@ -1,0 +1,454 @@
+{
+ "id": "whatsapp-entre-varios",
+ "textos": {
+  "es": {
+   "persona": "quien coordina el WhatsApp del negocio",
+   "titulo": "El WhatsApp del negocio sin pasarse el teléfono de mano en mano",
+   "bajada": "Para negocios donde varios responden: los mensajes en una bandeja, con historial y pendientes a la vista.",
+   "dolores": [
+    {
+     "titulo": "Un solo teléfono para todos",
+     "texto": "Quien lo tiene contesta; los demás esperan o preguntan en voz alta qué pasó."
+    },
+    {
+     "titulo": "El número personal mezclado",
+     "texto": "Clientes escribiendo al celular de cada empleado, y cuando se va, se lleva la conversación."
+    },
+    {
+     "titulo": "Nadie sabe si ya respondieron",
+     "texto": "El mensaje aparece leído y cada quien supone que otro se ocupó."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "whatsapp",
+     "titulo": "Los canales conectados juntos",
+     "texto": "El WhatsApp del negocio se organiza para trabajarlo desde la web.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Se pueden juntar los números de las dos sucursales?",
+      "zymplo": "Se conectan los canales habilitados y sus mensajes llegan a la bandeja."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Bandeja de conversaciones",
+     "texto": "Cada mensaje entra al mismo lugar y se ve qué está esperando.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Quién escribió desde la mañana?",
+      "zymplo": "Hay mensajes de Hugo, Yamila y Darío pendientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Historia al derivar",
+     "texto": "La conversación cambia de persona sin que el cliente repita.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Deriva a Yamila con Leonardo.",
+      "zymplo": "Derivada a Leonardo con la conversación completa disponible."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendientes y notas",
+     "texto": "Lo acordado queda anotado como tarea junto al cliente.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tarea: enviar la lista de repuestos a Hugo.",
+      "zymplo": "Creada la tarea para Hugo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "De dónde llegan",
+     "texto": "Los interesados nuevos quedan registrados con su origen.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Darío escribió por el cartel de la vereda.",
+      "zymplo": "Lo sumé a interesados, origen cartel."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "colaboracion",
+     "titulo": "Trabajo de varias personas",
+     "texto": "En camino: quién atiende cada chat, permisos y menos respuestas encimadas.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Asigna los chats de hoy entre nosotros.",
+      "zymplo": "El reparto entre varios usuarios está en camino."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Respuestas automáticas con criterio",
+     "texto": "En camino: un asistente que recibe y deriva a una persona.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Que salude cuando estemos cerrados.",
+      "zymplo": "El asistente para tus clientes está en camino. Hoy el mensaje queda en la bandeja."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "campanas_marketing",
+     "titulo": "Mensajes a varios clientes",
+     "texto": "En camino: avisar novedades a quienes aceptaron recibirlas.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Avisa a mis clientes de la nueva mercadería.",
+      "zymplo": "Las campañas están en camino. Puedo crear una tarea para prepararla."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Llamadas junto a los chats",
+     "texto": "En camino: atender voz en el mismo lugar."
+    },
+    {
+     "titulo": "Encuesta en el chat",
+     "texto": "En camino: preguntar cómo fue la atención."
+    },
+    {
+     "titulo": "Cada consulta con su número",
+     "texto": "En camino: seguir un caso hasta cerrarlo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Perdemos el número actual?",
+     "r": "Depende de la conexión de tu canal. Lo vemos contigo antes de cambiar nada."
+    },
+    {
+     "p": "¿Pueden entrar varios a la vez hoy?",
+     "r": "El trabajo repartido entre varios usuarios está en camino. Cuéntanos cuántos son."
+    },
+    {
+     "p": "¿Hay que enseñarle al equipo?",
+     "r": "Se parece a un chat. Ves la bandeja, abres la conversación y respondes."
+    }
+   ],
+   "cta": "Ordenar nuestro WhatsApp"
+  },
+  "pt": {
+   "persona": "quem cuida do WhatsApp do negócio",
+   "titulo": "WhatsApp do negócio sem passar o celular de mão em mão",
+   "bajada": "Pra negócio onde várias pessoas respondem: mensagens numa caixa, com histórico e pendências à vista.",
+   "dolores": [
+    {
+     "titulo": "Um celular pra todo mundo",
+     "texto": "Quem está com ele responde; os outros esperam ou perguntam alto o que houve."
+    },
+    {
+     "titulo": "Número pessoal misturado",
+     "texto": "Cliente escrevendo pro celular de cada funcionário, e quando ele sai, leva a conversa."
+    },
+    {
+     "titulo": "Ninguém sabe se já respondeu",
+     "texto": "A mensagem aparece lida e cada um acha que o outro cuidou."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "whatsapp",
+     "titulo": "Canais conectados juntos",
+     "texto": "O WhatsApp do negócio fica organizado pra trabalhar pela web.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Dá pra juntar os números das duas lojas?",
+      "zymplo": "Conectando os canais habilitados, as mensagens chegam na caixa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Caixa de conversas",
+     "texto": "Toda mensagem cai no mesmo lugar e se vê o que está esperando.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Quem escreveu desde cedo?",
+      "zymplo": "Tem mensagem do Hugo, da Yamila e do Dario pendente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "História ao repassar",
+     "texto": "A conversa muda de pessoa sem o cliente repetir.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Passa a Yamila pro Leonardo.",
+      "zymplo": "Passada pro Leonardo, com a conversa toda disponível."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendências e anotações",
+     "texto": "O combinado vira tarefa junto do cliente.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tarefa: mandar a lista de peças pro Hugo.",
+      "zymplo": "Tarefa do Hugo criada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "De onde vêm",
+     "texto": "Interessados novos ficam registrados com a origem.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "O Dario chamou por causa da placa na calçada.",
+      "zymplo": "Entrou nos interessados, origem placa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "colaboracion",
+     "titulo": "Trabalho em várias mãos",
+     "texto": "Em breve: quem atende cada conversa, permissões e menos resposta atropelada.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Divide as conversas de hoje entre nós.",
+      "zymplo": "A divisão entre vários usuários está a caminho."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Resposta automática com bom senso",
+     "texto": "Em breve: assistente que recebe e passa pra uma pessoa.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Quero que cumprimente quando estiver fechado.",
+      "zymplo": "O assistente pros seus clientes está a caminho. Hoje a mensagem fica na caixa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "campanas_marketing",
+     "titulo": "Aviso pra vários clientes",
+     "texto": "Em breve: contar novidade a quem aceitou receber.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Avisa meus clientes da mercadoria nova.",
+      "zymplo": "As campanhas estão a caminho. Posso criar uma tarefa pra preparar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ligações junto das conversas",
+     "texto": "Em breve: atender voz no mesmo lugar."
+    },
+    {
+     "titulo": "Pesquisa no chat",
+     "texto": "Em breve: perguntar como foi o atendimento."
+    },
+    {
+     "titulo": "Cada atendimento com protocolo",
+     "texto": "Em breve: acompanhar o caso até fechar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "A gente perde o número atual?",
+     "r": "Depende da conexão do canal. A gente vê com você antes de mudar qualquer coisa."
+    },
+    {
+     "p": "Já dá pra várias pessoas entrarem juntas?",
+     "r": "Dividir o trabalho entre usuários está a caminho. Conta quantos vocês são."
+    },
+    {
+     "p": "Precisa treinar a equipe?",
+     "r": "Parece um chat: olha a caixa, abre a conversa e responde."
+    }
+   ],
+   "cta": "Organizar nosso WhatsApp"
+  },
+  "en": {
+   "persona": "person who runs the business WhatsApp",
+   "titulo": "Run your business WhatsApp without passing one phone around",
+   "bajada": "For businesses where several people reply: messages in a shared inbox, with history and open items in view.",
+   "dolores": [
+    {
+     "titulo": "One phone for everyone",
+     "texto": "Whoever holds it replies; the others wait or call across the room to ask what happened."
+    },
+    {
+     "titulo": "Personal numbers in the mix",
+     "texto": "Customers write to each worker's phone, and when they leave the chats leave too."
+    },
+    {
+     "titulo": "Nobody knows if it was answered",
+     "texto": "The message shows as read and each person assumes another handled it."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "whatsapp",
+     "titulo": "Connected channels together",
+     "texto": "Your business WhatsApp is set up to be worked from the web.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Can we join the numbers of both branches?",
+      "zymplo": "Once enabled channels are connected, their messages reach the inbox."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Conversation inbox",
+     "texto": "Every message lands in one place and you see what is waiting.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Who wrote since this morning?",
+      "zymplo": "Hugo, Yamila and Dario have pending messages."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "History on handover",
+     "texto": "A chat changes hands without the customer repeating.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Pass Yamila to Leonardo.",
+      "zymplo": "Passed to Leonardo with the full conversation available."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Open items and notes",
+     "texto": "What was agreed becomes a task beside the customer.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Task: send Hugo the parts list.",
+      "zymplo": "Task created for Hugo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Where they come from",
+     "texto": "New enquiries are recorded with their source.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Dario wrote because of the sidewalk sign.",
+      "zymplo": "Added to leads, source sign."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "colaboracion",
+     "titulo": "Several hands at work",
+     "texto": "Coming: who handles each chat, permissions and fewer overlapping replies.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Assign today's chats among us.",
+      "zymplo": "Splitting work across users is coming."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Sensible auto replies",
+     "texto": "Coming: an assistant that receives and hands to a person.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Have it greet people when we're closed.",
+      "zymplo": "The customer assistant is coming. Today the message stays in the inbox."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "campanas_marketing",
+     "titulo": "Messages to many customers",
+     "texto": "Coming: share news with those who agreed to get it.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tell my customers about new stock.",
+      "zymplo": "Campaigns are coming. I can create a task to prepare it."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Calls beside chats",
+     "texto": "Coming: handle voice in the same place."
+    },
+    {
+     "titulo": "Survey in chat",
+     "texto": "Coming: ask how the service went."
+    },
+    {
+     "titulo": "A ticket for each query",
+     "texto": "Coming: follow a case until it is closed."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Do we lose our current number?",
+     "r": "It depends on how your channel connects. We check with you before changing anything."
+    },
+    {
+     "p": "Can several people log in today?",
+     "r": "Splitting work across users is coming. Tell us how many you are."
+    },
+    {
+     "p": "Does the team need training?",
+     "r": "It looks like a chat: open the inbox, pick a conversation and reply."
+    }
+   ],
+   "cta": "Organize our WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Derivá a Yamila con Leonardo."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Asigná los chats de hoy entre nosotros."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Avisá a mis clientes de la nueva mercadería."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Depende de la conexión de tu canal. Lo vemos con vos antes de cambiar nada."
+   },
+   {
+    "r": "El trabajo repartido entre varios usuarios está en camino. Contanos cuántos son."
+   },
+   {
+    "r": "Se parece a un chat. Ves la bandeja, abrís la conversación y respondés."
+   }
+  ]
+ }
+}

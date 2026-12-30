@@ -1,0 +1,436 @@
+{
+ "id": "filmacion",
+ "textos": {
+  "es": {
+   "persona": "videógrafa o videógrafo",
+   "titulo": "Rodajes, entregas y saldos sin perder el hilo",
+   "bajada": "Para quien filma y edita: cada jornada de grabación, cada versión pendiente y cada cobro quedan anotados mientras sigues trabajando.",
+   "dolores": [
+    {
+     "titulo": "Versiones que no terminan",
+     "texto": "El cliente pide otro corte por audio y después nadie sabe qué quedó acordado."
+    },
+    {
+     "titulo": "Guiones y permisos regados",
+     "texto": "El documento del lugar está en un chat, la música en otro y el día de grabación es mañana."
+    },
+    {
+     "titulo": "Cobro por etapas en la cabeza",
+     "texto": "Anticipo, saldo al entregar, extra por el dron: se mezclan proyectos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Guiones y permisos guardados",
+     "texto": "Manda por WhatsApp el permiso del salón o la escaleta y queda guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda este permiso de filmación del parque.",
+      "zymplo": "Guardado con tus documentos: permiso de filmación del parque."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Jornadas de grabación",
+     "texto": "Bloquea los días de rodaje y de montaje en tu agenda, incluso repetidos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda grabación del videoclip de Tomás, jueves a las 8 en la fábrica.",
+      "zymplo": "Agendado: jueves, 8 h, videoclip de Tomás en la fábrica."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Cambios del corte",
+     "texto": "Cada pedido de ajuste se vuelve una tarea para que nada quede en el aire.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarea: cambiar la música del intro del video de Marina.",
+      "zymplo": "Anotada la tarea: cambiar música del intro, video de Marina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Anticipos y saldos",
+     "texto": "Sabe qué proyecto tiene dinero pendiente antes de mandar el archivo final.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que Marina debe el saldo del video institucional.",
+      "zymplo": "¿Anoto el saldo pendiente de Marina por el video institucional? Confirma y queda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura para productoras",
+     "texto": "Saca tu factura o nota según tu país desde lo que ya anotaste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quiero la factura del video para la productora de Diego.",
+      "zymplo": "Vamos a prepararla según tu país. Revisa los datos antes de emitir: cliente y concepto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Cotización del rodaje",
+     "texto": "Próximamente vas a poder detallar jornadas, edición y extras en una propuesta armada por audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cotiza dos jornadas con dron para Federico.",
+      "zymplo": "Así se verá: jornadas, edición y dron separados, listo para que ajustes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Acuerdo firmado antes del rodaje",
+     "texto": "En camino: mandar el contrato con las rondas de cambios incluidas para firma.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda a firmar el acuerdo con Federico.",
+      "zymplo": "Pronto vas a poder hacerlo desde acá y saber si ya firmó."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Asistentes por jornada",
+     "texto": "Más adelante vas a poder anotar quién va como cámara o sonido en cada fecha."
+    },
+    {
+     "titulo": "Revisión con el cliente",
+     "texto": "En camino: un lugar donde quien te contrata vea los cortes y comente."
+    },
+    {
+     "titulo": "Pedido de fecha",
+     "texto": "Pronto podrán consultar y pedir tus días libres desde un enlace."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo guarda mis videos?",
+     "r": "No. Guarda los documentos que mandes por WhatsApp, como permisos o guiones. El material de cámara sigue en tus discos."
+    },
+    {
+     "p": "¿Puedo sacar la información si la necesito para el contador?",
+     "r": "Sí, puedes exportar tus datos desde la app."
+    },
+    {
+     "p": "¿Cómo empiezo entre rodaje y rodaje?",
+     "r": "Escribe por WhatsApp y cuenta qué grabas esta semana."
+    }
+   ],
+   "cta": "Ordenar mis rodajes"
+  },
+  "pt": {
+   "persona": "videomaker",
+   "titulo": "Gravações, entregas e saldos sem perder o fio",
+   "bajada": "Pra quem filma e edita: cada diária, cada versão pendente e cada valor a receber ficam anotados enquanto você segue no trabalho.",
+   "dolores": [
+    {
+     "titulo": "Versão que nunca fecha",
+     "texto": "O cliente pede outro corte por áudio e depois ninguém sabe o que ficou combinado."
+    },
+    {
+     "titulo": "Roteiro e autorização espalhados",
+     "texto": "O papel do local está num chat, a trilha em outro e a gravação é amanhã."
+    },
+    {
+     "titulo": "Parcela só na cabeça",
+     "texto": "Sinal, saldo na entrega, extra do drone: os projetos se misturam."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Roteiros e autorizações guardados",
+     "texto": "Mande pelo WhatsApp a autorização do salão ou o roteiro e fica guardado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda essa autorização de filmagem do parque.",
+      "zymplo": "Guardado nos seus documentos: autorização de filmagem do parque."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Diárias de gravação",
+     "texto": "Reserve os dias de captação e de montagem na sua agenda, até os que se repetem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca gravação do clipe do Thomaz, quinta às 8h na fábrica.",
+      "zymplo": "Marcado: quinta, 8h, clipe do Thomaz na fábrica."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Ajustes do corte",
+     "texto": "Cada pedido de mudança vira tarefa pra nada ficar no ar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Tarefa: trocar a música da abertura do vídeo da Marina.",
+      "zymplo": "Tarefa anotada: trocar a música da abertura, vídeo da Marina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Sinal e saldo",
+     "texto": "Saiba qual projeto tem valor pendente antes de mandar o arquivo final.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota que a Marina ficou devendo o saldo do vídeo institucional.",
+      "zymplo": "Posso anotar o saldo pendente da Marina do vídeo institucional? Confirma que eu registro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pra produtora",
+     "texto": "Tire sua nota a partir do que já anotou, dependendo do seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero a nota do vídeo pra produtora do Diego.",
+      "zymplo": "Vamos preparar, dependendo do seu país. Confira cliente e descrição antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento da gravação",
+     "texto": "Em breve vai dar pra separar diárias, edição e extras numa proposta feita por áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orça duas diárias com drone pro Frederico.",
+      "zymplo": "Vai ficar assim: diárias, edição e drone separados, pra você ajustar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contrato antes de gravar",
+     "texto": "Vem aí: mandar pra assinatura o contrato com as rodadas de ajuste.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o contrato pro Frederico assinar.",
+      "zymplo": "Em breve dá pra fazer por aqui e ver se ele já assinou."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Equipe por diária",
+     "texto": "Mais pra frente você vai anotar quem vai de câmera ou áudio em cada data."
+    },
+    {
+     "titulo": "Aprovação com o cliente",
+     "texto": "Vem aí: um espaço pra quem contratou ver os cortes e comentar."
+    },
+    {
+     "titulo": "Pedido de data",
+     "texto": "Em breve vão poder consultar seus dias livres por um link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo guarda meus vídeos?",
+     "r": "Não. Guarda os documentos que você manda no WhatsApp, como autorizações e roteiros. O material bruto fica nos seus HDs."
+    },
+    {
+     "p": "Consigo tirar os dados pro contador?",
+     "r": "Sim, você exporta seus dados pelo app."
+    },
+    {
+     "p": "Como começo no meio da correria de gravação?",
+     "r": "Manda no WhatsApp o que você vai filmar esta semana."
+    }
+   ],
+   "cta": "Organizar minhas gravações"
+  },
+  "en": {
+   "persona": "videographer",
+   "titulo": "Shoot days, edits and balances, all on track",
+   "bajada": "For people who film and edit: every shoot day, pending cut and payment owed gets noted while you keep working.",
+   "dolores": [
+    {
+     "titulo": "Endless versions",
+     "texto": "A client asks for another cut by voice note and later nobody knows what was agreed."
+    },
+    {
+     "titulo": "Scripts and permits scattered",
+     "texto": "The venue permit is in one chat, the music in another, and you shoot tomorrow."
+    },
+    {
+     "titulo": "Staged payments in your head",
+     "texto": "Deposit, balance on delivery, drone extra: projects blur together."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Scripts and permits stored",
+     "texto": "Send the venue permit or run sheet on WhatsApp and it is kept.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save this filming permit for the park.",
+      "zymplo": "Saved with your documents: park filming permit."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Shoot days",
+     "texto": "Block filming and edit days on your calendar, repeats included.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book Tom's music video, Thursday 8 am at the factory.",
+      "zymplo": "Booked: Thursday, 8 am, Tom's music video at the factory."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Change requests",
+     "texto": "Every tweak becomes a task so nothing floats around.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Task: swap the intro track on Marina's video.",
+      "zymplo": "Task added: swap intro track, Marina's video."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Deposits and balances",
+     "texto": "Know which project has money pending before sending the final file.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Marina owes the balance on the corporate video.",
+      "zymplo": "Shall I record Marina's pending balance for the corporate video? Confirm and it's in."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices for agencies",
+     "texto": "Create your invoice from what you already noted, where available in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need the invoice for Diego's production company.",
+      "zymplo": "Let's prepare it, where available in your country. Check client and description first."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Shoot quotes",
+     "texto": "Soon you'll be able to split shoot days, editing and extras in a quote built by voice.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote two shoot days with drone for Fred.",
+      "zymplo": "This is how it will look: days, editing and drone listed apart, ready to tweak."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Signed before you roll",
+     "texto": "Coming soon: send the agreement, with revision rounds included, for signature.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send Fred the agreement to sign.",
+      "zymplo": "Soon you'll be able to do it here and see whether he signed."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Crew per shoot",
+     "texto": "Later you'll note who is on camera or sound for each date."
+    },
+    {
+     "titulo": "Client review space",
+     "texto": "Coming soon: a place for the client to watch cuts and comment."
+    },
+    {
+     "titulo": "Date requests",
+     "texto": "Soon clients will be able to check your open days from a link."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo store my footage?",
+     "r": "No. It keeps documents you send on WhatsApp, such as permits and scripts. Footage stays on your drives."
+    },
+    {
+     "p": "Can I get my data out for the accountant?",
+     "r": "Yes, you can export it from the app."
+    },
+    {
+     "p": "How do I start between shoots?",
+     "r": "Send a WhatsApp message with what you're filming this week."
+    }
+   ],
+   "cta": "Sort out my shoot days"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien filma y edita: cada jornada de grabación, cada versión pendiente y cada cobro quedan anotados mientras seguís trabajando.",
+  "resuelve": [
+   {
+    "texto": "Mandá por WhatsApp el permiso del salón o la escaleta y queda guardado.",
+    "ejemplo": {
+     "persona": "Guardá este permiso de filmación del parque."
+    }
+   },
+   {
+    "texto": "Bloqueá los días de rodaje y de montaje en tu agenda, incluso repetidos.",
+    "ejemplo": {
+     "persona": "Agendá grabación del videoclip de Tomás, jueves a las 8 en la fábrica."
+    }
+   },
+   {},
+   {
+    "texto": "Sabé qué proyecto tiene dinero pendiente antes de mandar el archivo final.",
+    "ejemplo": {
+     "persona": "Anotá que Marina debe el saldo del video institucional.",
+     "zymplo": "¿Anoto el saldo pendiente de Marina por el video institucional? Confirmá y queda."
+    }
+   },
+   {
+    "texto": "Sacá tu factura o nota según tu país desde lo que ya anotaste.",
+    "ejemplo": {
+     "zymplo": "Vamos a prepararla según tu país. Revisá los datos antes de emitir: cliente y concepto."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Cotizá dos jornadas con dron para Federico."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mandá a firmar el acuerdo con Federico."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Sí, podés exportar tus datos desde la app."
+   },
+   {
+    "r": "Escribí por WhatsApp y contá qué grabás esta semana."
+   }
+  ]
+ }
+}

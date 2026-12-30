@@ -1,0 +1,455 @@
+{
+ "id": "fletes-y-mudanzas",
+ "textos": {
+  "es": {
+   "persona": "Fletero o fletera",
+   "titulo": "De la consulta a la mudanza cobrada, sin cabos sueltos",
+   "bajada": "Para quien hace fletes y mudanzas: sabes quién preguntó, qué día está tomado, qué se señó y qué falta cobrar.",
+   "dolores": [
+    {
+     "titulo": "Preguntan precio y desaparecen",
+     "texto": "Llegan consultas todo el día y no queda registro de quién esperaba respuesta."
+    },
+    {
+     "titulo": "Dos trabajos el mismo sábado",
+     "texto": "El fin de semana es lo más pedido y una promesa de palabra se pisa con otra."
+    },
+    {
+     "titulo": "Lo acordado se discute al descargar",
+     "texto": "Pisos por escalera, muebles de más, ayudantes: si no está escrito, hay pelea."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quién preguntó y de dónde vino",
+     "texto": "Cada interesado queda anotado para que no se enfríe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me preguntó Carla por una mudanza el sábado, me encontró por el cartel del camión.",
+      "zymplo": "Anoté a Carla como interesada, origen: cartel del camión. ¿Te recuerdo responderle mañana?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Fechas tomadas a la vista",
+     "texto": "Dicta día y hora y queda en tu agenda antes de prometer otra cosa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sábado a las ocho, mudanza de Carla, de Almagro a Flores.",
+      "zymplo": "Anotado sábado a las ocho: Carla, Almagro a Flores. Ese horario quedó ocupado en tu agenda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto por escrito, en camino",
+     "texto": "En camino: armar el presupuesto con accesos y ayudantes y mandarlo como documento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Presupuesto para Carla: tercer piso sin ascensor y dos ayudantes.",
+      "zymplo": "Guardo esos datos con Carla. El documento de presupuesto está en camino; por ahora te dejo el texto para copiar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Seña con enlace de cobro",
+     "texto": "Según tu país y la cuenta que conectes, mandas un enlace para la seña.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera el enlace para la seña de Carla.",
+      "zymplo": "Listo el enlace. Mándaselo tú y te pregunto antes de anotar el pago."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente con su historia",
+     "texto": "Quién es, qué movieron y cómo pagó, para la próxima vez.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Ya le hice flete a Carla?",
+      "zymplo": "Sí, le llevaste una heladera. Pagó al terminar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gasoil, peajes y ayudantes",
+     "texto": "Foto del comprobante y el gasto queda anotado; ves qué deja cada semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del peaje y del gasoil de hoy.",
+      "zymplo": "Anoto los dos como gastos de hoy. ¿Los confirmo?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papeles guardados",
+     "texto": "Fotos de acuerdos y remitos juntos, para mostrar si hay reclamo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la foto del acuerdo firmado de Carla.",
+      "zymplo": "Guardado junto a tus documentos, con el nombre de Carla."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Lista de bultos, en camino",
+     "texto": "En camino: anotar muebles y cajas para que nada se discuta al final.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Son dos sillones, una cama y doce cajas.",
+      "zymplo": "Cuando esté la lista de bultos queda adjunta a la mudanza. Por ahora lo anoto como nota de Carla."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva desde un enlace",
+     "texto": "En camino: el cliente elige fecha libre y deja sus datos."
+    },
+    {
+     "titulo": "Camión en el mapa",
+     "texto": "En camino: ver la última posición del vehículo."
+    },
+    {
+     "titulo": "Recorrido del flete en el mapa",
+     "texto": "En camino: ordenar las paradas del día."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Calcula solo cuánto cobrar?",
+     "r": "No. El precio lo pones tú. Zymplo te ayuda a no olvidar datos y a cobrar."
+    },
+    {
+     "p": "Trabajo con un ayudante, ¿sirve?",
+     "r": "Sí. Puedes anotar los trabajos y lo que le pagas como gasto."
+    },
+    {
+     "p": "¿Mis clientes reservan solos?",
+     "r": "Todavía no. Tú anotas la fecha; la reserva en línea viene en camino."
+    }
+   ],
+   "cta": "Anotar mi próximo flete"
+  },
+  "pt": {
+   "persona": "Freteiro ou freteira",
+   "titulo": "Do orçamento pedido à mudança paga, sem ponta solta",
+   "bajada": "Pra quem faz frete e mudança: você sabe quem perguntou, que dia já tá pego, quem deu sinal e o que falta receber.",
+   "dolores": [
+    {
+     "titulo": "Perguntam o preço e somem",
+     "texto": "Consultas chegam o dia todo e não fica registro de quem esperava resposta."
+    },
+    {
+     "titulo": "Dois serviços no mesmo sábado",
+     "texto": "Fim de semana é o mais pedido e uma promessa de boca atropela a outra."
+    },
+    {
+     "titulo": "Briga na hora de descarregar",
+     "texto": "Escada, móvel a mais, ajudante: se não tá escrito, vira discussão."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem perguntou e de onde veio",
+     "texto": "Cada interessado fica anotado pra não esfriar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Carla perguntou de mudança sábado, me achou pelo letreiro do caminhão.",
+      "zymplo": "Anotei a Carla como interessada, origem: letreiro do caminhão. Lembro você de responder amanhã?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Datas ocupadas à vista",
+     "texto": "Fale dia e hora e fica na agenda antes de prometer outra coisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sábado às oito, mudança da Carla, de Santana pra Tatuapé.",
+      "zymplo": "Anotado sábado às oito: Carla, Santana pra Tatuapé. Esse horário já tá ocupado na sua agenda."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento por escrito, em breve",
+     "texto": "Em breve: montar o orçamento com acesso e ajudantes e mandar como documento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orçamento pra Carla: terceiro andar sem elevador e dois ajudantes.",
+      "zymplo": "Guardo isso junto da Carla. O documento de orçamento está a caminho; por enquanto deixo o texto pra copiar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal com link de pagamento",
+     "texto": "Conforme o país e a conta que você conectar, dá pra mandar um link pro sinal.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera o link do sinal da Carla.",
+      "zymplo": "Link pronto. Você manda pra ela, e eu pergunto antes de anotar o pagamento."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada cliente com seu histórico",
+     "texto": "Quem é, o que você levou e como pagou, pra próxima vez.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Já fiz frete pra Carla?",
+      "zymplo": "Já, você levou uma geladeira. Ela pagou no final."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Diesel, pedágio e ajudante",
+     "texto": "Foto do comprovante e o gasto fica anotado; você vê o que cada semana deixa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto do pedágio e do diesel de hoje.",
+      "zymplo": "Anoto os dois como gastos de hoje. Confirmo?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papelada guardada",
+     "texto": "Fotos de acordos e recibos juntas, pra mostrar se der reclamação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a foto do acordo assinado da Carla.",
+      "zymplo": "Guardado nos seus documentos, com o nome da Carla."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Lista de volumes, em breve",
+     "texto": "Em breve: anotar móveis e caixas pra ninguém discutir no final.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "São dois sofás, uma cama e doze caixas.",
+      "zymplo": "Quando a lista de volumes chegar, ela vai junto da mudança. Por enquanto anoto como nota da Carla."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Reserva por um link",
+     "texto": "Em breve: o cliente escolhe uma data livre e deixa os dados."
+    },
+    {
+     "titulo": "Caminhão no mapa",
+     "texto": "Em breve: ver a última posição do veículo."
+    },
+    {
+     "titulo": "Trajeto do frete no mapa",
+     "texto": "Em breve: organizar as paradas do dia."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele calcula sozinho quanto cobrar?",
+     "r": "Não. O preço é seu. O Zymplo ajuda a não esquecer detalhe e a receber."
+    },
+    {
+     "p": "Trabalho com um ajudante, serve?",
+     "r": "Serve. Dá pra anotar os serviços e o que você paga a ele como gasto."
+    },
+    {
+     "p": "O cliente reserva sozinho?",
+     "r": "Ainda não. Você anota a data; reserva online está a caminho."
+    }
+   ],
+   "cta": "Anotar meu próximo frete"
+  },
+  "en": {
+   "persona": "Mover or haulage driver",
+   "titulo": "From first question to paid move, with nothing loose",
+   "bajada": "For movers and small haulers: know who asked, which day is taken, who paid a deposit and what is still due.",
+   "dolores": [
+    {
+     "titulo": "They ask the price and vanish",
+     "texto": "Questions come in all day and there is no trace of who was waiting for a reply."
+    },
+    {
+     "titulo": "Two jobs on the same Saturday",
+     "texto": "Weekends are the busiest and one spoken promise collides with another."
+    },
+    {
+     "titulo": "Arguments at unloading",
+     "texto": "Stairs, extra furniture, helpers: if it is not written down, there is a fight."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Who asked and where from",
+     "texto": "Every enquiry is noted so it does not go cold.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Carla asked about a Saturday move, she saw the sign on my truck.",
+      "zymplo": "Saved Carla as an enquiry, source: truck sign. Remind you to reply tomorrow?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Taken dates in sight",
+     "texto": "Say the day and time and it is in your calendar before you promise anything else.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Saturday at eight, Carla’s move, from the old flat to Park Road.",
+      "zymplo": "Saved for Saturday at eight: Carla, to Park Road. That slot is now taken in your calendar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Written quotes, coming",
+     "texto": "Coming: build a quote with access and helpers and send it as a document.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote for Carla: third floor, no lift, two helpers.",
+      "zymplo": "I keep those details with Carla. The quote document is coming; for now here is text to copy."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposit with a payment link",
+     "texto": "Depending on your country and connected account, send a link for the deposit.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the deposit link for Carla.",
+      "zymplo": "Link ready. You send it, and I will ask before logging the payment."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Each client with their story",
+     "texto": "Who they are, what you moved and how they paid, for next time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Have I moved anything for Carla before?",
+      "zymplo": "Yes, a fridge. She paid on completion."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Diesel, tolls and helpers",
+     "texto": "Snap the receipt and the cost is noted; see what each week leaves you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of today’s toll and diesel.",
+      "zymplo": "I will log both as today’s costs. Confirm?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Paperwork kept",
+     "texto": "Photos of agreements and slips together, ready if there is a complaint.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save the photo of Carla’s signed agreement.",
+      "zymplo": "Saved in your documents under Carla’s name."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Item list, coming",
+     "texto": "Coming: note furniture and boxes so nothing is disputed at the end.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Two sofas, a bed and twelve boxes.",
+      "zymplo": "When the item list arrives it will travel with the job. For now I add it to Carla’s notes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Booking from a link",
+     "texto": "Coming: clients pick a free date and leave their details."
+    },
+    {
+     "titulo": "Truck on a map",
+     "texto": "Coming: see the vehicle’s last position."
+    },
+    {
+     "titulo": "Job route on a map",
+     "texto": "Coming: order the stops of the day."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work out the price?",
+     "r": "No. You set the price. Zymplo helps you keep the details and get paid."
+    },
+    {
+     "p": "I work with one helper, does it fit?",
+     "r": "Yes. Note the jobs and what you pay them as a cost."
+    },
+    {
+     "p": "Can customers book by themselves?",
+     "r": "Not yet. You note the date; online booking is coming."
+    }
+   ],
+   "cta": "Note my next job"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quien hace fletes y mudanzas: sabés quién preguntó, qué día está tomado, qué se señó y qué falta cobrar.",
+  "resuelve": [
+   {},
+   {
+    "texto": "Dictá día y hora y queda en tu agenda antes de prometer otra cosa."
+   },
+   {},
+   {
+    "texto": "Según tu país y la cuenta que conectes, mandás un enlace para la seña.",
+    "ejemplo": {
+     "persona": "Generá el enlace para la seña de Carla.",
+     "zymplo": "Listo el enlace. Mandáselo vos y te pregunto antes de anotar el pago."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá la foto del acuerdo firmado de Carla."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. El precio lo ponés vos. Zymplo te ayuda a no olvidar datos y a cobrar."
+   },
+   {
+    "r": "Sí. Podés anotar los trabajos y lo que le pagás como gasto."
+   },
+   {
+    "r": "Todavía no. Vos anotás la fecha; la reserva en línea viene en camino."
+   }
+  ]
+ }
+}

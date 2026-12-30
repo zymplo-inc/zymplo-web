@@ -1,0 +1,412 @@
+{
+ "id": "gimnasio",
+ "textos": {
+  "es": {
+   "persona": "dueño o dueña de gimnasio de barrio",
+   "titulo": "Tu gimnasio claro: quién debe, qué se gastó y qué entró",
+   "bajada": "Para el gimnasio de barrio que hoy se lleva con cuaderno y chats: cuotas pendientes, compras y proveedores ordenados.",
+   "dolores": [
+    {
+     "titulo": "Cuotas vencidas que nadie ve",
+     "texto": "El socio sigue viniendo y recién al revisar el cuaderno se nota que debe dos meses."
+    },
+    {
+     "titulo": "Gastos que aparecen juntos",
+     "texto": "Arreglo de una máquina, limpieza, luz y bebidas: el dinero sale y no se sabe en qué."
+    },
+    {
+     "titulo": "Interesados que no vuelven",
+     "texto": "Preguntan el horario y la cuota, nadie anota el contacto y se van al de la otra cuadra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Lo que entró y lo que salió",
+     "texto": "Cada cobro que confirmas y cada gasto en foto arman el mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo viene el mes?",
+      "zymplo": "Te muestro lo cobrado y lo gastado hasta hoy, con las categorías que anotaste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Socios con cuota vencida",
+     "texto": "Zymplo te avisa a ti y prepara el mensaje; tú decides a quién escribir.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién está atrasado?",
+      "zymplo": "Tienes pendientes a Hernán, Paula y Ezequiel. ¿Empiezo el mensaje de Hernán?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras registradas",
+     "texto": "Discos, colchonetas o artículos de limpieza quedan anotados con su fecha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré colchonetas nuevas hoy, te paso el comprobante.",
+      "zymplo": "Compra registrada con el comprobante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores a mano",
+     "texto": "El técnico de las cintas, el de los suplementos y lo que queda por pagarles.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Sergio, técnico de las cintas.",
+      "zymplo": "Sergio quedó en tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quién preguntó",
+     "texto": "Contacto y origen de cada interesado, para volver a invitarlo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Una chica preguntó por el horario de la mañana, vio el cartel.",
+      "zymplo": "Anotada en interesados, origen cartel."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cuota que se cobra cada mes",
+     "texto": "En camino: el cobro recurrente de la membresía.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra las cuotas solas el día cinco.",
+      "zymplo": "El cobro automático está en camino. Te recuerdo la fecha para mandar los mensajes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock del mostrador",
+     "texto": "En camino: saber cuántas bebidas y suplementos quedan.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántas botellas de agua quedan?",
+      "zymplo": "El control de stock está en camino. Sí tengo anotadas tus compras."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ingreso controlado en la puerta",
+     "texto": "En camino: que el acceso sepa si la cuota está al día."
+    },
+    {
+     "titulo": "Reserva de cupo en clases",
+     "texto": "En camino: el socio aparta su lugar desde el teléfono."
+    },
+    {
+     "titulo": "Rutinas de los socios",
+     "texto": "En camino: fichas de entrenamiento por persona."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Controla el molinete o la puerta?",
+     "r": "No. El control de acceso todavía está en camino."
+    },
+    {
+     "p": "¿Cobra las cuotas automáticamente?",
+     "r": "Hoy no. Te muestra quién debe y deja el mensaje listo para que lo envíes."
+    },
+    {
+     "p": "¿Mi recepcionista puede usarlo conmigo?",
+     "r": "Hoy Zymplo se maneja desde tu cuenta. El uso compartido está en camino."
+    }
+   ],
+   "cta": "Ordenar mi gimnasio"
+  },
+  "pt": {
+   "persona": "dono ou dona de academia de bairro",
+   "titulo": "Academia sem mistério: quem deve, o que saiu e o que entrou",
+   "bajada": "Pra academia de bairro tocada no caderno e nas conversas: mensalidades, compras e fornecedores em ordem.",
+   "dolores": [
+    {
+     "titulo": "Mensalidade vencida escondida",
+     "texto": "O aluno continua treinando e só no caderno se vê que são dois meses."
+    },
+    {
+     "titulo": "Despesa que chega junta",
+     "texto": "Conserto de máquina, limpeza, luz e bebida: o dinheiro sai e não se sabe em quê."
+    },
+    {
+     "titulo": "Interessado que some",
+     "texto": "Perguntam horário e valor, ninguém anota o contato e vão pra academia da outra rua."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "O que entrou e o que saiu",
+     "texto": "Cada recebimento que você confirma e cada gasto por foto montam o mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como tá o mês?",
+      "zymplo": "Te mostro o recebido e o gasto até hoje, nas categorias anotadas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Aluno com mensalidade vencida",
+     "texto": "O Zymplo avisa você e prepara a mensagem; a decisão de enviar é sua.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem tá atrasado?",
+      "zymplo": "Estão pendentes Hernán, Paula e Ezequiel. Começo a mensagem do Hernán?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras registradas",
+     "texto": "Anilhas, colchonetes ou material de limpeza anotados com a data.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei colchonete novo hoje, segue o comprovante.",
+      "zymplo": "Compra registrada com o comprovante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores à mão",
+     "texto": "O técnico das esteiras, o dos suplementos e o que falta pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Sérgio, técnico das esteiras.",
+      "zymplo": "Sérgio entrou nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem perguntou",
+     "texto": "Contato e origem de cada interessado, pra convidar de novo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Uma moça perguntou sobre o horário da manhã, viu a placa.",
+      "zymplo": "Anotada nos interessados, origem placa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade recorrente",
+     "texto": "Em breve: a cobrança do plano se repetindo sozinha.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra as mensalidades sozinho todo dia cinco.",
+      "zymplo": "A cobrança automática está a caminho. Eu te lembro da data pra mandar as mensagens."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque do balcão",
+     "texto": "Em breve: saber quantas bebidas e suplementos restam.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantas garrafas de água sobraram?",
+      "zymplo": "O controle de estoque está a caminho. Suas compras eu tenho anotadas."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Entrada controlada na porta",
+     "texto": "Em breve: a catraca sabendo se a mensalidade está em dia."
+    },
+    {
+     "titulo": "Vaga reservada na aula",
+     "texto": "Em breve: o aluno garante o lugar pelo celular."
+    },
+    {
+     "titulo": "Treinos dos alunos",
+     "texto": "Em breve: ficha de exercícios por pessoa."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla catraca ou porta?",
+     "r": "Não. O controle de entrada ainda está a caminho."
+    },
+    {
+     "p": "Cobra a mensalidade no automático?",
+     "r": "Hoje não. Mostra quem deve e deixa a mensagem pronta pra você enviar."
+    },
+    {
+     "p": "Minha recepcionista pode usar junto?",
+     "r": "Hoje o Zymplo funciona pela sua conta. O uso dividido está a caminho."
+    }
+   ],
+   "cta": "Arrumar minha academia"
+  },
+  "en": {
+   "persona": "neighborhood gym owner",
+   "titulo": "A clear view of your gym: who owes, what you spent, what came in",
+   "bajada": "For the local gym run from a notebook and chats: pending fees, purchases and suppliers put in order.",
+   "dolores": [
+    {
+     "titulo": "Hidden overdue fees",
+     "texto": "A member keeps coming and only the notebook shows two months unpaid."
+    },
+    {
+     "titulo": "Costs that arrive at once",
+     "texto": "A broken machine, cleaning, power and drinks: money leaves and you cannot say where."
+    },
+    {
+     "titulo": "Lost enquiries",
+     "texto": "They ask for hours and fees, nobody keeps the contact and they join down the road."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Money in and money out",
+     "texto": "Each payment you confirm and each slip you snap build the month.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How is the month going?",
+      "zymplo": "Here is what came in and went out so far, by the categories you noted."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Members behind on fees",
+     "texto": "Zymplo alerts you and drafts the message; you choose whom to write.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who is behind?",
+      "zymplo": "Hernan, Paula and Ezekiel are pending. Start with Hernan's message?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Purchases logged",
+     "texto": "Plates, mats or cleaning supplies noted with their date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought new mats today, here is the slip.",
+      "zymplo": "Purchase logged with the slip."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Suppliers at hand",
+     "texto": "The treadmill technician, the supplement seller and what you still owe them.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Sergio, treadmill technician.",
+      "zymplo": "Sergio is in your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Who enquired",
+     "texto": "Contact and source of each prospect, so you can invite them again.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A woman asked about morning hours, she saw the sign.",
+      "zymplo": "Added to leads, source sign."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Monthly recurring fee",
+     "texto": "Coming: membership charges that repeat on their own.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Charge fees automatically on the fifth.",
+      "zymplo": "Automatic charging is coming. I'll remind you of the date to send the messages."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Counter stock",
+     "texto": "Coming: how many drinks and supplements are left.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many water bottles are left?",
+      "zymplo": "Stock tracking is coming. I do have your purchases noted."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Door access check",
+     "texto": "Coming: entry that knows whether the fee is paid."
+    },
+    {
+     "titulo": "Class spot booking",
+     "texto": "Coming: members hold their place from their phone."
+    },
+    {
+     "titulo": "Member workout cards",
+     "texto": "Coming: training sheets per person."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it control the turnstile?",
+     "r": "No. Access control is still coming."
+    },
+    {
+     "p": "Does it collect fees automatically?",
+     "r": "Not today. It shows who owes and leaves the message ready for you."
+    },
+    {
+     "p": "Can my receptionist use it too?",
+     "r": "Today Zymplo runs from your account. Shared use is coming."
+    }
+   ],
+   "cta": "Get my gym in order"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Cada cobro que confirmás y cada gasto en foto arman el mes."
+   },
+   {
+    "texto": "Zymplo te avisa a vos y prepara el mensaje; vos decidís a quién escribir.",
+    "ejemplo": {
+     "zymplo": "Tenés pendientes a Hernán, Paula y Ezequiel. ¿Empiezo el mensaje de Hernán?"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá a Sergio, técnico de las cintas."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cobrá las cuotas solas el día cinco."
+    }
+   },
+   {}
+  ]
+ }
+}

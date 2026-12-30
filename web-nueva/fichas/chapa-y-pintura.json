@@ -1,0 +1,402 @@
+{
+ "id": "chapa-y-pintura",
+ "textos": {
+  "es": {
+   "persona": "chapista",
+   "titulo": "El golpe, la pintura y el pago, cada auto en su lugar",
+   "bajada": "Para chapistas y pintores de autos que tienen vehículos por días, pagos en partes y papeles de seguro dando vueltas.",
+   "dolores": [
+    {
+     "titulo": "Autos que esperan",
+     "texto": "Uno en masilla, otro en la cabina y el dueño preguntando cuándo se lleva el suyo."
+    },
+    {
+     "titulo": "Pago a medias",
+     "texto": "Cobras una parte al dejar el auto y el resto al entregar, y después cuesta saber cuál falta."
+    },
+    {
+     "titulo": "Fotos y pólizas perdidas",
+     "texto": "El papel del seguro llega por WhatsApp y se hunde entre mensajes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto del golpe, en camino",
+     "texto": "Pronto vas a poder armar paragolpes, puertas y pintura en un presupuesto desde el chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el presupuesto de la puerta y el guardabarros de Nora.",
+      "zymplo": "Cuando esté, vas a revisar cada parte antes de enviarlo a Nora."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldo al entregar",
+     "texto": "Anota la parte pendiente y márcala cuando pague.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nora dejó una seña y el resto lo paga al retirar.",
+      "zymplo": "¿Anoto el saldo de Nora como pendiente al retirar el auto? Responde sí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas prometidas",
+     "texto": "Pon en tu agenda la fecha en que dijiste que estaba listo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda entregar el auto de Hugo el viernes a las 5 de la tarde.",
+      "zymplo": "Agendado: viernes a las 5, entrega del auto de Hugo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papeles del seguro a mano",
+     "texto": "Manda por WhatsApp la póliza o la autorización y queda guardada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando la autorización del seguro de Hugo.",
+      "zymplo": "Documento guardado con tus papeles."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Pintura y lija, anotadas",
+     "texto": "Saca foto al comprobante y el gasto queda con su categoría.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de barniz y masilla.",
+      "zymplo": "Gasto registrado en materiales del taller."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tu lista de clientes",
+     "texto": "Guarda a quién le pintaste para volver a encontrarlo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Carla, del auto gris rayado en la puerta.",
+      "zymplo": "Carla quedó en tu lista de clientes."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de pinturas",
+     "texto": "En camino: saber qué color y cuánto barniz te queda."
+    },
+    {
+     "titulo": "Órdenes de reparación",
+     "texto": "En camino: una orden por auto con cada etapa."
+    },
+    {
+     "titulo": "Orden para el contador",
+     "texto": "En camino: el mes listo para tu contador."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Puedo mandarle fotos del golpe?",
+     "r": "Puedes mandar comprobantes y documentos para guardarlos. Fotos ordenadas por cada cliente todavía no hay."
+    },
+    {
+     "p": "¿Sirve para cobrarle a la aseguradora?",
+     "r": "Te ayuda a anotar lo pendiente y avisarte. El cobro y el reclamo los haces tú."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribiendo por WhatsApp lo primero que quieras anotar, sin instalar nada."
+    }
+   ],
+   "cta": "Poner en orden mi taller de chapa"
+  },
+  "pt": {
+   "persona": "funileiro e pintor",
+   "titulo": "A batida, a pintura e o pagamento de cada carro no lugar",
+   "bajada": "Para funileiros e pintores que ficam dias com o carro, recebem em partes e vivem com papel de seguro rodando.",
+   "dolores": [
+    {
+     "titulo": "Carros esperando",
+     "texto": "Um na massa, outro na cabine e o dono perguntando quando leva o dele."
+    },
+    {
+     "titulo": "Pagamento pela metade",
+     "texto": "Recebe um sinal na entrada e o resto na entrega, e depois não sabe o que falta."
+    },
+    {
+     "titulo": "Autorização sumida",
+     "texto": "O papel do seguro chega no WhatsApp e afunda no meio das conversas."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento da batida, em breve",
+     "texto": "Em breve você vai juntar para-choque, porta e pintura num orçamento pelo chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta o orçamento da porta e do para-lama da Nora.",
+      "zymplo": "Quando estiver pronto, você vai revisar cada item antes de mandar pra Nora."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Resto na entrega",
+     "texto": "Anote o que falta e dê baixa quando pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Nora deu sinal e paga o resto quando buscar.",
+      "zymplo": "Anoto o restante da Nora em aberto pra quando ela buscar? Responde sim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas prometidas",
+     "texto": "Coloque na sua agenda o dia que você prometeu entregar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca entregar o carro do Hugo sexta às 5 da tarde.",
+      "zymplo": "Marcado: sexta às 5, entrega do carro do Hugo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papel do seguro à mão",
+     "texto": "Mande pelo WhatsApp a apólice ou a autorização e fica guardada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segue a autorização do seguro do Hugo.",
+      "zymplo": "Documento guardado junto dos seus papéis."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Tinta e lixa anotadas",
+     "texto": "Fotografe o comprovante e o gasto entra com categoria.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de verniz e massa.",
+      "zymplo": "Gasto registrado em materiais da oficina."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Sua lista de clientes",
+     "texto": "Guarde quem você atendeu pra achar depois.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Carla, do carro cinza riscado na porta.",
+      "zymplo": "A Carla entrou na sua lista de clientes."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque de tinta",
+     "texto": "Em breve: saber que cor e quanto verniz sobrou."
+    },
+    {
+     "titulo": "Ordem de reparo",
+     "texto": "Em breve: uma ordem por carro com cada etapa."
+    },
+    {
+     "titulo": "Mês pro contador",
+     "texto": "Em breve: tudo arrumado pro seu contador."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Posso guardar foto do estrago?",
+     "r": "Dá pra mandar comprovantes e documentos pra guardar. Fotos separadas por cliente ainda não."
+    },
+    {
+     "p": "Ele cobra a seguradora?",
+     "r": "Não. Ele ajuda a anotar o que falta e te avisa; quem cobra é você."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Mandando no WhatsApp a primeira coisa que quiser anotar, sem instalar nada."
+    }
+   ],
+   "cta": "Organizar minha funilaria"
+  },
+  "en": {
+   "persona": "auto body tech",
+   "titulo": "Every dent, paint job and balance in its place",
+   "bajada": "For body and paint pros who keep cars for days, get paid in parts and have insurance paperwork floating around.",
+   "dolores": [
+    {
+     "titulo": "Cars waiting",
+     "texto": "One in filler, another in the booth, and an owner asking when theirs is ready."
+    },
+    {
+     "titulo": "Half paid",
+     "texto": "A deposit at drop-off, the rest at pickup, and later you can't tell what's still open."
+    },
+    {
+     "titulo": "Buried paperwork",
+     "texto": "The insurer's form arrives on WhatsApp and sinks under other chats."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "presupuestos",
+     "titulo": "Damage estimates, coming soon",
+     "texto": "Soon you'll be able to combine bumper, door and paint into one estimate from chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put together Nora's door and fender estimate.",
+      "zymplo": "Once ready, you'll check each item before sending it to Nora."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Balance due at pickup",
+     "texto": "Log what's left and mark it paid when it comes in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nora paid a deposit and settles the rest at pickup.",
+      "zymplo": "Should I log Nora's balance as due at pickup? Reply yes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Promised handovers",
+     "texto": "Put the date you promised on your calendar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set Hugo's car handover Friday at 5 pm.",
+      "zymplo": "Set: Friday at 5 pm, Hugo's car handover."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Insurance forms at hand",
+     "texto": "Send the policy or approval over WhatsApp and it's kept.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Here's Hugo's insurer approval.",
+      "zymplo": "Document saved with your papers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Paint and sandpaper logged",
+     "texto": "Snap the receipt and the expense is saved with a category.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the clear coat and filler purchase.",
+      "zymplo": "Expense logged under shop materials."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your customer list",
+     "texto": "Keep who you worked for so you can find them again.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Carla, grey car with the scratched door.",
+      "zymplo": "Carla is now on your customer list."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Paint stock",
+     "texto": "Coming soon: know which colors and how much clear coat you have."
+    },
+    {
+     "titulo": "Repair orders",
+     "texto": "Coming soon: one order per car with each stage."
+    },
+    {
+     "titulo": "Month for your accountant",
+     "texto": "Coming soon: everything tidied up to hand over."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I keep damage photos?",
+     "r": "You can send receipts and documents to store them. Per-customer photo folders aren't available yet."
+    },
+    {
+     "p": "Does it bill the insurance company?",
+     "r": "No. It helps you log what's pending and reminds you; you do the billing."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Just message the first thing you want noted on WhatsApp, no install needed."
+    }
+   ],
+   "cta": "Sort out my body shop"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Cobrás una parte al dejar el auto y el resto al entregar, y después cuesta saber cuál falta."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Armá el presupuesto de la puerta y el guardabarros de Nora."
+    }
+   },
+   {
+    "texto": "Anotá la parte pendiente y marcala cuando pague.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el saldo de Nora como pendiente al retirar el auto? Respondé sí."
+    }
+   },
+   {
+    "texto": "Poné en tu agenda la fecha en que dijiste que estaba listo.",
+    "ejemplo": {
+     "persona": "Agendá entregar el auto de Hugo el viernes a las 5 de la tarde."
+    }
+   },
+   {
+    "texto": "Mandá por WhatsApp la póliza o la autorización y queda guardada."
+   },
+   {
+    "texto": "Sacá foto al comprobante y el gasto queda con su categoría."
+   },
+   {
+    "texto": "Guardá a quién le pintaste para volver a encontrarlo.",
+    "ejemplo": {
+     "persona": "Guardá a Carla, del auto gris rayado en la puerta."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "Podés mandar comprobantes y documentos para guardarlos. Fotos ordenadas por cada cliente todavía no hay."
+   },
+   {
+    "r": "Te ayuda a anotar lo pendiente y avisarte. El cobro y el reclamo los hacés vos."
+   },
+   {}
+  ]
+ }
+}

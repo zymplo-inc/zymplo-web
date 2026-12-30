@@ -1,0 +1,466 @@
+{
+ "id": "consultoria",
+ "textos": {
+  "es": {
+   "persona": "consultor",
+   "titulo": "Entregas, reuniones y honorarios sin cabos sueltos",
+   "bajada": "Anota lo que prometiste a cada cliente y lo que te deben desde WhatsApp, apenas sales de la reunión.",
+   "dolores": [
+    {
+     "titulo": "El compromiso dicho al pasar",
+     "texto": "«Te mando el informe el lunes», dijiste en la reunión, y no quedó en ningún lado."
+    },
+    {
+     "titulo": "Honorarios que se estiran",
+     "texto": "Entregaste el diagnóstico y el pago sigue «en el área de finanzas»."
+    },
+    {
+     "titulo": "Propuestas sin seguimiento",
+     "texto": "Enviaste varias y ya no sabes a quién tocaba volver a escribirle."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Cada entregable con fecha",
+     "texto": "Dicta lo comprometido al salir de la reunión y recibe el aviso antes del plazo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota informe de procesos para Ricardo el lunes",
+      "zymplo": "Anotado para el lunes. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "El recorrido de cada cuenta",
+     "texto": "Antes de la próxima charla, mira lo cobrado y lo registrado de ese cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué hay registrado de Ricardo?",
+      "zymplo": "Te muestro lo cobrado y lo que anotaste."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "La factura de tus honorarios",
+     "texto": "Prepara y emite tu factura o nota electrónica donde ya está habilitada, según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara la factura de la asesoría de Mariana",
+      "zymplo": "Si en tu país ya está habilitada, la preparo para que la confirmes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Honorarios pendientes a la vista",
+     "texto": "Pregunta quién te debe y qué está vencido, y marca lo pagado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo vencido?",
+      "zymplo": "Figura vencido el pago de Mariana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Sesiones sin superposición a ciegas",
+     "texto": "Anota reuniones con texto o audio y pregunta qué tienes esta semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota sesión con Fernando el miércoles a las once",
+      "zymplo": "Anotada para el miércoles a las once. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Cómo va tu práctica",
+     "texto": "Resumen de ingresos y gastos registrados, con informes y exportación desde la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró y salió este mes?",
+      "zymplo": "Te paso el resumen de lo registrado este mes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propuestas en PDF, en camino",
+     "texto": "Estamos preparando propuestas en PDF para enviar. Todavía no está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma la propuesta para Fernando en PDF",
+      "zymplo": "Eso está en camino. Por ahora puedo anotarte la tarea."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Firma del contrato, en camino",
+     "texto": "Estamos preparando la firma de contratos desde el chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Envía el contrato a firmar",
+      "zymplo": "Eso está en camino. Por ahora puedo recordarte hacerle seguimiento."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Abonos mensuales",
+     "texto": "En camino: cobros que se repiten para clientes con abono fijo."
+    },
+    {
+     "titulo": "Libros y cuentas",
+     "texto": "En camino: llevar un detalle contable más completo para tu contador."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Cuenta las horas trabajadas por proyecto?",
+     "r": "No. Hoy anotas tareas, reuniones y cobros."
+    },
+    {
+     "p": "¿Puedo cobrar un abono cada mes solo?",
+     "r": "Solo no. Puedes ponerte un aviso mensual y generar tú el cobro."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribes por WhatsApp y dictas los compromisos abiertos con cada cliente."
+    }
+   ],
+   "cta": "Anota tu próximo entregable"
+  },
+  "pt": {
+   "persona": "consultor",
+   "titulo": "Entregas, reuniões e honorários sem ponta solta",
+   "bajada": "Anote o que prometeu a cada cliente e o que te devem pelo WhatsApp, assim que sair da reunião.",
+   "dolores": [
+    {
+     "titulo": "A promessa dita no corredor",
+     "texto": "«Mando o relatório segunda», você disse na reunião, e não ficou em lugar nenhum."
+    },
+    {
+     "titulo": "Honorário que se arrasta",
+     "texto": "Entregou o diagnóstico e o pagamento segue «no financeiro»."
+    },
+    {
+     "titulo": "Proposta sem retorno",
+     "texto": "Mandou várias e já não sabe para quem precisava escrever de novo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Cada entrega com data",
+     "texto": "Dite o que combinou ao sair da reunião e receba o aviso antes do prazo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota relatório de processos para o Ricardo segunda",
+      "zymplo": "Anotado para segunda. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O caminho de cada conta",
+     "texto": "Antes da próxima conversa, veja o que foi cobrado e registrado daquele cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tem registrado do Ricardo?",
+      "zymplo": "Mostro o que foi cobrado e o que você anotou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "A nota dos honorários",
+     "texto": "Prepare e emita sua nota fiscal onde já está habilitada, conforme seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara a nota da assessoria da Mariana",
+      "zymplo": "Se já está habilitada no seu país, preparo para você confirmar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Honorários pendentes à vista",
+     "texto": "Pergunte quem te deve e o que venceu, e marque o pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que está vencido?",
+      "zymplo": "Aparece vencido o pagamento da Mariana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Sessões bem anotadas",
+     "texto": "Anote reuniões por texto ou áudio e pergunte o que tem na semana.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota sessão com o Fernando quarta às onze",
+      "zymplo": "Anotada para quarta às onze. Te aviso antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Como vai sua consultoria",
+     "texto": "Resumo de entradas e gastos registrados, com relatórios e exportação pelo app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou e saiu neste mês?",
+      "zymplo": "Passo o resumo do que está registrado no mês."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Propostas em PDF, a caminho",
+     "texto": "Estamos preparando propostas em PDF para enviar. Ainda não está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a proposta do Fernando em PDF",
+      "zymplo": "Isso está a caminho. Por enquanto posso anotar a tarefa."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Assinatura do contrato, a caminho",
+     "texto": "Estamos preparando a assinatura de contratos pelo chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Manda o contrato para assinar",
+      "zymplo": "Isso está a caminho. Por ora posso te lembrar de acompanhar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Mensalidades",
+     "texto": "A caminho: cobranças que se repetem para clientes com contrato mensal."
+    },
+    {
+     "titulo": "Livros e contas",
+     "texto": "A caminho: um detalhe contábil mais completo para seu contador."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Conta as horas trabalhadas por projeto?",
+     "r": "Não. Hoje você anota tarefas, reuniões e valores."
+    },
+    {
+     "p": "Dá para cobrar mensalidade no automático?",
+     "r": "No automático não. Você pode criar um aviso mensal e gerar a cobrança."
+    },
+    {
+     "p": "Como eu começo?",
+     "r": "Escreva pelo WhatsApp e dite os compromissos abertos com cada cliente."
+    }
+   ],
+   "cta": "Anote sua próxima entrega"
+  },
+  "en": {
+   "persona": "consultant",
+   "titulo": "Deliverables, meetings and fees with no loose ends",
+   "bajada": "Note what you promised each client and what you are owed on WhatsApp, as soon as you leave the meeting.",
+   "dolores": [
+    {
+     "titulo": "The promise made in passing",
+     "texto": "You said the report would go Monday, and it was written down nowhere."
+    },
+    {
+     "titulo": "Fees that drag on",
+     "texto": "You delivered the assessment and payment is still with their finance team."
+    },
+    {
+     "titulo": "Proposals left hanging",
+     "texto": "You sent several and no longer know who was due a follow up."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "tareas",
+     "titulo": "Every deliverable dated",
+     "texto": "Dictate what you committed to after the meeting and get an alert before the deadline.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note process report for Ricardo on Monday",
+      "zymplo": "Noted for Monday. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "The story of each account",
+     "texto": "Before the next talk, see what that client was charged and what you recorded.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is on file for Ricardo?",
+      "zymplo": "Here are the charges and your notes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "The invoice for your fees",
+     "texto": "Prepare and issue your e-invoice where already enabled, depending on your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepare the invoice for Mariana's advisory",
+      "zymplo": "If it is enabled in your country, I will prepare it for you to confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Pending fees in sight",
+     "texto": "Ask who owes you and what is overdue, and mark what is paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What is overdue?",
+      "zymplo": "Mariana's payment shows as overdue."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Sessions written down",
+     "texto": "Note meetings by text or voice and ask what you have this week.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note a session with Fernando Wednesday at eleven",
+      "zymplo": "Noted for Wednesday at eleven. I will alert you before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "How your practice is doing",
+     "texto": "Summary of recorded income and expenses, with reports and export from the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much came in and went out this month?",
+      "zymplo": "Here is the summary of what is recorded this month."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "PDF proposals, on the way",
+     "texto": "We are preparing PDF proposals to send. Not available yet.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build Fernando's proposal as a PDF",
+      "zymplo": "That is on the way. For now I can note the task."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "firma_contratos",
+     "titulo": "Contract signing, on the way",
+     "texto": "We are preparing contract signing from the chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send the contract for signature",
+      "zymplo": "That is on the way. For now I can remind you to follow up."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Monthly retainers",
+     "texto": "On the way: repeating charges for clients on a retainer."
+    },
+    {
+     "titulo": "Books and accounts",
+     "texto": "On the way: fuller accounting detail for your accountant."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track hours per project?",
+     "r": "No. Today you note tasks, meetings and money."
+    },
+    {
+     "p": "Can it bill a retainer automatically?",
+     "r": "Not automatically. You can set a monthly alert and create the request yourself."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Write on WhatsApp and dictate your open commitments with each client."
+    }
+   ],
+   "cta": "Note your next deliverable"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá lo que prometiste a cada cliente y lo que te deben desde WhatsApp, apenas salís de la reunión.",
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Enviaste varias y ya no sabés a quién tocaba volver a escribirle."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Dictá lo comprometido al salir de la reunión y recibí el aviso antes del plazo.",
+    "ejemplo": {
+     "persona": "Anotá informe de procesos para Ricardo el lunes"
+    }
+   },
+   {
+    "texto": "Antes de la próxima charla, mirá lo cobrado y lo registrado de ese cliente."
+   },
+   {
+    "texto": "Prepará y emití tu factura o nota electrónica donde ya está habilitada, según tu país.",
+    "ejemplo": {
+     "persona": "Prepará la factura de la asesoría de Mariana"
+    }
+   },
+   {
+    "texto": "Preguntá quién te debe y qué está vencido, y marcá lo pagado."
+   },
+   {
+    "texto": "Anotá reuniones con texto o audio y preguntá qué tenés esta semana.",
+    "ejemplo": {
+     "persona": "Anotá sesión con Fernando el miércoles a las once"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Armá la propuesta para Fernando en PDF"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Enviá el contrato a firmar"
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Hoy anotás tareas, reuniones y cobros."
+   },
+   {
+    "r": "Solo no. Podés ponerte un aviso mensual y generar vos el cobro."
+   },
+   {
+    "r": "Escribís por WhatsApp y dictás los compromisos abiertos con cada cliente."
+   }
+  ],
+  "cta": "Anotá tu próximo entregable"
+ }
+}

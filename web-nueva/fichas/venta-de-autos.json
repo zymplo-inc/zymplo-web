@@ -1,0 +1,412 @@
+{
+ "id": "venta-de-autos",
+ "textos": {
+  "es": {
+   "persona": "vendedor de autos",
+   "titulo": "Que ningún interesado en un auto se te enfríe",
+   "bajada": "Para quienes venden usados: anota quién preguntó, agenda las pruebas de manejo y guarda los papeles de cada operación.",
+   "dolores": [
+    {
+     "titulo": "Consultas que se pierden",
+     "texto": "Preguntan por la camioneta y a la semana no sabes quién era."
+    },
+    {
+     "titulo": "Pruebas superpuestas",
+     "texto": "Dos interesados quieren ver el mismo auto a la misma hora."
+    },
+    {
+     "titulo": "Papeles dispersos",
+     "texto": "Título, verificación y contratos repartidos entre carpetas y chats."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Cada interesado con su origen",
+     "texto": "Anota quién preguntó y si llegó por un aviso, una red o un conocido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Gustavo, quiere la camioneta blanca, vino por el aviso online.",
+      "zymplo": "Gustavo quedó como interesado, origen aviso online."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Pruebas de manejo",
+     "texto": "Agenda visitas y cámbialas sin enredos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda el sábado a las 11 la prueba de manejo de Gustavo.",
+      "zymplo": "Sábado a las 11, prueba con Gustavo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Compradores anteriores",
+     "texto": "Guarda a quienes ya te compraron.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Verónica, se llevó el sedán gris.",
+      "zymplo": "Verónica ya está en tu lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papeles de cada operación",
+     "texto": "Manda por WhatsApp copias de título, transferencia o contrato.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando la transferencia de Verónica.",
+      "zymplo": "Documento guardado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gastos de preparación",
+     "texto": "Anota lavado, arreglos y trámites para saber qué dejó el mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gasté en pulido y gestoría de la camioneta.",
+      "zymplo": "Gastos anotados en preparación de vehículos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Tu vidriera online, en camino",
+     "texto": "Pronto vas a poder mostrar los autos disponibles en una página.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Publica la camioneta blanca en mi catálogo.",
+      "zymplo": "Todavía no puedo publicar: está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Autos en playa",
+     "texto": "En camino: ver qué unidades tienes disponibles."
+    },
+    {
+     "titulo": "Cuentas del mes",
+     "texto": "En camino: el mes listo para el contador."
+    },
+    {
+     "titulo": "Respuestas automáticas",
+     "texto": "En camino: contestar las primeras consultas por ti."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo publica mis autos en portales?",
+     "r": "No. Hoy te ayuda a no perder interesados y a ordenar tu agenda y papeles."
+    },
+    {
+     "p": "¿Firma contratos?",
+     "r": "No. Puedes guardar el contrato firmado; la firma la haces por fuera."
+    },
+    {
+     "p": "¿Los interesados reciben mensajes automáticos?",
+     "r": "No, los recordatorios son para ti y tú decides qué decirles."
+    }
+   ],
+   "cta": "Anotar mis interesados"
+  },
+  "pt": {
+   "persona": "revendedor de carros",
+   "titulo": "Nenhum interessado no carro esfriando sem retorno",
+   "bajada": "Para quem revende usado: anote quem perguntou, marque o test-drive e guarde os papéis de cada negócio.",
+   "dolores": [
+    {
+     "titulo": "Contato perdido",
+     "texto": "Perguntam da picape e uma semana depois você não sabe quem era."
+    },
+    {
+     "titulo": "Test-drive em cima do outro",
+     "texto": "Dois interessados querem ver o mesmo carro na mesma hora."
+    },
+    {
+     "titulo": "Papel espalhado",
+     "texto": "Documento, laudo e contrato entre pasta e conversa."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Cada interessado com a origem",
+     "texto": "Anote quem perguntou e se veio de anúncio, rede ou indicação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o Gustavo, quer a picape branca, veio pelo anúncio.",
+      "zymplo": "Gustavo salvo como interessado, origem anúncio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Test-drive",
+     "texto": "Marque visitas e remarque sem confusão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca sábado às 11 o test-drive do Gustavo.",
+      "zymplo": "Sábado às 11, test-drive com o Gustavo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Quem já comprou",
+     "texto": "Guarde quem já fechou com você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloca a Verônica, levou o sedã cinza.",
+      "zymplo": "A Verônica já está na lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Papéis de cada venda",
+     "texto": "Mande pelo WhatsApp cópias de documento, transferência ou contrato.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segue a transferência da Verônica.",
+      "zymplo": "Documento guardado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gasto pra preparar o carro",
+     "texto": "Anote polimento, conserto e despachante e veja o que o mês deixou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gastei com polimento e despachante da picape.",
+      "zymplo": "Gastos anotados em preparação de veículos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Sua vitrine online, em breve",
+     "texto": "Em breve você vai mostrar os carros disponíveis numa página.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Publica a picape branca no meu catálogo.",
+      "zymplo": "Ainda não consigo publicar: está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Carros no pátio",
+     "texto": "Em breve: ver quais unidades você tem."
+    },
+    {
+     "titulo": "Contas do mês",
+     "texto": "Em breve: o mês pronto pro contador."
+    },
+    {
+     "titulo": "Respostas automáticas",
+     "texto": "Em breve: responder as primeiras perguntas por você."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo anuncia meu carro em portais?",
+     "r": "Não. Hoje ele ajuda a não perder interessado e organiza agenda e papéis."
+    },
+    {
+     "p": "Ele assina contrato?",
+     "r": "Não. Você guarda o contrato assinado; a assinatura é por fora."
+    },
+    {
+     "p": "O interessado recebe mensagem automática?",
+     "r": "Não, os lembretes são pra você e você decide o que falar."
+    }
+   ],
+   "cta": "Anotar meus interessados"
+  },
+  "en": {
+   "persona": "used car dealer",
+   "titulo": "No car buyer goes cold without a follow-up",
+   "bajada": "For used car sellers: note who asked, book test drives and keep each deal's paperwork.",
+   "dolores": [
+    {
+     "titulo": "Lost inquiries",
+     "texto": "Someone asks about the pickup and a week later you can't tell who."
+    },
+    {
+     "titulo": "Overlapping test drives",
+     "texto": "Two buyers want the same car at the same hour."
+    },
+    {
+     "titulo": "Scattered papers",
+     "texto": "Title, inspection and contracts split between folders and chats."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Every buyer with their source",
+     "texto": "Note who asked and whether it was an ad, social or a referral.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note Gus, wants the white pickup, came from the online ad.",
+      "zymplo": "Gus saved as a lead, source online ad."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Test drives",
+     "texto": "Book visits and reschedule without tangles.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book Gus's test drive Saturday at 11.",
+      "zymplo": "Saturday at 11, test drive with Gus."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Past buyers",
+     "texto": "Keep the people who already bought from you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Veronica, took the grey sedan.",
+      "zymplo": "Veronica is on your list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Deal paperwork",
+     "texto": "Send copies of title, transfer or contract on WhatsApp.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Here's Veronica's transfer form.",
+      "zymplo": "Document saved."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Prep costs",
+     "texto": "Log detailing, repairs and paperwork fees to see what the month left.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Spent on polishing and registration for the pickup.",
+      "zymplo": "Expenses logged under vehicle prep."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "catalogo_web",
+     "titulo": "Online showroom, coming soon",
+     "texto": "Soon you'll show available cars on a page.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Publish the white pickup in my catalog.",
+      "zymplo": "I can't publish yet: it's on the way."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cars on the lot",
+     "texto": "Coming soon: see which units you have."
+    },
+    {
+     "titulo": "Monthly books",
+     "texto": "Coming soon: your month ready for the accountant."
+    },
+    {
+     "titulo": "Automatic replies",
+     "texto": "Coming soon: answer first questions for you."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo list my cars on marketplaces?",
+     "r": "No. Today it helps you keep leads, calendar and paperwork in order."
+    },
+    {
+     "p": "Does it sign contracts?",
+     "r": "No. You can store the signed contract; signing happens elsewhere."
+    },
+    {
+     "p": "Do buyers get automatic messages?",
+     "r": "No, reminders are for you and you decide what to say."
+    }
+   ],
+   "cta": "Note my buyers"
+  }
+ },
+ "voseo": {
+  "bajada": "Para quienes venden usados: anotá quién preguntó, agendá las pruebas de manejo y guardá los papeles de cada operación.",
+  "dolores": [
+   {
+    "texto": "Preguntan por la camioneta y a la semana no sabés quién era."
+   },
+   {},
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Anotá quién preguntó y si llegó por un aviso, una red o un conocido.",
+    "ejemplo": {
+     "persona": "Anotá a Gustavo, quiere la camioneta blanca, vino por el aviso online."
+    }
+   },
+   {
+    "texto": "Agendá visitas y cambialas sin enredos.",
+    "ejemplo": {
+     "persona": "Agendá el sábado a las 11 la prueba de manejo de Gustavo."
+    }
+   },
+   {
+    "texto": "Guardá a quienes ya te compraron.",
+    "ejemplo": {
+     "persona": "Agregá a Verónica, se llevó el sedán gris."
+    }
+   },
+   {
+    "texto": "Mandá por WhatsApp copias de título, transferencia o contrato."
+   },
+   {
+    "texto": "Anotá lavado, arreglos y trámites para saber qué dejó el mes."
+   },
+   {
+    "ejemplo": {
+     "persona": "Publicá la camioneta blanca en mi catálogo."
+    }
+   }
+  ],
+  "viene": [
+   {
+    "texto": "En camino: ver qué unidades tenés disponibles."
+   },
+   {},
+   {
+    "texto": "En camino: contestar las primeras consultas por vos."
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Podés guardar el contrato firmado; la firma la hacés por fuera."
+   },
+   {
+    "r": "No, los recordatorios son para vos y vos decidís qué decirles."
+   }
+  ]
+ }
+}

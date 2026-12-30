@@ -1,0 +1,423 @@
+{
+ "id": "entrenamiento-personal",
+ "textos": {
+  "es": {
+   "persona": "entrenador o entrenadora personal",
+   "titulo": "Entrena más y persigue menos pagos y horarios",
+   "bajada": "Para quien entrena alumnos en gimnasio, parque o casa: cada sesión, avance y cobro queda anotado mientras se guarda el equipo.",
+   "dolores": [
+    {
+     "titulo": "Cancelaciones de último momento",
+     "texto": "El alumno avisa tarde, el hueco se pierde y después nadie recuerda si se reponía."
+    },
+    {
+     "titulo": "El avance en papelitos",
+     "texto": "Cargas, dolores y objetivos quedan en notas sueltas y la próxima rutina parte de la memoria."
+    },
+    {
+     "titulo": "El mes que no cierra",
+     "texto": "Unos pagan por sesión, otros por mes, y descubres tarde quién sigue entrenando sin pagar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "El avance de cada alumno",
+     "texto": "Cargas, molestias y metas guardadas para armar la sesión siguiente con datos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota de Rodrigo: subió la carga en sentadilla y le molestó el hombro.",
+      "zymplo": "Guardado en su historial. Antes de la próxima te lo muestro si me lo pides."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Sesiones en tu agenda",
+     "texto": "Horarios fijos y cambios anotados con la voz, entre serie y serie.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pasa a Daniela del miércoles al viernes a las siete.",
+      "zymplo": "Cambiado: Daniela, viernes a las siete."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobro por enlace",
+     "texto": "Según el país y la cuenta conectada, envías un enlace y luego queda marcado como pagado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Prepara el enlace del plan de Daniela.",
+      "zymplo": "Con tu cuenta conectada te lo preparo para que lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Alumnos y sus condiciones",
+     "texto": "Contacto, objetivo y lo que hay que cuidar, a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tenía que cuidar con Marta?",
+      "zymplo": "Marta: cuidar la rodilla izquierda y evitar saltos, según tu nota."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quién quiere empezar",
+     "texto": "Los que preguntan por el parque o las redes no se quedan sin respuesta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Un muchacho preguntó por entrenar en el parque, vino por Instagram.",
+      "zymplo": "Sumado a interesados, origen Instagram. ¿Te recuerdo escribirle mañana?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensualidad recurrente",
+     "texto": "En camino: el plan de cada mes generado sin armarlo de nuevo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra el plan de Rodrigo cada mes.",
+      "zymplo": "El cobro automático está en camino. Hoy te aviso en la fecha."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Respuestas a nuevos contactos",
+     "texto": "En camino: un asistente que toma los datos de quien pregunta mientras entrenas.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Contesta tú cuando estoy en una sesión.",
+      "zymplo": "El asistente para atender a tus contactos está en camino. Por ahora guardo tus interesados."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Rutinas para cada alumno",
+     "texto": "En camino: fichas de ejercicios ordenadas por persona."
+    },
+    {
+     "titulo": "Horarios que el alumno elige",
+     "texto": "En camino: que cada alumno reserve su sesión."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Arma rutinas de entrenamiento?",
+     "r": "No. Guarda tus notas de cada alumno; las fichas de rutina están en camino."
+    },
+    {
+     "p": "¿El alumno necesita una app?",
+     "r": "No. Tú llevas los registros y le mandas por WhatsApp lo que quieras."
+    },
+    {
+     "p": "¿Sirve si cobro por paquete de sesiones?",
+     "r": "Puedes anotar cada pago y lo pendiente por alumno. El descuento automático de sesiones no está."
+    }
+   ],
+   "cta": "Quiero entrenar sin perseguir cuentas"
+  },
+  "pt": {
+   "persona": "personal trainer",
+   "titulo": "Treine mais e corra menos atrás de pagamento e horário",
+   "bajada": "Pra quem atende aluno na academia, no parque ou em casa: sessão, evolução e cobrança anotadas enquanto você guarda o material.",
+   "dolores": [
+    {
+     "titulo": "Cancelamento em cima da hora",
+     "texto": "O aluno avisa tarde, o horário se perde e depois ninguém lembra se ia repor."
+    },
+    {
+     "titulo": "Evolução em papelzinho",
+     "texto": "Carga, dor e objetivo ficam em notas soltas e o próximo treino sai de memória."
+    },
+    {
+     "titulo": "Mês que não fecha",
+     "texto": "Uns pagam por sessão, outros por mês, e você descobre tarde quem treina sem pagar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "A evolução de cada aluno",
+     "texto": "Carga, incômodo e meta guardados pra montar o próximo treino com informação.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota do Rodrigo: subiu a carga no agachamento e sentiu o ombro.",
+      "zymplo": "Guardei no histórico dele. Antes da próxima, é só pedir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Sessões na sua agenda",
+     "texto": "Horários fixos e trocas anotadas pela voz, entre uma série e outra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Passa a Daniela de quarta pra sexta às sete.",
+      "zymplo": "Trocado: Daniela, sexta às sete."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrança por link",
+     "texto": "Conforme o país e a conta conectada, você manda um link e depois fica marcado como pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o link do plano da Daniela.",
+      "zymplo": "Com sua conta conectada, preparo pra você enviar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Alunos e cuidados",
+     "texto": "Contato, objetivo e o que precisa de atenção, sempre à mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que eu tinha que cuidar na Marta?",
+      "zymplo": "Marta: cuidar do joelho esquerdo e evitar salto, pela sua anotação."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Quem quer começar",
+     "texto": "Quem pergunta no parque ou nas redes não fica sem retorno.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Um rapaz perguntou sobre treino no parque, veio do Instagram.",
+      "zymplo": "Entrou nos interessados, origem Instagram. Te lembro de chamar amanhã?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade recorrente",
+     "texto": "Em breve: o plano do mês gerado sem montar de novo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobra o plano do Rodrigo todo mês.",
+      "zymplo": "A cobrança automática está a caminho. Hoje eu te aviso na data."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Resposta a novos contatos",
+     "texto": "Em breve: um assistente que pega os dados de quem pergunta enquanto você treina.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Responde por mim quando eu estiver em aula.",
+      "zymplo": "O assistente pra atender seus contatos está a caminho. Por enquanto guardo seus interessados."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ficha de treino por aluno",
+     "texto": "Em breve: exercícios organizados por pessoa."
+    },
+    {
+     "titulo": "Aluno escolhe o horário",
+     "texto": "Em breve: cada aluno reserva o próprio treino."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele monta treino?",
+     "r": "Não. Guarda suas anotações de cada aluno; a ficha de treino está a caminho."
+    },
+    {
+     "p": "O aluno precisa de app?",
+     "r": "Não. Você cuida dos registros e manda no WhatsApp o que quiser."
+    },
+    {
+     "p": "Serve pra quem vende pacote de sessões?",
+     "r": "Dá pra anotar cada pagamento e o que falta por aluno. A baixa automática de sessões não existe."
+    }
+   ],
+   "cta": "Quero treinar sem caçar conta"
+  },
+  "en": {
+   "persona": "personal trainer",
+   "titulo": "Coach more and chase fewer payments and time slots",
+   "bajada": "For trainers in gyms, parks or homes: sessions, progress and payments noted while you pack up the kit.",
+   "dolores": [
+    {
+     "titulo": "Late cancellations",
+     "texto": "A client cancels late, the slot is lost and later nobody recalls if it was to be made up."
+    },
+    {
+     "titulo": "Progress on scraps",
+     "texto": "Loads, aches and goals sit in loose notes, so the next workout starts from memory."
+    },
+    {
+     "titulo": "A month that does not add up",
+     "texto": "Some pay per session, others monthly, and you find out late who trains without paying."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each client's progress",
+     "texto": "Loads, niggles and goals saved so the next session is built on facts.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note for Rodrigo: heavier squat, shoulder bothered him.",
+      "zymplo": "Saved to his history. Ask me before the next one and I'll show it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Sessions in your calendar",
+     "texto": "Fixed slots and swaps noted by voice between sets.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Move Daniela from Wednesday to Friday at seven.",
+      "zymplo": "Moved: Daniela, Friday at seven."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Payment link",
+     "texto": "Depending on country and connected account, send a link and mark it paid after.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the link for Daniela's plan.",
+      "zymplo": "With your account connected, I'll prepare it for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Clients and cautions",
+     "texto": "Contact, goal and what needs care, always at hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I need to watch with Martha?",
+      "zymplo": "Martha: protect the left knee and avoid jumps, per your note."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "captacion_leads",
+     "titulo": "People wanting to start",
+     "texto": "Enquiries from the park or social media do not go unanswered.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A guy asked about park training, he came from Instagram.",
+      "zymplo": "Added to leads, source Instagram. Remind you to message him tomorrow?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Recurring monthly plan",
+     "texto": "Coming: each month's plan created without rebuilding it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Charge Rodrigo's plan every month.",
+      "zymplo": "Automatic charging is coming. Today I alert you on the date."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "chatbot_ia",
+     "titulo": "Replies to new contacts",
+     "texto": "Coming: an assistant that takes details from enquiries while you train.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Answer for me while I'm in a session.",
+      "zymplo": "The assistant for your contacts is coming. For now I keep your leads."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Workout cards per client",
+     "texto": "Coming: exercises arranged person by person."
+    },
+    {
+     "titulo": "Clients book their slot",
+     "texto": "Coming: each client books a session."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it build workouts?",
+     "r": "No. It keeps your notes on each client; workout cards are coming."
+    },
+    {
+     "p": "Does my client need an app?",
+     "r": "No. You keep the records and send on WhatsApp whatever you want."
+    },
+    {
+     "p": "Does it work with session packs?",
+     "r": "You can note each payment and what is pending per client. Automatic session countdown is not there."
+    }
+   ],
+   "cta": "Coach without chasing bills"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {},
+   {
+    "texto": "Unos pagan por sesión, otros por mes, y descubrís tarde quién sigue entrenando sin pagar."
+   }
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "zymplo": "Guardado en su historial. Antes de la próxima te lo muestro si me lo pedís."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Pasá a Daniela del miércoles al viernes a las siete."
+    }
+   },
+   {
+    "texto": "Según el país y la cuenta conectada, enviás un enlace y luego queda marcado como pagado.",
+    "ejemplo": {
+     "persona": "Prepará el enlace del plan de Daniela."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Cobrá el plan de Rodrigo cada mes."
+    }
+   },
+   {
+    "texto": "En camino: un asistente que toma los datos de quien pregunta mientras entrenás.",
+    "ejemplo": {
+     "persona": "Contestá vos cuando estoy en una sesión."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Vos llevás los registros y le mandás por WhatsApp lo que quieras."
+   },
+   {
+    "r": "Podés anotar cada pago y lo pendiente por alumno. El descuento automático de sesiones no está."
+   }
+  ]
+ }
+}

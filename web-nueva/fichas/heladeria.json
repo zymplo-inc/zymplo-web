@@ -1,0 +1,383 @@
+{
+ "id": "heladeria",
+ "textos": {
+  "es": {
+   "persona": "quien tiene una heladería",
+   "titulo": "Que el verano rinda y el invierno no te agarre",
+   "bajada": "Para quien tiene una heladería: saber cuánto dejó cada temporada, pedir a tiempo y cobrar sin enredos.",
+   "dolores": [
+    {
+     "titulo": "La temporada engaña",
+     "texto": "En verano entra mucho y en invierno cuesta saber si guardaste lo suficiente."
+    },
+    {
+     "titulo": "Balde vacío un domingo de calor",
+     "texto": "El sabor más pedido se acaba y el proveedor no entrega hasta el lunes."
+    },
+    {
+     "titulo": "La luz y el freezer",
+     "texto": "Los gastos fijos siguen aunque haya días fríos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Verano contra invierno",
+     "texto": "Entradas y gastos por mes para comparar. Antes de anotar un cobro, Zymplo te pregunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo viene este mes comparado con el anterior?",
+      "zymplo": "Te muestro los ingresos y gastos de los dos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pedir antes de que falte",
+     "texto": "Recordatorios repetidos para pedir bases, cucuruchos o mantener el freezer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame los lunes revisar qué sabores pedir",
+      "zymplo": "Listo, cada lunes te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Bases, leche y conos",
+     "texto": "Cada compra queda como gasto desde una foto o un audio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del comprobante de los cucuruchos",
+      "zymplo": "Registrada como compra de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Tortas heladas con seña",
+     "texto": "Según tu país y la cuenta conectada, cobra por Pix o enlace y compártelo tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el cobro de la torta helada de Belén",
+      "zymplo": "Listo con el importe que me dijiste. Aquí está el enlace."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Informe para decidir",
+     "texto": "Resumen en la app para mirar o pasar a tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Muéstrame el informe de la temporada",
+      "zymplo": "Aquí va el resumen de ingresos y gastos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Envíos de potes",
+     "texto": "En camino: seguir cada reparto hasta la puerta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salió un kilo para la calle del colegio",
+      "zymplo": "En camino: quedaría registrado el envío y si ya llegó."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de sabores",
+     "texto": "En camino: saber cuánto queda de cada balde."
+    },
+    {
+     "titulo": "Cliente del verano",
+     "texto": "En camino: premiar al que vuelve cada semana."
+    },
+    {
+     "titulo": "Caja en el mostrador",
+     "texto": "En camino: cobrar y registrar la venta juntos."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Me avisa cuando se acaba un sabor?",
+     "r": "Todavía no, el stock está en camino. Hoy puedes ponerte un recordatorio para revisarlo."
+    },
+    {
+     "p": "¿Sirve para dos temporadas distintas?",
+     "r": "Sí, ves tus ingresos y gastos mes a mes."
+    },
+    {
+     "p": "¿Hay que instalar algo?",
+     "r": "Se usa por WhatsApp. También hay una app."
+    }
+   ],
+   "cta": "Ordenar mi heladería"
+  },
+  "pt": {
+   "persona": "quem tem uma sorveteria",
+   "titulo": "Que o verão renda e o inverno não te pegue",
+   "bajada": "Pra quem tem sorveteria: saber o que cada temporada deixou, pedir a tempo e receber sem rolo.",
+   "dolores": [
+    {
+     "titulo": "A temporada engana",
+     "texto": "No verão entra muito e no inverno é difícil saber se guardou o bastante."
+    },
+    {
+     "titulo": "Balde vazio no domingo de calor",
+     "texto": "O sabor mais pedido acaba e o fornecedor só entrega na segunda."
+    },
+    {
+     "titulo": "Luz e freezer",
+     "texto": "Os gastos fixos continuam mesmo em dia frio."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Verão contra inverno",
+     "texto": "Entradas e gastos por mês pra comparar. Antes de anotar um recebimento, o Zymplo pergunta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como tá esse mês comparado com o anterior?",
+      "zymplo": "Te mostro entradas e gastos dos dois."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Pedir antes de faltar",
+     "texto": "Lembretes repetidos pra pedir base, casquinha ou cuidar do freezer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra toda segunda de ver que sabores pedir",
+      "zymplo": "Pronto, toda segunda te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Base, leite e casquinha",
+     "texto": "Toda compra vira gasto a partir de uma foto ou áudio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota das casquinhas",
+      "zymplo": "Registrei como compra de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Torta gelada com sinal",
+     "texto": "Conforme seu país e a conta conectada, cobre por Pix ou link e você mesmo manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a cobrança da torta gelada da Bruna",
+      "zymplo": "Pronto, com o valor que você me disse. Segue o link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Relatório pra decidir",
+     "texto": "Resumo no app pra ver ou passar pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me mostra o relatório da temporada",
+      "zymplo": "Aqui vai o resumo de entradas e gastos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Entrega de potes",
+     "texto": "Em breve: acompanhar cada entrega até a porta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Saiu um pote grande pra rua da escola",
+      "zymplo": "Em breve: ficaria registrada a entrega e se já chegou."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque de sabores",
+     "texto": "Em breve: saber quanto resta em cada balde."
+    },
+    {
+     "titulo": "Cliente do verão",
+     "texto": "Em breve: agradar quem volta toda semana."
+    },
+    {
+     "titulo": "Caixa no balcão",
+     "texto": "Em breve: cobrar e registrar a venda junto."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele avisa quando acaba um sabor?",
+     "r": "Ainda não, o estoque está a caminho. Hoje dá pra criar um lembrete pra conferir."
+    },
+    {
+     "p": "Serve pra temporadas diferentes?",
+     "r": "Sim, você vê entradas e gastos mês a mês."
+    },
+    {
+     "p": "Preciso instalar algo?",
+     "r": "Usa pelo WhatsApp. Também existe um app."
+    }
+   ],
+   "cta": "Organizar minha sorveteria"
+  },
+  "en": {
+   "persona": "ice cream shop owner",
+   "titulo": "Make summer pay and winter not catch you out",
+   "bajada": "For ice cream shop owners: know what each season left, order in time and get paid without hassle.",
+   "dolores": [
+    {
+     "titulo": "The season fools you",
+     "texto": "Summer brings plenty and in winter it is hard to know if you saved enough."
+    },
+    {
+     "titulo": "Empty tub on a hot Sunday",
+     "texto": "The top flavor runs out and the supplier only delivers Monday."
+    },
+    {
+     "titulo": "Power and freezers",
+     "texto": "Fixed costs keep coming even on cold days."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "finanzas",
+     "titulo": "Summer against winter",
+     "texto": "Income and expenses by month to compare. Zymplo asks before recording a payment.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How is this month compared with last?",
+      "zymplo": "Here are income and expenses for both."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Order before you run out",
+     "texto": "Repeating reminders to order bases and cones or look after the freezer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Mondays to check which flavors to order",
+      "zymplo": "Done, every Monday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Bases, milk and cones",
+     "texto": "Every purchase becomes an expense by photo or voice.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the cone receipt",
+      "zymplo": "Saved as today's purchase."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Ice cream cakes with a deposit",
+     "texto": "Depending on your country and connected account, request by Pix or link and share it yourself.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up Belle's ice cream cake request",
+      "zymplo": "Ready with the amount you told me. Here is the link."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "A report to decide with",
+     "texto": "Summary in the app to view or pass to your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Show me the season report",
+      "zymplo": "Here is the income and expense summary."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "delivery",
+     "titulo": "Tub deliveries",
+     "texto": "Coming soon: follow each drop-off to the door.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A big tub just left for School Street",
+      "zymplo": "Coming soon: the delivery and arrival would be recorded."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Flavor stock",
+     "texto": "Coming soon: know how much is left in each tub."
+    },
+    {
+     "titulo": "Summer regulars",
+     "texto": "Coming soon: reward those who return weekly."
+    },
+    {
+     "titulo": "Counter checkout",
+     "texto": "Coming soon: charge and record the sale together."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Will it warn me when a flavor runs out?",
+     "r": "Not yet, stock is coming. Today you can set a reminder to check."
+    },
+    {
+     "p": "Does it work across seasons?",
+     "r": "Yes, you see income and expenses month by month."
+    },
+    {
+     "p": "Do I need to install anything?",
+     "r": "You use it on WhatsApp. There is also an app."
+    }
+   ],
+   "cta": "Get my ice cream shop in order"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {
+    "ejemplo": {
+     "persona": "Recordame los lunes revisar qué sabores pedir"
+    }
+   },
+   {},
+   {
+    "texto": "Según tu país y la cuenta conectada, cobrá por Pix o enlace y compartilo vos.",
+    "ejemplo": {
+     "persona": "Armá el cobro de la torta helada de Belén"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame el informe de la temporada"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no, el stock está en camino. Hoy podés ponerte un recordatorio para revisarlo."
+   },
+   {},
+   {}
+  ]
+ }
+}

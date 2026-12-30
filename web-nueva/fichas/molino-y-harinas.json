@@ -1,0 +1,433 @@
+{
+ "id": "molino-y-harinas",
+ "textos": {
+  "es": {
+   "persona": "quien tiene un molino",
+   "titulo": "Tu molino con las cuentas tan claras como la harina",
+   "bajada": "Para molinos chicos: el grano que entra, las bolsas que salen y quién te debe, anotado por WhatsApp entre una molienda y otra.",
+   "dolores": [
+    {
+     "titulo": "El grano entra y los papeles se pierden",
+     "texto": "Trigo y maíz de varios productores, comprobantes con polvo y cuentas que se rehacen de memoria."
+    },
+    {
+     "titulo": "Panaderías que pagan más tarde",
+     "texto": "Entregas bolsas cada semana y las deudas se van acumulando sin que nadie las sume."
+    },
+    {
+     "titulo": "No sabes si el mes rindió",
+     "texto": "Entre luz, fletes, bolsas y repuestos, la ganancia se pierde de vista."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "reportes",
+     "titulo": "El mes en un resumen",
+     "texto": "Ingresos y gastos ordenados, para mirar en la app o pasar a tu contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pásame el resumen del mes",
+      "zymplo": "Aquí va. El grano y la energía fueron tus gastos más fuertes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada panadería con su historia",
+     "texto": "Ficha de cada cliente con sus cobros y trabajos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo de la panadería San José?",
+      "zymplo": "Tienes su contacto, sus cobros y un pendiente de la última entrega."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra de grano anotada",
+     "texto": "Por mensaje o a partir de la foto del comprobante, y queda para consultar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré maíz a don Ismael, va la foto",
+      "zymplo": "Anoto la compra a don Ismael a partir de la foto. ¿Es materia prima?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Deudas a la vista",
+     "texto": "Te dice quién debe y qué está vencido. El reclamo lo haces tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién está atrasado?",
+      "zymplo": "La panadería El Trigal está vencida. La de Rosa todavía está en plazo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas que no se olvidan",
+     "texto": "Agendas entregas y retiros de grano, y Zymplo te lo recuerda a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda para el jueves la entrega a El Trigal",
+      "zymplo": "Agendado para el jueves. Te lo recuerdo a ti antes de salir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "La factura de cada venta",
+     "texto": "Factura o nota en los países donde está disponible.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura para la panadería San José",
+      "zymplo": "La preparo con el importe que me dijiste, donde está disponible. ¿La revisas?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "En camino: stock de grano y harina",
+     "texto": "Vas a poder ver cuánto queda en el depósito preguntando por chat.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuánta harina de maíz queda?",
+      "zymplo": "Cuando llegue el stock, te voy a decir cuántas bolsas quedan y qué conviene moler."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Lotes rastreables",
+     "texto": "En camino: seguir cada lote desde el grano que entró hasta el cliente."
+    },
+    {
+     "titulo": "Órdenes de molienda",
+     "texto": "En camino: anotar qué hay que moler y para quién."
+    },
+    {
+     "titulo": "Mantenimiento del molino",
+     "texto": "En camino: llevar el cuidado de rodillos, motores y correas."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva el stock de grano y harina?",
+     "r": "Todavía no. Está en camino. Hoy te ayuda con compras, cobros, entregas y el resumen del dinero."
+    },
+    {
+     "p": "¿Les avisa a mis clientes que la entrega sale?",
+     "r": "No. El recordatorio es para ti; al cliente le avisas tú."
+    },
+    {
+     "p": "¿Tengo que instalar algo?",
+     "r": "No hace falta. Todo se hace escribiendo o mandando audio por WhatsApp; también hay app."
+    }
+   ],
+   "cta": "Ordenar mi molino"
+  },
+  "pt": {
+   "persona": "quem tem um moinho",
+   "titulo": "Seu moinho com as contas tão claras quanto a farinha",
+   "bajada": "Pra moinhos pequenos: o grão que entra, os sacos que saem e quem te deve, anotado no WhatsApp entre uma moagem e outra.",
+   "dolores": [
+    {
+     "titulo": "O grão chega e o papel some",
+     "texto": "Trigo e milho de vários produtores, comprovante cheio de pó e conta refeita de cabeça."
+    },
+    {
+     "titulo": "Padaria que paga depois",
+     "texto": "Você entrega sacos toda semana e a dívida vai juntando sem ninguém somar."
+    },
+    {
+     "titulo": "Não dá pra saber se o mês rendeu",
+     "texto": "Entre luz, frete, sacaria e peças, o lucro some de vista."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "reportes",
+     "titulo": "O mês num resumo",
+     "texto": "Entradas e gastos organizados, pra ver no app ou passar pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me manda o resumo do mês",
+      "zymplo": "Aqui está. Grão e energia foram seus maiores gastos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Cada padaria com sua história",
+     "texto": "Ficha de cada cliente com recebimentos e trabalhos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tenho da padaria São José?",
+      "zymplo": "Tem o contato, os recebimentos e um valor pendente da última entrega."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Cada compra de grão anotada",
+     "texto": "Por mensagem ou a partir da foto do comprovante, e fica pra consultar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei milho do seu Ismael, vai a foto",
+      "zymplo": "Anoto a compra do seu Ismael a partir da foto. É matéria-prima?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Dívidas à vista",
+     "texto": "Mostra quem deve e o que venceu. Quem cobra é você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem está atrasado?",
+      "zymplo": "A padaria Trigal venceu. A da Rosa ainda está no prazo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Entrega que não escapa",
+     "texto": "Você agenda entregas e retiradas de grão, e o Zymplo lembra você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda pra quinta a entrega na Trigal",
+      "zymplo": "Agendado pra quinta. Lembro você antes de sair."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "A nota de cada venda",
+     "texto": "Nota fiscal nos países onde está disponível.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Nota pra padaria São José",
+      "zymplo": "Preparo com o valor que você disse, onde está disponível. Quer conferir?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Chegando: estoque de grão e farinha",
+     "texto": "Você vai poder ver o que sobra no depósito perguntando no chat.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quanta farinha de milho sobrou?",
+      "zymplo": "Quando o estoque chegar, digo quantos sacos restam e o que vale moer."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Lotes rastreáveis",
+     "texto": "Chegando: acompanhar cada lote do grão que entrou até o cliente."
+    },
+    {
+     "titulo": "Ordens de moagem",
+     "texto": "Chegando: anotar o que moer e pra quem."
+    },
+    {
+     "titulo": "Manutenção do moinho",
+     "texto": "Chegando: cuidar de rolos, motores e correias."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla estoque de grão e farinha?",
+     "r": "Ainda não. Está a caminho. Hoje ajuda com compras, recebimentos, entregas e o resumo do dinheiro."
+    },
+    {
+     "p": "Avisa meus clientes que a entrega saiu?",
+     "r": "Não. O lembrete é pra você; o cliente quem avisa é você."
+    },
+    {
+     "p": "Preciso instalar alguma coisa?",
+     "r": "Não. Dá pra fazer tudo escrevendo ou mandando áudio no WhatsApp, e também tem app."
+    }
+   ],
+   "cta": "Organizar meu moinho"
+  },
+  "en": {
+   "persona": "flour mill owner",
+   "titulo": "Your mill, with accounts as clear as your flour",
+   "bajada": "For small mills: grain coming in, sacks going out and who owes you, logged on WhatsApp between one grind and the next.",
+   "dolores": [
+    {
+     "titulo": "Grain arrives, paperwork vanishes",
+     "texto": "Wheat and corn from several growers, dusty receipts and numbers rebuilt from memory."
+    },
+    {
+     "titulo": "Bakeries that pay later",
+     "texto": "You deliver sacks every week and the debts pile up with nobody adding them."
+    },
+    {
+     "titulo": "No idea if the month paid off",
+     "texto": "Between power, freight, sacks and parts, the profit drops out of sight."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "reportes",
+     "titulo": "Your month in one summary",
+     "texto": "Income and expenses organised, to view in the app or hand to your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Send me this month's summary",
+      "zymplo": "Here it is. Grain and power were your biggest costs."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Every bakery with its history",
+     "texto": "A file for each customer with their payments and jobs.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on San Jose bakery?",
+      "zymplo": "Their contact, their payments and one amount pending from the last delivery."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Every grain purchase logged",
+     "texto": "By message or receipt photo, ready to look up later.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought corn from Ismael, here is the photo",
+      "zymplo": "Logging the purchase from Ismael from the photo. Is it raw material?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Debts in sight",
+     "texto": "Shows who owes and what is overdue. You do the asking.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who is late?",
+      "zymplo": "Trigal bakery is overdue. Rosa's is still within term."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries you will not forget",
+     "texto": "Schedule deliveries and grain pickups, and Zymplo reminds you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule the Trigal delivery for Thursday",
+      "zymplo": "Booked for Thursday. I will remind you before you head out."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "An invoice for each sale",
+     "texto": "Invoice or tax receipt in the countries where it is available.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice for San Jose bakery",
+      "zymplo": "I will prepare it with the amount you told me, where available. Want to check it?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Coming: grain and flour stock",
+     "texto": "You will be able to ask what is left in the storeroom by chat.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How much corn flour is left?",
+      "zymplo": "Once stock arrives, I will tell you how many sacks remain and what to grind."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Traceable batches",
+     "texto": "Coming: follow each batch from incoming grain to customer."
+    },
+    {
+     "titulo": "Milling orders",
+     "texto": "Coming: note what to grind and for whom."
+    },
+    {
+     "titulo": "Mill maintenance",
+     "texto": "Coming: keep track of rollers, motors and belts."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track grain and flour stock?",
+     "r": "Not yet. It is on the way. Today it helps with purchases, payments, deliveries and your money summary."
+    },
+    {
+     "p": "Does it tell customers the delivery left?",
+     "r": "No. The reminder is for you; you let the customer know."
+    },
+    {
+     "p": "Do I need to install anything?",
+     "r": "No. It all works by writing or sending voice notes on WhatsApp, and there is an app too."
+    }
+   ],
+   "cta": "Sort out my mill"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Entregás bolsas cada semana y las deudas se van acumulando sin que nadie las sume."
+   },
+   {
+    "titulo": "No sabés si el mes rindió"
+   }
+  ],
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Pasame el resumen del mes"
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Tenés su contacto, sus cobros y un pendiente de la última entrega."
+    }
+   },
+   {},
+   {
+    "texto": "Te dice quién debe y qué está vencido. El reclamo lo hacés vos."
+   },
+   {
+    "texto": "Agendás entregas y retiros de grano, y Zymplo te lo recuerda a vos.",
+    "ejemplo": {
+     "persona": "Agendá para el jueves la entrega a El Trigal",
+     "zymplo": "Agendado para el jueves. Te lo recuerdo a vos antes de salir."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "La preparo con el importe que me dijiste, donde está disponible. ¿La revisás?"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. El recordatorio es para vos; al cliente le avisás vos."
+   },
+   {}
+  ]
+ }
+}

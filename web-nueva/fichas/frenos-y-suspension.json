@@ -1,0 +1,447 @@
+{
+ "id": "frenos-y-suspension",
+ "textos": {
+  "es": {
+   "persona": "especialista en frenos y suspensión",
+   "titulo": "Pastillas y amortiguadores: que sepas cuándo volver a revisar",
+   "bajada": "Para talleres de frenos y suspensión: cada trabajo registrado, avisos para los controles y lo que falta cobrar sin papeles sueltos.",
+   "dolores": [
+    {
+     "titulo": "Controles olvidados",
+     "texto": "Cambiaste las pastillas y nadie se acordó de llamar para revisar los discos."
+    },
+    {
+     "titulo": "Repuestos en el aire",
+     "texto": "Compras amortiguadores para un auto y después no sabes si los cobraste."
+    },
+    {
+     "titulo": "Garantía sin fecha",
+     "texto": "El cliente dice que suena igual y no hay forma de saber cuándo se hizo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Qué se registró con cada cliente",
+     "texto": "Consulta cobros y compromisos antes de opinar sobre un ruido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué hicimos con Esteban?",
+      "zymplo": "Registrado: cambio de amortiguadores cobrado y un control agendado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Llamar para el control",
+     "texto": "Pide el aviso y decide tú cuándo contactar al cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame en un mes revisar los frenos de Ana.",
+      "zymplo": "Listo, te aviso en un mes para revisar los frenos de Ana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto de frenos, en camino",
+     "texto": "Pronto vas a poder detallar discos, pastillas y mano de obra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma presupuesto de pastillas y discos para Ana.",
+      "zymplo": "Aún no está disponible: pronto lo vas a armar y revisar acá."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos pendientes",
+     "texto": "Anota quién falta pagar y recibe aviso cuando se vence.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Esteban me paga la suspensión el quince.",
+      "zymplo": "¿Anoto el cobro pendiente de Esteban para el quince? Responde sí."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Turnos de elevador",
+     "texto": "Reparte la semana según lo que lleva cada trabajo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda amortiguadores del auto de Tobías el martes a las 8.",
+      "zymplo": "Agendado: martes a las 8, amortiguadores, Tobías."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras para cada trabajo",
+     "texto": "Registra los repuestos cuando los retiras.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré pastillas y líquido de frenos para Ana.",
+      "zymplo": "Compra registrada: pastillas y líquido de frenos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Orden por vehículo, en camino",
+     "texto": "Pronto vas a poder seguir cada etapa del trabajo en una orden.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Abre orden para la camioneta de Tobías.",
+      "zymplo": "Todavía no; cuando llegue, vas a ver ahí etapa y repuestos."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stock de pastillas y discos",
+     "texto": "En camino: saber qué juegos tienes en el taller."
+    },
+    {
+     "titulo": "Números para el contador",
+     "texto": "En camino: el mes ordenado."
+    },
+    {
+     "titulo": "Venta en mostrador",
+     "texto": "En camino: registrar lo que se vende sin instalación."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo le avisa al cliente del control?",
+     "r": "No. Te avisa a ti a la hora que pidas y tú lo contactas."
+    },
+    {
+     "p": "¿Guarda la garantía de cada pieza?",
+     "r": "Puedes anotar un recordatorio con la fecha; no hay control automático de garantías."
+    },
+    {
+     "p": "¿Se puede empezar hoy mismo?",
+     "r": "Sí, escribiendo por WhatsApp; para lo básico no hace falta instalar nada."
+    }
+   ],
+   "cta": "Anotar mis frenos y amortiguadores"
+  },
+  "pt": {
+   "persona": "especialista em freios e suspensão",
+   "titulo": "Pastilha e amortecedor: saiba quando chamar pra revisar",
+   "bajada": "Para oficinas de freio e suspensão: registre cada serviço, lembre das revisões e acompanhe o que falta receber sem papel solto.",
+   "dolores": [
+    {
+     "titulo": "Revisão esquecida",
+     "texto": "Você trocou as pastilhas e ninguém lembrou de chamar pra ver os discos."
+    },
+    {
+     "titulo": "Peça no ar",
+     "texto": "Compra amortecedor pra um carro e depois não sabe se cobrou."
+    },
+    {
+     "titulo": "Garantia sem data",
+     "texto": "O cliente diz que o barulho continua e não dá pra saber quando foi feito."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que foi registrado com cada cliente",
+     "texto": "Veja cobranças e compromissos antes de opinar sobre um barulho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que a gente fez com o Estevão?",
+      "zymplo": "Registrado: troca de amortecedor paga e uma revisão marcada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Ligar pra revisão",
+     "texto": "Peça o aviso e você decide quando falar com o cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra daqui um mês de ver os freios da Ana.",
+      "zymplo": "Pronto, daqui um mês eu te aviso sobre os freios da Ana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento de freio, em breve",
+     "texto": "Em breve você vai detalhar disco, pastilha e mão de obra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta orçamento de pastilha e disco pra Ana.",
+      "zymplo": "Ainda não está disponível: em breve você monta e revisa por aqui."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Saldos em aberto",
+     "texto": "Anote quem falta pagar e receba aviso quando vencer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Estevão paga a suspensão dia quinze.",
+      "zymplo": "Anoto a cobrança do Estevão pro dia quinze? Responde sim."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Horários de elevador",
+     "texto": "Divida a semana conforme o tempo de cada serviço.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca os amortecedores do carro do Tobías terça às 8.",
+      "zymplo": "Marcado: terça às 8, amortecedores, Tobías."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras de cada serviço",
+     "texto": "Registre as peças quando retirar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei pastilha e fluido de freio pra Ana.",
+      "zymplo": "Compra registrada: pastilha e fluido de freio."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordem por veículo, em breve",
+     "texto": "Em breve você vai acompanhar cada etapa numa ordem.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Abre ordem pra caminhonete do Tobías.",
+      "zymplo": "Ainda não; quando chegar, você vai ver a etapa e as peças ali."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Estoque de pastilha e disco",
+     "texto": "Em breve: saber que jogos tem na oficina."
+    },
+    {
+     "titulo": "Números pro contador",
+     "texto": "Em breve: o mês organizado."
+    },
+    {
+     "titulo": "Venda no balcão",
+     "texto": "Em breve: registrar o que sai sem instalação."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo avisa o cliente da revisão?",
+     "r": "Não. Ele avisa você na hora que pedir e você chama o cliente."
+    },
+    {
+     "p": "Ele controla a garantia da peça?",
+     "r": "Você pode anotar um lembrete com a data; controle automático de garantia não tem."
+    },
+    {
+     "p": "Dá pra começar hoje?",
+     "r": "Dá, mandando mensagem no WhatsApp; pro básico não precisa instalar nada."
+    }
+   ],
+   "cta": "Anotar meus freios e suspensão"
+  },
+  "en": {
+   "persona": "brake and suspension specialist",
+   "titulo": "Pads and shocks: know when it's time to check again",
+   "bajada": "For brake and suspension shops: log each job, remember follow-up checks and track unpaid balances without loose paper.",
+   "dolores": [
+    {
+     "titulo": "Forgotten checks",
+     "texto": "You swapped the pads and nobody remembered to call about the rotors."
+    },
+    {
+     "titulo": "Parts in limbo",
+     "texto": "You buy shocks for one car and later can't tell if you charged for them."
+    },
+    {
+     "titulo": "Undated warranty",
+     "texto": "The customer says it still rattles and there's no way to tell when it was done."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What's logged per customer",
+     "texto": "Check charges and appointments before weighing in on a noise.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did we do for Steve?",
+      "zymplo": "Logged: paid shock replacement and a check on the calendar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Call for the check",
+     "texto": "Set the reminder and decide when to reach out.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me in a month to check Ana's brakes.",
+      "zymplo": "Done, I'll remind you in a month about Ana's brakes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Brake quotes, coming soon",
+     "texto": "Soon you'll be able to itemize rotors, pads and labor.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote pads and rotors for Ana.",
+      "zymplo": "Not available yet: soon you'll build and review it here."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Open balances",
+     "texto": "Note who still has to pay and get alerted when it's overdue.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Steve pays for the suspension on the fifteenth.",
+      "zymplo": "Log Steve's payment as due on the fifteenth? Reply yes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Lift slots",
+     "texto": "Spread the week based on how long each job takes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Book Tobías's shocks Tuesday at 8.",
+      "zymplo": "Booked: Tuesday at 8, shocks, Tobías."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Parts per job",
+     "texto": "Log parts as you pick them up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought pads and brake fluid for Ana.",
+      "zymplo": "Purchase logged: pads and brake fluid."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Vehicle work orders, coming soon",
+     "texto": "Soon you'll be able to follow each stage in one order.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Open an order for Tobías's truck.",
+      "zymplo": "Not yet; once it lands, you'll see stage and parts there."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pad and rotor stock",
+     "texto": "Coming soon: know which sets you have in the shop."
+    },
+    {
+     "titulo": "Numbers for your accountant",
+     "texto": "Coming soon: your month organized."
+    },
+    {
+     "titulo": "Counter sales",
+     "texto": "Coming soon: record parts sold without fitting."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo remind the customer?",
+     "r": "No. It reminds you at the time you pick and you contact them."
+    },
+    {
+     "p": "Does it track part warranties?",
+     "r": "You can set a reminder with the date; there's no automatic warranty tracking."
+    },
+    {
+     "p": "Can I start today?",
+     "r": "Yes, by messaging on WhatsApp; no install needed for the basics."
+    }
+   ],
+   "cta": "Log my brake and suspension jobs"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Comprás amortiguadores para un auto y después no sabés si los cobraste."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Consultá cobros y compromisos antes de opinar sobre un ruido."
+   },
+   {
+    "texto": "Pedí el aviso y decidí vos cuándo contactar al cliente.",
+    "ejemplo": {
+     "persona": "Recordame en un mes revisar los frenos de Ana."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá presupuesto de pastillas y discos para Ana."
+    }
+   },
+   {
+    "texto": "Anotá quién falta pagar y recibí aviso cuando se vence.",
+    "ejemplo": {
+     "zymplo": "¿Anoto el cobro pendiente de Esteban para el quince? Respondé sí."
+    }
+   },
+   {
+    "texto": "Repartí la semana según lo que lleva cada trabajo.",
+    "ejemplo": {
+     "persona": "Agendá amortiguadores del auto de Tobías el martes a las 8."
+    }
+   },
+   {
+    "texto": "Registrá los repuestos cuando los retirás."
+   },
+   {
+    "ejemplo": {
+     "persona": "Abrí orden para la camioneta de Tobías."
+    }
+   }
+  ],
+  "viene": [
+   {
+    "texto": "En camino: saber qué juegos tenés en el taller."
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te avisa a vos a la hora que pidas y vos lo contactás."
+   },
+   {
+    "r": "Podés anotar un recordatorio con la fecha; no hay control automático de garantías."
+   },
+   {}
+  ]
+ }
+}

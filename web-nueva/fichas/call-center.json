@@ -1,0 +1,392 @@
+{
+ "id": "call-center",
+ "textos": {
+  "es": {
+   "persona": "supervisor o supervisora de call center",
+   "titulo": "Lo que sigue a cada llamada de tu call center, sin perderse",
+   "bajada": "Para equipos chicos de llamadas: clientes, pendientes y mensajes ordenados hoy; las llamadas dentro de Zymplo vienen en camino.",
+   "dolores": [
+    {
+     "titulo": "Notas en planillas sueltas",
+     "texto": "Cada operador apunta a su manera y el seguimiento depende de quién esté."
+    },
+    {
+     "titulo": "Promesas de devolver la llamada",
+     "texto": "Se dijo que se llamaba a las cuatro y el cliente sigue esperando."
+    },
+    {
+     "titulo": "El cliente vuelve y nadie sabe",
+     "texto": "Llama por segunda vez y hay que preguntarle todo otra vez."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "telefonia",
+     "titulo": "Llamadas del equipo",
+     "texto": "En camino: atender desde el navegador con menú, cola y registro.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "¿Puedo atender las llamadas del equipo desde aquí?",
+      "zymplo": "Las llamadas dentro de Zymplo están en camino. Hoy te ayudo con el seguimiento."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada contacto",
+     "texto": "Datos del cliente y etapa del caso, fáciles de consultar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Rosa Medina, consulta por su servicio.",
+      "zymplo": "Guardada Rosa Medina con su consulta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo que ya se habló por mensaje",
+     "texto": "Quien toma el caso ve la conversación anterior.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Muéstrame lo que escribió Rosa.",
+      "zymplo": "Aquí está la conversación anterior de Rosa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendientes por persona",
+     "texto": "La devolución de llamada o la consulta interna quedan como tarea.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tarea: devolver la llamada a Rosa a las cuatro.",
+      "zymplo": "Tarea creada para las cuatro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Mensajes junto al seguimiento",
+     "texto": "Cuando el cliente escribe por WhatsApp, entra a la bandeja del equipo.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Llegaron mensajes después de la llamada?",
+      "zymplo": "Rosa envió un mensaje con la foto del equipo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Avisos para devolver",
+     "texto": "El recordatorio llega antes de la hora prometida.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Recuérdame llamar a Rosa a las cuatro menos diez.",
+      "zymplo": "Te aviso diez minutos antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Turnos de operadores",
+     "texto": "En camino: horarios y relevos del equipo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién entra mañana temprano?",
+      "zymplo": "El armado de turnos está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Encuesta al colgar",
+     "texto": "En camino: medir cómo quedó quien llamó."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Ya puedo marcar llamadas desde Zymplo?",
+     "r": "Todavía no. La telefonía está en camino; hoy ordenas clientes, mensajes y pendientes."
+    },
+    {
+     "p": "¿Sirve para marcación masiva?",
+     "r": "No es un marcador y no lo prometemos."
+    },
+    {
+     "p": "¿Puedo empezar con pocas personas?",
+     "r": "Sí. Se empieza por el seguimiento y se ve qué necesita tu equipo."
+    }
+   ],
+   "cta": "Ordenar el seguimiento de llamadas"
+  },
+  "pt": {
+   "persona": "supervisor ou supervisora de call center",
+   "titulo": "O que vem depois de cada ligação do call center, sem sumir",
+   "bajada": "Pra equipe pequena de ligações: clientes, pendências e mensagens em ordem hoje; ligar pelo Zymplo está a caminho.",
+   "dolores": [
+    {
+     "titulo": "Anotação em planilha solta",
+     "texto": "Cada operador anota de um jeito e o acompanhamento depende de quem está."
+    },
+    {
+     "titulo": "Promessa de retornar",
+     "texto": "Disseram que ligavam às quatro e o cliente continua esperando."
+    },
+    {
+     "titulo": "O cliente volta e ninguém sabe",
+     "texto": "Liga pela segunda vez e precisa contar tudo de novo."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "telefonia",
+     "titulo": "Ligações da equipe",
+     "texto": "Em breve: atender pelo navegador com menu, fila e registro.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Posso atender as ligações da equipe por aqui?",
+      "zymplo": "Ligação dentro do Zymplo está a caminho. Hoje eu ajudo no acompanhamento."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada contato",
+     "texto": "Dados do cliente e etapa do caso, fáceis de achar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Rosa Medina, dúvida sobre o serviço dela.",
+      "zymplo": "Rosa Medina salva com a consulta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O que já foi dito por mensagem",
+     "texto": "Quem pega o caso vê a conversa anterior.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Me mostra o que a Rosa escreveu.",
+      "zymplo": "Aqui está a conversa anterior da Rosa."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Pendência por pessoa",
+     "texto": "O retorno ou a consulta interna viram tarefa.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Tarefa: retornar pra Rosa às quatro.",
+      "zymplo": "Tarefa criada pras quatro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Mensagens junto do acompanhamento",
+     "texto": "Quando o cliente escreve no WhatsApp, cai na caixa da equipe.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Chegou mensagem depois da ligação?",
+      "zymplo": "A Rosa mandou uma foto do aparelho."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Aviso pra retornar",
+     "texto": "O lembrete chega antes da hora prometida.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Me lembra de ligar pra Rosa às três e cinquenta.",
+      "zymplo": "Te aviso dez minutos antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Escala de operadores",
+     "texto": "Em breve: horários e revezamento da equipe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem entra amanhã cedo?",
+      "zymplo": "A escala está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pesquisa ao desligar",
+     "texto": "Em breve: saber como ficou quem ligou."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Já dá pra ligar pelo Zymplo?",
+     "r": "Ainda não. Telefonia está a caminho; hoje você organiza clientes, mensagens e pendências."
+    },
+    {
+     "p": "Serve pra discagem em massa?",
+     "r": "Não é discador e a gente não promete isso."
+    },
+    {
+     "p": "Posso começar com pouca gente?",
+     "r": "Pode. Começa pelo acompanhamento e vê o que sua equipe precisa."
+    }
+   ],
+   "cta": "Organizar o pós-ligação"
+  },
+  "en": {
+   "persona": "call center supervisor",
+   "titulo": "Whatever follows each call center call, kept in one place",
+   "bajada": "For small call teams: customers, open items and messages in order today; calling inside Zymplo is coming.",
+   "dolores": [
+    {
+     "titulo": "Notes in loose sheets",
+     "texto": "Each operator jots their own way and follow up depends on who is in."
+    },
+    {
+     "titulo": "Callback promises",
+     "texto": "Someone said they would ring at four and the customer is still waiting."
+    },
+    {
+     "titulo": "Repeat callers start over",
+     "texto": "They call a second time and have to be asked everything again."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "telefonia",
+     "titulo": "Team calling",
+     "texto": "Coming: answer in the browser with menu, queue and log.",
+     "herramienta": "ZyCall",
+     "ejemplo": {
+      "persona": "Can I take the team's calls here?",
+      "zymplo": "Calling inside Zymplo is coming. Today I help with the follow up."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A record per contact",
+     "texto": "Customer details and case stage, easy to look up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Rosa Medina, asking about her service.",
+      "zymplo": "Rosa Medina saved with her enquiry."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What was said by message",
+     "texto": "Whoever takes the case sees the earlier chat.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Show me what Rosa wrote.",
+      "zymplo": "Here is Rosa's earlier conversation."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Open items per person",
+     "texto": "Callbacks or internal checks become tasks.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Task: call Rosa back at four.",
+      "zymplo": "Task created for four."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Messages beside follow up",
+     "texto": "When a customer writes on WhatsApp it reaches the team inbox.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Any message after the call?",
+      "zymplo": "Rosa sent a photo of her device."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Callback alerts",
+     "texto": "The reminder arrives before the promised time.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Remind me to ring Rosa ten minutes before four.",
+      "zymplo": "I'll alert you ten minutes early."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Operator rota",
+     "texto": "Coming: team hours and cover.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who starts early tomorrow?",
+      "zymplo": "Rota planning is coming."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Post call survey",
+     "texto": "Coming: find out how callers ended up."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I make calls from Zymplo yet?",
+     "r": "Not yet. Telephony is coming; today you organize customers, messages and open items."
+    },
+    {
+     "p": "Is it for mass dialing?",
+     "r": "It is not a dialer and we do not promise that."
+    },
+    {
+     "p": "Can we start with a few people?",
+     "r": "Yes. Begin with follow up and see what your team needs."
+    }
+   ],
+   "cta": "Organize our call follow up"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {},
+   {
+    "ejemplo": {
+     "persona": "Guardá a Rosa Medina, consulta por su servicio."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Mostrame lo que escribió Rosa."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Recordame llamar a Rosa a las cuatro menos diez."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Todavía no. La telefonía está en camino; hoy ordenás clientes, mensajes y pendientes."
+   },
+   {},
+   {}
+  ]
+ }
+}

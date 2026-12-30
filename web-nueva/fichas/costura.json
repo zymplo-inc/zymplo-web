@@ -1,0 +1,461 @@
+{
+ "id": "costura",
+ "textos": {
+  "es": {
+   "persona": "costurera o costurero",
+   "titulo": "Sabe qué prenda va para cada fecha y quién te debe el arreglo",
+   "bajada": "Para quien arregla y confecciona: pruebas, ruedos, cierres, señas y entregas anotadas por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "La prueba del viernes",
+     "texto": "Vestido de fiesta, uniforme y pantalón para mañana: las fechas se amontonan."
+    },
+    {
+     "titulo": "Medidas en papelitos",
+     "texto": "El papel con la cintura y el largo termina perdido entre los retazos."
+    },
+    {
+     "titulo": "Arreglos chicos que se olvidan de cobrar",
+     "texto": "Un ruedo por acá, un cierre por allá, y quedan sin anotar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Pruebas y entregas",
+     "texto": "Anota la prueba con la prenda y cámbiala si la clienta avisa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota el viernes a las 4 prueba del vestido de Camila",
+      "zymplo": "Anotado: viernes a las 4, prueba del vestido de Camila."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Que no se te venza una entrega",
+     "texto": "Zymplo te avisa a ti antes, para terminar a tiempo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el miércoles terminar el uniforme de Nicolás",
+      "zymplo": "El miércoles te aviso: uniforme de Nicolás."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Cada ruedo cuenta",
+     "texto": "Anota lo que cobraste en el momento y suma el día.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobré el cierre de la chaqueta de Silvia",
+      "zymplo": "Anotado como ingreso: cierre de la chaqueta de Silvia."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Lo que quedó sin pagar",
+     "texto": "El saldo de cada clienta, escrito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Camila se llevó el pantalón y paga el sábado",
+      "zymplo": "¿Anoto que Camila quedó debiendo el pantalón?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tu clientela del barrio",
+     "texto": "Cada clienta en tu lista, sin revisar chats viejos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Silvia, la de las chaquetas",
+      "zymplo": "Silvia quedó en tu lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo registrado de cada clienta",
+     "texto": "Pregunta qué pruebas y cobros tiene anotados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tengo de Camila?",
+      "zymplo": "La prueba del viernes y el pantalón pendiente de pago."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mediciones",
+     "titulo": "Pronto, las medidas de cada clienta",
+     "texto": "Vas a poder guardar cintura, cadera y largo para no medir de nuevo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda las medidas de Camila",
+      "zymplo": "Así se va a ver: medidas de Camila en su ficha."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Pronto, pedidos de confección",
+     "texto": "Vas a poder recibir encargos con la prenda y la tela elegida.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Encargo de tres delantales",
+      "zymplo": "Así se va a ver: encargo de delantales con fecha y tela."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Hilos, cierres y telas",
+     "texto": "Pronto vas a poder ver cuánto te queda de cada insumo."
+    },
+    {
+     "titulo": "Orden por prenda",
+     "texto": "En camino: registrar cada arreglo con su detalle."
+    },
+    {
+     "titulo": "Clientas de siempre",
+     "texto": "Pronto vas a poder agradecer a quien vuelve."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Guarda las medidas?",
+     "r": "La ficha de medidas todavía está en camino."
+    },
+    {
+     "p": "¿Confirma la prueba con la clienta?",
+     "r": "No. El aviso es para ti; tú le escribes."
+    },
+    {
+     "p": "¿Puedo dictar con las manos en la máquina?",
+     "r": "Sí, un audio corto alcanza."
+    }
+   ],
+   "cta": "Ordenar mis costuras por WhatsApp"
+  },
+  "pt": {
+   "persona": "costureira ou costureiro",
+   "titulo": "Saiba qual peça é pra quando e quem ainda deve o conserto",
+   "bajada": "Pra quem faz ajuste e costura sob medida: prova, barra, zíper, sinal e entrega anotados pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Prova de sexta",
+     "texto": "Vestido de festa, uniforme e calça pra amanhã: as datas se amontoam."
+    },
+    {
+     "titulo": "Medida em papelzinho",
+     "texto": "O papel com cintura e comprimento some no meio dos retalhos."
+    },
+    {
+     "titulo": "Conserto pequeno sem cobrar",
+     "texto": "Uma barra ali, um zíper acolá, e fica sem anotar."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Prova e entrega",
+     "texto": "Anote a prova com a peça e mude se a cliente avisar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca sexta às 4 a prova do vestido da Camila",
+      "zymplo": "Marcado: sexta às 4, prova do vestido da Camila."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Entrega que não estoura",
+     "texto": "O Zymplo avisa você antes, pra terminar a tempo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra quarta de terminar o uniforme do Nicolas",
+      "zymplo": "Quarta eu te aviso: uniforme do Nicolas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Cada barra conta",
+     "texto": "Anote na hora o que recebeu e some o dia.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recebi o zíper da jaqueta da Silvana",
+      "zymplo": "Anotado como entrada: zíper da jaqueta da Silvana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "O que ficou fiado",
+     "texto": "O saldo de cada cliente, escrito.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Camila levou a calça e paga sábado",
+      "zymplo": "Anoto que a Camila ficou devendo a calça?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Sua clientela do bairro",
+     "texto": "Cada cliente na sua lista, sem caçar conversa antiga.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Adiciona a Silvana, a das jaquetas",
+      "zymplo": "Silvana está na sua lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O registrado de cada cliente",
+     "texto": "Pergunte as provas e pagamentos anotados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que eu tenho da Camila?",
+      "zymplo": "A prova de sexta e a calça a receber."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mediciones",
+     "titulo": "Em breve, as medidas de cada cliente",
+     "texto": "Você vai poder guardar cintura, quadril e comprimento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda as medidas da Camila",
+      "zymplo": "Vai aparecer assim: medidas da Camila na ficha dela."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Em breve, encomendas de costura",
+     "texto": "Você vai poder receber pedido com a peça e o tecido escolhido.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Encomenda de três aventais",
+      "zymplo": "Vai aparecer assim: encomenda de aventais com data e tecido."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Linha, zíper e tecido",
+     "texto": "Em breve você vai poder ver quanto resta de cada aviamento."
+    },
+    {
+     "titulo": "Ordem por peça",
+     "texto": "Em breve: registrar cada ajuste com detalhe."
+    },
+    {
+     "titulo": "Cliente fiel",
+     "texto": "Em breve você vai poder agradar quem sempre volta."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Guarda as medidas?",
+     "r": "A ficha de medidas ainda está a caminho."
+    },
+    {
+     "p": "Confirma a prova com a cliente?",
+     "r": "Não. O aviso é pra você, e você fala com ela."
+    },
+    {
+     "p": "Posso ditar com a mão na máquina?",
+     "r": "Pode, um áudio curto basta."
+    }
+   ],
+   "cta": "Organizar minhas costuras no zap"
+  },
+  "en": {
+   "persona": "seamstress or tailor",
+   "titulo": "Know which garment is due when and who still owes for the fix",
+   "bajada": "For alterations and made-to-order sewing: fittings, hems, zips, deposits and pickups noted on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Friday's fitting",
+     "texto": "A party dress, a uniform and trousers for tomorrow: the dates pile up."
+    },
+    {
+     "titulo": "Measurements on scraps",
+     "texto": "The note with waist and length vanishes among the offcuts."
+    },
+    {
+     "titulo": "Small jobs left unbilled",
+     "texto": "A hem here, a zip there, and they never get written down."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Fittings and pickups",
+     "texto": "Add the fitting with the garment and move it if the client calls.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Friday at 4, fitting for Camila's dress",
+      "zymplo": "Added: Friday at 4, fitting for Camila's dress."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "No missed deadlines",
+     "texto": "Zymplo reminds you ahead, so you finish in time.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Wednesday to finish Nicholas's uniform",
+      "zymplo": "On Wednesday I'll remind you: Nicholas's uniform."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Every hem counts",
+     "texto": "Note what you're paid on the spot and add up the day.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I got paid for the zip on Sylvia's jacket",
+      "zymplo": "Saved as income: zip on Sylvia's jacket."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "What's still unpaid",
+     "texto": "Each client's balance, written down.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Camila took the trousers and pays Saturday",
+      "zymplo": "Shall I record that Camila owes for the trousers?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your neighborhood clientele",
+     "texto": "Every client on your list, no digging through old chats.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Sylvia, the jackets lady",
+      "zymplo": "Sylvia is on your client list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What's on record per client",
+     "texto": "Ask about saved fittings and payments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What do I have on Camila?",
+      "zymplo": "Friday's fitting and the trousers awaiting payment."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "mediciones",
+     "titulo": "Coming soon, each client's measurements",
+     "texto": "You'll be able to save waist, hips and length.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Camila's measurements",
+      "zymplo": "Here's how it will look: Camila's measurements on her card."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "pedidos_online",
+     "titulo": "Coming soon, sewing orders",
+     "texto": "You'll be able to take orders with the garment and chosen fabric.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Order for three aprons",
+      "zymplo": "Here's how it will look: an apron order with date and fabric."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Thread, zips and fabric",
+     "texto": "Soon you'll be able to see what's left of each notion."
+    },
+    {
+     "titulo": "An order per garment",
+     "texto": "Coming soon: log each alteration with details."
+    },
+    {
+     "titulo": "Loyal clients",
+     "texto": "Soon you'll be able to thank those who keep coming back."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it keep measurements?",
+     "r": "A measurement card is still on the way."
+    },
+    {
+     "p": "Does it confirm the fitting with my client?",
+     "r": "No. The reminder is for you; you message her."
+    },
+    {
+     "p": "Can I dictate with my hands on the machine?",
+     "r": "Yes, a short voice note is enough."
+    }
+   ],
+   "cta": "Organize my sewing on WhatsApp"
+  }
+ },
+ "voseo": {
+  "titulo": "Sabé qué prenda va para cada fecha y quién te debe el arreglo",
+  "resuelve": [
+   {
+    "texto": "Anotá la prueba con la prenda y cambiala si la clienta avisa.",
+    "ejemplo": {
+     "persona": "Anotá el viernes a las 4 prueba del vestido de Camila"
+    }
+   },
+   {
+    "texto": "Zymplo te avisa a vos antes, para terminar a tiempo.",
+    "ejemplo": {
+     "persona": "Recordame el miércoles terminar el uniforme de Nicolás"
+    }
+   },
+   {
+    "texto": "Anotá lo que cobraste en el momento y sumá el día."
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Agregá a Silvia, la de las chaquetas"
+    }
+   },
+   {
+    "texto": "Preguntá qué pruebas y cobros tiene anotados."
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá las medidas de Camila"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. El aviso es para vos; vos le escribís."
+   },
+   {}
+  ]
+ }
+}

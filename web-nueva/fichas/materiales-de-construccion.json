@@ -1,0 +1,427 @@
+{
+ "id": "materiales-de-construccion",
+ "textos": {
+  "es": {
+   "persona": "vendedor de materiales",
+   "titulo": "Que el fiado de cada obra no se pierda en el cuaderno",
+   "bajada": "Anota por WhatsApp lo que te deben albañiles y contratistas, lo que compraste y lo que tienes que entregar.",
+   "dolores": [
+    {
+     "titulo": "Se lleva hoy, paga después",
+     "texto": "El contratista carga cemento y hierro, promete pasar el viernes y la cuenta queda en un papel."
+    },
+    {
+     "titulo": "Entregas por partes",
+     "texto": "El cliente compra todo junto y retira de a poco. Después cuesta recordar qué falta llevarle."
+    },
+    {
+     "titulo": "La lista del albañil",
+     "texto": "Llega una foto con letra apurada, hay que cotizar rápido y el mostrador está lleno."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Cada fiado, con nombre",
+     "texto": "Anota lo que un cliente quedó debiendo apenas sale la carga.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ramón se llevó cemento y cal para la obra, queda debiendo",
+      "zymplo": "¿Qué monto le anoto a Ramón? Antes de guardarlo te lo confirmo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quién te debe y qué venció",
+     "texto": "Pregunta cuánto está pendiente o vencido y marca lo que ya te pagaron.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién me debe y está atrasado?",
+      "zymplo": "Te paso los clientes con saldo vencido y el total pendiente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Las entregas, a la vista",
+     "texto": "Anota el flete con día y hora y recibe el aviso antes. Al cliente no se le envía nada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "El jueves temprano llevar la arena a la obra de Marcelo",
+      "zymplo": "Anotado para el jueves. Te aviso antes de salir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lo que entra al depósito",
+     "texto": "Registra cada compra de material y el combustible del camión.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré ladrillos al horno de Julio",
+      "zymplo": "¿Cuánto fue? Lo registro como compra."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Tu factura desde el chat",
+     "texto": "Prepara y emite tu factura o nota electrónica, donde ya está habilitada según tu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Necesito facturar la venta de hoy a Marta",
+      "zymplo": "Si en tu país ya está habilitado, la preparo contigo antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "De la lista al presupuesto",
+     "texto": "Estamos preparando el presupuesto en PDF a partir de lo que te pide el cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma un presupuesto con esta lista para Pedro",
+      "zymplo": "Eso está en camino. Por ahora puedo anotarte la tarea de cotizarle."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock del corralón",
+     "texto": "Estamos preparando el control de existencias para saber qué queda antes de prometerlo.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuántas bolsas de cemento me quedan?",
+      "zymplo": "El control de stock está en camino. Por ahora puedo registrar tus compras."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Venta en el mostrador",
+     "texto": "En camino: cobrar y registrar la venta mientras cargan el vehículo."
+    },
+    {
+     "titulo": "Reparto por zona",
+     "texto": "En camino: ordenar las entregas del día según dónde queda cada obra."
+    },
+    {
+     "titulo": "Seguimiento del envío",
+     "texto": "En camino: saber qué pedido salió y cuál espera en el depósito."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Puedo llevar la cuenta de cada contratista?",
+     "r": "Puedes guardar al cliente, anotar lo que queda debiendo y ver lo que se le cobró. Planes de cuotas, no."
+    },
+    {
+     "p": "¿Ya controla el stock?",
+     "r": "Todavía no, está en camino. Hoy sí puedes registrar las compras."
+    },
+    {
+     "p": "¿Cómo empiezo?",
+     "r": "Escribe por WhatsApp y anota el primer fiado o la primera entrega."
+    }
+   ],
+   "cta": "Anota el primer fiado por WhatsApp"
+  },
+  "pt": {
+   "persona": "vendedor de material de construção",
+   "titulo": "O fiado de cada obra sem se perder no caderno",
+   "bajada": "Anote pelo WhatsApp o que pedreiros e empreiteiros devem, o que você comprou e o que ainda falta entregar.",
+   "dolores": [
+    {
+     "titulo": "Leva hoje, paga depois",
+     "texto": "O empreiteiro carrega cimento e ferro, promete passar na sexta e a conta fica num papel."
+    },
+    {
+     "titulo": "Entrega em partes",
+     "texto": "O cliente compra tudo junto e retira aos poucos. Depois é difícil lembrar o que falta levar."
+    },
+    {
+     "titulo": "A lista do pedreiro",
+     "texto": "Chega uma foto com letra corrida, tem que orçar rápido e o balcão está cheio."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Cada fiado com nome",
+     "texto": "Anote o que o cliente ficou devendo assim que a carga sai.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O Ramón levou cimento e cal pra obra, ficou devendo",
+      "zymplo": "Qual valor anoto pro Ramón? Confirmo com você antes de salvar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Quem deve e o que venceu",
+     "texto": "Pergunte quanto está pendente ou vencido e marque o que já foi pago.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem está me devendo em atraso?",
+      "zymplo": "Te mostro os clientes com saldo vencido e o total pendente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "As entregas à vista",
+     "texto": "Anote o frete com dia e hora e receba o aviso antes. Nada é enviado ao cliente.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quinta cedo levar a areia na obra do Marcelo",
+      "zymplo": "Anotado pra quinta. Te aviso antes de sair."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O que entra no depósito",
+     "texto": "Registre cada compra de material e o combustível do caminhão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei tijolo na olaria do Júlio",
+      "zymplo": "Quanto foi? Registro como compra."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Sua nota pelo chat",
+     "texto": "Prepare e emita sua nota eletrônica, onde já está liberado conforme o seu país.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preciso emitir a nota da venda de hoje pra Marta",
+      "zymplo": "Se no seu país já estiver liberado, preparo com você antes de emitir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Da lista ao orçamento",
+     "texto": "Estamos preparando o orçamento em PDF a partir do que o cliente pede.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta um orçamento com essa lista pro Pedro",
+      "zymplo": "Isso está a caminho. Por enquanto posso anotar a tarefa de orçar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque do depósito",
+     "texto": "Estamos preparando o controle de estoque pra saber o que resta antes de prometer.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quantos sacos de cimento ainda tenho?",
+      "zymplo": "O controle de estoque está a caminho. Por enquanto registro suas compras."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Venda no balcão",
+     "texto": "A caminho: cobrar e registrar a venda enquanto carregam o veículo."
+    },
+    {
+     "titulo": "Entrega por região",
+     "texto": "A caminho: organizar as entregas do dia conforme onde fica cada obra."
+    },
+    {
+     "titulo": "Acompanhar o envio",
+     "texto": "A caminho: saber qual pedido saiu e qual ainda espera no depósito."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Dá pra ter a conta de cada empreiteiro?",
+     "r": "Você guarda o cliente, anota o que ficou devendo e vê o que foi cobrado dele. Parcelamento, não."
+    },
+    {
+     "p": "Já controla estoque?",
+     "r": "Ainda não, está a caminho. Hoje você já registra as compras."
+    },
+    {
+     "p": "Como começo?",
+     "r": "Mande uma mensagem no WhatsApp e anote o primeiro fiado ou a primeira entrega."
+    }
+   ],
+   "cta": "Anote o primeiro fiado pelo WhatsApp"
+  },
+  "en": {
+   "persona": "building supplies dealer",
+   "titulo": "Stop losing contractor tabs in a notebook",
+   "bajada": "Log on WhatsApp what builders and contractors owe you, what you bought and what you still have to deliver.",
+   "dolores": [
+    {
+     "titulo": "Takes it now, pays later",
+     "texto": "The contractor loads cement and rebar, says Friday, and the tab ends up on a scrap of paper."
+    },
+    {
+     "titulo": "Deliveries in parts",
+     "texto": "The customer buys it all at once and collects bit by bit. Later it is hard to recall what is left."
+    },
+    {
+     "titulo": "The bricklayer's list",
+     "texto": "A photo of rushed handwriting arrives, it needs a quick quote and the counter is busy."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Every tab has a name",
+     "texto": "Note what a customer still owes as soon as the load leaves.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Ramón took cement and lime for his job, he owes me",
+      "zymplo": "What amount should I note for Ramón? I will confirm before saving."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Who owes and what is overdue",
+     "texto": "Ask what is pending or overdue and mark what has been paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who owes me and is late?",
+      "zymplo": "Here are the customers with overdue balances and the pending total."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Deliveries in sight",
+     "texto": "Note the haul with day and time and get an alert beforehand. Nothing is sent to the customer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Thursday early, take the sand to Marcelo's site",
+      "zymplo": "Noted for Thursday. I will alert you before you leave."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "What comes into the yard",
+     "texto": "Record every material purchase and the truck fuel.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I bought bricks from Julio's kiln",
+      "zymplo": "How much was it? I will record it as a purchase."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Your invoice from the chat",
+     "texto": "Prepare and issue your electronic invoice where it is already enabled for your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I need to invoice today's sale to Marta",
+      "zymplo": "If it is enabled in your country, I will prepare it with you before issuing."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "From list to quote",
+     "texto": "We are preparing PDF quotes built from what the customer asks for.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a quote for Pedro from this list",
+      "zymplo": "That is on the way. For now I can note a task to quote him."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Yard stock",
+     "texto": "We are preparing stock control so you know what is left before promising it.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "How many cement bags do I have left?",
+      "zymplo": "Stock control is on the way. For now I can record your purchases."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Counter sales",
+     "texto": "On the way: charge and record the sale while the vehicle is loaded."
+    },
+    {
+     "titulo": "Delivery by area",
+     "texto": "On the way: order the day's deliveries by where each site is."
+    },
+    {
+     "titulo": "Shipment tracking",
+     "texto": "On the way: know which order left and which is waiting in the yard."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Can I keep an account for each contractor?",
+     "r": "You can save the customer, note what they owe and see what you charged them. Instalment plans, no."
+    },
+    {
+     "p": "Does it control stock?",
+     "r": "Not yet, it is on the way. Today you can record purchases."
+    },
+    {
+     "p": "How do I start?",
+     "r": "Send a WhatsApp message and note your first tab or delivery."
+    }
+   ],
+   "cta": "Note your first tab on WhatsApp"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá por WhatsApp lo que te deben albañiles y contratistas, lo que compraste y lo que tenés que entregar.",
+  "resuelve": [
+   {
+    "texto": "Anotá lo que un cliente quedó debiendo apenas sale la carga."
+   },
+   {
+    "texto": "Preguntá cuánto está pendiente o vencido y marcá lo que ya te pagaron."
+   },
+   {
+    "texto": "Anotá el flete con día y hora y recibí el aviso antes. Al cliente no se le envía nada."
+   },
+   {
+    "texto": "Registrá cada compra de material y el combustible del camión."
+   },
+   {
+    "texto": "Prepará y emití tu factura o nota electrónica, donde ya está habilitada según tu país.",
+    "ejemplo": {
+     "zymplo": "Si en tu país ya está habilitado, la preparo con vos antes de emitir."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Armá un presupuesto con esta lista para Pedro"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Podés guardar al cliente, anotar lo que queda debiendo y ver lo que se le cobró. Planes de cuotas, no."
+   },
+   {
+    "r": "Todavía no, está en camino. Hoy sí podés registrar las compras."
+   },
+   {
+    "r": "Escribí por WhatsApp y anotá el primer fiado o la primera entrega."
+   }
+  ],
+  "cta": "Anotá el primer fiado por WhatsApp"
+ }
+}

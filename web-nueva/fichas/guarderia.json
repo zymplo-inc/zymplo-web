@@ -1,0 +1,434 @@
+{
+ "id": "guarderia",
+ "textos": {
+  "es": {
+   "persona": "directora o dueño de guardería",
+   "titulo": "Cuotas, papeles y gastos de tu guardería en orden",
+   "bajada": "Para guarderías chicas: menos carpetas y planillas a la hora de la siesta, y más tiempo con los chicos.",
+   "dolores": [
+    {
+     "titulo": "Carpetas que no aparecen",
+     "texto": "Autorización de retiro, ficha médica, contrato: cada hoja está en un cajón distinto."
+    },
+    {
+     "titulo": "Cuotas al filo",
+     "texto": "Las familias pagan cuando pueden y la nómina y el alquiler no esperan."
+    },
+    {
+     "titulo": "Compras de todos los días",
+     "texto": "Pañales, meriendas, limpieza: salen de varios bolsillos y nadie junta los comprobantes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "El legajo de cada niño",
+     "texto": "Permisos y fichas guardados juntos para encontrarlos cuando importa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda el permiso de retiro de Benjamín.",
+      "zymplo": "Guardado en sus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Gastos por foto",
+     "texto": "El comprobante de la compra se anota al momento y el mes queda armado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Te mando el comprobante de los pañales.",
+      "zymplo": "Gasto anotado a partir de la foto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cuotas pendientes",
+     "texto": "Zymplo te avisa lo vencido y deja el mensaje para la familia, que envías tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué familias deben este mes?",
+      "zymplo": "Los Castro y los Molina. ¿Preparo el primer mensaje?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Historia de cada familia",
+     "texto": "Contactos autorizados, cuidados y acuerdos, sin preguntar dos veces.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién puede retirar a Benjamín?",
+      "zymplo": "Según tu nota, su mamá y su tío Federico. Confírmalo antes de entregar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores de la casa",
+     "texto": "La panadería, el de limpieza y lo que queda por pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a la panadería de la esquina como proveedor.",
+      "zymplo": "Sumada a tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras de la semana",
+     "texto": "Cada pedido queda registrado para saber en qué se va.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Registra la compra de meriendas de hoy.",
+      "zymplo": "Compra registrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cuota que se genera sola",
+     "texto": "En camino: la mensualidad de cada familia sin rehacerla.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que cada mes salga la cuota de Benjamín.",
+      "zymplo": "La cuota automática está en camino. Te aviso la fecha."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Turnos del personal",
+     "texto": "En camino: quién entra, a qué hora y con qué sala.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Quién cubre la sala de dos años?",
+      "zymplo": "El armado de turnos está en camino. Hoy puedo anotarlo como recordatorio."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Visitas de familias en línea",
+     "texto": "En camino: que elijan horario para conocer la guardería."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Envía fotos del día a los padres?",
+     "r": "No tiene un diario para padres. Lo que quieras contar lo envías tú por WhatsApp."
+    },
+    {
+     "p": "¿Registra entradas y salidas?",
+     "r": "No. El control de ingreso no está hoy."
+    },
+    {
+     "p": "¿Puedo confiar en lo que anota de quién retira?",
+     "r": "Es tu propia nota; siempre verifica la autorización antes de entregar a un niño."
+    }
+   ],
+   "cta": "Ordenar mi guardería"
+  },
+  "pt": {
+   "persona": "diretora ou dono de creche",
+   "titulo": "Mensalidades, papéis e despesas da sua creche em ordem",
+   "bajada": "Pra creche pequena: menos pasta e planilha na hora da soneca e mais tempo com as crianças.",
+   "dolores": [
+    {
+     "titulo": "Pasta que não aparece",
+     "texto": "Autorização de retirada, ficha médica, contrato: cada folha numa gaveta."
+    },
+    {
+     "titulo": "Mensalidade no limite",
+     "texto": "As famílias pagam quando dá, e salário e aluguel não esperam."
+    },
+    {
+     "titulo": "Compra de todo dia",
+     "texto": "Fralda, lanche, limpeza: sai de vários bolsos e ninguém junta os comprovantes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "A ficha de cada criança",
+     "texto": "Autorizações e fichas juntas, pra achar quando importa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a autorização de retirada do Benjamín.",
+      "zymplo": "Guardada nos documentos dele."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Despesa por foto",
+     "texto": "O comprovante da compra entra na hora e o mês vai se montando.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Segue o comprovante das fraldas.",
+      "zymplo": "Despesa anotada a partir da foto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Mensalidades em aberto",
+     "texto": "O Zymplo te avisa do vencido e deixa a mensagem da família pronta pra você mandar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que famílias estão devendo este mês?",
+      "zymplo": "Os Castro e os Molina. Preparo a primeira mensagem?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "História de cada família",
+     "texto": "Quem pode buscar, cuidados e combinados sem perguntar duas vezes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem pode buscar o Benjamín?",
+      "zymplo": "Pela sua anotação, a mãe e o tio Federico. Confirme antes de entregar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores da casa",
+     "texto": "A padaria, o da limpeza e o que falta pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloca a padaria da esquina como fornecedor.",
+      "zymplo": "Entrou nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras da semana",
+     "texto": "Cada pedido fica registrado pra saber pra onde vai o dinheiro.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Registra a compra do lanche de hoje.",
+      "zymplo": "Compra registrada."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidade que se gera",
+     "texto": "Em breve: a cobrança de cada família sem refazer.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quero que saia todo mês a do Benjamín.",
+      "zymplo": "A cobrança automática está a caminho. Te aviso da data."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Escala da equipe",
+     "texto": "Em breve: quem entra, a que horas e em qual sala.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quem cobre a sala de dois anos?",
+      "zymplo": "A escala está a caminho. Hoje posso anotar como lembrete."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Visita agendada pela internet",
+     "texto": "Em breve: a família escolhe quando conhecer a creche."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele manda foto do dia pros pais?",
+     "r": "Não tem diário pros pais. O que quiser contar, você manda no WhatsApp."
+    },
+    {
+     "p": "Registra entrada e saída?",
+     "r": "Não. Controle de acesso não existe hoje."
+    },
+    {
+     "p": "Posso confiar na anotação de quem busca?",
+     "r": "É a sua própria nota; confira sempre a autorização antes de entregar a criança."
+    }
+   ],
+   "cta": "Organizar minha creche"
+  },
+  "en": {
+   "persona": "daycare director or owner",
+   "titulo": "Fees, paperwork and costs for your daycare, in order",
+   "bajada": "For small daycares: fewer folders and spreadsheets at nap time and more time with the children.",
+   "dolores": [
+    {
+     "titulo": "Missing folders",
+     "texto": "Pick up consent, health form, agreement: each sheet sits in a different drawer."
+    },
+    {
+     "titulo": "Fees on the edge",
+     "texto": "Families pay when they can, while wages and rent do not wait."
+    },
+    {
+     "titulo": "Everyday purchases",
+     "texto": "Nappies, snacks, cleaning: money leaves several pockets and nobody keeps the slips."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "documentos",
+     "titulo": "Each child's file",
+     "texto": "Consents and forms together, to find when it matters.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Benjamin's pick up permission.",
+      "zymplo": "Saved in his documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Costs by photo",
+     "texto": "The purchase slip is logged on the spot and the month builds up.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Here is the nappy receipt.",
+      "zymplo": "Expense logged from the photo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Pending fees",
+     "texto": "Zymplo alerts you to overdue ones and drafts the family message, which you send.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which families owe this month?",
+      "zymplo": "The Castros and the Molinas. Draft the first message?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Each family's history",
+     "texto": "Who may collect, care notes and agreements without asking twice.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who can pick up Benjamin?",
+      "zymplo": "Per your note, his mum and uncle Federico. Check before handing over."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "House suppliers",
+     "texto": "The bakery, the cleaning supplier and what is still owed.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add the corner bakery as a supplier.",
+      "zymplo": "Added to your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "The week's shopping",
+     "texto": "Each order is recorded so you see where money goes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Record today's snack purchase.",
+      "zymplo": "Purchase recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Self creating fees",
+     "texto": "Coming: each family's monthly charge without redoing it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make Benjamin's fee appear monthly.",
+      "zymplo": "Automatic fees are coming. I'll flag the date."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "personal_turnos",
+     "titulo": "Staff shifts",
+     "texto": "Coming: who starts when and in which room.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Who covers the twos room?",
+      "zymplo": "Shift planning is coming. Today I can note it as a reminder."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online visit booking",
+     "texto": "Coming: families pick a time to visit."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it send daily photos to parents?",
+     "r": "There is no parent diary. You send what you want to share on WhatsApp."
+    },
+    {
+     "p": "Does it log arrivals and departures?",
+     "r": "No. Access control is not available today."
+    },
+    {
+     "p": "Can I rely on the pick up note?",
+     "r": "It is your own note; always verify authorization before releasing a child."
+    }
+   ],
+   "cta": "Organize my daycare"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "ejemplo": {
+     "persona": "Guardá el permiso de retiro de Benjamín."
+    }
+   },
+   {},
+   {
+    "texto": "Zymplo te avisa lo vencido y deja el mensaje para la familia, que enviás vos."
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Según tu nota, su mamá y su tío Federico. Confirmalo antes de entregar."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Agregá a la panadería de la esquina como proveedor."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Registrá la compra de meriendas de hoy."
+    }
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No tiene un diario para padres. Lo que quieras contar lo enviás vos por WhatsApp."
+   },
+   {},
+   {
+    "r": "Es tu propia nota; siempre verificá la autorización antes de entregar a un niño."
+   }
+  ]
+ }
+}

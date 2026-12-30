@@ -1,0 +1,425 @@
+{
+ "id": "lavadero-de-autos",
+ "textos": {
+  "es": {
+   "persona": "lavador de autos",
+   "titulo": "Turnos, lavados y la caja del día sin cuaderno mojado",
+   "bajada": "Para quienes lavan y detallan autos y quieren saber quién viene, cuántos lavados entraron y a quién volver a llamar.",
+   "dolores": [
+    {
+     "titulo": "El cuaderno se moja",
+     "texto": "Las anotaciones quedan borrosas junto a la manguera."
+    },
+    {
+     "titulo": "Sábado desbordado",
+     "texto": "Todos piden lavado completo a la misma hora y nadie sabe el orden."
+    },
+    {
+     "titulo": "Clientes que no vuelven",
+     "texto": "El del encerado de cada quincena dejó de venir y ni te enteraste."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "La fila del sábado ordenada",
+     "texto": "Anota por audio quién viene y a qué hora.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota el sábado a las 10 lavado completo del auto de Paula.",
+      "zymplo": "Listo: sábado a las 10, lavado completo, Paula."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Cada lavado, sumado",
+     "texto": "Di qué cobraste y queda como ingreso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cobré tres lavados y un encerado.",
+      "zymplo": "Anotado: tres lavados y un encerado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Cuánto entró y cuánto gastaste",
+     "texto": "Registra champú, cera y agua, y pregunta cómo viene el mes.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo vamos este mes?",
+      "zymplo": "Entraron más lavados completos que simples; el detalle está en la app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tus clientes de siempre",
+     "texto": "Guarda a quienes repiten y sus datos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Marcos, el de la camioneta blanca.",
+      "zymplo": "Marcos quedó en tu lista de clientes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Acordarte de invitarlos",
+     "texto": "Zymplo te avisa a ti cuándo llamar; el mensaje lo mandas tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el jueves a las 6 de la tarde llamar a Marcos por el encerado.",
+      "zymplo": "El jueves a las 6 te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reservas sin llamadas, en camino",
+     "texto": "Pronto tus clientes van a poder pedir turno solos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Mis clientes pueden reservar solos?",
+      "zymplo": "Todavía no: cuando esté, vas a ver las reservas en tu agenda."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "comisiones_personal",
+     "titulo": "Comisiones de tus lavadores, en camino",
+     "texto": "Pronto vas a poder calcular lo que le toca a cada ayudante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto le toca a Kevin esta semana?",
+      "zymplo": "Aún no calculo comisiones; está en camino."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Planes de lavado",
+     "texto": "En camino: cobros que se repiten para clientes fijos."
+    },
+    {
+     "titulo": "Premio al cliente fiel",
+     "texto": "En camino: recompensar a quien vuelve."
+    },
+    {
+     "titulo": "Orden para el contador",
+     "texto": "En camino: el mes ordenado."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Sirve para lavado a domicilio?",
+     "r": "Sí, anotas cada visita en tu agenda y lo que cobraste."
+    },
+    {
+     "p": "¿Mis clientes reciben mensajes de Zymplo?",
+     "r": "No. Los avisos son solo para ti."
+    },
+    {
+     "p": "¿Tengo que instalar algo?",
+     "r": "Para empezar no, basta WhatsApp. Algunas cosas están en la app."
+    }
+   ],
+   "cta": "Ordenar mi lavadero por WhatsApp"
+  },
+  "pt": {
+   "persona": "lavador",
+   "titulo": "Horários, lavagens e o caixa do dia sem caderno molhado",
+   "bajada": "Para quem lava e detalha carros e quer saber quem vem, quantas lavagens entraram e pra quem ligar de novo.",
+   "dolores": [
+    {
+     "titulo": "Caderno molhado",
+     "texto": "As anotações borram do lado da mangueira."
+    },
+    {
+     "titulo": "Sábado lotado",
+     "texto": "Todo mundo pede lavagem completa na mesma hora e ninguém sabe a ordem."
+    },
+    {
+     "titulo": "Cliente que sumiu",
+     "texto": "O da cera de quinze em quinze dias parou de vir e você nem percebeu."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "A fila do sábado em ordem",
+     "texto": "Anote por áudio quem vem e a que horas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota sábado às 10 lavagem completa do carro da Paula.",
+      "zymplo": "Pronto: sábado às 10, lavagem completa, Paula."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Cada lavagem somada",
+     "texto": "Fale o que recebeu e entra como receita.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recebi três lavagens e uma cera.",
+      "zymplo": "Anotado: três lavagens e uma cera."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Quanto entrou e quanto saiu",
+     "texto": "Registre shampoo, cera e água e pergunte como vai o mês.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como está o mês?",
+      "zymplo": "Saíram mais lavagens completas que simples; o detalhe está no app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Seus clientes de sempre",
+     "texto": "Guarde quem volta e os dados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva o Marcos, o da caminhonete branca.",
+      "zymplo": "O Marcos entrou na sua lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Lembrar de convidar",
+     "texto": "O Zymplo te avisa pra ligar; a mensagem é você quem manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra quinta às 6 da tarde de ligar pro Marcos sobre a cera.",
+      "zymplo": "Quinta às 6 eu te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Agendamento sozinho, em breve",
+     "texto": "Em breve seus clientes vão poder marcar horário sem te ligar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Meus clientes já podem marcar sozinhos?",
+      "zymplo": "Ainda não: quando chegar, as reservas vão aparecer na sua agenda."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "comisiones_personal",
+     "titulo": "Comissão dos lavadores, em breve",
+     "texto": "Em breve você vai calcular a parte de cada ajudante.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto o Kevin tem pra receber essa semana?",
+      "zymplo": "Ainda não calculo comissão; está a caminho."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Planos de lavagem",
+     "texto": "Em breve: cobranças que se repetem pra cliente fixo."
+    },
+    {
+     "titulo": "Prêmio pro cliente fiel",
+     "texto": "Em breve: recompensar quem sempre volta."
+    },
+    {
+     "titulo": "Mês pro contador",
+     "texto": "Em breve: tudo organizado."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Serve pra lavagem a domicílio?",
+     "r": "Serve, você anota cada visita na agenda e o que recebeu."
+    },
+    {
+     "p": "Meu cliente recebe mensagem do Zymplo?",
+     "r": "Não. Os avisos são só pra você."
+    },
+    {
+     "p": "Preciso instalar algo?",
+     "r": "Pra começar não, basta o WhatsApp. Algumas coisas ficam no app."
+    }
+   ],
+   "cta": "Organizar meu lava jato no WhatsApp"
+  },
+  "en": {
+   "persona": "car washer",
+   "titulo": "Bookings, washes and the day's takings, no soggy notebook",
+   "bajada": "For people who wash and detail cars and want to know who's coming, how many washes came in and who to call back.",
+   "dolores": [
+    {
+     "titulo": "Soggy notebook",
+     "texto": "Your notes blur right next to the hose."
+    },
+    {
+     "titulo": "Packed Saturday",
+     "texto": "Everyone wants a full wash at the same hour and nobody knows the order."
+    },
+    {
+     "titulo": "Regulars who vanish",
+     "texto": "The every-other-week wax client stopped coming and you didn't notice."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Saturday's queue in order",
+     "texto": "Voice-note who is coming and when.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Put Paula's full wash Saturday at 10.",
+      "zymplo": "Done: Saturday at 10, full wash, Paula."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Every wash counted",
+     "texto": "Say what you got paid and it's saved as income.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Got paid for three washes and a wax.",
+      "zymplo": "Logged: three washes and a wax."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "What came in and went out",
+     "texto": "Log shampoo, wax and water, then ask how the month is going.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How's the month looking?",
+      "zymplo": "More full washes than basic ones; the breakdown is in the app."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your regulars",
+     "texto": "Keep repeat customers and their details.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Marcus, the white pickup.",
+      "zymplo": "Marcus is on your customer list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Remember to invite them",
+     "texto": "Zymplo reminds you to call; you send the message.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Thursday at 6 pm to call Marcus about the wax.",
+      "zymplo": "I'll remind you Thursday at 6."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Self-booking, coming soon",
+     "texto": "Soon your customers will be able to book a slot on their own.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Can customers book by themselves?",
+      "zymplo": "Not yet: once it's live, bookings will show in your calendar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "comisiones_personal",
+     "titulo": "Washer commissions, coming soon",
+     "texto": "Soon you'll be able to work out each helper's share.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much is Kevin owed this week?",
+      "zymplo": "I don't calculate commissions yet; it's on the way."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Wash plans",
+     "texto": "Coming soon: repeating charges for regulars."
+    },
+    {
+     "titulo": "Loyalty rewards",
+     "texto": "Coming soon: reward the ones who keep coming."
+    },
+    {
+     "titulo": "Month for your accountant",
+     "texto": "Coming soon: tidy books."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it work for mobile washing?",
+     "r": "Yes, log each visit in your calendar and what you were paid."
+    },
+    {
+     "p": "Will my customers get messages from Zymplo?",
+     "r": "No. Reminders go only to you."
+    },
+    {
+     "p": "Do I need to install anything?",
+     "r": "Not to start, WhatsApp is enough. Some things live in the app."
+    }
+   ],
+   "cta": "Organize my car wash on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Anotá por audio quién viene y a qué hora.",
+    "ejemplo": {
+     "persona": "Anotá el sábado a las 10 lavado completo del auto de Paula."
+    }
+   },
+   {
+    "texto": "Decí qué cobraste y queda como ingreso."
+   },
+   {
+    "texto": "Registrá champú, cera y agua, y preguntá cómo viene el mes."
+   },
+   {
+    "texto": "Guardá a quienes repiten y sus datos.",
+    "ejemplo": {
+     "persona": "Guardá a Marcos, el de la camioneta blanca."
+    }
+   },
+   {
+    "texto": "Zymplo te avisa a vos cuándo llamar; el mensaje lo mandás vos.",
+    "ejemplo": {
+     "persona": "Recordame el jueves a las 6 de la tarde llamar a Marcos por el encerado."
+    }
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "Sí, anotás cada visita en tu agenda y lo que cobraste."
+   },
+   {
+    "r": "No. Los avisos son solo para vos."
+   },
+   {}
+  ]
+ }
+}

@@ -1,0 +1,433 @@
+{
+ "id": "terapias-alternativas",
+ "textos": {
+  "es": {
+   "persona": "terapeuta (reiki, masajes, acupuntura y afines)",
+   "titulo": "Tu tiempo para acompañar; los turnos y cuentas, anotados",
+   "bajada": "Para quien trabaja en su casa, en un local o a domicilio: turnos, interesados y el dinero del mes, sin planillas ni cuadernos.",
+   "dolores": [
+    {
+     "titulo": "Consultas por todos lados",
+     "texto": "Te preguntan por Instagram, WhatsApp y la vecina; se te pierde quién esperaba respuesta."
+    },
+    {
+     "titulo": "Ingresos irregulares",
+     "texto": "Una semana llena y otra vacía, y cuesta saber si el mes rindió."
+    },
+    {
+     "titulo": "Espacio y materiales",
+     "texto": "El alquiler de la sala y los aceites se comen parte de lo que entra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Nadie queda sin respuesta",
+     "texto": "Anota a quien preguntó y de dónde vino.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Preguntó Lorena por reiki, vino de Instagram",
+      "zymplo": "Anotada Lorena, origen: Instagram."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Turnos y talleres juntos",
+     "texto": "Dicta sesiones y encuentros, y conecta tu Google Agenda si usas una.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Taller de respiración el sábado a las 10",
+      "zymplo": "Anotado el sábado a las 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Mensajes en una bandeja",
+     "texto": "Con ZyChat reúnes las conversaciones de tus canales conectados, con historial.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "¿Dónde veo lo que me escriben de todos lados?",
+      "zymplo": "En la bandeja de ZyChat, con los canales que conectes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Tu comunidad en una lista",
+     "texto": "Contactos de quienes vienen, a mano para cuando abras un taller.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agrega a Daniela al grupo de masajes",
+      "zymplo": "Daniela quedó en tu lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Meta del mes",
+     "texto": "Fija una meta y mira cuánto llevas contra lo gastado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Pon la meta de este mes y dime cómo voy",
+      "zymplo": "Meta guardada. Te muestro lo que entró y lo que salió hasta hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Cuidar la continuidad",
+     "texto": "Zymplo te avisa para escribir a quien hace tiempo no viene.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Recuérdame el viernes preguntar por Daniela",
+      "zymplo": "Te aviso el viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reservas en línea, en camino",
+     "texto": "Pronto vas a poder ofrecer horarios para que reserven sin escribirte.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(una persona) ¿Puedo ir el miércoles?",
+      "zymplo": "El miércoles hay lugar a las 18. ¿Te anoto?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Notas de cada persona",
+     "texto": "En camino: un registro privado y ordenado de cada proceso."
+    },
+    {
+     "titulo": "Que te descubran",
+     "texto": "Pronto vas a poder aparecer en un espacio para quien busca terapias."
+    },
+    {
+     "titulo": "Ficha pública",
+     "texto": "En camino: una ficha para mostrar qué ofreces y cómo contactarte."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo da recomendaciones de salud?",
+     "r": "No. Organiza tu trabajo: turnos, interesados y dinero."
+    },
+    {
+     "p": "¿Necesito una computadora?",
+     "r": "No, escribes desde el teléfono."
+    },
+    {
+     "p": "¿Cobra por mí a quien reserva?",
+     "r": "No. Anota el cobro y antes de guardarlo te pregunta; el pago lo recibes tú."
+    }
+   ],
+   "cta": "Empieza tranquilo por WhatsApp"
+  },
+  "pt": {
+   "persona": "terapeuta (reiki, massagem, acupuntura e afins)",
+   "titulo": "Seu tempo pra cuidar; horários e contas, já anotados",
+   "bajada": "Pra quem atende em casa, numa sala ou em domicílio: horários, interessados e o dinheiro do mês, sem planilha nem caderno.",
+   "dolores": [
+    {
+     "titulo": "Pergunta de todo lado",
+     "texto": "Chega pelo Instagram, pelo WhatsApp, pela vizinha, e você esquece quem esperava resposta."
+    },
+    {
+     "titulo": "Renda irregular",
+     "texto": "Uma semana cheia, outra vazia, e é difícil saber se o mês rendeu."
+    },
+    {
+     "titulo": "Sala e material",
+     "texto": "Aluguel e óleos levam uma parte do que entra."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Ninguém fica sem retorno",
+     "texto": "Anote quem perguntou e de onde veio.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Lorena perguntou de reiki, veio do Instagram",
+      "zymplo": "Anotei a Lorena, origem: Instagram."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Sessões e vivências juntas",
+     "texto": "Fale sessões e encontros, e conecte seu Google Agenda se usar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vivência de respiração sábado às 10",
+      "zymplo": "Anotado sábado às 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Mensagens numa caixa só",
+     "texto": "Com o ZyChat você junta as conversas dos canais conectados, com histórico.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Onde vejo o que me escrevem de todo lado?",
+      "zymplo": "Na caixa do ZyChat, com os canais que você conectar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Sua comunidade numa lista",
+     "texto": "Contatos de quem vem, à mão pra quando abrir uma vivência.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloca a Daniela na turma de massagem",
+      "zymplo": "A Daniela entrou na sua lista."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Meta do mês",
+     "texto": "Defina uma meta e veja quanto já fez contra o que gastou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Põe a meta do mês e me diz como estou",
+      "zymplo": "Meta salva. Te mostro o que entrou e saiu até hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Cuidar da continuidade",
+     "texto": "O Zymplo avisa você pra chamar quem faz tempo que não vem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me lembra sexta de perguntar pela Daniela",
+      "zymplo": "Sexta te aviso."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Reserva on-line, em breve",
+     "texto": "Em breve você vai poder abrir horários pra reservarem sem precisar chamar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(uma pessoa) Posso ir quarta?",
+      "zymplo": "Quarta tem vaga às 18. Anoto você?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Anotações de cada pessoa",
+     "texto": "Em breve: um registro privado e organizado de cada processo."
+    },
+    {
+     "titulo": "Ser descoberta",
+     "texto": "Em breve você vai poder aparecer num espaço pra quem procura terapias."
+    },
+    {
+     "titulo": "Ficha pública",
+     "texto": "Em breve: uma ficha mostrando o que você oferece e como te chamar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo dá orientação de saúde?",
+     "r": "Não. Ele organiza seu trabalho: horários, interessados e dinheiro."
+    },
+    {
+     "p": "Preciso de computador?",
+     "r": "Não, é tudo pelo celular."
+    },
+    {
+     "p": "Ele cobra quem reserva?",
+     "r": "Não. Ele anota o pagamento depois de perguntar; quem recebe é você."
+    }
+   ],
+   "cta": "Começar pelo WhatsApp"
+  },
+  "en": {
+   "persona": "holistic therapist (reiki, massage, acupuncture and more)",
+   "titulo": "Your time for care; bookings and money already noted",
+   "bajada": "For practitioners at home, in a studio or on visits: slots, enquiries and the month's money, with no spreadsheets or notebooks.",
+   "dolores": [
+    {
+     "titulo": "Questions from everywhere",
+     "texto": "Instagram, WhatsApp, a neighbor; you lose track of who was waiting."
+    },
+    {
+     "titulo": "Uneven income",
+     "texto": "One week full, the next empty, and it is hard to tell if the month paid off."
+    },
+    {
+     "titulo": "Room and supplies",
+     "texto": "Studio rent and oils take a slice of what comes in."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "captacion_leads",
+     "titulo": "Nobody left unanswered",
+     "texto": "Note who asked and how they found you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorena asked about reiki, found me on Instagram",
+      "zymplo": "Noted Lorena, source: Instagram."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Sessions and workshops together",
+     "texto": "Say sessions and group meetups, and connect Google Calendar if you use it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Breathing workshop Saturday at 10",
+      "zymplo": "Saved for Saturday at 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "chat_mensajes",
+     "titulo": "Messages in a shared inbox",
+     "texto": "With ZyChat you gather conversations from your connected channels, with history.",
+     "herramienta": "ZyChat",
+     "ejemplo": {
+      "persona": "Where do I see what people send me everywhere?",
+      "zymplo": "In the ZyChat inbox, with the channels you connect."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Your community in a list",
+     "texto": "Contacts of regulars, ready for your next workshop.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add Daniela to the massage group",
+      "zymplo": "Daniela is on your list."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "finanzas",
+     "titulo": "Monthly goal",
+     "texto": "Set a goal and see how far you are against what you spent.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set this month's goal and tell me how I am doing",
+      "zymplo": "Goal saved. Here is what came in and went out so far."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "recordatorios",
+     "titulo": "Keeping people coming back",
+     "texto": "Zymplo pings you to reach someone who has not visited in a while.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me Friday to check on Daniela",
+      "zymplo": "I will ping you Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reservas_online",
+     "titulo": "Online booking, coming soon",
+     "texto": "You'll be able to offer open times so people book without messaging.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "(a person) Can I come Wednesday?",
+      "zymplo": "Wednesday has a spot at 6 pm. Shall I add you?"
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Notes per person",
+     "texto": "Coming soon: a private, tidy record of each process."
+    },
+    {
+     "titulo": "Getting discovered",
+     "texto": "You'll be able to appear where people look for therapies."
+    },
+    {
+     "titulo": "Public profile",
+     "texto": "Coming soon: a profile showing what you offer and how to reach you."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo give health advice?",
+     "r": "No. It organizes your work: slots, enquiries and money."
+    },
+    {
+     "p": "Do I need a computer?",
+     "r": "No, you do it all from your phone."
+    },
+    {
+     "p": "Does it charge people who book?",
+     "r": "No. It notes the payment after asking; the money comes to you."
+    }
+   ],
+   "cta": "Start gently on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Anotá a quien preguntó y de dónde vino."
+   },
+   {
+    "texto": "Dictá sesiones y encuentros, y conectá tu Google Agenda si usás una."
+   },
+   {
+    "texto": "Con ZyChat reunís las conversaciones de tus canales conectados, con historial."
+   },
+   {
+    "ejemplo": {
+     "persona": "Agregá a Daniela al grupo de masajes"
+    }
+   },
+   {
+    "texto": "Fijá una meta y mirá cuánto llevás contra lo gastado.",
+    "ejemplo": {
+     "persona": "Poné la meta de este mes y decime cómo voy"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Recordame el viernes preguntar por Daniela"
+    }
+   },
+   {}
+  ],
+  "viene": [
+   {},
+   {},
+   {
+    "texto": "En camino: una ficha para mostrar qué ofrecés y cómo contactarte."
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No, escribís desde el teléfono."
+   },
+   {
+    "r": "No. Anotá el cobro y antes de guardarlo te pregunta; el pago lo recibís vos."
+   }
+  ],
+  "cta": "Empezá tranquilo por WhatsApp"
+ }
+}

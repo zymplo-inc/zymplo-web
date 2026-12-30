@@ -1,0 +1,445 @@
+{
+ "id": "computadoras",
+ "textos": {
+  "es": {
+   "persona": "técnico de computadoras",
+   "titulo": "Cada equipo que entra, con su pedido, su cobro y su visita",
+   "bajada": "Para quien arregla notebooks y PC, en casa o en oficinas: visitas, equipos en espera, abonos y cobros por WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El equipo sin apellido",
+     "texto": "Tres notebooks sobre la mesa y ya no recuerdas cuál es de quién ni qué pidió cada uno."
+    },
+    {
+     "titulo": "Oficinas que llaman por todo",
+     "texto": "La visita al estudio contable se anota en la cabeza y se pisa con otra."
+    },
+    {
+     "titulo": "Licencias y repuestos adelantados",
+     "texto": "Pones disco o memoria de tu bolsillo y el cobro tarda."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Lo registrado con cada cliente",
+     "texto": "Antes de atender, pregunta qué cobros y compromisos tiene.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué hay del estudio de Ramiro?",
+      "zymplo": "La visita del viernes y un cobro pendiente por la instalación."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas a oficinas",
+     "texto": "Se repiten las de mantenimiento mensual y cambian con un mensaje.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota el día 5 de cada mes revisión en lo de Ramiro a las 10",
+      "zymplo": "Anotado: cada mes el día 5, revisión en lo de Ramiro a las 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Discos, memorias y cables",
+     "texto": "Registra lo que compraste para cada equipo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré un disco sólido para la notebook de Lorena",
+      "zymplo": "Compra anotada: disco para Lorena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Cobros que no se te escapan",
+     "texto": "Anota lo pendiente, márcalo pagado y pregunta quién te debe.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorena me pagó, márcalo",
+      "zymplo": "Marcado como pagado el cobro de Lorena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Tus mayoristas",
+     "texto": "Los contactos de quienes te venden partes, a mano.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Distribuidora Sur como proveedor de memorias",
+      "zymplo": "Distribuidora Sur quedó entre tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes de tu taller",
+     "texto": "En la app ves el resumen de lo que entró y salió, y puedes exportar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cómo veo mi mes?",
+      "zymplo": "En la app está el resumen de entradas y gastos, para revisar o exportar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Pronto, presupuestar el diagnóstico",
+     "texto": "Vas a poder mandar disco, mano de obra y formateo en un presupuesto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Presupuesto para Lorena: disco nuevo e instalación",
+      "zymplo": "Así se va a ver: disco, mano de obra e instalación para que lo revises."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Partes en depósito",
+     "texto": "Pronto vas a poder saber cuántos discos y fuentes tienes guardados."
+    },
+    {
+     "titulo": "Conformidad firmada",
+     "texto": "En camino: que el cliente firme la entrega del equipo."
+    },
+    {
+     "titulo": "Orden de ingreso",
+     "texto": "Pronto vas a poder registrar cada equipo con su falla y accesorios."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Guarda contraseñas de los equipos?",
+     "r": "No está pensado para eso. Úsalo para visitas, cobros y tareas."
+    },
+    {
+     "p": "¿Sirve para abonos mensuales?",
+     "r": "Puedes repetir la visita en la agenda y anotar cada cobro. El cobro automático no lo hace."
+    },
+    {
+     "p": "¿Puedo sacar mis datos?",
+     "r": "Sí, la app permite exportarlos."
+    }
+   ],
+   "cta": "Ordenar mis equipos por WhatsApp"
+  },
+  "pt": {
+   "persona": "técnico de informática",
+   "titulo": "Todo aparelho que entra, com pedido, cobrança e visita anotados",
+   "bajada": "Pra quem conserta notebook e PC em casa ou escritório: visitas, máquinas paradas, mensalidades e recebimentos no WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "Notebook sem sobrenome",
+     "texto": "Três na bancada e já não lembra qual é de quem nem o que cada um pediu."
+    },
+    {
+     "titulo": "Escritório liga por tudo",
+     "texto": "A visita ao contador fica na cabeça e bate com outra."
+    },
+    {
+     "titulo": "Peça adiantada",
+     "texto": "Você tira do bolso o SSD ou a memória e o pagamento demora."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O registrado de cada cliente",
+     "texto": "Antes de atender, pergunte os recebimentos e compromissos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que tem do escritório do Ramiro?",
+      "zymplo": "A visita de sexta e um pagamento pendente da instalação."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Visitas a escritórios",
+     "texto": "A manutenção mensal se repete e muda com uma mensagem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Marca todo dia 5 do mês revisão no Ramiro às 10",
+      "zymplo": "Marcado: todo dia 5, revisão no Ramiro às 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "SSD, memória e cabo",
+     "texto": "Registre o que comprou pra cada máquina.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei um SSD pro notebook da Lorena",
+      "zymplo": "Compra anotada: SSD da Lorena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Pagamento que não escapa",
+     "texto": "Anote o pendente, marque como pago e pergunte quem deve.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A Lorena pagou, marca aí",
+      "zymplo": "Recebimento da Lorena marcado como pago."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Seus atacadistas",
+     "texto": "Os contatos de quem vende peça, sempre à mão.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Distribuidora Sul como fornecedor de memória",
+      "zymplo": "Distribuidora Sul está nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês da bancada",
+     "texto": "No app você vê o resumo do que entrou e saiu e exporta.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Como vejo meu mês?",
+      "zymplo": "No app tem o resumo de entradas e gastos, pra conferir ou exportar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Em breve, orçamento do diagnóstico",
+     "texto": "Você vai poder mandar SSD, mão de obra e formatação num orçamento.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Orçamento pra Lorena: SSD novo e instalação",
+      "zymplo": "Vai aparecer assim: SSD, mão de obra e instalação pra você conferir."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Peça guardada",
+     "texto": "Em breve você vai poder saber quantos SSDs e fontes tem."
+    },
+    {
+     "titulo": "Termo assinado",
+     "texto": "Em breve: o cliente assinar a entrega da máquina."
+    },
+    {
+     "titulo": "Ordem de entrada",
+     "texto": "Em breve você vai poder registrar cada máquina com defeito e acessórios."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Guarda senha dos computadores?",
+     "r": "Não foi feito pra isso. Use pra visitas, recebimentos e tarefas."
+    },
+    {
+     "p": "Serve pra mensalidade?",
+     "r": "Você repete a visita na agenda e anota cada recebimento. Cobrança automática ele não faz."
+    },
+    {
+     "p": "Consigo tirar meus dados?",
+     "r": "Consegue, o app deixa exportar."
+    }
+   ],
+   "cta": "Organizar minhas máquinas no zap"
+  },
+  "en": {
+   "persona": "computer repair technician",
+   "titulo": "Every machine that comes in, with its visit and its payment noted",
+   "bajada": "For laptop and PC repair at homes or offices: visits, machines waiting, monthly clients and payments on WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "A laptop with no name",
+     "texto": "Three on the bench and you can't recall whose is whose or what each one asked for."
+    },
+    {
+     "titulo": "Offices call about everything",
+     "texto": "The visit to the accountant lives in your head and collides with another."
+    },
+    {
+     "titulo": "Parts paid up front",
+     "texto": "You cover the drive or memory yourself and payment takes a while."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "historial_cliente",
+     "titulo": "What's on record for each client",
+     "texto": "Before you answer, ask about their payments and appointments.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What's on file for Ramiro's office?",
+      "zymplo": "Friday's visit and a pending payment for the setup."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "agenda",
+     "titulo": "Office visits",
+     "texto": "Monthly maintenance repeats and moves with a message.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add a check at Ramiro's on the 5th of every month at 10",
+      "zymplo": "Added: monthly on the 5th, check at Ramiro's at 10."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Drives, memory and cables",
+     "texto": "Record what you bought for each machine.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought a solid-state drive for Lorena's laptop",
+      "zymplo": "Purchase saved: drive for Lorena."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobranza",
+     "titulo": "Payments that don't slip",
+     "texto": "Log what's due, mark it paid and ask who owes you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Lorena paid me, mark it",
+      "zymplo": "Lorena's payment is marked as paid."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Your wholesalers",
+     "texto": "Contacts of your parts sellers, close at hand.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save South Supply as my memory supplier",
+      "zymplo": "South Supply is now among your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Your bench's month",
+     "texto": "In the app, see what came in and went out, and export it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How do I see my month?",
+      "zymplo": "The app has the income and expense summary to review or export."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Coming soon, diagnosis quotes",
+     "texto": "You'll be able to send drive, labor and reinstall in one quote.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quote for Lorena: new drive and setup",
+      "zymplo": "Here's how it will look: drive, labor and setup for you to check."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Parts on the shelf",
+     "texto": "Soon you'll be able to know how many drives and power supplies you have."
+    },
+    {
+     "titulo": "Signed handover",
+     "texto": "Coming soon: the client signs when the machine is delivered."
+    },
+    {
+     "titulo": "Intake order",
+     "texto": "Soon you'll be able to log each machine with its fault and accessories."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it store computer passwords?",
+     "r": "It isn't built for that. Use it for visits, payments and tasks."
+    },
+    {
+     "p": "Does it work for monthly contracts?",
+     "r": "You can repeat the visit in the calendar and log each payment. It doesn't bill automatically."
+    },
+    {
+     "p": "Can I get my data out?",
+     "r": "Yes, the app lets you export it."
+    }
+   ],
+   "cta": "Organize my machines on WhatsApp"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {
+    "texto": "Tres notebooks sobre la mesa y ya no recordás cuál es de quién ni qué pidió cada uno."
+   },
+   {},
+   {
+    "texto": "Ponés disco o memoria de tu bolsillo y el cobro tarda."
+   }
+  ],
+  "resuelve": [
+   {
+    "texto": "Antes de atender, preguntá qué cobros y compromisos tiene."
+   },
+   {
+    "ejemplo": {
+     "persona": "Anotá el día 5 de cada mes revisión en lo de Ramiro a las 10"
+    }
+   },
+   {
+    "texto": "Registrá lo que compraste para cada equipo."
+   },
+   {
+    "texto": "Anotá lo pendiente, marcalo pagado y preguntá quién te debe.",
+    "ejemplo": {
+     "persona": "Lorena me pagó, marcalo"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá a Distribuidora Sur como proveedor de memorias"
+    }
+   },
+   {
+    "texto": "En la app ves el resumen de lo que entró y salió, y podés exportar."
+   },
+   {
+    "ejemplo": {
+     "zymplo": "Así se va a ver: disco, mano de obra e instalación para que lo revisés."
+    }
+   }
+  ],
+  "viene": [
+   {
+    "texto": "Pronto vas a poder saber cuántos discos y fuentes tenés guardados."
+   },
+   {},
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No está pensado para eso. Usalo para visitas, cobros y tareas."
+   },
+   {
+    "r": "Podés repetir la visita en la agenda y anotar cada cobro. El cobro automático no lo hace."
+   },
+   {}
+  ]
+ }
+}

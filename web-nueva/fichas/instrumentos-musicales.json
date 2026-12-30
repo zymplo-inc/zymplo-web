@@ -1,0 +1,402 @@
+{
+ "id": "instrumentos-musicales",
+ "textos": {
+  "es": {
+   "persona": "quien vende instrumentos musicales",
+   "titulo": "Ningún arreglo de guitarra olvidado en el fondo del local",
+   "bajada": "Para tu casa de música: entregas agendadas, historial de cada músico, cobros y recibos desde WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "El instrumento que esperan el sábado",
+     "texto": "El bajista toca esa noche, viene a buscar su instrumento y el ajuste todavía no está."
+    },
+    {
+     "titulo": "No recuerdas qué cuerdas usa",
+     "texto": "El cliente pide las de siempre y tienes que probar de memoria."
+    },
+    {
+     "titulo": "Señas sin comprobante",
+     "texto": "Te dejan algo para pedir un pedal especial y después discuten cuánto habían dado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas y ajustes agendados",
+     "texto": "Zymplo te recuerda a ti cada fecha prometida.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agéndame el ajuste de la guitarra de Nico para el viernes",
+      "zymplo": "Agendado. Te recuerdo antes del viernes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "La historia de cada músico",
+     "texto": "Qué compró, qué le arreglaste y qué pagó.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Qué le hice al teclado de Dana",
+      "zymplo": "Dana: cambio de una tecla y limpieza, ya cobrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Fichas de clientes",
+     "texto": "Músicos, alumnos y bandas con sus datos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota a Fede, baterista, usa palillos gruesos",
+      "zymplo": "Guardado en la ficha de Fede."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Órdenes de taller",
+     "texto": "En camino: vas a poder seguir cada instrumento que entra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entró un violín con el puente flojo",
+      "zymplo": "Así se vería: orden abierta, violín, puente flojo, pendiente."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar la seña",
+     "texto": "Crea un cobro por Pix o enlace según tu país y la cuenta conectada, y compártelo tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma el cobro de la seña del pedal de Ramiro",
+      "zymplo": "Listo, con el importe que me dijiste. Compártelo con Ramiro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo de cada pago",
+     "texto": "Comprobante para compartir por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz el recibo de la seña de Ramiro",
+      "zymplo": "Aquí está el recibo. Lo puedes compartir."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Alquiler de instrumentos",
+     "texto": "Vas a poder saber qué está prestado y cuándo vuelve."
+    },
+    {
+     "titulo": "Stock",
+     "texto": "Vas a poder ver qué accesorios te quedan."
+    },
+    {
+     "titulo": "Pagos que se repiten",
+     "texto": "Vas a poder llevar cuotas mensuales de alquiler."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Le avisa al músico que ya está listo?",
+     "r": "No. Te recuerda a ti y tú le escribes."
+    },
+    {
+     "p": "¿Lleva los alquileres?",
+     "r": "Todavía no. Está en camino."
+    },
+    {
+     "p": "¿Sirve para un local chico con una sola persona?",
+     "r": "Sí. Hablas por WhatsApp mientras atiendes."
+    }
+   ],
+   "cta": "Afinar mi local"
+  },
+  "pt": {
+   "persona": "quem vende instrumentos musicais",
+   "titulo": "Nenhum conserto de violão esquecido no fundo da loja",
+   "bajada": "Pra sua loja de instrumentos: entregas na agenda, histórico de cada músico, cobranças e recibos pelo WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "O instrumento que esperam sábado",
+     "texto": "O baixista toca à noite, vem buscar o instrumento e a regulagem ainda não saiu."
+    },
+    {
+     "titulo": "Você não lembra qual corda ele usa",
+     "texto": "O cliente pede a de sempre e você tem que puxar pela memória."
+    },
+    {
+     "titulo": "Sinal sem comprovante",
+     "texto": "Deixam um valor pra pedir um pedal especial e depois discutem quanto foi."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Entregas e regulagens agendadas",
+     "texto": "O Zymplo lembra você de cada data prometida.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda a regulagem do violão do Nico pra sexta",
+      "zymplo": "Agendado. Te lembro antes de sexta."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "O histórico de cada músico",
+     "texto": "O que comprou, o que você consertou e o que pagou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que fiz no teclado da Dana",
+      "zymplo": "Dana: troca de uma tecla e limpeza, já pago."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Fichas de clientes",
+     "texto": "Músicos, alunos e bandas com os dados.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota o Fê, baterista, usa baqueta grossa",
+      "zymplo": "Guardado na ficha do Fê."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Ordens da oficina",
+     "texto": "Chegando: você vai poder acompanhar cada instrumento que entra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Entrou um violino com o cavalete solto",
+      "zymplo": "Seria assim: ordem aberta, violino, cavalete solto, pendente."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Cobrar o sinal",
+     "texto": "Gera Pix ou link conforme seu país e a conta conectada, e você manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta a cobrança do sinal do pedal do Ramiro",
+      "zymplo": "Pronto, com o valor que você disse. Manda pro Ramiro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo de cada pagamento",
+     "texto": "Comprovante pra compartilhar por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo do sinal do Ramiro",
+      "zymplo": "Aqui está o recibo. Pode compartilhar."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Aluguel de instrumentos",
+     "texto": "Você vai poder saber o que está emprestado e quando volta."
+    },
+    {
+     "titulo": "Estoque",
+     "texto": "Você vai poder ver quais acessórios sobraram."
+    },
+    {
+     "titulo": "Pagamentos recorrentes",
+     "texto": "Você vai poder controlar mensalidades de aluguel."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele avisa o músico que ficou pronto?",
+     "r": "Não. Lembra você, e você manda a mensagem."
+    },
+    {
+     "p": "Controla aluguéis?",
+     "r": "Ainda não. Está chegando."
+    },
+    {
+     "p": "Serve pra loja pequena, com uma pessoa só?",
+     "r": "Serve. Você fala pelo WhatsApp enquanto atende."
+    }
+   ],
+   "cta": "Afinar minha loja"
+  },
+  "en": {
+   "persona": "someone who sells musical instruments",
+   "titulo": "No guitar repair left forgotten at the back of the shop",
+   "bajada": "For your music store: scheduled pickups, every musician's history, charges and receipts from WhatsApp.",
+   "dolores": [
+    {
+     "titulo": "The instrument due on Saturday",
+     "texto": "The bassist plays that night, comes to collect and the setup isn't done."
+    },
+    {
+     "titulo": "You can't recall their strings",
+     "texto": "The customer asks for the usual and you're guessing from memory."
+    },
+    {
+     "titulo": "Deposits with no proof",
+     "texto": "They leave money to order a special pedal and later argue about how much."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Pickups and setups scheduled",
+     "texto": "Zymplo reminds you of every promised date.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule Nick's guitar setup for Friday",
+      "zymplo": "Scheduled. I'll remind you before Friday."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "historial_cliente",
+     "titulo": "Every musician's history",
+     "texto": "What they bought, what you fixed and what they paid.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did I do on Dana's keyboard",
+      "zymplo": "Dana: one key replaced and a cleaning, already paid."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Customer cards",
+     "texto": "Players, students and bands with their details.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Fred, a drummer, uses thick sticks",
+      "zymplo": "Saved on Fred's card."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ordenes_servicio",
+     "titulo": "Workshop jobs",
+     "texto": "Coming soon: you'll be able to track each instrument that comes in.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A violin came in with a loose bridge",
+      "zymplo": "This is how it would look: job opened, violin, loose bridge, pending."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Take the deposit",
+     "texto": "Create a Pix or payment link, depending on your country and connected account, and share it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Set up the deposit charge for Ramiro's pedal",
+      "zymplo": "Done, with the amount you told me. Share it with Ramiro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "A receipt for every payment",
+     "texto": "Proof to share by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make a receipt for Ramiro's deposit",
+      "zymplo": "Here's the receipt. You can share it."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Instrument rentals",
+     "texto": "You'll be able to see what's out and when it's back."
+    },
+    {
+     "titulo": "Stock",
+     "texto": "You'll be able to see which accessories are left."
+    },
+    {
+     "titulo": "Recurring payments",
+     "texto": "You'll be able to follow monthly rental fees."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it tell the musician it's ready?",
+     "r": "No. It reminds you and you send the message."
+    },
+    {
+     "p": "Does it handle rentals?",
+     "r": "Not yet. It's on the way."
+    },
+    {
+     "p": "Does it suit a one-person shop?",
+     "r": "Yes. Talk to it on WhatsApp while you serve."
+    }
+   ],
+   "cta": "Tune up my shop"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "titulo": "No recordás qué cuerdas usa",
+    "texto": "El cliente pide las de siempre y tenés que probar de memoria."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Zymplo te recuerda a vos cada fecha prometida.",
+    "ejemplo": {
+     "persona": "Agendame el ajuste de la guitarra de Nico para el viernes"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Anotá a Fede, baterista, usa palillos gruesos"
+    }
+   },
+   {},
+   {
+    "texto": "Creá un cobro por Pix o enlace según tu país y la cuenta conectada, y compartilo vos.",
+    "ejemplo": {
+     "persona": "Armá el cobro de la seña del pedal de Ramiro",
+     "zymplo": "Listo, con el importe que me dijiste. Compartilo con Ramiro."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Hacé el recibo de la seña de Ramiro",
+     "zymplo": "Aquí está el recibo. Lo podés compartir."
+    }
+   }
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te recuerda a vos y vos le escribís."
+   },
+   {
+    "p": "¿Llevá los alquileres?"
+   },
+   {
+    "r": "Sí. Hablás por WhatsApp mientras atendés."
+   }
+  ]
+ }
+}

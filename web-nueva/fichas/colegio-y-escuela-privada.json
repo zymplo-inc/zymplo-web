@@ -1,0 +1,409 @@
+{
+ "id": "colegio-y-escuela-privada",
+ "textos": {
+  "es": {
+   "persona": "director o administradora de un colegio privado chico",
+   "titulo": "La administración de tu colegio sin planillas que se contradicen",
+   "bajada": "Para colegios pequeños: cuotas pendientes, compras, proveedores y papeles en un solo lugar de consulta.",
+   "dolores": [
+    {
+     "titulo": "Morosidad en silencio",
+     "texto": "La cuota vencida se descubre al cerrar el mes, cuando ya se acumularon tres."
+    },
+    {
+     "titulo": "Compras sin respaldo",
+     "texto": "Tiza, resmas, reparaciones: hay gastos sin comprobante y preguntas difíciles a fin de año."
+    },
+    {
+     "titulo": "Papeles dispersos",
+     "texto": "Matrículas, autorizaciones y contratos viven en carpetas, correos y teléfonos distintos."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Cuotas vencidas a tiempo",
+     "texto": "Zymplo te avisa de lo atrasado y deja el recordatorio para la familia; lo envías tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué familias deben la cuota?",
+      "zymplo": "Tienes pendientes a la familia Vargas y la familia Salas. ¿Preparo los mensajes?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Legajo de cada alumno",
+     "texto": "Autorizaciones y documentos guardados para consultar sin revolver carpetas.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda la autorización de salida de Ignacio.",
+      "zymplo": "Guardada con sus documentos."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Proveedores del colegio",
+     "texto": "La imprenta, la librería, el transporte y lo que queda por pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Suma a la imprenta como proveedor.",
+      "zymplo": "Sumada a tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras registradas",
+     "texto": "Cada comprobante fotografiado queda anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Compré resmas para la secretaría, va la foto.",
+      "zymplo": "Compra registrada con su comprobante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes en la app",
+     "texto": "Ingresos y gastos para conversar con la dirección con datos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto entró y salió este mes?",
+      "zymplo": "Los números del mes están en los reportes de la app; aquí va el resumen."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Saldos por familia",
+     "texto": "Lo que cada familia debe, anotado a su nombre.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "La familia Salas pagó una parte, falta el resto.",
+      "zymplo": "Anoto el saldo pendiente de la familia Salas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Cuotas generadas cada mes",
+     "texto": "En camino: la mensualidad sin armarla una por una.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Genera las cuotas de primer grado.",
+      "zymplo": "La generación automática está en camino. Te aviso la fecha de vencimiento."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Sueldos del personal",
+     "texto": "En camino: el cálculo de la nómina."
+    },
+    {
+     "titulo": "Turnos de entrevista en línea",
+     "texto": "En camino: que las familias elijan horario de reunión."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva notas y boletines?",
+     "r": "No. Zymplo cubre la parte administrativa; las calificaciones quedan donde las llevan hoy."
+    },
+    {
+     "p": "¿Las familias reciben avisos automáticos?",
+     "r": "No. Los recordatorios los envías tú después de revisarlos."
+    },
+    {
+     "p": "¿Puede usarlo la secretaria?",
+     "r": "Hoy se maneja desde una cuenta. El uso repartido entre varias personas está en camino."
+    }
+   ],
+   "cta": "Ordenar mi colegio"
+  },
+  "pt": {
+   "persona": "diretor ou administradora de escola particular pequena",
+   "titulo": "A administração da escola sem planilha que se contradiz",
+   "bajada": "Pra escolas particulares pequenas: mensalidades em aberto, compras, fornecedores e papéis num lugar só de consulta.",
+   "dolores": [
+    {
+     "titulo": "Inadimplência silenciosa",
+     "texto": "A mensalidade vencida aparece no fechamento, quando já são três."
+    },
+    {
+     "titulo": "Compra sem comprovante",
+     "texto": "Giz, resma, conserto: tem gasto sem papel e pergunta difícil no fim do ano."
+    },
+    {
+     "titulo": "Documento espalhado",
+     "texto": "Matrícula, autorização e contrato moram em pastas, e-mails e celulares diferentes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Atraso visto a tempo",
+     "texto": "O Zymplo te avisa do vencido e deixa o lembrete da família; quem envia é você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que famílias estão com a mensalidade atrasada?",
+      "zymplo": "Famílias Vargas e Salas pendentes. Preparo as mensagens?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Pasta de cada aluno",
+     "texto": "Autorizações e documentos guardados, sem revirar arquivo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a autorização de saída do Ignácio.",
+      "zymplo": "Guardada nos documentos dele."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Fornecedores da escola",
+     "texto": "Gráfica, papelaria, transporte e o que falta pagar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Coloca a gráfica como fornecedor.",
+      "zymplo": "Entrou nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras registradas",
+     "texto": "Cada comprovante fotografado fica anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Comprei resma pra secretaria, segue a foto.",
+      "zymplo": "Compra registrada com o comprovante."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês no app",
+     "texto": "Entradas e saídas pra conversar com a direção com base.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto entrou e saiu este mês?",
+      "zymplo": "Os números estão nos relatórios do app; segue o resumo."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Saldo por família",
+     "texto": "O que cada família deve, anotado no nome dela.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "A família Salas pagou parte, falta o resto.",
+      "zymplo": "Anotei o saldo em aberto da família Salas."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Mensalidades geradas",
+     "texto": "Em breve: a cobrança do mês sem montar uma por uma.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Gera as mensalidades do primeiro ano.",
+      "zymplo": "A geração automática está a caminho. Te aviso do vencimento."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Folha da equipe",
+     "texto": "Em breve: o cálculo dos salários."
+    },
+    {
+     "titulo": "Reunião agendada pela internet",
+     "texto": "Em breve: as famílias escolhem o horário da reunião."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele cuida de nota e boletim?",
+     "r": "Não. O Zymplo cobre a parte administrativa; as notas ficam onde vocês já usam."
+    },
+    {
+     "p": "As famílias recebem aviso automático?",
+     "r": "Não. Os lembretes saem depois que você revisa e envia."
+    },
+    {
+     "p": "A secretária pode usar?",
+     "r": "Hoje funciona por uma conta. Dividir entre várias pessoas está a caminho."
+    }
+   ],
+   "cta": "Organizar minha escola"
+  },
+  "en": {
+   "persona": "small private school director or administrator",
+   "titulo": "School admin without spreadsheets that contradict each other",
+   "bajada": "For small private schools: pending fees, purchases, suppliers and paperwork in one place to check.",
+   "dolores": [
+    {
+     "titulo": "Quiet arrears",
+     "texto": "An overdue fee surfaces at month close, when there are already three."
+    },
+    {
+     "titulo": "Purchases without proof",
+     "texto": "Chalk, paper, repairs: some costs have no slip and the year end questions are hard."
+    },
+    {
+     "titulo": "Scattered paperwork",
+     "texto": "Enrolment forms, consents and agreements live in folders, inboxes and phones."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Arrears spotted early",
+     "texto": "Zymplo alerts you to what is late and drafts the family reminder; you send it.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Which families owe fees?",
+      "zymplo": "The Vargas and Salas families are pending. Draft the messages?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Each pupil's file",
+     "texto": "Consents and documents kept, without digging through folders.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Ignacio's outing permission.",
+      "zymplo": "Saved with his documents."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "School suppliers",
+     "texto": "Printer, stationer, transport and what is still owed.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Add the print shop as a supplier.",
+      "zymplo": "Added to your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Purchases recorded",
+     "texto": "Every photographed slip gets noted.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Bought paper for the office, here is the photo.",
+      "zymplo": "Purchase recorded with its slip."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "The month in the app",
+     "texto": "Income and costs, to talk with leadership on facts.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What came in and went out this month?",
+      "zymplo": "The figures are in the app reports; here is the summary."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Balance per family",
+     "texto": "What each family owes, noted under their name.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "The Salas family paid part, the rest is pending.",
+      "zymplo": "Noted the Salas family's open balance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "pagos_recurrentes",
+     "titulo": "Monthly fees generated",
+     "texto": "Coming: the month's charges without building one by one.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Generate first grade fees.",
+      "zymplo": "Automatic generation is coming. I'll alert you to the due date."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Staff payroll",
+     "texto": "Coming: salary calculation."
+    },
+    {
+     "titulo": "Online meeting booking",
+     "texto": "Coming: families pick a meeting time."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it handle grades and report cards?",
+     "r": "No. Zymplo covers admin; grades stay wherever you keep them today."
+    },
+    {
+     "p": "Do families get automatic alerts?",
+     "r": "No. You review reminders and send them yourself."
+    },
+    {
+     "p": "Can the secretary use it?",
+     "r": "Today it runs from one account. Sharing across several people is coming."
+    }
+   ],
+   "cta": "Put my school in order"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Zymplo te avisa de lo atrasado y deja el recordatorio para la familia; lo enviás vos.",
+    "ejemplo": {
+     "zymplo": "Tenés pendientes a la familia Vargas y la familia Salas. ¿Preparo los mensajes?"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Guardá la autorización de salida de Ignacio."
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Sumá a la imprenta como proveedor."
+    }
+   },
+   {},
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Generá las cuotas de primer grado."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "No. Los recordatorios los enviás vos después de revisarlos."
+   },
+   {}
+  ]
+ }
+}

@@ -1,0 +1,430 @@
+{
+ "id": "pasteleria",
+ "textos": {
+  "es": {
+   "persona": "pastelero",
+   "titulo": "Cada torta encargada, con su seña y su fecha",
+   "bajada": "Para quien tiene una pastelería: encargos, señas y clientes ordenados por WhatsApp para que ninguna torta se cruce.",
+   "dolores": [
+    {
+     "titulo": "Dos tortas para el mismo sábado",
+     "texto": "Los encargos llegan por chat, por teléfono y en persona, y recién el viernes ves que no dan las horas."
+    },
+    {
+     "titulo": "La seña que nadie recuerda",
+     "texto": "No queda claro quién dejó adelanto y quién prometió pagar al retirar."
+    },
+    {
+     "titulo": "El detalle que estaba en un audio",
+     "texto": "Relleno, sabor, nombre del cumpleañero: todo perdido entre mensajes."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Calendario de encargos",
+     "texto": "Cuenta el pedido en un audio y Zymplo te lo recuerda a ti antes de la entrega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda torta de chocolate para Camila el sábado, sin nueces",
+      "zymplo": "Agendado para el sábado con esa nota. Te aviso dos días antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "La seña por enlace o Pix",
+     "texto": "Según tu país y la cuenta conectada, creas el cobro y lo compartes tú.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Crea el cobro de la seña de Camila",
+      "zymplo": "Listo, con el importe que me dijiste. Aquí está el enlace para enviarle."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada cliente",
+     "texto": "Guarda quién es, qué encargó y cuándo volvió.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda que Diego prefiere relleno de dulce de leche",
+      "zymplo": "Anotado en la ficha de Diego."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo de la seña",
+     "texto": "Genera el recibo del cobro y compártelo por WhatsApp o correo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Hazme el recibo de la seña de Camila",
+      "zymplo": "Aquí va el recibo para que se lo envíes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras de repostería",
+     "texto": "Crema, chocolate y cajas quedan como gasto desde una foto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto de la compra de chocolate",
+      "zymplo": "Registrada como compra de hoy."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Presupuesto prolijo",
+     "texto": "En camino: vas a poder armar el presupuesto de una torta grande y mandarlo como archivo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Arma un presupuesto de mesa dulce para Valeria",
+      "zymplo": "En camino: el archivo saldría con los productos que me digas y los importes que me dictes."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Receta con su costo",
+     "texto": "En camino: la ficha de cada torta con sus ingredientes y cuánto cuesta hacerla.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Cuánto me cuesta la torta de frutilla?",
+      "zymplo": "En camino: te mostraría el costo según tus ingredientes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos en línea",
+     "texto": "En camino: que el cliente elija sabor y fecha desde un enlace."
+    },
+    {
+     "titulo": "Stock de materia prima",
+     "texto": "En camino: saber cuánta crema y chocolate quedan."
+    },
+    {
+     "titulo": "Tu catálogo",
+     "texto": "En camino: mostrar tus tortas en una página para compartir."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Zymplo le avisa a mi cliente que anoté su encargo?",
+     "r": "No. Te lo recuerda a ti; el mensaje al cliente lo envías tú."
+    },
+    {
+     "p": "¿Puede hacer presupuestos?",
+     "r": "Todavía no, está en camino. Hoy puedes hacer el recibo del cobro."
+    },
+    {
+     "p": "¿Funciona si trabajo solo desde casa?",
+     "r": "Sí. Todo se hace por WhatsApp, sin computadora."
+    }
+   ],
+   "cta": "Ordenar mis encargos"
+  },
+  "pt": {
+   "persona": "confeiteiro",
+   "titulo": "Cada bolo encomendado, com sinal e data certa",
+   "bajada": "Pra quem tem confeitaria: encomendas, sinais e clientes em ordem no WhatsApp pra nenhum bolo se atropelar.",
+   "dolores": [
+    {
+     "titulo": "Dois bolos no mesmo sábado",
+     "texto": "A encomenda chega por chat, telefone e balcão, e só na sexta você vê que não vai dar tempo."
+    },
+    {
+     "titulo": "O sinal que ninguém lembra",
+     "texto": "Não fica claro quem adiantou e quem prometeu pagar na retirada."
+    },
+    {
+     "titulo": "O detalhe que ficou no áudio",
+     "texto": "Recheio, sabor, nome do aniversariante: tudo perdido no meio das mensagens."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Agenda de encomendas",
+     "texto": "Conte o pedido num áudio e o Zymplo lembra você antes da entrega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Agenda bolo de chocolate pra Camila no sábado, sem nozes",
+      "zymplo": "Agendado pra sábado com essa observação. Te aviso dois dias antes."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Sinal por Pix ou link",
+     "texto": "Conforme seu país e a conta conectada, crie a cobrança e você mesmo manda.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a cobrança do sinal da Camila",
+      "zymplo": "Pronto, com o valor que você me disse. Segue o link pra mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Ficha de cada cliente",
+     "texto": "Guarde quem é, o que encomendou e quando voltou.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda que o Diego prefere recheio de doce de leite",
+      "zymplo": "Anotado na ficha do Diego."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Recibo do sinal",
+     "texto": "Gere o recibo do recebimento e compartilhe por WhatsApp ou e-mail.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz o recibo do sinal da Camila",
+      "zymplo": "Aqui está o recibo pra você mandar."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Compras da confeitaria",
+     "texto": "Creme, chocolate e caixas viram gasto com uma foto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da compra de chocolate",
+      "zymplo": "Registrei como compra de hoje."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Orçamento caprichado",
+     "texto": "Em breve: montar o orçamento de um bolo grande e mandar em arquivo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Monta um orçamento de mesa de doces pra Valéria",
+      "zymplo": "Em breve: o arquivo sairia com os itens e os valores que você ditar."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Receita com custo",
+     "texto": "Em breve: a ficha de cada bolo com ingredientes e quanto custa fazer.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Quanto me custa o bolo de morango?",
+      "zymplo": "Em breve: eu mostraria o custo pelos seus ingredientes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Pedidos online",
+     "texto": "Em breve: o cliente escolher sabor e data por um link."
+    },
+    {
+     "titulo": "Estoque de matéria-prima",
+     "texto": "Em breve: saber quanto creme e chocolate ainda tem."
+    },
+    {
+     "titulo": "Seu catálogo",
+     "texto": "Em breve: mostrar seus bolos numa página pra compartilhar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "O Zymplo confirma a encomenda com o cliente?",
+     "r": "Não. Ele lembra você; a mensagem pro cliente é você que manda."
+    },
+    {
+     "p": "Faz orçamento?",
+     "r": "Ainda não, está a caminho. Hoje dá pra gerar o recibo do recebimento."
+    },
+    {
+     "p": "Funciona se eu trabalho sozinho em casa?",
+     "r": "Sim. Tudo pelo WhatsApp, sem computador."
+    }
+   ],
+   "cta": "Organizar minhas encomendas"
+  },
+  "en": {
+   "persona": "pastry chef",
+   "titulo": "Every cake order with its deposit and its date",
+   "bajada": "For pastry shop owners: orders, deposits and clients kept in order on WhatsApp so no two cakes collide.",
+   "dolores": [
+    {
+     "titulo": "Two cakes for the same Saturday",
+     "texto": "Orders arrive by chat, phone and counter, and on Friday you find the hours do not fit."
+    },
+    {
+     "titulo": "The deposit nobody remembers",
+     "texto": "It is unclear who paid ahead and who promised to pay at pickup."
+    },
+    {
+     "titulo": "The detail left in a voice note",
+     "texto": "Filling, flavor, birthday name: all lost among messages."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "agenda",
+     "titulo": "Order calendar",
+     "texto": "Say the order in a voice note and Zymplo reminds you before delivery.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Schedule a chocolate cake for Camila on Saturday, no nuts",
+      "zymplo": "Scheduled for Saturday with that note. I will remind you two days before."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "cobro_link",
+     "titulo": "Deposit by link or Pix",
+     "texto": "Depending on your country and connected account, create the request and share it yourself.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Create Camila's deposit request",
+      "zymplo": "Ready, with the amount you told me. Here is the link to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "A card for each client",
+     "texto": "Keep who they are, what they ordered and when they came back.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note that Diego prefers caramel filling",
+      "zymplo": "Added to Diego's card."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "documentos",
+     "titulo": "Deposit receipt",
+     "texto": "Create the payment receipt and share it by WhatsApp or email.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Make the receipt for Camila's deposit",
+      "zymplo": "Here is the receipt for you to send."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Baking purchases",
+     "texto": "Cream, chocolate and boxes become expenses from one photo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the chocolate purchase",
+      "zymplo": "Saved as a purchase for today."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "presupuestos",
+     "titulo": "Neat quotes",
+     "texto": "Coming soon: build a quote for a big cake and send it as a file.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Build a dessert table quote for Valerie",
+      "zymplo": "Coming soon: the file would list the items and amounts you dictate."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "fichas_tecnicas",
+     "titulo": "Recipe with its cost",
+     "texto": "Coming soon: a sheet for each cake with ingredients and what it costs to make.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "What does the strawberry cake cost me?",
+      "zymplo": "Coming soon: I would show the cost from your ingredients."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Online orders",
+     "texto": "Coming soon: customers choose flavor and date from a link."
+    },
+    {
+     "titulo": "Ingredient stock",
+     "texto": "Coming soon: know how much cream and chocolate is left."
+    },
+    {
+     "titulo": "Your catalog",
+     "texto": "Coming soon: show your cakes on a page you can share."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does Zymplo confirm the order with my client?",
+     "r": "No. It reminds you; you send the client message."
+    },
+    {
+     "p": "Can it make quotes?",
+     "r": "Not yet, it is coming. Today you can create the payment receipt."
+    },
+    {
+     "p": "Does it work if I bake alone at home?",
+     "r": "Yes. Everything happens on WhatsApp, no computer needed."
+    }
+   ],
+   "cta": "Get my cake orders in order"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Contá el pedido en un audio y Zymplo te lo recuerda a vos antes de la entrega.",
+    "ejemplo": {
+     "persona": "Agendá torta de chocolate para Camila el sábado, sin nueces"
+    }
+   },
+   {
+    "texto": "Según tu país y la cuenta conectada, creás el cobro y lo compartís vos.",
+    "ejemplo": {
+     "persona": "Creá el cobro de la seña de Camila"
+    }
+   },
+   {
+    "texto": "Guardá quién es, qué encargó y cuándo volvió.",
+    "ejemplo": {
+     "persona": "Guardá que Diego prefiere relleno de dulce de leche"
+    }
+   },
+   {
+    "texto": "Generá el recibo del cobro y compartilo por WhatsApp o correo.",
+    "ejemplo": {
+     "persona": "Haceme el recibo de la seña de Camila"
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Armá un presupuesto de mesa dulce para Valeria"
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {
+    "r": "No. Te lo recuerda a vos; el mensaje al cliente lo enviás vos."
+   },
+   {
+    "r": "Todavía no, está en camino. Hoy podés hacer el recibo del cobro."
+   },
+   {}
+  ]
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "id": "cantera-y-arenera",
+ "textos": {
+  "es": {
+   "persona": "arenero",
+   "titulo": "Cada viaje de árido, cobrado y sin vales perdidos",
+   "bajada": "Anota por WhatsApp saldos, gastos de máquinas y ventas de arena y piedra, y mira cómo cierra el mes.",
+   "dolores": [
+    {
+     "titulo": "El vale que se mojó",
+     "texto": "El camionero vuelve con un papel arrugado o sin él, y el viaje queda en discusión."
+    },
+    {
+     "titulo": "La obra paga a fin de mes",
+     "texto": "Salen camiones todos los días y al cerrar cuesta saber cuánto debe cada constructora."
+    },
+    {
+     "titulo": "El gasoil no perdona",
+     "texto": "Pala, zaranda y camiones gastan sin parar y los comprobantes quedan en la cabina."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Deudas de cada obra",
+     "texto": "Consulta lo pendiente y vencido, y marca cuando te paguen.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Cuánto me debe la obra de Andrés?",
+      "zymplo": "Te muestro el saldo pendiente y lo vencido de Andrés."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Gasoil y repuestos",
+     "texto": "Anota combustible, mallas y repuestos; una foto del comprobante deja el gasto.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Cargué gasoil a la pala",
+      "zymplo": "¿Cuánto fue? Lo registro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Ventas registradas",
+     "texto": "Pregunta por las ventas anotadas de arena, ripio y piedra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué ventas registré esta semana?",
+      "zymplo": "Estas son las ventas anotadas de la semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Resumen para decidir",
+     "texto": "Mira ingresos y gastos registrados, y exporta los informes desde la app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Dame el resumen de ingresos y gastos",
+      "zymplo": "Aquí va con lo que tienes registrado."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura del despacho",
+     "texto": "Prepara y emite tu factura o nota electrónica según tu país, donde ya está habilitada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Factura los viajes de Andrés",
+      "zymplo": "Si tu país está habilitado, la preparo para que la revises."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "balanza",
+     "titulo": "Del pesaje al ticket",
+     "texto": "Estamos preparando el registro de cada pesada en balanza.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Toma el peso del camión en la balanza",
+      "zymplo": "La conexión con balanza está en camino. Por ahora puedo registrar la venta que me dictes."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Acopios",
+     "texto": "En camino: saber cuánto queda de cada material en el patio."
+    },
+    {
+     "titulo": "Viajes ordenados",
+     "texto": "En camino: armar el recorrido de los camiones por destino."
+    },
+    {
+     "titulo": "Camiones ubicados",
+     "texto": "En camino: ver dónde va cada unidad."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Se conecta con mi balanza?",
+     "r": "Todavía no, está en camino."
+    },
+    {
+     "p": "¿Controla los viajes del camionero?",
+     "r": "Puedes anotarlos como trabajos en la agenda o registrar la venta. El control de viajes aún no está."
+    },
+    {
+     "p": "¿Cómo se usa en el patio?",
+     "r": "Por WhatsApp, escribiendo o mandando audio."
+    }
+   ],
+   "cta": "Anota el primer saldo de obra"
+  },
+  "pt": {
+   "persona": "areeiro",
+   "titulo": "Cada carga de areia cobrada, sem vale perdido",
+   "bajada": "Anote pelo WhatsApp saldos, gastos das máquinas e vendas de areia e pedra, e veja como fecha o mês.",
+   "dolores": [
+    {
+     "titulo": "O vale que molhou",
+     "texto": "O caminhoneiro volta com papel amassado ou sem ele, e a viagem vira discussão."
+    },
+    {
+     "titulo": "A obra paga no fim do mês",
+     "texto": "Sai caminhão todo dia e no fechamento é difícil saber quanto cada construtora deve."
+    },
+    {
+     "titulo": "O diesel não perdoa",
+     "texto": "Pá, peneira e caminhão gastam sem parar e os comprovantes ficam na cabine."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Dívidas de cada obra",
+     "texto": "Consulte o pendente e o vencido e marque quando pagarem.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Quanto a obra do Andrés me deve?",
+      "zymplo": "Te mostro o saldo pendente e o vencido do Andrés."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Diesel e peças",
+     "texto": "Anote combustível, telas e peças; uma foto do comprovante registra a despesa.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Abasteci a pá carregadeira",
+      "zymplo": "Quanto foi? Registro."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Vendas registradas",
+     "texto": "Pergunte pelas vendas anotadas de areia, cascalho e pedra.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Que vendas registrei nesta semana?",
+      "zymplo": "Essas são as vendas anotadas da semana."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Resumo pra decidir",
+     "texto": "Veja receitas e despesas registradas e exporte os relatórios pelo app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me dá o resumo de receitas e despesas",
+      "zymplo": "Aqui vai com o que você registrou."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota da carga",
+     "texto": "Prepare e emita sua nota eletrônica conforme o seu país, onde já está liberada.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Emite a nota das viagens do Andrés",
+      "zymplo": "Se seu país estiver liberado, preparo pra você conferir."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "balanza",
+     "titulo": "Da pesagem ao ticket",
+     "texto": "Estamos preparando o registro de cada pesagem na balança.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Puxa o peso do caminhão na balança",
+      "zymplo": "A ligação com a balança está a caminho. Por enquanto registro a venda que você ditar."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Montes no pátio",
+     "texto": "A caminho: saber quanto resta de cada material no pátio."
+    },
+    {
+     "titulo": "Viagens organizadas",
+     "texto": "A caminho: montar o trajeto dos caminhões por destino."
+    },
+    {
+     "titulo": "Caminhões localizados",
+     "texto": "A caminho: ver por onde anda cada veículo."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Liga na minha balança?",
+     "r": "Ainda não, está a caminho."
+    },
+    {
+     "p": "Controla as viagens do caminhoneiro?",
+     "r": "Você pode anotar como serviço na agenda ou registrar a venda. O controle de viagens ainda não existe."
+    },
+    {
+     "p": "Como se usa no pátio?",
+     "r": "Pelo WhatsApp, escrevendo ou mandando áudio."
+    }
+   ],
+   "cta": "Anote o primeiro saldo de obra"
+  },
+  "en": {
+   "persona": "sand pit operator",
+   "titulo": "Every load of aggregate paid for, no lost slips",
+   "bajada": "Note balances, machine costs and sand and stone sales on WhatsApp, and see how the month closes.",
+   "dolores": [
+    {
+     "titulo": "The slip that got wet",
+     "texto": "The driver comes back with a crumpled paper or none, and the trip is disputed."
+    },
+    {
+     "titulo": "Sites pay at month end",
+     "texto": "Trucks leave every day and at closing it is hard to know what each builder owes."
+    },
+    {
+     "titulo": "Diesel never stops",
+     "texto": "Loader, screen and trucks burn money nonstop and the receipts stay in the cab."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "cobranza",
+     "titulo": "Debts per site",
+     "texto": "Check what is pending and overdue and mark when they pay.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "How much does Andrés's site owe me?",
+      "zymplo": "Here is Andrés's pending and overdue balance."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Diesel and parts",
+     "texto": "Note fuel, screen mesh and parts; a photo of the receipt logs the expense.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I fuelled the loader",
+      "zymplo": "How much was it? I will record it."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Recorded sales",
+     "texto": "Ask about recorded sales of sand, gravel and stone.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What sales did I record this week?",
+      "zymplo": "These are this week's recorded sales."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "A summary to decide",
+     "texto": "See recorded income and expenses and export reports from the app.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Give me the income and expense summary",
+      "zymplo": "Here it is with what you have recorded."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoice for the loads",
+     "texto": "Prepare and issue your electronic invoice for your country, where already enabled.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Andrés's trips",
+      "zymplo": "If your country is enabled, I will prepare it for you to check."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "balanza",
+     "titulo": "From weighing to ticket",
+     "texto": "We are preparing records for each weighbridge reading.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Read the truck weight from the scale",
+      "zymplo": "Scale connection is on the way. For now I can record the sale you dictate."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Stockpiles",
+     "texto": "On the way: know how much of each material is left in the yard."
+    },
+    {
+     "titulo": "Ordered trips",
+     "texto": "On the way: plan truck routes by destination."
+    },
+    {
+     "titulo": "Trucks located",
+     "texto": "On the way: see where each vehicle is."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it connect to my scale?",
+     "r": "Not yet, it is on the way."
+    },
+    {
+     "p": "Does it control driver trips?",
+     "r": "You can note them as jobs in the calendar or record the sale. Trip control is not there yet."
+    },
+    {
+     "p": "How do I use it in the yard?",
+     "r": "Through WhatsApp, typing or sending audio."
+    }
+   ],
+   "cta": "Note your first site balance"
+  }
+ },
+ "voseo": {
+  "bajada": "Anotá por WhatsApp saldos, gastos de máquinas y ventas de arena y piedra, y mirá cómo cierra el mes.",
+  "resuelve": [
+   {
+    "texto": "Consultá lo pendiente y vencido, y marcá cuando te paguen."
+   },
+   {
+    "texto": "Anotá combustible, mallas y repuestos; una foto del comprobante deja el gasto."
+   },
+   {
+    "texto": "Preguntá por las ventas anotadas de arena, ripio y piedra."
+   },
+   {
+    "texto": "Mirá ingresos y gastos registrados, y exportá los informes desde la app.",
+    "ejemplo": {
+     "zymplo": "Acá va con lo que tenés registrado."
+    }
+   },
+   {
+    "texto": "Prepará y emití tu factura o nota electrónica según tu país, donde ya está habilitada.",
+    "ejemplo": {
+     "persona": "Facturá los viajes de Andrés"
+    }
+   },
+   {
+    "ejemplo": {
+     "persona": "Tomá el peso del camión en la balanza"
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Podés anotarlos como trabajos en la agenda o registrar la venta. El control de viajes aún no está."
+   },
+   {}
+  ],
+  "cta": "Anotá el primer saldo de obra"
+ }
+}

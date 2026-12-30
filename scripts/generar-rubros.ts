@@ -2,7 +2,8 @@
  * Escribe la página de cada rubro («Lo que Zymplo hace para …») en cada portada: `<portada>/rubros/<id>/index.html`.
  *
  * Los textos salen de `web-nueva/rubros.json`, que exporta la fuente de la web nueva con los mismos datos que dibujan la portada
- * (el directorio, la caja de la primera pantalla y el bloque de cada herramienta). El aspecto sale de la portada ya publicada en
+ * (el directorio, la caja de la primera pantalla y el bloque de cada herramienta). El rubro que tiene ficha en `web-nueva/fichas/`
+ * sale con la suya (`pagina-de-rubro.ts`). El aspecto sale de la portada ya publicada en
  * `dist/`: su hoja de estilos (con las animaciones de la caja), su guion de tema y su pie. Acá no se escribe ningún texto.
  *
  * El país: la portada lo decide en el navegador y cambia sus textos (voz, nombres, lo que no se dice de facturar). La página de
@@ -19,20 +20,12 @@ import { PORTALES, carpetaDeRubro, type Idioma, type Portal } from './portales-r
 import { GUION_DEL_ANFITRION } from './web-nueva-anfitrion';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
 import { RUBRO_DE_REFERENCIA, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
+import { ESTILOS_DE_FICHA, contenidoDe, esc, type Lugar } from './pagina-de-rubro';
+import { leerFichas } from './fichas-de-rubro';
 
 const DIST = join(process.cwd(), 'dist');
 /** Cloudflare Pages no publica más archivos que éstos por sitio. */
 const TOPE_DE_ARCHIVOS = 20_000;
-
-type Paso = { title: string; body: string };
-type Caso = { boton: string; producto: string; nombre: string; pagina: string; motto: string; lineas: { strong?: string; text: string }[]; primerDia: Paso[]; hace: Paso[]; nota: string };
-type Lugar = {
-  ui: Record<'titulo' | 'herramienta' | 'primerDia' | 'hace' | 'empezar' | 'conocer' | 'otro' | 'inicio', string>;
-  casos: Record<string, Caso>;
-  saludo: string;
-  whatsapp: string;
-  rubros: { id: string; n: string; caso: string; familia: string }[];
-};
 
 function fallar(mensaje: string): never {
   console.error(`❌ generar-rubros: ${mensaje}`);
@@ -47,7 +40,6 @@ for (const porPais of Object.values(datos)) {
     for (const id of RUBROS_DE_COMERCIO) (lugar.rubros.find((r) => r.id === id) ?? fallar(`${pais}: no está «${id}»`)).familia = grupo;
   }
 }
-const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const unica = (html: string, re: RegExp, que: string, de: string) => html.match(re)?.[0] ?? fallar(`${de}: no encuentro ${que}`);
 
 /** Saca cada `<div …atributo…>` entero, con lo que tenga adentro. */
@@ -123,24 +115,14 @@ const PROPIOS = `
 @media (min-width:64rem){.ru-placa{padding:3rem}}
 `;
 
-const TILDE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
-
-const tarjetas = (titulo: string, pasos: Paso[]) =>
-  pasos.length
-    ? `<section class="ru-ancho ru-seccion sol-entra"><h2 class="ru-encabezado font-display">${esc(titulo)}</h2><ul class="ru-tarjetas">${pasos
-        .map((s) => `<li class="ru-tarjeta"><h3 class="font-display">${esc(s.title)}</h3><p>${esc(s.body)}</p></li>`)
-        .join('')}</ul></section>`
-    : '';
-
 const hojas = new Map<string, string>();
 /** La hoja va una vez por dominio, con la huella en el nombre: cada carpeta de país tiene que tener la suya. */
 function hojaDe(anfitrion: string, estilos: string): string {
-  const todo = estilos + PROPIOS;
-  const nombre = `_next/static/chunks/rubros-${createHash('sha256').update(todo).digest('hex').slice(0, 16)}.css`;
+  const nombre = `_next/static/chunks/rubros-${createHash('sha256').update(estilos).digest('hex').slice(0, 16)}.css`;
   const destino = join(DIST, anfitrion, nombre);
   if (!hojas.has(destino)) {
     mkdirSync(dirname(destino), { recursive: true });
-    writeFileSync(destino, todo);
+    writeFileSync(destino, estilos);
     hojas.set(destino, nombre);
   }
   return `/${nombre}`;
@@ -155,39 +137,7 @@ const GUION_DE_LA_VARIANTE =
   "var q=function(s,v){var e=d.querySelector(s);if(e)e.setAttribute('content',v)};q('meta[name=\"description\"]',t.getAttribute('data-descripcion'));" +
   "q('meta[property=\"og:title\"]',d.title);q('meta[property=\"og:description\"]',t.getAttribute('data-descripcion'))}catch(e){}})()";
 
-/** Lo que dice la página de un rubro a quien está en un país: título, descripción y cuerpo (cabecera y contenido). */
-function contenidoDe(p: Portal, lugar: Lugar, id: string, marca: string) {
-  const r = lugar.rubros.find((x) => x.id === id) ?? fallar(`«${id}» no está en todos los países`);
-  const c = lugar.casos[r.caso] ?? fallar(`«${r.id}» tiene el caso «${r.caso}», que no existe`);
-  const { ui } = lugar;
-  const inicio = `/${p.prefijo}`;
-  const titulo = ui.titulo.replace('{rubro}', r.n);
-  const resumen = c.lineas.length ? c.lineas.map((l) => `${l.strong ? `${l.strong} ` : ''}${l.text}`) : c.hace.map((h) => h.title);
-  const descripcion = `${c.nombre}: ${c.motto}. ${resumen.join(' ')}`;
-  const empezar = `${lugar.whatsapp}?text=${encodeURIComponent(`${lugar.saludo}: ${r.n}`)}`;
-  const boton = esc(c.boton || ui.empezar);
-  const lineas = c.lineas.length
-    ? `<ul class="ru-lineas">${c.lineas
-        .map((l, i) => `<li><span aria-hidden="true" class="ru-tilde caja-tilde" style="--i:${i}">${TILDE}</span><span>${l.strong ? `<strong class="font-display">${esc(l.strong)}</strong> ` : ''}${esc(l.text)}</span></li>`)
-        .join('')}</ul>`
-    : '';
-  const cuerpo =
-    `<header class="ru-ancho ru-cabeza"><a class="ru-marca font-display" href="${inicio}">${marca.replace(' role="img" aria-label="Zymplo"', ' aria-hidden="true"')}Zymplo</a>` +
-    `<a class="ru-enlace" href="${inicio}#rubros">${esc(ui.otro)}</a></header><main id="contenido">` +
-    `<div class="theme-dark bg-background text-foreground"><div class="ru-ancho" style="padding-top:2rem;padding-bottom:2rem">` +
-    `<div data-product="${c.producto}" class="product-plate caja-entra ru-placa"><p class="ru-sub">${esc(r.familia)}</p>` +
-    `<span aria-hidden="true" class="product-bar" style="display:block;width:4rem;height:.375rem;border-radius:999px"></span>` +
-    `<h1 class="ru-titulo font-display">${esc(titulo)}</h1><p class="ru-sub">${esc(ui.herramienta.replace('{producto}', c.nombre))} · ${esc(c.motto)}</p>` +
-    lineas +
-    `<div class="ru-acciones"><a class="ru-boton" data-empezar="${r.id}" href="${esc(empezar)}" rel="noopener noreferrer">${boton}</a>` +
-    `<a class="ru-enlace" href="${inicio}${c.pagina.slice(1)}/">${esc(ui.conocer.replace('{producto}', c.nombre))}</a></div></div></div></div>` +
-    tarjetas(ui.primerDia, c.primerDia) +
-    tarjetas(ui.hace.replace('{producto}', c.nombre), c.hace) +
-    `<div class="ru-ancho ru-seccion">${c.nota ? `<p class="ru-nota">${esc(c.nota)}</p>` : ''}<div class="ru-acciones"><a class="ru-boton" href="${esc(empezar)}" rel="noopener noreferrer">${boton}</a>` +
-    `<a class="ru-enlace" href="${inicio}">${esc(ui.inicio)}</a></div></div></main>`;
-  return { titulo, descripcion, cuerpo };
-}
-
+const fichas = leerFichas();
 const paginas = new Map<string, number>();
 const delMapa: string[] = [];
 
@@ -195,14 +145,16 @@ for (const p of PORTALES) {
   const porPais = datos[p.idioma] ?? fallar(`rubros.json no trae ${p.idioma}`);
   const lugar = porPais[p.pais] ?? fallar(`rubros.json no trae ${p.idioma}/${p.pais}`);
   const { estilos, clase, lang, tema, pais, pie, marca, imagen } = deLaPortada(p);
-  const hoja = hojaDe(p.anfitrion, estilos);
+  const hoja = hojaDe(p.anfitrion, estilos + PROPIOS);
+  const hojaConFicha = fichas.size ? hojaDe(p.anfitrion, estilos + PROPIOS + ESTILOS_DE_FICHA) : hoja;
   const otrosPaises = (p.pais === 'otro' ? Object.keys(porPais) : (PAISES_SIN_RUTA_DE_NOTA as readonly string[]).filter((x) => x in porPais)).filter((x) => x !== p.pais);
   for (const r of lugar.rubros) {
-    const base = contenidoDe(p, lugar, r.id, marca);
+    const ficha = fichas.get(r.id);
+    const base = contenidoDe(p, lugar, r.id, marca, ficha, p.pais);
     // Una <template> por contenido distinto, con los países que lo leen.
     const variantes = new Map<string, { paises: string[]; v: typeof base }>();
     for (const otro of otrosPaises) {
-      const v = contenidoDe(p, porPais[otro], r.id, marca);
+      const v = contenidoDe(p, porPais[otro], r.id, marca, ficha, otro);
       const clave = JSON.stringify(v);
       if (clave === JSON.stringify(base)) continue;
       const ya = variantes.get(clave);
@@ -222,9 +174,9 @@ for (const p of PORTALES) {
       (['es', 'pt', 'en'] as const).map((i) => `<link rel="alternate" hreflang="${i}" href="${direccion(i)}"/>`).join('') +
       `<meta property="og:title" content="${esc(base.titulo)}"/><meta property="og:description" content="${esc(base.descripcion)}"/><meta property="og:url" content="${propia}"/>` +
       (imagen ? `<meta property="og:image" content="${imagen}"/>` : '') +
-      `<link rel="icon" href="/icon.svg" type="image/svg+xml"/><link rel="stylesheet" href="${hoja}"/>` +
+      `<link rel="icon" href="/icon.svg" type="image/svg+xml"/><link rel="stylesheet" href="${ficha ? hojaConFicha : hoja}"/>` +
       `<script>${tema}</script><script>${GUION_DEL_ANFITRION}</script><script>${pais}</script></head>` +
-      `<body class="antialiased bg-background text-foreground" data-rubro="${r.id}">` +
+      `<body class="antialiased bg-background text-foreground" data-rubro="${r.id}"${ficha ? ' data-ficha=""' : ''}>` +
       `<div data-ru-cuerpo="">${base.cuerpo}</div>` +
       [...variantes.values()]
         .map(({ paises, v }) => `<template data-ru-pais="${paises.join(' ')}" data-titulo="${esc(v.titulo)}" data-descripcion="${esc(v.descripcion)}">${v.cuerpo}</template>`)
@@ -251,4 +203,4 @@ const archivos = contar(DIST);
 if (archivos > TOPE_DE_ARCHIVOS) fallar(`dist/ tiene ${archivos} archivos y el tope es ${TOPE_DE_ARCHIVOS}`);
 
 const total = [...paginas.values()].reduce((a, b) => a + b, 0);
-console.log(`generar-rubros: ${total} páginas de rubro en ${paginas.size} portadas · ${delMapa.length} en el mapa · dist/ con ${archivos} archivos (tope ${TOPE_DE_ARCHIVOS})`);
+console.log(`generar-rubros: ${fichas.size} rubros con ficha · ${total} páginas de rubro en ${paginas.size} portadas · ${delMapa.length} en el mapa · dist/ con ${archivos} archivos (tope ${TOPE_DE_ARCHIVOS})`);

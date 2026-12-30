@@ -1,0 +1,373 @@
+{
+ "id": "ganaderia",
+ "textos": {
+  "es": {
+   "persona": "ganadero",
+   "titulo": "El corral y las cuentas del ganado, anotados con un audio",
+   "bajada": "Para quien cría hacienda: vacunas que avisan, ventas a plazo controladas y el gasto de cada mes sin juntar papeles.",
+   "dolores": [
+    {
+     "titulo": "La vacuna se pasa",
+     "texto": "Entre aguadas, alambres y partos, la fecha de la vacuna o del servicio se corre sin que nadie avise."
+    },
+    {
+     "titulo": "Venta de tropa a plazo",
+     "texto": "El remate o el vecino paga más tarde. Meses después cuesta recordar qué quedó saldado."
+    },
+    {
+     "titulo": "La libreta del peón",
+     "texto": "Lo que pasó en el corral llega por recado o en un cuaderno mojado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Sanidad con aviso",
+     "texto": "Vacunas, desparasitación, destete. Dices la fecha y te avisa a ti.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Avísame en tres semanas el refuerzo de la tropa de recría.",
+      "zymplo": "Anotado. En tres semanas te aviso del refuerzo de la recría."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Ventas a plazo sin memoria",
+     "texto": "Cada venta que se paga después queda anotada con el nombre del comprador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Le vendí terneros a Ortiz, paga después de la feria.",
+      "zymplo": "¿Anoto la venta a Ortiz como pendiente de cobro? Confírmame."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Sal, ración y remedios",
+     "texto": "Foto del comprobante y el gasto queda anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto del comprobante de sal mineral y antiparasitario.",
+      "zymplo": "Guardé la compra de sal mineral y antiparasitario como gasto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Compradores y vecinos ordenados",
+     "texto": "Frigorífico, remate, invernador. Cada uno con sus datos y lo que te compró.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué me compró Ortiz este año?",
+      "zymplo": "Te muestro las ventas anotadas a Ortiz y si queda algo pendiente."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Faenas anotadas",
+     "texto": "Arreglar alambre, mover potrero, limpiar tajamar. Queda la lista y se marca lo hecho.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota: arreglar el alambre del potrero tres.",
+      "zymplo": "Tarea anotada: arreglar el alambre del potrero tres."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "El mes en la app",
+     "texto": "Ingresos y gastos ordenados para mirar con calma o mostrar al contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Dónde veo el resumen del mes?",
+      "zymplo": "En la app, en reportes. Ahí están las ventas y los gastos que anotaste."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Ubicación de vehículos",
+     "texto": "En camino: saber por dónde anda la camioneta del establecimiento."
+    },
+    {
+     "titulo": "Potreros y recorridos en el mapa",
+     "texto": "En camino: ver dónde está cada lote y por dónde llegar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Lleva el stock de cabezas?",
+     "r": "El control de existencias está en camino. Hoy quedan las ventas, las compras, las tareas y los avisos."
+    },
+    {
+     "p": "¿El peón puede usarlo?",
+     "r": "Hoy está pensado para ti, el dueño. El peón te manda el recado y tú lo dictas."
+    },
+    {
+     "p": "¿Sirve para tambo y cría a la vez?",
+     "r": "Sí. Anotas lo que sea con tus palabras: leche entregada, terneros vendidos o ración comprada."
+    }
+   ],
+   "cta": "Ordenar mi hacienda por WhatsApp"
+  },
+  "pt": {
+   "persona": "pecuarista",
+   "titulo": "Curral e contas do gado anotados com um áudio",
+   "bajada": "Pra quem cria gado: vacina que avisa, venda a prazo sob controle e o gasto do mês sem juntar papel.",
+   "dolores": [
+    {
+     "titulo": "A vacina passa do dia",
+     "texto": "Entre bebedouro, cerca e parto, a data da vacina ou da cobertura passa sem ninguém avisar."
+    },
+    {
+     "titulo": "Venda de boi a prazo",
+     "texto": "O leilão ou o vizinho paga depois. Meses mais tarde é difícil lembrar o que já foi acertado."
+    },
+    {
+     "titulo": "A caderneta do peão",
+     "texto": "O que aconteceu no curral chega por recado ou num caderno molhado."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Sanidade com lembrete",
+     "texto": "Vacina, vermífugo, desmama. Você fala a data e ele avisa você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Me avisa daqui a três semanas do reforço dos garrotes da recria.",
+      "zymplo": "Anotado. Daqui a três semanas te aviso do reforço da recria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Venda a prazo sem depender da memória",
+     "texto": "Cada venda pra receber depois fica anotada com o nome do comprador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi bezerro pro Ortiz, ele paga depois da feira.",
+      "zymplo": "Anoto a venda pro Ortiz como a receber? Me confirma."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Sal, ração e remédio",
+     "texto": "Foto do comprovante e o gasto fica anotado.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Foto da nota do sal mineral e do vermífugo.",
+      "zymplo": "Registrei a compra de sal mineral e vermífugo como gasto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Compradores organizados",
+     "texto": "Frigorífico, leiloeiro, invernista. Cada um com os dados e o que comprou de você.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que o Ortiz comprou de mim esse ano?",
+      "zymplo": "Te mostro as vendas anotadas pro Ortiz e se ficou algo em aberto."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Serviços da lida anotados",
+     "texto": "Arrumar cerca, trocar de piquete, limpar açude. Fica a lista e você marca o que fez.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Anota: consertar a cerca do piquete três.",
+      "zymplo": "Tarefa anotada: consertar a cerca do piquete três."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "O mês no app",
+     "texto": "Entradas e gastos organizados pra ver com calma ou mostrar pro contador.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Onde vejo o resumo do mês?",
+      "zymplo": "No app, em relatórios. Lá estão as vendas e os gastos que você anotou."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Localização dos veículos",
+     "texto": "Em breve: saber por onde anda a caminhonete da fazenda."
+    },
+    {
+     "titulo": "Pastos e trajetos no mapa",
+     "texto": "Em breve: ver onde está cada lote e como chegar."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Controla o número de cabeças?",
+     "r": "O controle de estoque está a caminho. Hoje ficam vendas, compras, tarefas e lembretes."
+    },
+    {
+     "p": "O peão consegue usar?",
+     "r": "Hoje é pensado pra você, o dono. O peão te passa o recado e você dita."
+    },
+    {
+     "p": "Serve pra leite e corte juntos?",
+     "r": "Serve. Você anota do seu jeito: leite entregue, bezerro vendido ou ração comprada."
+    }
+   ],
+   "cta": "Organizar meu gado pelo WhatsApp"
+  },
+  "en": {
+   "persona": "cattle rancher",
+   "titulo": "Cattle dates and accounts, noted with one voice message",
+   "bajada": "For ranchers: vaccine dates that alert you, sales on credit under control and monthly costs without piles of paper.",
+   "dolores": [
+    {
+     "titulo": "Shot dates slip by",
+     "texto": "Between water troughs, fences and calving, vaccine and breeding dates pass with no one saying a word."
+    },
+    {
+     "titulo": "Cattle sold on credit",
+     "texto": "The auction or the neighbor pays later. Months on, it is hard to recall what was settled."
+    },
+    {
+     "titulo": "The ranch hand notebook",
+     "texto": "What happened in the pens arrives as hearsay or in a soggy notebook."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "recordatorios",
+     "titulo": "Herd health with reminders",
+     "texto": "Vaccines, deworming, weaning. Say the date and you get the alert.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Remind me in three weeks about the booster for the stockers.",
+      "zymplo": "Noted. In three weeks I will remind you about the stocker booster."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Sales on credit, off your mind",
+     "texto": "Every sale paid later is noted under the buyer name.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "I sold calves to Ortiz, he pays after the fair.",
+      "zymplo": "Should I note the sale to Ortiz as pending payment? Please confirm."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Salt, feed and meds",
+     "texto": "Photograph the receipt and the expense is saved.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Photo of the receipt for mineral salt and dewormer.",
+      "zymplo": "Saved the mineral salt and dewormer purchase as an expense."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "clientes",
+     "titulo": "Buyers kept in order",
+     "texto": "Packer, auctioneer, feeder. Each with details and what they bought from you.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What did Ortiz buy from me this year?",
+      "zymplo": "Here are the sales noted for Ortiz and anything still pending."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "tareas",
+     "titulo": "Ranch chores on a list",
+     "texto": "Fix fence, rotate paddock, clean the pond. Keep the list and tick off what is done.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Note: fix the fence in paddock three.",
+      "zymplo": "Task saved: fix the fence in paddock three."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "reportes",
+     "titulo": "Your month in the app",
+     "texto": "Income and costs laid out to review calmly or show your accountant.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Where do I see the month summary?",
+      "zymplo": "In the app, under reports. Your noted sales and expenses are there."
+     },
+     "estado": "hoy"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Where your vehicles are",
+     "texto": "Coming: know where the ranch truck is."
+    },
+    {
+     "titulo": "Paddocks and routes on a map",
+     "texto": "Coming: see where each herd is and how to get there."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it track head count?",
+     "r": "Inventory tracking is coming. Today you get sales, purchases, chores and reminders."
+    },
+    {
+     "p": "Can my ranch hand use it?",
+     "r": "Today it is built for you, the owner. Your hand tells you and you dictate it."
+    },
+    {
+     "p": "Does it fit both dairy and beef?",
+     "r": "Yes. Note things in your own words: milk delivered, calves sold or feed bought."
+    }
+   ],
+   "cta": "Organize my ranch on WhatsApp"
+  }
+ },
+ "voseo": {
+  "resuelve": [
+   {
+    "texto": "Vacunas, desparasitación, destete. Decís la fecha y te avisa a vos.",
+    "ejemplo": {
+     "persona": "Avisame en tres semanas el refuerzo de la tropa de recría."
+    }
+   },
+   {
+    "ejemplo": {
+     "zymplo": "¿Anoto la venta a Ortiz como pendiente de cobro? Confirmame."
+    }
+   },
+   {},
+   {},
+   {
+    "ejemplo": {
+     "persona": "Anotá: arreglar el alambre del potrero tres."
+    }
+   },
+   {}
+  ],
+  "preguntas": [
+   {},
+   {
+    "r": "Hoy está pensado para vos, el dueño. El peón te manda el recado y vos lo dictás."
+   },
+   {
+    "r": "Sí. Anotás lo que sea con tus palabras: leche entregada, terneros vendidos o ración comprada."
+   }
+  ]
+ }
+}

@@ -1,0 +1,431 @@
+{
+ "id": "repuestos",
+ "textos": {
+  "es": {
+   "persona": "repuestero",
+   "titulo": "Cuentas de talleres y pedidos de repuestos bajo control",
+   "bajada": "Para quienes venden repuestos: lo fiado a cada taller, las ventas y compras registradas y tus proveedores a mano.",
+   "dolores": [
+    {
+     "titulo": "Cuentas en libretas",
+     "texto": "Cada taller lleva piezas \"a la cuenta\" y sumarlas lleva horas."
+    },
+    {
+     "titulo": "Proveedor que no aparece",
+     "texto": "Buscas quién trae esa bomba y el número está en algún chat viejo."
+    },
+    {
+     "titulo": "Ventas al paso",
+     "texto": "Lámparas y correas salen sin quedar anotadas."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "La cuenta de cada taller",
+     "texto": "Registra lo que cada mecánico quedó debiendo y pregúntalo.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "¿Qué tiene pendiente el taller de Ricardo?",
+      "zymplo": "Ricardo debe un juego de juntas, filtros y una bomba de agua."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Ventas del mostrador",
+     "texto": "Di qué vendiste y queda como ingreso.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendí dos correas y una batería.",
+      "zymplo": "Anotado: dos correas y una batería."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Quién trae cada cosa",
+     "texto": "Guarda tus distribuidores para no buscarlos.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Guarda a Delia, me trae filtros.",
+      "zymplo": "Delia quedó en tus proveedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "Lo que entra al depósito",
+     "texto": "Registra cada pedido que llega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Llegaron los filtros de Delia.",
+      "zymplo": "Compra registrada: filtros."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Factura al taller",
+     "texto": "Emite tu factura o nota según tu país desde el chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Haz la factura de las juntas para Ricardo.",
+      "zymplo": "Datos de Ricardo listos. ¿La emito?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock por código, en camino",
+     "texto": "Pronto vas a poder preguntar si queda una pieza antes de prometerla.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "¿Hay bomba de agua para ese motor?",
+      "zymplo": "Aún no llevo stock: está en camino."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Mostrador completo, en camino",
+     "texto": "Pronto vas a poder armar la venta con varios productos.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Arma la venta de tres piezas.",
+      "zymplo": "Cuando esté disponible, vas a cerrar la venta entera."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cotizaciones a talleres",
+     "texto": "En camino: mandar precios antes de vender."
+    },
+    {
+     "titulo": "Datos para el contador",
+     "texto": "En camino: el mes ordenado."
+    },
+    {
+     "titulo": "Catálogo",
+     "texto": "En camino: mostrar tus piezas en la web."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "¿Arma cuotas para los talleres?",
+     "r": "No. Guarda el saldo pendiente de cada uno, sin plan de cuotas."
+    },
+    {
+     "p": "¿Anota un cobro sin confirmar?",
+     "r": "No. Los cobros los pregunta antes de guardarlos."
+    },
+    {
+     "p": "¿Puedo empezar sin cargar todo mi catálogo?",
+     "r": "Sí, empiezas anotando ventas y cuentas; el stock todavía no está."
+    }
+   ],
+   "cta": "Llevar mis cuentas de repuestos"
+  },
+  "pt": {
+   "persona": "vendedor de autopeças",
+   "titulo": "Contas das oficinas e pedidos de peça sob controle",
+   "bajada": "Para quem vende autopeça: acompanhe o fiado de cada oficina, registre vendas e compras e tenha os fornecedores à mão.",
+   "dolores": [
+    {
+     "titulo": "Caderneta de fiado",
+     "texto": "Cada oficina leva peça \"na conta\" e somar tudo leva horas."
+    },
+    {
+     "titulo": "Fornecedor sumido",
+     "texto": "Você procura quem traz aquela bomba e o número está numa conversa velha."
+    },
+    {
+     "titulo": "Venda de passagem",
+     "texto": "Lâmpada e correia saem sem ficar anotadas."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "A conta de cada oficina",
+     "texto": "Registre o que cada mecânico ficou devendo e pergunte.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "O que a oficina do Ricardo deve?",
+      "zymplo": "O Ricardo deve um jogo de juntas, filtros e uma bomba d'água."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Venda de balcão",
+     "texto": "Fale o que vendeu e entra como receita.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Vendi duas correias e uma bateria.",
+      "zymplo": "Anotado: duas correias e uma bateria."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Quem traz cada coisa",
+     "texto": "Guarde seus distribuidores pra não caçar.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Salva a Délia, ela traz filtro.",
+      "zymplo": "Délia guardada nos seus fornecedores."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "O que entra no depósito",
+     "texto": "Registre cada pedido que chega.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Chegaram os filtros da Délia.",
+      "zymplo": "Compra registrada: filtros."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Nota pra oficina",
+     "texto": "Emita sua nota dependendo do seu país pelo chat.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Faz a nota das juntas pro Ricardo.",
+      "zymplo": "Dados do Ricardo prontos. Posso emitir?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Estoque por código, em breve",
+     "texto": "Em breve você vai perguntar se tem a peça antes de prometer.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Tem bomba d'água pra esse motor?",
+      "zymplo": "Ainda não controlo estoque: está a caminho."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Balcão completo, em breve",
+     "texto": "Em breve você vai montar a venda com vários itens.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Monta a venda de três peças.",
+      "zymplo": "Quando chegar, você fecha a venda inteira."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Cotação pra oficina",
+     "texto": "Em breve: mandar preço antes de vender."
+    },
+    {
+     "titulo": "Dados pro contador",
+     "texto": "Em breve: o mês em ordem."
+    },
+    {
+     "titulo": "Catálogo",
+     "texto": "Em breve: mostrar suas peças na web."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Ele parcela pras oficinas?",
+     "r": "Não. Guarda o saldo em aberto de cada uma, sem parcelamento."
+    },
+    {
+     "p": "Anota cobrança sem confirmar?",
+     "r": "Não. As cobranças ele pergunta antes de salvar."
+    },
+    {
+     "p": "Dá pra começar sem cadastrar todas as peças?",
+     "r": "Dá, começa anotando vendas e contas; estoque ainda não tem."
+    }
+   ],
+   "cta": "Controlar minhas contas de peça"
+  },
+  "en": {
+   "persona": "auto parts seller",
+   "titulo": "Shop accounts and parts orders under control",
+   "bajada": "For parts counters: track each garage's tab, record sales and purchases and keep your suppliers at hand.",
+   "dolores": [
+    {
+     "titulo": "Tabs in notebooks",
+     "texto": "Garages take parts \"on account\" and totaling them takes hours."
+    },
+    {
+     "titulo": "Missing supplier",
+     "texto": "You look for who carries that pump and the number is in some old chat."
+    },
+    {
+     "titulo": "Walk-in sales",
+     "texto": "Bulbs and belts leave without being noted."
+    }
+   ],
+   "resuelve": [
+    {
+     "funcion": "credito_fiado",
+     "titulo": "Each garage's tab",
+     "texto": "Record what each mechanic owes and ask anytime.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "What's open for Richard's garage?",
+      "zymplo": "Richard owes for a gasket set, filters and a water pump."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "ventas",
+     "titulo": "Counter sales",
+     "texto": "Say what you sold and it's logged as income.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Sold two belts and a battery.",
+      "zymplo": "Logged: two belts and a battery."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "proveedores",
+     "titulo": "Who carries what",
+     "texto": "Keep your distributors so you don't hunt.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Save Delia, she supplies filters.",
+      "zymplo": "Delia is in your suppliers."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "compras",
+     "titulo": "What comes into the back room",
+     "texto": "Log each delivery.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Delia's filters arrived.",
+      "zymplo": "Purchase logged: filters."
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "facturacion_fiscal",
+     "titulo": "Invoices for garages",
+     "texto": "Issue your invoice from chat, where available in your country.",
+     "herramienta": "Zymplo",
+     "ejemplo": {
+      "persona": "Invoice Richard's gaskets.",
+      "zymplo": "Richard's details are ready. Issue it?"
+     },
+     "estado": "hoy"
+    },
+    {
+     "funcion": "inventario",
+     "titulo": "Stock by code, coming soon",
+     "texto": "Soon you'll ask if a part is there before promising it.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Any water pump for that engine?",
+      "zymplo": "I don't track stock yet: it's on the way."
+     },
+     "estado": "en_camino"
+    },
+    {
+     "funcion": "punto_de_venta",
+     "titulo": "Full counter checkout, coming soon",
+     "texto": "Soon you'll build a sale with several items.",
+     "herramienta": "ZyBiz",
+     "ejemplo": {
+      "persona": "Ring up three parts together.",
+      "zymplo": "Once available, you'll close the whole sale."
+     },
+     "estado": "en_camino"
+    }
+   ],
+   "viene": [
+    {
+     "titulo": "Quotes for garages",
+     "texto": "Coming soon: send prices before selling."
+    },
+    {
+     "titulo": "Data for your accountant",
+     "texto": "Coming soon: your month in order."
+    },
+    {
+     "titulo": "Catalog",
+     "texto": "Coming soon: show your parts online."
+    }
+   ],
+   "preguntas": [
+    {
+     "p": "Does it set installment plans for garages?",
+     "r": "No. It keeps each open balance, without payment plans."
+    },
+    {
+     "p": "Does it log charges without asking?",
+     "r": "No. It asks before saving charges."
+    },
+    {
+     "p": "Can I start without loading my whole catalog?",
+     "r": "Yes, start with sales and tabs; stock isn't available yet."
+    }
+   ],
+   "cta": "Track my parts accounts"
+  }
+ },
+ "voseo": {
+  "dolores": [
+   {},
+   {
+    "texto": "Buscás quién trae esa bomba y el número está en algún chat viejo."
+   },
+   {}
+  ],
+  "resuelve": [
+   {
+    "texto": "Registrá lo que cada mecánico quedó debiendo y preguntalo."
+   },
+   {
+    "texto": "Decí qué vendiste y queda como ingreso."
+   },
+   {
+    "texto": "Guardá tus distribuidores para no buscarlos.",
+    "ejemplo": {
+     "persona": "Guardá a Delia, me trae filtros."
+    }
+   },
+   {
+    "texto": "Registrá cada pedido que llega."
+   },
+   {
+    "texto": "Emití tu factura o nota según tu país desde el chat.",
+    "ejemplo": {
+     "persona": "Hacé la factura de las juntas para Ricardo."
+    }
+   },
+   {},
+   {
+    "ejemplo": {
+     "persona": "Armá la venta de tres piezas."
+    }
+   }
+  ],
+  "preguntas": [
+   {},
+   {},
+   {
+    "r": "Sí, empezás anotando ventas y cuentas; el stock todavía no está."
+   }
+  ]
+ }
+}
