@@ -29,6 +29,7 @@
  * `RUBROS_SOBRAN=<id>` suma uno que no está en el CSV y también tiene que salir 1; `RUBROS_ROMPER=<id>` hace que su enlace
  * vaya a la portada, y también tiene que salir 1.
  */
+import { CARPETA_DE_LA_LISTA, IDIOMAS, INVESTIGADOS } from './rubros-investigados';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { PORTALES, RAICES, carpetaDeRubro } from './portales-rubros';
@@ -175,7 +176,9 @@ for (const p of SEGUIDAS) {
   }
   if (sinEnlace.length) problemas.push(`${p.portada}: ${sinEnlace.length} rubros no llegan a su página (${sinEnlace.slice(0, 4).join(', ')})`);
   const carpeta = join(DIST, p.anfitrion, p.prefijo, 'rubros');
-  const escritas = existsSync(carpeta) ? readdirSync(carpeta).length : 0;
+  // En zymplo.com/rubros/ conviven las del directorio y las de los rubros investigados, que se comparan una por una más abajo.
+  const investigados = new Set(!p.anfitrion && !p.prefijo ? INVESTIGADOS.rubros.map((r) => r.id) : []);
+  const escritas = existsSync(carpeta) ? readdirSync(carpeta).filter((x) => !investigados.has(x) && (p.anfitrion || p.prefijo || ids.has(x))).length : 0;
   if (escritas !== ids.size) problemas.push(`${p.portada}: hay ${escritas} páginas de rubro y ${ids.size} rubros en el directorio`);
   // La cifra visible: «+N rubros» más las sugerencias a la vista son todos los rubros.
   const visibles = html.replace(/<script\b[\s\S]*?<\/script>/g, '');
@@ -316,6 +319,41 @@ const buscar = (dir: string, nivel: number): string[] =>
   });
 for (const sinSeguir of buscar('', 0).filter((r) => !enLista.has(r))) problemas.push(`${sinSeguir}: lleva el directorio y sus enlaces no se siguen`);
 
+// 9 · Los rubros investigados: cada uno su página (ni una de menos, ni una de más), con los tres idiomas, y la cuenta de la lista.
+// Y fuera de `br/` ninguna página de rubro ni la lista nombra Pix (la <template> que sólo lee quien está en Brasil no cuenta).
+const carpetaPrincipal = join(DIST, 'rubros');
+let escritasPrincipal = existsSync(carpetaPrincipal) ? readdirSync(carpetaPrincipal) : [];
+if (quitar) escritasPrincipal = escritasPrincipal.filter((x) => x !== quitar);
+if (sobran) escritasPrincipal = [...escritasPrincipal, sobran];
+const esperados = new Set([...idsEsperados, ...INVESTIGADOS.rubros.map((r) => r.id)]);
+if (esperados.size !== idsEsperados.length + INVESTIGADOS.rubros.length || INVESTIGADOS.rubros.length !== INVESTIGADOS.nuevos) problemas.push('rubros-investigados.json repite ids o su cuenta no es la suya');
+const hay = new Set(escritasPrincipal);
+const sinPagina = [...esperados].filter((x) => !hay.has(x));
+const deSobra = [...hay].filter((x) => !esperados.has(x));
+if (sinPagina.length) problemas.push(`zymplo.com/rubros/: faltan ${sinPagina.length} páginas (${sinPagina.slice(0, 5).join(', ')})`);
+if (deSobra.length) problemas.push(`zymplo.com/rubros/: sobran ${deSobra.length} páginas (${deSobra.slice(0, 5).join(', ')})`);
+let investigadasBien = 0;
+for (const r of INVESTIGADOS.rubros) {
+  const archivo = join(carpetaPrincipal, r.id, 'index.html');
+  const html = existsSync(archivo) ? readFileSync(archivo, 'utf8') : '';
+  const texto = html.replace(/<(style|script)\b[\s\S]*?<\/\1>/g, ' ').replace(/<footer\b[\s\S]*?<\/footer>/g, ' ').replace(/<[^>]*>/g, ' ');
+  if (html.includes(`data-rubro="${r.id}"`) && IDIOMAS.every((i) => r[i]) && ['pt', 'en'].every((i) => html.includes(`<template data-ru-lang="${i}"`)) && !/(?<!manu)factur|fatur|invoic|nota fiscal/i.test(texto) && !/pr[oó]ximamente|em breve|coming soon/i.test(texto)) investigadasBien++;
+}
+if (investigadasBien !== INVESTIGADOS.rubros.length) problemas.push(`rubros investigados: ${INVESTIGADOS.rubros.length - investigadasBien} páginas sin sus tres idiomas, o con facturas o «próximamente»`);
+const lista = join(DIST, CARPETA_DE_LA_LISTA, 'index.html');
+const htmlDeLaLista = existsSync(lista) ? readFileSync(lista, 'utf8') : '';
+const cuentas = [...htmlDeLaLista.matchAll(/data-cuenta="(\d+)"/g)].map((m) => Number(m[1]));
+const filas = (htmlDeLaLista.match(/data-fila=""/g) ?? []).length;
+if (cuentas.length !== IDIOMAS.length || cuentas.some((n) => n !== esperados.size || n !== hay.size) || filas !== esperados.size * IDIOMAS.length) {
+  problemas.push(`${CARPETA_DE_LA_LISTA}: dice ${cuentas.join(', ') || 'nada'} con ${filas} filas; hay ${hay.size} páginas y ${esperados.size} rubros`);
+}
+
+const conPixAfuera = readdirSync(DIST, { recursive: true, encoding: 'utf8' })
+  .map((x) => x.split('\\').join('/'))
+  .filter((x) => !x.startsWith('br/') && (/(^|\/)rubros\/[^/]+\/index\.html$/.test(x) || x === `${CARPETA_DE_LA_LISTA}/index.html`))
+  .filter((x) => /\bpix\b/i.test(readFileSync(join(DIST, x), 'utf8').replace(/<(style|script)\b[\s\S]*?<\/\1>|<template data-ru-pais="br"[\s\S]*?<\/template>/g, ' ')));
+if (conPixAfuera.length) problemas.push(`${conPixAfuera.length} páginas fuera de br/ nombran Pix (${conPixAfuera.slice(0, 3).join(', ')})`);
+
 // 6 y 8 · Lo que lee cada país en las páginas de rubro.
 const FACTURAR = /factur|fatur|invoic|nota fiscal/i;
 const DE_TU = /(?<![\p{L}])(Abre|Cuéntanos|Puedes|Hablas|Sacas|Vendes|Compras y|Elige|Mira|Revisa|Conoce|Consulta tus)(?![\p{L}])/u;
@@ -369,6 +407,7 @@ if (problemas.length) {
   if (problemas.length > 40) console.error(`   … y ${problemas.length - 40} más`);
   process.exit(1);
 }
+console.log(`✅ check-rubros: ${investigadasBien} páginas de rubros investigados (es, pt, en) · lista con ${esperados.size} rubros, igual a las páginas`);
 console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${SEGUIDAS.length} portadas) · cifra igual al directorio en ${cifras} de ${SEGUIDAS.length}`);
 console.log(`✅ check-rubros: ${revisadas} páginas de rubro sin facturas para ${PAISES_SIN_RUTA_DE_NOTA.filter((x) => x !== 'pt').join(' ni ')}, con voseo donde se vosea y sin líneas de la caja vieja`);
 console.log(`✅ check-rubros: 267 rubros en cada portada (${PAGINAS.length} páginas · es ${porIdioma.es} · pt ${porIdioma.pt} · en ${porIdioma.en}), ids iguales a lote-267.csv, casos iguales, nombres de hasta ${LARGO_MAXIMO} letras`);
