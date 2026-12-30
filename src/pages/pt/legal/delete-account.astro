@@ -4,8 +4,8 @@ import TemaLegal from '@components/ThemeToggle/TemaLegal.astro';
 import LineaPrivacidad from '@components/Footer/LineaPrivacidad.astro';
 import PieViejas from '@components/Footer/PieViejas.astro';
 const title = 'Excluir minha conta · Zymplo';
-const description = 'Como excluir permanentemente sua conta e todos os seus dados na Zymplo.';
-const lastUpdated = '2026-11-02';
+const description = 'Como pedir a exclusão da sua conta e dos seus dados na Zymplo.';
+const lastUpdated = '2026-12-30';
 ---
 
 <!doctype html>
@@ -47,19 +47,19 @@ const lastUpdated = '2026-11-02';
       <p class="meta"><a href="/legal/delete-account/">Español</a> · Português · <a href="/en/legal/delete-account/">English</a></p>
     </header>
 
-    <p>Você pode excluir permanentemente sua conta Zymplo e todos os seus dados a qualquer momento. Há 3 formas equivalentes:</p>
+    <p>Você pode pedir a exclusão da sua conta Zymplo e dos seus dados a qualquer momento. Há 3 formas de pedir:</p>
 
     <h2>Opção 1 · Pelo WhatsApp (mais rápido · 30 segundos)</h2>
     <div class="step">
       <p><span class="step-num">1</span> Mande para o bot Zymplo a mensagem: <strong>"deletar minha conta"</strong> · <strong>"borrar mi cuenta"</strong> · ou <strong>"delete my account"</strong>.</p>
       <p><span class="step-num">2</span> O bot vai pedir que você confirme escrevendo uma palavra.</p>
-      <p><span class="step-num">3</span> Você confirma · e a gente apaga ou anonimiza seus dados em até 15 dias, salvo o que a lei obriga a guardar.</p>
+      <p><span class="step-num">3</span> Você confirma · e o pedido fica registrado. Registrado ainda não é apagado. Para saber em que pé está o pedido, escreva para <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
     </div>
 
     <h2>Opção 2 · Por email</h2>
     <div class="step">
       <p>Envie um email da sua conta registrada para <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> com o assunto <strong>"Solicitação de exclusão de conta"</strong> e inclua seu número de WhatsApp Zymplo.</p>
-      <p>Respondemos em até 15 dias e, nesse prazo, apagamos ou anonimizamos seus dados, salvo o que a lei obriga a guardar.</p>
+      <p>O pedido por email é atendido manualmente por uma pessoa da equipe. Para saber em que pé está, escreva para <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
     </div>
 
     <h2>Opção 3 · Pelo app</h2>
@@ -69,27 +69,44 @@ const lastUpdated = '2026-11-02';
       <p><strong>Você não precisa ter o app instalado para pedir a exclusão:</strong> as opções 1 e 2 funcionam sem ele.</p>
     </div>
 
-    <h2>O que é excluído</h2>
-    <ul>
-      <li>Seu perfil de usuário e preferências.</li>
-      <li>Histórico completo de conversas com o bot.</li>
-      <li>Lista de clientes · cobranças · despesas · agendamentos · notas.</li>
-      <li>Estatísticas de uso e analytics pessoais.</li>
-      <li>As cópias de áudios e fotos que estiverem nos nossos servidores.</li>
-      <li>Qualquer assinatura ativa (cancelada imediatamente · sem reembolsos proporcionais salvo o que a lei local determinar).</li>
-    </ul>
+    <h2>O que fica registrado quando você pede</h2>
+    <p>Se você pedir pelo app ou pelo WhatsApp, fica o registro do pedido: a conta, quem pediu, a data e a situação. Estar registrado não quer dizer que os dados já foram apagados. O pedido por email é atendido manualmente.</p>
 
-    <h2>O que é conservado por lei</h2>
+    <h2>O que é apagado</h2>
+    <p>Quando o pedido é executado, são apagados:</p>
     <ul>
-      <li><strong>NFS-e emitidas:</strong> conservadas por 5 anos no Brasil, por lei (não podemos excluir). Ficam associadas a um identificador anônimo.</li>
+      <li>Suas mensagens com o assistente.</li>
+      <li>Sua agenda, seus orçamentos e seus registros por lote.</li>
+      <li>Os dados das suas contas de recebimento.</li>
+      <li>Sua foto de perfil.</li>
+    </ul>
+    <p>Os orçamentos, os registros por lote e as contas de recebimento são apagados pelos telefones que têm conversas com o assistente: se a conta não tem conversas, dessa lista só a agenda é apagada, e o que é de um telefone que também tem conversas em outra empresa não é alterado.</p>
+
+    <h2>O que é anonimizado</h2>
+    <p>Quando o pedido é executado, são anonimizados:</p>
+    <ul>
+      <li>Seu nome e seus dados de usuário.</li>
+      <li>O nome e o documento do seu negócio.</li>
+      <li>O nome, email, telefone e endereço dos seus clientes.</li>
+      <li>Fornecedores, interessados e funcionários, só se ninguém mais usa a conta do negócio. Dos fornecedores com movimentações ficam o nome e o documento; o contato é apagado.</li>
+    </ul>
+    <p>A exclusão não alcança tudo: podem ficar informações em outras áreas, como a vitrine, as cobranças recorrentes, o estoque ou as chaves Pix que você cadastrou, e cópias de áudios ou fotos que você enviou. Para saber o que fica ou pedir que seja apagado, escreva para <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
+
+    <h2>Se você tem um plano pago</h2>
+    <p>O pedido de exclusão não garante que seu plano seja cancelado. Hoje nem o app nem o assistente têm uma opção para cancelar: escreva para <a href="mailto:support@zymplo.com">support@zymplo.com</a>, peça o cancelamento e aguarde a confirmação.</p>
+
+    <h2>O que é conservado</h2>
+    <ul>
+      <li><strong>Notas fiscais e registros financeiros</strong> (no Brasil, as NFS-e; cobranças, pagamentos e despesas): são conservados conforme a lei do seu país (no Brasil, a LGPD, Lei 13.709, art. 16, I, permite). O pedido de exclusão não os apaga.</li>
+      <li>O registro dos pedidos feitos pelo app ou pelo WhatsApp e os registros de pagamento do seu plano.</li>
     </ul>
 
     <div class="box-warning">
-      <strong>⚠️ É irreversível.</strong> Uma vez confirmada a exclusão · não podemos recuperar seus dados. Se você quiser manter uma cópia · peça um export por email antes de excluir.
+      <strong>⚠️ É irreversível.</strong> Uma vez feita a exclusão · não podemos recuperar o que foi apagado nem o que foi anonimizado. Se você quiser manter uma cópia · peça um export por email antes.
     </div>
 
     <h2>Novo cadastro no futuro</h2>
-    <p>Depois de excluir você pode se cadastrar novamente com o mesmo número a qualquer momento · mas começa do zero · sem histórico.</p>
+    <p>Se a exclusão já foi feita, você pode voltar a falar com a gente pelo mesmo número. O que foi apagado ou anonimizado não volta.</p>
 
     <h2>Dúvidas</h2>
     <p><a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a></p>

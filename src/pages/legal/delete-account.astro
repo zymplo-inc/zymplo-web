@@ -4,8 +4,8 @@ import TemaLegal from '@components/ThemeToggle/TemaLegal.astro';
 import LineaPrivacidad from '@components/Footer/LineaPrivacidad.astro';
 import PieViejas from '@components/Footer/PieViejas.astro';
 const title = 'Eliminar mi cuenta · Zymplo';
-const description = 'Cómo eliminar permanentemente tu cuenta y todos tus datos en Zymplo.';
-const lastUpdated = '2026-11-02';
+const description = 'Cómo pedir el borrado de tu cuenta y de tus datos en Zymplo.';
+const lastUpdated = '2026-12-30';
 ---
 
 <!doctype html>
@@ -47,19 +47,19 @@ const lastUpdated = '2026-11-02';
       <p class="meta">Español · <a href="/pt/legal/delete-account/">Português</a> · <a href="/en/legal/delete-account/">English</a></p>
     </header>
 
-    <p>Podés eliminar permanentemente tu cuenta Zymplo y todos tus datos en cualquier momento. Hay 3 formas equivalentes:</p>
+    <p>Podés pedir el borrado de tu cuenta Zymplo y de tus datos en cualquier momento. Hay 3 formas de pedirlo:</p>
 
     <h2>Opción 1 · Por WhatsApp (más rápido · 30 segundos)</h2>
     <div class="step">
       <p><span class="step-num">1</span> Mandale al bot Zymplo el mensaje: <strong>"borrar mi cuenta"</strong> · <strong>"deletar minha conta"</strong> · o <strong>"delete my account"</strong>.</p>
       <p><span class="step-num">2</span> El bot te va a pedir que confirmes escribiendo una palabra.</p>
-      <p><span class="step-num">3</span> Confirmás · y borramos o anonimizamos tus datos en hasta 15 días, salvo lo que la ley obliga a guardar.</p>
+      <p><span class="step-num">3</span> Confirmás · y el pedido queda registrado. Registrado todavía no es borrado. Para saber en qué está el pedido, escribí a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
     </div>
 
     <h2>Opción 2 · Por email</h2>
     <div class="step">
       <p>Enviá un email desde tu cuenta registrada a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> con asunto <strong>"Solicitud de eliminación de cuenta"</strong> e incluí tu número de WhatsApp Zymplo.</p>
-      <p>Respondemos en hasta 15 días y, en ese plazo, borramos o anonimizamos tus datos, salvo lo que la ley obliga a guardar.</p>
+      <p>El pedido por correo lo atiende a mano una persona del equipo. Para saber en qué está, escribí a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
     </div>
 
     <h2>Opción 3 · Desde la app</h2>
@@ -69,27 +69,44 @@ const lastUpdated = '2026-11-02';
       <p><strong>No necesitás tener la app instalada para pedir el borrado:</strong> las opciones 1 y 2 funcionan igual sin ella.</p>
     </div>
 
-    <h2>Qué se elimina</h2>
-    <ul>
-      <li>Tu perfil de usuario y preferencias.</li>
-      <li>Historial completo de conversaciones con el bot.</li>
-      <li>Lista de clientes · cobranzas · gastos · agendamientos · notas.</li>
-      <li>Estadísticas de uso y analytics personales.</li>
-      <li>Las copias de audios y fotos que haya en nuestros servidores.</li>
-      <li>Cualquier suscripción activa (cancelada inmediatamente · sin reembolsos prorrateados salvo lo que diga la ley local).</li>
-    </ul>
+    <h2>Qué queda registrado cuando lo pedís</h2>
+    <p>Si lo pedís desde la app o por WhatsApp, queda la constancia del pedido: la cuenta, quién lo pidió, la fecha y su estado. Que esté registrado no quiere decir que ya esté borrado. El pedido por correo se atiende a mano.</p>
 
-    <h2>Qué se conserva por ley</h2>
+    <h2>Qué se borra</h2>
+    <p>Cuando el pedido se ejecuta, se borra:</p>
     <ul>
-      <li><strong>NFS-e emitidas:</strong> conservadas 5 años en Brasil, por ley (no podemos borrar). Quedan asociadas a un identificador anónimo.</li>
+      <li>Tus mensajes con el asistente.</li>
+      <li>Tu agenda, tus presupuestos y tus registros por lote.</li>
+      <li>Los datos de tus cuentas de cobro.</li>
+      <li>Tu foto de perfil.</li>
+    </ul>
+    <p>Los presupuestos, los registros por lote y las cuentas de cobro se borran según los teléfonos que tienen charlas con el asistente: si la cuenta no tiene charlas, de esa lista sólo se borra la agenda, y lo de un teléfono que también tiene charlas en otra empresa no se toca.</p>
+
+    <h2>Qué se anonimiza</h2>
+    <p>Cuando el pedido se ejecuta, se anonimiza:</p>
+    <ul>
+      <li>Tu nombre y tus datos de usuario.</li>
+      <li>El nombre y el documento de tu negocio.</li>
+      <li>El nombre, correo, teléfono y dirección de tus clientes.</li>
+      <li>Proveedores, interesados y empleados, sólo si nadie más usa la cuenta del negocio. A los proveedores con movimientos les quedan el nombre y el documento; se borra el contacto.</li>
+    </ul>
+    <p>El borrado no alcanza todo: puede quedar información en otros apartados, como la vitrina, los cobros recurrentes, el stock o las claves Pix que cargaste, y copias de audios o fotos que enviaste. Para saber qué queda o pedir que se borre, escribí a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
+
+    <h2>Si tenés un plan pago</h2>
+    <p>El pedido de borrado no asegura que tu plan quede cancelado. Hoy ni la app ni el asistente tienen una opción para cancelarlo: escribí a <a href="mailto:support@zymplo.com">support@zymplo.com</a>, pedí la cancelación y esperá la confirmación.</p>
+
+    <h2>Qué se conserva</h2>
+    <ul>
+      <li><strong>Facturas y registros financieros</strong> (en Brasil, también las NFS-e; cobros, pagos y gastos): se conservan según la ley de tu país (en Brasil, la LGPD, Ley 13.709, art. 16, I, lo permite). El pedido de borrado no los elimina.</li>
+      <li>La constancia de los pedidos hechos desde la app o por WhatsApp, y los registros de pago de tu plan.</li>
     </ul>
 
     <div class="box-warning">
-      <strong>⚠️ Es irreversible.</strong> Una vez confirmado el borrado · no podemos recuperar tus datos. Si querés mantener una copia · pedinos un export por email antes de borrar.
+      <strong>⚠️ Es irreversible.</strong> Una vez hecho el borrado · no podemos recuperar lo borrado ni lo anonimizado. Si querés mantener una copia · pedinos un export por email antes.
     </div>
 
     <h2>Re-registro futuro</h2>
-    <p>Después de borrar podés volver a registrarte con el mismo número en cualquier momento · pero arrancás de cero · sin historial.</p>
+    <p>Si el borrado ya se hizo, podés volver a escribirnos desde el mismo número. Lo borrado o anonimizado no vuelve.</p>
 
     <h2>Preguntas</h2>
     <p><a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a></p>

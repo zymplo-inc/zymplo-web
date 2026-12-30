@@ -13,7 +13,7 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 export const meta = {
   title: 'Política de privacidad · Zymplo',
   description: 'Cómo Zymplo recolecta, usa y protege tus datos personales, y cómo pedir que los borremos.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2026-12-30',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -33,7 +33,7 @@ const { base } = Astro.props;
 </header>
 
 <div class="box">
-  <strong>Resumen rápido:</strong> Zymplo recibe tus mensajes de WhatsApp para procesarlos con IA y devolverte respuestas útiles (recordatorios · cobranzas · facturas · etc). No vendemos tus datos · no compartimos con terceros publicitarios · podés borrar tu cuenta cuando quieras desde <a href={`${base}/legal/delete-account/`}>/legal/delete-account/</a>.
+  <strong>Resumen rápido:</strong> Zymplo recibe tus mensajes de WhatsApp para procesarlos con IA y devolverte respuestas útiles (recordatorios · cobranzas · facturas · etc). No vendemos tus datos · no compartimos con terceros publicitarios · podés pedir el borrado de tu cuenta cuando quieras desde <a href={`${base}/legal/delete-account/`}>/legal/delete-account/</a>.
 </div>
 
 <h2>1. Quién es responsable de tus datos</h2>
@@ -75,7 +75,7 @@ const { base } = Astro.props;
   <li><strong>Consentimiento:</strong> cuando el consentimiento es la base aplicable, es siempre explícito, informado y específico, y puede revocarse en cualquier momento. Para las demás finalidades tratamos tus datos sobre la base de ejecución de contrato, cumplimiento de una obligación legal o interés legítimo, conforme al art. 7 de la LGPD. No utilizamos consentimiento implícito.</li>
   <li><strong>Ejecución de contrato:</strong> para entregar el servicio que pediste.</li>
   <li><strong>Interés legítimo:</strong> para fraud-prevention y mejora del servicio.</li>
-  <li><strong>Obligación legal:</strong> guardar las NFS-e emitidas durante 5 años, por ley (Brasil).</li>
+  <li><strong>Obligación legal:</strong> guardar facturas y comprobantes según la ley de tu país (en Brasil, las NFS-e; la LGPD, Ley 13.709, art. 16, I, lo permite).</li>
 </ul>
 
 <h2>5. Con quién compartimos</h2>
@@ -112,10 +112,10 @@ const { base } = Astro.props;
 </div>
 
 <h2>7. Retención</h2>
-<p>Guardamos tus datos mientras uses Zymplo. Si pedís borrarlos (desde la app o a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>), los borramos o anonimizamos en hasta 15 días, salvo lo que la ley obliga a guardar.</p>
+<p>Guardamos tus datos mientras uses Zymplo. Si pedís borrarlos desde la app o por WhatsApp, el pedido queda registrado; si lo pedís a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>, se atiende a mano. Cuando el pedido se ejecuta, según el dato, se borra o se anonimiza, salvo lo que se conserva por obligación legal. Para saber en qué está el pedido, escribí a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>. El pedido no asegura que un plan pago quede cancelado: para cancelarlo, escribí a <a href="mailto:support@zymplo.com">support@zymplo.com</a>.</p>
 <ul>
-  <li>Notas fiscales (NFS-e) emitidas en Brasil: 5 años, por ley.</li>
-  <li>Audios y fotos: sirven para responderte. Hoy puede quedar una copia en nuestros servidores; si pedís borrar tus datos, también borramos esas copias.</li>
+  <li>Facturas, notas fiscales (NFS-e en Brasil) y registros financieros: se conservan según la ley de tu país (en Brasil, la LGPD, Ley 13.709, art. 16, I, lo permite).</li>
+  <li>Audios y fotos: sirven para responderte. Hoy puede quedar una copia en nuestros servidores. Al ejecutar el pedido no se garantiza que se quiten esas copias; para pedirlo, escribí a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</li>
 </ul>
 
 <h2>8. Tus derechos (LGPD · GDPR · CCPA)</h2>
@@ -129,17 +129,17 @@ const { base } = Astro.props;
   <li><strong>Información sobre el consentimiento:</strong> saber que se puede no dar el consentimiento y cuáles son las consecuencias.</li>
   <li><strong>Reclamo ante la autoridad:</strong> en Brasil, presentar una petición ante la ANPD (Autoridad Nacional de Protección de Datos) contra el responsable del tratamiento; en los demás países, ante la autoridad local (sección 13).</li>
 </ul>
-<p>Ejercé tus derechos enviando email a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>. Respondemos en 15 días como máximo.</p>
+<p>Ejercé tus derechos enviando email a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>. En Brasil, si pedís confirmar que tratamos tus datos o acceder a ellos, la ley fija hasta 15 días para la declaración clara y completa (LGPD, Ley 13.709, art. 19, II).</p>
 
 <h2>9. Seguridad</h2>
 <ul>
   <li>Cifrado en tránsito (HTTPS).</li>
   <li>Acceso a datos restringido por rol · audit logs.</li>
 </ul>
-<p>Si un incidente de seguridad puede afectar tus datos personales, avisaremos a la persona afectada y a la autoridad competente. En Brasil, el plazo es de 3 días hábiles desde que sepamos que el incidente afectó datos personales (Res. CD/ANPD n.º 15/2024).</p>
+<p>Si un incidente de seguridad puede afectar tus datos personales, avisaremos a la persona afectada y a la autoridad competente. En Brasil, el plazo es de 3 días hábiles desde que sepamos que el incidente afectó datos personales (Res. CD/ANPD n.º 15/2024, arts. 6º y 9º).</p>
 
 <h2>10. Menores</h2>
-<p>Zymplo NO está dirigido a menores de 18 años. Si descubrimos datos de un menor, los borramos inmediatamente. Si sos tutor y notás esto: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
+<p>Zymplo NO está dirigido a menores de 18 años. Si descubrimos datos de un menor, los borramos a mano en cuanto lo sabemos. Si sos tutor y notás esto: <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
 
 <h2>11. Transferencias internacionales</h2>
 <p>Parte de los proveedores de la sección 5 está fuera de tu país, principalmente en Estados Unidos; por eso tus datos pueden procesarse en USA · Brasil · Paraguay · Países donde operan nuestros proveedores.</p>
