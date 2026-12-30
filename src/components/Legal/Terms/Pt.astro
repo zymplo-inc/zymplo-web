@@ -14,8 +14,9 @@ export const meta = {
 // del apex (medido 2026-08-18: br.zymplo.com/legal/privacy/ → lang=es).
 export interface Props { base: string }
 const { base } = Astro.props;
-// Sólo existe página de precios bajo /[país]/precios/ (medido 2-dic: /py/precios/ y /br/precios/ → 200); en el apex no hay.
-const preciosHref = ['', '/en', '/pt'].includes(base) ? null : `${base}/precios/`;
+// Los planes se muestran en la portada de cada país (`#precios`); /[país]/precios/ ya sólo redirige. En el apex no se enlaza.
+// Absoluto: en el subdominio del país el proxy antepone la carpeta, y `/br/...` caería en `/br/br/...`.
+const preciosHref = ['', '/en', '/pt'].includes(base) ? null : `https://${base.slice(1)}.zymplo.com/#precios`;
 
 ---
 <header>

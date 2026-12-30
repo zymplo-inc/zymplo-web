@@ -19,6 +19,7 @@ import { PORTALES, carpetaDeRubro, type Idioma, type Portal } from './portales-r
 import { GUION_DEL_ANFITRION } from './web-nueva-anfitrion';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
 import { CARPETA_DE_LA_LISTA, FUNCIONES, GRUPOS, GUION_DEL_IDIOMA, IDIOMAS, INVESTIGADOS, UI, funcionesDe, type Nuevo } from './rubros-investigados';
+import { RUBRO_DE_REFERENCIA, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
 
 const DIST = join(process.cwd(), 'dist');
 /** Cloudflare Pages no publica más archivos que éstos por sitio. */
@@ -40,6 +41,13 @@ function fallar(mensaje: string): never {
 }
 
 const datos = JSON.parse(readFileSync(join(process.cwd(), 'web-nueva', 'rubros.json'), 'utf8')) as Record<Idioma, Record<string, Lugar>>;
+// Los comercios que la exportación trae en otro grupo se leen con el nombre del grupo de comercio (rubrosDeComercio.ts).
+for (const porPais of Object.values(datos)) {
+  for (const [pais, lugar] of Object.entries(porPais)) {
+    const grupo = lugar.rubros.find((r) => r.id === RUBRO_DE_REFERENCIA)?.familia ?? fallar(`${pais}: no está «${RUBRO_DE_REFERENCIA}»`);
+    for (const id of RUBROS_DE_COMERCIO) (lugar.rubros.find((r) => r.id === id) ?? fallar(`${pais}: no está «${id}»`)).familia = grupo;
+  }
+}
 const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const unica = (html: string, re: RegExp, que: string, de: string) => html.match(re)?.[0] ?? fallar(`${de}: no encuentro ${que}`);
 

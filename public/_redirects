@@ -429,3 +429,6 @@
 /app/cobranzas/ / 301
 /app/gastos / 301
 /app/gastos/ / 301
+# Material interno que no se publica → inicio, 301.
+/social / 301
+/social/* / 301

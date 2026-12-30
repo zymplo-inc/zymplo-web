@@ -3,7 +3,10 @@
  *
  * Hace dos cosas, las dos sólo en dominios de país y sólo cuando la persona toca algo. Todo con try/catch: si falla, la página sigue.
  *
- * 1. País. La web nueva decide el país en el navegador (lo guardado, la zona horaria, el idioma del equipo). En un subdominio de
+ * 1. País. En los países de vos (`PAISES_DE_VOS`: ar, py, uy) el dominio manda en cada carga sobre lo guardado: `py.zymplo.com` es
+ *    Paraguay siempre, también si la persona había elegido otro país. Si el navegador no deja guardar, el país del dominio queda en un
+ *    almacén en memoria para que ni la zona horaria ni el idioma del equipo lo cambien. En los demás países:
+ *    la web nueva decide el país en el navegador (lo guardado, la zona horaria, el idioma del equipo). En un subdominio de
  *    país (`mx.zymplo.com`) o en un dominio de país (`zymplo.com.br`) eso no alcanza: quien abre el de México desde otro
  *    país tiene que ver México. Si el navegador todavía no tiene un país guardado para ese dominio, guarda el del dominio. Lo que
  *    la persona elija después en el selector queda guardado igual y manda.
@@ -33,9 +36,10 @@
  * Los países de los subdominios y el idioma de cada uno salen de `src/data/countries.ts`: no hay una segunda lista.
  */
 import { COUNTRY_SLUGS, getCountry } from '../src/data/countries';
+import { PAISES_DE_VOS } from './voseo-de-las-paginas';
 
-/** Va dentro del guion: el candado la busca para saber que la página lo lleva. `-2`: desde el 21-dic suma «Español» en br. y us. */
-export const MARCA_DEL_GUION = 'zy-anfitrion-2';
+/** Va dentro del guion: el candado la busca para saber que la página lo lleva. `-2`: desde el 21-dic suma «Español» en br. y us.; `-3`: el dominio de un país de vos manda. */
+export const MARCA_DEL_GUION = 'zy-anfitrion-3';
 
 /** La clave donde la web nueva guarda el país (`CLAVE_PAIS` en su `lib/pais/detectar.ts`). */
 export const CLAVE_DEL_PAIS = 'zymplo-pais';
@@ -71,7 +75,12 @@ export const GUION_DEL_ANFITRION = [
   'var h=location.hostname.replace(/^www\\./,"");',
   `var m=/^(${COUNTRY_SLUGS.join('|')})\\.zymplo\\.com$/.exec(h);`,
   `var c=m?m[1]:${JSON.stringify(DOMINIOS_DE_PAIS)}[h];if(!c)return;`,
-  `try{var s=window.localStorage;if(!s.getItem("${CLAVE_DEL_PAIS}"))s.setItem("${CLAVE_DEL_PAIS}",c)}catch(e){}`,
+  `var k="${CLAVE_DEL_PAIS}";`,
+  `if(${JSON.stringify(PAISES_DE_VOS)}.indexOf(c)==-1){try{var s=window.localStorage;if(!s.getItem(k))s.setItem(k,c)}catch(e){}}`,
+  // País de vos: el dominio pisa lo guardado. Si no queda escrito (navegador que no deja), un almacén en memoria que lo dice.
+  'else{var g=false;try{window.localStorage.setItem(k,c);g=window.localStorage.getItem(k)===c}catch(e){}',
+  'if(!g)try{var q={};q[k]=c;Object.defineProperty(window,"localStorage",{configurable:true,value:{getItem:function(x){return q.hasOwnProperty(x)?q[x]:null},',
+  'setItem:function(x,v){q[x]=String(v)},removeItem:function(x){delete q[x]}}})}catch(e){}}',
   // El idioma del país (br: pt, us: en). Sin él (todos los demás países) no se instala nada más.
   `var o=${JSON.stringify(IDIOMA_DEL_PAIS)}[c];if(!o)return;`,
   `var R="${RUTAS_DE_LA_WEB.join('|')}";`,
