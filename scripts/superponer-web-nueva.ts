@@ -83,6 +83,7 @@ import { dirname, join, relative, sep } from 'node:path';
 import { COUNTRY_SLUGS, WA_NUMBER, WA_NUMBER_BR, getCountry } from '../src/data/countries';
 import { GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
 import { PAISES_DE_VOS } from './voseo-de-las-paginas';
+import { ARCHIVO as VISTA_PREVIA, PRODUCTOS, archivoDe, conVistaPrevia, generar } from './vista-previa';
 
 const RAIZ = process.cwd();
 const ORIGEN = join(RAIZ, 'web-nueva');
@@ -451,7 +452,10 @@ function reescribir(pg: Pagina, pais: string, de: string, nueva?: Identidad): st
     t = cambiarUna(t, c.bloqueViejo, c.bloqueNuevo, `${de} · carga de React (canonical y alternates)`);
     t = cambiarUna(t, c.ogViejo, c.ogNuevo, `${de} · carga de React (og:url)`);
   }
-  if (PAISES_DE_VOS.includes(pais) && pg.idioma === 'es') t = conImagenDelPais(t, pg, pais, de);
+  const deVos = PAISES_DE_VOS.includes(pais) && pg.idioma === 'es';
+  if (deVos) t = conImagenDelPais(t, pg, pais, de);
+  // En las páginas de producto, `og:image` es la imagen que se lee achicada (scripts/vista-previa.ts), no la de la exportación.
+  t = conVistaPrevia(t, deVos ? 'voseo/es' : pg.idioma, pg.x);
   // La portada de un país conserva lo que Astro tenía: idioma regional, título, descripción y og:locale, en los mismos tres lugares.
   if (nueva && pg.identidad) {
     const viejaHtml = htmlDeIdentidad(pg.identidad);
@@ -506,6 +510,15 @@ for (const archivo of recorrer(ORIGEN_VOS)) {
   else if (piezas.some((p) => p.destino === rel)) fallar(`«${rel}» está en las dos exportaciones: web-nueva/voseo/ sólo lleva lo que la común no trae`);
   else piezas.push({ origen: archivo, destino: rel, deEspanol: false });
 }
+// 2a bis · Las imágenes de vista previa de las páginas de producto entran como piezas del export: se publican junto a cada página.
+const dibujadas = await generar();
+for (const x of Object.keys(PRODUCTOS)) {
+  const destino = `${x}${VISTA_PREVIA}`;
+  piezas.push({ origen: archivoDe('es', x), destino, deEspanol: true });
+  for (const idioma of ['pt', 'en'] as const) piezas.push({ origen: archivoDe(idioma, x), destino: `${idioma}/${destino}`, deEspanol: false });
+  enVoseo.push({ origen: archivoDe('voseo/es', x), destino, deEspanol: true });
+}
+console.log(`vista-previa: ${dibujadas.length} imágenes dibujadas (${dibujadas.map((d) => `${d.carpeta}/${d.x.slice(0, -1)} ${d.bytes} B`).join(', ')})`);
 const delEspanol = piezas.filter((p) => p.deEspanol).map((p) => p.destino).sort();
 if (delEspanol.join() !== enVoseo.map((p) => p.destino).sort().join()) fallar('las dos exportaciones no traen los mismos archivos en es/: se re-arman juntas');
 

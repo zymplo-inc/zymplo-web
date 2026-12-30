@@ -12,3 +12,6 @@ node_modules/
 
 # Lo escribe scripts/superponer-web-nueva.ts para scripts/check-web-nueva.ts
 .web-nueva-manifiesto.json
+
+# Las imágenes de vista previa: las dibuja scripts/vista-previa.ts en cada build
+.vista-previa/
