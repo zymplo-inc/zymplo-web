@@ -53,6 +53,7 @@ import ESLOGAN from '../src/data/eslogan.json';
 import { runInNewContext } from 'node:vm';
 import { DOMINIOS_DE_PAIS, GUION_DEL_ANFITRION, MARCA_DEL_GUION } from './web-nueva-anfitrion';
 import { DESCRIPCION_EN_VOSEO, PAISES_DE_VOS, SLOGAN_DE_TU, SLOGAN_DE_VOS } from './voseo-de-las-paginas';
+import { ARCHIVO as VISTA_PREVIA, PRODUCTOS, archivoDe, conVistaPrevia, direccionNueva } from './vista-previa';
 
 const RAIZ = process.cwd();
 const ORIGEN = join(RAIZ, 'web-nueva');
@@ -176,6 +177,7 @@ function etiquetasDelHtml(sinGuiones: string) {
       titulo: decodificar(/<title>([^<]*)<\/title>/.exec(sinGuiones)?.[1] ?? ''),
       locale: metas.find((a) => a.property === 'og:locale')?.content ?? '',
       imagen: metas.find((a) => a.property === 'og:image')?.content ?? '',
+      twImagen: metas.find((a) => a.name === 'twitter:image')?.content ?? '',
       descripcion: decodificar(metas.find((a) => a.name === 'description')?.content ?? ''),
       ogTitulo: decodificar(metas.find((a) => a.property === 'og:title')?.content ?? ''),
       ogDescripcion: decodificar(metas.find((a) => a.property === 'og:description')?.content ?? ''),
@@ -431,7 +433,8 @@ function comprobarImagenes(rel: string, html: string, pagina: Pagina, pais: stri
   const g = '2 · imagen en voseo';
   const cargas = [flujoDelHtml(html).toString('utf8'), ...pagina.txt.map((n) => join(DIST, rel.replace(/index\.html$/, n))).filter(esArchivo).map((a) => readFileSync(a, 'utf8'))];
   const metas = [...html.replace(/<script\b[\s\S]*?<\/script>/g, '').matchAll(/<meta\b[^>]*>/g)].map((m) => atributos(m[0]));
-  for (const [atributo, nombre, archivo] of [['property', 'og:image', 'opengraph-image'], ['name', 'twitter:image', 'twitter-image']]) {
+  const producto = PRODUCTOS[pagina.x];
+  for (const [atributo, nombre, archivo] of [['property', 'og:image', producto ? VISTA_PREVIA : 'opengraph-image'], ['name', 'twitter:image', producto ? VISTA_PREVIA : 'twitter-image']]) {
     const esperada = `${anfitrion(pais)}/${pagina.x}${archivo}?`;
     const declaradas = [
       metas.filter((a) => a[atributo] === nombre).map((a) => a.content ?? ''),
@@ -441,9 +444,12 @@ function comprobarImagenes(rel: string, html: string, pagina: Pagina, pais: stri
       if (lista.length !== 1 || !lista[0].startsWith(esperada)) anotar(g, `${rel}: ${nombre} es «${lista.join(' | ')}» y se espera la imagen en voseo «${esperada}…»`);
     }
     const publicada = join(DIST, pais, pagina.x, archivo);
-    const enVoseo = join(ORIGEN_VOS, 'es', pagina.x, archivo);
+    const dibujada = archivo === VISTA_PREVIA;
+    const enVoseo = dibujada ? archivoDe('voseo/es', pagina.x) : join(ORIGEN_VOS, 'es', pagina.x, archivo);
     if (!esArchivo(publicada) || huella(publicada) !== huella(enVoseo)) anotar(g, `${rel}: ${pais}/${pagina.x}${archivo} no es la imagen de la exportación en voseo`);
-    if (huella(enVoseo) === huella(join(ORIGEN, 'es', pagina.x, archivo))) anotar(g, `voseo/es/${pagina.x}${archivo} es la misma imagen que la común, que tutea`);
+    // La imagen dibujada sólo cambia en voseo si su título cambia: «Ventas y compras» se lee igual.
+    if (dibujada && !producto.titulo['voseo/es']) continue;
+    if (huella(enVoseo) === huella(dibujada ? archivoDe('es', pagina.x) : join(ORIGEN, 'es', pagina.x, archivo))) anotar(g, `voseo/es/${pagina.x}${archivo} es la misma imagen que la común, que tutea`);
   }
 }
 
@@ -513,6 +519,8 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
     idiomaEsperado = { ...idiomaEsperado, imagen: idiomaEsperado.imagen.replace(`${SITIO}/es/`, `${anfitrion(pais)}/`) };
     comprobarImagenes(rel, html, pagina, pais);
   }
+  // En las páginas de producto, `og:image` y `twitter:image` son la dibujada: la misma carpeta que la del export, otro archivo y su huella.
+  if (PRODUCTOS[pagina.x]) idiomaEsperado = { ...idiomaEsperado, imagen: direccionNueva(idiomaEsperado.imagen, deVos ? 'voseo/es' : idiomaFuente, pagina.x) };
   if (idiomaFuente === 'es') {
     const [si, no] = deVos ? [SLOGAN_DE_VOS, SLOGAN_DE_TU] : [SLOGAN_DE_TU, SLOGAN_DE_VOS];
     for (const texto of [html, ...pagina.txt.map((n) => readFileSync(join(DIST, rel.replace(/index\.html$/, n)), 'utf8'))]) {
@@ -525,6 +533,7 @@ for (const { pais, pagina, rel, bajoEs } of copias) {
   for (const campo of ['lang', 'titulo', 'locale', 'imagen', 'descripcion', 'ogTitulo', 'ogDescripcion', 'twTitulo', 'twDescripcion'] as const) {
     if (dicho[campo] !== idiomaEsperado[campo]) anotar('2 · idioma de la página', `${rel}: ${campo} «${dicho[campo].slice(0, 50)}» y ${esPortada ? 'la portada de Astro' : `el export en ${idiomaFuente}`} dice «${idiomaEsperado[campo].slice(0, 50)}»`);
   }
+  if (PRODUCTOS[pagina.x] && dicho.twImagen !== idiomaEsperado.imagen) anotar('2 · idioma de la página', `${rel}: twitter:image «${dicho.twImagen}» y se espera la dibujada «${idiomaEsperado.imagen}»`);
   idiomasMirados++;
 
   // El grupo de alternates: completo, sin códigos repetidos, cada uno a su dirección y a un archivo que existe.
@@ -693,12 +702,13 @@ for (const pais of COUNTRY_SLUGS) {
       if (!normalizadoDeLaRaiz.has(clave)) {
         const original = readFileSync(enRaiz, 'utf8');
         // La exportación todavía no tiene el guion del anfitrión (la raíz sí).
-        normalizadoDeLaRaiz.set(clave, normalizar(deVos ? original.replace('<head>', () => `<head><script>${GUION_DEL_ANFITRION}</script>`) : original));
+        // La de voseo se lee de la exportación: se le pone la misma `og:image` que publica el paso (la raíz ya la tiene).
+        normalizadoDeLaRaiz.set(clave, normalizar(deVos ? conVistaPrevia(original.replace('<head>', () => `<head><script>${GUION_DEL_ANFITRION}</script>`), 'voseo/es', p.destino.replace(/[^/]*$/, '')) : original));
       }
       comparadosNormalizados++;
       // En los países de vos la imagen para compartir es la de su país (se mide en el grupo 2): se le devuelve la de la exportación.
       const publicado = sinCanalPropio(readFileSync(enPais, 'utf8'), pais);
-      const comparable = deVos ? publicado.replace(new RegExp(`https://${pais}\\.zymplo\\.com/((?:[a-z]+/)?(?:opengraph|twitter)-image)`, 'g'), `${SITIO}/es/$1`) : publicado;
+      const comparable = deVos ? publicado.replace(new RegExp(`https://${pais}\\.zymplo\\.com/((?:[a-z]+/)?(?:(?:opengraph|twitter)-image|vista-previa\\.png))`, 'g'), `${SITIO}/es/$1`) : publicado;
       if (normalizar(comparable) !== normalizadoDeLaRaiz.get(clave)) anotar('5 · copia por país', `${pais}/${p.destino} no es igual al de ${deVos ? 'la exportación en voseo' : 'la raíz'}, ni siquiera normalizando canónica, og:url y alternates`);
       continue;
     }
