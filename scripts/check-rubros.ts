@@ -25,18 +25,15 @@
  *      cargas `.txt` (se exigen todas), y la página de cada uno nombra el grupo como lo nombra el directorio de la portada de
  *      su portal, también en las variantes por país.
  *
- *   9. en zymplo.com/rubros/ cada rubro de `rubros-investigados.json` tiene su página (es, pt, en), ninguna de más, y la lista de
- *      `/todos-los-rubros/` dice la cantidad de páginas que hay.
- *
  * Prueba de rotura: `RUBROS_QUITAR=<id> tsx scripts/check-rubros.ts` borra ese rubro de lo que se mide y tiene que salir 1;
  * `RUBROS_SOBRAN=<id>` suma uno que no está en el CSV y también tiene que salir 1; `RUBROS_ROMPER=<id>` hace que su enlace
  * vaya a la portada, y también tiene que salir 1.
  */
+import { CARPETA_DE_LA_LISTA, IDIOMAS, INVESTIGADOS } from './rubros-investigados';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { PORTALES, RAICES, carpetaDeRubro } from './portales-rubros';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
-import { CARPETA_DE_LA_LISTA, IDIOMAS, INVESTIGADOS } from './rubros-investigados';
 import { GRUPO_DE_COMERCIO, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
 
 // Un archivo que no está, que es una carpeta o que el disco no deja leer sale con el mensaje del control, no con la traza de Node.
@@ -323,6 +320,7 @@ const buscar = (dir: string, nivel: number): string[] =>
 for (const sinSeguir of buscar('', 0).filter((r) => !enLista.has(r))) problemas.push(`${sinSeguir}: lleva el directorio y sus enlaces no se siguen`);
 
 // 9 · Los rubros investigados: cada uno su página (ni una de menos, ni una de más), con los tres idiomas, y la cuenta de la lista.
+// Y fuera de `br/` ninguna página de rubro ni la lista nombra Pix (la <template> que sólo lee quien está en Brasil no cuenta).
 const carpetaPrincipal = join(DIST, 'rubros');
 let escritasPrincipal = existsSync(carpetaPrincipal) ? readdirSync(carpetaPrincipal) : [];
 if (quitar) escritasPrincipal = escritasPrincipal.filter((x) => x !== quitar);
@@ -349,6 +347,12 @@ const filas = (htmlDeLaLista.match(/data-fila=""/g) ?? []).length;
 if (cuentas.length !== IDIOMAS.length || cuentas.some((n) => n !== esperados.size || n !== hay.size) || filas !== esperados.size * IDIOMAS.length) {
   problemas.push(`${CARPETA_DE_LA_LISTA}: dice ${cuentas.join(', ') || 'nada'} con ${filas} filas; hay ${hay.size} páginas y ${esperados.size} rubros`);
 }
+
+const conPixAfuera = readdirSync(DIST, { recursive: true, encoding: 'utf8' })
+  .map((x) => x.split('\\').join('/'))
+  .filter((x) => !x.startsWith('br/') && (/(^|\/)rubros\/[^/]+\/index\.html$/.test(x) || x === `${CARPETA_DE_LA_LISTA}/index.html`))
+  .filter((x) => /\bpix\b/i.test(readFileSync(join(DIST, x), 'utf8').replace(/<(style|script)\b[\s\S]*?<\/\1>|<template data-ru-pais="br"[\s\S]*?<\/template>/g, ' ')));
+if (conPixAfuera.length) problemas.push(`${conPixAfuera.length} páginas fuera de br/ nombran Pix (${conPixAfuera.slice(0, 3).join(', ')})`);
 
 // 6 y 8 · Lo que lee cada país en las páginas de rubro.
 const FACTURAR = /factur|fatur|invoic|nota fiscal/i;

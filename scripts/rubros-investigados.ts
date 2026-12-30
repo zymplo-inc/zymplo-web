@@ -17,7 +17,11 @@ export const CARPETA_DE_LA_LISTA = 'todos-los-rubros';
 
 const f = (es: string, esCuerpo: string, pt: string, ptCuerpo: string, en: string, enCuerpo: string) => ({ es: [es, esCuerpo], pt: [pt, ptCuerpo], en: [en, enCuerpo] }) as Record<Idioma, [string, string]>;
 
-/** Una entrada por función con estado `tiene` en la matriz. Facturación queda afuera: depende del país y esta página no lo sabe. */
+/**
+ * Una entrada por función con estado `tiene` en la matriz. Facturación queda afuera: depende del país y esta página no lo sabe.
+ * El cobro por enlace (`cobro_link`) queda afuera por lo mismo: Pix es sólo de Brasil, estas páginas están fuera de `br/` y para
+ * los otros países el enlace de un cobro viene apagado en el asistente. Lo que no está acá no sale en ninguna página.
+ */
 export const FUNCIONES: Record<string, Record<Idioma, [string, string]>> = {
   agenda: f('Agenda', 'Las citas se anotan y se consultan por chat.', 'Agenda', 'Os compromissos são anotados e consultados pelo chat.', 'Schedule', 'Appointments are added and checked by chat.'),
   recordatorios: f('Recordatorios', 'Avisos de lo que está pendiente.', 'Lembretes', 'Avisos do que está pendente.', 'Reminders', 'Alerts about what is still pending.'),
@@ -25,7 +29,6 @@ export const FUNCIONES: Record<string, Record<Idioma, [string, string]>> = {
   historial_cliente: f('Historial por cliente', 'Lo anotado de cada cliente, en un solo lugar.', 'Histórico por cliente', 'O que foi anotado de cada cliente, em um só lugar.', 'Customer history', 'What was recorded for each customer, in one place.'),
   cobranza: f('Cobros pendientes', 'La lista de quién debe.', 'Cobranças pendentes', 'A lista de quem está devendo.', 'Money owed', 'The list of who owes.'),
   credito_fiado: f('Fiado', 'Lo que queda pendiente se anota por cliente.', 'Fiado', 'O que fica pendente é anotado por cliente.', 'Customer credit', 'What is left unpaid is recorded per customer.'),
-  cobro_link: f('Cobro por enlace', 'Cobrar con Pix o con un enlace, según el país y la cuenta conectada.', 'Cobrança por link', 'Cobrar com Pix ou com um link, conforme o país e a conta conectada.', 'Payment links', 'Charge with Pix or a link, depending on the country and the connected account.'),
   recibos: f('Recibos', 'Recibos para los clientes.', 'Recibos', 'Recibos para os clientes.', 'Receipts', 'Receipts for customers.'),
   documentos: f('Documentos', 'Recibos y notas del negocio.', 'Documentos', 'Recibos e notas do negócio.', 'Documents', 'Business receipts and notes.'),
   finanzas: f('Ingresos y gastos', 'Lo que entra y lo que sale queda anotado.', 'Entradas e saídas', 'O que entra e o que sai fica anotado.', 'Income and expenses', 'Money in and money out gets recorded.'),
@@ -42,7 +45,7 @@ export const FUNCIONES: Record<string, Record<Idioma, [string, string]>> = {
   seguridad: f('Seguridad', 'Opciones de seguridad de la cuenta.', 'Segurança', 'Opções de segurança da conta.', 'Security', 'Account security options.'),
   bitacora_de_cambios: f('Registro de actividad', 'La actividad de la cuenta, a la vista.', 'Registro de atividade', 'A atividade da conta, visível.', 'Activity log', 'Account activity, visible.'),
 };
-const BASE = ['whatsapp', 'agenda', 'recordatorios', 'clientes_crm', 'historial_cliente', 'cobranza', 'credito_fiado', 'cobro_link', 'recibos', 'finanzas', 'reportes', 'tareas'];
+const BASE = ['whatsapp', 'agenda', 'recordatorios', 'clientes_crm', 'historial_cliente', 'cobranza', 'credito_fiado', 'recibos', 'finanzas', 'reportes', 'tareas'];
 const DEL_RUBRO = 6;
 
 export const GRUPOS: Record<string, Texto> = {
