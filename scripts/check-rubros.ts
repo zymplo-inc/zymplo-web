@@ -21,8 +21,9 @@
  *   7. el enlace que se DIBUJA (el de la portada y el del guion compilado) es el de la página del rubro, ningún `_redirects` se la
  *      lleva, y toda portada con directorio está en la lista que se sigue (incluidas `br/` y `us/`);
  *   8. las líneas de la caja vieja que el sitio no publica en otro lado no vuelven;
- *   9. los comercios (`rubrosDeComercio.ts`) están en su grupo en el directorio de las portadas y de las cargas `.txt`, y la
- *      página de cada uno nombra ese grupo, también en las variantes por país.
+ *   9. los comercios (`rubrosDeComercio.ts`) están en su grupo, y sólo en ése, en el directorio de las portadas y de sus tres
+ *      cargas `.txt` (se exigen todas), y la página de cada uno nombra el grupo como lo nombra el directorio de la portada de
+ *      su portal, también en las variantes por país.
  *
  *   9. en zymplo.com/rubros/ cada rubro de `rubros-investigados.json` tiene su página (es, pt, en), ninguna de más, y la lista de
  *      `/todos-los-rubros/` dice la cantidad de páginas que hay.
@@ -36,7 +37,14 @@ import { join } from 'node:path';
 import { PORTALES, RAICES, carpetaDeRubro } from './portales-rubros';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
 import { CARPETA_DE_LA_LISTA, IDIOMAS, INVESTIGADOS } from './rubros-investigados';
-import { GRUPO_DE_COMERCIO, RUBRO_DE_REFERENCIA, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
+import { GRUPO_DE_COMERCIO, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
+
+// Un archivo que no está, que es una carpeta o que el disco no deja leer sale con el mensaje del control, no con la traza de Node.
+process.on('uncaughtException', (e: NodeJS.ErrnoException) => {
+  console.error('❌ check-rubros: el control no pudo terminar de medir');
+  console.error(`   - ${e.code ? e.message : (e.stack ?? e.message)}`);
+  process.exit(1);
+});
 
 const DIST = join(process.cwd(), 'dist');
 const ESPERADO = JSON.parse(readFileSync(join(process.cwd(), 'scripts', 'rubros-267.json'), 'utf8')) as { filas: number; rubros: { id: string; caso: string }[] };
@@ -195,14 +203,23 @@ for (const p of SEGUIDAS) {
 
 // Los comercios están en el grupo de comercio en el directorio de cada portada (`agrupar-comercios.ts`): en el HTML y en las
 // cargas `.txt`, que llevan la misma lista sin escapar.
-/** Los comercios que el directorio de ese texto no trae en el grupo de comercio. `q` es la comilla como está escrita (`"` o `\"`). */
-function fueraDelGrupo(texto: string, q: string): string[] {
+/**
+ * Los comercios que el directorio de ese texto no trae en el grupo de comercio (`fuera`) y los que trae además en otro lado
+ * (`repetidos`). `q` es la comilla como está escrita (`"` o `\"`).
+ */
+function comerciosMalAgrupados(texto: string, q: string): { fuera: string[]; repetidos: string[] } {
   const c = q.replace(/\\/g, '\\\\');
   // Cada tramo empieza en un grupo y termina donde empieza el siguiente.
   const tramos = texto.split(new RegExp(`(?=\\{${c}id${c}:${c}[a-z0-9-]+${c},${c}icono${c}:)`));
   const comercio = tramos.find((t) => t.startsWith(`{${q}id${q}:${q}${GRUPO_DE_COMERCIO}${q}`)) ?? '';
-  const delGrupo = new Set([...comercio.slice(0, comercio.indexOf('}]}') + 1).matchAll(new RegExp(`${c}id${c}:${c}([a-z0-9-]+)${c},${c}n${c}:`, 'g'))].map((m) => m[1]));
-  return RUBROS_DE_COMERCIO.filter((id) => !delGrupo.has(id));
+  const rubro = new RegExp(`${c}id${c}:${c}([a-z0-9-]+)${c},${c}n${c}:`, 'g');
+  const delGrupo = new Set([...comercio.slice(0, comercio.indexOf('}]}') + 1).matchAll(rubro)].map((m) => m[1]));
+  const veces = new Map<string, number>();
+  for (const m of texto.matchAll(rubro)) veces.set(m[1], (veces.get(m[1]) ?? 0) + 1);
+  return {
+    fuera: RUBROS_DE_COMERCIO.filter((id) => !delGrupo.has(id)),
+    repetidos: RUBROS_DE_COMERCIO.filter((id) => (veces.get(id) ?? 0) > 1),
+  };
 }
 const comillaDe = (texto: string) => ['\\"', '"'].find((q) => texto.includes(`${q}familias${q}:[{`));
 const archivosDe = (dir: string): string[] =>
@@ -211,10 +228,13 @@ const archivosDe = (dir: string): string[] =>
     if (e.isDirectory()) return e.name === '_next' || e.name === 'rubros' ? [] : archivosDe(ruta);
     return /\.(html|txt)$/.test(e.name) ? [ruta] : [];
   });
-// Cada portada tiene que traer el directorio en su HTML y en su carga `index.txt`; los demás archivos que lo traigan también se miran.
-const obligados = new Set(SEGUIDAS.flatMap((p) => [p.portada, p.portada.replace(/\.html$/, '.txt')]));
+// Cada portada tiene que traer el directorio en su HTML y en sus tres cargas `.txt`; los demás archivos que lo traigan también se miran.
+const CARGAS_DE_PORTADA = ['index.txt', '__next._full.txt', '__next.$d$lang.__PAGE__.txt'];
+const cargaDe = (portada: string, carga: string) => portada.replace(/index\.html$/, () => carga);
+const cargasExigidas = SEGUIDAS.flatMap((p) => CARGAS_DE_PORTADA.map((carga) => cargaDe(p.portada, carga)));
+const obligados = new Set([...SEGUIDAS.map((p) => p.portada), ...cargasExigidas]);
 const agrupados = new Set<string>();
-let cargas = 0;
+const cargas = new Set(cargasExigidas);
 for (const ruta of new Set([...obligados, ...archivosDe('')])) {
   const esperado = `se esperaban ${RUBROS_DE_COMERCIO.join(', ')} en «${GRUPO_DE_COMERCIO}»`;
   if (!existsSync(join(DIST, ruta))) {
@@ -222,19 +242,32 @@ for (const ruta of new Set([...obligados, ...archivosDe('')])) {
     continue;
   }
   const texto = readFileSync(join(DIST, ruta), 'utf8');
+  // Una carga cortada a la mitad puede conservar el directorio entero: las de Next terminan en salto de línea.
+  if (ruta.endsWith('.txt') && obligados.has(ruta) && !texto.endsWith('\n')) {
+    problemas.push(`${ruta}: la carga está vacía o cortada (no termina en salto de línea)`);
+    continue;
+  }
   const q = comillaDe(texto);
   if (!q) {
     if (obligados.has(ruta)) problemas.push(`${ruta}: no trae el directorio de rubros (no se pudo medir; ${esperado})`);
     continue;
   }
-  if (ruta.endsWith('.txt')) cargas++;
-  const fuera = fueraDelGrupo(texto, q);
+  if (ruta.endsWith('.txt')) cargas.add(ruta);
+  const { fuera, repetidos } = comerciosMalAgrupados(texto, q);
   if (fuera.length) problemas.push(`${ruta}: fuera del grupo de comercio: ${fuera.join(', ')} (${esperado})`);
-  else agrupados.add(ruta);
+  if (repetidos.length) problemas.push(`${ruta}: repetidos fuera de su lugar: ${repetidos.join(', ')} (cada comercio va una sola vez, en «${GRUPO_DE_COMERCIO}»)`);
+  if (!fuera.length && !repetidos.length) agrupados.add(ruta);
 }
-resumen.push(`comercios en «${GRUPO_DE_COMERCIO}»: ${SEGUIDAS.filter((p) => agrupados.has(p.portada)).length} de ${SEGUIDAS.length} portadas · ${[...agrupados].filter((r) => r.endsWith('.txt')).length} de ${cargas} cargas .txt`);
+// `__next._full.txt` es la misma carga que `index.txt`: si difieren, una de las dos quedó cortada o vieja.
+for (const p of SEGUIDAS) {
+  const [una, otra] = ['index.txt', '__next._full.txt'].map((carga) => cargaDe(p.portada, carga));
+  if (existsSync(join(DIST, una)) && existsSync(join(DIST, otra)) && readFileSync(join(DIST, una), 'utf8') !== readFileSync(join(DIST, otra), 'utf8')) {
+    problemas.push(`${otra}: no es igual a ${una}`);
+  }
+}
+resumen.push(`comercios en «${GRUPO_DE_COMERCIO}»: ${SEGUIDAS.filter((p) => agrupados.has(p.portada)).length} de ${SEGUIDAS.length} portadas · ${[...agrupados].filter((r) => r.endsWith('.txt')).length} de ${cargas.size} cargas .txt`);
 
-// La página de cada comercio nombra el mismo grupo que la del rubro de referencia, para cada país que la lee (`generar-rubros.ts`).
+// La página de cada comercio nombra el grupo como el directorio de la portada de su portal, para cada país que la lee (`generar-rubros.ts`).
 /** El grupo que nombra la página: `''` es el que está a la vista y el resto, el de la variante de cada país. */
 function grupoQueNombra(html: string): Map<string, string> {
   const nombre = (t: string) => t.match(/<p class="ru-sub">([^<]*)<\/p>/)?.[1] ?? '';
@@ -242,28 +275,36 @@ function grupoQueNombra(html: string): Map<string, string> {
   for (const t of html.matchAll(/<template data-ru-pais="([^"]*)"[^>]*>([\s\S]*?)<\/template>/g)) for (const pais of t[1].split(' ')) porPais.set(pais, nombre(t[2]));
   return porPais;
 }
+/** El nombre del grupo de comercio en el directorio de esa portada, escrito como queda en el HTML de una página (`generar-rubros.ts`). */
+function nombreEnElDirectorio(portada: string): string | undefined {
+  if (!existsSync(join(DIST, portada))) return undefined;
+  const crudo = readFileSync(join(DIST, portada), 'utf8').match(
+    new RegExp(`\\\\"id\\\\":\\\\"${GRUPO_DE_COMERCIO}\\\\",\\\\"icono\\\\":\\\\"[A-Za-z0-9]+\\\\",\\\\"nombre\\\\":\\\\"((?:(?!\\\\").)*)\\\\"`),
+  )?.[1];
+  if (!crudo) return undefined;
+  // Viene escapado dos veces: como texto del guion y, adentro, como texto de la carga.
+  const nombre = JSON.parse(`"${JSON.parse(`"${crudo}"`)}"`) as string;
+  return nombre.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
 const malNombradas: string[] = [];
 let deComercio = 0;
 for (const p of PORTALES) {
   const paginaDe = (id: string) => `${carpetaDeRubro(p, id)}/index.html`;
-  const referencia = paginaDe(RUBRO_DE_REFERENCIA);
-  const esperados = existsSync(join(DIST, referencia)) ? grupoQueNombra(readFileSync(join(DIST, referencia), 'utf8')) : undefined;
-  if (!esperados?.get('')) {
-    problemas.push(`${referencia}: no se pudo leer el grupo de comercio que nombra`);
+  const esperado = nombreEnElDirectorio(p.portada);
+  if (!esperado) {
+    problemas.push(`${p.portada}: no se pudo leer el nombre del grupo «${GRUPO_DE_COMERCIO}» en el directorio`);
     continue;
   }
   for (const id of RUBROS_DE_COMERCIO) {
     const ruta = paginaDe(id);
     if (!existsSync(join(DIST, ruta))) {
-      problemas.push(`${ruta}: no existe en dist/ (se esperaba el grupo «${esperados.get('')}»)`);
+      problemas.push(`${ruta}: no existe en dist/ (se esperaba el grupo «${esperado}»)`);
       continue;
     }
     const dichos = grupoQueNombra(readFileSync(join(DIST, ruta), 'utf8'));
-    const mal = [...new Set([...esperados.keys(), ...dichos.keys()])].flatMap((pais) => {
-      const esperado = esperados.get(pais) ?? esperados.get('');
-      const dicho = dichos.get(pais) ?? dichos.get('');
-      return dicho === esperado ? [] : [`dice «${dicho}»${pais ? ` a quien está en ${pais}` : ''} y se esperaba «${esperado}»`];
-    });
+    const mal = [...dichos].flatMap(([pais, dicho]) =>
+      dicho === esperado ? [] : [`dice «${dicho}»${pais ? ` a quien está en ${pais}` : ''} y el directorio de ${p.portada} dice «${esperado}»`],
+    );
     if (mal.length) malNombradas.push(`${ruta}: ${mal[0]}`);
     else deComercio++;
   }
