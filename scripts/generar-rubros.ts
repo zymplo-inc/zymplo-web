@@ -12,6 +12,7 @@
  *
  * Corre después de `superponer-web-nueva.ts` y antes de sus candados: `check-web-nueva.ts`, que no deja enlaces sin destino, y `check-rubros.ts`.
  */
+import { CARPETA_DE_LA_LISTA, FUNCIONES, GRUPOS, GUION_DEL_IDIOMA, IDIOMAS, INVESTIGADOS, UI, funcionesDe, type Nuevo } from './rubros-investigados';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -240,6 +241,118 @@ for (const p of PORTALES) {
   }
 }
 
+/* Los rubros investigados que no están en el directorio: un archivo por rubro, con los tres idiomas. */
+const principales = IDIOMAS.map((idioma) => {
+  const p = PORTALES.find((x) => !x.anfitrion && x.idioma === idioma)!;
+  return { idioma, p, lugar: datos[idioma][p.pais], ...deLaPortada(p) };
+});
+const es = principales[0];
+// La hoja es la que ya quedó escrita en la primera página de rubro de esa portada.
+const primera = readFileSync(join(DIST, carpetaDeRubro(es.p, es.lugar.rubros[0].id), 'index.html'), 'utf8');
+const hojaPrincipal = primera.match(/<link rel="stylesheet" href="([^"]+)"/)?.[1] ?? fallar('la página de rubro no trae hoja de estilos');
+const delDirectorio = es.lugar.rubros.length;
+const totalDeRubros = delDirectorio + INVESTIGADOS.rubros.length;
+if (INVESTIGADOS.nuevos !== INVESTIGADOS.rubros.length) fallar(`rubros-investigados.json dice ${INVESTIGADOS.nuevos} y trae ${INVESTIGADOS.rubros.length}`);
+
+type Vista = { titulo: string; descripcion: string; cuerpo: string };
+type Principal = (typeof principales)[number];
+
+function cabeza(x: Principal, ruta: string) {
+  const inicio = `/${x.p.prefijo}`;
+  return (
+    `<header class="ru-ancho ru-cabeza"><a class="ru-marca font-display" href="${inicio}">${x.marca.replace(' role="img" aria-label="Zymplo"', ' aria-hidden="true"')}Zymplo</a>` +
+    `<nav style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 .75rem;font-size:.875rem">${principales.map((o) => `<a class="ru-enlace" hreflang="${o.idioma}" href="${ruta}?lang=${o.idioma}">${UI[o.idioma].idioma}</a>`).join('')}</nav></header>`
+  );
+}
+
+function paginaDeIdiomas(ruta: string, atributo: string, vistas: Vista[]): string {
+  const [base, ...otras] = vistas;
+  const url = `${raizDe('')}${ruta}`;
+  return (
+    `<!DOCTYPE html><html lang="${esc(es.lang)}" class="${esc(es.clase)}" data-pais-listo=""><head><meta charset="utf-8"/>` +
+    `<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><title>${esc(base.titulo)}</title>` +
+    `<meta name="description" content="${esc(base.descripcion)}"/><link rel="canonical" href="${url}"/>` +
+    `<meta property="og:title" content="${esc(base.titulo)}"/><meta property="og:description" content="${esc(base.descripcion)}"/><meta property="og:url" content="${url}"/>` +
+    (es.imagen ? `<meta property="og:image" content="${es.imagen}"/>` : '') +
+    `<link rel="icon" href="/icon.svg" type="image/svg+xml"/><link rel="stylesheet" href="${hojaPrincipal}"/><script>${es.tema}</script></head>` +
+    `<body class="antialiased bg-background text-foreground" ${atributo}>` +
+    `<div data-ru-cuerpo="">${base.cuerpo}</div>` +
+    otras
+      .map((v, i) => `<template data-ru-lang="${principales[i + 1].idioma}" data-html-lang="${esc(principales[i + 1].lang)}" data-titulo="${esc(v.titulo)}" data-descripcion="${esc(v.descripcion)}">${v.cuerpo}</template>`)
+      .join('') +
+    `<script>${GUION_DEL_IDIOMA}</script></body></html>`
+  );
+}
+
+function vistaDelRubro(x: Principal, r: Nuevo): Vista {
+  const { ui, lugar } = { ui: UI[x.idioma], lugar: x.lugar };
+  const nombre = r[x.idioma];
+  const grupo = GRUPOS[r.grupo]?.[x.idioma] ?? fallar(`grupo sin nombre: ${r.grupo}`);
+  const titulo = ui.titulo.replace('{rubro}', nombre);
+  const { delRubro, base } = funcionesDe(r);
+  const pasos = (ids: string[]) => ids.map((i) => ({ title: FUNCIONES[i][x.idioma][0], body: FUNCIONES[i][x.idioma][1] }));
+  const descripcion = `${titulo}: ${[...delRubro, ...base].slice(0, 4).map((i) => FUNCIONES[i][x.idioma][0]).join(', ')}.`;
+  const empezar = `${lugar.whatsapp}?text=${encodeURIComponent(`${lugar.saludo}: ${nombre}`)}`;
+  const boton = `<a class="ru-boton" href="${esc(empezar)}" rel="noopener noreferrer">${esc(lugar.ui.empezar)}</a>`;
+  const todos = `<a class="ru-enlace" href="/${CARPETA_DE_LA_LISTA}/?lang=${x.idioma}">${esc(ui.todos)}</a>`;
+  const cuerpo =
+    cabeza(x, `/rubros/${r.id}/`) +
+    `<main id="contenido"><div class="theme-dark bg-background text-foreground"><div class="ru-ancho" style="padding-top:2rem;padding-bottom:2rem">` +
+    `<div data-product="zymplo" class="product-plate caja-entra ru-placa"><p class="ru-sub">${esc(grupo)}</p>` +
+    `<span aria-hidden="true" class="product-bar" style="display:block;width:4rem;height:.375rem;border-radius:999px"></span>` +
+    `<h1 class="ru-titulo font-display">${esc(titulo)}</h1><div class="ru-acciones">${boton.replace('class="ru-boton"', `class="ru-boton" data-empezar="${r.id}"`)}${todos}</div></div></div></div>` +
+    grillaDe(ui.delRubro, pasos(delRubro)) +
+    grillaDe(ui.base, pasos(base)) +
+    `<div class="ru-ancho ru-seccion"><div class="ru-acciones">${boton}<a class="ru-enlace" href="/${x.p.prefijo}">${esc(lugar.ui.inicio)}</a></div></div></main>` +
+    x.pie;
+  return { titulo, descripcion, cuerpo };
+}
+
+const grillaDe = (titulo: string, pasos: { title: string; body: string }[]) =>
+  pasos.length
+    ? `<section class="ru-ancho ru-seccion sol-entra"><h2 class="ru-encabezado font-display">${esc(titulo)}</h2><ul class="ru-tarjetas">${pasos
+        .map((s) => `<li class="ru-tarjeta"><h3 class="font-display">${esc(s.title)}</h3><p>${esc(s.body)}</p></li>`)
+        .join('')}</ul></section>`
+    : '';
+
+/** La lista de todos los rubros, con la cuenta que sale de los datos. Los del directorio llevan a su página de siempre. */
+function vistaDeLaLista(x: Principal): Vista {
+  const cuenta = UI[x.idioma].cuenta.replace('{n}', String(totalDeRubros));
+  const porGrupo = new Map<string, { nombre: string; href: string }[]>();
+  const sumar = (grupo: string, nombre: string, href: string) => porGrupo.set(grupo, [...(porGrupo.get(grupo) ?? []), { nombre, href }]);
+  for (const r of x.lugar.rubros) sumar(r.familia, r.n, `/${x.p.prefijo}rubros/${r.id}/`);
+  for (const r of INVESTIGADOS.rubros) sumar(GRUPOS[r.grupo][x.idioma], r[x.idioma], `/rubros/${r.id}/?lang=${x.idioma}`);
+  const titulo = `${cuenta} · Zymplo`;
+  const cuerpo =
+    cabeza(x, `/${CARPETA_DE_LA_LISTA}/`) +
+    `<main id="contenido"><div class="ru-ancho ru-seccion"><h1 class="ru-titulo font-display" data-cuenta="${totalDeRubros}">${esc(cuenta)}</h1></div>` +
+    [...porGrupo]
+      .sort((a, b) => a[0].localeCompare(b[0], x.idioma))
+      .map(
+        ([grupo, rubros]) =>
+          `<section class="ru-ancho ru-seccion sol-entra"><h2 class="ru-encabezado font-display">${esc(grupo)}</h2><ul>${rubros
+            .sort((a, b) => a.nombre.localeCompare(b.nombre, x.idioma))
+            .map((r) => `<li><a class="ru-enlace" data-fila="" href="${r.href}">${esc(r.nombre)}</a></li>`)
+            .join('')}</ul></section>`,
+      )
+      .join('') +
+    `</main>` +
+    x.pie;
+  return { titulo, descripcion: titulo, cuerpo };
+}
+
+const escribir = (destino: string, html: string) => {
+  if (existsSync(destino)) fallar(`ya existe ${destino}`);
+  mkdirSync(dirname(destino), { recursive: true });
+  writeFileSync(destino, html);
+};
+for (const r of INVESTIGADOS.rubros) {
+  escribir(join(DIST, 'rubros', r.id, 'index.html'), paginaDeIdiomas(`/rubros/${r.id}/`, `data-rubro="${r.id}"`, principales.map((x) => vistaDelRubro(x, r))));
+  delMapa.push(`<url><loc>${raizDe('')}/rubros/${r.id}/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>`);
+}
+escribir(join(DIST, CARPETA_DE_LA_LISTA, 'index.html'), paginaDeIdiomas(`/${CARPETA_DE_LA_LISTA}/`, 'data-lista-de-rubros=""', principales.map(vistaDeLaLista)));
+delMapa.push(`<url><loc>${raizDe('')}/${CARPETA_DE_LA_LISTA}/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>`);
+
 // El mapa del sitio suma las del dominio principal.
 const mapa = join(DIST, 'sitemap.xml');
 const xml = readFileSync(mapa, 'utf8');
@@ -250,5 +363,6 @@ const contar = (dir: string): number => readdirSync(dir, { withFileTypes: true }
 const archivos = contar(DIST);
 if (archivos > TOPE_DE_ARCHIVOS) fallar(`dist/ tiene ${archivos} archivos y el tope es ${TOPE_DE_ARCHIVOS}`);
 
+console.log(`generar-rubros: ${INVESTIGADOS.rubros.length} rubros investigados (un archivo, es/pt/en) · ${totalDeRubros} rubros en la lista`);
 const total = [...paginas.values()].reduce((a, b) => a + b, 0);
 console.log(`generar-rubros: ${total} páginas de rubro en ${paginas.size} portadas · ${delMapa.length} en el mapa · dist/ con ${archivos} archivos (tope ${TOPE_DE_ARCHIVOS})`);
