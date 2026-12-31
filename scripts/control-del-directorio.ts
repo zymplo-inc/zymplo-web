@@ -2,7 +2,7 @@
  * Control de la forma del directorio de rubros, separado de `check-rubros.ts` para poder probarlo sin armar el sitio:
  * ids repetidos, nombres vacíos, familias que no existen o sin nombre y rubros en una familia que no es la de la lista.
  */
-export type Lista = { filas: number; familias: string[]; rubros: { id: string; caso: string; familia: string }[] };
+export type Lista = { filas: number; familias: string[]; rubros: { id: string; caso: string; familia: string; unica?: boolean }[] };
 export type Familia = { id: string; nombre: string; rubros: { id: string; n: string }[] };
 
 const repetidos = (ids: string[]) => [...new Set(ids.filter((x, i) => ids.indexOf(x) !== i))];

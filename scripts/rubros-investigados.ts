@@ -79,7 +79,7 @@ export const UI: Record<Idioma, Record<'titulo' | 'delRubro' | 'base' | 'todos' 
 };
 
 /** Las funciones de la página de un rubro: primero las suyas, después las de cualquier oficio, sin repetir. */
-export function funcionesDe(r: Nuevo): { delRubro: string[]; base: string[] } {
+export function funcionesDe(r: { funciones: string[] }): { delRubro: string[]; base: string[] } {
   const delRubro = r.funciones.filter((x) => x in FUNCIONES && x !== 'whatsapp').slice(0, DEL_RUBRO);
   return { delRubro, base: BASE.filter((x) => !delRubro.includes(x)) };
 }

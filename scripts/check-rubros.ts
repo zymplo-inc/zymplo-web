@@ -67,7 +67,16 @@ const resumen: string[] = [];
 const idsEsperados = ESPERADO.rubros.map((r) => r.id);
 problemas.push(...controlarLista(ESPERADO).map((x) => `scripts/rubros-267.json: ${x}`));
 const casoEsperado = new Map(ESPERADO.rubros.map((r) => [r.id, r.caso]));
+/* Dos clases de rubro: los publicados con una página por portada (`rubros-con-pagina-por-pais.json`) y los de una sola (`unica`). */
+const unicas = new Set(ESPERADO.rubros.filter((r) => r.unica).map((r) => r.id));
+const CON_PAGINA_POR_PAIS = JSON.parse(readFileSync(join(process.cwd(), 'scripts', 'rubros-con-pagina-por-pais.json'), 'utf8')) as string[];
+const perdieron = CON_PAGINA_POR_PAIS.filter((i) => !casoEsperado.has(i) || unicas.has(i));
+if (perdieron.length) problemas.push(`${perdieron.length} rubros ya publicados perderían sus páginas por país (${perdieron.slice(0, 5).join(', ')})`);
+if (ESPERADO.rubros.length - unicas.size !== CON_PAGINA_POR_PAIS.length) problemas.push(`la lista marca ${ESPERADO.rubros.length - unicas.size} rubros con página por país y los publicados son ${CON_PAGINA_POR_PAIS.length}`);
+/* El enlace que arma la web para un rubro, como queda compilado: el de una sola página va al dominio principal. */
+const ENLACE_COMPILADO = /\(([\w$]+),([\w$]+),([\w$]+),([\w$]+)\)=>\1\.u\?`https:\/\/zymplo\.com\$\{[\w$]+\}\$\{\1\.id\}\/\?lang=\$\{\3\}&pais=\$\{\4\}`:\2\(`\$\{[\w$]+\}\$\{\1\.id\}`\)/;
 
+const MARCADO_U = /\\"id\\":\\"([a-z0-9-]+)\\",\\"n\\":\\"(?:(?!\\").)*?\\",\\"caso\\":\\"[a-z-]+\\",\\"b\\":\\"(?:(?!\\").)*?\\"(?:,\\"p\\":true)?,\\"u\\":true/g;
 const porIdioma: Record<string, number> = {};
 for (const pagina of PAGINAS) {
   const ruta = join(DIST, pagina.ruta);
@@ -97,6 +106,9 @@ for (const pagina of PAGINAS) {
   const faltan = idsEsperados.filter((i) => !ids.has(i));
   const de_mas = [...ids].filter((i) => !casoEsperado.has(i));
   const repetidos = lista.length - ids.size;
+  const marcadas = new Set([...html.matchAll(MARCADO_U)].map((m) => m[1]));
+  const malMarcados = [...ids].filter((i) => casoEsperado.has(i) && marcadas.has(i) !== unicas.has(i));
+  if (malMarcados.length) problemas.push(`${pagina.nombre}: ${malMarcados.length} rubros con la clase de página cambiada (${malMarcados.slice(0, 5).join(', ')})`);
   if (faltan.length) problemas.push(`${pagina.nombre}: faltan ${faltan.length} rubros (${faltan.slice(0, 6).join(', ')}${faltan.length > 6 ? '…' : ''})`);
   if (de_mas.length) problemas.push(`${pagina.nombre}: sobran ${de_mas.length} rubros que no están en el CSV (${de_mas.slice(0, 6).join(', ')})`);
   if (repetidos) problemas.push(`${pagina.nombre}: ${repetidos} rubros repetidos`);
@@ -139,13 +151,20 @@ function enlacesCompilados(anfitrion: string, src: string): string[] {
   if (!archivo) return [];
   let hallados = enlacesDe.get(archivo);
   if (!hallados) {
-    hallados = [...readFileSync(archivo, 'utf8').matchAll(/\("a",\{href:([^,]*),"data-actividad":/g)].map((m) => m[1]);
+    hallados = [...readFileSync(archivo, 'utf8').matchAll(/\("a",\{href:(.{1,120}?),"data-actividad":/g)].map((m) => m[1]);
     enlacesDe.set(archivo, hallados);
   }
   return hallados;
 }
 // En la primera pantalla va con condición: el HTML armado lleva la dirección de la elección y la página ya montada, la del rubro.
-const DIBUJADO = /^(?:[\w$]+\?)?[\w$]+\(`\$\{[\w$]+\.r\}\$\{[\w$]+\.rubro\.id\}`\)(?::`\?necesidad=[^,]*#tu-caso`)?$/;
+const DIBUJADO = /^(?:[\w$]+\?)?\(0,[\w$]+\.[\w$]+\)\([\w$]+\.rubro,[\w$]+,[\w$]+,[\w$]+\)(?::`\?necesidad=[^,]*#tu-caso`)?$/;
+const armaElEnlace = new Map<string, boolean>();
+function traeElEnlace(anfitrion: string, src: string): boolean {
+  const archivo = [join(DIST, anfitrion, src), join(DIST, src)].find((x) => existsSync(x));
+  if (!archivo) return false;
+  if (!armaElEnlace.has(archivo)) armaElEnlace.set(archivo, ENLACE_COMPILADO.test(readFileSync(archivo, 'utf8')));
+  return armaElEnlace.get(archivo)!;
+}
 
 for (const p of SEGUIDAS) {
   const ruta = join(DIST, p.portada);
@@ -169,6 +188,16 @@ for (const p of SEGUIDAS) {
   const sinEnlace: string[] = [];
   for (const id of ids) {
     seguidos++;
+    if (unicas.has(id)) {
+      // Una sola página, en el dominio principal, con el idioma de la portada adentro.
+      const enlace = id === romper ? '/' : `${base}${id}/`;
+      const archivo = join(DIST, enlace.slice(1), 'index.html');
+      const pagina = enlace !== '/' && !redirigida(enlace) && existsSync(archivo) ? readFileSync(archivo, 'utf8') : '';
+      const enSuIdioma = p.idioma === 'es' ? LANG.es.test(pagina) : pagina.includes(`<template data-ru-lang="${p.idioma}"`);
+      if (pagina.includes(`data-rubro="${id}"`) && enSuIdioma) llegan++;
+      else sinEnlace.push(`${id} → ${enlace}`);
+      continue;
+    }
     // La dirección que arma la web al tocar, vista desde la raíz del dominio de esa portada.
     const enlace = id === romper ? '/' : `/${p.prefijo}${base.slice(1)}${id}/`;
     if (redirigida(enlace) || (p.anfitrion && redirigida(`/${p.anfitrion}${enlace}`))) sinEnlace.push(`${id} → ${enlace} (lo redirige _redirects)`);
@@ -179,10 +208,11 @@ for (const p of SEGUIDAS) {
   }
   if (sinEnlace.length) problemas.push(`${p.portada}: ${sinEnlace.length} rubros no llegan a su página (${sinEnlace.slice(0, 4).join(', ')})`);
   const carpeta = join(DIST, p.anfitrion, p.prefijo, 'rubros');
-  // En zymplo.com/rubros/ conviven las del directorio y las de los rubros investigados, que se comparan una por una más abajo.
-  const investigados = new Set(!p.anfitrion && !p.prefijo ? INVESTIGADOS.rubros.map((r) => r.id) : []);
-  const escritas = existsSync(carpeta) ? readdirSync(carpeta).filter((x) => !investigados.has(x) && (p.anfitrion || p.prefijo || ids.has(x))).length : 0;
-  if (escritas !== ids.size) problemas.push(`${p.portada}: hay ${escritas} páginas de rubro y ${ids.size} rubros en el directorio`);
+  // En zymplo.com/rubros/ conviven las del directorio y las de una sola página, que se comparan una por una más abajo.
+  const enPrincipal = !p.anfitrion && !p.prefijo;
+  const escritas = existsSync(carpeta) ? readdirSync(carpeta).filter((x) => !enPrincipal || (ids.has(x) && !unicas.has(x))).length : 0;
+  const esperadas = [...ids].filter((i) => !unicas.has(i)).length;
+  if (escritas !== esperadas) problemas.push(`${p.portada}: hay ${escritas} páginas de rubro por país y se esperan ${esperadas}`);
   // La cifra visible: «+N rubros» más las sugerencias a la vista son todos los rubros.
   const visibles = html.replace(/<script\b[\s\S]*?<\/script>/g, '');
   const sugeridas = visibles.match(/<ul\b[^>]*data-portada-ejemplos[\s\S]*?<\/ul>/)?.[0].match(/data-actividad="/g)?.length ?? 0;
@@ -195,6 +225,8 @@ for (const p of SEGUIDAS) {
   const compilados = [...html.matchAll(/<script\b[^>]*\ssrc="\/([^"]+\.js)"/g)].flatMap((m) => enlacesCompilados(p.anfitrion, m[1]));
   if (compilados.length < 2) problemas.push(`${p.portada}: no se pudo medir el enlace que dibuja el guion (${compilados.length} filas halladas, se esperan 2 o más)`);
   else for (const h of compilados) if (!DIBUJADO.test(h)) problemas.push(`${p.portada}: el guion dibuja una fila con href:${h.slice(0, 40)}, que no es la página del rubro`);
+  const guiones = [...html.matchAll(/<script\b[^>]*\ssrc="\/([^"]+\.js)"/g)];
+  if (!guiones.some((m) => traeElEnlace(p.anfitrion, m[1]))) problemas.push(`${p.portada}: ningún guion arma el enlace de un rubro como se espera (página por país o la única del dominio principal)`);
   const dichas = [...visibles.matchAll(CIFRA)].map((m) => Number(m[1]));
   if (!sugeridas || !dichas.length) problemas.push(`${p.portada}: no se pudo medir la cifra (${dichas.length} cifras, ${sugeridas} sugerencias)`);
   else if (dichas.some((n) => n + sugeridas !== ids.size)) problemas.push(`${p.portada}: dice +${dichas.join(', +')} con ${sugeridas} a la vista y el directorio tiene ${ids.size}`);
@@ -329,20 +361,22 @@ let escritasPrincipal = existsSync(carpetaPrincipal) ? readdirSync(carpetaPrinci
 if (quitar) escritasPrincipal = escritasPrincipal.filter((x) => x !== quitar);
 if (sobran) escritasPrincipal = [...escritasPrincipal, sobran];
 const esperados = new Set([...idsEsperados, ...INVESTIGADOS.rubros.map((r) => r.id)]);
-if (esperados.size !== idsEsperados.length + INVESTIGADOS.rubros.length || INVESTIGADOS.rubros.length !== INVESTIGADOS.nuevos) problemas.push('rubros-investigados.json repite ids o su cuenta no es la suya');
+if (new Set(INVESTIGADOS.rubros.map((r) => r.id)).size !== INVESTIGADOS.rubros.length || INVESTIGADOS.rubros.length !== INVESTIGADOS.nuevos) problemas.push('rubros-investigados.json repite ids o su cuenta no es la suya');
 const hay = new Set(escritasPrincipal);
 const sinPagina = [...esperados].filter((x) => !hay.has(x));
 const deSobra = [...hay].filter((x) => !esperados.has(x));
 if (sinPagina.length) problemas.push(`zymplo.com/rubros/: faltan ${sinPagina.length} páginas (${sinPagina.slice(0, 5).join(', ')})`);
 if (deSobra.length) problemas.push(`zymplo.com/rubros/: sobran ${deSobra.length} páginas (${deSobra.slice(0, 5).join(', ')})`);
 let investigadasBien = 0;
-for (const r of INVESTIGADOS.rubros) {
-  const archivo = join(carpetaPrincipal, r.id, 'index.html');
+const enElDirectorio = new Set(idsEsperados);
+const deUnaPagina = [...unicas, ...INVESTIGADOS.rubros.map((r) => r.id).filter((i) => !enElDirectorio.has(i))];
+for (const id of deUnaPagina) {
+  const archivo = join(carpetaPrincipal, id, 'index.html');
   const html = existsSync(archivo) ? readFileSync(archivo, 'utf8') : '';
   const texto = html.replace(/<(style|script)\b[\s\S]*?<\/\1>/g, ' ').replace(/<footer\b[\s\S]*?<\/footer>/g, ' ').replace(/<[^>]*>/g, ' ');
-  if (html.includes(`data-rubro="${r.id}"`) && IDIOMAS.every((i) => r[i]) && ['pt', 'en'].every((i) => html.includes(`<template data-ru-lang="${i}"`)) && !/(?<!manu)factur|fatur|invoic|nota fiscal/i.test(texto) && !/pr[oó]ximamente|em breve|coming soon/i.test(texto)) investigadasBien++;
+  if (html.includes(`data-rubro="${id}"`) && ['pt', 'en'].every((i) => html.includes(`<template data-ru-lang="${i}"`)) && !/(?<!manu)factur|fatur|invoic|nota fiscal/i.test(texto) && !/pr[oó]ximamente|em breve|coming soon/i.test(texto)) investigadasBien++;
 }
-if (investigadasBien !== INVESTIGADOS.rubros.length) problemas.push(`rubros investigados: ${INVESTIGADOS.rubros.length - investigadasBien} páginas sin sus tres idiomas, o con facturas o «próximamente»`);
+if (investigadasBien !== deUnaPagina.length) problemas.push(`rubros de una sola página: ${deUnaPagina.length - investigadasBien} páginas sin sus tres idiomas, o con facturas o «próximamente»`);
 const lista = join(DIST, CARPETA_DE_LA_LISTA, 'index.html');
 const htmlDeLaLista = existsSync(lista) ? readFileSync(lista, 'utf8') : '';
 const cuentas = [...htmlDeLaLista.matchAll(/data-cuenta="(\d+)"/g)].map((m) => Number(m[1]));

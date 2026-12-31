@@ -1,7 +1,7 @@
 {
- "fuente": "lote-267.csv del paquete al 100 (columnas id y caso), más los rubros investigados que se sumaron al directorio (31-dic-2026: alquileres)",
+ "fuente": "lote-267.csv del paquete al 100 (columnas id y caso), más los rubros investigados que se sumaron al directorio (31-dic-2026: alquileres) · y los de la investigación de competidores (31-dic-2026), con una sola página cada uno («unica»)",
  "sha256_del_csv": "a883071ecacbe0721ca866792eb4de29ae6f85b1c3d3ebd4ca0329eea29ca439",
- "filas": 290,
+ "filas": 1339,
  "familias": [
   "casa-y-obra",
   "arreglos-y-reparaciones",
@@ -16,6 +16,8 @@
   "eventos-y-arte",
   "campo-y-animales",
   "transporte-y-reparto",
+  "fabricacion-y-talleres",
+  "comercio-mayorista",
   "mensajes-y-llamadas"
  ],
  "rubros": [
@@ -1357,117 +1359,6434 @@
   {
    "id": "alquiler-de-andamios",
    "caso": "oficio",
-   "familia": "casa-y-obra"
+   "familia": "casa-y-obra",
+   "unica": true
   },
   {
    "id": "alquiler-de-contenedores-y-modulos",
    "caso": "oficio",
-   "familia": "casa-y-obra"
+   "familia": "casa-y-obra",
+   "unica": true
   },
   {
    "id": "alquiler-de-equipos-de-construccion",
    "caso": "oficio",
-   "familia": "casa-y-obra"
+   "familia": "casa-y-obra",
+   "unica": true
   },
   {
    "id": "alquiler-de-equipos-de-construccion-liviana",
    "caso": "oficio",
-   "familia": "casa-y-obra"
+   "familia": "casa-y-obra",
+   "unica": true
   },
   {
    "id": "alquiler-de-equipos-de-mineria",
    "caso": "oficio",
-   "familia": "casa-y-obra"
+   "familia": "casa-y-obra",
+   "unica": true
   },
   {
    "id": "banos-quimicos",
    "caso": "oficio",
-   "familia": "casa-y-obra"
+   "familia": "casa-y-obra",
+   "unica": true
   },
   {
    "id": "rent-a-car",
    "caso": "oficio",
-   "familia": "autos-y-motos"
+   "familia": "autos-y-motos",
+   "unica": true
   },
   {
    "id": "alquiler-de-ropa-y-joyas",
    "caso": "oficio",
-   "familia": "ropa-y-otras-tiendas"
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
   },
   {
    "id": "alquiler-de-trajes",
    "caso": "oficio",
-   "familia": "ropa-y-otras-tiendas"
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
   },
   {
    "id": "alquiler-de-equipos-de-oficina",
    "caso": "oficio",
-   "familia": "profesionales-y-servicios"
+   "familia": "profesionales-y-servicios",
+   "unica": true
   },
   {
    "id": "alquiler-de-inmuebles-propios",
    "caso": "oficio",
-   "familia": "profesionales-y-servicios"
+   "familia": "profesionales-y-servicios",
+   "unica": true
   },
   {
    "id": "alquiler-de-objetos-varios",
    "caso": "oficio",
-   "familia": "profesionales-y-servicios"
+   "familia": "profesionales-y-servicios",
+   "unica": true
   },
   {
    "id": "alquiler-de-otras-maquinas",
    "caso": "oficio",
-   "familia": "profesionales-y-servicios"
+   "familia": "profesionales-y-servicios",
+   "unica": true
   },
   {
    "id": "oficinas-compartidas",
    "caso": "oficio",
-   "familia": "profesionales-y-servicios"
+   "familia": "profesionales-y-servicios",
+   "unica": true
   },
   {
    "id": "alquiler-de-carpas-y-escenarios",
    "caso": "oficio",
-   "familia": "eventos-y-arte"
+   "familia": "eventos-y-arte",
+   "unica": true
   },
   {
    "id": "alquiler-de-estructuras-para-eventos",
    "caso": "oficio",
-   "familia": "eventos-y-arte"
+   "familia": "eventos-y-arte",
+   "unica": true
   },
   {
    "id": "alquiler-de-instrumentos-musicales",
    "caso": "oficio",
-   "familia": "eventos-y-arte"
+   "familia": "eventos-y-arte",
+   "unica": true
   },
   {
    "id": "alquiler-de-maquinas-de-juegos",
    "caso": "oficio",
-   "familia": "eventos-y-arte"
+   "familia": "eventos-y-arte",
+   "unica": true
   },
   {
    "id": "alquiler-de-vajilla-y-mobiliario",
    "caso": "oficio",
-   "familia": "eventos-y-arte"
+   "familia": "eventos-y-arte",
+   "unica": true
   },
   {
    "id": "alquiler-de-maquinaria-agricola",
    "caso": "oficio",
-   "familia": "campo-y-animales"
+   "familia": "campo-y-animales",
+   "unica": true
   },
   {
    "id": "alquiler-de-aeronaves",
    "caso": "oficio",
-   "familia": "transporte-y-reparto"
+   "familia": "transporte-y-reparto",
+   "unica": true
   },
   {
    "id": "alquiler-de-bicicletas-y-patinetes",
    "caso": "oficio",
-   "familia": "transporte-y-reparto"
+   "familia": "transporte-y-reparto",
+   "unica": true
   },
   {
    "id": "alquiler-de-embarcaciones-recreativas",
    "caso": "oficio",
-   "familia": "transporte-y-reparto"
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "afinador-de-pianos",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "alquiler-de-toallas-y-manteles",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "barrido-y-limpieza-urbana",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "calibracion-de-instrumentos",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "depositos-de-chatarra",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "grabador-de-sellos",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "limpieza-de-alfombras-y-tapizados",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "limpieza-de-chimeneas-y-ductos",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "limpieza-de-fachadas-y-altura",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "limpieza-de-tanques-de-agua",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "limpieza-de-vehiculos-ferroviarios-y-aeronaves",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "limpieza-de-vidrios",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "limpieza-industrial",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "limpieza-post-obra",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "luthier-reparador-de-instrumentos",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "mecanico-ferroviario",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "organizacion-de-espacios",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "otros-arreglos-de-objetos-personales",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "poda-y-tala-de-arboles",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "recarga-de-cartuchos",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "recolector-de-reciclables",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-aeronaves",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-compresores-e-hidraulica",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-electrodomesticos-de-frio",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-embarcaciones",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-equipos-de-oficina",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-equipos-electromedicos",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-joyas",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-maquinas-de-coser",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-telefonia-y-comunicaciones",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-articulos-deportivos",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-balanzas",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-baterias-industriales",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-bombas-y-motores-electricos",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-extintores",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-instrumentos-de-medicion-opticos",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-juguetes",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-maquinaria-de-construccion",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-maquinaria-grafica",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-maquinaria-textil",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-maquinas-agricolas",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-maquinas-de-cafe-y-gastronomia",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-motores-no-electricos",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-toldos-lonas-y-carpas",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-transmision-industrial",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-de-valvulas-industriales",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "reparador-naval-de-gran-porte",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "servicio-domestico",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "tintoreria",
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones",
+   "unica": true
+  },
+  {
+   "id": "aire-acondicionado-automotor",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "alineacion-y-balanceo",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "cambio-y-reparacion-de-parabrisas",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "concesionaria-de-autos-nuevos",
+   "caso": "comercio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "concesionaria-de-motos-nuevas",
+   "caso": "comercio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "cuidacoches",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "desarmadero-de-autos",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "desarmadero-de-motos",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-motos",
+   "caso": "comercio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-neumaticos",
+   "caso": "comercio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "escapes-y-silenciadores",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "estacion-de-carga-electrica",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "estetica-automotriz",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "gas-vehicular",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "inspeccion-tecnica-vehicular",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-accesorios-de-autos",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "inyeccion-y-diesel",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "lavado-de-motos",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-camiones-y-buses",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-vehiculos",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "neumaticos-venta",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "radiadores",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "reacondicionamiento-de-baterias",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "recapado-de-neumaticos",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "rectificacion-de-motores",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "reformador-de-carrocerias-especiales",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "remolque-de-vehiculos",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "representante-de-autopartes",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "representante-de-motos",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "representante-de-vehiculos",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "tapiceria-automotriz",
+   "caso": "oficio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "tienda-de-motos-usadas",
+   "caso": "comercio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "venta-de-accesorios-para-autos",
+   "caso": "comercio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "venta-de-autos-por-consignacion",
+   "caso": "comercio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "venta-de-camiones-y-buses",
+   "caso": "comercio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "venta-de-lubricantes",
+   "caso": "comercio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "venta-de-remolques",
+   "caso": "comercio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "venta-de-repuestos-de-motos",
+   "caso": "comercio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "venta-mayorista-de-repuestos",
+   "caso": "comercio",
+   "familia": "autos-y-motos",
+   "unica": true
+  },
+  {
+   "id": "aguas-termales-y-balnearios",
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado",
+   "unica": true
+  },
+  {
+   "id": "bronceado",
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado",
+   "unica": true
+  },
+  {
+   "id": "centro-de-adelgazamiento",
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado",
+   "unica": true
+  },
+  {
+   "id": "estilista-y-asesor-de-imagen",
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado",
+   "unica": true
+  },
+  {
+   "id": "lustrabotas",
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado",
+   "unica": true
+  },
+  {
+   "id": "micropigmentacion",
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado",
+   "unica": true
+  },
+  {
+   "id": "otros-servicios-personales",
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado",
+   "unica": true
+  },
+  {
+   "id": "piercing",
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado",
+   "unica": true
+  },
+  {
+   "id": "sauna-y-banos",
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado",
+   "unica": true
+  },
+  {
+   "id": "acopio-de-granos-y-frutos",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "adiestrador-de-perros-guardianes",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "adiestramiento-de-perros",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "agronomo-y-zootecnista",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "algodon-y-fibras",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "apoyo-a-la-pesca",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "aves-vivas-y-faenadas",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "avicultura",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "banco-de-semen-y-reproduccion-animal",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "bufalos",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "caficultura",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "camaronicultura",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cana-de-azucar",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "carbon-vegetal",
+   "caso": "comercio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "caza-y-control-de-fauna",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "compostaje",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "consignataria-de-hacienda",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "contratista-de-poda-agricola",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "control-de-plagas-agricolas",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cria-de-asnos-y-mulas",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "criador-de-ganado-de-corte",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "criador-de-ganado-lechero",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "criador-de-pavos-y-codornices",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "criador-de-perros",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cuidado-de-animales-rescate",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-acai",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-anacardo",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-anana",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-arroz",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-banana",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-cacao",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-caucho",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-cebada-y-avena",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-cebolla-y-ajo",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-citricos",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-coco-y-frutos-secos",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-durazno",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-flores",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-forraje",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-frijol",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-frutillas",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-granos",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-guarana",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-maiz",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-mandioca",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-mango",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-mani-y-girasol",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-manzana-y-durazno",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-maracuya",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-melon-y-sandia",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-palma-aceitera",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-papa",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-papaya",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-pimienta-y-especias-permanentes",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-plantas-condimentarias",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-plantas-medicinales",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-raices-y-tuberculos",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-ricino",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-sisal-y-fibras-duras",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-soja",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-sorgo",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-tabaco",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-te",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-tomate-industrial",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-trigo",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cultivo-de-uva-de-mesa",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "cunicultura-y-caracoles",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-insumos-agricolas",
+   "caso": "comercio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "equinos-y-haras",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "especias-y-hierbas",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "esquila-de-animales",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "extraccion-de-madera-nativa",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "extraccion-de-sal-marina",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "extractivismo-vegetal",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "farmacia-veterinaria",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "forestacion-de-teca-y-acacia",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "fruticultura",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "fumigador-agricola",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "granja-marina-de-algas",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "herrador-y-casqueo",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "hotel-para-mascotas",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "huerta-horticultura-y-hongos",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "incubadora-de-pollitos",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "insecticidas-y-raticidas",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "inseminacion-y-genetica-animal",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "lecheria-caprina",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "lombricultura",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "manejo-de-ganado",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "mariscador",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "medico-veterinario-de-campo",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "ostras-y-mejillones",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "ovinos-y-caprinos",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "paseador-de-perros",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "peces-ornamentales-y-acuarios",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "pesca-artesanal-de-agua-dulce",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "pesca-de-alta-mar",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "pesca-de-crustaceos-de-rio",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "piscicultura",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "piscicultura-marina",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "pollos-de-engorde-integrado",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "porcicultura",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "poscosecha",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "preparacion-de-terreno-y-labranza",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "produccion-de-huevos",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "productor-de-propoleo-y-cera",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "ranas-y-yacares",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "recoleccion-de-latex",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "recoleccion-silvestre",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "recolector-de-crustaceos",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "riego-y-obras-rurales",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "semillas-y-plantines",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "sericicultura",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "servicios-forestales",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "silvicultura-de-eucalipto-y-pino",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "tambo-lecheria",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "viticultura",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "viveros-de-semillas-certificadas",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "viveros-forestales",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "yerbales",
+   "caso": "oficio",
+   "familia": "campo-y-animales",
+   "unica": true
+  },
+  {
+   "id": "acabador-de-obra-y-estucador",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "administracion-de-obras",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "aislacion-termica-y-acustica",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "aislador-termoacustico-industrial",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "alumbrado-publico-y-senalizacion",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "aridos-y-ladrillos-venta",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "armado-de-muebles",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "ascensores",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "calefaccion-y-chimeneas",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "camaras-frigorificas-y-climatizacion-comercial",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "canaletas",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "carpinteria-de-aluminio",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "casas-prefabricadas",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "cercos-electricos-y-control-de-acceso",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "cercos-y-alambrados",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "colocador-de-marmol-y-granito",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "constructora-de-caminos-y-puentes",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "constructora-de-redes-de-agua-y-cloacas",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "domotica-y-automatizacion",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "empapelador",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "energia-solar",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "estructuras-metalicas",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "fundaciones-y-pilotes",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "impermeabilizacion",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalacion-de-maquinaria-industrial",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-antenas-de-tv",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-carteles-publicitarios",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-cesped-sintetico-y-canchas",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-cubiertas-y-zinguerias",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-equipos-de-sonido-y-video",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-gesso-acartonado-drywall",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-pararrayos",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-pisos-de-madera",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-porton-automatico",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-proteccion-contra-incendio",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-redes-y-cableado",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-revestimientos-de-fachada",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "instalador-de-senalizacion-vial",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "mantenimiento-de-redes-de-telecom",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "mantenimiento-de-redes-electricas",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "montaje-de-andamios",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "montaje-industrial",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "movimiento-de-suelos",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "obras-portuarias-y-maritimas",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "pavimentacion-y-empedrado",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "perforacion-de-suelos-y-sondeos",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "pintor-de-obra-industrial",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "pozos-de-agua",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "pulido-de-pisos",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "restaurador-de-patrimonio-edificado",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "retiro-de-escombros-y-residuos",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "revestimientos-de-piedra",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "tendido-de-redes-de-telecomunicaciones",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "tendido-de-redes-electricas",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "toldos-y-empapelados",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "urbanizacion-de-calles",
+   "caso": "oficio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "venta-de-maderas",
+   "caso": "comercio",
+   "familia": "casa-y-obra",
+   "unica": true
+  },
+  {
+   "id": "actividades-de-recreacion-infantil",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "arbitro-y-entrenador-deportivo",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "artes-escenicas",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "canchas-y-complejo-deportivo",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "capacitacion-empresarial",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "centro-de-dia-y-orientacion-social",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "clases-de-cocina",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "club-deportivo-y-social",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "coaching",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "cursos-de-belleza-y-oficios",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "cursos-de-informatica",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "educacion-de-adultos-y-distancia",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "educacion-especial",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "educacion-infantil-y-preescolar",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "educacion-tecnica",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "entrenamiento-de-conductores-profesionales",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "escuela-de-equitacion",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "escuela-de-futbol",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "escuela-de-manicuria-y-barberia",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "escuela-de-vuelo",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "geriatria-centro-de-dia",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "hogar-de-ninos-y-albergue",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "instituto-superior",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "instructor-de-tiro",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "preparatorio-de-examenes",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "profesor-de-artes-plasticas",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "profesor-de-teatro",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "universidad",
+   "caso": "oficio",
+   "familia": "clases-y-cuidados",
+   "unica": true
+  },
+  {
+   "id": "corredor-de-agroproductos",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-cafe",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-aceites-comestibles",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-agua-mineral",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-algodon",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-alimentos-para-animales",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-animales-vivos",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-articulos-de-oficina",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-aves-faenadas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-azucar",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-bebidas-con-fraccionamiento",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-bicicletas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-bolsos-y-valijas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-bombas-y-compresores",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-cacao",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-calzado",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-cemento",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-cereales",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-chatarra-y-reciclables",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-combustibles",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-computacion",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-cortinas-y-persianas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-cueros-y-lanas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-discos-y-peliculas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-electronica",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-electronicos-componentes",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-envases",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-equipos-comerciales",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-equipos-medicos",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-ferreteria",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-fertilizantes",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-frutas-y-verduras",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-golosinas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-helados",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-hierro-y-acero",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-hilos-y-fibras",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-huevos-y-aves",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-iluminacion",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-instrumental-medico",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-insumos-informaticos",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-insumos-odontologicos",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-libros",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-madera",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-maquinaria-industrial",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-maquinaria-pesada",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-maquinas-agricolas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-marmol",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-material-electrico",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-mercaderia-general",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-merceria",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-muebles",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-panificados",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-papel-y-embalajes",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-pescado",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-pinturas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-protesis-y-ortopedia",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-quimicos",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-relojes-y-joyas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-ropa",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-semillas-y-plantas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-soja",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-solventes-y-resinas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-tabaco",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-telas",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-textiles-para-el-hogar",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "mayorista-de-vidrio",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "reparto-de-gas-en-garrafas-mayorista",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "representante-de-alimentos",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "representante-de-combustibles",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "representante-de-maquinaria",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "representante-de-material-medico",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "representante-de-materiales-de-construccion",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "representante-de-medicamentos",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "representante-de-moda",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "representante-de-muebles-y-electrodomesticos",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "representante-de-publicaciones",
+   "caso": "comercio",
+   "familia": "comercio-mayorista",
+   "unica": true
+  },
+  {
+   "id": "restauracion-de-instrumentos-historicos",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "restauracion-de-libros",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "restauracion-de-obras-de-arte",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "acai-y-helados-de-fruta",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "adornos-y-pasteles-personalizados",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "buffet-para-fiestas",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "chef-a-domicilio",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "chiperia",
+   "caso": "comercio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "chocolateria-y-golosinas",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "churreria",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "cocina-oculta",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "comedor-institucional",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "comida-vegetariana",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "comidas-congeladas-y-preparadas",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "empanadas-y-salgados",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "food-truck",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "otros-alimentos-especializados",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "pasteleria-salada-y-creperia",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "pochoclos-y-algodon",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "pub-con-show",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "terere-y-yuyos",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "tortilleria",
+   "caso": "oficio",
+   "familia": "comida-y-bebida",
+   "unica": true
+  },
+  {
+   "id": "actor-y-actriz",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "agente-de-artistas",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "biblioteca-y-archivo",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "billar-y-juegos",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "bingo",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "bowling",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "caligrafo-y-rotulista",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "centro-de-convenciones",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "cesteria",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "circo-y-espectaculos-callejeros",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "compositor",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "creador-de-contenido",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "discoteca-y-salon-de-baile",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-peliculas",
+   "caso": "comercio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "edicion-de-video",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "editorial-de-periodicos",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "escritor",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "escuela-de-surf-buceo-y-aventura",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "escultor",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "estudio-de-animacion",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "estudio-de-cine",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "fotografia-aerea-y-submarina",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "fotografia-con-drones",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "grabacion-y-produccion-musical",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "hipodromo-y-carreras",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "ilustracion",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "jardin-botanico",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "karting-y-paintball",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "maestro-de-ceremonias",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "mago",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "mezcla-y-postproduccion-de-sonido",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "modelo-publicitario",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "montaje-de-stands-y-ferias",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "museo-galeria-y-centro-cultural",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "organizacion-de-ferias",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "organizador-de-congresos",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "parque-zoologico-y-reserva",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "personal-de-eventos",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "personal-de-eventos-deportivos",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "pesca-deportiva-y-pesqueros",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "piloto-y-jockey-profesional",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "pintor-de-murales",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "postproduccion-y-subtitulado",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "produccion-de-danza-y-ballet",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "productora-audiovisual",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "productora-de-publicidad-audiovisual",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "programadora-de-tv",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "proyeccion-de-cine",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "radio-y-television-local",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "restaurador-de-obras-de-arte",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "rodeo-y-jineteada",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "taxidermia",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "tejido-artesanal",
+   "caso": "comercio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "titiritero",
+   "caso": "oficio",
+   "familia": "eventos-y-arte",
+   "unica": true
+  },
+  {
+   "id": "aberturas-de-madera",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "abrasivos-y-piedras-de-amolar",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "acabados-graficos-industriales",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "accesorios-de-vestir",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "aceites-y-grasas-vegetales",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "acunacion-de-medallas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "aeronaves-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "agua-envasada",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "aguardiente-de-cana",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "aire-acondicionado-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "alambres-y-mallas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "alfareria-y-ceramica",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "alimentos-dieteticos-y-suplementos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "alimentos-para-animales",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "armeria-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "articulos-de-bambu-y-corcho",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "articulos-de-goma",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "articulos-de-plastico",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "articulos-de-vidrio",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "aserradero-de-carpinteria-industrial",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "astillero",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "ataudes-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "automotriz",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "autopartes",
+   "caso": "comercio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "azucar-y-melaza",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "azulejos-y-porcelanato",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "baterias-y-pilas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "bebidas-isotonicas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "beneficio-de-arroz-y-granos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "bicicletas-y-motos-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "bijuteria-y-orfebreria",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "bodega-de-vinos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "bolsos-y-mochilas-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "bombas-y-valvulas-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "cables-electricos-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "cafe-tostado",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "cajas-y-envases-de-carton",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "cal-y-yeso-industrial",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "calderas-y-cambiadores",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "camiones-y-buses-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "carpinteria-metalica-de-obra",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "carrocerias-de-buses",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "carrocerias-y-remolques",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "carton-corrugado",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "casas-de-madera",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "ceramica-sanitaria-y-de-mesa",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "cerraduras-y-herrajes",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "cerveceria-artesanal",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "cerveceria-industrial",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "cloro-y-alcalis",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "comidas-listas-industriales",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "componentes-electronicos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "compresores-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "condimentos-y-especias",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "confeccion-a-medida",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "confeccion-de-ropa-de-seguridad",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "confeccion-de-ropa-intima-y-playera",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "confeccion-deportiva",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "confeccion-infantil",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "conservas-de-palmito",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "conservas-de-verduras",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "conservas-y-mermeladas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "cortadora-y-plegadora-de-chapa",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "corte-de-telas-y-bordado",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "cuchilleria-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "curtido-de-cuero",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "curtiembre",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "decorador-de-vidrio",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "derivados-de-cafe",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "desmotadora-de-algodon",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "destileria",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "elaboracion-de-subproductos-de-faena",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "elaboracion-de-vinagre",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "electrodomesticos-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "electromedicina-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "electronica-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "embalajes-plasticos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "embarcaciones-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "encuadernacion-y-plastificado",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "envasado-y-empaque",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "envases-de-madera-y-toneles",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "envases-metalicos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "epp-y-seguridad-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "equipos-de-medicion-y-control",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "equipos-de-refrigeracion-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "equipos-de-saneamiento-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "equipos-de-telecomunicacion-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "equipos-medicos-y-protesis",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "estampado-y-pulvimetalurgia",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "estamperia-de-telas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "estructuras-para-hormigon-armadas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabrica-de-adhesivos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabrica-de-aparatos-de-cuidado-personal",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabrica-de-articulos-de-caucho",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabrica-de-cuchillos-y-tijeras",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabrica-de-equipos-de-sonido-e-imagen",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabrica-de-fosforos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabrica-de-juguetes-electronicos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabrica-de-lamparas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabrica-de-motocicletas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabrica-de-muebles-en-serie",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabrica-de-panales",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabrica-industrial-de-pastas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricacion-de-alfombras",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricacion-de-articulos-de-pesca-y-deporte",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricacion-de-colchones",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricacion-de-escobas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricacion-de-instrumentos-musicales",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricacion-de-juguetes",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricacion-de-medias",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricacion-de-paraguas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricacion-de-velas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-abonos-organicos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-aceite-de-maiz",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-aditivos-industriales",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-agroquimicos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-alimentos-para-bebes",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-almidones",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-avios",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-calzado-de-cuero",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-caramelos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-celulosa",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-cemento",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-cepillos-y-brochas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-chocolates",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-cigarrillos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-cigarros-puros",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-computadoras",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-cordones-y-tejidos-tecnicos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-edulcorantes",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-envases-de-papel",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-envases-de-vidrio",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-explosivos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-fibras-sinteticas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-fibras-textiles",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-fibrocemento-y-premoldeados",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-helados",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-hilos-de-coser",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-leche-en-polvo-y-larga-vida",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-levaduras-y-fermentos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-margarinas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-medias-de-punto",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-medicamentos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-neumaticos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-orfebreria-religiosa",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-papel",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-papeleria-escolar",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-polvos-alimenticios",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-quimicos-basicos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-resinas-y-plasticos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-sal",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-tapices-y-estandartes",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-tejidos-de-punto",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-tintas-de-impresion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-vacunas-y-veterinarios",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-vidrio-plano",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fabricante-de-zapatillas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "faena-de-aves",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "farmoquimicos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fertilizantes-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "flores-artificiales",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "forja-y-estampado-de-metal",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "frigorifico-de-cerdos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "frigorifico-y-matadero",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fundicion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "fundicion-de-no-ferrosos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "galletitas-y-bizcochos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "galvanizado",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "gaseosas-y-refrescos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "gases-industriales",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "grabado-de-placas-y-trofeos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "hamacas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "harina-de-mandioca-y-maiz",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "herramientas-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "higiene-femenina-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "hormigon-elaborado",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "hornos-industriales-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "imprenta-de-diarios",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "impresion-3d-y-corte-laser",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "impresion-de-libros",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "impresion-de-seguridad",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "impresion-publicitaria",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "ingenio-azucarero",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "jugos-y-pulpas-de-fruta",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "ladrillera-artesanal-y-ceramicos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "ladrillos-refractarios",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "laminados-plasticos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "lapidacion-de-gemas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "lenceria-y-ropa-interior",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "licorera",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "luminarias-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "malteria",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "maquinaria-para-petroleo",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "maquinas-agricolas-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "maquinas-de-construccion-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "maquinas-herramienta-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "maquinas-para-alimentos-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "maquinas-textiles-y-de-plastico",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "material-electrico-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "material-ferroviario",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "mecanizado-cnc",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "medicamentos-fitoterapicos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "medicamentos-homeopaticos-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "mesas-de-juego-y-juegos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "metalurgia-de-aluminio-y-cobre",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "mobiliario-medico-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "molino-arrocero",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "molino-de-trigo",
+   "caso": "comercio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "motores-y-generadores-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "muebles-metalicos-y-otros",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "optica-instrumental-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "optica-laboratorio",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "ortopedia-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "otros-alimentos-gelatina-y-soja",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "panificadora-industrial",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "partes-para-calzado",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "pastas-secas-y-tapas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "pegamentos-e-impermeabilizantes",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "pelucas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "pinturas-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "pirotecnia-y-fosforos-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "placas-y-laminados-de-madera",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "preprensa-y-cliches",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "procesadora-de-frutos-secos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "procesamiento-de-pescado",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "productos-carnicos-elaborados",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "productos-de-papel-descartables",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "productos-de-tabaco",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "redes-y-cordeleria",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "refinado-de-metales-preciosos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "relojes-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "reproduccion-de-medios-grabados",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "rotuladores-y-lapiceras",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "salsas-y-aderezos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "sastreria-y-modista",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "sellos-de-goma",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "talabarteria",
+   "caso": "comercio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "taller-de-faccion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "tanques-y-calderas-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "tejeduria-de-algodon",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "tenido-y-estampado-textil",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "textiles-para-el-hogar",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "torneria-mecanica",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "torneria-y-objetos-de-madera",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "tratamiento-de-madera",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "tratamiento-termico-y-revestimiento-de-metales",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "trefilados-de-alambre",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "trituracion-de-piedra",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "uniformes-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "utensilios-de-metal",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "vidrio-artesanal-y-espejos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "yerba-y-te",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "yeso-y-cal-fabricacion",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "agencia-de-fomento",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "ajustador-de-siniestros",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "analisis-de-credito",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "arrendamiento-financiero-leasing",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "aseguradora",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "banco-comercial",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "banco-cooperativo",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "banco-de-desarrollo",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "banco-de-inversion",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "bolsa-de-valores",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "caja-de-ahorro",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "cajeros-automaticos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "capitalizacion-y-sorteos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "casa-de-cambio",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "club-de-inversion",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "companias-de-securitizacion",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "corredor-de-bolsa",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "corredora-de-seguros-de-salud",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "credito-inmobiliario",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "financiera-de-consumo",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "fondo-inmobiliario",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "holding-de-empresas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "medicina-prepaga",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "medios-de-pago-y-adquirencia",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "plataforma-de-prestamos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "prevision-complementaria",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "tarjetas-de-credito",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "mensajes-telefonicos-y-en-vivo",
+   "caso": "oficio",
+   "familia": "mensajes-y-llamadas",
+   "unica": true
+  },
+  {
+   "id": "biocombustibles",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-energia-electrica",
+   "caso": "comercio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-gas-por-redes",
+   "caso": "comercio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "extraccion-de-arcilla",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "extraccion-de-arena-y-grava",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "extraccion-de-caliza-y-yeso",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "extraccion-de-cuarzo",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "extraccion-de-niobio-y-titanio",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "extraccion-de-niquel-y-cobre",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "extraccion-de-petroleo-y-gas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "garimpo-de-piedras-preciosas",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "mineria-de-aluminio-y-estano",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "mineria-de-carbon",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "mineria-de-hierro",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "mineria-de-minerales-fertilizantes",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "mineria-de-oro-y-metales-preciosos",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "refinacion-de-lubricantes-usados",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "refineria-de-petroleo",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "servicios-a-la-mineria",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "trituradora-de-basalto",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "vapor-y-agua-caliente",
+   "caso": "oficio",
+   "familia": "fabricacion-y-talleres",
+   "unica": true
+  },
+  {
+   "id": "armado-de-hierros-para-obra",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "casa-de-materiales-electricos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "instalacion-de-accesorios-para-autos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "instalacion-de-redes-e-internet",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "refrigeracion-industrial-y-comercial",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-balanzas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-baterias-industriales",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-calderas-y-tanques",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-carros-de-traccion-animal",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-equipos-deportivos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-equipos-gastronomicos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-equipos-medicos-no-electronicos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-instrumentos-musicales",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-juguetes",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-lonas-y-cuerdas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-maquinaria-agricola",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-motores-electricos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-ollas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-pallets-y-toneles",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-paraguas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reparacion-de-toldos-y-persianas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "venta-de-sanitarios-y-plomeria",
+   "caso": "comercio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "administradora-de-consorcios-de-compra",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "agencia-de-empleo-domestico",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "agencia-de-espacios-publicitarios",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "agencia-de-marcas-y-franquicias",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "agencia-de-noticias",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "agente-de-reservas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "agrimensura-y-topografia",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "albergue-hostel",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "apart-hotel-y-alquiler-temporario",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "asesor-de-inversiones",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "asesor-fiscal",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "asistencia-social-y-ong",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "asociacion-gremial-y-profesional",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "astrologia",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "auxiliar-de-justicia",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "camara-empresarial",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "camping",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "cartorio-de-registro",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "casa-de-empeno",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "casillas-de-correo-y-recepcion",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "centro-de-negocios-y-oficina-compartida",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "ciberseguridad",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "club-cultural-y-comunitario",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "colegio-de-profesionales",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "consultor-de-publicidad",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "consultoria-ambiental",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "consultoria-de-ti",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "cooperativa-de-credito",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "corredor-de-cambios",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "corredor-de-inmuebles-alquiler",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "crematorio",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "datos-y-hosting",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "defensa-de-derechos-ong",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "dibujo-tecnico",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "digitalizacion-de-documentos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "diseno-de-producto",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "diseno-web",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "economista",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "editor-de-guias-comerciales",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "ensayos-y-analisis-tecnicos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "escolta-personal",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "exportadora-e-importadora",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "facility-management",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "fotocopiadora",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "geodesta-y-cartografo",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "geologia-y-estudios-ambientales",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "gestion-previsional",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "gestor-de-creditos-y-prestamos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "grabador-de-actas-y-taquigrafo",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "guarda-y-gestion-de-archivos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "iglesia-y-comunidad-religiosa",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "incorporacion-inmobiliaria",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "ingeniero-calculista",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "ingeniero-electricista-proyectista",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "ingeniero-quimico",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "inspector-tecnico-y-certificador",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "intermediacion-de-servicios",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "interprete",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "investigacion-de-mercado",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "investigacion-y-desarrollo",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "investigador-cientifico",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "investigador-social",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "laboratorio-fotografico",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "laboratorio-metrologico",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "levantador-de-fondos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "loteador-y-venta-de-terrenos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "mano-de-obra-temporaria-industrial",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "marketing-digital",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "marketing-directo",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "mediador-y-arbitro",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "medicion-de-consumos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "medidor-de-consumo-y-lectorista",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "medios-publicitarios",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "microfinanciera",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "monitoreo-de-alarmas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "monitoreo-de-prensa",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "motel-por-horas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "operador-turistico",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "organizacion-de-colectividades-y-ligas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "paisajismo-diseno",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "partido-politico",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "pension-y-residencial",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "perito-de-seguridad-laboral",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "perito-y-tasador",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "personal-temporario",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "portal-y-directorio-web",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "porteria-y-conserjeria",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "posada-rural",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "prevision-funeraria-y-cementerio",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "promotor-de-merchandising",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "promotores-de-venta-y-volanteo",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "propiedad-intelectual",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "recuperacion-de-materiales",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "recursos-humanos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "redaccion-y-periodismo",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "remediacion-ambiental",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "reponedor-externo",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "representante-comercial",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "representante-de-deportistas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "saneamiento-y-agua",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "secretariado-y-oficina-virtual",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "seguridad-e-higiene-laboral",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "servicio-de-streaming",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "sindicato",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "software-a-medida-producto",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "soporte-informatico-a-empresas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "tanatopraxia",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "tasador-de-inmuebles",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "telefonia-fija-y-movil",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "television-por-suscripcion",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "tramitador-de-vehiculos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "transporte-de-valores",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "tratamiento-de-residuos-comunes",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "tratamiento-de-residuos-peligrosos",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "urbanista",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "voip-y-telecom",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios",
+   "unica": true
+  },
+  {
+   "id": "alfombras-y-cortinados-venta",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "armeria",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "articulos-de-caza-pesca-y-camping",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "articulos-de-viaje",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "articulos-fotograficos",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "articulos-funerarios",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "articulos-para-bebes",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "bijouterie",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "blanqueria",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "colchoneria",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "duty-free-y-zona-franca",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "gorras-sombreros-y-cinturones",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "libreria-de-usados",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "otras-tiendas-especializadas",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "pirotecnia",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "relojeria-venta",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "repuestos-electronicos",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "ropa-de-trabajo",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "sex-shop",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "souvenirs-y-artesanias-venta",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "tienda-de-telas",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "tienda-online",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "tienda-por-departamentos",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "venta-de-arte",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "venta-de-cuchilleria",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "venta-de-embarcaciones",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "venta-de-equipos-de-oficina",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "venta-de-piscinas-e-insumos",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "venta-de-productos-usados",
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas",
+   "unica": true
+  },
+  {
+   "id": "acompanante-terapeutico",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "acupuntura",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "administracion-de-servicios-de-salud",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "ambulancia-y-traslado-de-pacientes",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "anatomia-patologica",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "apart-para-adultos-mayores",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "audiologia-y-audifonos",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "banco-de-celulas-y-organos",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "banco-de-leche-y-tejidos",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "banco-de-sangre",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "cardiologia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "central-de-regulacion-medica",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "centro-de-apoyo-oncologico",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "centro-de-rehabilitacion-y-discapacidad",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "centro-de-salud-mental-y-adicciones",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "centro-de-vacunacion",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "cirugia-ambulatoria",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "comunidad-terapeutica",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "dermatologia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "diagnostico-por-imagen",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "dialisis",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "ecografia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "electrocardiografia-y-estudios-funcionales",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "endoscopia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "farmacia-homeopatica-magistral",
+   "caso": "comercio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "ginecologia-y-obstetricia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "hemoterapia-y-transfusion",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "hospital-psiquiatrico",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "implantes-y-cirugia-dental",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "internacion-domiciliaria",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "laboratorio-optico",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "litotricia-y-nefrologia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "maternidad",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "medicina-del-trabajo",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "medico-estetico",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "nutricion-enteral",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "obstetricia-y-partera",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "oftalmologia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "oncologia-y-radioterapia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "optometria",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "orfanato-y-casa-hogar",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "ortodoncia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "otorrinolaringologia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "parteras-tradicionales",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "pediatria",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "psicoanalista",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "psicopedagogia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "psiquiatria",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "quiropraxia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "radioterapia-y-medicina-nuclear",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "reproduccion-asistida",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "residencia-para-adultos-con-discapacidad",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "suministros-medicos-hospitalarios",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "terapia-ocupacional",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "tomografia-y-resonancia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "traumatologia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "urgencias-y-emergencias",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "urologia",
+   "caso": "oficio",
+   "familia": "salud",
+   "unica": true
+  },
+  {
+   "id": "autoservicio-de-barrio",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "casino-y-apuestas",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "corresponsal-de-pagos",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-alimentos",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-bebidas",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-carnes-y-pescados",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-cosmeticos-e-higiene",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-electro-y-tecnologia",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-frutas-y-verduras",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-lacteos",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-materiales",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-de-medicamentos",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "distribuidora-textil-y-calzado",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "dulceria-y-confiteria",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "emporio-gourmet",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "hipermercado",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "loteria-y-quiniela",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "maquinas-de-autoservicio",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "puesto-de-diarios-y-revistas",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "revendedor-ambulante",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "tabaqueria",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "tienda-de-conveniencia",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "tienda-de-lacteos-y-quesos",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "tienda-de-material-electrico",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "tienda-de-materiales-hidraulicos",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "tienda-de-piedras-de-revestimiento",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "tienda-de-variedades",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "tienda-naturista-granel",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "venta-de-garrafas-de-gas",
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio",
+   "unica": true
+  },
+  {
+   "id": "acarreo-de-autos-en-nina",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "aerolinea",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "agencia-de-cargas-maritimas",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "agente-de-cargas",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "balsa-y-transbordador",
+   "caso": "reparto",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "buceo-profesional",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "camion-cisterna-de-agua",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "carga-y-descarga",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "concesionaria-de-peaje",
+   "caso": "comercio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "correo-nacional",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "excursiones-en-bus",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "franquicia-postal",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "globo-y-vuelo-panoramico",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "gruas-e-izajes",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "lanchero",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "maletero",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "marina-y-guarderia-nautica",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "motomensajeria",
+   "caso": "reparto",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "omnibus-de-linea",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "operador-de-aeropuerto",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "operador-logistico-y-almacen",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "paseos-nauticos",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "playa-de-camiones-y-pesaje",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "puerto-y-terminal-portuaria",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "remolcadores-y-apoyo-maritimo",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "senalizacion-nautica",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "servicio-de-valija-postal",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "silos-y-almacenes-agricolas",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "taxi-aereo-y-drones-de-carga",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "teleferico-y-funicular",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "terminal-de-omnibus",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "transporte-de-cargas-peligrosas",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "transporte-de-combustibles-y-liquidos",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "transporte-de-ganado",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "transporte-de-largo-curso",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "transporte-en-carreta",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "transporte-escolar-y-fretamento",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "transporte-maritimo-de-cabotaje",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "tren-de-carga",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
+  },
+  {
+   "id": "tren-de-pasajeros",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto",
+   "unica": true
   }
  ]
 }

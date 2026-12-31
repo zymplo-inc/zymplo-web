@@ -12,7 +12,7 @@
  *
  * Corre después de `superponer-web-nueva.ts` y antes de sus candados: `check-web-nueva.ts`, que no deja enlaces sin destino, y `check-rubros.ts`.
  */
-import { CARPETA_DE_LA_LISTA, FUNCIONES, GRUPOS, GUION_DEL_IDIOMA, IDIOMAS, INVESTIGADOS, UI, funcionesDe, type Nuevo } from './rubros-investigados';
+import { CARPETA_DE_LA_LISTA, FUNCIONES, GRUPOS, GUION_DEL_IDIOMA, IDIOMAS, INVESTIGADOS, UI, funcionesDe } from './rubros-investigados';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -32,7 +32,8 @@ type Lugar = {
   casos: Record<string, Caso>;
   saludo: string;
   whatsapp: string;
-  rubros: { id: string; n: string; caso: string; familia: string }[];
+  /** `u`: sin página por país; tiene una sola en el dominio principal. */
+  rubros: { id: string; n: string; caso: string; familia: string; u?: true }[];
 };
 
 function fallar(mensaje: string): never {
@@ -198,7 +199,7 @@ for (const p of PORTALES) {
   const { estilos, clase, lang, tema, pais, pie, marca, imagen } = deLaPortada(p);
   const hoja = hojaDe(p.anfitrion, estilos);
   const otrosPaises = (p.pais === 'otro' ? Object.keys(porPais) : (PAISES_SIN_RUTA_DE_NOTA as readonly string[]).filter((x) => x in porPais)).filter((x) => x !== p.pais);
-  for (const r of lugar.rubros) {
+  for (const r of lugar.rubros.filter((x) => !x.u)) {
     const base = contenidoDe(p, lugar, r.id, marca);
     // Una <template> por contenido distinto, con los países que lo leen.
     const variantes = new Map<string, { paises: string[]; v: typeof base }>();
@@ -241,7 +242,7 @@ for (const p of PORTALES) {
   }
 }
 
-/* Los rubros investigados que no están en el directorio: un archivo por rubro, con los tres idiomas. */
+/* Los rubros sin página por país: un archivo por rubro, con los tres idiomas. Son los del directorio marcados `u` y los investigados que no están en él. */
 const principales = IDIOMAS.map((idioma) => {
   const p = PORTALES.find((x) => !x.anfitrion && x.idioma === idioma)!;
   return { idioma, p, lugar: datos[idioma][p.pais], ...deLaPortada(p) };
@@ -250,12 +251,34 @@ const es = principales[0];
 // La hoja es la que ya quedó escrita en la primera página de rubro de esa portada.
 const primera = readFileSync(join(DIST, carpetaDeRubro(es.p, es.lugar.rubros[0].id), 'index.html'), 'utf8');
 const hojaPrincipal = primera.match(/<link rel="stylesheet" href="([^"]+)"/)?.[1] ?? fallar('la página de rubro no trae hoja de estilos');
-const delDirectorio = es.lugar.rubros.length;
-const totalDeRubros = delDirectorio + INVESTIGADOS.rubros.length;
+const enElDirectorio = new Set(es.lugar.rubros.map((r) => r.id));
+/** Los investigados que no están en el directorio. */
+const afuera = INVESTIGADOS.rubros.filter((r) => !enElDirectorio.has(r.id));
+const investigado = new Map(INVESTIGADOS.rubros.map((r) => [r.id, r]));
+const delDirectorio = (id: string, x: Principal) => x.lugar.rubros.find((r) => r.id === id) ?? fallar(`«${id}» no está en ${x.idioma}`);
+/** Los que llevan una sola página. Los del directorio toman de él su nombre y su grupo; de la investigación, sólo las funciones. */
+const DE_UNA_PAGINA: Unico[] = [
+  ...es.lugar.rubros
+    .filter((r) => r.u)
+    .map((r) => ({
+      id: r.id,
+      funciones: investigado.get(r.id)?.funciones ?? [],
+      nombre: (x: Principal) => delDirectorio(r.id, x).n,
+      grupo: (x: Principal) => delDirectorio(r.id, x).familia,
+    })),
+  ...afuera.map((r) => ({
+    id: r.id,
+    funciones: r.funciones,
+    nombre: (x: Principal) => r[x.idioma],
+    grupo: (x: Principal) => GRUPOS[r.grupo]?.[x.idioma] ?? fallar(`grupo sin nombre: ${r.grupo}`),
+  })),
+];
+const totalDeRubros = es.lugar.rubros.length + afuera.length;
 if (INVESTIGADOS.nuevos !== INVESTIGADOS.rubros.length) fallar(`rubros-investigados.json dice ${INVESTIGADOS.nuevos} y trae ${INVESTIGADOS.rubros.length}`);
 
 type Vista = { titulo: string; descripcion: string; cuerpo: string };
 type Principal = (typeof principales)[number];
+type Unico = { id: string; funciones: string[]; nombre: (x: Principal) => string; grupo: (x: Principal) => string };
 
 function cabeza(x: Principal, ruta: string) {
   const inicio = `/${x.p.prefijo}`;
@@ -264,6 +287,15 @@ function cabeza(x: Principal, ruta: string) {
     `<nav style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 .75rem;font-size:.875rem">${principales.map((o) => `<a class="ru-enlace" hreflang="${o.idioma}" href="${ruta}?lang=${o.idioma}">${UI[o.idioma].idioma}</a>`).join('')}</nav></header>`
   );
 }
+
+/* Quien llega desde un país con otro número de WhatsApp (`?pais=`, que pone el directorio) escribe a ése, y el cambio de idioma lo conserva. */
+const numeroDe = (pais: string) => datos.es[pais].whatsapp;
+const OTROS_NUMEROS = Object.fromEntries(Object.keys(datos.es).filter((p) => numeroDe(p) !== numeroDe('otro')).map((p) => [p, numeroDe(p)]));
+const guionDelPais =
+  `(function(){try{var d=document,p=new URLSearchParams(location.search).get('pais');if(!/^[a-z]{2}$/.test(p||''))return;` +
+  `d.querySelectorAll('a[hreflang]').forEach(function(a){a.setAttribute('href',a.getAttribute('href')+'&pais='+p)});` +
+  `var n=${JSON.stringify(OTROS_NUMEROS)}[p],v=${JSON.stringify(numeroDe('otro'))};if(!n)return;` +
+  `d.querySelectorAll('a[href^="'+v+'"]').forEach(function(a){a.setAttribute('href',n+a.getAttribute('href').slice(v.length))})}catch(e){}})()`;
 
 function paginaDeIdiomas(ruta: string, atributo: string, vistas: Vista[]): string {
   const [base, ...otras] = vistas;
@@ -280,14 +312,14 @@ function paginaDeIdiomas(ruta: string, atributo: string, vistas: Vista[]): strin
     otras
       .map((v, i) => `<template data-ru-lang="${principales[i + 1].idioma}" data-html-lang="${esc(principales[i + 1].lang)}" data-titulo="${esc(v.titulo)}" data-descripcion="${esc(v.descripcion)}">${v.cuerpo}</template>`)
       .join('') +
-    `<script>${GUION_DEL_IDIOMA}</script></body></html>`
+    `<script>${GUION_DEL_IDIOMA}</script><script>${guionDelPais}</script></body></html>`
   );
 }
 
-function vistaDelRubro(x: Principal, r: Nuevo): Vista {
+function vistaDelRubro(x: Principal, r: Unico): Vista {
   const { ui, lugar } = { ui: UI[x.idioma], lugar: x.lugar };
-  const nombre = r[x.idioma];
-  const grupo = GRUPOS[r.grupo]?.[x.idioma] ?? fallar(`grupo sin nombre: ${r.grupo}`);
+  const nombre = r.nombre(x);
+  const grupo = r.grupo(x);
   const titulo = ui.titulo.replace('{rubro}', nombre);
   const { delRubro, base } = funcionesDe(r);
   const pasos = (ids: string[]) => ids.map((i) => ({ title: FUNCIONES[i][x.idioma][0], body: FUNCIONES[i][x.idioma][1] }));
@@ -320,8 +352,8 @@ function vistaDeLaLista(x: Principal): Vista {
   const cuenta = UI[x.idioma].cuenta.replace('{n}', String(totalDeRubros));
   const porGrupo = new Map<string, { nombre: string; href: string }[]>();
   const sumar = (grupo: string, nombre: string, href: string) => porGrupo.set(grupo, [...(porGrupo.get(grupo) ?? []), { nombre, href }]);
-  for (const r of x.lugar.rubros) sumar(r.familia, r.n, `/${x.p.prefijo}rubros/${r.id}/`);
-  for (const r of INVESTIGADOS.rubros) sumar(GRUPOS[r.grupo][x.idioma], r[x.idioma], `/rubros/${r.id}/?lang=${x.idioma}`);
+  for (const r of x.lugar.rubros) sumar(r.familia, r.n, r.u ? `/rubros/${r.id}/?lang=${x.idioma}` : `/${x.p.prefijo}rubros/${r.id}/`);
+  for (const r of afuera) sumar(GRUPOS[r.grupo][x.idioma], r[x.idioma], `/rubros/${r.id}/?lang=${x.idioma}`);
   const titulo = `${cuenta} · Zymplo`;
   const cuerpo =
     cabeza(x, `/${CARPETA_DE_LA_LISTA}/`) +
@@ -346,7 +378,7 @@ const escribir = (destino: string, html: string) => {
   mkdirSync(dirname(destino), { recursive: true });
   writeFileSync(destino, html);
 };
-for (const r of INVESTIGADOS.rubros) {
+for (const r of DE_UNA_PAGINA) {
   escribir(join(DIST, 'rubros', r.id, 'index.html'), paginaDeIdiomas(`/rubros/${r.id}/`, `data-rubro="${r.id}"`, principales.map((x) => vistaDelRubro(x, r))));
   delMapa.push(`<url><loc>${raizDe('')}/rubros/${r.id}/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>`);
 }
@@ -363,6 +395,6 @@ const contar = (dir: string): number => readdirSync(dir, { withFileTypes: true }
 const archivos = contar(DIST);
 if (archivos > TOPE_DE_ARCHIVOS) fallar(`dist/ tiene ${archivos} archivos y el tope es ${TOPE_DE_ARCHIVOS}`);
 
-console.log(`generar-rubros: ${INVESTIGADOS.rubros.length} rubros investigados (un archivo, es/pt/en) · ${totalDeRubros} rubros en la lista`);
+console.log(`generar-rubros: ${DE_UNA_PAGINA.length} rubros de una sola página (es/pt/en) · ${totalDeRubros} rubros en la lista`);
 const total = [...paginas.values()].reduce((a, b) => a + b, 0);
 console.log(`generar-rubros: ${total} páginas de rubro en ${paginas.size} portadas · ${delMapa.length} en el mapa · dist/ con ${archivos} archivos (tope ${TOPE_DE_ARCHIVOS})`);
