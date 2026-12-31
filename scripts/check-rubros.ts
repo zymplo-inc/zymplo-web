@@ -3,11 +3,11 @@
  *
  * La web nueva lleva el directorio de rubros dentro de la carga de React de cada portada (`"rubros":{"familias":[{"id":…,"n":…,"caso":…,"b":…}]}`).
  * Este candado lee ESA carga, en el HTML que se publica, y exige que:
- *   1. cada portada (español en la raíz, `/pt/` y `/en/`, y la de un país de cada idioma: `br`, `us`, `py`) traiga exactamente los 267 rubros
- *      de `scripts/rubros-267.json` (los ids de `lote-267.csv` del paquete al 100): ninguno de menos, ninguno de más, ninguno repetido;
+ *   1. cada portada (español en la raíz, `/pt/` y `/en/`, y la de un país de cada idioma: `br`, `us`, `py`) traiga exactamente los rubros
+ *      de `scripts/rubros-267.json` (la lista manda el número: ninguno está escrito acá), cada uno en su familia: ninguno de menos, de más ni repetido;
  *   2. cada rubro conserve su caso (`oficio`, `comercio`, `reparto`, `equipo`, `llamadas`…), que decide qué herramienta le arma la caja;
  *   3. cada rubro tenga su nombre en ese idioma (no vacío, hasta 28 letras) y su fila de búsqueda (`b`) con palabras.
- * El buscador y el reconocedor de la caja (que cada uno de los 267 se encuentre por su nombre y por sus alias, en los tres idiomas) los controla
+ * El buscador y el reconocedor de la caja (que cada rubro se encuentre por su nombre y por sus alias, en los tres idiomas) los controla
  * `herramientas/v2/verificacion/controlar_rubros.mjs` del código fuente de la web; acá se mira lo que de verdad quedó publicado.
  *
  * Si algo no se puede leer (una portada sin carga de rubros, un archivo que falta) termina con error: un 0 sin leer nada no es un 0.
@@ -34,6 +34,7 @@ import { join } from 'node:path';
 import { PORTALES, RAICES, carpetaDeRubro } from './portales-rubros';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
 import { GRUPO_DE_COMERCIO, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
+import { controlarLista, controlarPublicado, familiasDeLaCarga, type Lista } from './control-del-directorio';
 
 // Un archivo que no está, que es una carpeta o que el disco no deja leer sale con el mensaje del control, no con la traza de Node.
 process.on('uncaughtException', (e: NodeJS.ErrnoException) => {
@@ -43,7 +44,7 @@ process.on('uncaughtException', (e: NodeJS.ErrnoException) => {
 });
 
 const DIST = join(process.cwd(), 'dist');
-const ESPERADO = JSON.parse(readFileSync(join(process.cwd(), 'scripts', 'rubros-267.json'), 'utf8')) as { filas: number; rubros: { id: string; caso: string }[] };
+const ESPERADO = JSON.parse(readFileSync(join(process.cwd(), 'scripts', 'rubros-267.json'), 'utf8')) as Lista;
 const PAGINAS: { nombre: string; ruta: string; idioma: 'es' | 'pt' | 'en' }[] = [
   { nombre: 'zymplo.com (es)', ruta: 'index.html', idioma: 'es' },
   { nombre: 'zymplo.com/pt/', ruta: 'pt/index.html', idioma: 'pt' },
@@ -63,9 +64,7 @@ const RUBRO = /\\"id\\":\\"([a-z0-9-]+)\\",\\"n\\":\\"((?:(?!\\").)*?)\\",\\"cas
 const problemas: string[] = [];
 const resumen: string[] = [];
 const idsEsperados = ESPERADO.rubros.map((r) => r.id);
-if (ESPERADO.rubros.length !== ESPERADO.filas || new Set(idsEsperados).size !== ESPERADO.filas || ESPERADO.filas !== 267) {
-  problemas.push(`scripts/rubros-267.json no trae 267 ids distintos (filas ${ESPERADO.filas}, trae ${ESPERADO.rubros.length}, distintos ${new Set(idsEsperados).size})`);
-}
+problemas.push(...controlarLista(ESPERADO).map((x) => `scripts/rubros-267.json: ${x}`));
 const casoEsperado = new Map(ESPERADO.rubros.map((r) => [r.id, r.caso]));
 
 const porIdioma: Record<string, number> = {};
@@ -157,6 +156,10 @@ for (const p of SEGUIDAS) {
   const ids = new Set([...html.matchAll(RUBRO)].map((m) => m[1]));
   const faltan = idsEsperados.filter((i) => !ids.has(i));
   if (ids.size !== enOrden.size || faltan.length) problemas.push(`${p.portada}: el directorio trae ${ids.size} rubros y faltan ${faltan.length} del CSV`);
+  const familias = familiasDeLaCarga(html);
+  if (!familias.length) problemas.push(`${p.portada}: no se pudieron leer las familias (no se pudo medir)`);
+  const deFamilias = controlarPublicado(familias, ESPERADO);
+  if (deFamilias.length) problemas.push(`${p.portada}: ${deFamilias.length} fallas de familias (${deFamilias.slice(0, 3).join(' · ')})`);
   const base = html.match(PAGINA_DE_LA_CARGA)?.[1];
   if (!base) {
     problemas.push(`${p.portada}: la carga no dice dónde están las páginas de los rubros`);
@@ -371,5 +374,5 @@ if (problemas.length) {
 }
 console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${SEGUIDAS.length} portadas) · cifra igual al directorio en ${cifras} de ${SEGUIDAS.length}`);
 console.log(`✅ check-rubros: ${revisadas} páginas de rubro sin facturas para ${PAISES_SIN_RUTA_DE_NOTA.filter((x) => x !== 'pt').join(' ni ')}, con voseo donde se vosea y sin líneas de la caja vieja`);
-console.log(`✅ check-rubros: 267 rubros en cada portada (${PAGINAS.length} páginas · es ${porIdioma.es} · pt ${porIdioma.pt} · en ${porIdioma.en}), ids iguales a lote-267.csv, casos iguales, nombres de hasta ${LARGO_MAXIMO} letras`);
+console.log(`✅ check-rubros: ${idsEsperados.length} rubros en cada portada (${PAGINAS.length} páginas · es ${porIdioma.es} · pt ${porIdioma.pt} · en ${porIdioma.en}), ids y familias iguales a la lista, casos iguales, nombres de hasta ${LARGO_MAXIMO} letras`);
 for (const r of resumen) console.log(`   ${r}`);

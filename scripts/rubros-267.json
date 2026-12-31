@@ -1,1075 +1,1473 @@
 {
- "fuente": "lote-267.csv del paquete al 100 (columnas id y caso)",
+ "fuente": "lote-267.csv del paquete al 100 (columnas id y caso), más los rubros investigados que se sumaron al directorio (31-dic-2026: alquileres)",
  "sha256_del_csv": "a883071ecacbe0721ca866792eb4de29ae6f85b1c3d3ebd4ca0329eea29ca439",
- "filas": 267,
+ "filas": 290,
+ "familias": [
+  "casa-y-obra",
+  "arreglos-y-reparaciones",
+  "autos-y-motos",
+  "belleza-y-cuidado",
+  "salud",
+  "comida-y-bebida",
+  "tiendas-de-barrio",
+  "ropa-y-otras-tiendas",
+  "profesionales-y-servicios",
+  "clases-y-cuidados",
+  "eventos-y-arte",
+  "campo-y-animales",
+  "transporte-y-reparto",
+  "mensajes-y-llamadas"
+ ],
  "rubros": [
   {
    "id": "albanileria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "construccion",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "reformas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "plomeria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "electricista",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "gasista",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "pintura",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "carpinteria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "muebles-a-medida",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "herreria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "techos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "yeseria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "pisos-y-ceramicos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "vidrieria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "aberturas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "cerrajeria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "aire-acondicionado",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "alarmas-y-camaras",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "piscinas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "desagotes",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "ferreteria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "materiales-de-construccion",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "pintureria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "peluqueria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "barberia",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "salon-de-belleza",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "unas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "maquillaje",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "depilacion",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "estetica",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "masajes",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "spa",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "cejas-y-pestanas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "tatuajes",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "trenzas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "cosmeticos",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "arreglos-del-hogar",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "limpieza",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "lavanderia",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "fumigacion",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "jardineria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "electrodomesticos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "celulares",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "computadoras",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "electronica-y-tv",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "tapiceria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "restauracion-de-muebles",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "costura",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "calzado",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "relojeria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "cortinas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "clases-particulares",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "idiomas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "musica",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "escuela-de-manejo",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "entrenamiento-personal",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "gimnasio",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "yoga-y-pilates",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "baile",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "artes-marciales",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "natacion-y-deportes",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "cuidado-de-ninos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "guarderia",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "adultos-mayores",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "cursos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "fotografia",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "filmacion",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "dj-y-sonido",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "musicos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "animacion",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "decoracion-de-eventos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "organizacion-de-eventos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "salon-de-fiestas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "alquiler-para-fiestas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "catering",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "barra-de-tragos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "artesanias",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "artes-plasticas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "cotillon",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "agricultura",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "ganaderia",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "granja",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "apicultura",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "vivero",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "floristeria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "veterinaria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "tienda-de-mascotas",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "peluqueria-canina",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "cuidado-de-mascotas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "agropecuaria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "servicios-agricolas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "pesca",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "maderera",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "mecanica",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "electricidad-automotor",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "chapa-y-pintura",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "gomeria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "lavadero-de-autos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "frenos-y-suspension",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "lubricentro",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "polarizado",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "mecanica-de-motos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "bicicleteria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "reparacion-de-bicicletas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "repuestos",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "venta-de-autos",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "venta-de-motos",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "auxilio-mecanico",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "estacionamiento",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "consultorio-medico",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "dentista",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "psicologia",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "nutricion",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "kinesiologia",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "enfermeria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "podologia",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "fonoaudiologia",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "terapias-alternativas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "laboratorio",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "farmacia",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "optica",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "ortopedia",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "dietetica",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "restaurante",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "bar",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "cafeteria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "panaderia",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "pasteleria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "reposteria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "comida-casera",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "pizzeria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "hamburgueseria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "lomiteria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "parrilla",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "heladeria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "jugos",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "rotiseria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "sushi",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "comida-al-paso",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "reparto-a-domicilio",
-   "caso": "reparto"
+   "caso": "reparto",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "cadeteria",
-   "caso": "reparto"
+   "caso": "reparto",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "fletes-y-mudanzas",
-   "caso": "reparto"
+   "caso": "reparto",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "transporte-de-carga",
-   "caso": "reparto"
+   "caso": "reparto",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "logistica",
-   "caso": "reparto"
+   "caso": "reparto",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "reparto-de-agua-y-gas",
-   "caso": "reparto"
+   "caso": "reparto",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "taxi",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "remis",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "transporte-escolar",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "mototaxi",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "conductor-de-aplicacion",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "rastreo-satelital",
-   "caso": "reparto"
+   "caso": "reparto",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "despensa",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "kiosco",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "supermercado",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "carniceria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "verduleria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "pescaderia",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "fiambreria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "vinoteca",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "bazar",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "libreria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "papeleria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "merceria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "articulos-de-limpieza",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "mayorista",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "puesto-de-feria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "tienda-de-ropa",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "zapateria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "ropa-infantil",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "joyeria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "muebleria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "tienda-de-electrodomesticos",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "tienda-de-celulares",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "tienda-de-tecnologia",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "regalos",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "deportes",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "ropa-usada",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "venta-por-catalogo",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "jugueteria",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "instrumentos-musicales",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "contabilidad",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "estudio-juridico",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "escribania",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "gestoria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "arquitectura",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "ingenieria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "diseno-de-interiores",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "diseno-grafico",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "programacion",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "redes-sociales",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "traducciones",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "inmobiliaria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "seguros",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "imprenta",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "seguridad",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "agencia-de-viajes",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "guia-de-turismo",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "hospedaje",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "consultoria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "asistente-virtual",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "reciclaje",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "cibercafe",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "atencion-al-cliente",
-   "caso": "equipo"
+   "caso": "equipo",
+   "familia": "mensajes-y-llamadas"
   },
   {
    "id": "equipo-de-ventas",
-   "caso": "equipo"
+   "caso": "equipo",
+   "familia": "mensajes-y-llamadas"
   },
   {
    "id": "equipo-de-atencion",
-   "caso": "equipo"
+   "caso": "equipo",
+   "familia": "mensajes-y-llamadas"
   },
   {
    "id": "whatsapp-entre-varios",
-   "caso": "equipo"
+   "caso": "equipo",
+   "familia": "mensajes-y-llamadas"
   },
   {
    "id": "call-center",
-   "caso": "llamadas"
+   "caso": "llamadas",
+   "familia": "mensajes-y-llamadas"
   },
   {
    "id": "central-telefonica",
-   "caso": "llamadas"
+   "caso": "llamadas",
+   "familia": "mensajes-y-llamadas"
   },
   {
    "id": "atencion-telefonica",
-   "caso": "llamadas"
+   "caso": "llamadas",
+   "familia": "mensajes-y-llamadas"
   },
   {
    "id": "reparacion-de-maquinaria-industrial",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "elaboracion-de-alimentos-envasados",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "taller-de-confeccion",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "afilado-y-reparaciones-varias",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "arreglos-y-reparaciones"
   },
   {
    "id": "marroquineria-y-articulos-de-cuero",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "taller-metalmecanico",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "editorial-y-publicaciones",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "embalajes-y-descartables",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "transporte-fluvial-y-maritimo",
-   "caso": "reparto"
+   "caso": "reparto",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "alquiler-de-maquinaria-y-andamios",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "molino-y-harinas",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "servicios-nauticos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "elaboracion-de-bebidas-y-hielo",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "letreros-y-carteleria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "publicidad-y-promocion",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "fabricacion-de-calzado",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "tejeduria-e-hilados",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "alquiler-de-equipos-medicos-y-deportivos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "criadero-de-animales",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "estampado-y-serigrafia",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "alquiler-de-vehiculos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "proteccion-contra-incendios",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "chacinados-y-embutidos",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "queseria-y-lacteos",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "locucion-y-doblaje",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "salon-de-juegos-y-parque-de-diversiones",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "funeraria",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "discos-y-peliculas",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "iluminacion-y-lamparas",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "transporte-de-pasajeros-por-contrato",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "cantera-y-arenera",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "excavaciones-pozos-y-demoliciones",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "fabrica-de-pastas",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "comida-y-bebida"
   },
   {
    "id": "marqueteria-y-cuadros",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "agencia-matrimonial",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "cobranzas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "anticuario",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "articulos-religiosos",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "ropa-y-otras-tiendas"
   },
   {
    "id": "lena-y-carbon",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "agencia-de-correo-y-encomiendas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "guardamuebles-y-depositos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "transporte-y-reparto"
   },
   {
    "id": "estacion-de-servicio",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "autos-y-motos"
   },
   {
    "id": "elaboracion-de-jabones-cosmeticos-y-limpieza",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "belleza-y-cuidado"
   },
   {
    "id": "forestal",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "campo-y-animales"
   },
   {
    "id": "fabrica-de-ladrillos-y-premoldeados",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "marmoleria-y-granito",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "casa-y-obra"
   },
   {
    "id": "colegio-y-escuela-privada",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "residencia-geriatrica",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "clases-y-cuidados"
   },
   {
    "id": "teatro-cine-y-espectaculos",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
   },
   {
    "id": "proveedor-de-internet",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "mensajes-y-llamadas"
   },
   {
    "id": "administracion-de-consorcios-y-edificios",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "agencia-de-empleo",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "casa-de-remates-y-subastas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "clinica-y-sanatorio",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "laboratorio-de-protesis-dental",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "salud"
   },
   {
    "id": "maquinas-expendedoras",
-   "caso": "comercio"
+   "caso": "comercio",
+   "familia": "tiendas-de-barrio"
   },
   {
    "id": "despachante-de-aduanas",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
   },
   {
    "id": "investigacion-privada",
-   "caso": "oficio"
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
+  },
+  {
+   "id": "alquiler-de-andamios",
+   "caso": "oficio",
+   "familia": "casa-y-obra"
+  },
+  {
+   "id": "alquiler-de-contenedores-y-modulos",
+   "caso": "oficio",
+   "familia": "casa-y-obra"
+  },
+  {
+   "id": "alquiler-de-equipos-de-construccion",
+   "caso": "oficio",
+   "familia": "casa-y-obra"
+  },
+  {
+   "id": "alquiler-de-equipos-de-construccion-liviana",
+   "caso": "oficio",
+   "familia": "casa-y-obra"
+  },
+  {
+   "id": "alquiler-de-equipos-de-mineria",
+   "caso": "oficio",
+   "familia": "casa-y-obra"
+  },
+  {
+   "id": "banos-quimicos",
+   "caso": "oficio",
+   "familia": "casa-y-obra"
+  },
+  {
+   "id": "rent-a-car",
+   "caso": "oficio",
+   "familia": "autos-y-motos"
+  },
+  {
+   "id": "alquiler-de-ropa-y-joyas",
+   "caso": "oficio",
+   "familia": "ropa-y-otras-tiendas"
+  },
+  {
+   "id": "alquiler-de-trajes",
+   "caso": "oficio",
+   "familia": "ropa-y-otras-tiendas"
+  },
+  {
+   "id": "alquiler-de-equipos-de-oficina",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
+  },
+  {
+   "id": "alquiler-de-inmuebles-propios",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
+  },
+  {
+   "id": "alquiler-de-objetos-varios",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
+  },
+  {
+   "id": "alquiler-de-otras-maquinas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
+  },
+  {
+   "id": "oficinas-compartidas",
+   "caso": "oficio",
+   "familia": "profesionales-y-servicios"
+  },
+  {
+   "id": "alquiler-de-carpas-y-escenarios",
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
+  },
+  {
+   "id": "alquiler-de-estructuras-para-eventos",
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
+  },
+  {
+   "id": "alquiler-de-instrumentos-musicales",
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
+  },
+  {
+   "id": "alquiler-de-maquinas-de-juegos",
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
+  },
+  {
+   "id": "alquiler-de-vajilla-y-mobiliario",
+   "caso": "oficio",
+   "familia": "eventos-y-arte"
+  },
+  {
+   "id": "alquiler-de-maquinaria-agricola",
+   "caso": "oficio",
+   "familia": "campo-y-animales"
+  },
+  {
+   "id": "alquiler-de-aeronaves",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto"
+  },
+  {
+   "id": "alquiler-de-bicicletas-y-patinetes",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto"
+  },
+  {
+   "id": "alquiler-de-embarcaciones-recreativas",
+   "caso": "oficio",
+   "familia": "transporte-y-reparto"
   }
  ]
 }
