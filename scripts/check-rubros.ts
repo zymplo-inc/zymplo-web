@@ -14,6 +14,7 @@
  * Además sigue los enlaces, en cada idioma y en cada portada de país (`portales-rubros.ts`):
  *   4. cada rubro del directorio lleva a SU página en `dist/`: la dirección que la web arma con `"pagina"` de la carga (ni la portada ni un
  *      404), en el idioma de la portada, y no hay páginas de rubro de más;
+ *   5b. quien entra con `?pais=` lo conserva en el cambio de idioma, «Ver todos» y las filas de la lista;
  *   5. la cifra que se ve en la primera pantalla («+N rubros») es la cantidad de rubros menos las sugerencias que están a la vista.
  *
  *   6. a quien está en un país sin ruta de nota (`PAISES_SIN_RUTA_DE_NOTA`) ninguna página de rubro le nombra facturas, ni con el
@@ -385,6 +386,43 @@ if (cuentas.length !== IDIOMAS.length || cuentas.some((n) => n !== esperados.siz
   problemas.push(`${CARPETA_DE_LA_LISTA}: dice ${cuentas.join(', ') || 'nada'} con ${filas} filas; hay ${hay.size} páginas y ${esperados.size} rubros`);
 }
 
+// El país del enlace (`?pais=`) no se pierde: se corre el guion de la página sobre sus enlaces, en cada idioma.
+const AL_DIRECTORIO = new RegExp(`^/(?:(?:pt|en)/)?(?:rubros|${CARPETA_DE_LA_LISTA})/`);
+let conPais = 0;
+let alDirectorio = 0;
+const sinPais: string[] = [];
+for (const archivo of [lista, ...deUnaPagina.map((id) => join(carpetaPrincipal, id, 'index.html'))]) {
+  const html = existsSync(archivo) ? readFileSync(archivo, 'utf8') : '';
+  const guion = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].at(-1)?.[1] ?? '';
+  const vistas = [html.split('<template ')[0], ...[...html.matchAll(/<template data-ru-lang[^>]*>([\s\S]*?)<\/template>/g)].map((m) => m[1])];
+  for (const vista of vistas) {
+    for (const consulta of ['?lang=es&pais=br', '?lang=es&pais=BR', '?lang=es']) {
+      const enlaces = [...vista.matchAll(/<a\s([^>]*)>/g)].map((m) => new Map([...m[1].matchAll(/([\w-]+)="([^"]*)"/g)].map((a) => [a[1], a[2]] as const)));
+      const antes = enlaces.map((a) => a.get('href') ?? '');
+      const documento = {
+        querySelectorAll: (selector: string) => {
+          const partes = selector.split(',').map((s) => s.match(/^a\[([\w-]+)(?:\^="([^"]*)")?\]$/) ?? [s, '', '']);
+          return enlaces
+            .filter((a) => partes.some(([, atributo, comienzo]) => a.has(atributo) && a.get(atributo)!.startsWith(comienzo ?? '')))
+            .map((a) => ({ getAttribute: (n: string) => a.get(n) ?? null, setAttribute: (n: string, v: string) => a.set(n, v) }));
+        },
+      };
+      new Function('document', 'location', guion)(documento, { search: consulta });
+      const pais = new URLSearchParams(consulta).get('pais');
+      antes.forEach((href, i) => {
+        if (!AL_DIRECTORIO.test(href)) return;
+        const quedo = enlaces[i].get('href')!;
+        const esperado = pais ? `${href}${href.includes('?') ? '&' : '?'}pais=${pais}` : href;
+        if (pais) alDirectorio++;
+        if (quedo !== esperado) sinPais.push(`${archivo.slice(DIST.length + 1)} ${consulta}: ${quedo}`);
+        else if (pais) conPais++;
+      });
+    }
+  }
+}
+if (!alDirectorio) problemas.push('no se miró ningún enlace con país');
+if (sinPais.length) problemas.push(`${sinPais.length} enlaces pierden o cambian el país (${conPais} de ${alDirectorio} lo llevan; ${sinPais.slice(0, 3).join(' · ')})`);
+
 const conPixAfuera = readdirSync(DIST, { recursive: true, encoding: 'utf8' })
   .map((x) => x.split('\\').join('/'))
   .filter((x) => !x.startsWith('br/') && (/(^|\/)rubros\/[^/]+\/index\.html$/.test(x) || x === `${CARPETA_DE_LA_LISTA}/index.html`))
@@ -445,6 +483,7 @@ if (problemas.length) {
   process.exit(1);
 }
 console.log(`✅ check-rubros: ${investigadasBien} páginas de rubros investigados (es, pt, en) · lista con ${esperados.size} rubros, igual a las páginas`);
+console.log(`✅ check-rubros: ${conPais} de ${alDirectorio} enlaces al directorio llevan el país del enlace de entrada`);
 console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${SEGUIDAS.length} portadas) · cifra igual al directorio en ${cifras} de ${SEGUIDAS.length}`);
 console.log(`✅ check-rubros: ${revisadas} páginas de rubro sin facturas para ${PAISES_SIN_RUTA_DE_NOTA.filter((x) => x !== 'pt').join(' ni ')}, con voseo donde se vosea y sin líneas de la caja vieja`);
 console.log(`✅ check-rubros: ${idsEsperados.length} rubros en cada portada (${PAGINAS.length} páginas · es ${porIdioma.es} · pt ${porIdioma.pt} · en ${porIdioma.en}), ids y familias iguales a la lista, casos iguales, nombres de hasta ${LARGO_MAXIMO} letras`);

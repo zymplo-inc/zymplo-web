@@ -288,13 +288,13 @@ function cabeza(x: Principal, ruta: string) {
   );
 }
 
-/* Quien llega desde un país con otro número de WhatsApp (`?pais=`, que pone el directorio) escribe a ése, y el cambio de idioma lo conserva. */
+/* Quien llega desde un país (`?pais=`, que pone el directorio) escribe al número de ése, y el cambio de idioma, «Ver todos» y las filas de la lista lo conservan. */
 const numeroDe = (pais: string) => datos.es[pais].whatsapp;
 const OTROS_NUMEROS = Object.fromEntries(Object.keys(datos.es).filter((p) => numeroDe(p) !== numeroDe('otro')).map((p) => [p, numeroDe(p)]));
 const guionDelPais =
-  `(function(){try{var d=document,p=new URLSearchParams(location.search).get('pais');if(!/^[a-z]{2}$/.test(p||''))return;` +
-  `d.querySelectorAll('a[hreflang]').forEach(function(a){a.setAttribute('href',a.getAttribute('href')+'&pais='+p)});` +
-  `var n=${JSON.stringify(OTROS_NUMEROS)}[p],v=${JSON.stringify(numeroDe('otro'))};if(!n)return;` +
+  `(function(){try{var d=document,p=new URLSearchParams(location.search).get('pais');if(!/^[a-z]{2}$/i.test(p||''))return;` +
+  `d.querySelectorAll('a[hreflang],a[data-fila],a[href^="/${CARPETA_DE_LA_LISTA}/"]').forEach(function(a){var h=a.getAttribute('href');a.setAttribute('href',h+(h.indexOf('?')<0?'?':'&')+'pais='+p)});` +
+  `var n=${JSON.stringify(OTROS_NUMEROS)}[p.toLowerCase()],v=${JSON.stringify(numeroDe('otro'))};if(!n)return;` +
   `d.querySelectorAll('a[href^="'+v+'"]').forEach(function(a){a.setAttribute('href',n+a.getAttribute('href').slice(v.length))})}catch(e){}})()`;
 
 function paginaDeIdiomas(ruta: string, atributo: string, vistas: Vista[]): string {
