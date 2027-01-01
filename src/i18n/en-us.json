@@ -58,7 +58,7 @@
         "Zymplo",
         "Traditional systems",
         "WhatsApp bots",
-        "Personal AI assistants"
+        "Personal assistants"
       ],
       "rows": [
         {
@@ -71,7 +71,7 @@
           ]
         },
         {
-          "feature": "AI builds the charge and the reminder",
+          "feature": "Zy builds the charge and the reminder",
           "values": [
             true,
             false,
@@ -98,7 +98,7 @@
           ]
         },
         {
-          "feature": "AI schedule + reminders",
+          "feature": "Schedule + automatic reminders",
           "values": [
             true,
             false,
@@ -426,7 +426,7 @@
       "1500 messages/month",
       "Unlimited payments",
       "Assistant on WhatsApp",
-      "AI reminders"
+      "Automatic reminders"
     ],
     "features_gold": [
       "3500 messages/month"
@@ -464,8 +464,8 @@
   "payments_label": "Every payment you receive, logged",
   "chat_widget": {
     "title": "Chat with Zymplo",
-    "persona": "Zé · your AI secretary",
-    "greeting": "Hi! I'm Zé, your AI secretary. I can help with payments, scheduling and more. What do you need?",
+    "persona": "Zy · your assistant",
+    "greeting": "Hi! I'm Zy, your assistant. I can help with payments, scheduling and more. What do you need?",
     "tagline": "Reply on your WhatsApp · 100% free",
     "ask_placeholder": "Ask anything…",
     "quick": [
@@ -500,7 +500,7 @@
     "title": "Scan · open WhatsApp · go",
     "subtitle": "No signup · no card. Just chat.",
     "wa_label": "WhatsApp",
-    "wa_sub": "Scan to start chatting with your AI secretary",
+    "wa_sub": "Scan to start chatting with your assistant",
     "app_label": "Mobile app",
     "app_sub": "Available now",
     "app_eyebrow": "Available now",
@@ -592,7 +592,7 @@
     "unsupported": "Voice not supported in this browser"
   },
   "footer": {
-    "tagline": "Your AI secretary on WhatsApp and in the app · no signup · just chat.",
+    "tagline": "Your assistant on WhatsApp and in the app · no signup · just chat.",
     "rights": "All rights reserved.",
     "made_in": "Made with ❤ for people like you · USA",
     "brand_legal": "Zymplo is a registered trademark of Zymplo Inc. in the United States and other countries.",

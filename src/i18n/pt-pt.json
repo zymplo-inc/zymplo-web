@@ -58,7 +58,7 @@
         "Zymplo",
         "Sistema tradicional",
         "Bots de WhatsApp",
-        "Assistentes IA pessoais"
+        "Assistentes pessoais"
       ],
       "rows": [
         {
@@ -71,7 +71,7 @@
           ]
         },
         {
-          "feature": "IA prepara a cobrança e o lembrete",
+          "feature": "A Zy prepara a cobrança e o lembrete",
           "values": [
             true,
             false,
@@ -426,7 +426,7 @@
       "1500 mensagens/mês",
       "Cobranças ilimitadas",
       "Assistente no WhatsApp",
-      "Lembretes IA"
+      "Lembretes automáticos"
     ],
     "features_gold": [
       "3500 mensagens/mês"
@@ -463,7 +463,7 @@
   },
   "payments_label": "Cada cobrança que recebes, registada",
   "footer": {
-    "tagline": "Sua secretária IA no WhatsApp e no app · sem cadastro · só conversa.",
+    "tagline": "Sua assistente no WhatsApp e no app · sem cadastro · só conversa.",
     "rights": "Todos os direitos reservados.",
     "made_in": "Feito com ❤ para gente como tu · Portugal",
     "brand_legal": "Zymplo é uma marca registrada da Zymplo Inc. nos Estados Unidos e em outros países.",
@@ -553,8 +553,8 @@
   },
   "chat_widget": {
     "title": "Falar com a Zymplo",
-    "persona": "Zé · sua secretária IA",
-    "greeting": "Oi! Sou o Zé, sua secretária IA. Posso te ajudar com cobranças, agenda e mais. O que tu precisa?",
+    "persona": "Zy · sua assistente",
+    "greeting": "Oi! Sou a Zy, sua assistente. Posso te ajudar com cobranças, agenda e mais. O que tu precisa?",
     "tagline": "Resposta no seu WhatsApp · 100% grátis",
     "ask_placeholder": "Pergunte qualquer coisa…",
     "quick": [
@@ -589,7 +589,7 @@
     "title": "Escaneia · abre o WhatsApp · pronto",
     "subtitle": "Sem cadastro · sem cartão. Só conversa.",
     "wa_label": "WhatsApp",
-    "wa_sub": "Escaneia para começar a conversar com sua secretária IA",
+    "wa_sub": "Escaneia para começar a conversar com sua assistente",
     "app_label": "App móvel",
     "app_sub": "Já disponível",
     "app_eyebrow": "Já disponível",

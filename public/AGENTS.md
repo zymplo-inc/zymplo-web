@@ -6,12 +6,12 @@ Discoverable agent capabilities specification for AI agents and programmatic int
 
 - **Brand**: Zymplo
 - **Entity**: Zymplo Inc. (Delaware) · subsidiary Zymplo Brasil LTDA · Zymplo S.A. Paraguay
-- **Product**: WhatsApp-native AI assistant ("Zy") for self-employed workers
-- **Description**: All-in-one AI secretary for MEIs (Brazil) + cuentapropistas (LATAM) operating via WhatsApp and the mobile app · no signup
+- **Product**: WhatsApp-native assistant ("Zy") for self-employed workers
+- **Description**: All-in-one assistant for MEIs (Brazil) + cuentapropistas (LATAM) operating via WhatsApp and the mobile app · no signup
 
 ## Capabilities
 
-### Conversational AI
+### Conversation
 
 - **Platform**: WhatsApp Business (360dialog BSP · 13 countries)
 - **Languages**: Portuguese (pt-BR) · Spanish (es-LATAM · es-ES) · English (en-US) · auto-detect via phone prefix
@@ -47,7 +47,7 @@ See [/pricing.md](https://zymplo.com/pricing.md) for full structured data.
 |---|---|---|---|
 | 0 Grátis 🎁 | $0 | 100 | Gateway · DAS reminder |
 | 1 Starter 🌱 | $3.99 | 500 | Cobranças 20/mo · NFS-e prepared 10/mo |
-| 2 PRO ⭐ | $5.99 | 1,500 | Unlimited cobranças + IA reminders |
+| 2 PRO ⭐ | $5.99 | 1,500 | Unlimited cobranças + automatic reminders |
 | 3 Equipo 👥 | $13.99 | 3,500 | — |
 
 ## Integrations

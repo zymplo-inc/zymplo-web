@@ -39,7 +39,7 @@ export default function ChatWidget({ slug, dict }: Props) {
   }, []);
   const w = (dict.chat_widget ?? {}) as any;
   const greeting = w.greeting ?? 'Hi! How can I help you today?';
-  const persona = w.persona ?? 'Zé · your AI secretary';
+  const persona = w.persona ?? 'Zy · your assistant';
   const titleLabel = w.title ?? 'Chat with Zymplo';
   const askPlaceholder = w.ask_placeholder ?? 'Ask anything…';
   const quick: Array<{ icon: string; text: string; intent: string }> = w.quick ?? [
@@ -121,7 +121,7 @@ export default function ChatWidget({ slug, dict }: Props) {
           {/* Body */}
           <div className="p-5 space-y-4 max-h-[min(70vh,520px)] overflow-y-auto">
             <div className="bg-paper rounded-2xl rounded-tl-md p-3.5 text-sm text-ink leading-relaxed">
-              <span className="block text-[11px] font-bold uppercase tracking-widest text-turquesa-deeper mb-1">Zé</span>
+              <span className="block text-[11px] font-bold uppercase tracking-widest text-turquesa-deeper mb-1">Zy</span>
               {greeting}
             </div>
 

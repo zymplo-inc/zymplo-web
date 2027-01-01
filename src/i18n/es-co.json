@@ -58,7 +58,7 @@
         "Zymplo",
         "Sistema tradicional",
         "Bots de WhatsApp",
-        "Asistentes IA personales"
+        "Asistentes personales"
       ],
       "rows": [
         {
@@ -71,7 +71,7 @@
           ]
         },
         {
-          "feature": "IA te arma el cobro y el recordatorio",
+          "feature": "Zy te arma el cobro y el recordatorio",
           "values": [
             true,
             false,
@@ -80,7 +80,7 @@
           ]
         },
         {
-          "feature": "La IA te prepara la factura",
+          "feature": "Zy te prepara la factura",
           "values": [
             true,
             true,
@@ -98,7 +98,7 @@
           ]
         },
         {
-          "feature": "Agenda + recordatorios IA",
+          "feature": "Agenda + recordatorios automáticos",
           "values": [
             true,
             false,
@@ -426,7 +426,7 @@
       "1500 mensajes/mes",
       "Cobros ilimitados",
       "Facturas preparadas sin límite",
-      "Recordatorios IA"
+      "Recordatorios automáticos"
     ],
     "features_gold": [
       "3500 mensajes/mes"
@@ -464,8 +464,8 @@
   "payments_label": "Cada cobro que te entra, registrado",
   "chat_widget": {
     "title": "Habla con Zymplo",
-    "persona": "Zé · tu secretaria IA",
-    "greeting": "¡Hola! Soy Zé, tu secretaria IA. Puedo ayudarte con cobros, preparar facturas, agenda y más. ¿Qué necesitas?",
+    "persona": "Zy · tu asistente",
+    "greeting": "¡Hola! Soy Zy, tu asistente. Puedo ayudarte con cobros, preparar facturas, agenda y más. ¿Qué necesitas?",
     "tagline": "Respondemos en tu WhatsApp · 100% gratis",
     "ask_placeholder": "Pregunta lo que sea…",
     "quick": [
@@ -500,7 +500,7 @@
     "title": "Escanea · abre WhatsApp · listo",
     "subtitle": "Sin registro · sin tarjeta. Solo conversa.",
     "wa_label": "WhatsApp",
-    "wa_sub": "Escanea para empezar a chatear con tu secretaria IA",
+    "wa_sub": "Escanea para empezar a chatear con tu asistente",
     "app_label": "App móvil",
     "app_sub": "Ya disponible",
     "app_eyebrow": "Ya disponible",
@@ -592,7 +592,7 @@
     "unsupported": "Voz no soportada en este navegador"
   },
   "footer": {
-    "tagline": "Tu secretaria IA en WhatsApp y en la app · sin registro · solo conversa.",
+    "tagline": "Tu asistente en WhatsApp y en la app · sin registro · solo conversa.",
     "rights": "Todos los derechos reservados.",
     "made_in": "Hecho con ❤ para gente como tú · Colombia",
     "brand_legal": "Zymplo es una marca registrada de Zymplo Inc. en Estados Unidos y otros países.",
