@@ -1,7 +1,7 @@
 {
   "name": "Zymplo",
   "short_name": "Zymplo",
-  "description": "Sua secretária IA no WhatsApp · Cobra · lembra · organiza · agenda. No WhatsApp e no app.",
+  "description": "Sua assistente no WhatsApp · Anota cobranças · lembra · organiza · agenda. No WhatsApp e no app.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FAFBFF",
