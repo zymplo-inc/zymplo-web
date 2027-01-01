@@ -17,13 +17,16 @@
  *   5. la cifra que se ve en la primera pantalla («+N rubros») es la cantidad de rubros menos las sugerencias que están a la vista.
  *
  *   6. a quien está en un país sin ruta de nota (`PAISES_SIN_RUTA_DE_NOTA`) ninguna página de rubro le nombra facturas, ni con el
- *      contenido de la página ni con el que se pone para su país; y en el dominio principal quien vosea no lee de tú;
+ *      contenido de la página ni con el que se pone para su país; tampoco a `otro` (país sin lista, que es lo que lee
+ *      Portugal); y en el dominio principal quien vosea no lee de tú;
  *   7. el enlace que se DIBUJA (el de la portada y el del guion compilado) es el de la página del rubro, ningún `_redirects` se la
  *      lleva, y toda portada con directorio está en la lista que se sigue (incluidas `br/` y `us/`);
  *   8. las líneas de la caja vieja que el sitio no publica en otro lado no vuelven;
  *   9. los comercios (`rubrosDeComercio.ts`) están en su grupo, y sólo en ése, en el directorio de las portadas y de sus tres
  *      cargas `.txt` (se exigen todas), y la página de cada uno nombra el grupo como lo nombra el directorio de la portada de
- *      su portal, también en las variantes por país.
+ *      su portal, también en las variantes por país;
+ *  10. ningún archivo de texto de `dist/` le ofrece a quien todavía no tiene cuenta mandar un audio ni «seguir con la
+ *      herramienta elegida», y ninguna página de rubro dice que el stock se actualiza solo al vender.
  *
  * Prueba de rotura: `RUBROS_QUITAR=<id> tsx scripts/check-rubros.ts` borra ese rubro de lo que se mide y tiene que salir 1;
  * `RUBROS_SOBRAN=<id>` suma uno que no está en el CSV y también tiene que salir 1; `RUBROS_ROMPER=<id>` hace que su enlace
@@ -320,6 +323,8 @@ for (const sinSeguir of buscar('', 0).filter((r) => !enLista.has(r))) problemas.
 const FACTURAR = /factur|fatur|invoic|nota fiscal/i;
 const DE_TU = /(?<![\p{L}])(Abre|Cuéntanos|Puedes|Hablas|Sacas|Vendes|Compras y|Elige|Mira|Revisa|Conoce|Consulta tus)(?![\p{L}])/u;
 const VOSEAN = ['ar', 'py', 'uy'];
+const SIN_FACTURAS: string[] = [...PAISES_SIN_RUTA_DE_NOTA.filter((x) => x !== 'pt'), 'otro'];
+const STOCK_SOLO = /(stock|inventario|existencias) se actualizan?|estoque se atualiza|stock updates/i;
 const CAJA_VIEJA = [
   /en la contabilidad\.|na contabilidade\.|in the books\./,
   /a una sola bandeja|em uma só caixa|in one inbox/,
@@ -352,15 +357,26 @@ for (const p of PORTALES) {
       const pie = html.match(/<footer\b[\s\S]*<\/footer>/)?.[0] ?? '';
       return { todo: `${t[2]} ${t[3]} ${leido(t[4])} ${leido(pie)}`, cuerpo: leido(t[4]) };
     };
-    for (const pais of PAISES_SIN_RUTA_DE_NOTA) {
-      // Portugal no tiene contexto propio en la web nueva: lee el neutro, como su portada.
-      if (pais === 'pt') continue;
+    if (STOCK_SOLO.test(html)) anotar('dice que el stock se actualiza solo al vender', donde);
+    // Portugal no tiene contexto propio en la web nueva: lee el neutro (`otro`), como su portada.
+    for (const pais of SIN_FACTURAS) {
       if (FACTURAR.test(lee(pais).todo)) anotar(`le nombra facturas a quien está en ${pais}`, donde);
     }
     if (p.pais === 'otro' && p.idioma === 'es') for (const pais of VOSEAN) if (DE_TU.test(lee(pais).cuerpo)) anotar(`le habla de tú a quien está en ${pais}`, donde);
   }
 }
 if (!revisadas) problemas.push('no se revisó ninguna página de rubro');
+
+// 10 · El paso del chat de quien no tiene cuenta: se le pide que escriba. Está en las portadas, sus guiones y las páginas de rubro.
+const PROMESA_DEL_CHAT =
+  /Si ya (elegiste|elegís) una herramienta|Se já escolheu uma ferramenta|If you have already chosen a tool|(escribirlo|escrever)[^.<"]{0,60}(mandar un audio|enviar um áudio|mensagem de voz)|Write it in your own words or send/i;
+const textosDe = (dir: string): string[] =>
+  readdirSync(join(DIST, dir), { withFileTypes: true }).flatMap((e) => {
+    const ruta = dir ? `${dir}/${e.name}` : e.name;
+    if (e.isDirectory()) return textosDe(ruta);
+    return /\.(html|txt|js)$/.test(e.name) ? [ruta] : [];
+  });
+for (const ruta of textosDe('')) if (PROMESA_DEL_CHAT.test(readFileSync(join(DIST, ruta), 'utf8'))) anotar('ofrece audio o «seguir con la herramienta» a quien no tiene cuenta', ruta);
 for (const [que, donde] of fallas) problemas.push(`${donde.length} páginas: ${que} (${donde.slice(0, 3).join(', ')})`);
 
 if (problemas.length) {
@@ -370,6 +386,6 @@ if (problemas.length) {
   process.exit(1);
 }
 console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${SEGUIDAS.length} portadas) · cifra igual al directorio en ${cifras} de ${SEGUIDAS.length}`);
-console.log(`✅ check-rubros: ${revisadas} páginas de rubro sin facturas para ${PAISES_SIN_RUTA_DE_NOTA.filter((x) => x !== 'pt').join(' ni ')}, con voseo donde se vosea y sin líneas de la caja vieja`);
+console.log(`✅ check-rubros: ${revisadas} páginas de rubro sin facturas para ${SIN_FACTURAS.join(' ni ')}, sin stock que se actualice solo, con voseo donde se vosea y sin líneas de la caja vieja`);
 console.log(`✅ check-rubros: 267 rubros en cada portada (${PAGINAS.length} páginas · es ${porIdioma.es} · pt ${porIdioma.pt} · en ${porIdioma.en}), ids iguales a lote-267.csv, casos iguales, nombres de hasta ${LARGO_MAXIMO} letras`);
 for (const r of resumen) console.log(`   ${r}`);

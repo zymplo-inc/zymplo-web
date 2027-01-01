@@ -8,7 +8,7 @@
  * El país: la portada lo decide en el navegador y cambia sus textos (voz, nombres, lo que no se dice de facturar). La página de
  * un rubro sigue la misma regla: lleva el MISMO guion de país de la portada y, en una <template> por cada país que lee otra cosa,
  * su contenido. En el dominio principal van todos los países; en la carpeta de un país, sólo los que no tienen ruta de nota
- * (un visitante puede haber elegido otro país y su portada ya no le habla de facturar).
+ * (un visitante puede haber elegido otro país y su portada ya no le habla de facturar); en un comercio, también `otro`.
  *
  * Corre después de `superponer-web-nueva.ts` y antes de sus candados: `check-web-nueva.ts`, que no deja enlaces sin destino, y `check-rubros.ts`.
  */
@@ -196,8 +196,11 @@ for (const p of PORTALES) {
   const lugar = porPais[p.pais] ?? fallar(`rubros.json no trae ${p.idioma}/${p.pais}`);
   const { estilos, clase, lang, tema, pais, pie, marca, imagen } = deLaPortada(p);
   const hoja = hojaDe(p.anfitrion, estilos);
-  const otrosPaises = (p.pais === 'otro' ? Object.keys(porPais) : (PAISES_SIN_RUTA_DE_NOTA as readonly string[]).filter((x) => x in porPais)).filter((x) => x !== p.pais);
+  const sinNota = PAISES_SIN_RUTA_DE_NOTA as readonly string[];
   for (const r of lugar.rubros) {
+    // `otro` (país sin lista) tampoco lee facturas. Sólo cambia algo en un comercio y en una carpeta de país que sí las nombra.
+    const sumaOtro = r.caso === 'comercio' && !sinNota.includes(p.pais);
+    const otrosPaises = (p.pais === 'otro' ? Object.keys(porPais) : [...sinNota, ...(sumaOtro ? ['otro'] : [])].filter((x) => x in porPais)).filter((x) => x !== p.pais);
     const base = contenidoDe(p, lugar, r.id, marca);
     // Una <template> por contenido distinto, con los países que lo leen.
     const variantes = new Map<string, { paises: string[]; v: typeof base }>();
