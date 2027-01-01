@@ -28,7 +28,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   br: {
     slug: 'br', flag: '🇧🇷', name: 'Brasil', locale: 'pt-BR',
     currency: { code: 'BRL', symbol: 'R$', format: fmt('pt-BR', 'BRL') },
-    influencer: { name: 'Roni', tagline: 'Sua secretária IA no WhatsApp' },
+    influencer: { name: 'Roni', tagline: 'Sua assistente no WhatsApp' },
     personas: [
       { name: 'Diego', role: 'eletricista' },
       { name: 'Luana', role: 'cabeleireira' },
@@ -43,7 +43,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   mx: {
     slug: 'mx', flag: '🇲🇽', name: 'México', locale: 'es-MX',
     currency: { code: 'MXN', symbol: '$', format: fmt('es-MX', 'MXN') },
-    influencer: { name: 'Memo', tagline: 'Tu secretaria IA en WhatsApp' },
+    influencer: { name: 'Memo', tagline: 'Tu asistente en WhatsApp' },
     personas: [
       { name: 'Mario', role: 'electricista' },
       { name: 'Sofía', role: 'estilista' },
@@ -58,7 +58,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   us: {
     slug: 'us', flag: '🇺🇸', name: 'United States', locale: 'en-US',
     currency: { code: 'USD', symbol: '$', format: fmt('en-US', 'USD') },
-    influencer: { name: 'King', tagline: 'Your AI secretary on WhatsApp' },
+    influencer: { name: 'King', tagline: 'Your assistant on WhatsApp' },
     personas: [
       { name: 'Mike', role: 'electrician' },
       { name: 'Maria', role: 'hairstylist' },
@@ -73,7 +73,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   co: {
     slug: 'co', flag: '🇨🇴', name: 'Colombia', locale: 'es-CO',
     currency: { code: 'COP', symbol: '$', format: fmt('es-CO', 'COP') },
-    influencer: { name: 'Falca', tagline: 'Tu secretaria IA en WhatsApp' },
+    influencer: { name: 'Falca', tagline: 'Tu asistente en WhatsApp' },
     personas: [
       { name: 'Carlos', role: 'electricista' },
       { name: 'Andrea', role: 'estilista' },
@@ -88,7 +88,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   es: {
     slug: 'es', flag: '🇪🇸', name: 'España', locale: 'es-ES',
     currency: { code: 'EUR', symbol: '€', format: fmt('es-ES', 'EUR') },
-    influencer: { name: 'Andre', tagline: 'Tu secretaria IA en WhatsApp' },
+    influencer: { name: 'Andre', tagline: 'Tu asistente en WhatsApp' },
     personas: [
       { name: 'Antonio', role: 'electricista' },
       { name: 'Carmen', role: 'peluquera' },
@@ -103,7 +103,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   ar: {
     slug: 'ar', flag: '🇦🇷', name: 'Argentina', locale: 'es-AR',
     currency: { code: 'ARS', symbol: '$', format: fmt('es-AR', 'ARS') },
-    influencer: { name: 'Lío', tagline: 'Tu secretaria IA en WhatsApp' },
+    influencer: { name: 'Lío', tagline: 'Tu asistente en WhatsApp' },
     personas: [
       { name: 'Juan', role: 'electricista' },
       { name: 'Lucía', role: 'peluquera' },
@@ -118,7 +118,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   py: {
     slug: 'py', flag: '🇵🇾', name: 'Paraguay', locale: 'es-PY',
     currency: { code: 'PYG', symbol: '₲', format: fmt('es-PY', 'PYG') },
-    influencer: { name: 'Roque', tagline: 'Tu secretaria IA en WhatsApp' },
+    influencer: { name: 'Roque', tagline: 'Tu asistente en WhatsApp' },
     personas: [
       { name: 'José', role: 'electricista' },
       { name: 'Carmen', role: 'peluquera' },
@@ -135,7 +135,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   pe: {
     slug: 'pe', flag: '🇵🇪', name: 'Perú', locale: 'es-PE',
     currency: { code: 'PEN', symbol: 'S/', format: fmt('es-PE', 'PEN') },
-    influencer: { name: 'Paolo', tagline: 'Tu secretaria IA en WhatsApp' },
+    influencer: { name: 'Paolo', tagline: 'Tu asistente en WhatsApp' },
     personas: [
       { name: 'Luis', role: 'electricista' },
       { name: 'Rosa', role: 'estilista' },
@@ -150,7 +150,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   ec: {
     slug: 'ec', flag: '🇪🇨', name: 'Ecuador', locale: 'es-EC',
     currency: { code: 'USD', symbol: '$', format: fmt('es-EC', 'USD') },
-    influencer: { name: 'Enner', tagline: 'Tu secretaria IA en WhatsApp' },
+    influencer: { name: 'Enner', tagline: 'Tu asistente en WhatsApp' },
     personas: [
       { name: 'José', role: 'electricista' },
       { name: 'María', role: 'estilista' },
@@ -165,7 +165,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   cl: {
     slug: 'cl', flag: '🇨🇱', name: 'Chile', locale: 'es-CL',
     currency: { code: 'CLP', symbol: '$', format: fmt('es-CL', 'CLP') },
-    influencer: { name: 'Iván', tagline: 'Tu secretaria IA en WhatsApp', status: 'tbd' },
+    influencer: { name: 'Iván', tagline: 'Tu asistente en WhatsApp', status: 'tbd' },
     personas: [
       { name: 'Pedro', role: 'electricista' },
       { name: 'Camila', role: 'peluquera' },
@@ -180,7 +180,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   uy: {
     slug: 'uy', flag: '🇺🇾', name: 'Uruguay', locale: 'es-UY',
     currency: { code: 'UYU', symbol: '$U', format: fmt('es-UY', 'UYU') },
-    influencer: { name: 'Lucho', tagline: 'Tu secretaria IA en WhatsApp', status: 'tbd' },
+    influencer: { name: 'Lucho', tagline: 'Tu asistente en WhatsApp', status: 'tbd' },
     personas: [
       { name: 'Diego', role: 'electricista' },
       { name: 'Sofía', role: 'peluquera' },
@@ -195,7 +195,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   bo: {
     slug: 'bo', flag: '🇧🇴', name: 'Bolivia', locale: 'es-BO',
     currency: { code: 'BOB', symbol: 'Bs', format: fmt('es-BO', 'BOB') },
-    influencer: { name: 'Marce', tagline: 'Tu secretaria IA en WhatsApp', status: 'tbd' },
+    influencer: { name: 'Marce', tagline: 'Tu asistente en WhatsApp', status: 'tbd' },
     personas: [
       { name: 'Marcelo', role: 'electricista' },
       { name: 'Ana', role: 'peluquera' },
@@ -212,7 +212,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   cr: {
     slug: 'cr', flag: '🇨🇷', name: 'Costa Rica', locale: 'es-CR',
     currency: { code: 'CRC', symbol: '₡', format: fmt('es-CR', 'CRC') },
-    influencer: { name: 'Keylo', tagline: 'Tu secretaria IA en WhatsApp', status: 'tbd' },
+    influencer: { name: 'Keylo', tagline: 'Tu asistente en WhatsApp', status: 'tbd' },
     personas: [
       { name: 'Carlos', role: 'electricista' },
       { name: 'Andrea', role: 'estilista' },
@@ -227,7 +227,7 @@ export const COUNTRIES: Record<CountrySlug, Country> = {
   pt: {
     slug: 'pt', flag: '🇵🇹', name: 'Portugal', locale: 'pt-PT',
     currency: { code: 'EUR', symbol: '€', format: fmt('pt-PT', 'EUR') },
-    influencer: { name: 'Cristi', tagline: 'A tua secretária IA no WhatsApp', status: 'tbd' },
+    influencer: { name: 'Cristi', tagline: 'A tua assistente no WhatsApp', status: 'tbd' },
     personas: [
       { name: 'João', role: 'eletricista' },
       { name: 'Inês', role: 'cabeleireira' },
