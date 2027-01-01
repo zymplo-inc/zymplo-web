@@ -1,10 +1,10 @@
 3:"$Sreact.fragment"
 4:"/_next/static/chunks/2wdsenvrfm-za.js"
-5:"/_next/static/chunks/2zuims9_lg29i.js"
+5:"/_next/static/chunks/32510d3aa03d7.js"
 6:"/_next/static/chunks/28u97-nmf4biu.js"
 7:"/_next/static/chunks/2549ruo1uxn6h.js"
 8:"/_next/static/chunks/41jola_30u-7t.js"
-9:"/_next/static/chunks/13l2d36pisvaq.js"
+9:"/_next/static/chunks/d94abb83dac81.js"
 a:"/_next/static/chunks/3j5zqlvu05wo-.js"
 b:"/_next/static/chunks/3qkqisse6x8ri.js"
 c:I[8589,["$4","$5","$6","$7","$8","$9","$a","$b"],"Sitio"]
@@ -43,11 +43,11 @@ d:Ta6b,{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"pt-BR","
 17:["$","div",null,{"className":"capitulo bg-background","children":[["$","div",null,{"data-section":"pricing","children":["$","$L35",null,{"plans":{"perMonth":"por mês","countries":[{"id":"br","name":"Brasil","prices":["R$ 19,90","R$ 29,90","R$ 69,90"]},{"id":"py","name":"Paraguai","prices":["₲ 29.000","₲ 43.500","₲ 102.000"]}],"plans":[{"name":"Starter","features":["500 mensagens por mês","20 cobranças por mês"]},{"name":"Pro","features":["1.500 mensagens por mês","Cobranças sem limite"]},{"name":"Equipe","features":["3.500 mensagens por mês","Cobranças sem limite"]}],"other":"Outro país? Pergunte o preço pra gente."}}]}],["$","div",null,{"data-section":"faq","children":["$","$L36",null,{"joined":true}]}]]}]
 18:["$","div",null,{"data-section":"closing","children":["$","$L37",null,{}]}]
 19:["$","div",null,{"data-section":"footer","children":["$","$L38",null,{}]}]
-1a:["$","script","script-0",{"src":"/_next/static/chunks/2zuims9_lg29i.js","async":true}]
+1a:["$","script","script-0",{"src":"/_next/static/chunks/32510d3aa03d7.js","async":true}]
 1b:["$","script","script-1",{"src":"/_next/static/chunks/28u97-nmf4biu.js","async":true}]
 1c:["$","script","script-2",{"src":"/_next/static/chunks/2549ruo1uxn6h.js","async":true}]
 1d:["$","script","script-3",{"src":"/_next/static/chunks/41jola_30u-7t.js","async":true}]
-1e:["$","script","script-4",{"src":"/_next/static/chunks/13l2d36pisvaq.js","async":true}]
+1e:["$","script","script-4",{"src":"/_next/static/chunks/d94abb83dac81.js","async":true}]
 1f:["$","script","script-5",{"src":"/_next/static/chunks/3j5zqlvu05wo-.js","async":true}]
 20:["$","script","script-6",{"src":"/_next/static/chunks/3qkqisse6x8ri.js","async":true}]
 21:["$","$L39",null,{"children":["$","$29",null,{"name":"Next.MetadataOutlet","children":"$@3a"}]}]
