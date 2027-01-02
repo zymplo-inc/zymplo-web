@@ -24,7 +24,8 @@ for F in dist/en/zymplo/index.html dist/AGENTS.md; do
     "262 types of work" "262 kinds of work" "262 types of business" "262 types of businesses" \
     "262 profesiones" "262 profissões" "262 professions" "262 ocupaciones" "262 ocupações" "262 occupations" \
     "262 tipos de trabajo" "262 tipos de trabalho" "262 tipos de negocio" "262 tipos de negócio" \
-    "+262 actividades" "<strong>262</strong> atividades" "**262** activities" "1.262 professions"; do
+    "+262 actividades" "<strong>262</strong> atividades" "**262** activities" "1.262 professions" \
+    "doscientos oficios" "<div>262</div><div>oficios</div>" "262&#160;oficios" "Rubros: 262"; do
     rm "$F" && cp /tmp/rotura.bak "$F" && printf '\n<p>%s</p>\n' "$forma" >> "$F"
     esperar_rojo "«$forma» en $F"
   done

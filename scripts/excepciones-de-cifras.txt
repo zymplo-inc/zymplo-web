@@ -1,0 +1,5 @@
+# Frases que el control de cifras deja pasar porque no son una cifra de alcance (no cuentan rubros, países ni herramientas de Zymplo).
+# Una por línea:   frase exacta | archivo de dist/ | motivo
+# La frase vale sólo en ese archivo y sólo escrita así. Si deja de estar en él, el control falla: se borra la línea.
+# Ejemplo (comentado):
+# Son dos negocios distintos | pt/index.html | habla de los negocios de quien usa Zymplo

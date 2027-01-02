@@ -6,6 +6,7 @@
  *   2. las sugerencias y los ejemplos de la primera pantalla, en el HTML y en los trozos de JavaScript;
  *   3. la cifra: dice cuántos funcionan y desde cuándo, en es, pt y en;
  *   4. en las portadas de un país, el enlace de un rubro nuevo va a su página del dominio principal;
+ *   5. la familia de herramientas se nombra sin decir cuántas son (`sin-cifra-de-herramientas.ts`).
  * Los trozos que cambian se publican con otro nombre (la huella de su contenido): el navegador guarda los viejos.
  *
  * Corre después de `agrupar-comercios.ts` y antes de `check-rubros.ts`. Termina con error si un archivo no trae lo que espera.
@@ -17,6 +18,7 @@ import { COUNTRY_SLUGS } from '../src/data/countries';
 import { CATALOGO, FRASE, NUEVOS, SUGERIDOS, TOTAL, USABLES, nombreDe } from './rubros-usables';
 import type { Idioma } from './portales-rubros';
 import { DOMINIOS_DE_PAIS } from './web-nueva-anfitrion';
+import { sinCifraDeHerramientas } from './sin-cifra-de-herramientas';
 
 const DIST = join(process.cwd(), 'dist');
 
@@ -153,7 +155,7 @@ const trozos = recorrer(DIST).filter((r) => r.endsWith('.js'));
 const cambiados = new Map<string, string>();
 for (const ruta of trozos) {
   const js = readFileSync(ruta, 'utf8');
-  const nuevo = cambiarTrozo(js);
+  const nuevo = sinCifraDeHerramientas(cambiarTrozo(js));
   if (nuevo !== js) cambiados.set(ruta, nuevo);
 }
 // Un trozo que pide por su nombre a otro que cambia, también cambia: se sigue hasta que no queda ninguno.
@@ -185,7 +187,7 @@ for (const ruta of recorrer(DIST).filter((r) => /\.(html|txt|js)$/.test(r))) {
   const de = relative(DIST, ruta).split(sep).join('/');
   const texto = readFileSync(ruta, 'utf8');
   if (ruta.endsWith('.js')) continue;
-  let nuevo = conNombresNuevos(texto);
+  let nuevo = sinCifraDeHerramientas(conNombresNuevos(texto));
   if (/\\?"familias\\?":\[\{/.test(nuevo)) {
     const html = ruta.endsWith('.html');
     // El idioma de un `.txt` es el de la página de su carpeta.

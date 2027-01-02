@@ -7,26 +7,14 @@
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
+import { cifrasEn } from './cifras-escritas';
+import { exentasDe } from './excepciones';
 import { FRASE, TOTAL, USABLES } from './rubros-usables';
 import type { Idioma } from './portales-rubros';
 
 const DIST = join(process.cwd(), 'dist');
 const recorrer = (dir: string): string[] =>
   readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? recorrer(join(dir, e.name)) : [join(dir, e.name)]));
-
-// «262 rubros», «+262 ramos», «más de 262 actividades». Las palabras con las que el sitio nombra un rubro en es, pt y en, en plural
-// (así «1 type of work found», el contador del buscador, no cuenta). Un número pegado a la palabra; entre los dos puede haber
-// espacios, `<!-- -->` (lo pone React) o el abre y cierra de una etiqueta de texto.
-const PALABRAS = [
-  'rubros', 'ramos', 'trades', 'oficios', 'ofícios',
-  'actividades', 'atividades', 'activities',
-  'profesiones', 'profissões', 'professions',
-  'ocupaciones', 'ocupações', 'occupations',
-  '(?:types|kinds)\\s+of\\s+(?:work|business(?:es)?|trades|jobs)',
-  'tipos\\s+de\\s+(?:trabajos?|trabalhos?|negocios?|negócios?|actividad(?:es)?|atividades?|oficios?|ofícios?)',
-].join('|');
-const ENTRE = '(?:\\s|&nbsp;|\\*\\*|<!-- -->|</?(?:span|strong|b|em|i|mark)\\b[^>]*>)+';
-const NUMERO = new RegExp(`(?<![\\p{L}\\p{N}.,-])(\\d{1,3}(?:[.,]\\d{3})+|\\d+)\\+?${ENTRE}(?:${PALABRAS})(?![\\p{L}-])`, 'giu');
 
 const problemas: string[] = [];
 let archivos = 0;
@@ -37,7 +25,8 @@ for (const ruta of recorrer(DIST).filter((r) => /\.(html|txt|js|json|md|xml|webm
   const de = relative(DIST, ruta).split(sep).join('/');
   const texto = readFileSync(ruta, 'utf8');
   archivos++;
-  for (const m of texto.matchAll(NUMERO)) if (Number(m[1].replace(/[.,]/g, '')) !== TOTAL) problemas.push(`${de}: dice «${m[0]}» y la medición dice ${TOTAL}`);
+  // La única cifra permitida es la que escribe el medidor, y en cifras: escrita en palabras no pasa.
+  for (const c of cifrasEn(texto, 'rubros', exentasDe(de))) if (c.valor !== TOTAL) problemas.push(`${de}: dice «${c.hallado}» y la medición dice ${TOTAL}`);
   const id = de.match(/(?:^|\/)rubros\/([a-z0-9-]+)\/index\.html$/)?.[1];
   if (id) {
     if (USABLES.has(id)) paginas++;

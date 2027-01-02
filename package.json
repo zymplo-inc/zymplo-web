@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "tsx scripts/escribir-redirects.ts && node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs scripts/el-eslogan-es-el-oficial.test.mjs && tsx --test scripts/el-subdominio-de-vos-manda.test.ts scripts/nombra-factura.test.ts && tsx scripts/check-numeros-wa.ts && tsx scripts/check-i18n.ts && tsx scripts/check-entidades.ts && astro build && tsx scripts/poner-eslogan.ts && tsx scripts/check-seo.ts && tsx scripts/superponer-web-nueva.ts && tsx scripts/generar-rubros.ts && tsx scripts/check-web-nueva.ts && tsx scripts/agrupar-comercios.ts && tsx scripts/poner-rubros-usables.ts && tsx scripts/check-rubros.ts && tsx scripts/check-numero-de-rubros.ts && tsx scripts/check-sin-paneles.ts && tsx scripts/check-pie.ts && tsx scripts/check-barrido.ts",
+    "build": "tsx scripts/escribir-redirects.ts && node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs scripts/el-eslogan-es-el-oficial.test.mjs && tsx --test scripts/el-subdominio-de-vos-manda.test.ts scripts/nombra-factura.test.ts scripts/cifras-escritas.test.ts && tsx scripts/check-numeros-wa.ts && tsx scripts/check-i18n.ts && tsx scripts/check-entidades.ts && astro build && tsx scripts/poner-eslogan.ts && tsx scripts/check-seo.ts && tsx scripts/superponer-web-nueva.ts && tsx scripts/generar-rubros.ts && tsx scripts/check-web-nueva.ts && tsx scripts/agrupar-comercios.ts && tsx scripts/poner-rubros-usables.ts && tsx scripts/check-rubros.ts && tsx scripts/check-numero-de-rubros.ts && tsx scripts/check-paises-y-herramientas.ts && tsx scripts/check-sin-paneles.ts && tsx scripts/check-pie.ts && tsx scripts/check-barrido.ts",
     "preview": "astro preview",
     "astro": "astro",
     "validate:content": "tsx scripts/validate-content.ts",
@@ -16,7 +16,8 @@
     "check:numeros": "tsx scripts/check-numeros-wa.ts",
     "check:i18n": "tsx scripts/check-i18n.ts",
     "check:numeros:arnes": "bash scripts/mutar-check-numeros.sh",
-    "test:numero-de-rubros": "bash scripts/romper-check-numero-de-rubros.sh",
+    "test:numero-de-rubros": "bash scripts/romper-check-numero-de-rubros.sh && npm run test:paises-y-herramientas",
+    "test:paises-y-herramientas": "tsx --test scripts/cifras-escritas.test.ts && bash scripts/romper-check-paises-y-herramientas.sh",
     "test:barrido": "bash scripts/romper-check-barrido.sh",
     "test:leyes": "node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs",
     "test:eslogan": "node --test scripts/el-eslogan-es-el-oficial.test.mjs",

@@ -23,7 +23,7 @@ export default function HeroE({ slug, country, dict }: Props) {
   const ctaMicroSub = h.cta_micro_sub ?? 'Start in under 10 seconds';
   const stats: Array<{ value: string; label: string }> = h.stats ?? [];
   const taglineWarm = h.tagline_warm ?? '';
-  const trustStripLabel = h.trust_strip_label ?? '13 COUNTRIES · 1 SAME BOT';
+  const trustStripLabel = h.trust_strip_label ?? '1 SAME BOT';
   const COUNTRY_FLAGS = ['🇧🇷','🇲🇽','🇺🇸','🇨🇴','🇪🇸','🇦🇷','🇵🇾','🇵🇪','🇨🇱','🇺🇾','🇧🇴','🇪🇨','🇨🇷'];
 
   const superpowers: Superpower[] = h.superpowers ?? [
@@ -201,7 +201,7 @@ export default function HeroE({ slug, country, dict }: Props) {
             ))}
           </div>
 
-          {/* Trust strip · 13 países · banderitas (Portugal, pronto: va en el texto, sin bandera) */}
+          {/* Trust strip · banderitas (Portugal, pronto: va en el texto, sin bandera) */}
           <div className="mt-7 flex flex-wrap gap-2 items-center justify-center">
             <span className="text-[11px] uppercase tracking-widest text-white/65 font-bold mr-2">
               {trustStripLabel}

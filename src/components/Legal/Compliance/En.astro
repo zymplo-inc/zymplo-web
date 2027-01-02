@@ -3,8 +3,8 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 // EN legal content · Regulatory Compliance · copied verbatim from src/pages/en/legal/compliance.astro
 export const meta = {
   title: 'Regulatory Compliance · Zymplo',
-  description: 'The data protection and invoicing laws Zymplo uses as reference in each country where it operates.',
-  lastUpdated: '2026-12-17',
+  description: 'The data protection and invoicing laws Zymplo uses as reference, country by country.',
+  lastUpdated: 'January 2, 2027',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -23,7 +23,7 @@ const { base } = Astro.props;
   <p class="meta"><a href="https://zymplo.com/legal/compliance/">Español</a> · <a href="https://zymplo.com/pt/legal/compliance/">Português</a> · English</p>
 </header>
 
-<p>Zymplo operates in 13 countries. Here are the data protection and invoicing laws we use as reference in each one.</p>
+<p>Here are the data protection and invoicing laws we use as reference for each country on this list.</p>
 
 <h2>1. Corporate structure</h2>
 <ul>
@@ -72,7 +72,7 @@ const { base } = Astro.props;
 </ul>
 
 <h2>5. Data subject rights</h2>
-<p>In every country where we operate · users can:</p>
+<p>Which law applies depends on the country you use Zymplo from: see section 12 of the <a href={`${base}/legal/terms/`}>Terms</a>. Users can:</p>
 <ul>
   <li>Access their data · request a copy</li>
   <li>Correct inaccurate data</li>
