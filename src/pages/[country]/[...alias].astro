@@ -1,0 +1,37 @@
+---
+// Páginas intermedias por país: `/{país}/support/` y compañía llevan a `/{país}/legal/…` (src/data/redirecciones-fijas.ts).
+// El destino es relativo y con el país puesto, así quien entra por un subdominio lee el documento en su idioma.
+import { COUNTRIES, COUNTRY_SLUGS, legalLang, type CountrySlug } from '@data/countries';
+import { ALIAS_POR_PAIS } from '@data/redirecciones-fijas';
+
+export function getStaticPaths() {
+  return COUNTRY_SLUGS.flatMap((country) =>
+    Object.entries(ALIAS_POR_PAIS).map(([alias, doc]) => ({ params: { country, alias }, props: { doc } })),
+  );
+}
+
+const { country: slug } = Astro.params as { country: CountrySlug };
+const { doc } = Astro.props as { doc: string };
+const TEXTOS = {
+  es: { titulo: 'Redirigiendo…', enlace: 'Ir a la página' },
+  pt: { titulo: 'Redirecionando…', enlace: 'Ir para a página' },
+  en: { titulo: 'Redirecting…', enlace: 'Go to the page' },
+};
+const { titulo, enlace } = TEXTOS[legalLang(slug)];
+const destino = `/${slug}/legal/${doc}/`;
+// La canónica es la del documento: `pt` usa la sección en portugués del dominio principal.
+const canonical = slug === 'pt' ? `https://zymplo.com/pt/legal/${doc}/` : `https://${slug}.zymplo.com/legal/${doc}/`;
+---
+<!doctype html>
+<html lang={COUNTRIES[slug].locale}>
+  <head>
+    <meta charset="utf-8" />
+    <title>{titulo}</title>
+    <meta http-equiv="refresh" content={`0;url=${destino}`} />
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={canonical} />
+  </head>
+  <body>
+    <a href={destino}>{enlace}</a>
+  </body>
+</html>

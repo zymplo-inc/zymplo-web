@@ -20,3 +20,17 @@ export const REDIRECTS_DE_PAGINA = {
   '/privacy/': '/legal/privacy/',
   '/terms/': '/legal/terms/',
 };
+
+/**
+ * Las mismas siete direcciones dentro de la carpeta de cada país (`/{país}/support/`, …): el documento legal al que lleva
+ * cada una, que queda en el idioma del país. Quien las usa: `src/pages/[country]/[...alias].astro` y `scripts/check-seo.ts`.
+ */
+export const ALIAS_POR_PAIS = {
+  'legal/delete-request': 'delete-account',
+  'privacy': 'privacy',
+  'privacy/delete': 'delete-account',
+  'soporte': 'support',
+  'support': 'support',
+  'suporte': 'support',
+  'terms': 'terms',
+};

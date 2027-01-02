@@ -27,5 +27,14 @@ probar "la regla apunta a otro idioma" 1 "sed -i 's#^/suporte/ .*#/suporte/ /leg
 probar "una regla anterior la tapa" 1 "sed -i '1i /support* / 301' _redirects"
 probar "falta la página de destino" 1 "rm legal/privacy/index.html"
 probar "se borra la página intermedia" 1 "rm soporte/index.html"
+for origen in legal/delete-request privacy privacy/delete soporte support suporte terms; do
+  probar "en br se borra /$origen/" 1 "rm br/$origen/index.html"
+done
+for pais in ar bo br cl co cr ec es mx pe pt py us uy; do
+  probar "en $pais se borra /support/" 1 "rm $pais/support/index.html"
+done
+probar "la de un país lleva al documento sin país" 1 "sed -i 's#url=/br/legal/support/#url=/legal/support/#' br/support/index.html"
+probar "falta el documento de un país" 1 "rm py/legal/terms/index.html"
+probar "aparece un país que el control no conoce" 1 "mkdir zz"
 probar "no hay _redirects" 2 "rm _redirects"
 exit $mal
