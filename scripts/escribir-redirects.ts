@@ -8,17 +8,20 @@ import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { PAGINAS_VIEJAS } from '../src/data/paginas-viejas';
 import { REDIRECTS_DE_PANELES } from '../src/data/paneles-de-muestra';
+import { REDIRECTS_DE_PAGINA, REDIRECTS_FIJOS } from '../src/data/redirecciones-fijas';
 
 const lineas = Object.entries(PAGINAS_VIEJAS).map(([origen, destino]) => `${origen} ${destino} 301`);
 // Con y sin barra final: Cloudflare compara la dirección tal cual.
-const deLosPaneles = Object.entries(REDIRECTS_DE_PANELES).flatMap(([origen, destino]) =>
-  [origen.slice(0, -1), origen].map((o) => `${o} ${destino} 301`),
-);
+const conYSinBarra = (redirects: Record<string, string>) =>
+  Object.entries(redirects).flatMap(([origen, destino]) => [origen.slice(0, -1), origen].map((o) => `${o} ${destino} 301`));
+const deLosPaneles = conYSinBarra(REDIRECTS_DE_PANELES);
+// Destino relativo: `/legal/` y `/pt/legal/` se sirven desde la raíz en todos los anfitriones, así que cada persona queda en el suyo.
+const fijas = conYSinBarra({ ...REDIRECTS_FIJOS, ...REDIRECTS_DE_PAGINA });
 const cabecera = [
   '# Generado por scripts/escribir-redirects.ts desde src/data/paginas-viejas.ts. No se edita a mano.',
   '# Páginas de la web vieja (precios, arranque y 28 oficios por país) → portada del país, 301.',
 ];
 // Material interno de campaña (interno/social/): no se publica.
 const deLoInterno = ['/social', '/social/*'].map((o) => `${o} / 301`);
-writeFileSync(join(process.cwd(), 'public', '_redirects'), `${[...cabecera, ...lineas, '# Paneles de muestra que había bajo /app/ (src/data/paneles-de-muestra.ts) → inicio, 301.', ...deLosPaneles, '# Material interno que no se publica → inicio, 301.', ...deLoInterno].join('\n')}\n`);
-console.log(`escribir-redirects: ${lineas.length + deLosPaneles.length + deLoInterno.length} redirecciones 301 en public/_redirects`);
+writeFileSync(join(process.cwd(), 'public', '_redirects'), `${[...cabecera, ...lineas, '# Paneles de muestra que había bajo /app/ (src/data/paneles-de-muestra.ts) → inicio, 301.', ...deLosPaneles, '# Direcciones fijas (src/data/redirecciones-fijas.ts).', ...fijas, '# Material interno que no se publica → inicio, 301.', ...deLoInterno].join('\n')}\n`);
+console.log(`escribir-redirects: ${lineas.length + deLosPaneles.length + fijas.length + deLoInterno.length} redirecciones 301 en public/_redirects`);

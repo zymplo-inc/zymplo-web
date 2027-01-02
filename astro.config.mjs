@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { PAGINAS_VIEJAS } from './src/data/paginas-viejas.ts';
 import { REDIRECTS_DE_PANELES } from './src/data/paneles-de-muestra.ts';
+import { REDIRECTS_FIJOS } from './src/data/redirecciones-fijas.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -42,13 +43,10 @@ export default defineConfig({
   //
   // Ambas apuntan a la página que sí funciona y que sí ofrece caminos reales.
   redirects: {
-    '/legal/delete-request/': '/legal/delete-account/',
-    '/privacy/delete/': '/legal/delete-account/',
+    // Los destinos viven en src/data/redirecciones-fijas.ts; `public/_redirects` los repite como 301.
     // zymplo.com/support es la URL de soporte que piden las tiendas y daba 404 (G336, 3-dic).
     // Cada una figura también en ALIASES de scripts/check-seo.ts (su canónica es el destino).
-    '/support/': '/legal/support/',
-    '/soporte/': '/legal/support/',
-    '/suporte/': '/pt/legal/support/',
+    ...REDIRECTS_FIJOS,
     // Las páginas de la web vieja que la web nueva reemplaza (precios, arranque y los 28 oficios de cada país):
     // llevan a la portada del país. La lista vive en src/data/paginas-viejas.ts; `public/_redirects` la repite como 301 real.
     ...PAGINAS_VIEJAS,
