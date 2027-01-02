@@ -14,15 +14,26 @@ const DIST = join(process.cwd(), 'dist');
 const recorrer = (dir: string): string[] =>
   readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? recorrer(join(dir, e.name)) : [join(dir, e.name)]));
 
-// «262 rubros», «+262 ramos», «más de 262 oficios». Un número pegado a la palabra; `<!-- -->` lo pone React entre los dos.
-const NUMERO = /(?<![\p{L}\p{N}.,-])(\d{1,3}(?:[.,]\d{3})+|\d+)\+?(?:\s|&nbsp;|<!-- -->)+(?:rubros|ramos|trades|oficios|ofícios)(?![\p{L}-])/giu;
+// «262 rubros», «+262 ramos», «más de 262 actividades». Las palabras con las que el sitio nombra un rubro en es, pt y en, en plural
+// (así «1 type of work found», el contador del buscador, no cuenta). Un número pegado a la palabra; entre los dos puede haber
+// espacios, `<!-- -->` (lo pone React) o el abre y cierra de una etiqueta de texto.
+const PALABRAS = [
+  'rubros', 'ramos', 'trades', 'oficios', 'ofícios',
+  'actividades', 'atividades', 'activities',
+  'profesiones', 'profissões', 'professions',
+  'ocupaciones', 'ocupações', 'occupations',
+  '(?:types|kinds)\\s+of\\s+(?:work|business(?:es)?|trades|jobs)',
+  'tipos\\s+de\\s+(?:trabajos?|trabalhos?|negocios?|negócios?|actividad(?:es)?|atividades?|oficios?|ofícios?)',
+].join('|');
+const ENTRE = '(?:\\s|&nbsp;|\\*\\*|<!-- -->|</?(?:span|strong|b|em|i|mark)\\b[^>]*>)+';
+const NUMERO = new RegExp(`(?<![\\p{L}\\p{N}.,-])(\\d{1,3}(?:[.,]\\d{3})+|\\d+)\\+?${ENTRE}(?:${PALABRAS})(?![\\p{L}-])`, 'giu');
 
 const problemas: string[] = [];
 let archivos = 0;
 let portadas = 0;
 let paginas = 0;
 let fuera = 0;
-for (const ruta of recorrer(DIST).filter((r) => /\.(html|txt|js|json)$/.test(r))) {
+for (const ruta of recorrer(DIST).filter((r) => /\.(html|txt|js|json|md|xml|webmanifest)$/.test(r))) {
   const de = relative(DIST, ruta).split(sep).join('/');
   const texto = readFileSync(ruta, 'utf8');
   archivos++;
