@@ -4,7 +4,7 @@
  * La fuente de la web nueva no está en este repo, así que, como `agrupar-comercios.ts`, cambia lo armado en `dist/`:
  *   1. la lista `familias` de la carga de React (HTML y `.txt`), sus `destacados` y el `total`;
  *   2. las sugerencias y los ejemplos de la primera pantalla, en el HTML y en los trozos de JavaScript;
- *   3. la cifra: dice cuántos funcionan y desde cuándo, en es, pt y en;
+ *   3. la cifra: dice cuántos tienen activadas sus funciones y cuándo se midió, en es, pt y en;
  *   4. en las portadas de un país, el enlace de un rubro nuevo va a su página del dominio principal;
  * Los trozos que cambian se publican con otro nombre (la huella de su contenido): el navegador guarda los viejos.
  *

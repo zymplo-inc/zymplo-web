@@ -2,7 +2,7 @@
  * Candado del número de rubros. Corre al final de `npm run build`, sobre `dist/`.
  *
  * Falla si en lo que se publica aparece un número de rubros que no es el de la medición (`rubros-usables.ts`), si una portada con
- * directorio no dice cuántos funcionan y desde cuándo, o si hay una página de un rubro que no está en la medición (las direcciones
+ * directorio no dice cuántos tienen activadas sus funciones y cuándo se midió, o si hay una página de un rubro que no está en la medición (las direcciones
  * de los que no están sólo pueden llevar a la lista, sin indexarse). Prueba de rotura: `scripts/romper-check-numero-de-rubros.sh`.
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';

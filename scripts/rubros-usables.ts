@@ -64,10 +64,11 @@ export const FECHA: Record<Idioma, string> = {
   pt: `${dia}-${MESES.pt[mes - 1]}-${anio}`,
   en: `${dia} ${MESES.en[mes - 1]} ${anio}`,
 };
+// Dice lo que se midió y nada más: las funciones que el rubro necesita están activadas. Nadie probó cada rubro de punta a punta.
 export const FRASE: Record<Idioma, string> = {
-  es: `${TOTAL} ${TOTAL === 1 ? 'rubro que ya funciona' : 'rubros que ya funcionan'} · medido el ${FECHA.es}`,
-  pt: `${TOTAL} ${TOTAL === 1 ? 'ramo que já funciona' : 'ramos que já funcionam'} · medido em ${FECHA.pt}`,
-  en: `${TOTAL} ${TOTAL === 1 ? 'trade that already works' : 'trades that already work'} · measured on ${FECHA.en}`,
+  es: `${TOTAL} ${TOTAL === 1 ? 'rubro con las funciones que necesita ya activadas' : 'rubros con las funciones que necesitan ya activadas'} · medido el ${FECHA.es}`,
+  pt: `${TOTAL} ${TOTAL === 1 ? 'ramo com as funções necessárias já ativadas' : 'ramos com as funções necessárias já ativadas'} · medido em ${FECHA.pt}`,
+  en: `${TOTAL} ${TOTAL === 1 ? 'trade with the features it needs already turned on' : 'trades with the features they need already turned on'} · measured on ${FECHA.en}`,
 };
 
 /** El nombre de un rubro nuevo tal como lo lee alguien de ese país. */

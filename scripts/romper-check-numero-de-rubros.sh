@@ -29,7 +29,7 @@ rm /tmp/rotura.json
 
 # 4 · una portada sin la cifra ni la fecha
 P=dist/pt/index.html
-cp "$P" /tmp/rotura.bak && rm "$P" && sed 's/ramos que já funcionam/coisas/g' /tmp/rotura.bak > "$P"
+cp "$P" /tmp/rotura.bak && rm "$P" && sed 's/ramos com as funções necessárias já ativadas/coisas/g' /tmp/rotura.bak > "$P"
 esperar_rojo "portada sin la cifra"
 mv /tmp/rotura.bak "$P"
 
