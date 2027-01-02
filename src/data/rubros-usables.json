@@ -1,0 +1,1740 @@
+{
+ "medido": "2027-01-02T02:20:00Z",
+ "rama": "main",
+ "sha": "d63d1f0dee8c68d4c48b11a707f86ac5d9232132",
+ "total": 207,
+ "rubros": [
+  {
+   "slug": "aberturas-de-madera",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "acabador-de-obra-y-estucador",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "app_movil",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "acabados-graficos-industriales",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "administracion-de-servicios-de-salud",
+   "grupo": "salud",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "aeronaves-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "afinador-de-pianos",
+   "grupo": "arreglos-y-reparaciones",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm",
+    "historial_cliente",
+    "recordatorios_propios"
+   ]
+  },
+  {
+   "slug": "agencia-de-espacios-publicitarios",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "agencia-matrimonial",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "app_movil",
+    "catalogo_web",
+    "clientes_crm",
+    "reportes",
+    "whatsapp"
+   ]
+  },
+  {
+   "slug": "aire-acondicionado-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "clientes_crm",
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "aislacion-termica-y-acustica",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "aislador-termoacustico-industrial",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "alambres-y-mallas",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "alquiler-de-embarcaciones-recreativas",
+   "grupo": "alquileres",
+   "funciones": [
+    "agenda_citas"
+   ]
+  },
+  {
+   "slug": "alquiler-de-ropa-y-joyas",
+   "grupo": "alquileres",
+   "funciones": [
+    "agenda_citas"
+   ]
+  },
+  {
+   "slug": "alquiler-de-trajes",
+   "grupo": "alquileres",
+   "funciones": [
+    "agenda_citas",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "arbitro-y-entrenador-deportivo",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "agenda_citas",
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "articulos-de-goma",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "articulos-de-plastico",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "articulos-de-vidrio",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "aserradero-de-carpinteria-industrial",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "astillero",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "automotriz",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "autopartes",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "azulejos-y-porcelanato",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "bicicletas-y-motos-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "bodega-de-vinos",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "bombas-y-valvulas-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "bufalos",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "inventario",
+    "recordatorios_propios",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cables-electricos-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cajas-y-envases-de-carton",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "cal-y-yeso-industrial",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "caligrafo-y-rotulista",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "camiones-y-buses-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "agenda_citas",
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "carpinteria",
+   "grupo": "oficios",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "carpinteria-metalica-de-obra",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "app_movil",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "carrocerias-de-buses",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "agenda_citas",
+    "clientes_crm",
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "carrocerias-y-remolques",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "carton-corrugado",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "casas-prefabricadas",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "clientes_crm",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "central-de-regulacion-medica",
+   "grupo": "salud",
+   "funciones": [
+    "agenda_citas",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "centro-de-adelgazamiento",
+   "grupo": "belleza-y-cuidado",
+   "funciones": [
+    "agenda_citas",
+    "historial_cliente",
+    "recordatorios_propios",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "centro-de-apoyo-oncologico",
+   "grupo": "salud",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cercos-electricos-y-control-de-acceso",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "cerveceria-industrial",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "clientes_crm",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "chapa-y-pintura",
+   "grupo": "autos-y-motos",
+   "funciones": [
+    "agenda_citas",
+    "clientes_crm",
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "colocador-de-marmol-y-granito",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas",
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "componentes-electronicos",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "compresores-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "condimentos-y-especias",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "confeccion-a-medida",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "clientes_crm",
+    "inventario"
+   ]
+  },
+  {
+   "slug": "confeccion-de-ropa-de-seguridad",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "confeccion-de-ropa-intima-y-playera",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "conservas-de-palmito",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "constructora-de-caminos-y-puentes",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "constructora-de-redes-de-agua-y-cloacas",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "consultor-de-publicidad",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cortadora-y-plegadora-de-chapa",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "corte-de-telas-y-bordado",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "cortinas",
+   "grupo": "arreglos-y-reparaciones",
+   "funciones": [
+    "app_movil",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "costura",
+   "grupo": "arreglos-y-reparaciones",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm",
+    "historial_cliente",
+    "inventario",
+    "recordatorios_propios",
+    "reportes",
+    "whatsapp"
+   ]
+  },
+  {
+   "slug": "criador-de-ganado-de-corte",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "inventario",
+    "modo_sin_conexion",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cuchilleria-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-forraje",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-manzana-y-durazno",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "curtido-de-cuero",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "curtiembre",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "decorador-de-vidrio",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "derivados-de-cafe",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "desagotes",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "diseno-de-interiores",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "dj-y-sonido",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "domotica-y-automatizacion",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "educacion-especial",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "agenda_citas",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "elaboracion-de-subproductos-de-faena",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "elaboracion-de-vinagre",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "electrodomesticos-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "app_movil",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "electronica-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "embalajes-plasticos",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "agenda_citas",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "empapelador",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "encuadernacion-y-plastificado",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "energia-solar",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "clientes_crm",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "envasado-y-empaque",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "envases-de-madera-y-toneles",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "envases-metalicos",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "equinos-y-haras",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "historial_cliente"
+   ]
+  },
+  {
+   "slug": "equipos-de-saneamiento-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "equipos-de-telecomunicacion-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "escuela-de-manejo",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm"
+   ]
+  },
+  {
+   "slug": "escuela-de-manicuria-y-barberia",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "agenda_citas"
+   ]
+  },
+  {
+   "slug": "estilista-y-asesor-de-imagen",
+   "grupo": "belleza-y-cuidado",
+   "funciones": [
+    "app_movil",
+    "catalogo_web",
+    "historial_cliente"
+   ]
+  },
+  {
+   "slug": "estructuras-metalicas",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "estructuras-para-hormigon-armadas",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "estudio-de-cine",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "agenda_citas",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "extraccion-de-arena-y-grava",
+   "grupo": "mineria-y-energia",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "extraccion-de-caliza-y-yeso",
+   "grupo": "mineria-y-energia",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "fabrica-de-pastas",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "fabricante-de-fibrocemento-y-premoldeados",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "faena-de-aves",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "filmacion",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "clientes_crm",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "fletes-y-mudanzas",
+   "grupo": "oficios",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "fonoaudiologia",
+   "grupo": "salud",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "forestacion-de-teca-y-acacia",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "fotocopiadora",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "fotografia-aerea-y-submarina",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "clientes_crm",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "fundicion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "agenda_citas",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "galvanizado",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "agenda_citas",
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "ganaderia",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "garimpo-de-piedras-preciosas",
+   "grupo": "mineria-y-energia",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "granja-marina-de-algas",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "herrador-y-casqueo",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "historial_cliente",
+    "recordatorios_propios",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "herramientas-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "agenda_citas",
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "huerta-horticultura-y-hongos",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "imprenta-de-diarios",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "clientes_crm",
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "impresion-de-seguridad",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "clientes_crm",
+    "inventario",
+    "presupuestos",
+    "reportes",
+    "whatsapp"
+   ]
+  },
+  {
+   "slug": "ingenieria",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "app_movil",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "inseminacion-y-genetica-animal",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "inspector-tecnico-y-certificador",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "instalacion-de-accesorios-para-autos",
+   "grupo": "oficios",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm",
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "instalacion-de-maquinaria-industrial",
+   "grupo": "casa-y-obra;oficios",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "instalador-de-accesorios-de-autos",
+   "grupo": "autos-y-motos",
+   "funciones": [
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "instalador-de-carteles-publicitarios",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas",
+    "clientes_crm",
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "instalador-de-cesped-sintetico-y-canchas",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "instalador-de-cubiertas-y-zinguerias",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "instalador-de-equipos-de-sonido-y-video",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "instalador-de-gesso-acartonado-drywall",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "app_movil",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "instalador-de-pararrayos",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "instalador-de-pisos-de-madera",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "instalador-de-porton-automatico",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "instalador-de-redes-y-cableado",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "instalador-de-revestimientos-de-fachada",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "app_movil",
+    "clientes_crm",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "instalador-de-senalizacion-vial",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "interprete",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "agenda_citas",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "jardin-botanico",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "clientes_crm",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "lapidacion-de-gemas",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "letreros-y-carteleria",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "limpieza",
+   "grupo": "oficios",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm"
+   ]
+  },
+  {
+   "slug": "locucion-y-doblaje",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "catalogo_web"
+   ]
+  },
+  {
+   "slug": "maestro-de-ceremonias",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "agenda_citas"
+   ]
+  },
+  {
+   "slug": "manejo-de-ganado",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "mantenimiento-de-redes-de-telecom",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas"
+   ]
+  },
+  {
+   "slug": "maquinas-agricolas-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "marmoleria-y-granito",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "agenda_citas",
+    "clientes_crm",
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "marroquineria-y-articulos-de-cuero",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "mayorista-de-bombas-y-compresores",
+   "grupo": "comercio-mayorista",
+   "funciones": [
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "mayorista-de-cacao",
+   "grupo": "comercio-mayorista",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "mayorista-de-chatarra-y-reciclables",
+   "grupo": "comercio-mayorista",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "mayorista-de-electronicos-componentes",
+   "grupo": "comercio-mayorista",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "mayorista-de-hierro-y-acero",
+   "grupo": "comercio-mayorista",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "mayorista-de-instrumental-medico",
+   "grupo": "comercio-mayorista",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "mayorista-de-madera",
+   "grupo": "comercio-mayorista",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "mayorista-de-marmol",
+   "grupo": "comercio-mayorista",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "mayorista-de-soja",
+   "grupo": "comercio-mayorista",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "mecanizado-cnc",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "medios-publicitarios",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "agenda_citas",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "modelo-publicitario",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "app_movil",
+    "catalogo_web"
+   ]
+  },
+  {
+   "slug": "montaje-de-stands-y-ferias",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "movimiento-de-suelos",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "musicos",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "agenda_citas",
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "nutricion",
+   "grupo": "salud",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "obras-portuarias-y-maritimas",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "optica-instrumental-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "orfanato-y-casa-hogar",
+   "grupo": "salud",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "historial_cliente",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "paisajismo-diseno",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "pavimentacion-y-empedrado",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "app_movil",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "peces-ornamentales-y-acuarios",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "inventario",
+    "recordatorios_propios",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "pintor-de-murales",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "pintor-de-obra-industrial",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "piscicultura",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "piscicultura-marina",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "pisos-y-ceramicos",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "app_movil",
+    "clientes_crm",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "polarizado",
+   "grupo": "autos-y-motos",
+   "funciones": [
+    "agenda_citas",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "pozos-de-agua",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "preprensa-y-cliches",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "clientes_crm",
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "procesamiento-de-pescado",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "programadora-de-tv",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "agenda_citas",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "queseria-y-lacteos",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "radio-y-television-local",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "agenda_citas",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "reacondicionamiento-de-baterias",
+   "grupo": "autos-y-motos",
+   "funciones": [
+    "app_movil",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "recapado-de-neumaticos",
+   "grupo": "autos-y-motos",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "reparacion-de-carros-de-traccion-animal",
+   "grupo": "oficios",
+   "funciones": [
+    "catalogo_web",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "reparacion-de-juguetes",
+   "grupo": "oficios",
+   "funciones": [
+    "catalogo_web"
+   ]
+  },
+  {
+   "slug": "reparacion-de-pallets-y-toneles",
+   "grupo": "oficios",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "reparador-de-juguetes",
+   "grupo": "arreglos-y-reparaciones",
+   "funciones": [
+    "catalogo_web",
+    "historial_cliente",
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "representante-de-medicamentos",
+   "grupo": "comercio-mayorista",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "reproduccion-de-medios-grabados",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "clientes_crm",
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "restauracion-de-muebles",
+   "grupo": "comida",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "revestimientos-de-piedra",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas",
+    "inventario",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "riego-y-obras-rurales",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "rotuladores-y-lapiceras",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "silvicultura-de-eucalipto-y-pino",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "taller-de-faccion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "taller-metalmecanico",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "techos",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "app_movil",
+    "clientes_crm",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "tejeduria-de-algodon",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "tejeduria-e-hilados",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "textiles-para-el-hogar",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "toldos-y-empapelados",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "app_movil",
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "torneria-mecanica",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "tramitador-de-vehiculos",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "presupuestos",
+    "reportes",
+    "whatsapp"
+   ]
+  },
+  {
+   "slug": "trefilados-de-alambre",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "inventario"
+   ]
+  },
+  {
+   "slug": "urbanizacion-de-calles",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "app_movil",
+    "presupuestos",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "venta-de-equipos-de-oficina",
+   "grupo": "ropa-y-otras-tiendas",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "venta-de-garrafas-de-gas",
+   "grupo": "tiendas-de-barrio",
+   "funciones": [
+    "app_movil",
+    "inventario",
+    "whatsapp"
+   ]
+  },
+  {
+   "slug": "vidrio-artesanal-y-espejos",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "presupuestos"
+   ]
+  },
+  {
+   "slug": "viveros-de-semillas-certificadas",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "inventario",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "yerba-y-te",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "compras_proveedores",
+    "inventario"
+   ]
+  },
+  {
+   "slug": "yeseria",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "presupuestos"
+   ]
+  }
+ ]
+}

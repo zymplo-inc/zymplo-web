@@ -14,6 +14,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { PALABRA } from './rotulos';
+import { NOMBRA_FACTURA } from './nombra-factura';
 
 const CARPETA = resolve(process.argv[2] ?? 'src/i18n');
 // Espacios, ignorables de Unicode (ancho cero, guion opcional, marcas de dirección) y el braille en blanco U+2800:
@@ -30,8 +31,6 @@ const ROTULO = new RegExp(PALABRA, 'iu');
 
 // Argentina, Estados Unidos y Portugal no tienen ruta de emisión (`src/data/alcanceHoy.ts`, D-C1751).
 const SIN_NOTA = ['es-ar.json', 'en-us.json', 'pt-pt.json'];
-// Raíces, para que entren también «faturei», «faturar» o «faturação».
-const FACTURA = /factur|fatur|invoic|nota fiscal/i;
 // Lista cerrada: textos que ya estaban en la base y que no prometen emitir. Va el valor exacto, así
 // que cambiar el texto también pone rojo. Para agregar una hay que subir a la vista el tope de abajo.
 const YA_ESTABAN: Record<string, string> = {
@@ -92,7 +91,7 @@ for (const [archivo, claves] of diccionarios) {
     if (valor === null || (typeof valor === 'string' && !valor.replace(INVISIBLES, ''))) vacios.push(`${archivo}: ${clave} está vacía`);
     if (typeof valor !== 'string') continue;
     if (ROTULO.test(valor)) rotulos.push(`${archivo}: ${clave} dice «${valor}»`);
-    if (SIN_NOTA.includes(archivo) && FACTURA.test(valor) && YA_ESTABAN[`${archivo}:${clave}`] !== valor) {
+    if (SIN_NOTA.includes(archivo) && NOMBRA_FACTURA.test(valor) && YA_ESTABAN[`${archivo}:${clave}`] !== valor) {
       promesas.push(`${archivo}: ${clave} nombra factura donde no se emite: «${valor}»`);
     }
   }

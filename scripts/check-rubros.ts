@@ -3,8 +3,8 @@
  *
  * La web nueva lleva el directorio de rubros dentro de la carga de React de cada portada (`"rubros":{"familias":[{"id":…,"n":…,"caso":…,"b":…}]}`).
  * Este candado lee ESA carga, en el HTML que se publica, y exige que:
- *   1. cada portada (español en la raíz, `/pt/` y `/en/`, y la de un país de cada idioma: `br`, `us`, `py`) traiga exactamente los 267 rubros
- *      de `scripts/rubros-267.json` (los ids de `lote-267.csv` del paquete al 100): ninguno de menos, ninguno de más, ninguno repetido;
+ *   1. cada portada (español en la raíz, `/pt/` y `/en/`, y la de un país de cada idioma: `br`, `us`, `py`) traiga exactamente los rubros
+ *      que se pueden usar hoy (`rubros-usables.ts`): ninguno de menos, ninguno de más, ninguno repetido;
  *   2. cada rubro conserve su caso (`oficio`, `comercio`, `reparto`, `equipo`, `llamadas`…), que decide qué herramienta le arma la caja;
  *   3. cada rubro tenga su nombre en ese idioma (no vacío, hasta 28 letras) y su fila de búsqueda (`b`) con palabras.
  * El buscador y el reconocedor de la caja (que cada uno de los 267 se encuentre por su nombre y por sus alias, en los tres idiomas) los controla
@@ -14,7 +14,9 @@
  * Además sigue los enlaces, en cada idioma y en cada portada de país (`portales-rubros.ts`):
  *   4. cada rubro del directorio lleva a SU página en `dist/`: la dirección que la web arma con `"pagina"` de la carga (ni la portada ni un
  *      404), en el idioma de la portada, y no hay páginas de rubro de más;
- *   5. la cifra que se ve en la primera pantalla («+N rubros») es la cantidad de rubros menos las sugerencias que están a la vista.
+ *   5. la cifra que se ve en la primera pantalla es la cantidad de rubros del directorio, con la fecha de la medición, y las sugerencias
+ *      a la vista son rubros de esa lista. Un rubro nuevo tiene su página sólo en el dominio principal, y la portada de un país lleva
+ *      el guion que manda ahí su enlace.
  *
  *   6. a quien está en un país sin ruta de nota (`PAISES_SIN_RUTA_DE_NOTA`) ninguna página de rubro le nombra facturas, ni con el
  *      contenido de la página ni con el que se pone para su país; y en el dominio principal quien vosea no lee de tú;
@@ -34,6 +36,8 @@ import { join } from 'node:path';
 import { PORTALES, RAICES, carpetaDeRubro } from './portales-rubros';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
 import { GRUPO_DE_COMERCIO, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
+import { CATALOGO, FRASE, NUEVOS, TOTAL, USABLES } from './rubros-usables';
+import { NOMBRA_FACTURA } from './nombra-factura';
 
 // Un archivo que no está, que es una carpeta o que el disco no deja leer sale con el mensaje del control, no con la traza de Node.
 process.on('uncaughtException', (e: NodeJS.ErrnoException) => {
@@ -62,11 +66,13 @@ const RUBRO = /\\"id\\":\\"([a-z0-9-]+)\\",\\"n\\":\\"((?:(?!\\").)*?)\\",\\"cas
 
 const problemas: string[] = [];
 const resumen: string[] = [];
-const idsEsperados = ESPERADO.rubros.map((r) => r.id);
-if (ESPERADO.rubros.length !== ESPERADO.filas || new Set(idsEsperados).size !== ESPERADO.filas || ESPERADO.filas !== 267) {
-  problemas.push(`scripts/rubros-267.json no trae 267 ids distintos (filas ${ESPERADO.filas}, trae ${ESPERADO.rubros.length}, distintos ${new Set(idsEsperados).size})`);
+if (ESPERADO.rubros.length !== ESPERADO.filas || new Set(ESPERADO.rubros.map((r) => r.id)).size !== ESPERADO.filas || ESPERADO.filas !== 267) {
+  problemas.push(`scripts/rubros-267.json no trae 267 ids distintos (filas ${ESPERADO.filas}, trae ${ESPERADO.rubros.length}, distintos ${new Set(ESPERADO.rubros.map((r) => r.id)).size})`);
 }
-const casoEsperado = new Map(ESPERADO.rubros.map((r) => [r.id, r.caso]));
+const idsEsperados = [...USABLES];
+const casoEsperado = new Map([...ESPERADO.rubros.map((r) => [r.id, r.caso] as const), ...NUEVOS.map((id) => [id, CATALOGO.rubros[id].caso] as const)].filter(([id]) => USABLES.has(id)));
+const esNuevo = new Set(NUEVOS);
+const comercios = RUBROS_DE_COMERCIO.filter((id) => USABLES.has(id));
 
 const porIdioma: Record<string, number> = {};
 for (const pagina of PAGINAS) {
@@ -98,11 +104,11 @@ for (const pagina of PAGINAS) {
   const de_mas = [...ids].filter((i) => !casoEsperado.has(i));
   const repetidos = lista.length - ids.size;
   if (faltan.length) problemas.push(`${pagina.nombre}: faltan ${faltan.length} rubros (${faltan.slice(0, 6).join(', ')}${faltan.length > 6 ? '…' : ''})`);
-  if (de_mas.length) problemas.push(`${pagina.nombre}: sobran ${de_mas.length} rubros que no están en el CSV (${de_mas.slice(0, 6).join(', ')})`);
+  if (de_mas.length) problemas.push(`${pagina.nombre}: sobran ${de_mas.length} rubros que no están en la medición (${de_mas.slice(0, 6).join(', ')})`);
   if (repetidos) problemas.push(`${pagina.nombre}: ${repetidos} rubros repetidos`);
   for (const h of lista) {
     const caso = casoEsperado.get(h.id);
-    if (caso && h.caso !== caso) problemas.push(`${pagina.nombre}: «${h.id}» está como ${h.caso} y el CSV dice ${caso}`);
+    if (caso && h.caso !== caso) problemas.push(`${pagina.nombre}: «${h.id}» está como ${h.caso} y se esperaba ${caso}`);
     // El nombre puede llevar una marca de país ({{segun:…}}) que el navegador resuelve al abrir: ahí no se mide el largo, sólo que no esté vacío.
     const nombre = h.n.replace(/\\u([0-9a-f]{4})/gi, (_, x) => String.fromCharCode(parseInt(x, 16)));
     if (!nombre.trim()) problemas.push(`${pagina.nombre}: «${h.id}» no tiene nombre`);
@@ -115,7 +121,6 @@ for (const pagina of PAGINAS) {
 
 // 4 y 5 · Cada rubro lleva a su página, y la cifra que se ve es la de los rubros.
 const PAGINA_DE_LA_CARGA = /\\"pagina\\":\\"(\/[a-z-]+\/)\\"/;
-const CIFRA = /\+(\d+)(?:<!-- -->)? (?:rubros|ramos|trades)\b/g;
 const LANG: Record<string, RegExp> = { es: /<html lang="es(?:-[A-Z]{2})?"/, pt: /<html lang="pt(?:-[A-Z]{2})?"/, en: /<html lang="en(?:-[A-Z]{2})?"/ };
 let seguidos = 0;
 let llegan = 0;
@@ -156,7 +161,7 @@ for (const p of SEGUIDAS) {
   const html = readFileSync(ruta, 'utf8');
   const ids = new Set([...html.matchAll(RUBRO)].map((m) => m[1]));
   const faltan = idsEsperados.filter((i) => !ids.has(i));
-  if (ids.size !== enOrden.size || faltan.length) problemas.push(`${p.portada}: el directorio trae ${ids.size} rubros y faltan ${faltan.length} del CSV`);
+  if (ids.size !== enOrden.size || faltan.length) problemas.push(`${p.portada}: el directorio trae ${ids.size} rubros y faltan ${faltan.length} de la medición`);
   const base = html.match(PAGINA_DE_LA_CARGA)?.[1];
   if (!base) {
     problemas.push(`${p.portada}: la carga no dice dónde están las páginas de los rubros`);
@@ -168,18 +173,22 @@ for (const p of SEGUIDAS) {
     // La dirección que arma la web al tocar, vista desde la raíz del dominio de esa portada.
     const enlace = id === romper ? '/' : `/${p.prefijo}${base.slice(1)}${id}/`;
     if (redirigida(enlace) || (p.anfitrion && redirigida(`/${p.anfitrion}${enlace}`))) sinEnlace.push(`${id} → ${enlace} (lo redirige _redirects)`);
-    const archivo = join(DIST, p.anfitrion, enlace.slice(1), 'index.html');
+    // Un rubro nuevo no tiene página por país: el guion de la portada lleva su enlace a la del dominio principal.
+    const destino = esNuevo.has(id) && p.anfitrion ? { ...p, anfitrion: '', prefijo: p.idioma === 'es' ? ('' as const) : (`${p.idioma}/` as const) } : p;
+    if (destino !== p && !html.includes('data-rubros-nuevos')) sinEnlace.push(`${id} (la portada no lleva el guion de los rubros nuevos)`);
+    const archivo = join(DIST, destino.anfitrion, destino === p ? enlace.slice(1) : `${destino.prefijo}rubros/${id}/`, 'index.html');
     const pagina = enlace !== '/' && existsSync(archivo) ? readFileSync(archivo, 'utf8') : '';
-    if (archivo === join(DIST, carpetaDeRubro(p, id), 'index.html') && pagina.includes(`data-rubro="${id}"`) && LANG[p.idioma].test(pagina)) llegan++;
+    if (archivo === join(DIST, carpetaDeRubro(destino, id), 'index.html') && pagina.includes(`data-rubro="${id}"`) && LANG[p.idioma].test(pagina)) llegan++;
     else sinEnlace.push(`${id} → ${enlace}`);
   }
   if (sinEnlace.length) problemas.push(`${p.portada}: ${sinEnlace.length} rubros no llegan a su página (${sinEnlace.slice(0, 4).join(', ')})`);
   const carpeta = join(DIST, p.anfitrion, p.prefijo, 'rubros');
-  const escritas = existsSync(carpeta) ? readdirSync(carpeta).length : 0;
-  if (escritas !== ids.size) problemas.push(`${p.portada}: hay ${escritas} páginas de rubro y ${ids.size} rubros en el directorio`);
-  // La cifra visible: «+N rubros» más las sugerencias a la vista son todos los rubros.
+  const escritas = existsSync(carpeta) ? readdirSync(carpeta).filter((x) => USABLES.has(x)).length : 0;
+  const propias = [...ids].filter((id) => !(p.anfitrion && esNuevo.has(id))).length;
+  if (escritas !== propias) problemas.push(`${p.portada}: hay ${escritas} páginas de rubro y ${propias} rubros con página propia`);
+  // La cifra visible es la de los rubros del directorio.
   const visibles = html.replace(/<script\b[\s\S]*?<\/script>/g, '');
-  const sugeridas = visibles.match(/<ul\b[^>]*data-portada-ejemplos[\s\S]*?<\/ul>/)?.[0].match(/data-actividad="/g)?.length ?? 0;
+  const sugeridas = [...(visibles.match(/<ul\b[^>]*data-portada-ejemplos[\s\S]*?<\/ul>/)?.[0].matchAll(/data-actividad="([a-z0-9-]+)"/g) ?? [])].map((m) => m[1]);
   // El enlace dibujado: el que ya está en el HTML y el que arma el guion al abrir el directorio o buscar.
   for (const m of visibles.matchAll(/<a\b[^>]*\sdata-actividad="([a-z0-9-]+)"[^>]*>/g)) {
     const href = m[0].match(/\shref="([^"]*)"/)?.[1] ?? '';
@@ -189,9 +198,9 @@ for (const p of SEGUIDAS) {
   const compilados = [...html.matchAll(/<script\b[^>]*\ssrc="\/([^"]+\.js)"/g)].flatMap((m) => enlacesCompilados(p.anfitrion, m[1]));
   if (compilados.length < 2) problemas.push(`${p.portada}: no se pudo medir el enlace que dibuja el guion (${compilados.length} filas halladas, se esperan 2 o más)`);
   else for (const h of compilados) if (!DIBUJADO.test(h)) problemas.push(`${p.portada}: el guion dibuja una fila con href:${h.slice(0, 40)}, que no es la página del rubro`);
-  const dichas = [...visibles.matchAll(CIFRA)].map((m) => Number(m[1]));
-  if (!sugeridas || !dichas.length) problemas.push(`${p.portada}: no se pudo medir la cifra (${dichas.length} cifras, ${sugeridas} sugerencias)`);
-  else if (dichas.some((n) => n + sugeridas !== ids.size)) problemas.push(`${p.portada}: dice +${dichas.join(', +')} con ${sugeridas} a la vista y el directorio tiene ${ids.size}`);
+  if (!sugeridas.length) problemas.push(`${p.portada}: no se pudo medir la cifra (sin sugerencias)`);
+  else if (sugeridas.some((id) => !ids.has(id))) problemas.push(`${p.portada}: sugiere rubros que no están en el directorio (${sugeridas.filter((id) => !ids.has(id)).join(', ')})`);
+  else if (ids.size !== TOTAL || !visibles.includes(FRASE[p.idioma])) problemas.push(`${p.portada}: no dice «${FRASE[p.idioma]}» o el directorio tiene ${ids.size}`);
   else cifras++;
 }
 
@@ -211,8 +220,8 @@ function comerciosMalAgrupados(texto: string, q: string): { fuera: string[]; rep
   const veces = new Map<string, number>();
   for (const m of texto.matchAll(rubro)) veces.set(m[1], (veces.get(m[1]) ?? 0) + 1);
   return {
-    fuera: RUBROS_DE_COMERCIO.filter((id) => !delGrupo.has(id)),
-    repetidos: RUBROS_DE_COMERCIO.filter((id) => (veces.get(id) ?? 0) > 1),
+    fuera: comercios.filter((id) => !delGrupo.has(id)),
+    repetidos: comercios.filter((id) => (veces.get(id) ?? 0) > 1),
   };
 }
 const comillaDe = (texto: string) => ['\\"', '"'].find((q) => texto.includes(`${q}familias${q}:[{`));
@@ -289,7 +298,7 @@ for (const p of PORTALES) {
     problemas.push(`${p.portada}: no se pudo leer el nombre del grupo «${GRUPO_DE_COMERCIO}» en el directorio`);
     continue;
   }
-  for (const id of RUBROS_DE_COMERCIO) {
+  for (const id of comercios) {
     const ruta = paginaDe(id);
     if (!existsSync(join(DIST, ruta))) {
       problemas.push(`${ruta}: no existe en dist/ (se esperaba el grupo «${esperado}»)`);
@@ -304,7 +313,7 @@ for (const p of PORTALES) {
   }
 }
 if (malNombradas.length) problemas.push(`${malNombradas.length} páginas de rubro de comercio con otro grupo`, ...malNombradas);
-resumen.push(`páginas de rubro de comercio que nombran su grupo: ${deComercio} de ${PORTALES.length * RUBROS_DE_COMERCIO.length}`);
+resumen.push(`páginas de rubro de comercio que nombran su grupo: ${deComercio} de ${PORTALES.length * comercios.length}`);
 
 // Toda portada con directorio tiene que estar en la lista que se sigue.
 const enLista = new Set(SEGUIDAS.map((p) => p.portada));
@@ -317,7 +326,6 @@ const buscar = (dir: string, nivel: number): string[] =>
 for (const sinSeguir of buscar('', 0).filter((r) => !enLista.has(r))) problemas.push(`${sinSeguir}: lleva el directorio y sus enlaces no se siguen`);
 
 // 6 y 8 · Lo que lee cada país en las páginas de rubro.
-const FACTURAR = /factur|fatur|invoic|nota fiscal/i;
 const DE_TU = /(?<![\p{L}])(Abre|Cuéntanos|Puedes|Hablas|Sacas|Vendes|Compras y|Elige|Mira|Revisa|Conoce|Consulta tus)(?![\p{L}])/u;
 const VOSEAN = ['ar', 'py', 'uy'];
 const CAJA_VIEJA = [
@@ -337,7 +345,7 @@ for (const p of PORTALES) {
   const carpeta = join(DIST, p.anfitrion, p.prefijo, 'rubros');
   for (const id of existsSync(carpeta) ? readdirSync(carpeta) : []) {
     const archivo = join(carpeta, id, 'index.html');
-    if (!existsSync(archivo)) continue;
+    if (!USABLES.has(id) || !existsSync(archivo)) continue;
     const html = readFileSync(archivo, 'utf8');
     const donde = carpetaDeRubro(p, id);
     revisadas++;
@@ -355,7 +363,7 @@ for (const p of PORTALES) {
     for (const pais of PAISES_SIN_RUTA_DE_NOTA) {
       // Portugal no tiene contexto propio en la web nueva: lee el neutro, como su portada.
       if (pais === 'pt') continue;
-      if (FACTURAR.test(lee(pais).todo)) anotar(`le nombra facturas a quien está en ${pais}`, donde);
+      if (NOMBRA_FACTURA.test(lee(pais).todo)) anotar(`le nombra facturas a quien está en ${pais}`, donde);
     }
     if (p.pais === 'otro' && p.idioma === 'es') for (const pais of VOSEAN) if (DE_TU.test(lee(pais).cuerpo)) anotar(`le habla de tú a quien está en ${pais}`, donde);
   }
@@ -364,12 +372,12 @@ if (!revisadas) problemas.push('no se revisó ninguna página de rubro');
 for (const [que, donde] of fallas) problemas.push(`${donde.length} páginas: ${que} (${donde.slice(0, 3).join(', ')})`);
 
 if (problemas.length) {
-  console.error('❌ check-rubros: los rubros publicados no son los del CSV, no llegan a su página o la cifra no es la suya');
+  console.error('❌ check-rubros: los rubros publicados no son los de la medición, no llegan a su página o la cifra no es la suya');
   for (const p of problemas.slice(0, 40)) console.error(`   - ${p}`);
   if (problemas.length > 40) console.error(`   … y ${problemas.length - 40} más`);
   process.exit(1);
 }
 console.log(`✅ check-rubros: ${llegan} de ${seguidos} enlaces llegan a su página (${SEGUIDAS.length} portadas) · cifra igual al directorio en ${cifras} de ${SEGUIDAS.length}`);
 console.log(`✅ check-rubros: ${revisadas} páginas de rubro sin facturas para ${PAISES_SIN_RUTA_DE_NOTA.filter((x) => x !== 'pt').join(' ni ')}, con voseo donde se vosea y sin líneas de la caja vieja`);
-console.log(`✅ check-rubros: 267 rubros en cada portada (${PAGINAS.length} páginas · es ${porIdioma.es} · pt ${porIdioma.pt} · en ${porIdioma.en}), ids iguales a lote-267.csv, casos iguales, nombres de hasta ${LARGO_MAXIMO} letras`);
+console.log(`✅ check-rubros: ${TOTAL} rubros en cada portada (${PAGINAS.length} páginas · es ${porIdioma.es} · pt ${porIdioma.pt} · en ${porIdioma.en}), ids iguales a la medición, casos iguales, nombres de hasta ${LARGO_MAXIMO} letras`);
 for (const r of resumen) console.log(`   ${r}`);

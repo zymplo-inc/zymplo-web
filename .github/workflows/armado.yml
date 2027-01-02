@@ -1,0 +1,27 @@
+name: Armado de la web · el número de rubros sale de la medición
+
+# Arma la web como se publica (el armado corre todos sus candados) y prueba que el del número de rubros sabe fallar.
+on:
+  pull_request:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: armado-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  armar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run test:numero-de-rubros
