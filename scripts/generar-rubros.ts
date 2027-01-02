@@ -19,6 +19,7 @@ import { PORTALES, carpetaDeRubro, type Idioma, type Portal } from './portales-r
 import { GUION_DEL_ANFITRION } from './web-nueva-anfitrion';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
 import { RUBRO_DE_REFERENCIA, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
+import { CATALOGO, NUEVOS, USABLES, nombreDe } from './rubros-usables';
 
 const DIST = join(process.cwd(), 'dist');
 /** Cloudflare Pages no publica más archivos que éstos por sitio. */
@@ -47,6 +48,22 @@ for (const porPais of Object.values(datos)) {
     for (const id of RUBROS_DE_COMERCIO) (lugar.rubros.find((r) => r.id === id) ?? fallar(`${pais}: no está «${id}»`)).familia = grupo;
   }
 }
+// Sólo tienen página los rubros que se pueden usar hoy (`rubros-usables.ts`). Los nuevos suman su fila; los publicados que hoy no
+// funcionan se quedan en la lista para escribir, en su dirección, una redirección a la lista de rubros.
+for (const [idioma, porPais] of Object.entries(datos) as [Idioma, Record<string, Lugar>][]) {
+  for (const [pais, lugar] of Object.entries(porPais)) {
+    for (const id of NUEVOS) {
+      const nuevo = CATALOGO.rubros[id];
+      lugar.rubros.push({ id, n: nombreDe(id, idioma, pais), caso: nuevo.caso, familia: CATALOGO.familias[nuevo.familia].nombre[idioma] });
+    }
+  }
+}
+const esNuevo = new Set(NUEVOS);
+const IR_A_LA_LISTA: Record<Idioma, { titulo: string; enlace: string }> = {
+  es: { titulo: 'Rubros · Zymplo', enlace: 'Ver los rubros' },
+  pt: { titulo: 'Ramos · Zymplo', enlace: 'Ver os ramos' },
+  en: { titulo: 'Trades · Zymplo', enlace: 'See the trades' },
+};
 const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const unica = (html: string, re: RegExp, que: string, de: string) => html.match(re)?.[0] ?? fallar(`${de}: no encuentro ${que}`);
 
@@ -190,6 +207,7 @@ function contenidoDe(p: Portal, lugar: Lugar, id: string, marca: string) {
 
 const paginas = new Map<string, number>();
 const delMapa: string[] = [];
+let redirecciones = 0;
 
 for (const p of PORTALES) {
   const porPais = datos[p.idioma] ?? fallar(`rubros.json no trae ${p.idioma}`);
@@ -198,6 +216,11 @@ for (const p of PORTALES) {
   const hoja = hojaDe(p.anfitrion, estilos);
   const otrosPaises = (p.pais === 'otro' ? Object.keys(porPais) : (PAISES_SIN_RUTA_DE_NOTA as readonly string[]).filter((x) => x in porPais)).filter((x) => x !== p.pais);
   for (const r of lugar.rubros) {
+    if (esNuevo.has(r.id) && p.anfitrion) continue;
+    if (!USABLES.has(r.id)) {
+      escribirRedireccion(p, r.id, lang);
+      continue;
+    }
     const base = contenidoDe(p, lugar, r.id, marca);
     // Una <template> por contenido distinto, con los países que lo leen.
     const variantes = new Map<string, { paises: string[]; v: typeof base }>();
@@ -240,6 +263,22 @@ for (const p of PORTALES) {
   }
 }
 
+/** La dirección de un rubro que hoy no funciona: no se indexa, no promete nada y lleva a la lista. */
+function escribirRedireccion(p: Portal, id: string, lang: string) {
+  const lista = `/${p.prefijo}#rubros`;
+  const t = IR_A_LA_LISTA[p.idioma];
+  const destino = join(DIST, carpetaDeRubro(p, id), 'index.html');
+  if (existsSync(destino)) fallar(`ya existe ${carpetaDeRubro(p, id)}/index.html`);
+  mkdirSync(dirname(destino), { recursive: true });
+  writeFileSync(
+    destino,
+    `<!DOCTYPE html><html lang="${esc(lang)}"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>` +
+      `<meta name="robots" content="noindex, follow"/><meta http-equiv="refresh" content="0; url=${lista}"/><title>${t.titulo}</title></head>` +
+      `<body data-rubro-fuera="${id}"><a href="${lista}">${t.enlace}</a><script>location.replace(${JSON.stringify(lista)})</script></body></html>`,
+  );
+  redirecciones++;
+}
+
 // El mapa del sitio suma las del dominio principal.
 const mapa = join(DIST, 'sitemap.xml');
 const xml = readFileSync(mapa, 'utf8');
@@ -251,4 +290,4 @@ const archivos = contar(DIST);
 if (archivos > TOPE_DE_ARCHIVOS) fallar(`dist/ tiene ${archivos} archivos y el tope es ${TOPE_DE_ARCHIVOS}`);
 
 const total = [...paginas.values()].reduce((a, b) => a + b, 0);
-console.log(`generar-rubros: ${total} páginas de rubro en ${paginas.size} portadas · ${delMapa.length} en el mapa · dist/ con ${archivos} archivos (tope ${TOPE_DE_ARCHIVOS})`);
+console.log(`generar-rubros: ${total} páginas de rubro en ${paginas.size} portadas · ${delMapa.length} en el mapa · ${redirecciones} direcciones que llevan a la lista · dist/ con ${archivos} archivos (tope ${TOPE_DE_ARCHIVOS})`);

@@ -1,0 +1,840 @@
+{
+ "medido": "2027-01-02T01:49:51Z",
+ "rama": "main",
+ "sha": "d63d1f0dee8c68d4c48b11a707f86ac5d9232132",
+ "total": 105,
+ "rubros": [
+  {
+   "slug": "actor-y-actriz",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "administracion-de-servicios-de-salud",
+   "grupo": "salud",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "administradora-de-consorcios-de-compra",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "clientes_crm",
+    "reportes",
+    "whatsapp"
+   ]
+  },
+  {
+   "slug": "afinador-de-pianos",
+   "grupo": "arreglos-y-reparaciones",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm",
+    "historial_cliente",
+    "recordatorios_propios"
+   ]
+  },
+  {
+   "slug": "agencia-de-empleo-domestico",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "agricultura",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "agronomo-y-zootecnista",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "ajustador-de-siniestros",
+   "grupo": "finanzas-y-seguros",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "alquiler-de-embarcaciones-recreativas",
+   "grupo": "alquileres",
+   "funciones": [
+    "agenda_citas"
+   ]
+  },
+  {
+   "slug": "apicultura",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "arbitro-y-entrenador-deportivo",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "agenda_citas",
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "asesor-de-inversiones",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "clientes_crm",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "asistencia-social-y-ong",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "clientes_crm",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "caficultura",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "camara-empresarial",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "clientes_crm"
+   ]
+  },
+  {
+   "slug": "camaras-frigorificas-y-climatizacion-comercial",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "camaronicultura",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cana-de-azucar",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "capitalizacion-y-sorteos",
+   "grupo": "finanzas-y-seguros",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "casino-y-apuestas",
+   "grupo": "tiendas-de-barrio",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "centro-de-dia-y-orientacion-social",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "ciberseguridad",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "club-cultural-y-comunitario",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "clientes_crm"
+   ]
+  },
+  {
+   "slug": "club-de-inversion",
+   "grupo": "finanzas-y-seguros",
+   "funciones": [
+    "clientes_crm",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "companias-de-securitizacion",
+   "grupo": "finanzas-y-seguros",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "compostaje",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "consultoria-ambiental",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "corredora-de-seguros-de-salud",
+   "grupo": "finanzas-y-seguros",
+   "funciones": [
+    "clientes_crm"
+   ]
+  },
+  {
+   "slug": "criador-de-ganado-lechero",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "recordatorios_propios",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "criador-de-pavos-y-codornices",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "recordatorios_propios",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cuidado-de-ninos",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "cultivo-de-acai",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-anacardo",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-arroz",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-banana",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-cebada-y-avena",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-cebolla-y-ajo",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "recordatorios_propios",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-citricos",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-durazno",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-frijol",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-maiz",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-mani-y-girasol",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-melon-y-sandia",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "recordatorios_propios",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-palma-aceitera",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-papa",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-pimienta-y-especias-permanentes",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "modo_sin_conexion",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-raices-y-tuberculos",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-soja",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-tabaco",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-te",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-tomate-industrial",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cultivo-de-trigo",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "cunicultura-y-caracoles",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "recordatorios_propios",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "distribuidora-de-peliculas",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "educacion-de-adultos-y-distancia",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "entrenamiento-de-conductores-profesionales",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "equinos-y-haras",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "historial_cliente"
+   ]
+  },
+  {
+   "slug": "equipos-de-refrigeracion-fabricacion",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "escritor",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "escuela-de-manejo",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm"
+   ]
+  },
+  {
+   "slug": "escuela-de-manicuria-y-barberia",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "agenda_citas"
+   ]
+  },
+  {
+   "slug": "extraccion-de-cuarzo",
+   "grupo": "mineria-y-energia",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "extractivismo-vegetal",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "fondo-inmobiliario",
+   "grupo": "finanzas-y-seguros",
+   "funciones": [
+    "clientes_crm",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "fonoaudiologia",
+   "grupo": "salud",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "fotografia-con-drones",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "guarderia",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "app_movil",
+    "historial_cliente"
+   ]
+  },
+  {
+   "slug": "herrador-y-casqueo",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "historial_cliente",
+    "recordatorios_propios",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "hipodromo-y-carreras",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "instalacion-de-maquinaria-industrial",
+   "grupo": "casa-y-obra;oficios",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "instalador-de-antenas-de-tv",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "interprete",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "agenda_citas",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "investigador-social",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "limpieza",
+   "grupo": "oficios",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm"
+   ]
+  },
+  {
+   "slug": "lombricultura",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "recordatorios_propios",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "maestro-de-ceremonias",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "agenda_citas"
+   ]
+  },
+  {
+   "slug": "mantenimiento-de-redes-de-telecom",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "agenda_citas"
+   ]
+  },
+  {
+   "slug": "medicion-de-consumos",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "app_movil",
+    "facturacion_fiscal",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "medidor-de-consumo-y-lectorista",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "app_movil",
+    "facturacion_fiscal"
+   ]
+  },
+  {
+   "slug": "mineria-de-minerales-fertilizantes",
+   "grupo": "mineria-y-energia",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "musicos",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "agenda_citas",
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "nutricion-enteral",
+   "grupo": "salud",
+   "funciones": [
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "perito-y-tasador",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "piloto-y-jockey-profesional",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "porcicultura",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "porteria-y-conserjeria",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "postproduccion-y-subtitulado",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "prevision-complementaria",
+   "grupo": "finanzas-y-seguros",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "productor-de-propoleo-y-cera",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "programadora-de-tv",
+   "grupo": "eventos-y-arte",
+   "funciones": [
+    "agenda_citas",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "propiedad-intelectual",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "ranas-y-yacares",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "recoleccion-de-latex",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "recolector-de-crustaceos",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "representante-de-deportistas",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "representante-de-medicamentos",
+   "grupo": "comercio-mayorista",
+   "funciones": [
+    "agenda_citas",
+    "app_movil",
+    "clientes_crm",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "sericicultura",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "servicio-de-streaming",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "tambo-lecheria",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil",
+    "historial_cliente",
+    "recordatorios_propios",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "telefonia-fija-y-movil",
+   "grupo": "profesionales-y-servicios",
+   "funciones": [
+    "app_movil"
+   ]
+  },
+  {
+   "slug": "tendido-de-redes-de-telecomunicaciones",
+   "grupo": "casa-y-obra",
+   "funciones": [
+    "app_movil",
+    "reportes"
+   ]
+  },
+  {
+   "slug": "tratamiento-termico-y-revestimiento-de-metales",
+   "grupo": "fabricacion-y-talleres",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "trituradora-de-basalto",
+   "grupo": "mineria-y-energia",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "universidad",
+   "grupo": "clases-y-cuidados",
+   "funciones": [
+    "reportes"
+   ]
+  },
+  {
+   "slug": "yerbales",
+   "grupo": "campo-y-animales",
+   "funciones": [
+    "app_movil"
+   ]
+  }
+ ]
+}
