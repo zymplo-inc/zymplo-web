@@ -1,5 +1,5 @@
 #!/bin/bash
-# Prueba de rotura de check-numero-de-rubros: rompe dist/ (ya armado con `npm run build`) de cuatro maneras y exige que el control
+# Prueba de rotura de check-numero-de-rubros: rompe dist/ (ya armado con `npm run build`) de varias maneras y exige que el control
 # falle en cada una; al final, con dist/ como estaba, que pase. Deja los archivos como los encontró.
 set -u
 cd "$(dirname "$0")/.."
@@ -15,6 +15,21 @@ P=dist/en/zymplo/index.html
 cp "$P" /tmp/rotura.bak && rm "$P" && sed 's|</body>|<p>+262 trades</p></body>|' /tmp/rotura.bak > "$P"
 esperar_rojo "número de rubros escrito a mano"
 mv /tmp/rotura.bak "$P"
+
+# 1b · cada forma de nombrar un rubro, en los tres idiomas, en HTML y en los .md publicados
+for F in dist/en/zymplo/index.html dist/AGENTS.md; do
+  cp "$F" /tmp/rotura.bak
+  for forma in "262 rubros" "262 ramos" "262 trades" "262 oficios" "262 ofícios" \
+    "262 actividades" "262 atividades" "262 activities" \
+    "262 types of work" "262 kinds of work" "262 types of business" "262 types of businesses" \
+    "262 profesiones" "262 profissões" "262 professions" "262 ocupaciones" "262 ocupações" "262 occupations" \
+    "262 tipos de trabajo" "262 tipos de trabalho" "262 tipos de negocio" "262 tipos de negócio" \
+    "+262 actividades" "<strong>262</strong> atividades" "**262** activities" "1.262 professions"; do
+    rm "$F" && cp /tmp/rotura.bak "$F" && printf '\n<p>%s</p>\n' "$forma" >> "$F"
+    esperar_rojo "«$forma» en $F"
+  done
+  rm "$F" && mv /tmp/rotura.bak "$F"
+done
 
 # 2 · la página de un rubro que no está en la medición
 mkdir -p dist/rubros/rubro-inventado
