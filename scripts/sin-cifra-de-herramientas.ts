@@ -3,6 +3,7 @@
  * se redacta sin la cifra sobre lo armado (lo aplica `poner-rubros-usables.ts`, que ya renombra los trozos que cambian).
  * Si una exportación nueva trae otra frase con cifra, la frena `check-paises-y-herramientas.ts`.
  */
+// Las tres frases de «reúne» van además en una fila de React que lleva su largo en bytes delante: tienen que medir lo mismo que antes.
 const FRASES: [RegExp, string][] = [
   [/Reúne cinco herramientas/g, 'Reúne estas herramientas'],
   [/Cinco herramientas para /g, 'Herramientas para '],
@@ -12,7 +13,7 @@ const FRASES: [RegExp, string][] = [
   [/Cinco ferramentas para /g, 'Ferramentas para '],
   [/Cinco ferramentas\. Uma conversa/g, 'Várias ferramentas. Uma conversa'],
   [/Cinco ferramentas\./g, 'As ferramentas.'],
-  [/brings together five tools/g, 'brings together these tools'],
+  [/brings together five tools/g, 'brings together your tools'],
   [/Five tools for /g, 'Tools for '],
   [/Five tools\. One chat/g, 'Several tools. One chat'],
   [/Five tools\./g, 'The tools.'],

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { cifrasEn, type Clase } from './cifras-escritas';
+import { sinCifraDeHerramientas } from './sin-cifra-de-herramientas';
 
 const ROJO: Record<Clase, string[]> = {
   rubros: [
@@ -54,4 +55,13 @@ test('los textos legítimos pasan', () => {
 // Se escriben igual que una cifra de alcance: el control las frena.
 test('lo que no se puede distinguir de una cifra de rubros se frena', () => {
   for (const t of ['466 ocupações', '12 tipos de trabajo', '2 ocupaciones', '<span>2</span> <strong>Trades</strong>']) assert.equal(cifrasEn(t, 'rubros').length, 1, t);
+});
+
+// React lee estas respuestas por su largo en bytes: si cambia, la portada se corta al cargar (error 412).
+test('las frases de preguntas frecuentes se redactan sin cifra y sin cambiar de largo', () => {
+  for (const frase of ['Reúne cinco herramientas', 'Ele reúne cinco ferramentas', 'It brings together five tools']) {
+    const nueva = sinCifraDeHerramientas(frase);
+    assert.deepEqual(cifrasEn(nueva, 'herramientas'), []);
+    assert.equal(Buffer.byteLength(nueva), Buffer.byteLength(frase), nueva);
+  }
 });
