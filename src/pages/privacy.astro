@@ -1,4 +1,6 @@
 ---
 // Redirect /privacy → /legal/privacy/ (LGPD standard top-level URL)
-return Astro.redirect('/legal/privacy/', 308);
+import { REDIRECTS_DE_PAGINA } from '../data/redirecciones-fijas';
+
+return Astro.redirect(REDIRECTS_DE_PAGINA['/privacy/'], 308);
 ---

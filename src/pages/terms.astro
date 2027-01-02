@@ -1,4 +1,6 @@
 ---
 // Redirect /terms → /legal/terms/ (LGPD standard top-level URL)
-return Astro.redirect('/legal/terms/', 308);
+import { REDIRECTS_DE_PAGINA } from '../data/redirecciones-fijas';
+
+return Astro.redirect(REDIRECTS_DE_PAGINA['/terms/'], 308);
 ---

@@ -429,6 +429,21 @@
 /app/cobranzas/ / 301
 /app/gastos / 301
 /app/gastos/ / 301
+# Direcciones fijas (src/data/redirecciones-fijas.ts).
+/legal/delete-request /legal/delete-account/ 301
+/legal/delete-request/ /legal/delete-account/ 301
+/privacy/delete /legal/delete-account/ 301
+/privacy/delete/ /legal/delete-account/ 301
+/support /legal/support/ 301
+/support/ /legal/support/ 301
+/soporte /legal/support/ 301
+/soporte/ /legal/support/ 301
+/suporte /pt/legal/support/ 301
+/suporte/ /pt/legal/support/ 301
+/privacy /legal/privacy/ 301
+/privacy/ /legal/privacy/ 301
+/terms /legal/terms/ 301
+/terms/ /legal/terms/ 301
 # Material interno que no se publica → inicio, 301.
 /social / 301
 /social/* / 301
