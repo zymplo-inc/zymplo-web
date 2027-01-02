@@ -37,6 +37,7 @@ import { PORTALES, RAICES, carpetaDeRubro } from './portales-rubros';
 import { PAISES_SIN_RUTA_DE_NOTA } from '../src/data/alcanceHoy';
 import { GRUPO_DE_COMERCIO, RUBROS_DE_COMERCIO } from '../src/data/rubrosDeComercio';
 import { CATALOGO, FRASE, NUEVOS, TOTAL, USABLES } from './rubros-usables';
+import { NOMBRA_FACTURA } from './nombra-factura';
 
 // Un archivo que no está, que es una carpeta o que el disco no deja leer sale con el mensaje del control, no con la traza de Node.
 process.on('uncaughtException', (e: NodeJS.ErrnoException) => {
@@ -325,7 +326,6 @@ const buscar = (dir: string, nivel: number): string[] =>
 for (const sinSeguir of buscar('', 0).filter((r) => !enLista.has(r))) problemas.push(`${sinSeguir}: lleva el directorio y sus enlaces no se siguen`);
 
 // 6 y 8 · Lo que lee cada país en las páginas de rubro.
-const FACTURAR = /factur|fatur|invoic|nota fiscal/i;
 const DE_TU = /(?<![\p{L}])(Abre|Cuéntanos|Puedes|Hablas|Sacas|Vendes|Compras y|Elige|Mira|Revisa|Conoce|Consulta tus)(?![\p{L}])/u;
 const VOSEAN = ['ar', 'py', 'uy'];
 const CAJA_VIEJA = [
@@ -363,7 +363,7 @@ for (const p of PORTALES) {
     for (const pais of PAISES_SIN_RUTA_DE_NOTA) {
       // Portugal no tiene contexto propio en la web nueva: lee el neutro, como su portada.
       if (pais === 'pt') continue;
-      if (FACTURAR.test(lee(pais).todo)) anotar(`le nombra facturas a quien está en ${pais}`, donde);
+      if (NOMBRA_FACTURA.test(lee(pais).todo)) anotar(`le nombra facturas a quien está en ${pais}`, donde);
     }
     if (p.pais === 'otro' && p.idioma === 'es') for (const pais of VOSEAN) if (DE_TU.test(lee(pais).cuerpo)) anotar(`le habla de tú a quien está en ${pais}`, donde);
   }
