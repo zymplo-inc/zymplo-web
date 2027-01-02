@@ -4,6 +4,8 @@
  *
  * Límites: no lee texto dentro de imágenes o videos, ni una cifra que el navegador arma al correr (`{n} países`).
  */
+import { createHash } from 'node:crypto';
+
 export type Clase = 'rubros' | 'paises' | 'herramientas';
 export type Cifra = { hallado: string; valor: number | null };
 
@@ -55,8 +57,10 @@ export function comoSeLee(texto: string): string {
     .replace(/&([a-z]+);/gi, (todo, n: string) => ENTIDADES[n.toLowerCase()] ?? todo)
     .replace(/<!--[\s\S]{0,40}?-->/g, ' ')
     .replace(new RegExp(`</?(?:${ETIQUETAS})(?![\\w-])[^<>]*>`, 'gi'), ' ')
-    .replace(/\*+|__+|(?<![\p{L}\p{N}])_(?=\d)|(?<=\d)_(?![\p{L}\p{N}])/gu, ' ')
-    .replace(/[\u00a0\u2007\u2009\u202f]/g, ' ');
+    .replace(/\*+|__+/g, ' ')
+    // Un guion bajo solo es marca junto a un número («_262_»); se busca primero el número, que es mucho más rápido.
+    .replace(/_(?=\d)(?<![\p{L}\p{N}]_)|(?<=\d)_(?![\p{L}\p{N}])/gu, ' ')
+    .replace(/\s{2,}|[\u00a0\u2007\u2009\u202f]/g, ' ');
 }
 
 const ANTES = '(?<![\\p{L}\\p{N}_.,/#-])';
@@ -69,39 +73,47 @@ const DOS = /(?:^|[.,;:!?¡¿(>"'·|—–\n]|(?<![\p{L}])(?:en|los|las|son|hay|
 
 /** Contadores de uso, no cifras de alcance: «5 actividades pendientes», «2 types of business accounts». */
 const CONTADOR = /^\s+(?:pendientes|pendentes|pending|scheduled|agendad[ao]s|accounts)(?![\p{L}])/iu;
-// Para no recorrer en vano los archivos que no nombran nada de esa clase.
-const NOMBRA = (Object.keys(NOMBRES) as Clase[]).reduce((m, c) => ((m[c] = new RegExp(NOMBRES[c], 'iu')), m), {} as Record<Clase, RegExp>);
-
-const EXPRESIONES = (Object.keys(NOMBRES) as Clase[]).reduce(
-  (m, clase) => {
-    const nombre = `(?:${NOMBRES[clase]})(?![\\p{L}_-])`;
-    // Número, como mucho una palabra en el medio («262 distintos oficios», «cientos de oficios») y el nombre.
-    m[clase] = [
-      new RegExp(`${ANTES}(?<n>${DIGITOS}|(?:${EN_PALABRAS})(?![\\p{L}-]))\\s*\\+?\\s+(?:\\p{L}+(?:\\s*\\+)?\\s+)?${nombre}`, 'giu'),
-      // El otro orden: «Rubros: 262», «oficios (262)».
-      new RegExp(`(?<![\\p{L}\\p{N}_./-])(?:${NOMBRES[clase]})\\s*[:(]\\s*\\+?(?<n>${DIGITOS})(?![\\p{N}\\p{L}])`, 'giu'),
-    ];
-    return m;
-  },
-  {} as Record<Clase, RegExp[]>,
+// Se parte del nombre y se mira alrededor: recorrer dist/ buscando desde cada número tarda quince veces más.
+const NOMBRE = (Object.keys(NOMBRES) as Clase[]).reduce(
+  (m, c) => ((m[c] = new RegExp(`(?:${NOMBRES[c]})(?![\\p{L}_-])`, 'giu')), m),
+  {} as Record<Clase, RegExp>,
 );
+// Número, como mucho una palabra en el medio («262 distintos oficios», «cientos de oficios») y el nombre.
+const DELANTE = new RegExp(`${ANTES}(${DIGITOS}|(?:${EN_PALABRAS})(?![\\p{L}-]))\\s*\\+?\\s+(?:\\p{L}+(?:\\s*\\+)?\\s+)?$`, 'iu');
+// El otro orden: «Rubros: 262», «oficios (262)».
+const DETRAS = new RegExp(`^\\s*[:(]\\s*\\+?(${DIGITOS})(?![\\p{N}\\p{L}])`, 'u');
+
+// Muchas páginas de dist/ son copias idénticas: cada contenido se lee una vez.
+const VISTOS = new Map<string, Cifra[]>();
 
 /** Las cifras de `clase` que dice el texto. `valor` es `null` cuando está escrita en palabras. */
 export function cifrasEn(texto: string, clase: Clase): Cifra[] {
-  const leido = comoSeLee(texto);
+  const huella = clase + createHash('sha1').update(texto).digest('base64');
+  let salida = VISTOS.get(huella);
+  if (!salida) VISTOS.set(huella, (salida = buscar(comoSeLee(texto), clase)));
+  return salida;
+}
+
+function buscar(leido: string, clase: Clase): Cifra[] {
   const salida: Cifra[] = [];
-  if (!NOMBRA[clase].test(leido)) return salida;
-  for (const re of EXPRESIONES[clase]) {
-    for (const m of leido.matchAll(re)) {
-      const n = m.groups!.n;
-      const previo = leido.slice(Math.max(0, m.index! - 24), m.index!);
-      if (n.toLowerCase() === 'dos' && !DOS.test(previo)) continue;
-      const esCifra = /^\d/.test(n);
+  const anotar = (hallado: string, n: string) =>
+    salida.push({ hallado: hallado.replace(/\s+/g, ' ').trim(), valor: /^\d/.test(n) ? Number(n.replace(/[.,]/g, '')) : null });
+  for (const m of leido.matchAll(NOMBRE[clase])) {
+    const i = m.index!;
+    const fin = i + m[0].length;
+    const antes = leido.slice(Math.max(0, i - 80), i);
+    const d = DELANTE.exec(antes);
+    if (d) {
+      const n = d[1];
+      const previo = antes.slice(Math.max(0, d.index - 24), d.index);
+      const cita = /^\d/.test(n) && (CITA.test(previo) || (/^(?:19|20)\d\d$/.test(n) && PREPOSICION.test(previo)));
       // «0 activities» es un contador vacío.
-      if (n === '0' || CONTADOR.test(leido.slice(m.index! + m[0].length, m.index! + m[0].length + 16))) continue;
-      if (esCifra && m[0].startsWith(n) && (CITA.test(previo) || (/^(?:19|20)\d\d$/.test(n) && PREPOSICION.test(previo)))) continue;
-      salida.push({ hallado: m[0].replace(/\s+/g, ' '), valor: esCifra ? Number(n.replace(/[.,]/g, '')) : null });
+      const vale = !cita && n !== '0' && !CONTADOR.test(leido.slice(fin, fin + 16)) && (n.toLowerCase() !== 'dos' || DOS.test(previo));
+      if (vale) anotar(antes.slice(d.index) + m[0], n);
     }
+    const detras = DETRAS.exec(leido.slice(fin, fin + 24));
+    const empiezaPalabra = !/[\p{L}\p{N}_./-]/u.test(leido[i - 1] ?? '');
+    if (detras && empiezaPalabra && detras[1] !== '0') anotar(m[0] + detras[0], detras[1]);
   }
   return salida;
 }
