@@ -2,7 +2,8 @@
  * Los rubros que se pueden usar hoy, que son los únicos que la web muestra.
  *
  * La lista y la fecha salen de `src/data/rubros-usables.json`, que escribe el medidor (zymplo-hq,
- * `scripts/rubros/medir_rubros_usables.py`): para actualizar la web se copia ese archivo encima y se arma. Ningún número de rubros
+ * `scripts/rubros/medir_rubros_usables.py`): para actualizar la web se copian de esa salida sólo `medido`, `rama`, `sha`, `total` y
+ * `rubros` (este repo es público) y se arma. Ningún número de rubros
  * se escribe a mano (lo controla `check-numero-de-rubros.ts`). `RUBROS_USABLES_JSON=<ruta>` arma con otro archivo (pruebas).
  *
  * Los nombres de los 267 rubros que la web ya publicaba salen de la exportación (`web-nueva/`); los demás, de
