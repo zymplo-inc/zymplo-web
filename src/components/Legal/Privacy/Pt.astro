@@ -12,7 +12,7 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 export const meta = {
   title: 'Política de privacidade · Zymplo',
   description: 'Como a Zymplo coleta, usa e protege seus dados pessoais, e como pedir para apagá-los.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2027-01-02',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -50,7 +50,7 @@ const { base } = Astro.props;
   <li><strong>Seu número de telefone</strong> (fornecido automaticamente pela API da Meta quando você escreve).</li>
   <li><strong>Metadados da conversa:</strong> timestamps · idioma detectado · país detectado pelo prefixo telefônico.</li>
   <li><strong>Dados que você compartilha voluntariamente:</strong> nomes de clientes · valores de cobrança · fotos de comprovantes · números de documentos (CPF · RUC · RFC · etc · somente o que você escolher usar).</li>
-  <li><strong>Dados de uso:</strong> quais ferramentas você usou (cobrança · NFS-e · lembretes · etc) · sem rastreamento publicitário.</li>
+  <li><strong>Registros de uso da sua conta:</strong> qual ferramenta foi usada (cobrança · NFS-e · lembretes · etc) e quando, ligados ao número de telefone da conta · sem rastreamento publicitário.</li>
 </ul>
 
 <h3>O que NÃO coletamos</h3>
@@ -65,7 +65,7 @@ const { base } = Astro.props;
 <ul>
   <li>Processar suas mensagens com modelos de IA e transcrever seus áudios (provedores na seção 5).</li>
   <li>Executar as ações que você pediu (criar cobrança · enviar lembrete · emitir NFS-e · etc).</li>
-  <li>Melhorar a qualidade do serviço (analytics agregado e anonimizado).</li>
+  <li>Fazer o serviço funcionar e medir o uso para melhorá-lo, com os registros de uso de cada conta (seção 2).</li>
   <li>Cumprir obrigações legais locais (LGPD Brasil · Paraguai: Lei nº 7593/2025 de Proteção de Dados Pessoais, à qual a Zymplo já está se adequando, e Lei nº 6534/2020 · etc).</li>
 </ul>
 
@@ -93,7 +93,7 @@ const { base } = Astro.props;
   <li><strong>Stripe / Mercado Pago:</strong> somente se você ativar funções de pagamento.</li>
   <li><strong>Cloudflare · Oracle Cloud:</strong> hosting · CDN.</li>
   <li><strong>Resend:</strong> emails transacionais.</li>
-  <li><strong>Sentry:</strong> relatórios de erros técnicos.</li>
+  <li><strong>Sentry:</strong> erros técnicos e medições de desempenho. O app envia o erro, a tela em que aconteceu, os passos anteriores e o identificador da empresa. No assistente de WhatsApp, quem você é vai como um código gerado a partir do seu número (uma impressão digital), e não como o número, junto com o código da empresa. Um erro pode levar trechos do que foi enviado ao servidor.</li>
   <li><strong>Autoridades:</strong> somente sob ordem judicial válida do país correspondente.</li>
 </ul>
 <p>NÃO vendemos · NÃO alugamos · NÃO compartilhamos para publicidade.</p>

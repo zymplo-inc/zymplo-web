@@ -31,7 +31,7 @@ export const meta = {
   title: 'Borrado de datos · Zymplo',
   description:
     'Cómo pedir que Zymplo borre tus datos, incluidos los que llegan desde Instagram y Facebook.',
-  lastUpdated: '2026-11-02',
+  lastUpdated: '2027-01-02',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -56,13 +56,14 @@ const { base } = Astro.props;
 <p>Zymplo te ayuda a ordenar tu trabajo desde WhatsApp. Guardamos:</p>
 <ul>
   <li>Tu número de WhatsApp y tu nombre.</li>
-  <li>Los mensajes que intercambiás con el bot.</li>
-  <li>Lo que anotás: clientes, cobros, gastos, agendamientos y notas.</li>
-  <li>Las notas fiscales (NFS-e) que emitís en Brasil.</li>
+  <li>Los mensajes que intercambias con el bot.</li>
+  <li>Lo que anotas: clientes, cobros, gastos, agendamientos y notas.</li>
+  <li>Las notas fiscales (NFS-e) que emites en Brasil.</li>
+<li>Registros de uso de tu cuenta: qué herramienta se usó y cuándo, unidos al número de teléfono de la cuenta.</li>
 </ul>
 
-<h2 id="instagram">Instagram · qué guardamos si conectás tu cuenta</h2>
-<p>Conectar Instagram es opcional. Si lo conectás, guardamos:</p>
+<h2 id="instagram">Instagram · qué guardamos si conectas tu cuenta</h2>
+<p>Conectar Instagram es opcional. Si lo conectas, guardamos:</p>
 <ul>
   <li>El identificador de tu cuenta de Instagram y tu nombre de usuario público.</li>
   <li>Los permisos que aceptaste al conectar.</li>
@@ -71,8 +72,8 @@ const { base } = Astro.props;
 </ul>
 <p>No guardamos tu foto de perfil, tus publicaciones ni tu lista de seguidores.</p>
 
-<h2 id="facebook">Facebook · qué guardamos si conectás tu página</h2>
-<p>Conectar Facebook es opcional. Si lo conectás, guardamos:</p>
+<h2 id="facebook">Facebook · qué guardamos si conectas tu página</h2>
+<p>Conectar Facebook es opcional. Si lo conectas, guardamos:</p>
 <ul>
   <li>El identificador de tu página de Facebook y su nombre público.</li>
   <li>Los permisos que aceptaste al conectar.</li>
@@ -85,32 +86,32 @@ const { base } = Astro.props;
 
 <h3>Camino 1 · Por correo (sirve para todo, también para Instagram y Facebook)</h3>
 <div class="step">
-  <p><span class="step-num">1</span> Escribinos a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> con el asunto <strong>"Borrado de datos"</strong>.</p>
-  <p><span class="step-num">2</span> Decinos qué querés borrar: todo, o sólo lo de Instagram o Facebook.</p>
-  <p><span class="step-num">3</span> Sumá tu número de WhatsApp de Zymplo y, si aplica, tu usuario de Instagram o el nombre de tu página de Facebook.</p>
+  <p><span class="step-num">1</span> Escríbenos a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a> con el asunto <strong>"Borrado de datos"</strong>.</p>
+  <p><span class="step-num">2</span> Dinos qué quieres borrar: todo, o sólo lo de Instagram o Facebook.</p>
+  <p><span class="step-num">3</span> Agrega tu número de WhatsApp de Zymplo y, si aplica, tu usuario de Instagram o el nombre de tu página de Facebook.</p>
   <p>Borramos la conexión (identificador, nombre público, permisos y llave de acceso) y los mensajes que llegaron por ese canal.</p>
 </div>
 
 <h3>Camino 2 · Desde la app (borra tu cuenta Zymplo)</h3>
 <div class="step">
-  <p><span class="step-num">1</span> Abrí la app Zymplo, entrá a <strong>Negocio</strong> y tocá <strong>Tus datos</strong>.</p>
-  <p><span class="step-num">2</span> En <strong>Tu cuenta</strong>, tocá <strong>Eliminar cuenta</strong> y confirmá.</p>
+  <p><span class="step-num">1</span> Abre la app Zymplo, entra a <strong>Negocio</strong> y toca <strong>Tus datos</strong>.</p>
+  <p><span class="step-num">2</span> En <strong>Tu cuenta</strong>, toca <strong>Eliminar cuenta</strong> y confirma.</p>
 </div>
 <div class="box-warning">
-  <strong>Ojo:</strong> hoy el borrado desde la app no alcanza a la conexión con Instagram o Facebook ni a los mensajes que llegaron por ahí. Para borrar eso, pedilo por correo (camino 1): lo hacemos a mano y te lo confirmamos.
+  <strong>Ojo:</strong> hoy el borrado desde la app no alcanza a la conexión con Instagram o Facebook ni a los mensajes que llegaron por ahí. Para borrar eso, pídelo por correo (camino 1): lo hacemos a mano y te lo confirmamos.
 </div>
 
-<h3>Además · cortá el acceso desde Meta</h3>
+<h3>Además · corta el acceso desde Meta</h3>
 <div class="box">
-  <p><strong>Instagram:</strong> abrí Instagram → Configuración → Sitios web y apps → sacá a Zymplo.</p>
-  <p><strong>Facebook:</strong> abrí Facebook → Configuración y privacidad → Configuración → Apps y sitios web → sacá a Zymplo.</p>
+  <p><strong>Instagram:</strong> abre Instagram → Configuración → Sitios web y apps → quita a Zymplo.</p>
+  <p><strong>Facebook:</strong> abre Facebook → Configuración y privacidad → Configuración → Apps y sitios web → quita a Zymplo.</p>
   <p>Esto corta al instante el envío de mensajes nuevos a Zymplo. Por sí solo no borra lo que ya estaba guardado: para eso, el pedido de arriba.</p>
 </div>
 
 <h2>En cuánto tiempo</h2>
 <ul>
-  <li>Si pedís borrar tus datos (desde la app o a privacy@zymplo.com), los borramos o anonimizamos en hasta <strong>15 días</strong>, salvo lo que la ley obliga a guardar.</li>
-  <li>Si pedís borrar tus datos, también borramos las copias de audios y fotos que haya en nuestros servidores.</li>
+  <li>Si pides borrar tus datos (desde la app o a privacy@zymplo.com), los borramos o anonimizamos en hasta <strong>15 días</strong>, salvo lo que la ley obliga a guardar.</li>
+  <li>Si pides borrar tus datos, también borramos las copias de audios y fotos que haya en nuestros servidores.</li>
 </ul>
 
 <h2>Qué queda guardado, y por cuánto</h2>
@@ -119,11 +120,11 @@ const { base } = Astro.props;
 </ul>
 
 <div class="box-warning">
-  <strong>Es irreversible.</strong> Una vez hecho el borrado no podemos recuperar tus datos. Si querés quedarte con una copia, pedinos un export por correo antes.
+  <strong>Es irreversible.</strong> Una vez hecho el borrado no podemos recuperar tus datos. Si quieres quedarte con una copia, pídenos un export por correo antes.
 </div>
 
 <h2>Preguntas</h2>
-<p>Escribinos a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
+<p>Escríbenos a <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>.</p>
 
 <LineaPrivacidad idioma="es" base={base} />
 <PieViejas idioma="es" base={base} />

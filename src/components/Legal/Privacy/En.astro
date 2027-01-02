@@ -12,7 +12,7 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 export const meta = {
   title: 'Privacy Policy · Zymplo',
   description: 'How Zymplo collects, uses and protects your personal data, and how to ask us to delete it.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2027-01-02',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -50,7 +50,7 @@ const { base } = Astro.props;
   <li><strong>Your phone number</strong> (provided automatically by Meta's API when you write).</li>
   <li><strong>Conversation metadata:</strong> timestamps · detected language · country detected via phone prefix.</li>
   <li><strong>Data you share voluntarily:</strong> client names · collection amounts · photos of receipts · document numbers (CPF · RUC · RFC · etc · only the ones you choose to use).</li>
-  <li><strong>Usage data:</strong> which tools you used (collection · NFS-e · reminders · etc) · no advertising tracking.</li>
+  <li><strong>Usage records of your account:</strong> which tool was used (collection · NFS-e · reminders · etc) and when, linked to the account's phone number · no advertising tracking.</li>
 </ul>
 
 <h3>What we do NOT collect</h3>
@@ -65,7 +65,7 @@ const { base } = Astro.props;
 <ul>
   <li>Process your messages with AI models and transcribe your voice messages (providers in section 5).</li>
   <li>Execute the actions you requested (create a payment collection · send a reminder · issue an NFS-e · etc).</li>
-  <li>Improve service quality (aggregated and anonymized analytics).</li>
+  <li>Make the service work and measure its use so we can improve it, with the usage records of each account (section 2).</li>
   <li>Comply with local legal obligations (LGPD Brazil · Paraguay: Law No. 7593/2025 on Personal Data Protection, to which Zymplo is already adapting, and Law No. 6534/2020 · etc).</li>
 </ul>
 
@@ -93,7 +93,7 @@ const { base } = Astro.props;
   <li><strong>Stripe / Mercado Pago:</strong> only if you activate payment features.</li>
   <li><strong>Cloudflare · Oracle Cloud:</strong> hosting · CDN.</li>
   <li><strong>Resend:</strong> transactional emails.</li>
-  <li><strong>Sentry:</strong> technical error reports.</li>
+  <li><strong>Sentry:</strong> technical errors and performance measurements. The app sends the error, the screen where it happened, the steps before it and the company identifier. In the WhatsApp assistant, who you are is sent as a code generated from your number (a fingerprint), not as the number, together with the company code. An error may include parts of what was sent to the server.</li>
   <li><strong>Authorities:</strong> only under a valid court order from the corresponding country.</li>
 </ul>
 <p>We do NOT sell · do NOT rent · do NOT share for advertising.</p>
