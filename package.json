@@ -16,7 +16,7 @@
     "check:numeros": "tsx scripts/check-numeros-wa.ts",
     "check:i18n": "tsx scripts/check-i18n.ts",
     "check:numeros:arnes": "bash scripts/mutar-check-numeros.sh",
-    "test:numero-de-rubros": "bash scripts/romper-check-numero-de-rubros.sh",
+    "test:numero-de-rubros": "bash scripts/romper-check-numero-de-rubros.sh && npm run test:paises-y-herramientas",
     "test:paises-y-herramientas": "tsx --test scripts/cifras-escritas.test.ts && bash scripts/romper-check-paises-y-herramientas.sh",
     "test:barrido": "bash scripts/romper-check-barrido.sh",
     "test:leyes": "node --test scripts/las-leyes-de-paraguay-estan-vigentes.test.mjs",

@@ -24,5 +24,22 @@ for F in dist/en/zymplo/index.html dist/AGENTS.md; do
     restaurar
   done
 done
+# Excepciones: la frase pasa sólo en su archivo y sólo escrita así; la que ya no está en su archivo se cobra.
+F=dist/en/zymplo/index.html
+cp "$F" "$BANCO/copia"
+ROTO="$F"
+rm "$F" && cp "$BANCO/copia" "$F" && printf '\n<p>27 países de la Unión Europea</p>\n' >> "$F"
+anotar() { printf '27 países de la Unión Europea | %s | prueba\n' "$1" > "$BANCO/excepciones.txt"; }
+con_excepcion() { EXCEPCIONES_DE_CIFRAS="$BANCO/excepciones.txt" control; }
+anotar en/zymplo/index.html
+if con_excepcion; then echo "✅ excepción en su archivo: el control pasa"; else echo "❌ excepción en su archivo: el control falla"; fallas=1; fi
+printf '\n<p>13 países</p>\n' >> "$F"
+if con_excepcion; then echo "❌ otra cifra junto a la excepción: el control pasó"; fallas=1; else echo "✅ otra cifra junto a la excepción: el control falla"; fi
+anotar AGENTS.md
+if con_excepcion; then echo "❌ excepción de otro archivo: el control pasó"; fallas=1; else echo "✅ excepción de otro archivo: el control falla"; fi
+restaurar
+anotar en/zymplo/index.html
+if con_excepcion; then echo "❌ excepción vieja: el control pasó"; fallas=1; else echo "✅ excepción vieja: el control falla"; fi
+
 control || { echo "❌ el control no volvió a pasar"; exit 1; }
 exit $fallas

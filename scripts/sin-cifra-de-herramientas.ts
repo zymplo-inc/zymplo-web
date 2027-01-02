@@ -13,7 +13,7 @@ const FRASES: [RegExp, string][] = [
   [/Cinco ferramentas para /g, 'Ferramentas para '],
   [/Cinco ferramentas\. Uma conversa/g, 'Várias ferramentas. Uma conversa'],
   [/Cinco ferramentas\./g, 'As ferramentas.'],
-  [/brings together five tools/g, 'brings together your tools'],
+  [/brings together five tools/g, 'pulls together these tools'],
   [/Five tools for /g, 'Tools for '],
   [/Five tools\. One chat/g, 'Several tools. One chat'],
   [/Five tools\./g, 'The tools.'],

@@ -8,6 +8,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { cifrasEn } from './cifras-escritas';
+import { exentasDe } from './excepciones';
 import { FRASE, TOTAL, USABLES } from './rubros-usables';
 import type { Idioma } from './portales-rubros';
 
@@ -25,7 +26,7 @@ for (const ruta of recorrer(DIST).filter((r) => /\.(html|txt|js|json|md|xml|webm
   const texto = readFileSync(ruta, 'utf8');
   archivos++;
   // La única cifra permitida es la que escribe el medidor, y en cifras: escrita en palabras no pasa.
-  for (const c of cifrasEn(texto, 'rubros')) if (c.valor !== TOTAL) problemas.push(`${de}: dice «${c.hallado}» y la medición dice ${TOTAL}`);
+  for (const c of cifrasEn(texto, 'rubros', exentasDe(de))) if (c.valor !== TOTAL) problemas.push(`${de}: dice «${c.hallado}» y la medición dice ${TOTAL}`);
   const id = de.match(/(?:^|\/)rubros\/([a-z0-9-]+)\/index\.html$/)?.[1];
   if (id) {
     if (USABLES.has(id)) paginas++;

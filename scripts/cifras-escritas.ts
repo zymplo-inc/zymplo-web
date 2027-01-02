@@ -2,6 +2,8 @@
  * Encuentra las cifras escritas al lado de un rubro, un país o una herramienta, en cifras o en palabras (es, pt, en).
  * La usan `check-numero-de-rubros.ts` y `check-paises-y-herramientas.ts`; sus casos están en `cifras-escritas.test.ts`.
  *
+ * Una frase que se escribe igual pero no es una cifra de alcance se anota en `excepciones-de-cifras.txt`, con su archivo y su motivo.
+ *
  * Límites: no lee texto dentro de imágenes o videos, ni una cifra que el navegador arma al correr (`{n} países`).
  */
 import { createHash } from 'node:crypto';
@@ -9,19 +11,22 @@ import { createHash } from 'node:crypto';
 export type Clase = 'rubros' | 'paises' | 'herramientas';
 export type Cifra = { hallado: string; valor: number | null };
 
-const TIPOS = '(?:types|kinds)\\s+of\\s+(?:work|business(?:es)?|trades|jobs)';
-const TIPOS_ES_PT = 'tipos\\s+(?:\\p{L}+\\s+)?de\\s+(?:trabajos?|trabalhos?|negocios?|negócios?|actividad(?:es)?|atividades?|oficios?|ofícios?)';
+const TIPOS = '(?:types|kinds)\\s+of\\s+(?:work|business(?:es)?|compan(?:y|ies)|trades|jobs)';
+const TIPOS_ES_PT = 'tipos\\s+(?:\\p{L}+\\s+)?de\\s+(?:trabajos?|trabalhos?|negocios?|negócios?|actividad(?:es)?|atividades?|oficios?|ofícios?|empresas?)';
 // Los nombres van en plural: así «1 type of work found», el contador del buscador, no cuenta.
 const NOMBRES: Record<Clase, string> = {
   rubros: [
     'rubros', 'ramos', 'trades', 'oficios', 'ofícios', 'actividades', 'atividades', 'activities', 'profesiones', 'profissões', 'professions',
     'ocupaciones', 'ocupações', 'occupations', 'sectores', 'setores', 'sectors', 'categorías', 'categorias', 'categories', 'industries',
     'segmentos', 'segments', 'negocios', 'negócios', 'businesses', 'especialidades', 'specialties',
+    'servicios', 'serviços', 'services', 'profesionales', 'profissionais', 'professionals',
     TIPOS, TIPOS_ES_PT,
   ].join('|'),
-  paises: 'países|paises|countries',
-  herramientas: 'herramientas|ferramentas|tools',
+  paises: 'países|paises|countries|mercados|markets|naciones|nações|nations',
+  herramientas: 'herramientas|ferramentas|tools|apps|productos|produtos|products',
 };
+// Los nombres en singular sólo cuentan pegados al número con un guion: «13-country coverage».
+const SINGULAR: Record<Clase, string> = { rubros: 'trade|rubro', paises: 'country|market', herramientas: 'tool|app|product' };
 
 // Basta con la última palabra del número: «doscientos sesenta y dos oficios» termina en «dos».
 const EN_PALABRAS = [
@@ -29,18 +34,18 @@ const EN_PALABRAS = [
   'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce', 'trece', 'catorce', 'quince', 'diecis[eé]is',
   'diecisiete', 'dieciocho', 'diecinueve', 'veinte', 'veinti\\p{L}+', 'treinta', 'cuarenta', 'cincuenta', 'sesenta', 'setenta', 'ochenta',
   'noventa', 'cien', 'ciento', 'doscient[oa]s', 'trescient[oa]s', 'cuatrocient[oa]s', 'quinient[oa]s', 'seiscient[oa]s', 'setecient[oa]s',
-  'ochocient[oa]s', 'novecient[oa]s', 'mil', 'docenas?', 'decenas', 'cientos', 'centenares', 'miles', 'millares',
+  'ochocient[oa]s', 'novecient[oa]s', 'mil', 'docenas?', 'decenas?', 'veintena', 'treintena', 'cincuentena', 'cientos', 'centenar(?:es)?', 'miles', 'millar(?:es)?',
   // pt
   'dois', 'duas', 'três', 'quatro', 'sete', 'oito', 'nove', 'dez', 'treze', 'catorze', 'quatorze', 'dezesseis', 'dezasseis', 'dezessete',
   'dezassete', 'dezoito', 'dezenove', 'dezanove', 'vinte', 'trinta', 'quarenta', 'cinquenta', 'sessenta', 'oitenta', 'cem', 'cento',
   'duzent[oa]s', 'trezent[oa]s', 'quatrocent[oa]s', 'quinhent[oa]s', 'seiscent[oa]s', 'setecent[oa]s', 'oitocent[oa]s', 'novecent[oa]s',
-  'dúzias', 'dezenas', 'centenas', 'milhares',
+  'dúzias?', 'dezenas?', 'vintena', 'centenas?', 'milhar(?:es)?',
   // en
   'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', '(?:thir|four|fif|six|seven|eigh|nine)teen',
   '(?:twen|thir|for|fif|six|seven|eigh|nine)ty(?:-\\p{L}+)?', 'hundreds?', 'thousands?', 'dozens?',
 ].join('|');
 
-const ENTIDADES: Record<string, string> = { nbsp: ' ', thinsp: ' ', ensp: ' ', emsp: ' ', plus: '+', ast: '*', lowbar: '_', lpar: '(', rpar: ')', colon: ':',
+const ENTIDADES: Record<string, string> = { times: '×', nbsp: ' ', thinsp: ' ', ensp: ' ', emsp: ' ', plus: '+', ast: '*', lowbar: '_', lpar: '(', rpar: ')', colon: ':',
   aacute: 'á', eacute: 'é', iacute: 'í', oacute: 'ó', uacute: 'ú', ntilde: 'ñ', ccedil: 'ç', atilde: 'ã', otilde: 'õ', ecirc: 'ê', ocirc: 'ô' };
 const ETIQUETAS = 'span|strong|b|em|i|mark|u|small|big|sup|sub|font|a|abbr|time|data|label|button|div|p|br|wbr|hr|h[1-6]|ul|ol|li|dl|dt|dd|table|tbody|tr|td|th|section|article|header|footer|main|aside|nav|figure|figcaption|blockquote|text|tspan';
 
@@ -78,19 +83,63 @@ const NOMBRE = (Object.keys(NOMBRES) as Clase[]).reduce(
   (m, c) => ((m[c] = new RegExp(`(?:${NOMBRES[c]})(?![\\p{L}_-])`, 'giu')), m),
   {} as Record<Clase, RegExp>,
 );
-// Número, como mucho una palabra en el medio («262 distintos oficios», «cientos de oficios») y el nombre.
-const DELANTE = new RegExp(`${ANTES}(${DIGITOS}|(?:${EN_PALABRAS})(?![\\p{L}-]))\\s*\\+?\\s+(?:\\p{L}+(?:\\s*\\+)?\\s+)?$`, 'iu');
-// El otro orden: «Rubros: 262», «oficios (262)».
-const DETRAS = new RegExp(`^\\s*[:(]\\s*\\+?(${DIGITOS})(?![\\p{N}\\p{L}])`, 'u');
+const NUMERO = `${DIGITOS}|(?:${EN_PALABRAS})(?![\\p{L}])`;
+// «Meus serviços» es el nombre de una pantalla: «nos dois Meus serviços» no cuenta nada.
+const POSESIVO = '(?!(?:meus|minhas|mis|my)(?![\\p{L}]))';
+// Número, como mucho una palabra en el medio («262 distintos oficios», «cientos de oficios») o dos unidas («excellent and useful»)
+// y el nombre. Entre el número y lo que sigue puede haber «+», «×», el paréntesis que lo repite («trece (13)») o «and one».
+const DELANTE = new RegExp(
+  `${ANTES}(${NUMERO})(?!-)\\)?(?:\\s+(?:and|y|e)\\s+(?:one|uno?|um))?(?:\\s*×\\s*|\\s*\\+?\\s+)(?:\\p{L}+\\s+(?:and|y|e)\\s+\\p{L}+\\s+|${POSESIVO}\\p{L}+(?:\\s*\\+)?\\s+)?$`,
+  'iu',
+);
+// El otro orden: «Rubros: 262», «oficios (262)», «Trades covered: 262», «Countries: thirteen». En palabras, sólo si es todo el valor.
+const DETRAS = new RegExp(
+  `^(?:\\s+\\p{L}+)?\\s*[:(]\\s*\\+?(${DIGITOS}(?![\\p{N}\\p{L}])|(?:${EN_PALABRAS})(?=\\s*(?:$|[).,;!?|·<"'\\n])))`,
+  'iu',
+);
+// «262-rubros», «13-country coverage» y «5 en 1». Igual que arriba: se busca lo que va detrás y después se mira el número.
+const CON_GUION = (Object.keys(NOMBRES) as Clase[]).reduce(
+  (m, c) => ((m[c] = new RegExp(`-(?:${NOMBRES[c]}|${SINGULAR[c]})(?![\\p{L}_])`, 'giu')), m),
+  {} as Record<Clase, RegExp>,
+);
+// «5 en 1», «5-in-1»: dice cuántas herramientas son sin nombrarlas. «2 en 1 minuto» es un plazo.
+const EN_UNO = new RegExp(
+  `(?:-(?:en|em|in)-|\\s(?:en|em|in)\\s+)(?:1(?![\\p{N}\\p{L}]|[.,:]\\d)|(?:uno|um|one)(?![\\p{L}]))(?!\\s+(?:segundos?|seconds?|minutos?|minutes?|horas?|hours?|d[ií]as?|days?|semanas?|weeks?|mes|meses|mês|months?)(?![\\p{L}]))`,
+  'giu',
+);
+const PEGADO = new RegExp(`${ANTES}(${NUMERO})$`, 'iu');
 
 // Muchas páginas de dist/ son copias idénticas: cada contenido se lee una vez.
 const VISTOS = new Map<string, Cifra[]>();
 
-/** Las cifras de `clase` que dice el texto. `valor` es `null` cuando está escrita en palabras. */
-export function cifrasEn(texto: string, clase: Clase): Cifra[] {
-  const huella = clase + createHash('sha1').update(texto).digest('base64');
+export type Excepcion = { frase: string; archivo: string; motivo: string };
+
+/** Una excepción por línea: `frase exacta | archivo de dist/ | motivo`. Las líneas vacías y las que empiezan con `#` no cuentan. */
+export function leerExcepciones(texto: string): Excepcion[] {
+  return texto
+    .split('\n')
+    .map((l) => l.trim())
+    .filter((l) => l && !l.startsWith('#'))
+    .map((linea) => {
+      const [frase, archivo, motivo, ...sobra] = linea.split('|').map((c) => c.trim());
+      if (!frase || !archivo || !motivo || sobra.length) throw new Error(`excepción mal escrita (frase | archivo | motivo): ${linea}`);
+      return { frase, archivo, motivo };
+    });
+}
+
+/** La frase entera, no un pedazo de otra: «27 países» no cubre «127 países». */
+const comoFrase = (frase: string): RegExp => {
+  const letras = comoSeLee(frase).trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+');
+  return new RegExp(`(?<![\\p{L}\\p{N}]|\\p{N}[.,])${letras}(?![\\p{L}\\p{N}]|[.,]\\p{N})`, 'gu');
+};
+
+export const apareceEn = (texto: string, frase: string): boolean => comoSeLee(texto).search(comoFrase(frase)) >= 0;
+
+/** Las cifras de `clase` que dice el texto, sin las de las frases `exentas`. `valor` es `null` cuando está escrita en palabras. */
+export function cifrasEn(texto: string, clase: Clase, exentas: string[] = []): Cifra[] {
+  const huella = [clase, ...exentas, createHash('sha1').update(texto).digest('base64')].join('\n');
   let salida = VISTOS.get(huella);
-  if (!salida) VISTOS.set(huella, (salida = buscar(comoSeLee(texto), clase)));
+  if (!salida) VISTOS.set(huella, (salida = buscar(exentas.reduce((t, f) => t.replace(comoFrase(f), ' ¤ '), comoSeLee(texto)), clase)));
   return salida;
 }
 
@@ -111,9 +160,15 @@ function buscar(leido: string, clase: Clase): Cifra[] {
       const vale = !cita && n !== '0' && !CONTADOR.test(leido.slice(fin, fin + 16)) && (n.toLowerCase() !== 'dos' || DOS.test(previo));
       if (vale) anotar(antes.slice(d.index) + m[0], n);
     }
-    const detras = DETRAS.exec(leido.slice(fin, fin + 24));
+    const detras = DETRAS.exec(leido.slice(fin, fin + 48));
     const empiezaPalabra = !/[\p{L}\p{N}_./-]/u.test(leido[i - 1] ?? '');
     if (detras && empiezaPalabra && detras[1] !== '0') anotar(m[0] + detras[0], detras[1]);
   }
+  const pegados = clase === 'herramientas' ? [CON_GUION[clase], EN_UNO] : [CON_GUION[clase]];
+  for (const re of pegados)
+    for (const m of leido.matchAll(re)) {
+      const d = PEGADO.exec(leido.slice(Math.max(0, m.index! - 24), m.index));
+      if (d && d[1] !== '0' && !(re === EN_UNO && d[1] === '1')) anotar(d[1] + m[0], d[1]);
+    }
   return salida;
 }
