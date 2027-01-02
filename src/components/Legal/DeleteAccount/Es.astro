@@ -5,7 +5,7 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 export const meta = {
   title: 'Eliminar mi cuenta · Zymplo',
   description: 'Cómo eliminar permanentemente tu cuenta y todos tus datos en Zymplo.',
-  lastUpdated: '2026-11-02',
+  lastUpdated: '2027-01-02',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -52,6 +52,8 @@ const { base } = Astro.props;
   <li>Historial completo de conversaciones con el bot.</li>
   <li>Lista de clientes · cobranzas · gastos · agendamientos · notas.</li>
   <li>Estadísticas de uso y analytics personales.</li>
+  <li>Registros de uso de tu cuenta (qué herramienta se usó y cuándo).</li>
+  <li>Registros de medición en PostHog, cuando esa medición se active (hoy no lo está).</li>
   <li>Las copias de audios y fotos que haya en nuestros servidores.</li>
   <li>Cualquier suscripción activa (cancelada inmediatamente · sin reembolsos prorrateados salvo lo que diga la ley local).</li>
 </ul>

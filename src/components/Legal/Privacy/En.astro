@@ -12,7 +12,7 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 export const meta = {
   title: 'Privacy Policy · Zymplo',
   description: 'How Zymplo collects, uses and protects your personal data, and how to ask us to delete it.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2027-01-02',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -50,7 +50,7 @@ const { base } = Astro.props;
   <li><strong>Your phone number</strong> (provided automatically by Meta's API when you write).</li>
   <li><strong>Conversation metadata:</strong> timestamps · detected language · country detected via phone prefix.</li>
   <li><strong>Data you share voluntarily:</strong> client names · collection amounts · photos of receipts · document numbers (CPF · RUC · RFC · etc · only the ones you choose to use).</li>
-  <li><strong>Usage data:</strong> which tools you used (collection · NFS-e · reminders · etc) · no advertising tracking.</li>
+  <li><strong>Usage records of your account:</strong> which tool was used (collection · NFS-e · reminders · etc) and when, linked to the account's phone number · no advertising tracking.</li>
 </ul>
 
 <h3>What we do NOT collect</h3>
@@ -65,7 +65,7 @@ const { base } = Astro.props;
 <ul>
   <li>Process your messages with AI models and transcribe your voice messages (providers in section 5).</li>
   <li>Execute the actions you requested (create a payment collection · send a reminder · issue an NFS-e · etc).</li>
-  <li>Improve service quality (aggregated and anonymized analytics).</li>
+  <li>Make the service work and measure its use so we can improve it, with the usage records of each account (section 2).</li>
   <li>Comply with local legal obligations (LGPD Brazil · Paraguay: Law No. 7593/2025 on Personal Data Protection, to which Zymplo is already adapting, and Law No. 6534/2020 · etc).</li>
 </ul>
 
@@ -93,7 +93,8 @@ const { base } = Astro.props;
   <li><strong>Stripe / Mercado Pago:</strong> only if you activate payment features.</li>
   <li><strong>Cloudflare · Oracle Cloud:</strong> hosting · CDN.</li>
   <li><strong>Resend:</strong> transactional emails.</li>
-  <li><strong>Sentry:</strong> technical error reports.</li>
+  <li><strong>Sentry:</strong> technical errors and performance measurements. The app sends the error, the screen where it happened, the steps before it and the company identifier. In the WhatsApp service, who you are is sent as a code generated from your number (a fingerprint), not as the number, together with the company code. An error may include parts of what was sent to the server.</li>
+  <li><strong>PostHog (not switched on yet):</strong> usage measurement, described in the box in section 11.</li>
   <li><strong>Authorities:</strong> only under a valid court order from the corresponding country.</li>
 </ul>
 <p>We do NOT sell · do NOT rent · do NOT share for advertising.</p>
@@ -114,6 +115,7 @@ const { base } = Astro.props;
 <p>We keep your data while you use Zymplo. If you ask us to delete it (in the app or at <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>), we delete or anonymize it within 15 days, except for what the law requires us to keep.</p>
 <ul>
   <li>Tax receipts (NFS-e) issued in Brazil: 5 years, by law.</li>
+  <li>Usage measurement with PostHog (once switched on): deleting the account will also delete these records.</li>
   <li>Voice messages and photos: used to answer you. Today a copy may remain on our servers; if you ask us to delete your data, we also delete those copies.</li>
 </ul>
 
@@ -144,6 +146,18 @@ const { base } = Astro.props;
 <p>Some of the providers in section 5 are outside your country, mainly in the United States, so your data may be processed in the USA · Brazil · Paraguay · countries where our providers operate.</p>
 <p>Basis for these transfers: they are necessary to provide the service you asked for (LGPD, art. 33, IX, with art. 7, V). We ask our providers Deepgram, OpenAI and Groq to sign the ANPD's standard contractual clauses (the "cláusulas-padrão", approved by Brazil's data protection authority); with the others, this is in preparation.</p>
 
+<div class="box">
+  <p><strong>Usage measurement with PostHog · not switched on yet. Once we switch it on, this is how it will work:</strong></p>
+  <ul>
+    <li><strong>Where:</strong> records will be stored on a PostHog server in the European Union (Germany).</li>
+    <li><strong>How:</strong> they will be sent from our server, not from your phone.</li>
+    <li><strong>What is sent:</strong> usage records with a pseudonymous identifier (a code in place of who you are; this is not anonymous data). No names, phone numbers, amounts or texts.</li>
+    <li><strong>For how long:</strong> the period will be published here before the measurement is switched on. Deleting your account will also delete these records.</li>
+    <li><strong>Legal basis:</strong> legitimate interest, to improve the service.</li>
+    <li><strong>Objection:</strong> you can object by writing to <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>, and we will act on it within 15 days.</li>
+    <li><strong>International transfer:</strong> Brazil's LGPD, art. 33, I. The ANPD has recognised the European Union as providing adequate protection (Resolution CD/ANPD No. 32/2026).</li>
+  </ul>
+</div>
 <h2>12. Changes to this policy</h2>
 <p>We will notify you via WhatsApp of any material changes · 30 days in advance. Minor changes (typographical · clarifications) without notification.</p>
 

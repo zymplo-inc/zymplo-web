@@ -5,7 +5,7 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 // 2026-11-02 · texto corregido para que diga lo que el código hace (responsable por país, proveedores de IA y voz, retención, base de transferencia). El mismo texto vive en src/pages/pt/legal/privacy.astro: se editan juntos.
 const title = 'Política de privacidade · Zymplo';
 const description = 'Como a Zymplo coleta, usa e protege seus dados pessoais, e como pedir para apagá-los.';
-const lastUpdated = '2026-12-17';
+const lastUpdated = '2027-01-02';
 ---
 
 <!doctype html>
@@ -67,7 +67,7 @@ const lastUpdated = '2026-12-17';
       <li><strong>Seu número de telefone</strong> (fornecido automaticamente pela API da Meta quando você escreve).</li>
       <li><strong>Metadados da conversa:</strong> timestamps · idioma detectado · país detectado pelo prefixo telefônico.</li>
       <li><strong>Dados que você compartilha voluntariamente:</strong> nomes de clientes · valores de cobrança · fotos de comprovantes · números de documentos (CPF · RUC · RFC · etc · somente o que você escolher usar).</li>
-      <li><strong>Dados de uso:</strong> quais ferramentas você usou (cobrança · NFS-e · lembretes · etc) · sem rastreamento publicitário.</li>
+      <li><strong>Registros de uso da sua conta:</strong> qual ferramenta foi usada (cobrança · NFS-e · lembretes · etc) e quando, ligados ao número de telefone da conta · sem rastreamento publicitário.</li>
     </ul>
 
     <h3>O que NÃO coletamos</h3>
@@ -82,7 +82,7 @@ const lastUpdated = '2026-12-17';
     <ul>
       <li>Processar suas mensagens com modelos de IA e transcrever seus áudios (provedores na seção 5).</li>
       <li>Executar as ações que você pediu (criar cobrança · enviar lembrete · emitir NFS-e · etc).</li>
-      <li>Melhorar a qualidade do serviço (analytics agregado e anonimizado).</li>
+      <li>Fazer o serviço funcionar e medir o uso para melhorá-lo, com os registros de uso de cada conta (seção 2).</li>
       <li>Cumprir obrigações legais locais (LGPD Brasil · Paraguai: Lei nº 7593/2025 de Proteção de Dados Pessoais, à qual a Zymplo já está se adequando, e Lei nº 6534/2020 · etc).</li>
     </ul>
 
@@ -110,7 +110,8 @@ const lastUpdated = '2026-12-17';
       <li><strong>Stripe / Mercado Pago:</strong> somente se você ativar funções de pagamento.</li>
       <li><strong>Cloudflare · Oracle Cloud:</strong> hosting · CDN.</li>
       <li><strong>Resend:</strong> emails transacionais.</li>
-      <li><strong>Sentry:</strong> relatórios de erros técnicos.</li>
+      <li><strong>Sentry:</strong> erros técnicos e medições de desempenho. O app envia o erro, a tela em que aconteceu, os passos anteriores e o identificador da empresa. No serviço pelo WhatsApp, quem você é vai como um código gerado a partir do seu número (uma impressão digital), e não como o número, junto com o código da empresa. Um erro pode levar trechos do que foi enviado ao servidor.</li>
+      <li><strong>PostHog (ainda não ligado):</strong> medição de uso, descrita no quadro da seção 11.</li>
       <li><strong>Autoridades:</strong> somente sob ordem judicial válida do país correspondente.</li>
     </ul>
     <p>NÃO vendemos · NÃO alugamos · NÃO compartilhamos para publicidade.</p>
@@ -131,6 +132,7 @@ const lastUpdated = '2026-12-17';
     <p>Guardamos seus dados enquanto você usar a Zymplo. Se você pedir para apagá-los (pelo app ou em <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>), nós os apagamos ou anonimizamos em até 15 dias, salvo o que a lei obriga a guardar.</p>
     <ul>
       <li>Notas fiscais (NFS-e) emitidas no Brasil: 5 anos, por lei.</li>
+      <li>Medição de uso com PostHog (quando for ligada): excluir a conta também apagará esses registros.</li>
       <li>Áudios e fotos: servem para responder a você. Hoje pode ficar uma cópia nos nossos servidores; se você pedir para apagar seus dados, também apagamos essas cópias.</li>
     </ul>
 
@@ -161,6 +163,18 @@ const lastUpdated = '2026-12-17';
     <p>Parte dos provedores da seção 5 está fora do seu país, principalmente nos Estados Unidos; por isso seus dados podem ser processados nos USA · Brasil · Paraguai · países onde operam nossos provedores.</p>
     <p>Base para esses envios: são necessários para prestar o serviço que você pediu (LGPD, art. 33, IX, com art. 7, V). Pedimos aos nossos provedores Deepgram, OpenAI e Groq que assinem as cláusulas-padrão da ANPD (cláusulas contratuais padrão aprovadas pela autoridade); com os demais, isso está em preparação.</p>
 
+    <div class="box">
+      <p><strong>Medição de uso com PostHog · ainda não está ligada. Quando ligarmos, vai funcionar assim:</strong></p>
+      <ul>
+        <li><strong>Onde:</strong> os registros serão guardados em um servidor do PostHog na União Europeia (Alemanha).</li>
+        <li><strong>Como:</strong> o envio sairá do nosso servidor, não do seu telefone.</li>
+        <li><strong>O que vai:</strong> registros de uso com um identificador pseudônimo (um código no lugar de quem você é; não é um dado anônimo). Não vão nomes, telefones, valores nem textos.</li>
+        <li><strong>Por quanto tempo:</strong> o prazo será publicado aqui antes de a medição ser ligada. Excluir a sua conta também apagará esses registros.</li>
+        <li><strong>Base legal:</strong> legítimo interesse, para melhorar o serviço.</li>
+        <li><strong>Oposição:</strong> você pode se opor escrevendo para <a href="mailto:privacy@zymplo.com">privacy@zymplo.com</a>, e atendemos em até 15 dias.</li>
+        <li><strong>Transferência internacional:</strong> LGPD, art. 33, I. A ANPD reconheceu a União Europeia como destino com proteção adequada (Resolução CD/ANPD nº 32/2026).</li>
+      </ul>
+    </div>
     <h2>12. Alterações desta política</h2>
     <p>Notificaremos você pelo WhatsApp se houver mudanças materiais · com 30 dias de antecedência. Mudanças menores (tipográficas · esclarecimentos) sem notificação.</p>
 

@@ -31,7 +31,7 @@ export const meta = {
   title: 'Borrado de datos · Zymplo',
   description:
     'Cómo pedir que Zymplo borre tus datos, incluidos los que llegan desde Instagram y Facebook.',
-  lastUpdated: '2026-11-02',
+  lastUpdated: '2027-01-02',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -59,6 +59,7 @@ const { base } = Astro.props;
   <li>Los mensajes que intercambiás con el bot.</li>
   <li>Lo que anotás: clientes, cobros, gastos, agendamientos y notas.</li>
   <li>Las notas fiscales (NFS-e) que emitís en Brasil.</li>
+<li>Registros de uso de tu cuenta: qué herramienta se usó y cuándo, unidos al número de teléfono de la cuenta.</li>
 </ul>
 
 <h2 id="instagram">Instagram · qué guardamos si conectás tu cuenta</h2>
@@ -111,6 +112,7 @@ const { base } = Astro.props;
 <ul>
   <li>Si pedís borrar tus datos (desde la app o a privacy@zymplo.com), los borramos o anonimizamos en hasta <strong>15 días</strong>, salvo lo que la ley obliga a guardar.</li>
   <li>Si pedís borrar tus datos, también borramos las copias de audios y fotos que haya en nuestros servidores.</li>
+<li>Medición de uso con PostHog (todavía no activada): cuando se active, eliminar la cuenta también borrará esos registros.</li>
 </ul>
 
 <h2>Qué queda guardado, y por cuánto</h2>

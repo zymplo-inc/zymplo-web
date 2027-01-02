@@ -4,7 +4,7 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 export const meta = {
   title: 'Conformidade regulatória · Zymplo',
   description: 'As leis de proteção de dados e de faturamento que a Zymplo usa como referência em cada país onde opera.',
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2027-01-02',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -60,7 +60,8 @@ const { base } = Astro.props;
   <li><strong>Stripe / Mercado Pago:</strong> pagamentos · somente se você ativar funções de pagamento (Mercado Pago, conforme o país; não no Paraguai).</li>
   <li><strong>Cloudflare · Oracle Cloud Infrastructure:</strong> hosting e CDN.</li>
   <li><strong>Resend:</strong> emails transacionais.</li>
-  <li><strong>Sentry:</strong> relatórios de erros técnicos.</li>
+  <li><strong>Sentry:</strong> erros técnicos e medições de desempenho (detalhes na política de privacidade, seção 5).</li>
+  <li><strong>PostHog (ainda não ligado):</strong> medição de uso, em servidor na União Europeia (Alemanha), com um identificador pseudônimo.</li>
 </ul>
 
 <h2>4. Transferências internacionais</h2>
@@ -69,6 +70,7 @@ const { base } = Astro.props;
   <li><strong>Base no Brasil:</strong> o envio é necessário para prestar o serviço que você pediu (LGPD, art. 33, IX, com art. 7, V).</li>
   <li><strong>Cláusulas-padrão da ANPD:</strong> pedimos à Deepgram, OpenAI e Groq que as assinem; com os demais fornecedores, isso está em preparação.</li>
   <li><strong>Criptografia</strong> em trânsito (HTTPS).</li>
+  <li><strong>Medição de uso (quando for ligada):</strong> os registros irão para a União Europeia (Alemanha), que a ANPD reconhece como destino adequado (LGPD, art. 33, I; Resolução CD/ANPD nº 32/2026).</li>
 </ul>
 
 <h2>5. Direitos dos titulares</h2>

@@ -5,7 +5,7 @@ import PieViejas from '@components/Footer/PieViejas.astro';
 export const meta = {
   title: 'Excluir minha conta · Zymplo',
   description: 'Como excluir permanentemente sua conta e todos os seus dados na Zymplo.',
-  lastUpdated: '2026-11-02',
+  lastUpdated: '2027-01-02',
 };
 // OPS fix(links): `base` es el prefijo (país o idioma) del contexto donde
 // se renderiza este documento — '' en el apex ES, '/en' o '/pt' en el apex
@@ -52,6 +52,8 @@ const { base } = Astro.props;
   <li>Histórico completo de conversas com o bot.</li>
   <li>Lista de clientes · cobranças · despesas · agendamentos · notas.</li>
   <li>Estatísticas de uso e analytics pessoais.</li>
+  <li>Registros de uso da sua conta (qual ferramenta foi usada e quando).</li>
+  <li>Registros de medição no PostHog, quando essa medição for ligada (hoje não está).</li>
   <li>As cópias de áudios e fotos que estiverem nos nossos servidores.</li>
   <li>Qualquer assinatura ativa (cancelada imediatamente · sem reembolsos proporcionais salvo o que a lei local determinar).</li>
 </ul>
